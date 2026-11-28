@@ -431,7 +431,13 @@ NUM = re.compile(r'\d[\d,]*(?!\d|[\d,]*\s*(?:BC|AD|years|days|metres|m\b))')
 def stat_draw(text, label, p):
     """Big statistic: numbers count up, the label rises in."""
     im = rgba(); d = ImageDraw.Draw(im); e = ease(p / 0.55)
-    shown = NUM.sub(lambda m: f"{int(round(int(m.group().replace(',', '')) * e)):,}", text)
+    # Only quantities count up (9,000 / about 85 / at least 8). Years, centuries and citations are shown as written.
+    qty = re.match(r'(about|at least|more than|up to)\b', text.strip(), re.I)
+    def cnt(m):
+        g = m.group()
+        if ',' not in g and not qty: return g
+        return f"{int(round(int(g.replace(',', '')) * e)):,}"
+    shown = NUM.sub(cnt, text)
     size = 120 if len(text) < 14 else 84 if len(text) < 30 else 64
     d.text((W / 2, H / 2 - 40), shown, font=font(CAP, size), fill=(236, 214, 160, int(255 * min(1, p * 4))), anchor='mm')
     la = ease((p - 0.2) / 0.25); yo = 30 * (1 - la)
@@ -469,7 +475,7 @@ def parchment(dark=True):
 def timeline_spec(desc):
     """Animated timeline on dark parchment: a line draws itself, dates pop in, the current one glows."""
     ents = [x.strip() for x in desc.split(';') if x.strip()]
-    n = len(ents); x0, x1, y = 260, SW - 260, SH * 0.55; xs = [x0 + (x1 - x0) * i / max(1, n - 1) for i in range(n)]
+    n = len(ents); x0, x1, y = 480, SW - 480, SH * 0.55; xs = [x0 + (x1 - x0) * i / max(1, n - 1) for i in range(n)]
     layers = [{'t': 'route', 'pts': [[x0 / SW, y / SH], [x1 / SW, y / SH]], 'col': [176, 132, 52], 'a': [0.02, 0.3], 'w': 4}]
     star = 0
     for i, e in enumerate(ents):

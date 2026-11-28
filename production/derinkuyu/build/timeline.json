@@ -6070,7 +6070,7 @@
    "chapter": "09_the_doors",
    "para": 1,
    "start": 1419.244,
-   "dur": 22.927,
+   "dur": 5.732,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -6078,14 +6078,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/derinkuyu/build/photos/09-01-0.jpg",
    "crop": [
+    0.12,
     0,
-    0,
-    0.42,
+    0.61,
     1
    ],
    "focus": [
-    0.3,
-    0.45
+    0.38,
+    0.42
    ],
    "lt": [
     "A rolling stone door",
@@ -6095,6 +6095,96 @@
    "tr": [
     "wipe",
     1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-01-0#1",
+   "sid": "09-01-0",
+   "chapter": "09_the_doors",
+   "para": 1,
+   "start": 1424.976,
+   "dur": 5.732,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Circular door at Kaymakl\u0131",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/09-01-0.jpg",
+   "crop": [
+    0.2183,
+    0.08999999999999997,
+    0.5417000000000001,
+    0.75
+   ],
+   "focus": [
+    0.38,
+    0.42
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-01-0#2",
+   "sid": "09-01-0",
+   "chapter": "09_the_doors",
+   "para": 1,
+   "start": 1430.707,
+   "dur": 5.732,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Circular door at Kaymakl\u0131",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/09-01-0.jpg",
+   "crop": [
+    0.19870000000000002,
+    0.04999999999999999,
+    0.5613,
+    0.79
+   ],
+   "focus": [
+    0.38,
+    0.42
+   ],
+   "move": "pull",
+   "tr": [
+    "focus",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-01-0#3",
+   "sid": "09-01-0",
+   "chapter": "09_the_doors",
+   "para": 1,
+   "start": 1436.439,
+   "dur": 5.732,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Circular door at Kaymakl\u0131",
+   "beat": 3,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/09-01-0.jpg",
+   "crop": [
+    0.233,
+    0.12,
+    0.527,
+    0.72
+   ],
+   "focus": [
+    0.38,
+    0.42
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -6110,7 +6200,7 @@
    "chapter": "09_the_doors",
    "para": 2,
    "start": 1442.171,
-   "dur": 18.567,
+   "dur": 12.5,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -6118,9 +6208,9 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/derinkuyu/build/photos/09-01-0.jpg",
    "crop": [
+    0.12,
     0,
-    0,
-    0.42,
+    0.61,
     1
    ],
    "bg_grade": "neutral",
@@ -6128,6 +6218,36 @@
    "tr": [
     "focus",
     0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-02-0#r",
+   "sid": "09-02-0",
+   "chapter": "09_the_doors",
+   "para": 2,
+   "start": 1454.671,
+   "dur": 6.067,
+   "kind": "still",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/09-01-0.jpg",
+   "crop": [
+    0.20850000000000002,
+    0.07,
+    0.5515,
+    0.77
+   ],
+   "focus": [
+    0.38,
+    0.42
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -7526,7 +7646,7 @@
    "chapter": "12_the_rock_churches",
    "para": 0,
    "start": 1806.263,
-   "dur": 12.469,
+   "dur": 6.234,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -7534,12 +7654,12 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/derinkuyu/build/photos/12-00-0.jpg",
    "focus": [
-    0.5,
-    0.35
+    0.42,
+    0.24
    ],
    "lt": [
     "Basil of Caesarea",
-    "about 330 to 379"
+    "about 330 to 379 \u00b7 a 14th-century fresco"
    ],
    "move": "push",
    "tr": [
@@ -7549,12 +7669,42 @@
   },
   {
    "type": "shot",
+   "id": "12-00-0#1",
+   "sid": "12-00-0",
+   "chapter": "12_the_rock_churches",
+   "para": 0,
+   "start": 1812.497,
+   "dur": 6.234,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Icon or mosaic of Saint Basil the Great",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/12-00-0.jpg",
+   "focus": [
+    0.42,
+    0.24
+   ],
+   "crop": [
+    0.08999999999999997,
+    0,
+    0.75,
+    0.66
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
    "id": "12-00-1",
    "sid": "12-00-1",
    "chapter": "12_the_rock_churches",
    "para": 0,
    "start": 1818.732,
-   "dur": 16.833,
+   "dur": 12.5,
    "kind": "card",
    "size": "CARD",
    "grade": "neutral",
@@ -7564,6 +7714,36 @@
    "tr": [
     "focus",
     1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "12-00-1#r",
+   "sid": "12-00-1",
+   "chapter": "12_the_rock_churches",
+   "para": 0,
+   "start": 1831.232,
+   "dur": 4.333,
+   "kind": "still",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/12-00-0.jpg",
+   "crop": [
+    0.07,
+    0,
+    0.77,
+    0.7
+   ],
+   "focus": [
+    0.42,
+    0.24
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -7579,7 +7759,7 @@
    "chapter": "12_the_rock_churches",
    "para": 1,
    "start": 1835.565,
-   "dur": 21.449,
+   "dur": 12.5,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -7590,7 +7770,67 @@
    "move": "drift",
    "tr": [
     "focus",
-    1.0
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "12-01-0#r",
+   "sid": "12-01-0",
+   "chapter": "12_the_rock_churches",
+   "para": 1,
+   "start": 1848.065,
+   "dur": 4.475,
+   "kind": "still",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/12-00-0.jpg",
+   "crop": [
+    0.07,
+    0,
+    0.77,
+    0.7
+   ],
+   "focus": [
+    0.42,
+    0.24
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "12-01-0#r2",
+   "sid": "12-01-0",
+   "chapter": "12_the_rock_churches",
+   "para": 1,
+   "start": 1852.539,
+   "dur": 4.475,
+   "kind": "still",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/12-00-0.jpg",
+   "crop": [
+    0,
+    0,
+    0.92,
+    0.92
+   ],
+   "focus": [
+    0.42,
+    0.24
+   ],
+   "move": "push",
+   "tr": [
+    "focus",
+    0.9
    ]
   },
   {
@@ -7627,7 +7867,7 @@
     "A monks' refectory",
     "carved from the rock, G\u00f6reme"
    ],
-   "move": "push",
+   "move": "drift",
    "tr": [
     "dissolve",
     1.0
@@ -7657,10 +7897,10 @@
     0.55,
     0.6
    ],
-   "move": "pull",
+   "move": "push",
    "tr": [
-    "dissolve",
-    0.9
+    "zoom",
+    0.8
    ]
   },
   {
@@ -10274,7 +10514,7 @@
    "chapter": "15_turks_and_ottomans",
    "para": 6,
    "start": 2493.886,
-   "dur": 23.141,
+   "dur": 5.785,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -10299,6 +10539,96 @@
    "tr": [
     "dissolve",
     0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "15-06-0#1",
+   "sid": "15-06-0",
+   "chapter": "15_turks_and_ottomans",
+   "para": 6,
+   "start": 2499.671,
+   "dur": 5.785,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Stone mansion of the Greek period in Mustafapa\u015fa",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/15-06-0.jpg",
+   "crop": [
+    0.45199999999999996,
+    0.16949999999999998,
+    0.8480000000000001,
+    0.7305
+   ],
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "15-06-0#2",
+   "sid": "15-06-0",
+   "chapter": "15_turks_and_ottomans",
+   "para": 6,
+   "start": 2505.456,
+   "dur": 5.785,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Stone mansion of the Greek period in Mustafapa\u015fa",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/15-06-0.jpg",
+   "crop": [
+    0.428,
+    0.1355,
+    0.8720000000000001,
+    0.7645
+   ],
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "move": "push",
+   "tr": [
+    "focus",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "15-06-0#3",
+   "sid": "15-06-0",
+   "chapter": "15_turks_and_ottomans",
+   "para": 6,
+   "start": 2511.242,
+   "dur": 5.785,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Stone mansion of the Greek period in Mustafapa\u015fa",
+   "beat": 3,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/15-06-0.jpg",
+   "crop": [
+    0.47,
+    0.195,
+    0.8300000000000001,
+    0.7050000000000001
+   ],
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -10452,8 +10782,8 @@
     1
    ],
    "focus": [
-    0.4,
-    0.35
+    0.47,
+    0.15
    ],
    "lt": [
     "Richard M. Dawkins",
@@ -10480,14 +10810,14 @@
    "beat": 1,
    "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-01-0.jpg",
    "crop": [
-    0.0958,
+    0.16579999999999995,
     0,
-    0.7042,
+    0.7742,
     0.78
    ],
    "focus": [
-    0.4,
-    0.35
+    0.47,
+    0.15
    ],
    "move": "pull",
    "tr": [
@@ -10510,14 +10840,14 @@
    "beat": 2,
    "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-01-0.jpg",
    "crop": [
-    0.06459999999999999,
+    0.10919999999999996,
     0,
-    0.7354,
+    0.78,
     0.86
    ],
    "focus": [
-    0.4,
-    0.35
+    0.47,
+    0.15
    ],
    "move": "drift",
    "tr": [
@@ -10540,14 +10870,14 @@
    "beat": 3,
    "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-01-0.jpg",
    "crop": [
-    0.08799999999999997,
+    0.15599999999999992,
     0,
-    0.7120000000000001,
+    0.78,
     0.8
    ],
    "focus": [
-    0.4,
-    0.35
+    0.47,
+    0.15
    ],
    "move": "pull",
    "tr": [
@@ -10790,7 +11120,7 @@
    "chapter": "16_malakopi",
    "para": 4,
    "start": 2630.183,
-   "dur": 6.054,
+   "dur": 5.114,
    "kind": "still",
    "size": "CU",
    "grade": "neutral",
@@ -10815,59 +11145,63 @@
   },
   {
    "type": "shot",
-   "id": "16-04-0#r2",
-   "sid": "16-04-0",
+   "id": "16-04-1",
+   "sid": "16-04-1",
    "chapter": "16_malakopi",
    "para": 4,
-   "start": 2636.237,
-   "dur": 6.054,
-   "kind": "still",
-   "size": "CU",
+   "start": 2635.297,
+   "dur": 6.524,
+   "kind": "photo",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-03-1.jpg",
+   "desc": "The H\u00f4tel du Ch\u00e2teau at Ouchy, Lausanne, where the conference met",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-04-1.jpg",
    "crop": [
-    0,
-    0,
-    0.92,
-    0.92
+    0.08,
+    0.03,
+    0.96,
+    0.62
    ],
    "focus": [
-    0.4,
-    0.35
+    0.45,
+    0.3
+   ],
+   "lt": [
+    "Ouchy, Lausanne",
+    "where the 1922\u201323 conference met"
    ],
    "move": "push",
    "tr": [
-    "focus",
-    0.9
+    "dissolve",
+    0.7
    ]
   },
   {
    "type": "shot",
-   "id": "16-04-0#r3",
-   "sid": "16-04-0",
+   "id": "16-04-1#1",
+   "sid": "16-04-1",
    "chapter": "16_malakopi",
    "para": 4,
-   "start": 2642.291,
-   "dur": 6.054,
-   "kind": "still",
-   "size": "CU",
+   "start": 2641.821,
+   "dur": 6.524,
+   "kind": "photo",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 3,
-   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-03-1.jpg",
+   "desc": "The H\u00f4tel du Ch\u00e2teau at Ouchy, Lausanne, where the conference met",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-04-1.jpg",
    "crop": [
-    0.0,
-    0,
-    0.8,
-    0.8
+    0.15960000000000002,
+    0.10529999999999998,
+    0.7404,
+    0.49470000000000003
    ],
    "focus": [
-    0.4,
-    0.35
+    0.45,
+    0.3
    ],
-   "move": "pull",
+   "move": "drift",
    "tr": [
     "dissolve",
     0.9
@@ -10905,22 +11239,22 @@
    "chapter": "16_malakopi",
    "para": 5,
    "start": 2660.845,
-   "dur": 5.901,
+   "dur": 3.251,
    "kind": "still",
    "size": "CU",
    "grade": "neutral",
    "desc": "",
    "beat": 1,
-   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-03-1.jpg",
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-04-1.jpg",
    "crop": [
-    0.050000000000000044,
-    0.0,
-    0.75,
-    0.7
+    0.14200000000000002,
+    0.0935,
+    0.758,
+    0.5065
    ],
    "focus": [
-    0.4,
-    0.35
+    0.45,
+    0.3
    ],
    "move": "drift",
    "tr": [
@@ -10930,61 +11264,89 @@
   },
   {
    "type": "shot",
-   "id": "16-05-0#r2",
-   "sid": "16-05-0",
+   "id": "16-05-1",
+   "sid": "16-05-1",
    "chapter": "16_malakopi",
    "para": 5,
-   "start": 2666.746,
-   "dur": 5.901,
-   "kind": "still",
-   "size": "CU",
+   "start": 2664.096,
+   "dur": 4.817,
+   "kind": "photo",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-03-1.jpg",
-   "crop": [
-    0,
-    0,
-    0.92,
-    0.92
-   ],
+   "desc": "Rock-cut houses of G\u00fczelyurt, the old Gelveri",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-05-1.jpg",
    "focus": [
-    0.4,
-    0.35
+    0.5,
+    0.55
+   ],
+   "lt": [
+    "G\u00fczelyurt, once Gelveri",
+    "today"
    ],
    "move": "push",
    "tr": [
-    "focus",
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "16-05-1#1",
+   "sid": "16-05-1",
+   "chapter": "16_malakopi",
+   "para": 5,
+   "start": 2668.913,
+   "dur": 4.817,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Rock-cut houses of G\u00fczelyurt, the old Gelveri",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-05-1.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.22000000000000003,
+    0.8300000000000001,
+    0.8800000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
     0.9
    ]
   },
   {
    "type": "shot",
-   "id": "16-05-0#r3",
-   "sid": "16-05-0",
+   "id": "16-05-1#2",
+   "sid": "16-05-1",
    "chapter": "16_malakopi",
    "para": 5,
-   "start": 2672.646,
-   "dur": 5.901,
-   "kind": "still",
-   "size": "CU",
+   "start": 2673.73,
+   "dur": 4.817,
+   "kind": "photo",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 3,
-   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-03-1.jpg",
-   "crop": [
-    0.0,
-    0,
-    0.8,
-    0.8
-   ],
+   "desc": "Rock-cut houses of G\u00fczelyurt, the old Gelveri",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-05-1.jpg",
    "focus": [
-    0.4,
-    0.35
+    0.5,
+    0.55
    ],
-   "move": "pull",
+   "crop": [
+    0.13,
+    0.18000000000000005,
+    0.87,
+    0.92
+   ],
+   "move": "push",
    "tr": [
-    "dissolve",
+    "focus",
     0.9
    ]
   },
@@ -10996,83 +11358,93 @@
   },
   {
    "type": "shot",
-   "id": "16-06-1",
-   "sid": "16-06-1",
+   "id": "16-06-0",
+   "sid": "16-06-0",
    "chapter": "16_malakopi",
    "para": 6,
    "start": 2678.547,
-   "dur": 12.5,
-   "kind": "stat",
-   "size": "STAT",
+   "dur": 4.501,
+   "kind": "photo",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "about 400,000 :: Muslims moved from Greece to Turkey in the exchange",
+   "desc": "Old houses of a Cappadocian village",
    "beat": 0,
-   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-03-1.jpg",
-   "bg_grade": "neutral",
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-06-0.jpg",
+   "crop": [
+    0.2,
+    0.12,
+    0.92,
+    0.6
+   ],
+   "focus": [
+    0.47,
+    0.4
+   ],
+   "lt": [
+    "Mustafapa\u015fa, once Sinasos",
+    "a Greek house, today"
+   ],
    "move": "drift",
    "tr": [
-    "focus",
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "16-06-0#1",
+   "sid": "16-06-0",
+   "chapter": "16_malakopi",
+   "para": 6,
+   "start": 2683.048,
+   "dur": 4.501,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Old houses of a Cappadocian village",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-06-0.jpg",
+   "crop": [
+    0.2,
+    0.21280000000000002,
+    0.7616,
+    0.5872
+   ],
+   "focus": [
+    0.47,
+    0.4
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
     0.8
    ]
   },
   {
    "type": "shot",
-   "id": "16-06-1#r",
+   "id": "16-06-1",
    "sid": "16-06-1",
    "chapter": "16_malakopi",
    "para": 6,
-   "start": 2691.047,
-   "dur": 4.328,
-   "kind": "still",
-   "size": "CU",
+   "start": 2687.549,
+   "dur": 12.153,
+   "kind": "stat",
+   "size": "STAT",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-03-1.jpg",
+   "desc": "about 400,000 :: Muslims moved from Greece to Turkey in the exchange",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-06-0.jpg",
    "crop": [
-    0.050000000000000044,
-    0.0,
-    0.75,
-    0.7
+    0.2,
+    0.12,
+    0.92,
+    0.6
    ],
-   "focus": [
-    0.4,
-    0.35
-   ],
+   "bg_grade": "neutral",
    "move": "drift",
    "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "16-06-1#r2",
-   "sid": "16-06-1",
-   "chapter": "16_malakopi",
-   "para": 6,
-   "start": 2695.374,
-   "dur": 4.328,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/derinkuyu/build/photos/16-03-1.jpg",
-   "crop": [
-    0,
-    0,
-    0.92,
-    0.92
-   ],
-   "focus": [
-    0.4,
-    0.35
-   ],
-   "move": "push",
-   "tr": [
     "focus",
-    0.9
+    0.8
    ]
   },
   {
@@ -11099,7 +11471,7 @@
     0.45,
     0.5
    ],
-   "move": "pull",
+   "move": "push",
    "tr": [
     "dissolve",
     1.0
@@ -11129,7 +11501,7 @@
     0.78,
     0.8300000000000001
    ],
-   "move": "pan",
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -11167,7 +11539,7 @@
     0.3,
     0.45
    ],
-   "move": "pull",
+   "move": "pan",
    "tr": [
     "dip",
     1.2
@@ -11197,7 +11569,7 @@
     0.66,
     0.78
    ],
-   "move": "pan",
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -13053,7 +13425,7 @@
    "chapter": "19_cities_underground",
    "para": 6,
    "start": 3177.176,
-   "dur": 24.7,
+   "dur": 13.587,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -13075,6 +13447,60 @@
    ]
   },
   {
+   "type": "shot",
+   "id": "19-06-1",
+   "sid": "19-06-1",
+   "chapter": "19_cities_underground",
+   "para": 6,
+   "start": 3190.763,
+   "dur": 5.556,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Houses and fields of Tatlarin village",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/19-06-1.jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "move": "tilt",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "19-06-1#1",
+   "sid": "19-06-1",
+   "chapter": "19_cities_underground",
+   "para": 6,
+   "start": 3196.32,
+   "dur": 5.556,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Houses and fields of Tatlarin village",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/19-06-1.jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "crop": [
+    0.07,
+    0.12,
+    0.73,
+    0.78
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
    "type": "voice",
    "start": 3177.776,
    "wav": "/home/user/Emilio/production/derinkuyu/build/narration/19_cities_underground/06.wav",
@@ -13087,25 +13513,147 @@
    "chapter": "19_cities_underground",
    "para": 7,
    "start": 3201.876,
-   "dur": 32.375,
+   "dur": 6.19,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The Coober Pedy town sign with an opal-mining blower truck",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/19-07-0.jpg",
+   "crop": [
+    0.02,
+    0,
+    1,
+    1
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "lt": [
+    "Coober Pedy",
+    "an opal-mining town, South Australia"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "19-07-0#1",
+   "sid": "19-07-0",
+   "chapter": "19_cities_underground",
+   "para": 7,
+   "start": 3208.066,
+   "dur": 6.19,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The Coober Pedy town sign with an opal-mining blower truck",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/19-07-0.jpg",
+   "crop": [
+    0.22660000000000002,
+    0.16999999999999998,
+    0.8734000000000001,
+    0.8300000000000001
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "19-07-1",
+   "sid": "19-07-1",
+   "chapter": "19_cities_underground",
+   "para": 7,
+   "start": 3214.256,
+   "dur": 4.997,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Spoil heaps of the opal fields at Coober Pedy, 1992",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/19-07-1.jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "lt": [
+    "The opal fields",
+    "Coober Pedy, 1992"
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "19-07-1#1",
+   "sid": "19-07-1",
+   "chapter": "19_cities_underground",
+   "para": 7,
+   "start": 3219.253,
+   "dur": 4.997,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Spoil heaps of the opal fields at Coober Pedy, 1992",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/19-07-1.jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "crop": [
+    0.06,
+    0.20999999999999996,
+    0.8400000000000001,
+    0.99
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "19-07-2",
+   "sid": "19-07-2",
+   "chapter": "19_cities_underground",
+   "para": 7,
+   "start": 3224.249,
+   "dur": 10.002,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
    "desc": "The underground Serbian Orthodox church at Coober Pedy",
    "beat": 0,
-   "src": "/home/user/Emilio/production/derinkuyu/build/photos/19-07-0.jpg",
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/19-07-2.jpg",
    "focus": [
     0.5,
     0.55
    ],
    "lt": [
     "Coober Pedy",
-    "an underground church, South Australia"
+    "an underground church"
    ],
-   "move": "push",
+   "move": "pull",
    "tr": [
     "dissolve",
-    1.0
+    0.7
    ]
   },
   {
@@ -13135,7 +13683,7 @@
    "grade": "neutral",
    "desc": "at least 8 :: the number of levels known; 18 is unsupported",
    "beat": 0,
-   "src": "/home/user/Emilio/production/derinkuyu/build/photos/19-07-0.jpg",
+   "src": "/home/user/Emilio/production/derinkuyu/build/photos/19-07-2.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [

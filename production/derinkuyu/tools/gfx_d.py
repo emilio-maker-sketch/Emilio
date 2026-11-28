@@ -51,15 +51,15 @@ def m_central(G):
     G.focus = None; G.zoom = 1.04; finish(G, base)
 
 def m_phrygia(G):
-    P = Proj(25.5, 42.5, 35.5, 42.5); base, mask = map_base(P)
+    P = Proj(25.5, 42.5, 35.5, 43.6); base, mask = map_base(P)
     G.add(title('ANATOLIA', 'Phrygia and Cappadocia'), [0.0, 0.1], fix=True)
     territory(G, P, mask, [[(29.5, 40.3), (32.8, 40.3), (33.2, 38.9), (31.5, 38.0), (29.3, 38.6)]], PHR, [0.1, 0.35], alpha=0.4)
-    G.add(text_layer([(P(30.9, 38.55), 'Phrygia', 72, CAP, PHR, 'mm'), (P(35.2, 38.95), 'Cappadocia', 72, CAP, BYZ, 'mm')]), [0.25, 0.45])
+    G.add(text_layer([(P(30.9, 38.55), 'Phrygia', 72, CAP, INK, 'mm'), (P(35.2, 38.95), 'Cappadocia', 72, CAP, BYZ, 'mm')]), [0.25, 0.45])
     cities(G, P, [(*PLD['Gordion'], 'Gordion', 52, 0, -70), (*PLD['Midas'], 'Midas City', 50, 0, -70), (*PLD['Derinkuyu'], 'Derinkuyu', 60, 0, 85, True)], [0.45, 0.6])
     G.add(legend([(PHR, 'Phrygian heartland, 8th–6th centuries BC')]), [0.6, 0.75], fix=True); finish(G, base)
 
 def m_xenophon(G):
-    P = Proj(26.0, 45.5, 35.5, 43.0); base, mask = map_base(P)
+    P = Proj(26.0, 45.5, 35.5, 44.2); base, mask = map_base(P)
     d = round(km('Derinkuyu', 'Erzurum'), -1)
     G.add(title('THE MARCH OF THE TEN THOUSAND', '401–400 BC'), [0.0, 0.1], fix=True)
     G.route([P.n(43.4, 37.2), P.n(42.4, 38.4), P.n(41.6, 39.2), P.n(41.27, 39.9), P.n(40.4, 40.6), P.n(*PLD['Trapezus'])], XEN, [0.1, 0.5], w=10)
@@ -71,22 +71,22 @@ def m_xenophon(G):
 
 FRONT = [(32.6, 36.1), (33.7, 36.9), (34.9, 37.3), (36.0, 37.9), (37.6, 38.6), (38.6, 39.2), (39.5, 39.9), (40.3, 40.4), (41.5, 41.0)]
 def m_frontier(G):
-    P = Proj(25.5, 44.0, 33.5, 43.0); base, mask = map_base(P)
+    P = Proj(25.5, 44.0, 33.5, 44.2); base, mask = map_base(P)
     G.add(title('THE BYZANTINE–ARAB FRONTIER', 'c. 800 AD'), [0.0, 0.1], fix=True)
     byz = [(25.5, 43.0), (41.5, 43.0)] + FRONT[::-1] + [(25.5, 36.0)]
-    arab = FRONT + [(41.5, 41.0), (44.0, 41.0), (44.0, 33.5), (35.8, 33.5), (35.9, 35.6), (35.8, 36.3), (34.5, 36.6), (33.7, 36.4), (32.6, 36.1)]
+    arab = FRONT + [(41.5, 41.0), (50.0, 41.0), (50.0, 33.5), (35.8, 33.5), (35.9, 35.6), (35.8, 36.3), (34.5, 36.6), (33.7, 36.4), (32.6, 36.1)]
     territory(G, P, mask, [arab], ARAB, [0.2, 0.45], alpha=0.3)
     gx, gy = P(*PLD['Gates'])
     G.add(text_layer([(P(31.0, 39.8), 'Byzantine Empire', 70, CAP, BYZ, 'mm'), (P(40.0, 35.8), 'Abbasid Caliphate', 70, CAP, ARAB, 'mm'),
                       ((gx - 300, gy + 110), 'Taurus passes', 54, ITA, INK, 'mm')]), [0.35, 0.5])
-    cities(G, P, [(*PLD['Constantinople'], 'Constantinople', 54, 0, -70), (*PLD['Derinkuyu'], 'Derinkuyu', 60, 0, -85, True),
+    cities(G, P, [(*PLD['Constantinople'], 'Constantinople', 54, 270, 45), (*PLD['Derinkuyu'], 'Derinkuyu', 60, 0, -85, True),
                   (*PLD['Tarsus'], 'Tarsus', 52, 150, 30), (*PLD['Melitene'], 'Melitene', 52, 0, 70)], [0.5, 0.65])
     G.pulse(P.n(*PLD['Derinkuyu']), (200, 60, 40), [0.7, 1.0])
     G.add(legend([(LAND, 'Byzantine Empire'), (ARAB, 'Abbasid Caliphate')]), [0.6, 0.75], fix=True); G.focus = P.n(35.0, 38.0); G.zoom = 1.12; finish(G, base)
 
 def m_806(G):
     P = Proj(32.8, 36.6, 36.4, 39.2); base, mask = map_base(P)
-    d = round(km('Derinkuyu', 'Tyana'))
+    d = round(km('Derinkuyu', 'Tyana'), -1)
     G.add(title('THE INVASION OF 806', 'Harun al-Rashid'), [0.0, 0.1], fix=True)
     cities(G, P, [(*PLD['Tarsus'], 'Tarsus', 56, 170, 30), (*PLD['Derinkuyu'], 'Derinkuyu', 62, 0, -85, True)], [0.0, 0.12])
     G.route(RD(P, 'Tarsus', 'Gates', 'Tyana'), ARAB, [0.12, 0.45], w=12)
@@ -94,7 +94,7 @@ def m_806(G):
     cities(G, P, [(*PLD['Tyana'], 'Tyana', 60, 170, 20)], [0.4, 0.5])
     G.route(RD(P, 'Tyana', 'Heraclea'), ARAB, [0.5, 0.65], w=12); cities(G, P, [(*PLD['Heraclea'], 'Heraclea', 56, -200, 20)], [0.6, 0.7])
     G.route(RD(P, 'Tyana', 'Derinkuyu'), INK, [0.7, 0.85], w=6, dash=True)
-    G.add(text_layer([((P(*PLD['Tyana'])[0] + 260, (P(*PLD['Tyana'])[1] + P(*PLD['Derinkuyu'])[1]) / 2), f'about {d} km', 58, ITA, INK, 'mm')]), [0.8, 0.9])
+    G.add(text_layer([((P(*PLD['Tyana'])[0] + 260, (P(*PLD['Tyana'])[1] + P(*PLD['Derinkuyu'])[1]) / 2), f'about {d:.0f} km', 58, ITA, INK, 'mm')]), [0.8, 0.9])
     G.add(legend([(ARAB, 'Abbasid army, 806')], 'routes approximate'), [0.6, 0.75], fix=True); G.focus = P.n(34.6, 37.8); G.zoom = 1.1; finish(G, base)
 
 def m_tunnel(G):
@@ -105,7 +105,7 @@ def m_tunnel(G):
     G.route(RD(P, 'Derinkuyu', 'Kaymakli'), (150, 60, 50), [0.3, 0.7], w=10, dash=True)
     x0, y0 = P(*PLD['Derinkuyu']); x1, y1 = P(*PLD['Kaymakli'])
     G.add(text_layer([((max(x0, x1) + 420, (y0 + y1) / 2 - 40), f'about {d} km apart', 60, ITA, INK, 'mm'),
-                      ((max(x0, x1) + 420, (y0 + y1) / 2 + 60), 'tunnel reported, not confirmed', 56, ITA, (150, 60, 50), 'mm')]), [0.55, 0.7])
+                      ((max(x0, x1) + 420, (y0 + y1) / 2 + 60), 'tunnel reported, not confirmed', 56, ITA, (125, 40, 25), 'mm')]), [0.55, 0.7])
     G.focus = None; G.zoom = 1.03; finish(G, base)
 
 def m_nevsehir(G):
@@ -153,7 +153,7 @@ def scale_bar(G, a):
 def d_section(G):
     base = section_base(G, 'DERINKUYU IN SECTION', 'schematic; levels simplified')
     rooms(G, 8, [0.1, 0.6]); scale_bar(G, [0.3, 0.5])
-    G.add(text_layer([((LEVELS[0][2] + 60, mpx(LEVELS[0][0])), 'stables, kitchens, presses', 54, ITA, (245, 236, 215), 'lm'),
+    G.add(text_layer([((1820, mpx(LEVELS[0][0])), 'stables, kitchens, presses', 54, ITA, INK, 'lm'),
                       ((LEVELS[7][2] + 60, mpx(LEVELS[7][0])), 'lowest known level', 54, ITA, INK, 'lm'),
                       ((300, H - 110), 'at least eight levels known', 62, ITA, INK, 'lm')]), [0.6, 0.75])
     G.focus = None; G.zoom = 1.03; finish(G, base)
@@ -170,7 +170,7 @@ def d_air(G):
     G.route([[1400 / W, mpx(60) / H], [1400 / W, (GY - 40) / H]], (180, 90, 60), [0.45, 0.7], w=12)
     G.add(legend([(AIR, 'fresh air in'), ((180, 90, 60), 'stale air out')], None), [0.5, 0.65], fix=True)
     G.add(text_layer([((2010, mpx(20)), 'air shaft', 56, ITA, INK, 'lm'), ((2610, mpx(45)), 'well shaft', 56, ITA, INK, 'lm'),
-                      ((2610, BOT + 80), 'groundwater', 52, ITA, AIR, 'lm')]), [0.5, 0.7])
+                      ((2610, BOT + 30), 'groundwater', 56, ITA, INK, 'lm')]), [0.5, 0.7])
     G.focus = None; G.zoom = 1.03; finish(G, base)
 
 def d_stand(G):
@@ -195,7 +195,7 @@ def d_door(G):
                       ((1850, 560), 'slot cut into the wall', 54, ITA, INK, 'mm')]), [0.1, 0.25])
     G.unit((120, 100, 80), '', [[0.0, 0.485, 0.39, 0.12, 0.06, 0], [0.45, 0.485, 0.39, 0.12, 0.06, 0], [0.75, 0.485, 0.58, 0.12, 0.06, 0], [1.0, 0.485, 0.58, 0.12, 0.06, 0]])
     G.route([[0.62, 0.36], [0.55, 0.43], [0.53, 0.53]], (160, 60, 40), [0.4, 0.7], w=10)
-    G.add(text_layer([((2500, 1620), 'rolled across from inside', 56, ITA, (160, 60, 40), 'mm'), ((W / 2, H - 120), 'view from above; sizes not to scale', 52, ITA, INK, 'mm')]), [0.6, 0.8])
+    G.add(text_layer([((2500, 1620), 'rolled across from inside', 58, ITA, (125, 40, 25), 'mm'), ((W / 2, H - 120), 'view from above; sizes not to scale', 52, ITA, INK, 'mm')]), [0.6, 0.8])
     G.focus = None; G.zoom = 1.03; finish(G, base)
 
 def d_stages(G):
@@ -227,21 +227,21 @@ def m_assur(G):
     G.add(legend([((150, 100, 40), 'caravan route')], 'route approximate'), [0.7, 0.85], fix=True); finish(G, base)
 
 def m_hittite(G):
-    P = Proj(28.5, 41.5, 35.0, 42.5); base, mask = map_base(P)
+    P = Proj(27.3, 40.3, 35.0, 43.6); base, mask = map_base(P)
     G.add(title('THE HITTITE HEARTLAND', 'about 1600–1200 BC'), [0.0, 0.1], fix=True)
     territory(G, P, mask, [[(32.3, 41.3), (36.3, 41.3), (37.2, 39.4), (36.0, 37.6), (33.5, 37.6), (32.0, 39.0)]], (150, 100, 40), [0.1, 0.35], alpha=0.35)
     cities(G, P, [(*PLD['Hattusa'], 'Hattusa', 64, 0, -80, True), (*PLD['Kultepe'], 'Kanesh', 56, 170, 0), (*PLD['Derinkuyu'], 'Derinkuyu', 56, -200, 40)], [0.35, 0.55])
     G.add(legend([((150, 100, 40), 'Hittite core lands')]), [0.55, 0.7], fix=True); finish(G, base)
 
 def m_kingdom(G):
-    P = Proj(31.5, 39.5, 36.0, 41.5); base, mask = map_base(P)
+    P = Proj(31.5, 39.5, 36.0, 43.4); base, mask = map_base(P)
     G.add(title('THE KINGDOM OF CAPPADOCIA', '2nd century BC'), [0.0, 0.1], fix=True)
     territory(G, P, mask, [[(33.0, 40.0), (37.0, 40.2), (38.6, 39.0), (37.6, 37.6), (35.0, 37.3), (33.2, 38.0)]], PHR, [0.1, 0.35], alpha=0.3)
     cities(G, P, [(*PLD['Kayseri'], 'Mazaca', 64, 0, -80, True), (*PLD['Derinkuyu'], 'Derinkuyu', 54, -200, 30)], [0.35, 0.55])
     G.add(legend([(PHR, 'Kingdom of Cappadocia')]), [0.55, 0.7], fix=True); G.focus = P.n(*PLD['Kayseri']); G.zoom = 1.1; finish(G, base)
 
 def m_roman(G):
-    P = Proj(29.5, 41.0, 35.0, 42.0); base, mask = map_base(P, ('Euphrates',))
+    P = Proj(29.5, 41.0, 35.0, 43.0); base, mask = map_base(P, ('Euphrates',))
     G.add(title('ROMAN CAPPADOCIA', 'from AD 17'), [0.0, 0.1], fix=True)
     cities(G, P, [(*PLD['Kayseri'], 'Caesarea', 62, 200, -85, True), (*PLD['Ankara'], 'Ancyra', 54, 0, -70), (*PLD['Melitene'], 'Melitene', 54, 0, 75),
                   (*PLD['Samosata'], 'Samosata', 52, 0, 75), (*PLD['Derinkuyu'], 'Derinkuyu', 50, -200, 30)], [0.05, 0.25])
@@ -259,9 +259,9 @@ def m_838(G):
     G.add(legend([(ARAB, 'one Abbasid army, 838')], 'routes approximate'), [0.6, 0.75], fix=True); finish(G, base)
 
 def m_manzikert(G):
-    P = Proj(26.0, 45.0, 35.5, 42.8); base, mask = map_base(P)
+    P = Proj(26.0, 45.0, 35.5, 44.0); base, mask = map_base(P)
     G.add(title('MANZIKERT', '1071'), [0.0, 0.1], fix=True)
-    cities(G, P, [(*PLD['Constantinople'], 'Constantinople', 52, 0, -70), (*PLD['Derinkuyu'], 'Derinkuyu', 54, 0, 80, True), (*PLD['Konya'], 'Konya', 54, 0, 75)], [0.0, 0.15])
+    cities(G, P, [(*PLD['Constantinople'], 'Constantinople', 52, 270, 45), (*PLD['Derinkuyu'], 'Derinkuyu', 54, 0, 80, True), (*PLD['Konya'], 'Konya', 54, 0, 75)], [0.0, 0.15])
     cities(G, P, [(*PLD['Manzikert'], 'Manzikert', 62, 0, 85)], [0.2, 0.35]); G.pulse(P.n(*PLD['Manzikert']), (200, 60, 40), [0.3, 0.6])
     for k, (lon, lat) in enumerate(((38.2, 39.4), (35.3, 39.0), (32.5, 38.8))): G.route(RD(P, (lon + 2.6, lat + 0.1), (lon, lat)), (40, 110, 80), [0.5 + 0.1 * k, 0.65 + 0.1 * k], w=10)
     G.add(legend([((40, 110, 80), 'Turkish advance after 1071')], 'schematic'), [0.6, 0.75], fix=True); finish(G, base)
@@ -284,9 +284,9 @@ def m_three(G):
     G.add(legend([(GOLD, 'underground city open to visitors')], 'positions from map coordinates'), [0.55, 0.7], fix=True); finish(G, base)
 
 def m_world(G):
-    P = Proj(-8.0, 48.0, 28.0, 54.0); base, mask = map_base(P)
+    P = Proj(-8.0, 48.0, 26.5, 52.0); base, mask = map_base(P)
     G.add(title('REFUGES UNDERGROUND'), [0.0, 0.1], fix=True)
-    cities(G, P, [(*PLD['Derinkuyu'], 'Derinkuyu', 58, 0, 80, True)], [0.05, 0.2]); cities(G, P, [(*PLD['Naours'], 'Naours', 56, 0, -70)], [0.25, 0.4])
+    cities(G, P, [(*PLD['Derinkuyu'], 'Derinkuyu', 58, 0, 80, True)], [0.05, 0.2]); cities(G, P, [(*PLD['Naours'], 'Naours', 56, 190, 45)], [0.25, 0.4])
     cities(G, P, [(*PLD['Matmata'], 'Matmata', 56, 0, 75)], [0.45, 0.6]); cities(G, P, [(*PLD['Armenia'], "Xenophon's Armenia", 54, 0, -75)], [0.65, 0.8])
     G.focus = None; G.zoom = 1.02; finish(G, base)
 
@@ -313,7 +313,7 @@ def d_cutting(G):
     for k in range(4):
         L = G.layer(); ImageDraw.Draw(L).rectangle([1500 + k * 220, mpx(20) - 120, 1720 + k * 220, mpx(20) + 120], fill=DARK + (255,)); G.add(L, [0.2 + 0.12 * k, 0.3 + 0.12 * k])
     G.route([[1300 / W, mpx(20) / H], [900 / W, mpx(12) / H], [760 / W, (GY - 30) / H]], (180, 90, 60), [0.4, 0.75], w=10)
-    G.add(text_layer([((2600, mpx(32)), 'working forward into the rock face', 56, ITA, INK, 'mm'), ((1150, mpx(38)), 'loose rock carried up in baskets', 54, ITA, (180, 90, 60), 'mm')]), [0.55, 0.75])
+    G.add(text_layer([((2600, mpx(32)), 'working forward into the rock face', 56, ITA, INK, 'mm'), ((1150, mpx(38)), 'loose rock carried up in baskets', 58, ITA, (125, 40, 25), 'mm')]), [0.55, 0.75])
     G.focus = None; G.zoom = 1.03; finish(G, base)
 
 def d_dating(G):

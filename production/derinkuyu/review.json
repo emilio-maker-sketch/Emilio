@@ -105,7 +105,7 @@
    0.5,
    0.45
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; frescoed ceiling, G\u00f6reme"
+  "note": "real photograph, Wikimedia Commons; checked at full size; frescoed ceiling, Göreme"
  },
  "01-05-1": {
   "status": "VERIFIED",
@@ -121,7 +121,7 @@
    0.5,
    0.5
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; \u00d6zkonak entrance"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Özkonak entrance"
  },
  "02-00-0": {
   "status": "VERIFIED",
@@ -201,7 +201,7 @@
  },
  "01-00-2": {
   "status": "REJECTED",
-  "note": "full-size check: shows the modern town of G\u00f6reme with hotels, not layered tuff cliffs"
+  "note": "full-size check: shows the modern town of Göreme with hotels, not layered tuff cliffs"
  },
  "01-01-1": {
   "status": "REJECTED",
@@ -285,7 +285,7 @@
    0.5,
    0.55
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; K\u00fcltepe excavations"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Kültepe excavations"
  },
  "04-01-1": {
   "status": "VERIFIED",
@@ -341,7 +341,7 @@
    0.35,
    0.65
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; Yaz\u0131l\u0131kaya reliefs"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Yazılıkaya reliefs"
  },
  "04-06-0": {
   "status": "VERIFIED",
@@ -544,14 +544,14 @@
  "09-01-0": {
   "status": "VERIFIED",
   "focus": [
-   0.3,
-   0.45
+   0.38,
+   0.42
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; crop removes the modern sign and arrow",
+  "note": "real photograph, Wikimedia Commons (Kaymakli underground city 8884 Nevit.jpg); checked at full size; rolling stone door at Kaymakli; crop removes the modern sign, arrow and the photographer's shadow; replaces a lower-resolution photo of the same door",
   "crop": [
+   0.12,
    0,
-   0,
-   0.42,
+   0.61,
    1
   ]
  },
@@ -623,7 +623,7 @@
    0.5,
    0.55
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; Yerkap\u0131 tunnel, Hattusa"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Yerkapı tunnel, Hattusa"
  },
  "10-05-0": {
   "status": "VERIFIED",
@@ -668,10 +668,10 @@
  "12-00-0": {
   "status": "VERIFIED",
   "focus": [
-   0.5,
-   0.35
+   0.42,
+   0.24
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; mosaic of Basil; only 350 px wide, so no detail framings"
+  "note": "real photograph, Wikimedia Commons (Saint Basil of Caesarea at Chora.jpg); checked at full size; 14th-century fresco of Basil in the Chora Church, Istanbul, his name painted beside the halo; replaces a 350 px mosaic"
  },
  "12-02-0": {
   "status": "VERIFIED",
@@ -733,7 +733,7 @@
    0.4,
    0.55
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; G\u00f6reme valley"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Göreme valley"
  },
  "12-06-0": {
   "status": "VERIFIED",
@@ -749,7 +749,7 @@
    0.55,
    0.5
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; carved facade with painted crosses, A\u00e7\u0131ksaray"
+  "note": "real photograph, Wikimedia Commons; checked at full size; carved facade with painted crosses, Açıksaray"
  },
  "13-00-1": {
   "status": "VERIFIED",
@@ -757,7 +757,7 @@
    0.4,
    0.4
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; A\u00e7\u0131ksaray facade"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Açıksaray facade"
  },
  "13-01-0": {
   "status": "VERIFIED",
@@ -793,7 +793,7 @@
    0.6,
    0.35
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; fresco in the A\u011fa\u00e7alt\u0131 church; lower third says it is Ihlara"
+  "note": "real photograph, Wikimedia Commons; checked at full size; fresco in the Ağaçaltı church; lower third says it is Ihlara"
  },
  "14-01-0": {
   "status": "VERIFIED",
@@ -847,7 +847,7 @@
    0.45,
    0.45
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; Sultanhan\u0131 courtyard; modern floodlights small, kept"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Sultanhanı courtyard; modern floodlights small, kept"
  },
  "15-02-0": {
   "status": "VERIFIED",
@@ -855,7 +855,7 @@
    0.5,
    0.4
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; Sultanhan\u0131 kiosk mosque, black and white"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Sultanhanı kiosk mosque, black and white"
  },
  "15-03-0": {
   "status": "VERIFIED",
@@ -863,7 +863,7 @@
    0.5,
    0.4
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; later frescoed church, So\u011fanl\u0131"
+  "note": "real photograph, Wikimedia Commons; checked at full size; later frescoed church, Soğanlı"
  },
  "15-03-1": {
   "status": "VERIFIED",
@@ -871,7 +871,7 @@
    0.5,
    0.4
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; So\u011fanl\u0131 valley"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Soğanlı valley"
  },
  "15-04-0": {
   "status": "REJECTED",
@@ -891,7 +891,7 @@
    0.65,
    0.45
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; stone house in Mustafapa\u015fa; parked cars cropped out",
+  "note": "real photograph, Wikimedia Commons; checked at full size; stone house in Mustafapaşa; parked cars cropped out",
   "crop": [
    0.3,
    0,
@@ -910,10 +910,10 @@
  "16-01-0": {
   "status": "VERIFIED",
   "focus": [
-   0.4,
-   0.35
+   0.47,
+   0.15
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; R. M. Dawkins, cropped to him alone",
+  "note": "real photograph, Wikimedia Commons; checked at full size; R. M. Dawkins, cropped to him alone; focus moved to the face (the earlier point framed his white suit)",
   "crop": [
    0,
    0,
@@ -938,8 +938,18 @@
   "note": "real photograph, Wikimedia Commons; checked at full size; Greek and Armenian refugee children, early 1920s"
  },
  "16-06-0": {
-  "status": "REJECTED",
-  "note": "full-size check: modern village street with solar water heater and plastic sheeting"
+  "status": "VERIFIED",
+  "focus": [
+   0.47,
+   0.4
+  ],
+  "crop": [
+   0.2,
+   0.12,
+   0.92,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons (Mustafapaşa-Old Greek House (1).jpg); checked at full size; Greek house in Mustafapaşa (Sinasos); crop removes the parked cars, motorbike, people, hotel sign and wires; lower third says today"
  },
  "16-07-0": {
   "status": "VERIFIED",
@@ -977,7 +987,7 @@
    0.5,
    0.3
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; Nev\u015fehir castle"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Nevşehir castle"
  },
  "17-05-0": {
   "status": "VERIFIED",
@@ -1031,7 +1041,7 @@
    0.45,
    0.5
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; \u00d6zkonak rolling stone; small sign at top left cropped",
+  "note": "real photograph, Wikimedia Commons; checked at full size; Özkonak rolling stone; small sign at top left cropped",
   "crop": [
    0.15,
    0.2,
@@ -1045,7 +1055,7 @@
    0.4,
    0.45
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; \u00d6zkonak room"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Özkonak room"
  },
  "18-05-0a": {
   "status": "VERIFIED",
@@ -1103,7 +1113,7 @@
    0.5,
    0.4
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; Yerkap\u0131 tunnel"
+  "note": "real photograph, Wikimedia Commons; checked at full size; Yerkapı tunnel"
  },
  "19-05-0": {
   "status": "VERIFIED",
@@ -1120,14 +1130,6 @@
    0.35
   ],
   "note": "real photograph, Wikimedia Commons; checked at full size; Tatlarin; 960 px, no detail framings"
- },
- "19-07-0": {
-  "status": "VERIFIED",
-  "focus": [
-   0.5,
-   0.55
-  ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; Coober Pedy underground church; 1,024 px"
  },
  "20-00-1": {
   "status": "VERIFIED",
@@ -1216,5 +1218,65 @@
    0.5
   ],
   "note": "real photograph, Wikimedia Commons; checked at full size; wide upper-level room"
+ },
+ "16-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.3
+  ],
+  "crop": [
+   0.08,
+   0.03,
+   0.96,
+   0.62
+  ],
+  "note": "real archival photograph (Gallica via Wikimedia Commons), \"Conférence de Lausanne - Ouchy, hôtel du Château où a lieu la conférence\"; checked at full size; crop removes archive numbers on the plate edge"
+ },
+ "16-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons (Güzelyurt - 25910771922.jpg); checked at full size; rock-cut houses of Güzelyurt (Gelveri); modern power lines visible, so the lower third says today"
+ },
+ "19-07-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Coober Pedy underground church; 1,024 px"
+ },
+ "19-07-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.5
+  ],
+  "crop": [
+   0.02,
+   0,
+   1,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons (Coober Pedy, South Australia (13292909895).jpg); checked at full size; the town sign with an opal blower truck at sunset; crop trims a road sign at the left edge"
+ },
+ "19-07-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.6
+  ],
+  "note": "real photograph, CSIRO ScienceImage 3835 via Wikimedia Commons; checked at full size; spoil heaps of the opal fields at Coober Pedy, 1992"
+ },
+ "19-06-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons (Tatlarin 20250901 3.jpg, CC0); checked at full size; Tatlarin village houses and fields today; no lower third needed beyond the previous \"Tatlarin today\""
  }
 }

@@ -143,7 +143,7 @@ def legend(rows, note='borders approximate'):
     L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L); y = H - 150 - 115 * (len(rows) - 1)
     for col, text in rows:
         d.rectangle([120, y - 26, 184, y + 26], fill=tuple(col) + (230,), outline=INK + (255,), width=3)
-        d.text((214, y), text, font=font(ITA, 60), fill=INK + (255,), anchor='lm'); y += 115
+        d.text((214, y), text, font=font(ITA, 60), fill=INK + (255,), anchor='lm', stroke_width=4, stroke_fill=(236, 224, 196, 235)); y += 115
     if note: d.text((W - 70, H - 60), note, font=font(ITA, 54), fill=INK + (255,), anchor='rd')
     return L
 

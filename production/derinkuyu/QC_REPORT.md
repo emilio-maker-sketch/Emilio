@@ -1,6 +1,6 @@
 # Scene-by-scene QC report
 
-Runtime 57.7 min · 473 shots · 186/207 cuts on a sentence boundary · 0 shots failing
+Runtime 57.7 min · 491 shots · 190/213 cuts on a sentence boundary · 0 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
@@ -212,8 +212,12 @@ Runtime 57.7 min · 473 shots · 186/207 cuts on a sentence boundary · 0 shots 
 | 23:14–23:19 | 09-00-0 |  | photo: Rolling stone door in its slot beside a passage, Derinkuyu | pass | pass | pass | pass | Approved |
 | 23:19–23:25 | 09-00-0#1 | The most famous objects in Derinkuyu are its doors. | photo: Rolling stone door in its slot beside a passage, Derinkuyu | pass | pass | pass | pass | Approved |
 | 23:25–23:39 | 09-00-1 | They are great discs of stone, shaped like millstones, standing on edg | diagram: How a rolling stone door works: disc in a side slot, rolled  | pass | pass | pass | pass | Approved |
-| 23:39–24:02 | 09-01-0 | Look closely at how they sit and you see the logic. | photo: Circular door at Kaymaklı | pass | pass | pass | pass | Approved |
-| 24:02–24:20 | 09-02-0 | Some descriptions add that the doors had a hole in the centre, through | stat: a hole in the centre :: what it was for is not certain | pass | pass | pass | pass | Approved |
+| 23:39–23:44 | 09-01-0 | Look closely at how they sit and you see the logic. | photo: Circular door at Kaymaklı | pass | pass | pass | pass | Approved |
+| 23:44–23:50 | 09-01-0#1 | The slot is on the inside. | photo: Circular door at Kaymaklı | pass | pass | pass | pass | Approved |
+| 23:50–23:56 | 09-01-0#2 | The stone could be moved only from the city's side, and once it was in | photo: Circular door at Kaymaklı | pass | pass | pass | pass | Approved |
+| 23:56–24:02 | 09-01-0#3 | Each level could be closed separately, so if one level fell, the peopl | photo: Circular door at Kaymaklı | pass | pass | pass | pass | Approved |
+| 24:02–24:14 | 09-02-0 | Some descriptions add that the doors had a hole in the centre, through | stat: a hole in the centre :: what it was for is not certain | pass | pass | pass | pass | Approved |
+| 24:14–24:20 | 09-02-0#r | Several of the stones do have central holes, but what they were for is | still: 09-01-0.jpg | pass | pass | pass | pass | Approved |
 | 24:20–24:27 | 09-03-0 | Kaymaklı and Özkonak have the same kind of doors, cut and placed in th | photo: Rolling stone door at Kaymaklı | pass | pass | pass | pass | Approved |
 | 24:27–24:34 | 09-03-0#1 | That suggests a shared tradition, a way of building that spread from v | photo: Rolling stone door at Kaymaklı | pass | pass | pass | pass | Approved |
 | 24:34–24:40 | 09-03-0#2 | Whoever designed the first one, it worked well enough to be copied aga | photo: Rolling stone door at Kaymaklı | pass | pass | pass | pass | Approved |
@@ -261,9 +265,13 @@ Runtime 57.7 min · 473 shots · 186/207 cuts on a sentence boundary · 0 shots 
 | 29:33–29:41 | 11-03-0#2 | But such deposits are rare in a city that has been cleared and reused  | photo: Carved room in Kaymaklı | pass | pass | pass | pass | Approved |
 | 29:41–29:49 | 11-03-0#3 | But such deposits are rare in a city that has been cleared and reused  | photo: Carved room in Kaymaklı | pass | pass | pass | pass | Approved |
 | 29:49–30:00 | 11-04-0 | That uncertainty is not a failure. | stat: the honest answer :: we do not know when it was begun | pass | pass | pass | pass | Approved |
-| 30:06–30:18 | 12-00-0 |  | photo: Icon or mosaic of Saint Basil the Great | pass | pass | pass | pass | Approved |
-| 30:18–30:35 | 12-00-1 | Basil, bishop of Caesarea, his younger brother Gregory of Nyssa, and t | card: THE CAPPADOCIAN FATHERS · Basil of Caesarea · Gregory of Nys | pass | pass | pass | pass | Approved |
-| 30:35–30:57 | 12-01-0 | Basil was also a practical man. | stat: 4th century :: Basil founds a refuge for the poor and sick o | pass | pass | pass | pass | Approved |
+| 30:06–30:12 | 12-00-0 |  | photo: Icon or mosaic of Saint Basil the Great | pass | pass | pass | pass | Approved |
+| 30:12–30:18 | 12-00-0#1 | In the fourth century, three men from Cappadocia shaped Christian thou | photo: Icon or mosaic of Saint Basil the Great | pass | pass | pass | pass | Approved |
+| 30:18–30:31 | 12-00-1 | Basil, bishop of Caesarea, his younger brother Gregory of Nyssa, and t | card: THE CAPPADOCIAN FATHERS · Basil of Caesarea · Gregory of Nys | pass | pass | pass | pass | Approved |
+| 30:31–30:35 | 12-00-1#r | Their writings helped to settle the doctrine of the Trinity that most  | still: 12-00-0.jpg | pass | pass | pass | pass | Approved |
+| 30:35–30:48 | 12-01-0 | Basil was also a practical man. | stat: 4th century :: Basil founds a refuge for the poor and sick o | pass | pass | pass | pass | Approved |
+| 30:48–30:52 | 12-01-0#r | And he wrote rules for monks living together in communities, rules tha | still: 12-00-0.jpg | pass | pass | pass | pass | Approved |
+| 30:52–30:57 | 12-01-0#r2 | And he wrote rules for monks living together in communities, rules tha | still: 12-00-0.jpg | pass | pass | pass | pass | Approved |
 | 30:57–31:02 | 12-02-0 | Monks found the valleys of Cappadocia ideal. | photo: Rock-cut refectory with a carved table at Göreme | pass | pass | pass | pass | Approved |
 | 31:02–31:08 | 12-02-0#1 | In the soft rock they could cut a cell, a chapel, a refectory with a t | photo: Rock-cut refectory with a carved table at Göreme | pass | pass | pass | pass | Approved |
 | 31:08–31:13 | 12-02-1 | Over the following centuries, hundreds of rock-cut churches appeared i | photo: Ihlara valley with rock-cut churches | pass | pass | pass | pass | Approved |
@@ -354,7 +362,10 @@ Runtime 57.7 min · 473 shots · 186/207 cuts on a sentence boundary · 0 shots 
 | 41:08–41:14 | 15-05-0 | Many of these Christians gradually came to speak Turkish as their ever | photo: A Karamanli book on display | pass | pass | pass | pass | Approved |
 | 41:14–41:19 | 15-05-0#1 | Many of these Christians gradually came to speak Turkish as their ever | photo: A Karamanli book on display | pass | pass | pass | pass | Approved |
 | 41:19–41:33 | 15-05-1 | They wrote Turkish in the Greek alphabet, and from the eighteenth cent | card: KARAMANLIDES · Orthodox Christians who spoke Turkish | pass | pass | pass | pass | Approved |
-| 41:33–41:57 | 15-06-0 | In the nineteenth century, some of these villages grew rich. | photo: Stone mansion of the Greek period in Mustafapaşa | pass | pass | pass | pass | Approved |
+| 41:33–41:39 | 15-06-0 | In the nineteenth century, some of these villages grew rich. | photo: Stone mansion of the Greek period in Mustafapaşa | pass | pass | pass | pass | Approved |
+| 41:39–41:45 | 15-06-0#1 | Men went to work in Constantinople and sent money home, and their fami | photo: Stone mansion of the Greek period in Mustafapaşa | pass | pass | pass | pass | Approved |
+| 41:45–41:51 | 15-06-0#2 | At Sinasos, today Mustafapaşa, a few kilometres from Göreme, these hou | photo: Stone mansion of the Greek period in Mustafapaşa | pass | pass | pass | pass | Approved |
+| 41:51–41:57 | 15-06-0#3 | At Sinasos, today Mustafapaşa, a few kilometres from Göreme, these hou | photo: Stone mansion of the Greek period in Mustafapaşa | pass | pass | pass | pass | Approved |
 | 41:57–42:04 | 15-07-0 | And in many of these villages, under the houses, the old underground r | stat: still there :: the rooms beneath the village houses | pass | pass | pass | pass | Approved |
 | 42:10–42:15 | 16-00-0 |  | photo: The church of St Theodore in Derinkuyu, built by the Greek O | pass | pass | pass | pass | Approved |
 | 42:15–42:20 | 16-00-0#1 | For most of its later history, the town above Derinkuyu was not called | photo: The church of St Theodore in Derinkuyu, built by the Greek O | pass | pass | pass | pass | Approved |
@@ -371,16 +382,17 @@ Runtime 57.7 min · 473 shots · 186/207 cuts on a sentence boundary · 0 shots 
 | 43:26–43:32 | 16-03-1 | More than a million people were moved. | photo: Refugees of the 1923 population exchange | pass | pass | pass | pass | Approved |
 | 43:32–43:37 | 16-03-1#1 | The Christians of Malakopi left their homes, and with them went the me | photo: Refugees of the 1923 population exchange | pass | pass | pass | pass | Approved |
 | 43:37–43:50 | 16-04-0 | The agreement was signed at Lausanne, in Switzerland, on the thirtieth | stat: religion, not language :: the test of the 1923 exchange | pass | pass | pass | pass | Approved |
-| 43:50–43:56 | 16-04-0#r | It asked only their religion. | still: 16-03-1.jpg | pass | pass | pass | pass | Approved |
-| 43:56–44:02 | 16-04-0#r2 | So the Karamanlides of Cappadocia, Orthodox Christians whose everyday  | still: 16-03-1.jpg | pass | pass | pass | pass | Approved |
-| 44:02–44:08 | 16-04-0#r3 | So the Karamanlides of Cappadocia, Orthodox Christians whose everyday  | still: 16-03-1.jpg | pass | pass | pass | pass | Approved |
+| 43:50–43:55 | 16-04-0#r | It asked only their religion. | still: 16-03-1.jpg | pass | pass | pass | pass | Approved |
+| 43:55–44:01 | 16-04-1 | So the Karamanlides of Cappadocia, Orthodox Christians whose everyday  | photo: The Hôtel du Château at Ouchy, Lausanne, where the conferenc | pass | pass | pass | pass | Approved |
+| 44:01–44:08 | 16-04-1#1 | So the Karamanlides of Cappadocia, Orthodox Christians whose everyday  | photo: The Hôtel du Château at Ouchy, Lausanne, where the conferenc | pass | pass | pass | pass | Approved |
 | 44:08–44:20 | 16-05-0 | The villages emptied. | map: Map: Gelveri (Güzelyurt) near Derinkuyu, and Nea Karvali nea | pass | pass | pass | pass | Approved |
-| 44:20–44:26 | 16-05-0#r | In Greece, many refugee communities named their new villages after the | still: 16-03-1.jpg | pass | pass | pass | pass | Approved |
-| 44:26–44:32 | 16-05-0#r2 | Families from Gelveri, today Güzelyurt, about thirty-five kilometres w | still: 16-03-1.jpg | pass | pass | pass | pass | Approved |
-| 44:32–44:38 | 16-05-0#r3 | Families from Gelveri, today Güzelyurt, about thirty-five kilometres w | still: 16-03-1.jpg | pass | pass | pass | pass | Approved |
-| 44:38–44:51 | 16-06-1 | Muslim families arriving from Greece were settled in the houses they l | stat: about 400,000 :: Muslims moved from Greece to Turkey in the  | pass | pass | pass | pass | Approved |
-| 44:51–44:55 | 16-06-1#r | In the space of a few years, the population of many Cappadocian towns  | still: 16-03-1.jpg | pass | pass | pass | pass | Approved |
-| 44:55–44:59 | 16-06-1#r2 | The newcomers had no reason to know what the old cellars led to, and n | still: 16-03-1.jpg | pass | pass | pass | pass | Approved |
+| 44:20–44:24 | 16-05-0#r | In Greece, many refugee communities named their new villages after the | still: 16-04-1.jpg | pass | pass | pass | pass | Approved |
+| 44:24–44:28 | 16-05-1 | Families from Gelveri, today Güzelyurt, about thirty-five kilometres w | photo: Rock-cut houses of Güzelyurt, the old Gelveri | pass | pass | pass | pass | Approved |
+| 44:28–44:33 | 16-05-1#1 | Families from Gelveri, today Güzelyurt, about thirty-five kilometres w | photo: Rock-cut houses of Güzelyurt, the old Gelveri | pass | pass | pass | pass | Approved |
+| 44:33–44:38 | 16-05-1#2 | Families from Gelveri, today Güzelyurt, about thirty-five kilometres w | photo: Rock-cut houses of Güzelyurt, the old Gelveri | pass | pass | pass | pass | Approved |
+| 44:38–44:43 | 16-06-0 | Muslim families arriving from Greece were settled in the houses they l | photo: Old houses of a Cappadocian village | pass | pass | pass | pass | Approved |
+| 44:43–44:47 | 16-06-0#1 | Muslim families arriving from Greece were settled in the houses they l | photo: Old houses of a Cappadocian village | pass | pass | pass | pass | Approved |
+| 44:47–44:59 | 16-06-1 | In the space of a few years, the population of many Cappadocian towns  | stat: about 400,000 :: Muslims moved from Greece to Turkey in the  | pass | pass | pass | pass | Approved |
 | 44:59–45:06 | 16-07-0 | Forty years later, when a man knocked through his wall, the town above | photo: Stairs leading up from a passage, Derinkuyu | pass | pass | pass | pass | Approved |
 | 45:06–45:12 | 16-07-0#1 | Forty years later, when a man knocked through his wall, the town above | photo: Stairs leading up from a passage, Derinkuyu | pass | pass | pass | pass | Approved |
 | 45:18–45:23 | 17-00-0 |  | photo: Visitors in a chamber of Derinkuyu today | pass | pass | pass | pass | Approved |
@@ -446,8 +458,14 @@ Runtime 57.7 min · 473 shots · 186/207 cuts on a sentence boundary · 0 shots 
 | 52:36–52:43 | 19-05-0 | What makes Cappadocia special is the scale. | photo: Cappadocian valley seen from above | pass | pass | pass | pass | Approved |
 | 52:43–52:50 | 19-05-0#1 | Nowhere else did so many communities, over so many centuries, carve so | photo: Cappadocian valley seen from above | pass | pass | pass | pass | Approved |
 | 52:50–52:57 | 19-05-0#2 | That was possible because of the rock, and necessary because of the fr | photo: Cappadocian valley seen from above | pass | pass | pass | pass | Approved |
-| 52:57–53:21 | 19-06-0 | There are many others besides the famous ones. | photo: The village of Tatlarin today | pass | pass | pass | pass | Approved |
-| 53:21–53:54 | 19-07-0 | And the idea is not only ancient. | photo: The underground Serbian Orthodox church at Coober Pedy | pass | pass | pass | pass | Approved |
+| 52:57–53:10 | 19-06-0 | There are many others besides the famous ones. | photo: The village of Tatlarin today | pass | pass | pass | pass | Approved |
+| 53:10–53:16 | 19-06-1 | New entrances are still found, sometimes when a road is widened or a h | photo: Houses and fields of Tatlarin village | pass | pass | pass | pass | Approved |
+| 53:16–53:21 | 19-06-1#1 | New entrances are still found, sometimes when a road is widened or a h | photo: Houses and fields of Tatlarin village | pass | pass | pass | pass | Approved |
+| 53:21–53:28 | 19-07-0 | And the idea is not only ancient. | photo: The Coober Pedy town sign with an opal-mining blower truck | pass | pass | pass | pass | Approved |
+| 53:28–53:34 | 19-07-0#1 | In the desert of South Australia lies the opal-mining town of Coober P | photo: The Coober Pedy town sign with an opal-mining blower truck | pass | pass | pass | pass | Approved |
+| 53:34–53:39 | 19-07-1 | Since the early twentieth century many of its people have lived in dug | photo: Spoil heaps of the opal fields at Coober Pedy, 1992 | pass | pass | pass | pass | Approved |
+| 53:39–53:44 | 19-07-1#1 | Since the early twentieth century many of its people have lived in dug | photo: Spoil heaps of the opal fields at Coober Pedy, 1992 | pass | pass | pass | pass | Approved |
+| 53:44–53:54 | 19-07-2 | There are underground houses, shops and churches. | photo: The underground Serbian Orthodox church at Coober Pedy | pass | pass | pass | pass | Approved |
 | 53:59–54:13 | 20-00-0 |  | stat: at least 8 :: the number of levels known; 18 is unsupported | pass | pass | pass | pass | Approved |
 | 54:13–54:18 | 20-00-1 | At least eight levels are known, and the official figure for the open  | photo: Looking down a stairway into the lower levels | pass | pass | pass | pass | Approved |
 | 54:18–54:23 | 20-00-1#1 | More may lie below, but eighteen is a number that has been repeated, n | photo: Looking down a stairway into the lower levels | pass | pass | pass | pass | Approved |
@@ -487,5 +505,4 @@ Runtime 57.7 min · 473 shots · 186/207 cuts on a sentence boundary · 0 shots 
 - 06-05-1: not verified: full-size check: almost entirely black; nothing readable at screen size
 - 13-02-0: not verified: full-size check: restored village with modern buildings, a satellite dish and a parabolic antenna: not a period view
 - 15-04-0: not verified: full-size check: modern town with solar panels and hotels; illustrates nothing period
-- 16-06-0: not verified: full-size check: modern village street with solar water heater and plastic sheeting
 - 19-02-1: not verified: full-size check: modern Matmata with cars, power lines and a new mosque; not a pit house

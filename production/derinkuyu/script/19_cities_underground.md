@@ -22,6 +22,9 @@ What makes Cappadocia special is the scale. Nowhere else did so many communities
 
 There are many others besides the famous ones. Underground settlements are known at Mazı, Tatlarin, Gaziemir and dozens of other villages, some only recently opened to visitors. New entrances are still found, sometimes when a road is widened or a house is rebuilt. Nobody knows how many remain undiscovered.
 > WS | slow pan | photo | neutral | | The village of Tatlarin today {LT: Tatlarin today | above one of the smaller underground settlements} [q: Tatlarin underground city]
+> WS | slow pan | photo | neutral | | Houses and fields of Tatlarin village [q: Tatlarin 20250901 3]
 
 And the idea is not only ancient. In the desert of South Australia lies the opal-mining town of Coober Pedy, where summer temperatures can climb above forty degrees. Since the early twentieth century many of its people have lived in dugouts, homes carved into the hillsides, where the temperature stays comfortable all year. There are underground houses, shops and churches. It is a modern town that solved the old problem in the same old way.
-> WS | slow push | photo | neutral | | The underground Serbian Orthodox church at Coober Pedy {LT: Coober Pedy | an underground church, South Australia} [q: Coober Pedy dugout]
+> WS | slow push | photo | warm | | The Coober Pedy town sign with an opal-mining blower truck {LT: Coober Pedy | an opal-mining town, South Australia} [q: Coober Pedy 13292909895]
+> WS | drift | photo | warm | | Spoil heaps of the opal fields at Coober Pedy, 1992 {LT: The opal fields | Coober Pedy, 1992} [q: CSIRO Opal fields Coober Pedy]
+> WS | slow push | photo | neutral | | The underground Serbian Orthodox church at Coober Pedy {LT: Coober Pedy | an underground church} [q: Coober Pedy dugout]

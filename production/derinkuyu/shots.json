@@ -1623,7 +1623,7 @@
   "refs": [],
   "lt": [
    "Basil of Caesarea",
-   "about 330 to 379"
+   "about 330 to 379 · a 14th-century fresco"
   ],
   "q": "Basil the Great mosaic icon",
   "desc": "Icon or mosaic of Saint Basil the Great"
@@ -2308,6 +2308,23 @@
   "desc": "religion, not language :: the test of the 1923 exchange"
  },
  {
+  "id": "16-04-1",
+  "chapter": "16_malakopi",
+  "para": 4,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Ouchy, Lausanne",
+   "where the 1922–23 conference met"
+  ],
+  "q": "Conférence de Lausanne Ouchy hôtel du Château",
+  "desc": "The Hôtel du Château at Ouchy, Lausanne, where the conference met"
+ },
+ {
   "id": "16-05-0",
   "chapter": "16_malakopi",
   "para": 5,
@@ -2320,6 +2337,23 @@
   "desc": "Map: Gelveri (Güzelyurt) near Derinkuyu, and Nea Karvali near Kavala in northern Greece; distance computed"
  },
  {
+  "id": "16-05-1",
+  "chapter": "16_malakopi",
+  "para": 5,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Güzelyurt, once Gelveri",
+   "today"
+  ],
+  "q": "Güzelyurt 25910771922",
+  "desc": "Rock-cut houses of Güzelyurt, the old Gelveri"
+ },
+ {
   "id": "16-06-0",
   "chapter": "16_malakopi",
   "para": 6,
@@ -2329,6 +2363,10 @@
   "move": "drift",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Mustafapaşa, once Sinasos",
+   "a Greek house, today"
+  ],
   "q": "Mustafapasa village houses",
   "desc": "Old houses of a Cappadocian village"
  },
@@ -2745,6 +2783,19 @@
   "desc": "The village of Tatlarin today"
  },
  {
+  "id": "19-06-1",
+  "chapter": "19_cities_underground",
+  "para": 6,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow pan",
+  "grade": "neutral",
+  "refs": [],
+  "q": "Tatlarin 20250901 3",
+  "desc": "Houses and fields of Tatlarin village"
+ },
+ {
   "id": "19-07-0",
   "chapter": "19_cities_underground",
   "para": 7,
@@ -2752,11 +2803,45 @@
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "Coober Pedy",
+   "an opal-mining town, South Australia"
+  ],
+  "q": "Coober Pedy 13292909895",
+  "desc": "The Coober Pedy town sign with an opal-mining blower truck"
+ },
+ {
+  "id": "19-07-1",
+  "chapter": "19_cities_underground",
+  "para": 7,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "The opal fields",
+   "Coober Pedy, 1992"
+  ],
+  "q": "CSIRO Opal fields Coober Pedy",
+  "desc": "Spoil heaps of the opal fields at Coober Pedy, 1992"
+ },
+ {
+  "id": "19-07-2",
+  "chapter": "19_cities_underground",
+  "para": 7,
+  "idx": 2,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
   "grade": "neutral",
   "refs": [],
   "lt": [
    "Coober Pedy",
-   "an underground church, South Australia"
+   "an underground church"
   ],
   "q": "Coober Pedy dugout",
   "desc": "The underground Serbian Orthodox church at Coober Pedy"

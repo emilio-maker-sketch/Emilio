@@ -998,15 +998,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Tatlarin_20250901_8.jpg/960px-Tatlarin_20250901_8.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Tatlarin_20250901_8.jpg"
  },
- "19-07-0": {
-  "title": "File:Serbian Orthodox Church in Coober Pedy.jpg",
-  "w": 1024,
-  "h": 768,
-  "license": "CC BY-SA 2.0",
-  "artist": "Robert Link",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Serbian_Orthodox_Church_in_Coober_Pedy.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Serbian_Orthodox_Church_in_Coober_Pedy.jpg"
- },
  "20-00-1": {
   "title": "File:Derinkuyu Underground City 9847 Nevit.jpg",
   "w": 4000,
@@ -1143,13 +1134,13 @@
   "page": "https://commons.wikimedia.org/wiki/File:Water_trickling_through_the_rocks_at_Kaymakli_Underground_City.jpg"
  },
  "09-01-0": {
-  "title": "File:A circular door at Kaymakli Underground City.jpg",
-  "w": 2048,
-  "h": 1536,
-  "license": "CC BY-SA 4.0",
-  "artist": "Slyronit",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/A_circular_door_at_Kaymakli_Underground_City.jpg/1920px-A_circular_door_at_Kaymakli_Underground_City.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:A_circular_door_at_Kaymakli_Underground_City.jpg"
+  "title": "File:Kaymakli underground city 8884 Nevit.jpg",
+  "w": 4000,
+  "h": 3000,
+  "license": "CC BY-SA 3.0",
+  "artist": "Nevit Dilmen (talk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Kaymakli_underground_city_8884_Nevit.jpg/3840px-Kaymakli_underground_city_8884_Nevit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaymakli_underground_city_8884_Nevit.jpg"
  },
  "11-02-0": {
   "title": "File:Karanlik kilise 2.jpg",
@@ -1170,13 +1161,13 @@
   "page": "https://commons.wikimedia.org/wiki/File:Kaymakl%C4%B1_-_Passad%C3%ADs.jpg"
  },
  "12-00-0": {
-  "title": "File:Basil of Caesarea.jpg",
-  "w": 350,
-  "h": 478,
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Basil_of_Caesarea.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Basil_of_Caesarea.jpg"
+  "title": "File:Saint Basil of Caesarea at Chora.jpg",
+  "w": 2304,
+  "h": 3456,
+  "license": "CC BY-SA 3.0",
+  "artist": "José Luiz",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Saint_Basil_of_Caesarea_at_Chora.jpg/1920px-Saint_Basil_of_Caesarea_at_Chora.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saint_Basil_of_Caesarea_at_Chora.jpg"
  },
  "12-02-0": {
   "title": "File:Cappadocia Göreme Pantry-Kitchen-Refectory 20241003 143809.jpg",
@@ -1247,17 +1238,17 @@
   "h": 3411,
   "license": "CC BY-SA 3.0",
   "artist": "Bernard Gagnon",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mustafapa%C5%9Fa%2C_Nev%C5%9Fehir_02.jpg/1920px-Mustafapa%C5%9Fa%2C_Nev%C5%9Fehir_02.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mustafapa%C5%9Fa%2C_Nev%C5%9Fehir_02.jpg/3840px-Mustafapa%C5%9Fa%2C_Nev%C5%9Fehir_02.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Mustafapa%C5%9Fa,_Nev%C5%9Fehir_02.jpg"
  },
  "16-06-0": {
-  "title": "File:Mustafapaşa, Nevşehir 01.jpg",
-  "w": 4785,
-  "h": 3190,
+  "title": "File:Mustafapaşa-Old Greek House (1).jpg",
+  "w": 4320,
+  "h": 3240,
   "license": "CC BY-SA 3.0",
-  "artist": "Bernard Gagnon",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mustafapa%C5%9Fa%2C_Nev%C5%9Fehir_01.jpg/1920px-Mustafapa%C5%9Fa%2C_Nev%C5%9Fehir_01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Mustafapa%C5%9Fa,_Nev%C5%9Fehir_01.jpg"
+  "artist": "Ji-Elle",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mustafapa%C5%9Fa-Old_Greek_House_%281%29.jpg/1920px-Mustafapa%C5%9Fa-Old_Greek_House_%281%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mustafapa%C5%9Fa-Old_Greek_House_(1).jpg"
  },
  "18-01-0": {
   "title": "File:Kaymaklı - Habitació.jpg",
@@ -1321,5 +1312,59 @@
   "artist": "Nevit Dilmen (talk)",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Derinkuyu_Underground_City_9926_Nevit.jpg/1920px-Derinkuyu_Underground_City_9926_Nevit.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9926_Nevit.jpg"
+ },
+ "16-04-1": {
+  "title": "File:Conférence de Lausanne - Ouchy, hôtel du Château où a lieu la conférence - btv1b9053961d.jpg",
+  "w": 5120,
+  "h": 7000,
+  "license": "Public domain",
+  "artist": "Agence de presse Meurisse. Agence photographique (commanditaire)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Conf%C3%A9rence_de_Lausanne_-_Ouchy%2C_h%C3%B4tel_du_Ch%C3%A2teau_o%C3%B9_a_lieu_la_conf%C3%A9rence_-_btv1b9053961d.jpg/1920px-Conf%C3%A9rence_de_Lausanne_-_Ouchy%2C_h%C3%B4tel_du_Ch%C3%A2teau_o%C3%B9_a_lieu_la_conf%C3%A9rence_-_btv1b9053961d.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Conf%C3%A9rence_de_Lausanne_-_Ouchy,_h%C3%B4tel_du_Ch%C3%A2teau_o%C3%B9_a_lieu_la_conf%C3%A9rence_-_btv1b9053961d.jpg"
+ },
+ "16-05-1": {
+  "title": "File:Güzelyurt - 25910771922.jpg",
+  "w": 5760,
+  "h": 3840,
+  "license": "CC BY 2.0",
+  "artist": "prilfish",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/G%C3%BCzelyurt_-_25910771922.jpg/1920px-G%C3%BCzelyurt_-_25910771922.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCzelyurt_-_25910771922.jpg"
+ },
+ "19-07-2": {
+  "title": "File:Serbian Orthodox Church in Coober Pedy.jpg",
+  "w": 1024,
+  "h": 768,
+  "license": "CC BY-SA 2.0",
+  "artist": "Robert Link",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Serbian_Orthodox_Church_in_Coober_Pedy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Serbian_Orthodox_Church_in_Coober_Pedy.jpg"
+ },
+ "19-07-0": {
+  "title": "File:Coober Pedy, South Australia (13292909895).jpg",
+  "w": 2048,
+  "h": 1536,
+  "license": "CC BY-SA 2.0",
+  "artist": "Travel & Shit from Brighton, UK",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Coober_Pedy%2C_South_Australia_%2813292909895%29.jpg/1920px-Coober_Pedy%2C_South_Australia_%2813292909895%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coober_Pedy,_South_Australia_(13292909895).jpg"
+ },
+ "19-07-1": {
+  "title": "File:CSIRO ScienceImage 3835 Opal fields at Coober Pedy South Australia 1992.jpg",
+  "w": 1850,
+  "h": 1200,
+  "license": "CC BY 3.0",
+  "artist": "John Coppi, CSIRO",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/CSIRO_ScienceImage_3835_Opal_fields_at_Coober_Pedy_South_Australia_1992.jpg/1280px-CSIRO_ScienceImage_3835_Opal_fields_at_Coober_Pedy_South_Australia_1992.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3835_Opal_fields_at_Coober_Pedy_South_Australia_1992.jpg"
+ },
+ "19-06-1": {
+  "title": "File:Tatlarin 20250901 3.jpg",
+  "w": 4096,
+  "h": 3072,
+  "license": "CC0",
+  "artist": "Katpatuka",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tatlarin_20250901_3.jpg/1920px-Tatlarin_20250901_3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tatlarin_20250901_3.jpg"
  }
 }

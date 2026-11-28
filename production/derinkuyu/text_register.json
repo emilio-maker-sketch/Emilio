@@ -485,9 +485,6 @@
  "we do not know when it was begun": {
   "source": "claim register research.md"
  },
- "Basil of Caesarea | about 330 to 379": {
-  "source": "Basil of Caesarea, c. 330–379 (Oxford Dictionary of Byzantium)"
- },
  "THE CAPPADOCIAN FATHERS": {
   "source": "the Cappadocian Fathers (Oxford Dictionary of Byzantium)"
  },
@@ -576,9 +573,6 @@
   "source": "Tyana, modern Kemerhisar (Niğde)"
  },
  "Heraclea": {
-  "source": "drawn graphic: place names and positions from map coordinates; distances computed (tools/gfx_d.py)"
- },
- "about 61 km": {
   "source": "drawn graphic: place names and positions from map coordinates; distances computed (tools/gfx_d.py)"
  },
  "Abbasid army, 806": {
@@ -776,9 +770,6 @@
  "Tatlarin today | above one of the smaller underground settlements": {
   "source": "Tatlarin underground settlement (Nevşehir province)"
  },
- "Coober Pedy | an underground church, South Australia": {
-  "source": "Coober Pedy, South Australia (Wikipedia)"
- },
  "at least 8": {
   "source": "research.md second pass: at least eight levels"
  },
@@ -877,5 +868,29 @@
  },
  "one above the other": {
   "source": "narration ch.17"
+ },
+ "about 60 km": {
+  "source": "drawn graphic: distance computed from map coordinates (61 km), rounded to the nearest 10 to match the stat card (tools/gfx_d.py)"
+ },
+ "Basil of Caesarea | about 330 to 379 · a 14th-century fresco": {
+  "source": "Basil of Caesarea, c. 330–379 (Oxford Dictionary of Byzantium); fresco in the Chora Church (Kariye), Istanbul, early 14th century (Commons file description)"
+ },
+ "Ouchy, Lausanne | where the 1922–23 conference met": {
+  "source": "Commons/Gallica: \"Conférence de Lausanne - Ouchy, hôtel du Château où a lieu la conférence\"; Lausanne Conference, Nov 1922 – Jul 1923 (Wikipedia)"
+ },
+ "Güzelyurt, once Gelveri | today": {
+  "source": "Güzelyurt, Aksaray, Greek Gelveri/Karvali (Wikipedia: Güzelyurt; Nea Karvali)"
+ },
+ "Mustafapaşa, once Sinasos | a Greek house, today": {
+  "source": "Mustafapaşa, formerly Sinasos (Wikipedia: Mustafapaşa); Commons file \"Mustafapaşa-Old Greek House\""
+ },
+ "Coober Pedy | an underground church": {
+  "source": "Coober Pedy, South Australia (Wikipedia)"
+ },
+ "Coober Pedy | an opal-mining town, South Australia": {
+  "source": "Coober Pedy, South Australia (Wikipedia)"
+ },
+ "The opal fields | Coober Pedy, 1992": {
+  "source": "CSIRO ScienceImage 3835, \"Opal fields at Coober Pedy, South Australia, 1992\" (Commons)"
  }
 }
