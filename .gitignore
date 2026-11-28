@@ -32,3 +32,4 @@ production/derinkuyu/build/cand_new/
 production/derinkuyu/build/framecheck/
 production/derinkuyu/build/photos_rejected/
 production/derinkuyu/build/timeline_before_fix*.json
+production/derinkuyu/build/*.mp4
