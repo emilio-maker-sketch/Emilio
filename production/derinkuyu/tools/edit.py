@@ -486,9 +486,14 @@ def timeline_spec(desc):
         d.ellipse([xs[i] - r, y - r, xs[i] + r, y + r], fill=col)
         d.line([xs[i], y + (-22 if up else 22), xs[i], y + (-50 if up else 50)], fill=(176, 132, 52, 200), width=2)
         yd = y - 250 if up else y + 110
-        d.text((xs[i], yd), date.strip(), font=font(CAP, 84 if cur else 64), fill=col, anchor='mm')
-        for j, ln in enumerate(wrap(lab.strip(), font(ITA, 54 if cur else 48), 440, d)):
-            d.text((xs[i], yd + 80 + j * 58 - (0 if up else 0), ), ln, font=font(ITA, 54 if cur else 48), fill=(224, 210, 182, 255) if cur else (190, 176, 150, 255), anchor='mm')
+        room = (xs[1] - xs[0]) * 2 * 0.9 if n > 1 else SW   # labels on the same side alternate, so each date has two gaps of width
+        fs = 84 if cur else 64
+        while fs > 40 and d.textlength(date.strip(), font=font(CAP, fs)) > room: fs -= 2
+        lns = wrap(lab.strip(), font(ITA, 54 if cur else 48), 440, d)
+        if up: yd -= 58 * max(0, len(lns) - 2)   # long labels above the line grow upward, never into it
+        d.text((xs[i], yd), date.strip(), font=font(CAP, fs), fill=col, anchor='mm')
+        for j, ln in enumerate(lns):
+            d.text((xs[i], yd + 80 + j * 58), ln, font=font(ITA, 54 if cur else 48), fill=(224, 210, 182, 255) if cur else (190, 176, 150, 255), anchor='mm')
         t0 = 0.12 + 0.55 * i / max(1, n - 1)
         layers.append({'t': 'img', 'arr': np.asarray(im), 'a': [t0, t0 + 0.12]})
     layers.append({'t': 'pulse', 'xy': [xs[star] / SW, y / SH], 'col': [240, 196, 110], 'a': [0.75, 1.0]})
