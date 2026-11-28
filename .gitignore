@@ -28,3 +28,7 @@ production/derinkuyu/build/stale.txt
 production/derinkuyu/build/audio/
 production/derinkuyu/build/parts/
 production/derinkuyu/build/prep/
+production/derinkuyu/build/cand_new/
+production/derinkuyu/build/framecheck/
+production/derinkuyu/build/photos_rejected/
+production/derinkuyu/build/timeline_before_fix*.json
