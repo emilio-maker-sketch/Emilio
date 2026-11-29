@@ -49,3 +49,10 @@ Evidence first: what the builders left behind tells us how it was done. Hook: th
 
 Out (unsupported or false): slaves built it; 100,000 workers as fact; aliens / lost civilisation; "impossible precision"; built by Hebrews; exact block count; exact Merer year on screen.
 - Wadi al-Jarf (third pass): 119 km south of Suez; Wilkinson recorded the galleries in 1823 (one article says 1832); papyri found 2013; Merer's log covers roughly July to November. Crew size differs (Wikipedia ~40; Smithsonian "some 200"): script says "perhaps forty strong". French-pilots story not confirmed: left out. "Two or three trips per ten days" not confirmed: left out.
+
+## Reading list used in the YouTube description
+- P. Tallet & M. Lehner, *The Red Sea Scrolls* (Thames & Hudson, 2021): the Wadi al-Jarf papyri and Merer's diary.
+- M. Lehner & Z. Hawass, *Giza and the Pyramids* (2017): the plateau, the workers' town, the tombs.
+- H. Sheisha et al., PNAS 2022 (the Khufu branch); Y. Gourdon & R. Enmarch on Hatnub (2018).
+- K. Morishima et al., Nature 552 (2017): the Big Void. S. Procureur et al., Nature Communications 14 (2023): the North Face Corridor.
+- Herodotus 2.124–125, tr. A. D. Godley (Perseus). D. Stocks, *Experiments in Egyptian Archaeology* (2003).
