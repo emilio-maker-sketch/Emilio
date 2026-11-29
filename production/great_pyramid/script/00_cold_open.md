@@ -11,4 +11,4 @@ For more than two thousand years people have asked how the Great Pyramid was bui
 
 This film follows that evidence. How the stone was cut and moved. How the blocks were raised. Who did the work, what they ate, where they slept, and how they were buried. And what we still do not know. Because the true story of the Great Pyramid is stranger, and more human, than any of the myths.
 > WS | slow push | photo | warm | | The three pyramids of Giza at sunset [q: All Gizah Pyramids]
-> CARD | static | card | neutral | | THE GREAT PYRAMID · How It Was Really Built
+> CARD | static | card | neutral | | THE EVIDENCE · not the myths

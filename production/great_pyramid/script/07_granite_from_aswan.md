@@ -9,7 +9,7 @@ At Aswan you can still see how the Egyptians quarried granite. The most famous e
 > CU | slow push | photo | neutral | | Pounding marks around the Unfinished Obelisk [q: Unfinished obelisk Aswan detail]
 
 The Unfinished Obelisk is much later than Khufu, but the method was the same. Once a granite block was free, it had to be dragged to the river, loaded onto a boat or a barge, and floated downstream to Giza. The Nile did the hardest part. Heavy stone, in Egypt, travelled by water.
-> WS | slow pan | photo | neutral | | Granite boulders on the Nile at Aswan [q: Aswan granite Nile rocks]
+> WS | slow pan | photo | neutral | | Granite boulders on the Nile at Aswan {LT: Granite boulders | on the Nile at Aswan, today} [q: Aswan granite Nile rocks]
 > STAT | static | stat | neutral | | almost 700 km :: from Aswan to Giza in a straight line
 
 Above the King's Chamber is the most extraordinary piece of engineering in the building. Its flat ceiling is made of nine huge granite beams. Above those lie five more layers of space, separated by granite beams and topped by a pointed roof of limestone blocks. These are the so-called relieving chambers. They spread the crushing weight of the stone above around the chamber, rather than straight down on its ceiling.

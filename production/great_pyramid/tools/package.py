@@ -48,6 +48,7 @@ def main():
     lines = ['IMAGE CREDITS (Wikimedia Commons; full links in the pinned comment / credits file)']; full = ['IMAGE CREDITS (Wikimedia Commons)']
     items = tl['items']; srcs = {x.get('src', '') for x in items} | {sd.get('src', '') for x in items for sd in x.get('sides', [])}
     on_screen = {os.path.splitext(os.path.basename(s_))[0] for s_ in srcs if '/photos/' in s_}   # credit only photos that are actually in the film
+    miss = sorted(on_screen - set(cr)); assert not miss, f'photos on screen without a credit: {miss}'
     for k, c in sorted(cr.items()):
         if k not in on_screen: continue
         art = ' '.join((c['artist'] or 'unknown').split()).replace(' (talk)', '')

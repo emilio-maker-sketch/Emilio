@@ -35,7 +35,7 @@ SW, SH = 2304, 1296
 LEAD, GAP = 0.6, 1.4
 CH_LEAD, CARD = 4.0, 6.0
 MAX_HOLD = 8.2
-TITLE = ('CARTHAGE MUST BE DESTROYED', "The Fall of Rome's Greatest Rival")
+TITLE = tuple(json.load(open(os.path.join(ROOT, 'film.json')))['title'])   # the film's own title card (after the cold open)
 LETTERBOX = ('08_cannae', '16_the_fall')
 GRAPHIC = ('map', 'diagram', 'timeline', 'stat', 'split', 'card', 'quote')
 SER, ITA, CAP = 'CormorantGaramond.ttf', 'CormorantGaramond-Italic.ttf', 'Cinzel.ttf'
@@ -449,8 +449,7 @@ def stat_draw(text, label, p):
 def text_card(desc, sid):
     """Title-style text cards from the script: 'LINE · line · line'. The end card lists credits."""
     if desc.strip().lower() == 'end card':
-        parts = ['CARTHAGE MUST BE DESTROYED', 'Script, narration and edit: Ancient World Files', 'Sources: Polybius, Livy, Appian, Plutarch · modern works in the description',
-                 'Reconstructions are artistic interpretations · AI-assisted imagery and voice', 'Music: Kevin MacLeod (incompetech.com), CC BY 4.0']
+        parts = json.load(open(os.path.join(ROOT, 'film.json')))['end_card']   # per film: title, credits, sources, image note, music
     else: parts = [x.strip() for x in desc.split('·')]
     lays = []; y = H / 2 - (len(parts) - 1) * 62
     for i, ptxt in enumerate(parts):

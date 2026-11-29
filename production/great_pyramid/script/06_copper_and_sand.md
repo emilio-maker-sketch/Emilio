@@ -2,10 +2,10 @@
 
 What tools did the builders have? Not iron: iron tools would not come into common use in Egypt for well over a thousand years. Their cutting tools were made of copper. Copper chisels and saws survive, along with the moulds used to cast them, and the wooden mallets used to drive them.
 > CU | slow push | photo | neutral | | Ancient Egyptian copper chisels in a museum {LT: A model copper chisel | ancient Egypt} [q: ancient Egyptian copper chisel]
-> CU | slow push | photo | neutral | | An ancient Egyptian wooden mallet [q: ancient Egyptian wooden mallet]
+> CU | slow push | photo | neutral | | An ancient Egyptian wooden mallet {LT: A wooden mallet | ancient Egypt, date unknown} [q: ancient Egyptian wooden mallet]
 
 Copper is soft. A copper chisel can cut limestone, which is soft too, but it blunts quickly. On a big project, the tools had to be resharpened and recast constantly, and Egypt needed a steady supply of copper. Much of it came from mines in the Sinai, across the Red Sea, a detail that will matter later.
-> MS | slow push | photo | neutral | | Tool marks on ancient Egyptian limestone [q: chisel marks limestone Egypt]
+> MS | slow push | photo | neutral | | Tool marks on ancient Egyptian limestone {LT: A model chisel | copper blade, wooden handle} [q: chisel marks limestone Egypt]
 
 Granite is another matter. It is far harder than copper. A copper chisel will not cut it. To shape granite, Egyptian masons pounded it with balls of dolerite, an even harder stone, crushing the surface away a little at a time. Dolerite pounders have been found in the quarries at Aswan.
 > CU | slow push | photo | neutral | | A dolerite pounding stone from Aswan {LT: A dolerite pounder | Aswan granite quarry, today} [q: dolerite pounder Aswan]

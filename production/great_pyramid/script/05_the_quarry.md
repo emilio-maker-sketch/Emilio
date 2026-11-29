@@ -9,7 +9,7 @@ Quarrymen cut channels around each block on the quarry face, then split it free 
 > DIAGRAM | slow push | diagram | map | | Cutting a block: channels cut around three sides, then split free from below with wedges; schematic
 
 The core blocks are rough. They were not cut to fit perfectly, because no one would ever see them. Gaps between them were packed with rubble and gypsum mortar. Only the outer casing, the stone everyone would see, was cut and fitted with real precision.
-> MS | drift | photo | neutral | | Rough core masonry and mortar of the Great Pyramid [q: Great Pyramid core blocks mortar]
+> MS | drift | photo | neutral | | Rough core masonry and mortar of the Great Pyramid {LT: Mortar from the Great Pyramid | Metropolitan Museum, New York} [q: Great Pyramid core blocks mortar]
 
 That casing came from somewhere else: from Tura, on the other side of the Nile, where the limestone is finer and whiter. Tura stone was the best building limestone in Egypt, and it had to cross the river. That is exactly the stone that Merer's crew was moving.
 > WS | slow push | photo | neutral | | The limestone hills of Tura across the Nile [q: Tura limestone quarries]

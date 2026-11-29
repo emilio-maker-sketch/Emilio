@@ -19,4 +19,4 @@ Then, a few kilometres away, they got it right. The Red Pyramid, also at Dahshur
 > TL | static | timeline | map | | c. 2670 BC: Djoser's Step Pyramid ; c. 2600 BC: Meidum ; c. 2600 BC: The Bent Pyramid ; c. 2590 BC: The Red Pyramid ; c. 2560 BC: The Great Pyramid*
 
 So when Khufu came to the throne, Egypt already had a generation of experienced pyramid builders, quarrymen and organisers. What he asked them to do was bigger than anything before it. But it was not a mystery to them. It was the next step.
-> WS | slow push | photo | neutral | | Interior corbelled ceiling of the Red Pyramid [q: Red Pyramid interior corbelled]
+> WS | slow push | photo | neutral | | Interior corbelled ceiling of the Red Pyramid {LT: The Red Pyramid | its corbelled burial chamber, Dahshur} [q: Red Pyramid interior corbelled]

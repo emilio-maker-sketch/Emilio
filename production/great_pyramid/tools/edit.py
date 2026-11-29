@@ -35,7 +35,7 @@ SW, SH = 2304, 1296
 LEAD, GAP = 0.6, 1.4
 CH_LEAD, CARD = 4.0, 6.0
 MAX_HOLD = 8.2
-TITLE = ('CARTHAGE MUST BE DESTROYED', "The Fall of Rome's Greatest Rival")
+TITLE = tuple(json.load(open(os.path.join(ROOT, 'film.json')))['title'])   # the film's own title card (after the cold open)
 LETTERBOX = ('08_cannae', '16_the_fall')
 GRAPHIC = ('map', 'diagram', 'timeline', 'stat', 'split', 'card', 'quote')
 SER, ITA, CAP = 'CormorantGaramond.ttf', 'CormorantGaramond-Italic.ttf', 'Cinzel.ttf'
@@ -185,7 +185,7 @@ def plan(_=None):
                         first = min(du - 2.6, 5.6); beats = [first] + [(du - first) / max(1, math.ceil((du - first) / MAX_HOLD))] * max(1, math.ceil((du - first) / MAX_HOLD))
                     else:
                         nb = min(4, math.ceil(du / 7.0)); beats = [du / nb] * nb
-                elif s['kind'] in GRAPHIC and du > 15.5 and prev_img and detail_px(prev_img[0], prev_img[1], 0.7) >= 900:
+                elif s['kind'] in GRAPHIC and du > 15.5 and prev_img and prev_img[4] == (ch, pi) and detail_px(prev_img[0], prev_img[1], 0.7) >= 900:   # reprise only a picture from this same paragraph
                     nr = math.ceil((du - 12.5) / MAX_HOLD); beats = [12.5] + [(du - 12.5) / nr] * nr   # graphic, then detail reprises of the last picture, none longer than MAX_HOLD
                 else: beats = [du]
                 bt = st
@@ -210,7 +210,7 @@ def plan(_=None):
                         tr = ('dissolve', 0.8)        # never the same effect twice in a row
                     it['tr'] = list(tr); ch_start = False
                     tl.append(it); prev = it; prev_move = it['move']; bt += bd
-                    if it['kind'] in ('still', 'vid', 'photo'): prev_img = (it['src'], s.get('crop'), it['grade'], s.get('focus', [0.5, 0.45]))
+                    if it['kind'] in ('still', 'vid', 'photo'): prev_img = (it['src'], s.get('crop'), it['grade'], s.get('focus', [0.5, 0.45]), (ch, pi))
             tl.append({'type': 'voice', 'start': round(t + lead, 3), 'wav': os.path.join(ROOT, para['wav']), 'chapter': ch})
             for sent in para['sentences']: caps.append((t + lead + sent['start'], t + lead + sent['end'], sent['text']))
             t += seg
@@ -420,12 +420,19 @@ def quote_layer(text, attrib):
 
 def lt_layer(name, role):
     im = rgba(); d = ImageDraw.Draw(im); x, y = 130, H - 205
-    g = Image.new('L', (W, H), 0); ImageDraw.Draw(g).rectangle([0, y - 40, 1000, H], fill=150); g = g.filter(ImageFilter.GaussianBlur(60))
-    d.text((x, y), name.upper(), font=font(CAP, 40), fill=(236, 224, 198, 255), anchor='ls')
-    d.line([x, y + 18, x + 90, y + 18], fill=(176, 132, 52, 255), width=3)
-    d.text((x, y + 66), role, font=font(ITA, 38), fill=(205, 190, 160, 255), anchor='ls')
+    # Readable on any photo: a dark band sized to the text, plus a soft dark halo around every letter.
+    tw = max(d.textlength(name.upper(), font=font(CAP, 40)), d.textlength(role, font=font(ITA, 38)))
+    g = Image.new('L', (W, H), 0); ImageDraw.Draw(g).rectangle([0, y - 70, x + tw + 90, y + 110], fill=255); g = g.filter(ImageFilter.GaussianBlur(45))
+    halo = rgba(); dh = ImageDraw.Draw(halo)
+    dh.text((x, y), name.upper(), font=font(CAP, 40), fill=(0, 0, 0, 255), anchor='ls', stroke_width=6, stroke_fill=(0, 0, 0, 255))
+    dh.text((x, y + 66), role, font=font(ITA, 38), fill=(0, 0, 0, 255), anchor='ls', stroke_width=6, stroke_fill=(0, 0, 0, 255))
+    halo = halo.filter(ImageFilter.GaussianBlur(5))
+    d.text((x, y), name.upper(), font=font(CAP, 40), fill=(240, 230, 206, 255), anchor='ls')
+    d.line([x, y + 18, x + 90, y + 18], fill=(196, 150, 62, 255), width=3)
+    d.text((x, y + 66), role, font=font(ITA, 38), fill=(225, 212, 184, 255), anchor='ls')
     t = np.asarray(im, np.float32); out = np.zeros((H, W, 4), np.float32); out[..., :3] = t[..., :3]
-    out[..., 3] = np.maximum(np.asarray(g, np.float32) * 0.55, t[..., 3]); return out
+    a = np.maximum(np.asarray(g, np.float32) * 0.62, np.asarray(halo, np.float32)[..., 3] * 0.85)
+    out[..., 3] = np.maximum(a, t[..., 3]); return out
 
 NUM = re.compile(r'\d[\d,]*(?!\d|[\d,]*\s*(?:BC|AD|years|days|metres|m\b))')
 def stat_draw(text, label, p):
@@ -433,6 +440,7 @@ def stat_draw(text, label, p):
     im = rgba(); d = ImageDraw.Draw(im); e = ease(p / 0.55)
     # Only quantities count up (9,000 / about 85 / at least 8). Years, centuries and citations are shown as written.
     qty = re.match(r'(about|at least|more than|up to)\b', text.strip(), re.I)
+    if re.search(r'\d\s*(to|-|–)\s*\d', text): qty = None   # ranges are shown as written, never counted
     def cnt(m):
         g = m.group()
         if ',' not in g and not qty: return g
@@ -449,8 +457,7 @@ def stat_draw(text, label, p):
 def text_card(desc, sid):
     """Title-style text cards from the script: 'LINE · line · line'. The end card lists credits."""
     if desc.strip().lower() == 'end card':
-        parts = ['CARTHAGE MUST BE DESTROYED', 'Script, narration and edit: Ancient World Files', 'Sources: Polybius, Livy, Appian, Plutarch · modern works in the description',
-                 'Reconstructions are artistic interpretations · AI-assisted imagery and voice', 'Music: Kevin MacLeod (incompetech.com), CC BY 4.0']
+        parts = json.load(open(os.path.join(ROOT, 'film.json')))['end_card']   # per film: title, credits, sources, image note, music
     else: parts = [x.strip() for x in desc.split('·')]
     lays = []; y = H / 2 - (len(parts) - 1) * 62
     for i, ptxt in enumerate(parts):

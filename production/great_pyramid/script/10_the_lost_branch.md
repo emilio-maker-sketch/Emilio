@@ -9,7 +9,7 @@ The answer seems to be that the landscape was different. Four and a half thousan
 
 In 2022, a team led by Hader Sheisha published a study of sediment cores drilled into the floodplain east of Giza. By counting ancient pollen grains, they reconstructed the water level of that branch over eight thousand years. During the reigns of Khufu and his successors, they found, the water was high enough for boats. By the end of the dynasty it had begun to fall.
 > STAT | static | stat | neutral | | 2022 :: pollen cores show the Khufu branch was high in the pyramid age
-> MS | slow push | photo | neutral | | Pollen grains seen under a microscope [q: pollen grains microscope]
+> MS | slow push | photo | neutral | | Pollen grains seen under a microscope {LT: Pollen grains | modern sample, electron microscope, false colour} [q: pollen grains microscope]
 
 Other scientists have called the study an interesting but speculative approach, and the exact shape of the waterways is still uncertain. But it fits other evidence. Mark Lehner's team has found signs of harbour basins near the valley temples at Giza, where boats could unload. And Merer's diary itself mentions a basin, the place it calls Ra-shi-Khufu.
 > WS | slow push | photo | neutral | | The valley temple of Khafre at Giza {LT: The valley temple of Khafre | Giza} [q: Valley temple of Khafre]

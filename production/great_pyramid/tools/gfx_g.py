@@ -32,7 +32,7 @@ def pyr_icon(P, name, a, G, dx=0, dy=-95, s=1.0, col=(214, 190, 140)):
 
 # ---------------------------------------------------------------- maps
 def m_fields(G):
-    P = Proj(30.4, 32.0, 29.2, 30.45); base, mask = nile_base(P)
+    P = Proj(30.15, 31.75, 29.2, 30.45); base, mask = nile_base(P)   # shifted west so the tip of the Gulf of Suez is out of frame
     G.add(title('THE PYRAMID FIELDS', 'west bank of the Nile'), [0.0, 0.1], fix=True)
     for k, (n, dx) in enumerate((('Saqqara', 250), ('Dahshur', 250), ('Meidum', 240), ('Giza', -220))):
         pyr_icon(P, n, [0.1 + 0.12 * k, 0.22 + 0.12 * k], G, dx=dx, dy=0)
@@ -54,7 +54,7 @@ def m_giza_region(G):
     G.focus = None; G.zoom = 1.03; finish(G, base)
 
 def m_egypt(G, tura=True, jarf=False, aswan=True, mines=False, ttl='EGYPT', sub=None):
-    P = Proj(28.5, 35.5, 23.6, 33.0); base, mask = nile_base(P)
+    P = Proj(28.5, 35.5, 23.6, 34.6); base, mask = nile_base(P)   # top raised: the title sits over open sea, clear of the coast
     G.add(title(ttl, sub), [0.0, 0.1], fix=True)
     pyr_icon(P, 'Giza', [0.05, 0.18], G, dx=-190, dy=0)
     rows = []
@@ -82,7 +82,7 @@ def m_mines(G):
     P = Proj(31.8, 34.6, 28.2, 30.3); base, mask = map_base(P)
     G.add(title('ACROSS THE GULF', 'to the mines of Sinai'), [0.0, 0.1], fix=True)
     cities(G, P, [(*PLG['Jarf'], 'Wadi al-Jarf', 60, -330, 0, True)], [0.05, 0.2])
-    cities(G, P, [(*PLG['Maghara'], 'Wadi Maghara', 56, 0, 75), (*PLG['Serabit'], 'Serabit el-Khadim', 56, 60, -75)], [0.2, 0.35])
+    cities(G, P, [(*PLG['Maghara'], 'Wadi Maghara', 56, 250, 45), (*PLG['Serabit'], 'Serabit el-Khadim', 56, 60, -75)], [0.2, 0.35])
     G.route(RD(P, 'Jarf', (33.15, 28.75), 'Maghara'), (40, 110, 80), [0.35, 0.65], w=10)
     G.add(text_layer([(P(32.85, 29.45), 'Gulf of Suez', 60, ITA, NILE, 'mm'), (P(33.95, 28.55), 'copper and turquoise', 56, ITA, INK, 'mm')]), [0.55, 0.7])
     G.add(legend([((40, 110, 80), 'sea crossing')], 'routes approximate'), [0.7, 0.85], fix=True); G.focus = None; G.zoom = 1.03; finish(G, base)
@@ -345,8 +345,8 @@ def d_ramp_spiral(G):
     base = ramp_base(G, 'THEORY 2: A SPIRAL RAMP', 'schematic')
     L = G.layer(); d = ImageDraw.Draw(L)
     edge = lambda y: 900 * (y - (GL - 1150)) / 1150   # half-width of the face at height y
-    ys = [GL - 40, GL - 330, GL - 600, GL - 840, GL - 1030]
-    pts = [(1700 + (edge(y) - 60) * (-1 if k % 2 else 1), y) for k, y in enumerate(ys)]
+    ys = [GL - 50, GL - 330, GL - 600, GL - 820, GL - 980]
+    pts = [(1700 + (edge(y) - 95) * (-1 if k % 2 else 1), y) for k, y in enumerate(ys)]   # kept inside the outline
     for a, b in zip(pts[:-1], pts[1:]): d.line([a, b], fill=(150, 100, 60, 255), width=36)
     G.add(L, [0.2, 0.6])
     G.add(text_layer([((3200, 950), 'a ramp wrapped around the faces', 56, ITA, INK, 'mm'), ((3200, 1050), 'hides the corners and edges', 52, ITA, INK, 'mm')]), [0.65, 0.8])
@@ -355,7 +355,8 @@ def d_ramp_spiral(G):
 def d_ramp_internal(G):
     base = ramp_base(G, 'THEORY 3: AN INTERNAL RAMP', 'proposed by Jean-Pierre Houdin; unproven; schematic')
     L = G.layer(); d = ImageDraw.Draw(L)
-    pts = [(1100, GL - 120), (2200, GL - 420), (1350, GL - 700), (2000, GL - 900)]
+    edge = lambda y: 900 * (y - (GL - 1150)) / 1150   # half-width of the pyramid at height y
+    pts = [(1700 + 0.7 * edge(y) * (-1 if k % 2 == 0 else 1), y) for k, y in enumerate([GL - 110, GL - 400, GL - 660, GL - 860])]   # inside the outline
     for a, b in zip(pts[:-1], pts[1:]): d.line([a, b], fill=(110, 80, 50, 255), width=26)
     G.add(L, [0.2, 0.55])
     G.add(text_layer([((3200, 950), 'a tunnel-ramp inside the pyramid,', 54, ITA, INK, 'mm'), ((3200, 1050), 'zig-zagging upward', 54, ITA, INK, 'mm')]), [0.6, 0.75])
@@ -411,7 +412,7 @@ def d_section(G):
     G.add(L, [0.6, 0.7])
     G.add(text_layer([((880, 1020), 'original entrance', 54, ITA, INK, 'rm'), ((880, 1240), 'ascending passage', 54, ITA, INK, 'rm'),
                       ((980, 760), 'Grand Gallery', 56, ITA, INK, 'rm'), ((880, 1500), 'descending passage', 54, ITA, INK, 'rm'),
-                      ((3170, 760), "King's Chamber", 58, CAP, INK, 'lm'), ((3170, 1180), "Queen's Chamber", 54, ITA, INK, 'lm'),
+                      ((3170, 760), "King's Chamber", 54, ITA, INK, 'lm'), ((3170, 1180), "Queen's Chamber", 54, ITA, INK, 'lm'),
                       ((3170, 1830), 'unfinished chamber', 54, ITA, INK, 'lm'), ((3170, 1900), 'in the bedrock', 48, ITA, INK, 'lm')]), [0.62, 0.78])
     G.focus = None; G.zoom = 1.03; finish(G, base)
 

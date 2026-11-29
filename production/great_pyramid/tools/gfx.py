@@ -144,14 +144,14 @@ def legend(rows, note='borders approximate'):
     for col, text in rows:
         d.rectangle([120, y - 26, 184, y + 26], fill=tuple(col) + (230,), outline=INK + (255,), width=3)
         d.text((214, y), text, font=font(ITA, 60), fill=INK + (255,), anchor='lm', stroke_width=4, stroke_fill=(236, 224, 196, 235)); y += 115
-    if note: d.text((W - 70, H - 60), note, font=font(ITA, 54), fill=INK + (255,), anchor='rd')
+    if note: d.text((W - 70, H - 60), note, font=font(ITA, 54), fill=INK + (255,), anchor='rd', stroke_width=5, stroke_fill=(236, 224, 196, 235))
     return L
 
 def title(text, sub=None):
     TEXTS.extend([text] + ([sub] if sub else []))
     L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
-    d.text((W / 2, 150), text, font=font(CAP, 80), fill=INK + (255,), anchor='mm', stroke_width=3, stroke_fill=(236, 224, 196, 220))
-    if sub: d.text((W / 2, 285), sub, font=font(ITA, 58), fill=INK + (255,), anchor='mm', stroke_width=3, stroke_fill=(236, 224, 196, 230))
+    d.text((W / 2, 150), text, font=font(CAP, 80), fill=INK + (255,), anchor='mm', stroke_width=9, stroke_fill=(236, 224, 196, 255))
+    if sub: d.text((W / 2, 285), sub, font=font(ITA, 58), fill=INK + (255,), anchor='mm', stroke_width=8, stroke_fill=(236, 224, 196, 255))
     return L
 
 def finish(G, base): G.save(vignette(base))
