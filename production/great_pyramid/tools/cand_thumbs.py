@@ -7,25 +7,27 @@ sys.path.insert(0, os.path.dirname(__file__))
 from commons import UA, ROOT
 B = os.path.join(ROOT, 'build'); T = os.path.join(B, 'cand_thumbs'); os.makedirs(T, exist_ok=True)
 cand = json.load(open(os.path.join(B, 'photo_candidates.json')))
-def small(u): return re.sub(r'/(\d+)px-', '/500px-', u) if '/thumb/' in u else u
+def small(u): return re.sub(r'/(\d+)px-', '/330px-', u) if '/thumb/' in u else u
 if sys.argv[1] == 'fetch':
     for sid, v in cand.items():
-        for i, c in enumerate(v['cands'][:6]):
+        for i, c in enumerate(v['cands'][:3]):
             p = os.path.join(T, f'{sid}__{i}.jpg')
             if os.path.exists(p): continue
-            u = small(c['url'])
-            if '/thumb/' not in u:   # build a 500 px thumb URL for an original file
-                m = re.match(r'https://upload\.wikimedia\.org/wikipedia/commons/(\w)/(\w\w)/(.+)$', u)
-                if m: u = f'https://upload.wikimedia.org/wikipedia/commons/thumb/{m[1]}/{m[2]}/{m[3]}/500px-{m[3]}' + ('.jpg' if m[3].lower().endswith(('.tif', '.tiff')) else '')
+            u = c['url'].replace('//upload.wikimedia.org/', '//thumb.wikimedia.org/')
+            m = re.match(r'https://thumb\.wikimedia\.org/wikipedia/commons/(?:thumb/)?(\w)/(\w\w)/([^/]+)', u)
+            if not m: continue
+            px = 330 if c.get('w', 9999) > 330 else 250
+            if c.get('w', 9999) <= 250: continue
+            u = f'https://thumb.wikimedia.org/wikipedia/commons/thumb/{m[1]}/{m[2]}/{m[3]}/{px}px-{m[3]}' + ('.jpg' if m[3].lower().endswith(('.tif', '.tiff', '.pdf')) else '')
             for k in range(4):
                 try:
                     r = requests.get(u, headers=UA, timeout=(20, 60))
                     if r.ok and r.headers.get('content-type', '').startswith('image/'):
                         open(p, 'wb').write(r.content); break
-                    if r.status_code == 429: time.sleep(60)
+                    if r.status_code == 429: print('429', flush=True); time.sleep(90)
                 except Exception: pass
                 time.sleep(5)
-            time.sleep(1.5)
+            time.sleep(3.0)
         print('thumbs', sid, flush=True)
     print('FETCH_DONE')
 else:

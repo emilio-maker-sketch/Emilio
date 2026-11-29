@@ -44,3 +44,5 @@ production/great_pyramid/build/*.mp4
 production/great_pyramid/build/*.log
 production/great_pyramid/build/music
 production/great_pyramid/build/sfx
+production/great_pyramid/build/cand_thumbs/
+production/great_pyramid/build/cand_sheets/
