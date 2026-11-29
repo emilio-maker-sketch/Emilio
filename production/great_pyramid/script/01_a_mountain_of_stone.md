@@ -3,7 +3,7 @@
 Start with the size of it. When it was finished, the Great Pyramid stood about one hundred and forty-six metres high. Each side of its square base is about two hundred and thirty metres long. It covers more than five hectares, an area larger than seven football pitches.
 > EWS | slow push | photo | warm | | The Great Pyramid seen from the south [q: Great Pyramid of Giza from south]
 > STAT | static | stat | neutral | | about 146 m :: the original height of the Great Pyramid
-> DIAGRAM | slow push | diagram | map | | The Great Pyramid's size: original height 146 m, base side 230 m, beside a person for scale; schematic
+> DIAGRAM | slow push | diagram | map | | The Great Pyramid's size: original height 146 m, base side 230 m; schematic
 
 It was built from an estimated two point three million blocks of stone. That number is an estimate, not a count: no one has ever been able to count them, because most are hidden inside. The blocks of the core are local limestone, rough and uneven, many weighing a couple of tonnes. Inside, a few granite beams above the burial chamber weigh many times more.
 > MS | slow push | photo | neutral | | Courses of large limestone blocks on the side of the Great Pyramid [q: Great Pyramid stones close-up]

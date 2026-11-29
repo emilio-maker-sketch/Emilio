@@ -7,13 +7,28 @@ dates, paper on documents, a thud under quotes). Hits are thinned so no two land
 import os, json, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TRACKS = {
- '00_cold_open': ['Ossuary 1 - A Beginning'], '01_the_soft_stone': ['Echoes of Time v2', 'Long Note One'], '02_fairy_chimneys': ['Eternal Hope', 'Unwritten Return'],
- '03_how_it_was_built': ['Long Note Three', 'Dreams Become Real'], '04_kanesh': ['Lost Frontier', 'Echoes of Time v2'], '05_katpatuka': ['Eternal Hope', 'Long Note Two'],
- '06_going_down': ['Ossuary 6 - Air', 'Long Note Four'], '07_air_and_water': ['Long Note One', 'Ossuary 2 - Turn'], '08_life_below': ['Lightless Dawn', 'Long Note Three'],
- '09_the_doors': ['Dark Times', 'Ossuary 5 - Rest'], '10_who_dug_it': ['Long Note Two', 'Dreams Become Real'], '11_dating_the_rock': ['Long Note Four', 'Ossuary 6 - Air'],
- '12_the_rock_churches': ['Bittersweet', 'Eternal Hope'], '13_houses_in_the_rock': ['Unwritten Return', 'Echoes of Time v2'], '14_the_raids': ['Anguish', 'Dark Times'],
- '15_turks_and_ottomans': ['Lost Frontier', 'Long Note One'], '16_malakopi': ['Bittersweet', 'Despair and Triumph'], '17_rediscovery': ['Dreams Become Real', 'Long Note Two'],
- '18_kaymakli_and_ozkonak': ['Ossuary 2 - Turn', 'Long Note Three'], '19_cities_underground': ['Lost Frontier', 'Eternal Hope'], '20_what_we_know': ['Despair and Triumph', 'Bittersweet']}
+ '00_cold_open': ['Ossuary 1 - A Beginning'],
+ '01_a_mountain_of_stone': ['Echoes of Time v2', 'Long Note One'],
+ '02_learning_to_build': ['Eternal Hope', 'Unwritten Return'],
+ '03_khufu': ['Long Note Three', 'Dreams Become Real'],
+ '04_the_plateau': ['Lost Frontier', 'Echoes of Time v2'],
+ '05_the_quarry': ['Eternal Hope', 'Long Note Two'],
+ '06_copper_and_sand': ['Ossuary 6 - Air', 'Long Note Four'],
+ '07_granite_from_aswan': ['Long Note One', 'Ossuary 2 - Turn'],
+ '08_the_red_sea_caves': ['Lightless Dawn', 'Long Note Three'],
+ '09_the_diary_of_merer': ['Dark Times', 'Ossuary 5 - Rest'],
+ '10_the_lost_branch': ['Dreams Become Real', 'Long Note Two'],
+ '11_raising_the_blocks': ['Ossuary 2 - Turn', 'Long Note Four'],
+ '12_inside_the_pyramid': ['Bittersweet', 'Long Note One'],
+ '13_the_lost_city': ['Lost Frontier', 'Eternal Hope'],
+ '14_bread_beer_and_beef': ['Unwritten Return', 'Long Note Three'],
+ '15_the_builders_tombs': ['Despair and Triumph', 'Long Note Two'],
+ '16_how_many_how_long': ['Anguish', 'Ossuary 5 - Rest'],
+ '17_the_boat': ['Echoes of Time v2', 'Long Note Four'],
+ '18_what_happened_next': ['Lightless Dawn', 'Unwritten Return'],
+ '19_still_finding_rooms': ['Ossuary 6 - Air', 'Dreams Become Real'],
+ '20_what_we_know': ['Eternal Hope', 'Ossuary 5 - Rest'],
+}
 AMB = {'fire': [('fire.wav', 0.30)], 'night': [('night.wav', 0.28)], 'steel': [('wind.wav', 0.20)], 'snow': [('wind.wav', 0.42)],
        'dawn': [('wind.wav', 0.20)], 'ash': [('wind.wav', 0.14)], 'gold': [('wind.wav', 0.06)], 'candle': [('fire.wav', 0.05)]}
 BEDS = {'waves.wav': (r'\b(sea|ship|harbour|fleet|galley|galleys|surf|shore|lagoon|strait)', 0.26),
