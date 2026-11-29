@@ -17,7 +17,6 @@ The timing of Merer's diary offers a hint about how the year was organised. His 
 > STAT | static | stat | neutral | | the flood season :: when the water came closest to Giza
 
 That sounds impossible until you remember how much of the work was happening at once. Quarrymen cutting new blocks a few hundred metres away. Boats arriving with stone from Tura and Aswan. Teams dragging sledges up ramps. Masons setting blocks on several faces at the same time. It is not one task repeated two million times. It is thousands of people doing many tasks in parallel, organised by scribes who kept records of everything, records like Merer's.
-> WS | slow push | photo | neutral | | Wooden sledge-runner or tools from an Egyptian building site in a museum [q: ancient Egyptian wooden sledge]
 > WS | slow push | photo | neutral | | Old Kingdom statue of a scribe writing [q: Old Kingdom scribe statue Egyptian Museum]
 
 When the work stopped, the pyramid was finished. Its white casing was polished, and its capstone, perhaps gilded, caught the first light of the sun each morning before the valley below. Khufu was buried inside. And around his pyramid stood a whole complex: temples, a causeway, smaller pyramids for his queens, and something else, buried in pits along its sides.

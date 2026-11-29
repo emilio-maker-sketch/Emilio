@@ -10,7 +10,6 @@ Within a few centuries, the tombs had been robbed. The kings' bodies vanished. B
 
 The fine white casing survived for thousands of years. What destroyed it was not time, but people. In the Middle Ages, the builders of Cairo used the pyramids as a quarry, carrying off the smooth casing blocks for their mosques, walls and houses. A few still lie at the base, the last of the shining skin.
 > WS | slow push | photo | neutral | | Medieval Cairo mosques built partly from reused stone [q: Sultan Hassan mosque Cairo]
-> CU | slow push | photo | neutral | | A surviving casing block at the base of the Great Pyramid [q: Great Pyramid casing stone close]
 
 Somewhere in this long history, someone tunnelled into the pyramid. The forced passage that visitors use today is traditionally said to have been cut around the year 820 by the men of the Caliph al-Ma'mun, looking for treasure. Whether it was really his men is not certain. Whoever dug it found the ascending passage, and inside, nothing but an empty stone coffin.
 > WS | slow push | photo | neutral | | The robbers' tunnel entrance on the north face of the Great Pyramid {LT: The forced entrance | traditionally said to be about AD 820} [q: Great Pyramid Mamun tunnel entrance]

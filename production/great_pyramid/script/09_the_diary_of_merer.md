@@ -1,11 +1,9 @@
 # CHAPTER NINE: THE DIARY OF MERER
 
 The best preserved of the papyri are two rolls known as Papyrus Jarf A and Papyrus Jarf B. Together they are now known as the Diary of Merer. They are not a diary in the modern sense. There are no thoughts or feelings in them. They are an official logbook, laid out in a grid like a calendar, with short entries for each day.
-> WS | slow push | photo | neutral | | Papyrus Jarf A, the Diary of Merer, on display {LT: The Diary of Merer | Egyptian Museum, Cairo} [q: Papyrus Jarf A Diary of Merer]
 > CARD | static | card | neutral | | THE DIARY OF MERER · Papyrus Jarf A and B
 
 Merer held the title of inspector. He led a crew of workmen, perhaps forty strong, and the logbook records their work over several months, from summer into autumn, late in Khufu's reign. The entries are written in hieratic, the fast, joined-up form of hieroglyphic writing that scribes used for everyday records.
-> CU | slow push | photo | neutral | | Hieratic script on the Diary of Merer [q: Diary of Merer hieratic text]
 > DIAGRAM | slow push | diagram | map | | How the logbook is laid out: a grid of days, two lines of entries for each day; schematic
 
 The entries describe a cycle that repeats. The team spends a day at the quarries of Tura, loading stone onto their boats. They sail across the Nile and downstream to Giza. They spend the night near the pyramid, unload, and go back for more. A round trip seems to have taken a few days, and the crew repeated it again and again, through the months of the Nile flood.

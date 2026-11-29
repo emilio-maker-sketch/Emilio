@@ -5742,5 +5742,82 @@
  "14-00-0": {
   "q": "ancient Egyptian bread mould pottery",
   "cands": []
+ },
+ "XTRA": {
+  "q": "hand-picked",
+  "cands": [
+   {
+    "title": "File:JE95856-Cairo36.jpg",
+    "w": 13477,
+    "h": 1800,
+    "license": "Public domain",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/JE95856-Cairo36.jpg/1920px-JE95856-Cairo36.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:JE95856-Cairo36.jpg"
+   },
+   {
+    "title": "File:Queens Pyramids, Giza, Egypt.jpg",
+    "w": 3888,
+    "h": 2592,
+    "license": "CC BY-SA 3.0",
+    "artist": "Diego Delso",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Queens_Pyramids%2C_Giza%2C_Egypt.jpg/1920px-Queens_Pyramids%2C_Giza%2C_Egypt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Queens_Pyramids,_Giza,_Egypt.jpg"
+   },
+   {
+    "title": "File:Entrance to Great Pyramid of Giza May 2015.JPG",
+    "w": 6000,
+    "h": 4000,
+    "license": "CC BY-SA 3.0",
+    "artist": "MusikAnimal",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Entrance_to_Great_Pyramid_of_Giza_May_2015.JPG/1920px-Entrance_to_Great_Pyramid_of_Giza_May_2015.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Great_Pyramid_of_Giza_May_2015.JPG"
+   },
+   {
+    "title": "File:The Great Pyramid upclose.JPG",
+    "w": 3072,
+    "h": 2304,
+    "license": "CC BY-SA 3.0",
+    "artist": "Joshua Doubek",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/The_Great_Pyramid_upclose.JPG/1920px-The_Great_Pyramid_upclose.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_upclose.JPG"
+   },
+   {
+    "title": "File:Base of Great Pyramid of Giza.JPG",
+    "w": 6000,
+    "h": 4000,
+    "license": "CC BY-SA 3.0",
+    "artist": "MusikAnimal",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Base_of_Great_Pyramid_of_Giza.JPG/1920px-Base_of_Great_Pyramid_of_Giza.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Base_of_Great_Pyramid_of_Giza.JPG"
+   },
+   {
+    "title": "File:Entrance to the Great Pyramid (46675413335).jpg",
+    "w": 3692,
+    "h": 2361,
+    "license": "CC BY 2.0",
+    "artist": "Mike McBey",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Entrance_to_the_Great_Pyramid_%2846675413335%29.jpg/1920px-Entrance_to_the_Great_Pyramid_%2846675413335%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Great_Pyramid_(46675413335).jpg"
+   },
+   {
+    "title": "File:Pyramid GIb and GIc 2010 2.jpg",
+    "w": 4272,
+    "h": 2848,
+    "license": "CC BY-SA 3.0",
+    "artist": "Wknight94 talk",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Pyramid_GIb_and_GIc_2010_2.jpg/1920px-Pyramid_GIb_and_GIc_2010_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_GIb_and_GIc_2010_2.jpg"
+   },
+   {
+    "title": "File:Steinbrüche bei Maasara, aus welchen der Kalkstein für den Bau der Pyramiden entnommen wurde (SM 5105z).png",
+    "w": 7620,
+    "h": 5337,
+    "license": "PDM-owner",
+    "artist": "Hessemer, Friedrich Maximilian\n\nFriedrich Maximilian Hessemer",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Steinbr%C3%BCche_bei_Maasara%2C_aus_welchen_der_Kalkstein_f%C3%BCr_den_Bau_der_Pyramiden_entnommen_wurde_%28SM_5105z%29.png/1920px-Steinbr%C3%BCche_bei_Maasara%2C_aus_welchen_der_Kalkstein_f%C3%BCr_den_Bau_der_Pyramiden_entnommen_wurde_%28SM_5105z%29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Steinbr%C3%BCche_bei_Maasara,_aus_welchen_der_Kalkstein_f%C3%BCr_den_Bau_der_Pyramiden_entnommen_wurde_(SM_5105z).png"
+   }
+  ]
  }
 }

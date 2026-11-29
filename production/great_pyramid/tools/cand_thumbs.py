@@ -34,15 +34,15 @@ else:
     O = os.path.join(B, 'cand_sheets'); os.makedirs(O, exist_ok=True)
     shots = {x['id']: x for x in json.load(open(os.path.join(ROOT, 'shots.json')))}
     sids = [s for s in cand if cand[s]['cands']]
-    for n in range(0, len(sids), 4):
-        S = Image.new('RGB', (6 * 400, 4 * 330), (20, 20, 20)); d = ImageDraw.Draw(S)
-        for r, sid in enumerate(sids[n:n + 4]):
+    for n in range(0, len(sids), 6):
+        S = Image.new('RGB', (3 * 600, 6 * 330), (20, 20, 20)); d = ImageDraw.Draw(S)
+        for r, sid in enumerate(sids[n:n + 6]):
             d.text((6, r * 330 + 4), f"{sid}: {shots.get(sid[:7], {}).get('desc', '')[:110]}", fill=(255, 255, 0))
-            for i, c in enumerate(cand[sid]['cands'][:6]):
+            for i, c in enumerate(cand[sid]['cands'][:3]):
                 p = os.path.join(T, f'{sid}__{i}.jpg')
                 if os.path.exists(p):
-                    try: im = Image.open(p).convert('RGB'); im.thumbnail((392, 270)); S.paste(im, (i * 400 + 4, r * 330 + 20))
+                    try: im = Image.open(p).convert('RGB'); im.thumbnail((590, 270)); S.paste(im, (i * 600 + 4, r * 330 + 20))
                     except Exception: pass
-                d.text((i * 400 + 6, r * 330 + 296), f"{i} {c['w']}x{c['h']} {c['title'][5:50]}", fill=(220, 220, 220))
-        S.save(os.path.join(O, f's_{n // 4:02d}.jpg'), quality=82)
-    print(len(sids), 'shots on', (len(sids) + 3) // 4, 'sheets')
+                d.text((i * 600 + 6, r * 330 + 296), f"{i} {c['w']}x{c['h']} {c['title'][5:50]}", fill=(220, 220, 220))
+        S.save(os.path.join(O, f's_{n // 6:02d}.jpg'), quality=82)
+    print(len(sids), 'shots on', (len(sids) + 5) // 6, 'sheets')

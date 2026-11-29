@@ -14,11 +14,9 @@ The Unfinished Obelisk is much later than Khufu, but the method was the same. On
 
 Above the King's Chamber is the most extraordinary piece of engineering in the building. Its flat ceiling is made of nine huge granite beams. Above those lie five more layers of space, separated by granite beams and topped by a pointed roof of limestone blocks. These are the so-called relieving chambers. They spread the crushing weight of the stone above around the chamber, rather than straight down on its ceiling.
 > DIAGRAM | slow push | diagram | map | | Section of the King's Chamber and the five relieving chambers above it, with the pointed limestone roof; schematic
-> MS | slow push | photo | neutral | | Granite beams in a relieving chamber of the Great Pyramid [q: relieving chamber Great Pyramid]
 
 Some of those granite beams are estimated to weigh between about twenty-five and eighty tonnes. They were raised more than forty metres into the body of the pyramid while it was being built. Even today, several of them are cracked, perhaps from an ancient earthquake, perhaps from settling. Yet the chamber below has stood for four and a half thousand years.
 > STAT | static | stat | neutral | | about 25 to 80 tonnes :: estimated weight of the granite beams
-> WS | slow push | photo | neutral | | The ceiling of the King's Chamber [q: King's Chamber ceiling Great Pyramid]
 
 And in those relieving chambers, hidden from view for thousands of years, the builders left something behind. We will come back to it. First, we need to follow the stone that came by river, and the man who wrote it down.
 > WS | drift | photo | neutral | | The Great Pyramid seen from the Nile valley side [q: Great Pyramid from the east]

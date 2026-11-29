@@ -4,17 +4,12 @@
   "chapter": "00_cold_open",
   "para": 0,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
+  "kind": "card",
+  "size": "CARD",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "lt": [
-   "The Diary of Merer",
-   "papyrus, about 4,500 years old"
-  ],
-  "q": "Papyrus of Merer Egyptian Museum Cairo",
-  "desc": "Fragment of the Diary of Merer papyrus in the Egyptian Museum"
+  "desc": "MERER · an inspector of Khufu's reign · his logbook, about 4,500 years old"
  },
  {
   "id": "00-00-1",
@@ -1002,19 +997,6 @@
   "desc": "Section of the King's Chamber and the five relieving chambers above it, with the pointed limestone roof; schematic"
  },
  {
-  "id": "07-03-1",
-  "chapter": "07_granite_from_aswan",
-  "para": 3,
-  "idx": 1,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "q": "relieving chamber Great Pyramid",
-  "desc": "Granite beams in a relieving chamber of the Great Pyramid"
- },
- {
   "id": "07-04-0",
   "chapter": "07_granite_from_aswan",
   "para": 4,
@@ -1025,19 +1007,6 @@
   "grade": "neutral",
   "refs": [],
   "desc": "about 25 to 80 tonnes :: estimated weight of the granite beams"
- },
- {
-  "id": "07-04-1",
-  "chapter": "07_granite_from_aswan",
-  "para": 4,
-  "idx": 1,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "q": "King's Chamber ceiling Great Pyramid",
-  "desc": "The ceiling of the King's Chamber"
  },
  {
   "id": "07-05-0",
@@ -1082,19 +1051,6 @@
   "chapter": "08_the_red_sea_caves",
   "para": 1,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "q": "Wadi al-Jarf anchors",
-  "desc": "Ancient stone anchors from an Egyptian harbour"
- },
- {
-  "id": "08-01-1",
-  "chapter": "08_the_red_sea_caves",
-  "para": 1,
-  "idx": 1,
   "kind": "stat",
   "size": "STAT",
   "move": "static",
@@ -1119,23 +1075,6 @@
   "chapter": "08_the_red_sea_caves",
   "para": 3,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "lt": [
-   "Papyri from Wadi al-Jarf",
-   "Egyptian Museum, Cairo"
-  ],
-  "q": "Wadi al-Jarf papyrus Egyptian Museum",
-  "desc": "Papyrus fragment from Wadi al-Jarf in the Egyptian Museum"
- },
- {
-  "id": "08-03-1",
-  "chapter": "08_the_red_sea_caves",
-  "para": 3,
-  "idx": 1,
   "kind": "stat",
   "size": "STAT",
   "move": "static",
@@ -1148,36 +1087,18 @@
   "chapter": "08_the_red_sea_caves",
   "para": 4,
   "idx": 0,
-  "kind": "photo",
-  "size": "CU",
-  "move": "slow push",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "q": "Papyrus Jarf hieratic",
-  "desc": "Close view of hieratic writing on a Wadi al-Jarf papyrus"
+  "desc": "45 centuries :: kept by the dry desert air"
  },
  {
   "id": "09-00-0",
   "chapter": "09_the_diary_of_merer",
   "para": 0,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "lt": [
-   "The Diary of Merer",
-   "Egyptian Museum, Cairo"
-  ],
-  "q": "Papyrus Jarf A Diary of Merer",
-  "desc": "Papyrus Jarf A, the Diary of Merer, on display"
- },
- {
-  "id": "09-00-1",
-  "chapter": "09_the_diary_of_merer",
-  "para": 0,
-  "idx": 1,
   "kind": "card",
   "size": "CARD",
   "move": "static",
@@ -1190,19 +1111,6 @@
   "chapter": "09_the_diary_of_merer",
   "para": 1,
   "idx": 0,
-  "kind": "photo",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "q": "Diary of Merer hieratic text",
-  "desc": "Hieratic script on the Diary of Merer"
- },
- {
-  "id": "09-01-1",
-  "chapter": "09_the_diary_of_merer",
-  "para": 1,
-  "idx": 1,
   "kind": "diagram",
   "size": "DIAGRAM",
   "move": "slow push",
@@ -1385,23 +1293,6 @@
   "chapter": "10_the_lost_branch",
   "para": 5,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "lt": [
-   "Moving a colossus",
-   "tomb of Djehutihotep, Deir el-Bersha"
-  ],
-  "q": "Djehutihotep colossus transport sledge",
-  "desc": "Drawing of the colossal statue being moved on a sledge, from the tomb of Djehutihotep at Deir el-Bersha"
- },
- {
-  "id": "10-05-1",
-  "chapter": "10_the_lost_branch",
-  "para": 5,
-  "idx": 1,
   "kind": "stat",
   "size": "STAT",
   "move": "static",
@@ -1598,25 +1489,24 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "q": "Great Pyramid descending passage",
-  "desc": "The descending passage of the Great Pyramid"
+  "lt": [
+   "The visitors' entrance",
+   "today"
+  ],
+  "q": "XTRA x5",
+  "desc": "Visitors climbing to the entrance of the Great Pyramid"
  },
  {
   "id": "12-02-0",
   "chapter": "12_inside_the_pyramid",
   "para": 2,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "lt": [
-   "The Queen's Chamber",
-   "named much later"
-  ],
-  "q": "Queen's Chamber Great Pyramid",
-  "desc": "The Queen's Chamber of the Great Pyramid"
+  "desc": "the Queen's Chamber :: a later name; no queen was buried there"
  },
  {
   "id": "12-03-0",
@@ -1700,12 +1590,8 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "lt": [
-   "The Wall of the Crow",
-   "Giza"
-  ],
-  "q": "Wall of the Crow Giza",
-  "desc": "The Wall of the Crow at Giza, south of the Sphinx"
+  "q": "Giza Pyramid Complex 31956385617",
+  "desc": "The Giza pyramids seen from the south"
  },
  {
   "id": "13-01-0",
@@ -1749,19 +1635,6 @@
   "desc": "Plan of the workers' town: gallery blocks, houses, bakeries and the enclosure; schematic, after AERA plans"
  },
  {
-  "id": "13-02-1",
-  "chapter": "13_the_lost_city",
-  "para": 2,
-  "idx": 1,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "q": "Heit el-Ghurab excavation",
-  "desc": "Excavated walls of the workers' town at Giza"
- },
- {
   "id": "13-03-0",
   "chapter": "13_the_lost_city",
   "para": 3,
@@ -1778,19 +1651,6 @@
   "chapter": "13_the_lost_city",
   "para": 4,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "drift",
-  "grade": "neutral",
-  "refs": [],
-  "q": "Egyptian tomb model workers servants",
-  "desc": "Ancient Egyptian model of workers from a tomb"
- },
- {
-  "id": "13-04-1",
-  "chapter": "13_the_lost_city",
-  "para": 4,
-  "idx": 1,
   "kind": "stat",
   "size": "STAT",
   "move": "static",
@@ -1803,19 +1663,6 @@
   "chapter": "14_bread_beer_and_beef",
   "para": 0,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "q": "ancient Egyptian bread mould pottery",
-  "desc": "Ancient Egyptian bread moulds"
- },
- {
-  "id": "14-00-1",
-  "chapter": "14_bread_beer_and_beef",
-  "para": 0,
-  "idx": 1,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -1934,26 +1781,12 @@
   "chapter": "15_the_builders_tombs",
   "para": 1,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "q": "Giza workers cemetery tombs",
-  "desc": "Small mud-brick tombs of workers at Giza"
- },
- {
-  "id": "15-01-1",
-  "chapter": "15_the_builders_tombs",
-  "para": 1,
-  "idx": 1,
-  "kind": "photo",
-  "size": "MS",
-  "move": "drift",
-  "grade": "neutral",
-  "refs": [],
-  "q": "builders cemetery Giza overseer tomb",
-  "desc": "Stone tomb of an overseer in the builders' cemetery"
+  "desc": "mud brick below, stone above :: tombs ranked by status"
  },
  {
   "id": "15-02-0",
@@ -2114,19 +1947,6 @@
   "chapter": "16_how_many_how_long",
   "para": 4,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "q": "ancient Egyptian wooden sledge",
-  "desc": "Wooden sledge-runner or tools from an Egyptian building site in a museum"
- },
- {
-  "id": "16-04-1",
-  "chapter": "16_how_many_how_long",
-  "para": 4,
-  "idx": 1,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -2318,19 +2138,6 @@
   "desc": "Medieval Cairo mosques built partly from reused stone"
  },
  {
-  "id": "18-02-1",
-  "chapter": "18_what_happened_next",
-  "para": 2,
-  "idx": 1,
-  "kind": "photo",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "q": "Great Pyramid casing stone close",
-  "desc": "A surviving casing block at the base of the Great Pyramid"
- },
- {
   "id": "18-03-0",
   "chapter": "18_what_happened_next",
   "para": 3,
@@ -2506,19 +2313,6 @@
   "chapter": "20_what_we_know",
   "para": 0,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "q": "Papyrus of Merer Egyptian Museum Cairo",
-  "desc": "The Diary of Merer on display"
- },
- {
-  "id": "20-00-1",
-  "chapter": "20_what_we_know",
-  "para": 0,
-  "idx": 1,
   "kind": "timeline",
   "size": "TL",
   "move": "static",
@@ -2531,22 +2325,13 @@
   "chapter": "20_what_we_know",
   "para": 1,
   "idx": 0,
-  "kind": "split",
-  "size": "SPLIT",
-  "move": "static",
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "sides": [
-   {
-    "q": "Giza quarry limestone",
-    "label": "What the builders left"
-   },
-   {
-    "q": "Papyrus Jarf A Diary of Merer",
-    "label": "What the evidence shows"
-   }
-  ],
-  "desc": "What the builders left [q: Giza quarry limestone] || What the evidence shows [q: Papyrus Jarf A Diary of Merer]"
+  "q": "Assuan Unvollendeter Obelisk 34",
+  "desc": "The Unfinished Obelisk in its granite quarry at Aswan"
  },
  {
   "id": "20-02-0",
@@ -2565,22 +2350,12 @@
   "chapter": "20_what_we_know",
   "para": 3,
   "idx": 0,
-  "kind": "split",
-  "size": "SPLIT",
+  "kind": "stat",
+  "size": "STAT",
   "move": "static",
   "grade": "neutral",
   "refs": [],
-  "sides": [
-   {
-    "q": "Great Pyramid of Giza blocks close up",
-    "label": "The myth: slaves, aliens, lost technology"
-   },
-   {
-    "q": "Tombs of the pyramid builders Giza",
-    "label": "The evidence: paid crews, boats, copper and sand"
-   }
-  ],
-  "desc": "The myth: slaves, aliens, lost technology [q: Great Pyramid of Giza blocks close up] || The evidence: paid crews, boats, copper and sand [q: Tombs of the pyramid builders Giza]"
+  "desc": "no evidence :: for slaves, aliens or a lost civilisation"
  },
  {
   "id": "20-04-0",

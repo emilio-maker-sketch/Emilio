@@ -5,8 +5,7 @@ In 1990, a tourist riding a horse near the pyramids had a fall when the horse st
 > STAT | static | stat | neutral | | 1990 :: the builders' cemetery is found
 
 The cemetery lies on the slope above the workers' town. The lower tombs are small, made of mud brick and stone rubble, for ordinary workers. Higher up are larger tombs of stone, for the overseers and craftsmen. Some are shaped like miniature pyramids. Many contained jars that once held bread and beer for the afterlife.
-> WS | slow push | photo | neutral | | Small mud-brick tombs of workers at Giza [q: Giza workers cemetery tombs]
-> MS | drift | photo | neutral | | Stone tomb of an overseer in the builders' cemetery [q: builders cemetery Giza overseer tomb]
+> STAT | static | stat | neutral | | mud brick below, stone above :: tombs ranked by status
 
 The excavators, led by Zahi Hawass, made a point that has become famous. These people were buried right beside the king's pyramid, with the rituals and offerings of the afterlife. Slaves, Hawass argued, would never have been given that honour.
 > MS | slow push | photo | neutral | | Portrait of Zahi Hawass {LT: Zahi Hawass | Egyptologist} [q: Zahi Hawass]

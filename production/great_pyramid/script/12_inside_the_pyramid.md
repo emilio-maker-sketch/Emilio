@@ -5,10 +5,10 @@ The pyramid is not solid all the way through. Inside are passages and chambers, 
 > DIAGRAM | slow push | diagram | map | | Cross-section of the Great Pyramid: entrance, descending passage, subterranean chamber, ascending passage, Queen's Chamber, Grand Gallery, King's Chamber; schematic
 
 A descending passage runs down into the bedrock to an unfinished chamber far below the pyramid. Another passage climbs up into the body of the pyramid. It leads to a small chamber known as the Queen's Chamber, although no queen was ever buried there, and to the most astonishing space in the building: the Grand Gallery.
-> WS | slow push | photo | neutral | | The descending passage of the Great Pyramid [q: Great Pyramid descending passage]
+> WS | slow push | photo | neutral | | Visitors climbing to the entrance of the Great Pyramid {LT: The visitors' entrance | today} [q: XTRA x5]
 
 The name Queen's Chamber was given much later, by early Arab explorers. Its roof is gabled, like the tombs they associated with women, and the name stuck. Its real purpose is unknown. It may have been meant for a statue of the king, or it may be the remains of an earlier plan, abandoned when the builders decided to raise the burial chamber higher.
-> WS | slow push | photo | neutral | | The Queen's Chamber of the Great Pyramid {LT: The Queen's Chamber | named much later} [q: Queen's Chamber Great Pyramid]
+> STAT | static | stat | neutral | | the Queen's Chamber :: a later name; no queen was buried there
 
 The Grand Gallery is a sloping hall almost forty-seven metres long and more than eight metres high. Its walls step inward as they rise, in seven layers of stone, until the roof is narrow enough to span with single slabs. It is the same corbelled roofing the builders had practised at Dahshur, taken to its greatest scale.
 > WS | slow push | photo | neutral | | The Grand Gallery inside the Great Pyramid {LT: The Grand Gallery | about 47 m long, over 8 m high} [q: Grand Gallery Great Pyramid]

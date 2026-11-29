@@ -1,7 +1,7 @@
 # COLD OPEN
 
 In 2013, on a desolate stretch of the Red Sea coast of Egypt, archaeologists digging in a row of caves found something no one expected: rolls of papyrus, buried for four and a half thousand years. One of them was a logbook. It was kept by a man named Merer, an inspector in charge of a crew of workmen, and it records, day by day, how his team carried blocks of white limestone down the Nile to a building site at Giza. That building site was the Great Pyramid.
-> WS | slow push | photo | neutral | | Fragment of the Diary of Merer papyrus in the Egyptian Museum {LT: The Diary of Merer | papyrus, about 4,500 years old} [q: Papyrus of Merer Egyptian Museum Cairo]
+> CARD | static | card | neutral | | MERER · an inspector of Khufu's reign · his logbook, about 4,500 years old
 > EWS | slow pan | photo | warm | | The Great Pyramid of Giza seen from the desert [q: Kheops-Pyramid Great Pyramid of Giza]
 > STAT | static | stat | neutral | | 2013 :: the year the oldest inscribed papyri were found at Wadi al-Jarf
 
