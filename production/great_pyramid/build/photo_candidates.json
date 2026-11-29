@@ -1,7 +1,62 @@
 {
  "00-00-0": {
-  "q": "Papyrus of Merer Egyptian Museum Cairo",
-  "cands": []
+  "q": "Merer papyrus",
+  "cands": [
+   {
+    "title": "File:Papyrus of Ani, plate 31 - Basti.jpg",
+    "w": 475,
+    "h": 1020,
+    "license": "Public domain",
+    "artist": "Unknown ancient Egyptian scribe and painter; facsimile published by the Trustees of the British Museum",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Papyrus_of_Ani%2C_plate_31_-_Basti.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_of_Ani,_plate_31_-_Basti.jpg"
+   },
+   {
+    "title": "File:Papyrus (cheval de course) - (photographie de presse) - (Agence Rol).jpg",
+    "w": 1420,
+    "h": 1054,
+    "license": "Public domain",
+    "artist": "Agence Rol",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Papyrus_%28cheval_de_course%29_-_%28photographie_de_presse%29_-_%28Agence_Rol%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_(cheval_de_course)_-_(photographie_de_presse)_-_(Agence_Rol).jpg"
+   },
+   {
+    "title": "File:Epiousion Papyrus 75.png",
+    "w": 759,
+    "h": 379,
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Epiousion_Papyrus_75.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Epiousion_Papyrus_75.png"
+   },
+   {
+    "title": "File:Papyrus (cheval de course) - btv1b531199958 (Cropped) 1.jpg",
+    "w": 7268,
+    "h": 5451,
+    "license": "Public domain",
+    "artist": "Agence Rol",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Papyrus_%28cheval_de_course%29_-_btv1b531199958_%28Cropped%29_1.jpg/1920px-Papyrus_%28cheval_de_course%29_-_btv1b531199958_%28Cropped%29_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_(cheval_de_course)_-_btv1b531199958_(Cropped)_1.jpg"
+   },
+   {
+    "title": "File:Embarquement de Papyrus (cheval de course) pour l'Amérique à bord de l'Aquitania (paquebot britannique, le 21 septembre 1923) - (photographie de presse) - (Agence Rol).jpg",
+    "w": 1391,
+    "h": 1054,
+    "license": "Public domain",
+    "artist": "Agence Rol",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Embarquement_de_Papyrus_%28cheval_de_course%29_pour_l%27Am%C3%A9rique_%C3%A0_bord_de_l%27Aquitania_%28paquebot_britannique%2C_le_21_septembre_1923%29_-_%28photographie_de_presse%29_-_%28Agence_Rol%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Embarquement_de_Papyrus_(cheval_de_course)_pour_l%27Am%C3%A9rique_%C3%A0_bord_de_l%27Aquitania_(paquebot_britannique,_le_21_septembre_1923)_-_(photographie_de_presse)_-_(Agence_Rol).jpg"
+   },
+   {
+    "title": "File:Papyrus funéraire (Louvre, E 6258 f01).jpg",
+    "w": 2816,
+    "h": 2112,
+    "license": "Public domain",
+    "artist": "Tangopaso",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Papyrus_fun%C3%A9raire_%28Louvre%2C_E_6258_f01%29.jpg/1920px-Papyrus_fun%C3%A9raire_%28Louvre%2C_E_6258_f01%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_fun%C3%A9raire_(Louvre,_E_6258_f01).jpg"
+   }
+  ]
  },
  "00-00-1": {
   "q": "Kheops-Pyramid Great Pyramid of Giza",
@@ -286,8 +341,18 @@
   ]
  },
  "01-01-2": {
-  "q": "Great Pyramid base person scale",
-  "cands": []
+  "q": "Great Pyramid of Giza base tourists",
+  "cands": [
+   {
+    "title": "File:Locals and Tourists -606 (GTWA -127) The Great Pyramid of Giza and Cairo (4680792187).jpg",
+    "w": 6137,
+    "h": 6137,
+    "license": "CC BY-SA 2.0",
+    "artist": "Eric Fischer",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Locals_and_Tourists_-606_%28GTWA_-127%29_The_Great_Pyramid_of_Giza_and_Cairo_%284680792187%29.jpg/1920px-Locals_and_Tourists_-606_%28GTWA_-127%29_The_Great_Pyramid_of_Giza_and_Cairo_%284680792187%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Locals_and_Tourists_-606_(GTWA_-127)_The_Great_Pyramid_of_Giza_and_Cairo_(4680792187).jpg"
+   }
+  ]
  },
  "01-02-0": {
   "q": "Great Pyramid casing stones",
@@ -985,8 +1050,63 @@
   ]
  },
  "03-02-0": {
-  "q": "Khufu ivory statuette close",
-  "cands": []
+  "q": "Khufu statuette",
+  "cands": [
+   {
+    "title": "File:Kairo Museum Statuette Cheops 03 (cropped).jpg",
+    "w": 2273,
+    "h": 3002,
+    "license": "CC BY 3.0",
+    "artist": "Olaf Tausch",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kairo_Museum_Statuette_Cheops_03_%28cropped%29.jpg/1920px-Kairo_Museum_Statuette_Cheops_03_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statuette_Cheops_03_(cropped).jpg"
+   },
+   {
+    "title": "File:Ivory statuette of Khufu from Abydos, 2551-2528 BCE; Egyptian Museum, Cairo (1).jpg",
+    "w": 1715,
+    "h": 2147,
+    "license": "CC BY 2.0",
+    "artist": "Richard Mortel",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ivory_statuette_of_Khufu_from_Abydos%2C_2551-2528_BCE%3B_Egyptian_Museum%2C_Cairo_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ivory_statuette_of_Khufu_from_Abydos,_2551-2528_BCE;_Egyptian_Museum,_Cairo_(1).jpg"
+   },
+   {
+    "title": "File:Ivory statuette of Khufu from Abydos, 2551-2528 BCE; Egyptian Museum, Cairo (2).jpg",
+    "w": 3000,
+    "h": 4000,
+    "license": "CC BY 2.0",
+    "artist": "Richard Mortel",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ivory_statuette_of_Khufu_from_Abydos%2C_2551-2528_BCE%3B_Egyptian_Museum%2C_Cairo_%282%29.jpg/1920px-Ivory_statuette_of_Khufu_from_Abydos%2C_2551-2528_BCE%3B_Egyptian_Museum%2C_Cairo_%282%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ivory_statuette_of_Khufu_from_Abydos,_2551-2528_BCE;_Egyptian_Museum,_Cairo_(2).jpg"
+   },
+   {
+    "title": "File:Kairo Museum Statuette Cheops 02.jpg",
+    "w": 4524,
+    "h": 3388,
+    "license": "CC BY 3.0",
+    "artist": "Olaf Tausch",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Kairo_Museum_Statuette_Cheops_02.jpg/1920px-Kairo_Museum_Statuette_Cheops_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statuette_Cheops_02.jpg"
+   },
+   {
+    "title": "File:Kairo Museum Statuette Cheops 03.jpg",
+    "w": 3544,
+    "h": 4729,
+    "license": "CC BY 3.0",
+    "artist": "Olaf Tausch",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kairo_Museum_Statuette_Cheops_03.jpg/1920px-Kairo_Museum_Statuette_Cheops_03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statuette_Cheops_03.jpg"
+   },
+   {
+    "title": "File:Kairo Museum Statuette Cheops 01.jpg",
+    "w": 3420,
+    "h": 4570,
+    "license": "CC BY 3.0",
+    "artist": "Olaf Tausch",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kairo_Museum_Statuette_Cheops_01.jpg/1920px-Kairo_Museum_Statuette_Cheops_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statuette_Cheops_01.jpg"
+   }
+  ]
  },
  "03-02-2": {
   "q": "Flinders Petrie portrait",
@@ -1357,8 +1477,63 @@
   ]
  },
  "04-01-0": {
-  "q": "Great Pyramid corner foundation bedrock",
-  "cands": []
+  "q": "Great Pyramid corner",
+  "cands": [
+   {
+    "title": "File:The Great Pyramid of Giza from southeast corner.JPG",
+    "w": 6000,
+    "h": 4000,
+    "license": "CC BY-SA 4.0",
+    "artist": "MusikAnimal",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Great_Pyramid_of_Giza_from_southeast_corner.JPG/1920px-The_Great_Pyramid_of_Giza_from_southeast_corner.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_from_southeast_corner.JPG"
+   },
+   {
+    "title": "File:Pyramid of Khafre, south-west corner.jpg",
+    "w": 2592,
+    "h": 1944,
+    "license": "CC BY 2.0",
+    "artist": "Jerome Bon from Paris, France",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pyramid_of_Khafre%2C_south-west_corner.jpg/1920px-Pyramid_of_Khafre%2C_south-west_corner.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Khafre,_south-west_corner.jpg"
+   },
+   {
+    "title": "File:Khafre's Pyramid at Giza.jpg",
+    "w": 1903,
+    "h": 1900,
+    "license": "CC BY 2.0",
+    "artist": "David Evers from Amsterdam, Netherlands",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Khafre%27s_Pyramid_at_Giza.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khafre%27s_Pyramid_at_Giza.jpg"
+   },
+   {
+    "title": "File:Khafre's Pyramid at Giza (2427492641).jpg",
+    "w": 1944,
+    "h": 2592,
+    "license": "CC BY 2.0",
+    "artist": "Jerome Bon from Paris, France",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Khafre%27s_Pyramid_at_Giza_%282427492641%29.jpg/1920px-Khafre%27s_Pyramid_at_Giza_%282427492641%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khafre%27s_Pyramid_at_Giza_(2427492641).jpg"
+   },
+   {
+    "title": "File:Khafre's Pyramid at Giza (2428311384).jpg",
+    "w": 2592,
+    "h": 1944,
+    "license": "CC BY 2.0",
+    "artist": "Jerome Bon from Paris, France",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Khafre%27s_Pyramid_at_Giza_%282428311384%29.jpg/1920px-Khafre%27s_Pyramid_at_Giza_%282428311384%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khafre%27s_Pyramid_at_Giza_(2428311384).jpg"
+   },
+   {
+    "title": "File:Looking down the S.W. corner of the Great Pyramid upon the mastabas of Khufu's lords--Egypt. (22) (1904) - front - TIMEA.jpg",
+    "w": 1024,
+    "h": 557,
+    "license": "CC BY-SA 2.5",
+    "artist": "Underwood & Underwood",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Looking_down_the_S.W._corner_of_the_Great_Pyramid_upon_the_mastabas_of_Khufu%27s_lords--Egypt._%2822%29_%281904%29_-_front_-_TIMEA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Looking_down_the_S.W._corner_of_the_Great_Pyramid_upon_the_mastabas_of_Khufu%27s_lords--Egypt._(22)_(1904)_-_front_-_TIMEA.jpg"
+   }
+  ]
  },
  "04-03-0": {
   "q": "Merkhet Egyptian instrument",
@@ -1384,8 +1559,63 @@
   ]
  },
  "04-04-1": {
-  "q": "Khufu mortuary temple basalt pavement",
-  "cands": []
+  "q": "Khufu mortuary temple",
+  "cands": [
+   {
+    "title": "File:Pyramid Temple of Khufu from the west.jpg",
+    "w": 4608,
+    "h": 2592,
+    "license": "CC BY-SA 4.0",
+    "artist": "A. Parrot",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Pyramid_Temple_of_Khufu_from_the_west.jpg/1920px-Pyramid_Temple_of_Khufu_from_the_west.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_Temple_of_Khufu_from_the_west.jpg"
+   },
+   {
+    "title": "File:Wall block from the funerary temple of the pyramid of Cheops, granite - Museo Egizio (Turin) S 2064 02 p01.jpg",
+    "w": 5104,
+    "h": 5200,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Wall_block_from_the_funerary_temple_of_the_pyramid_of_Cheops%2C_granite_-_Museo_Egizio_%28Turin%29_S_2064_02_p01.jpg/1920px-Wall_block_from_the_funerary_temple_of_the_pyramid_of_Cheops%2C_granite_-_Museo_Egizio_%28Turin%29_S_2064_02_p01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_block_from_the_funerary_temple_of_the_pyramid_of_Cheops,_granite_-_Museo_Egizio_(Turin)_S_2064_02_p01.jpg"
+   },
+   {
+    "title": "File:Floor fragment from the funerary temple of the pyramid of Cheops, basalt - Museo Egizio (Turin) S 2064 03 p02.jpg",
+    "w": 2000,
+    "h": 3008,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Floor_fragment_from_the_funerary_temple_of_the_pyramid_of_Cheops%2C_basalt_-_Museo_Egizio_%28Turin%29_S_2064_03_p02.jpg/1920px-Floor_fragment_from_the_funerary_temple_of_the_pyramid_of_Cheops%2C_basalt_-_Museo_Egizio_%28Turin%29_S_2064_03_p02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Floor_fragment_from_the_funerary_temple_of_the_pyramid_of_Cheops,_basalt_-_Museo_Egizio_(Turin)_S_2064_03_p02.jpg"
+   },
+   {
+    "title": "File:Floor fragment from the funerary temple of the pyramid of Cheops, basalt - Museo Egizio (Turin) S 2064 03 p01.jpg",
+    "w": 2000,
+    "h": 3008,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Floor_fragment_from_the_funerary_temple_of_the_pyramid_of_Cheops%2C_basalt_-_Museo_Egizio_%28Turin%29_S_2064_03_p01.jpg/1920px-Floor_fragment_from_the_funerary_temple_of_the_pyramid_of_Cheops%2C_basalt_-_Museo_Egizio_%28Turin%29_S_2064_03_p01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Floor_fragment_from_the_funerary_temple_of_the_pyramid_of_Cheops,_basalt_-_Museo_Egizio_(Turin)_S_2064_03_p01.jpg"
+   },
+   {
+    "title": "File:Pillar and floor slab of the pyramid temple of Khufu 2.jpg",
+    "w": 3941,
+    "h": 4465,
+    "license": "CC0",
+    "artist": "Museo Egizio",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Pillar_and_floor_slab_of_the_pyramid_temple_of_Khufu_2.jpg/1920px-Pillar_and_floor_slab_of_the_pyramid_temple_of_Khufu_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pillar_and_floor_slab_of_the_pyramid_temple_of_Khufu_2.jpg"
+   },
+   {
+    "title": "File:Pillar and floor slab of the pyramid temple of Khufu.jpg",
+    "w": 5104,
+    "h": 5200,
+    "license": "CC0",
+    "artist": "Museo Egizio",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Pillar_and_floor_slab_of_the_pyramid_temple_of_Khufu.jpg/1920px-Pillar_and_floor_slab_of_the_pyramid_temple_of_Khufu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pillar_and_floor_slab_of_the_pyramid_temple_of_Khufu.jpg"
+   }
+  ]
  },
  "04-05-0": {
   "q": "Giza plateau view Nile valley",
@@ -1447,12 +1677,122 @@
   ]
  },
  "05-00-0": {
-  "q": "Giza central field quarry",
-  "cands": []
+  "q": "Giza quarry",
+  "cands": [
+   {
+    "title": "File:Quarries in Giza G1379m.jpg",
+    "w": 2000,
+    "h": 1500,
+    "license": "CC BY-SA 3.0",
+    "artist": "JMCC1",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Quarries_in_Giza_G1379m.jpg/1920px-Quarries_in_Giza_G1379m.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Quarries_in_Giza_G1379m.jpg"
+   },
+   {
+    "title": "File:Quarries in Giza G1382m.jpg",
+    "w": 2000,
+    "h": 1500,
+    "license": "CC BY-SA 3.0",
+    "artist": "JMCC1",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Quarries_in_Giza_G1382m.jpg/1920px-Quarries_in_Giza_G1382m.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Quarries_in_Giza_G1382m.jpg"
+   },
+   {
+    "title": "File:Quarries in Giza G0631m.jpg",
+    "w": 2000,
+    "h": 1333,
+    "license": "CC BY-SA 3.0",
+    "artist": "JMCC1",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Quarries_in_Giza_G0631m.jpg/1920px-Quarries_in_Giza_G0631m.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Quarries_in_Giza_G0631m.jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (14794652632).jpg",
+    "w": 1920,
+    "h": 1080,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_Great_Pyramid_of_Giza_%2814794652632%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(14794652632).jpg"
+   },
+   {
+    "title": "File:Khafre's Pyramid at Giza (2428311384).jpg",
+    "w": 2592,
+    "h": 1944,
+    "license": "CC BY 2.0",
+    "artist": "Jerome Bon from Paris, France",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Khafre%27s_Pyramid_at_Giza_%282428311384%29.jpg/1920px-Khafre%27s_Pyramid_at_Giza_%282428311384%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khafre%27s_Pyramid_at_Giza_(2428311384).jpg"
+   },
+   {
+    "title": "File:Khafre's Pyramid at Giza (2427492641).jpg",
+    "w": 1944,
+    "h": 2592,
+    "license": "CC BY 2.0",
+    "artist": "Jerome Bon from Paris, France",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Khafre%27s_Pyramid_at_Giza_%282427492641%29.jpg/1920px-Khafre%27s_Pyramid_at_Giza_%282427492641%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khafre%27s_Pyramid_at_Giza_(2427492641).jpg"
+   }
+  ]
  },
  "05-01-0": {
-  "q": "ancient Egyptian quarry channels limestone",
-  "cands": []
+  "q": "unfinished quarry Egypt",
+  "cands": [
+   {
+    "title": "File:Niney-two foot obelisk still lying in the Assuan granite quarry at the first cataract, Egypt. (87) (1904) - front edited - TIMEA.jpg",
+    "w": 1024,
+    "h": 558,
+    "license": "CC BY-SA 2.5",
+    "artist": "Underwood & Underwood",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Niney-two_foot_obelisk_still_lying_in_the_Assuan_granite_quarry_at_the_first_cataract%2C_Egypt._%2887%29_%281904%29_-_front_edited_-_TIMEA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Niney-two_foot_obelisk_still_lying_in_the_Assuan_granite_quarry_at_the_first_cataract,_Egypt._(87)_(1904)_-_front_edited_-_TIMEA.jpg"
+   },
+   {
+    "title": "File:Aswan, Egypt UnfinishedObeliskAtQuarry 2007jan15. 98 byDanielCsorfoly.JPG",
+    "w": 1242,
+    "h": 1656,
+    "license": "Public domain",
+    "artist": "Daniel Csörföly",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Aswan%2C_Egypt_UnfinishedObeliskAtQuarry_2007jan15._98_byDanielCsorfoly.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Aswan,_Egypt_UnfinishedObeliskAtQuarry_2007jan15._98_byDanielCsorfoly.JPG"
+   },
+   {
+    "title": "File:Niney-two foot obelisk still lying in the Assuan granite quarry at the first cataract, Egypt. (87) (1904) - front - TIMEA.jpg",
+    "w": 1024,
+    "h": 558,
+    "license": "CC BY-SA 2.5",
+    "artist": "Underwood & Underwood",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Niney-two_foot_obelisk_still_lying_in_the_Assuan_granite_quarry_at_the_first_cataract%2C_Egypt._%2887%29_%281904%29_-_front_-_TIMEA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Niney-two_foot_obelisk_still_lying_in_the_Assuan_granite_quarry_at_the_first_cataract,_Egypt._(87)_(1904)_-_front_-_TIMEA.jpg"
+   },
+   {
+    "title": "File:Cantera del obelisco inacabado, Asuán, Egipto, 2022-04-01, DD 150.jpg",
+    "w": 8553,
+    "h": 5702,
+    "license": "CC BY-SA 4.0",
+    "artist": "Diego Delso",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cantera_del_obelisco_inacabado%2C_Asu%C3%A1n%2C_Egipto%2C_2022-04-01%2C_DD_150.jpg/1920px-Cantera_del_obelisco_inacabado%2C_Asu%C3%A1n%2C_Egipto%2C_2022-04-01%2C_DD_150.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cantera_del_obelisco_inacabado,_Asu%C3%A1n,_Egipto,_2022-04-01,_DD_150.jpg"
+   },
+   {
+    "title": "File:Cantera del obelisco inacabado, Asuán, Egipto, 2022-04-01, DD 151.jpg",
+    "w": 8664,
+    "h": 5776,
+    "license": "CC BY-SA 4.0",
+    "artist": "Diego Delso",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Cantera_del_obelisco_inacabado%2C_Asu%C3%A1n%2C_Egipto%2C_2022-04-01%2C_DD_151.jpg/1920px-Cantera_del_obelisco_inacabado%2C_Asu%C3%A1n%2C_Egipto%2C_2022-04-01%2C_DD_151.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cantera_del_obelisco_inacabado,_Asu%C3%A1n,_Egipto,_2022-04-01,_DD_151.jpg"
+   },
+   {
+    "title": "File:Niney-two foot obelisk still lying in the Assuan granite quarry at the first cataract, Egypt. (87) (1904) - front - TIMEA (cropped).jpg",
+    "w": 426,
+    "h": 426,
+    "license": "CC BY-SA 2.5",
+    "artist": "Underwood & Underwood",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Niney-two_foot_obelisk_still_lying_in_the_Assuan_granite_quarry_at_the_first_cataract%2C_Egypt._%2887%29_%281904%29_-_front_-_TIMEA_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Niney-two_foot_obelisk_still_lying_in_the_Assuan_granite_quarry_at_the_first_cataract,_Egypt._(87)_(1904)_-_front_-_TIMEA_(cropped).jpg"
+   }
+  ]
  },
  "05-02-0": {
   "q": "Great Pyramid core blocks mortar",
@@ -1615,8 +1955,63 @@
   ]
  },
  "06-02-0": {
-  "q": "dolerite pounder Aswan",
-  "cands": []
+  "q": "tool marks limestone Egypt",
+  "cands": [
+   {
+    "title": "File:Hieratic ostracon with an inventory, limestone - Museo Egizio (Turin) C 2169 p02.jpg",
+    "w": 8256,
+    "h": 5504,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hieratic_ostracon_with_an_inventory%2C_limestone_-_Museo_Egizio_%28Turin%29_C_2169_p02.jpg/1920px-Hieratic_ostracon_with_an_inventory%2C_limestone_-_Museo_Egizio_%28Turin%29_C_2169_p02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hieratic_ostracon_with_an_inventory,_limestone_-_Museo_Egizio_(Turin)_C_2169_p02.jpg"
+   },
+   {
+    "title": "File:Hieratic ostracon with an inventory, limestone - Museo Egizio (Turin) C 2169 p03.jpg",
+    "w": 8256,
+    "h": 5504,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Hieratic_ostracon_with_an_inventory%2C_limestone_-_Museo_Egizio_%28Turin%29_C_2169_p03.jpg/1920px-Hieratic_ostracon_with_an_inventory%2C_limestone_-_Museo_Egizio_%28Turin%29_C_2169_p03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hieratic_ostracon_with_an_inventory,_limestone_-_Museo_Egizio_(Turin)_C_2169_p03.jpg"
+   },
+   {
+    "title": "File:Hieratic ostracon with an inventory, limestone - Museo Egizio (Turin) C 2169 p01.jpg",
+    "w": 8256,
+    "h": 5504,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Hieratic_ostracon_with_an_inventory%2C_limestone_-_Museo_Egizio_%28Turin%29_C_2169_p01.jpg/1920px-Hieratic_ostracon_with_an_inventory%2C_limestone_-_Museo_Egizio_%28Turin%29_C_2169_p01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hieratic_ostracon_with_an_inventory,_limestone_-_Museo_Egizio_(Turin)_C_2169_p01.jpg"
+   },
+   {
+    "title": "File:Limestone Statue of a Striding Man.jpg",
+    "w": 612,
+    "h": 612,
+    "license": "CC0",
+    "artist": "akhenatenator",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Limestone_Statue_of_a_Striding_Man.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Limestone_Statue_of_a_Striding_Man.jpg"
+   },
+   {
+    "title": "File:Ostracon inscribed with identity marks, clay - Museo Egizio, Turin S 6945 p01.jpg",
+    "w": 7360,
+    "h": 4912,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ostracon_inscribed_with_identity_marks%2C_clay_-_Museo_Egizio%2C_Turin_S_6945_p01.jpg/1920px-Ostracon_inscribed_with_identity_marks%2C_clay_-_Museo_Egizio%2C_Turin_S_6945_p01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ostracon_inscribed_with_identity_marks,_clay_-_Museo_Egizio,_Turin_S_6945_p01.jpg"
+   },
+   {
+    "title": "File:Ostracon inscribed with identity marks, clay - Museo Egizio, Turin P 1374 p01.jpg",
+    "w": 7360,
+    "h": 4912,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ostracon_inscribed_with_identity_marks%2C_clay_-_Museo_Egizio%2C_Turin_P_1374_p01.jpg/1920px-Ostracon_inscribed_with_identity_marks%2C_clay_-_Museo_Egizio%2C_Turin_P_1374_p01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ostracon_inscribed_with_identity_marks,_clay_-_Museo_Egizio,_Turin_P_1374_p01.jpg"
+   }
+  ]
  },
  "06-03-1": {
   "q": "King's Chamber sarcophagus Great Pyramid",
@@ -2033,24 +2428,244 @@
   ]
  },
  "08-01-0": {
-  "q": "Wadi al-Jarf anchors",
+  "q": "Wadi al-Jarf",
   "cands": []
  },
  "08-03-0": {
-  "q": "Wadi al-Jarf papyrus Egyptian Museum",
-  "cands": []
+  "q": "Merer papyrus Egyptian Museum",
+  "cands": [
+   {
+    "title": "File:Papyrus. Hieratischer Papyrus. No. III, Lin. 108-180. (jetzt im K. Museum zu Berlin.) (NYPL b14291191-44341).jpg",
+    "w": 5032,
+    "h": 6299,
+    "license": "Public domain",
+    "artist": "Scan by NYPL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Papyrus._Hieratischer_Papyrus._No._III%2C_Lin._108-180._%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44341%29.jpg/1920px-Papyrus._Hieratischer_Papyrus._No._III%2C_Lin._108-180._%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44341%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus._Hieratischer_Papyrus._No._III,_Lin._108-180._(jetzt_im_K._Museum_zu_Berlin.)_(NYPL_b14291191-44341).jpg"
+   },
+   {
+    "title": "File:Papyrus. Hieratischer Papyrus. No. III, Lin. 1-107. (jetzt im K. Museum zu Berlin.) (NYPL b14291191-44340).tiff",
+    "w": 5048,
+    "h": 6299,
+    "license": "Public domain",
+    "artist": "Scan by NYPL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Papyrus._Hieratischer_Papyrus._No._III%2C_Lin._1-107._%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44340%29.tiff/lossy-page1-1920px-Papyrus._Hieratischer_Papyrus._No._III%2C_Lin._1-107._%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44340%29.tiff.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus._Hieratischer_Papyrus._No._III,_Lin._1-107._(jetzt_im_K._Museum_zu_Berlin.)_(NYPL_b14291191-44340).tiff"
+   },
+   {
+    "title": "File:Papyrus. Hieratischer Papyrus. No. I, Lin. 154-234. (jetzt im K. Museum zu Berlin.) (NYPL b14291191-44335).jpg",
+    "w": 6299,
+    "h": 5040,
+    "license": "Public domain",
+    "artist": "Scan by NYPL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Papyrus._Hieratischer_Papyrus._No._I%2C_Lin._154-234._%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44335%29.jpg/1920px-Papyrus._Hieratischer_Papyrus._No._I%2C_Lin._154-234._%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44335%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus._Hieratischer_Papyrus._No._I,_Lin._154-234._(jetzt_im_K._Museum_zu_Berlin.)_(NYPL_b14291191-44335).jpg"
+   },
+   {
+    "title": "File:Papyrus. Hieratischer Papyrus. No. I, Lin. 235-311.(jetzt im K. Museum zu Berlin.) (NYPL b14291191-44336).tiff",
+    "w": 6299,
+    "h": 5040,
+    "license": "Public domain",
+    "artist": "Scan by NYPL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Papyrus._Hieratischer_Papyrus._No._I%2C_Lin._235-311.%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44336%29.tiff/lossy-page1-1920px-Papyrus._Hieratischer_Papyrus._No._I%2C_Lin._235-311.%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44336%29.tiff.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus._Hieratischer_Papyrus._No._I,_Lin._235-311.(jetzt_im_K._Museum_zu_Berlin.)_(NYPL_b14291191-44336).tiff"
+   },
+   {
+    "title": "File:Papyrus. Hieratischer Papyrus. No. I, Lin. 154-234. (jetzt im K. Museum zu Berlin.) (NYPL b14291191-44335).tiff",
+    "w": 6299,
+    "h": 5040,
+    "license": "Public domain",
+    "artist": "Scan by NYPL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Papyrus._Hieratischer_Papyrus._No._I%2C_Lin._154-234._%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44335%29.tiff/lossy-page1-1920px-Papyrus._Hieratischer_Papyrus._No._I%2C_Lin._154-234._%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44335%29.tiff.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus._Hieratischer_Papyrus._No._I,_Lin._154-234._(jetzt_im_K._Museum_zu_Berlin.)_(NYPL_b14291191-44335).tiff"
+   },
+   {
+    "title": "File:Papyrus. Hieratischer Papyrus. No. III, Lin. 1-107. (jetzt im K. Museum zu Berlin.) (NYPL b14291191-44340).jpg",
+    "w": 5048,
+    "h": 6299,
+    "license": "Public domain",
+    "artist": "Scan by NYPL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Papyrus._Hieratischer_Papyrus._No._III%2C_Lin._1-107._%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44340%29.jpg/1920px-Papyrus._Hieratischer_Papyrus._No._III%2C_Lin._1-107._%28jetzt_im_K._Museum_zu_Berlin.%29_%28NYPL_b14291191-44340%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus._Hieratischer_Papyrus._No._III,_Lin._1-107._(jetzt_im_K._Museum_zu_Berlin.)_(NYPL_b14291191-44340).jpg"
+   }
+  ]
  },
  "08-04-0": {
-  "q": "Papyrus Jarf hieratic",
-  "cands": []
+  "q": "hieratic papyrus",
+  "cands": [
+   {
+    "title": "File:Edwin Smith Papyrus v2.jpg",
+    "w": 2550,
+    "h": 1954,
+    "license": "Public domain",
+    "artist": "Jeff Dahl",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Edwin_Smith_Papyrus_v2.jpg/1920px-Edwin_Smith_Papyrus_v2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edwin_Smith_Papyrus_v2.jpg"
+   },
+   {
+    "title": "File:Papyrus Berlin 7809 (recto).jpg",
+    "w": 1638,
+    "h": 1181,
+    "license": "CC BY-SA 4.0",
+    "artist": "Unknown authorUnknown author",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Papyrus_Berlin_7809_%28recto%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_Berlin_7809_(recto).jpg"
+   },
+   {
+    "title": "File:Hieratic papyrus Petrie Museum.jpg",
+    "w": 3809,
+    "h": 3913,
+    "license": "CC BY-SA 3.0",
+    "artist": "BabelStone",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hieratic_papyrus_Petrie_Museum.jpg/1920px-Hieratic_papyrus_Petrie_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hieratic_papyrus_Petrie_Museum.jpg"
+   },
+   {
+    "title": "File:Hieratic Papyrus fragment MET O.C.3569 EGDP015269.jpg",
+    "w": 1741,
+    "h": 2000,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Hieratic_Papyrus_fragment_MET_O.C.3569_EGDP015269.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hieratic_Papyrus_fragment_MET_O.C.3569_EGDP015269.jpg"
+   },
+   {
+    "title": "File:Hieratic Papyrus fragment MET O.C.3569 EGDP015270.jpg",
+    "w": 1741,
+    "h": 2000,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Hieratic_Papyrus_fragment_MET_O.C.3569_EGDP015270.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hieratic_Papyrus_fragment_MET_O.C.3569_EGDP015270.jpg"
+   },
+   {
+    "title": "File:Part of the Book of Breathing, Hieratic papyrus, probably from Thebes, Egypt. Ptolemaic period, 323-30 BCE. Neues Museum, Berlin.jpg",
+    "w": 5366,
+    "h": 2967,
+    "license": "CC BY-SA 4.0",
+    "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Part_of_the_Book_of_Breathing%2C_Hieratic_papyrus%2C_probably_from_Thebes%2C_Egypt._Ptolemaic_period%2C_323-30_BCE._Neues_Museum%2C_Berlin.jpg/1920px-Part_of_the_Book_of_Breathing%2C_Hieratic_papyrus%2C_probably_from_Thebes%2C_Egypt._Ptolemaic_period%2C_323-30_BCE._Neues_Museum%2C_Berlin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Part_of_the_Book_of_Breathing,_Hieratic_papyrus,_probably_from_Thebes,_Egypt._Ptolemaic_period,_323-30_BCE._Neues_Museum,_Berlin.jpg"
+   }
+  ]
  },
  "09-00-0": {
-  "q": "Papyrus Jarf A Diary of Merer",
-  "cands": []
+  "q": "Diary of Merer",
+  "cands": [
+   {
+    "title": "File:Cover of the diary of Anne Frank.jpg",
+    "w": 450,
+    "h": 427,
+    "license": "Public domain",
+    "artist": "AnonymousUnknown author",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Cover_of_the_diary_of_Anne_Frank.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cover_of_the_diary_of_Anne_Frank.jpg"
+   },
+   {
+    "title": "File:Diary of Michael Shiner page 60 the white carpenters made the black caulkers quick work.jpg",
+    "w": 400,
+    "h": 552,
+    "license": "Public domain",
+    "artist": "Michael Shiner (1805 -1880 ) Diary, page 60 dated 1835, Collection of the Library of Congress",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Diary_of_Michael_Shiner_page_60_the_white_carpenters_made_the_black_caulkers_quick_work.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Diary_of_Michael_Shiner_page_60_the_white_carpenters_made_the_black_caulkers_quick_work.jpg"
+   },
+   {
+    "title": "File:Khalsa Darbar record of the Sikh Empire, consisting of the daily diary of Fakir Syed Nooruddin.jpg",
+    "w": 1399,
+    "h": 933,
+    "license": "Public domain",
+    "artist": "Unknown scribe [possibly Fakir Syed Nooruddin himself?]. Photographs taken by Tahir Iqbal.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Khalsa_Darbar_record_of_the_Sikh_Empire%2C_consisting_of_the_daily_diary_of_Fakir_Syed_Nooruddin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khalsa_Darbar_record_of_the_Sikh_Empire,_consisting_of_the_daily_diary_of_Fakir_Syed_Nooruddin.jpg"
+   },
+   {
+    "title": "File:Cover of the diary of Anne Frank 2.jpg",
+    "w": 1225,
+    "h": 1378,
+    "license": "Public domain",
+    "artist": "AnonymousUnknown author",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Cover_of_the_diary_of_Anne_Frank_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cover_of_the_diary_of_Anne_Frank_2.jpg"
+   },
+   {
+    "title": "File:Elizabeth Coatsworth - The Sun's Diary (page 20 crop)B.jpg",
+    "w": 2082,
+    "h": 2061,
+    "license": "Public domain",
+    "artist": "Elizabeth Coatsworth",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_20_crop%29B.jpg/1920px-Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_20_crop%29B.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Coatsworth_-_The_Sun%27s_Diary_(page_20_crop)B.jpg"
+   },
+   {
+    "title": "File:Elizabeth Coatsworth - The Sun's Diary (page 88 crop)B.jpg",
+    "w": 2110,
+    "h": 2108,
+    "license": "Public domain",
+    "artist": "Elizabeth Coatsworth",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_88_crop%29B.jpg/1920px-Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_88_crop%29B.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Coatsworth_-_The_Sun%27s_Diary_(page_88_crop)B.jpg"
+   }
+  ]
  },
  "09-01-0": {
-  "q": "Diary of Merer hieratic text",
-  "cands": []
+  "q": "hieratic script papyrus",
+  "cands": [
+   {
+    "title": "File:Edwin Smith Papyrus v2.jpg",
+    "w": 2550,
+    "h": 1954,
+    "license": "Public domain",
+    "artist": "Jeff Dahl",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Edwin_Smith_Papyrus_v2.jpg/1920px-Edwin_Smith_Papyrus_v2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edwin_Smith_Papyrus_v2.jpg"
+   },
+   {
+    "title": "File:Letter written in hieratic script on papyrus MET DP234741.jpg",
+    "w": 3913,
+    "h": 2209,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Letter_written_in_hieratic_script_on_papyrus_MET_DP234741.jpg/1920px-Letter_written_in_hieratic_script_on_papyrus_MET_DP234741.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Letter_written_in_hieratic_script_on_papyrus_MET_DP234741.jpg"
+   },
+   {
+    "title": "File:Hieratic papyrus Petrie Museum.jpg",
+    "w": 3809,
+    "h": 3913,
+    "license": "CC BY-SA 3.0",
+    "artist": "BabelStone",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hieratic_papyrus_Petrie_Museum.jpg/1920px-Hieratic_papyrus_Petrie_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hieratic_papyrus_Petrie_Museum.jpg"
+   },
+   {
+    "title": "File:Papyrus Prisse part II. Kagemni-hiero script.jpg",
+    "w": 2593,
+    "h": 1029,
+    "license": "CC0",
+    "artist": "Zemanst",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Papyrus_Prisse_part_II._Kagemni-hiero_script.jpg/1920px-Papyrus_Prisse_part_II._Kagemni-hiero_script.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_Prisse_part_II._Kagemni-hiero_script.jpg"
+   },
+   {
+    "title": "File:Prisse papyrus (The S.S. Teacher's Edition-The Holy Bible - Plate IV).jpg",
+    "w": 921,
+    "h": 691,
+    "license": "Public domain",
+    "artist": "",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Prisse_papyrus_%28The_S.S._Teacher%27s_Edition-The_Holy_Bible_-_Plate_IV%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Prisse_papyrus_(The_S.S._Teacher%27s_Edition-The_Holy_Bible_-_Plate_IV).jpg"
+   },
+   {
+    "title": "File:Geography 032 - Turin Papyrus Map.jpg",
+    "w": 1920,
+    "h": 756,
+    "license": "Public domain",
+    "artist": "BioKnowlogy",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Geography_032_-_Turin_Papyrus_Map.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Geography_032_-_Turin_Papyrus_Map.jpg"
+   }
+  ]
  },
  "09-02-1": {
   "q": "Egyptian model boat Middle Kingdom museum",
@@ -2321,8 +2936,63 @@
   ]
  },
  "10-05-0": {
-  "q": "Djehutihotep colossus transport sledge",
-  "cands": []
+  "q": "Djehutihotep",
+  "cands": [
+   {
+    "title": "File:Djehutihotep II.jpg",
+    "w": 345,
+    "h": 489,
+    "license": "Public domain",
+    "artist": "Newberry, Percy E.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Djehutihotep_II.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Djehutihotep_II.jpg"
+   },
+   {
+    "title": "File:The sister of Djehutihotep II.jpg",
+    "w": 842,
+    "h": 660,
+    "license": "Public domain",
+    "artist": "Newberry, Percy E.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/The_sister_of_Djehutihotep_II.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_sister_of_Djehutihotep_II.jpg"
+   },
+   {
+    "title": "File:The daughters of Djehutihotep II.jpg",
+    "w": 1173,
+    "h": 866,
+    "license": "Public domain",
+    "artist": "Newberry, Percy E.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/The_daughters_of_Djehutihotep_II.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_daughters_of_Djehutihotep_II.jpg"
+   },
+   {
+    "title": "File:Plan of Tomb of Djehutihotep II.jpg",
+    "w": 879,
+    "h": 874,
+    "license": "Public domain",
+    "artist": "Newberry, Percy E.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Plan_of_Tomb_of_Djehutihotep_II.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Plan_of_Tomb_of_Djehutihotep_II.jpg"
+   },
+   {
+    "title": "File:Djehutihotep jamb Florence.JPG",
+    "w": 736,
+    "h": 1832,
+    "license": "CC BY-SA 3.0",
+    "artist": "Khruner",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Djehutihotep_jamb_Florence.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Djehutihotep_jamb_Florence.JPG"
+   },
+   {
+    "title": "File:Details of column of Tomb of Djehutihotep II.jpg",
+    "w": 887,
+    "h": 1139,
+    "license": "Public domain",
+    "artist": "Newberry, Percy E.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Details_of_column_of_Tomb_of_Djehutihotep_II.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Details_of_column_of_Tomb_of_Djehutihotep_II.jpg"
+   }
+  ]
  },
  "11-00-0": {
   "q": "Great Pyramid looking up side",
@@ -2382,5 +3052,2300 @@
     "page": "https://commons.wikimedia.org/wiki/File:London_King%27s_Cross_Station_-_platforms_5,_6,_7_and_8.jpg"
    }
   ]
+ },
+ "11-02-1": {
+  "q": "Herodotus bust",
+  "cands": [
+   {
+    "title": "File:Bust of Herodotus in Palazzo Massimo (Rome).JPG",
+    "w": 4000,
+    "h": 6016,
+    "license": "CC BY-SA 4.0",
+    "artist": "Livioandronico2013",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bust_of_Herodotus_in_Palazzo_Massimo_%28Rome%29.JPG/1920px-Bust_of_Herodotus_in_Palazzo_Massimo_%28Rome%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Herodotus_in_Palazzo_Massimo_(Rome).JPG"
+   },
+   {
+    "title": "File:2018 Cameron Gallery - Bust of Herodotus (clipping).jpg",
+    "w": 2643,
+    "h": 5251,
+    "license": "CC BY-SA 4.0",
+    "artist": "Andrey Korzun",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/2018_Cameron_Gallery_-_Bust_of_Herodotus_%28clipping%29.jpg/1920px-2018_Cameron_Gallery_-_Bust_of_Herodotus_%28clipping%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2018_Cameron_Gallery_-_Bust_of_Herodotus_(clipping).jpg"
+   },
+   {
+    "title": "File:Herodotus-bust-noBG.png",
+    "w": 446,
+    "h": 559,
+    "license": "CC0",
+    "artist": "Metropolitan Museum of Art",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Herodotus-bust-noBG.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Herodotus-bust-noBG.png"
+   },
+   {
+    "title": "File:Bust of Herodotus (8590559695).jpg",
+    "w": 3456,
+    "h": 2304,
+    "license": "CC BY 2.0",
+    "artist": "Bradley  Weber",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bust_of_Herodotus_%288590559695%29.jpg/1920px-Bust_of_Herodotus_%288590559695%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Herodotus_(8590559695).jpg"
+   },
+   {
+    "title": "File:2018 Cameron Gallery - Bust of Herodotus.jpg",
+    "w": 3808,
+    "h": 6000,
+    "license": "CC BY-SA 4.0",
+    "artist": "Andrey Korzun",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2018_Cameron_Gallery_-_Bust_of_Herodotus.jpg/1920px-2018_Cameron_Gallery_-_Bust_of_Herodotus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2018_Cameron_Gallery_-_Bust_of_Herodotus.jpg"
+   },
+   {
+    "title": "File:Bust of Herodotus-Ancient Roman busts in the Neues Museum.jpg",
+    "w": 732,
+    "h": 1280,
+    "license": "CC BY-SA 4.0",
+    "artist": "Yair Haklai",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Bust_of_Herodotus-Ancient_Roman_busts_in_the_Neues_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Herodotus-Ancient_Roman_busts_in_the_Neues_Museum.jpg"
+   }
+  ]
+ },
+ "11-05-0": {
+  "q": "Hatnub quarry",
+  "cands": [
+   {
+    "title": "File:Hatnub main quarry.jpg",
+    "w": 3648,
+    "h": 2736,
+    "license": "CC BY-SA 2.0",
+    "artist": "Hannah Pethen",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Hatnub_main_quarry.jpg/1920px-Hatnub_main_quarry.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hatnub_main_quarry.jpg"
+   },
+   {
+    "title": "File:Merenre Hatnub (Nemtyemsaf).png",
+    "w": 246,
+    "h": 378,
+    "license": "Public domain",
+    "artist": "Rudolf Anthes  (1896 - 1985)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Merenre_Hatnub_%28Nemtyemsaf%29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Merenre_Hatnub_(Nemtyemsaf).png"
+   },
+   {
+    "title": "File:Merenre Hatnub.png",
+    "w": 312,
+    "h": 262,
+    "license": "Public domain",
+    "artist": "Rudolf Anthes  (1896 - 1985)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Merenre_Hatnub.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Merenre_Hatnub.png"
+   },
+   {
+    "title": "File:Seated portrait statue of the treasurer Sobekhotep as scribe 01.jpg",
+    "w": 3250,
+    "h": 5056,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Seated_portrait_statue_of_the_treasurer_Sobekhotep_as_scribe_01.jpg/1920px-Seated_portrait_statue_of_the_treasurer_Sobekhotep_as_scribe_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_portrait_statue_of_the_treasurer_Sobekhotep_as_scribe_01.jpg"
+   },
+   {
+    "title": "File:Seated portrait statue of the treasurer Sobekhotep as scribe 02.jpg",
+    "w": 3569,
+    "h": 5353,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Seated_portrait_statue_of_the_treasurer_Sobekhotep_as_scribe_02.jpg/1920px-Seated_portrait_statue_of_the_treasurer_Sobekhotep_as_scribe_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_portrait_statue_of_the_treasurer_Sobekhotep_as_scribe_02.jpg"
+   }
+  ]
+ },
+ "11-06-0": {
+  "q": "Menkaure pyramid granite casing",
+  "cands": [
+   {
+    "title": "File:Pyramid of Menkaure vice versa.jpg",
+    "w": 4096,
+    "h": 4096,
+    "license": "CC BY-SA 4.0",
+    "artist": "Bilal Detailz",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Pyramid_of_Menkaure_vice_versa.jpg/1920px-Pyramid_of_Menkaure_vice_versa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Menkaure_vice_versa.jpg"
+   },
+   {
+    "title": "File:Gizeh Mykerinos 09.JPG",
+    "w": 2048,
+    "h": 1536,
+    "license": "Public domain",
+    "artist": "Sebi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gizeh_Mykerinos_09.JPG/1920px-Gizeh_Mykerinos_09.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Gizeh_Mykerinos_09.JPG"
+   },
+   {
+    "title": "File:The path leads toward the smallest of the pyramids.jpg",
+    "w": 5616,
+    "h": 3744,
+    "license": "CC BY-SA 4.0",
+    "artist": "Mohamedibrahem2025",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_path_leads_toward_the_smallest_of_the_pyramids.jpg/1920px-The_path_leads_toward_the_smallest_of_the_pyramids.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_path_leads_toward_the_smallest_of_the_pyramids.jpg"
+   }
+  ]
+ },
+ "12-00-0": {
+  "q": "Great Pyramid entrance north face chevrons",
+  "cands": [
+   {
+    "title": "File:North Face Corridor, Great Pyramid, muography.webp",
+    "w": 1349,
+    "h": 643,
+    "license": "CC BY 4.0",
+    "artist": "Sébastien Procureur et al.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/North_Face_Corridor%2C_Great_Pyramid%2C_muography.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:North_Face_Corridor,_Great_Pyramid,_muography.webp"
+   }
+  ]
+ },
+ "12-01-0": {
+  "q": "Great Pyramid descending passage",
+  "cands": [
+   {
+    "title": "File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14823042753).jpg",
+    "w": 3787,
+    "h": 2425,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814823042753%29.jpg/1920px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814823042753%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14823042753).jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14797814994).jpg",
+    "w": 3522,
+    "h": 2300,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814797814994%29.jpg/1920px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814797814994%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14797814994).jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (14794652632).jpg",
+    "w": 1920,
+    "h": 1080,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_Great_Pyramid_of_Giza_%2814794652632%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(14794652632).jpg"
+   },
+   {
+    "title": "File:The Entrance to Great Pyramid by Boston Public Library.jpg",
+    "w": 1500,
+    "h": 1301,
+    "license": "Public domain",
+    "artist": "William Vaughn Tupper\n\nFlickr uploader BPL",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/The_Entrance_to_Great_Pyramid_by_Boston_Public_Library.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Entrance_to_Great_Pyramid_by_Boston_Public_Library.jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14793442184).jpg",
+    "w": 4288,
+    "h": 2848,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg/1920px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14793442184).jpg"
+   },
+   {
+    "title": "File:Pyramid of Cheops (14793427384).jpg",
+    "w": 4288,
+    "h": 2848,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Pyramid_of_Cheops_%2814793427384%29.jpg/1920px-Pyramid_of_Cheops_%2814793427384%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Cheops_(14793427384).jpg"
+   }
+  ]
+ },
+ "12-02-0": {
+  "q": "Queen's Chamber Great Pyramid",
+  "cands": [
+   {
+    "title": "File:East-West cut view of the Great Pyramid and front view of the North face Chevron area.png",
+    "w": 949,
+    "h": 459,
+    "license": "CC BY 4.0",
+    "artist": "Sébastien Procureur, Kunihiro Morishima, Mitsuaki Kuno, Yuta Manabe, Nobuko Kitagawa, Akira Nishio, Hector Gomez, David ",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/East-West_cut_view_of_the_Great_Pyramid_and_front_view_of_the_North_face_Chevron_area.png",
+    "page": "https://commons.wikimedia.org/wiki/File:East-West_cut_view_of_the_Great_Pyramid_and_front_view_of_the_North_face_Chevron_area.png"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14823042753).jpg",
+    "w": 3787,
+    "h": 2425,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814823042753%29.jpg/1920px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814823042753%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14823042753).jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14797814994).jpg",
+    "w": 3522,
+    "h": 2300,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814797814994%29.jpg/1920px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814797814994%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14797814994).jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (14794652632).jpg",
+    "w": 1920,
+    "h": 1080,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_Great_Pyramid_of_Giza_%2814794652632%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(14794652632).jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14793442184).jpg",
+    "w": 4288,
+    "h": 2848,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg/1920px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14793442184).jpg"
+   },
+   {
+    "title": "File:Chambre-reine-kheops.jpg",
+    "w": 1668,
+    "h": 2300,
+    "license": "CC BY 2.5",
+    "artist": "MONNIER Franck (monnierfranck@hotmail.com)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Chambre-reine-kheops.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chambre-reine-kheops.jpg"
+   }
+  ]
+ },
+ "12-03-0": {
+  "q": "Grand Gallery Great Pyramid",
+  "cands": [
+   {
+    "title": "File:Great Pyramid of Giza Grand Gallery.jpg",
+    "w": 3264,
+    "h": 2448,
+    "license": "CC BY-SA 4.0",
+    "artist": "Keith Adler",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Great_Pyramid_of_Giza_Grand_Gallery.jpg/1920px-Great_Pyramid_of_Giza_Grand_Gallery.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_Grand_Gallery.jpg"
+   },
+   {
+    "title": "File:Starting to climb the Grand Gallery, inside the Great Pyramid 1984 (50536331752).jpg",
+    "w": 987,
+    "h": 1543,
+    "license": "CC BY 2.0",
+    "artist": "Mike McBey",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Starting_to_climb_the_Grand_Gallery%2C_inside_the_Great_Pyramid_1984_%2850536331752%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Starting_to_climb_the_Grand_Gallery,_inside_the_Great_Pyramid_1984_(50536331752).jpg"
+   },
+   {
+    "title": "File:Looking upwards, along the Grand Gallery, inside the Great Pyramid 1984 (50535456558).jpg",
+    "w": 2006,
+    "h": 1400,
+    "license": "CC BY 2.0",
+    "artist": "Mike McBey",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Looking_upwards%2C_along_the_Grand_Gallery%2C_inside_the_Great_Pyramid_1984_%2850535456558%29.jpg/1920px-Looking_upwards%2C_along_the_Grand_Gallery%2C_inside_the_Great_Pyramid_1984_%2850535456558%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Looking_upwards,_along_the_Grand_Gallery,_inside_the_Great_Pyramid_1984_(50535456558).jpg"
+   },
+   {
+    "title": "File:By ovedc - Interior of the Great Pyramid - 09.jpg",
+    "w": 2988,
+    "h": 5312,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ovedc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/By_ovedc_-_Interior_of_the_Great_Pyramid_-_09.jpg/1920px-By_ovedc_-_Interior_of_the_Great_Pyramid_-_09.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Interior_of_the_Great_Pyramid_-_09.jpg"
+   },
+   {
+    "title": "File:By ovedc - Interior of the Great Pyramid - 06.jpg",
+    "w": 2988,
+    "h": 5312,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ovedc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/By_ovedc_-_Interior_of_the_Great_Pyramid_-_06.jpg/1920px-By_ovedc_-_Interior_of_the_Great_Pyramid_-_06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Interior_of_the_Great_Pyramid_-_06.jpg"
+   },
+   {
+    "title": "File:By ovedc - Interior of the Great Pyramid - 07.jpg",
+    "w": 5312,
+    "h": 2988,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ovedc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/By_ovedc_-_Interior_of_the_Great_Pyramid_-_07.jpg/1920px-By_ovedc_-_Interior_of_the_Great_Pyramid_-_07.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Interior_of_the_Great_Pyramid_-_07.jpg"
+   }
+  ]
+ },
+ "12-04-0": {
+  "q": "King's Chamber Great Pyramid sarcophagus",
+  "cands": [
+   {
+    "title": "File:Khufu Pyramid - King's Chamber.jpg",
+    "w": 1800,
+    "h": 1200,
+    "license": "CC BY 2.0",
+    "artist": "Andrew Currie",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Khufu_Pyramid_-_King%27s_Chamber.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khufu_Pyramid_-_King%27s_Chamber.jpg"
+   },
+   {
+    "title": "File:At the centre of the Great Pyramid (38515178320).jpg",
+    "w": 1824,
+    "h": 1013,
+    "license": "CC BY 2.0",
+    "artist": "Mike McBey",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/At_the_centre_of_the_Great_Pyramid_%2838515178320%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:At_the_centre_of_the_Great_Pyramid_(38515178320).jpg"
+   },
+   {
+    "title": "File:At the centre of the Great Pyramid (47315820161).jpg",
+    "w": 4747,
+    "h": 2851,
+    "license": "CC BY 2.0",
+    "artist": "Mike McBey",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/At_the_centre_of_the_Great_Pyramid_%2847315820161%29.jpg/1920px-At_the_centre_of_the_Great_Pyramid_%2847315820161%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:At_the_centre_of_the_Great_Pyramid_(47315820161).jpg"
+   },
+   {
+    "title": "File:Great Pyramid Air Shaft (39752498153).jpg",
+    "w": 667,
+    "h": 500,
+    "license": "CC BY 2.0",
+    "artist": "Vincent Brown",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Great_Pyramid_Air_Shaft_%2839752498153%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_Air_Shaft_(39752498153).jpg"
+   },
+   {
+    "title": "File:Kheops-chambre-roi-maths.jpg",
+    "w": 1700,
+    "h": 1356,
+    "license": "Public domain",
+    "artist": "franck Monnier",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Kheops-chambre-roi-maths.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kheops-chambre-roi-maths.jpg"
+   },
+   {
+    "title": "File:Kheops-chambre-roi.jpg",
+    "w": 1543,
+    "h": 2347,
+    "license": "CC BY 2.5",
+    "artist": "MONNIER Franck (monnierfranck@hotmail.com)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Kheops-chambre-roi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kheops-chambre-roi.jpg"
+   }
+  ]
+ },
+ "12-05-0": {
+  "q": "King's Chamber air shaft",
+  "cands": [
+   {
+    "title": "File:Great Pyramid Air Shaft (39752498153).jpg",
+    "w": 667,
+    "h": 500,
+    "license": "CC BY 2.0",
+    "artist": "Vincent Brown",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Great_Pyramid_Air_Shaft_%2839752498153%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_Air_Shaft_(39752498153).jpg"
+   },
+   {
+    "title": "File:Zangaki. 0752. Entrance to Pyramid.jpg",
+    "w": 1500,
+    "h": 1296,
+    "license": "Public domain",
+    "artist": "William Vaughn Tupper\n\nFlickr uploader BPL",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Zangaki._0752._Entrance_to_Pyramid.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Zangaki._0752._Entrance_to_Pyramid.jpg"
+   }
+  ]
+ },
+ "12-06-0": {
+  "q": "Khufu cartouche",
+  "cands": [
+   {
+    "title": "File:Khufu Wadi Maghara RIGHT.png",
+    "w": 388,
+    "h": 202,
+    "license": "Public domain",
+    "artist": "Karl Richard Lepsius (1810 – 1884) source availabe online copyright-free see p. 2, a.b",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Khufu_Wadi_Maghara_RIGHT.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Khufu_Wadi_Maghara_RIGHT.png"
+   },
+   {
+    "title": "File:Khufu Wadi Maghara.png",
+    "w": 1086,
+    "h": 395,
+    "license": "Public domain",
+    "artist": "Karl Richard Lepsius (1810 – 1884) source availabe online copyright-free see p. 2, a.b",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Khufu_Wadi_Maghara.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Khufu_Wadi_Maghara.png"
+   },
+   {
+    "title": "File:Khufu Wadi Maghara LEFT.png",
+    "w": 300,
+    "h": 238,
+    "license": "Public domain",
+    "artist": "Karl Richard Lepsius (1810 – 1884) source availabe online copyright-free see p. 2, a.b",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Khufu_Wadi_Maghara_LEFT.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Khufu_Wadi_Maghara_LEFT.png"
+   },
+   {
+    "title": "File:Khufu seal.jpg",
+    "w": 922,
+    "h": 534,
+    "license": "CC BY-SA 3.0",
+    "artist": "Iry-Hor",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Khufu_seal.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khufu_seal.jpg"
+   },
+   {
+    "title": "File:LSR Pharao - Cheops Kartusche.jpg",
+    "w": 2277,
+    "h": 3894,
+    "license": "CC BY-SA 4.0",
+    "artist": "Wolfgang Sauber",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/LSR_Pharao_-_Cheops_Kartusche.jpg/1920px-LSR_Pharao_-_Cheops_Kartusche.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LSR_Pharao_-_Cheops_Kartusche.jpg"
+   },
+   {
+    "title": "File:Lion khufu.jpg",
+    "w": 1341,
+    "h": 753,
+    "license": "CC BY-SA 3.0",
+    "artist": "Mikerin",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lion_khufu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lion_khufu.jpg"
+   }
+  ]
+ },
+ "13-00-0": {
+  "q": "Heit el-Ghurab",
+  "cands": [
+   {
+    "title": "File:Heit el-Ghurab.png",
+    "w": 504,
+    "h": 365,
+    "license": "CC BY 4.0",
+    "artist": "Google Earth",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Heit_el-Ghurab.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Heit_el-Ghurab.png"
+   },
+   {
+    "title": "File:Southern Dyke-Vyse1837.jpg",
+    "w": 841,
+    "h": 575,
+    "license": "Public domain",
+    "artist": "Howard Vyse",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Southern_Dyke-Vyse1837.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Southern_Dyke-Vyse1837.jpg"
+   },
+   {
+    "title": "File:Menkaure-seals cut.jpg",
+    "w": 734,
+    "h": 678,
+    "license": "CC BY 4.0",
+    "artist": "Zemanst",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Menkaure-seals_cut.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menkaure-seals_cut.jpg"
+   }
+  ]
+ },
+ "13-01-1": {
+  "q": "Mark Lehner",
+  "cands": [
+   {
+    "title": "File:Mark Lehner.png",
+    "w": 577,
+    "h": 459,
+    "license": "CC BY-SA 4.0",
+    "artist": "Coulthart",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Mark_Lehner.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Mark_Lehner.png"
+   },
+   {
+    "title": "File:Lehner (8443949600).jpg",
+    "w": 2400,
+    "h": 3000,
+    "license": "CC BY 2.0",
+    "artist": "TheAHL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Lehner_%288443949600%29.jpg/1920px-Lehner_%288443949600%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lehner_(8443949600).jpg"
+   },
+   {
+    "title": "File:Kunstseidenspinnerei Lehner Glattbrugg 1894-1912.jpg",
+    "w": 1349,
+    "h": 609,
+    "license": "Public domain",
+    "artist": "Walter Mittelholzer",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Kunstseidenspinnerei_Lehner_Glattbrugg_1894-1912.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kunstseidenspinnerei_Lehner_Glattbrugg_1894-1912.jpg"
+   },
+   {
+    "title": "File:Lehner (8443997112).jpg",
+    "w": 2400,
+    "h": 3000,
+    "license": "CC BY 2.0",
+    "artist": "TheAHL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lehner_%288443997112%29.jpg/1920px-Lehner_%288443997112%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lehner_(8443997112).jpg"
+   },
+   {
+    "title": "File:Kunstseidenspinnerei Lehner Glattbrugg 1884.jpg",
+    "w": 3072,
+    "h": 1408,
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kunstseidenspinnerei_Lehner_Glattbrugg_1884.jpg/1920px-Kunstseidenspinnerei_Lehner_Glattbrugg_1884.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kunstseidenspinnerei_Lehner_Glattbrugg_1884.jpg"
+   },
+   {
+    "title": "File:Gryba Lehner (8442865247).jpg",
+    "w": 2400,
+    "h": 3000,
+    "license": "CC BY 2.0",
+    "artist": "TheAHL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Gryba_Lehner_%288442865247%29.jpg/1920px-Gryba_Lehner_%288442865247%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gryba_Lehner_(8442865247).jpg"
+   }
+  ]
+ },
+ "13-02-1": {
+  "q": "Giza workers town",
+  "cands": [
+   {
+    "title": "File:Giza Pyramid Complex (31956385617).jpg",
+    "w": 2814,
+    "h": 1776,
+    "license": "CC BY 2.0",
+    "artist": "Nina R from Africa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Giza_Pyramid_Complex_%2831956385617%29.jpg/1920px-Giza_Pyramid_Complex_%2831956385617%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza_Pyramid_Complex_(31956385617).jpg"
+   },
+   {
+    "title": "File:The Giza Pyramids.jpg",
+    "w": 4116,
+    "h": 2737,
+    "license": "CC BY-SA 3.0",
+    "artist": "Morhaf Kamal Aljanee",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Giza_Pyramids.jpg/1920px-The_Giza_Pyramids.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Giza_Pyramids.jpg"
+   },
+   {
+    "title": "File:(Covers to) سويش بوغازى واطرافلريند خريطه سى （Süveyş boğazı ve etraflarinde harita-sı - Map of the Suez Canal and its (IA dr covers-to---svey-boaz-ve-etraflarinde-10599001).jpg",
+    "w": 5743,
+    "h": 4179,
+    "license": "Public domain",
+    "artist": "Schièble, Erhard, 1821-1880\nLanée, E.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%28Covers_to%29_%D8%B3%D9%88%D9%8A%D8%B4_%D8%A8%D9%88%D8%BA%D8%A7%D8%B2%D9%89_%D9%88%D8%A7%D8%B7%D8%B1%D8%A7%D9%81%D9%84%D8%B1%D9%8A%D9%86%D8%AF_%D8%AE%D8%B1%D9%8A%D8%B7%D9%87_%D8%B3%D9%89_%EF%BC%88S%C3%BCvey%C5%9F_bo%C4%9Faz%C4%B1_ve_etraflarinde_harita-s%C4%B1_-_Map_of_the_Suez_Canal_and_its_%28IA_dr_covers-to---svey-boaz-ve-etraflarinde-10599001%29.jpg/1920px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:(Covers_to)_%D8%B3%D9%88%D9%8A%D8%B4_%D8%A8%D9%88%D8%BA%D8%A7%D8%B2%D9%89_%D9%88%D8%A7%D8%B7%D8%B1%D8%A7%D9%81%D9%84%D8%B1%D9%8A%D9%86%D8%AF_%D8%AE%D8%B1%D9%8A%D8%B7%D9%87_%D8%B3%D9%89_%EF%BC%88S%C3%BCvey%C5%9F_bo%C4%9Faz%C4%B1_ve_etraflarinde_harita-s%C4%B1_-_Map_of_the_Suez_Canal_and_its_(IA_dr_covers-to---svey-boaz-ve-etraflarinde-10599001).jpg"
+   },
+   {
+    "title": "File:سويش بوغازى واطرافلريند خريطه سى （Süveyş boğazı ve etraflarinde harita-sı - Map of the Suez Canal and its Surroundings） (IA dr ---svey-boaz-ve-etraflarinde-harita-s-10599002).jpg",
+    "w": 10186,
+    "h": 13998,
+    "license": "Public domain",
+    "artist": "Schièble, Erhard, 1821-1880\nLanée, E.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%D8%B3%D9%88%D9%8A%D8%B4_%D8%A8%D9%88%D8%BA%D8%A7%D8%B2%D9%89_%D9%88%D8%A7%D8%B7%D8%B1%D8%A7%D9%81%D9%84%D8%B1%D9%8A%D9%86%D8%AF_%D8%AE%D8%B1%D9%8A%D8%B7%D9%87_%D8%B3%D9%89_%EF%BC%88S%C3%BCvey%C5%9F_bo%C4%9Faz%C4%B1_ve_etraflarinde_harita-s%C4%B1_-_Map_of_the_Suez_Canal_and_its_Surroundings%EF%BC%89_%28IA_dr_---svey-boaz-ve-etraflarinde-harita-s-10599002%29.jpg/1920px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%88%D9%8A%D8%B4_%D8%A8%D9%88%D8%BA%D8%A7%D8%B2%D9%89_%D9%88%D8%A7%D8%B7%D8%B1%D8%A7%D9%81%D9%84%D8%B1%D9%8A%D9%86%D8%AF_%D8%AE%D8%B1%D9%8A%D8%B7%D9%87_%D8%B3%D9%89_%EF%BC%88S%C3%BCvey%C5%9F_bo%C4%9Faz%C4%B1_ve_etraflarinde_harita-s%C4%B1_-_Map_of_the_Suez_Canal_and_its_Surroundings%EF%BC%89_(IA_dr_---svey-boaz-ve-etraflarinde-harita-s-10599002).jpg"
+   }
+  ]
+ },
+ "13-04-0": {
+  "q": "Egyptian servant figures",
+  "cands": [
+   {
+    "title": "File:Figures The Egyptian Firstborn Destroyed.jpg",
+    "w": 650,
+    "h": 1001,
+    "license": "Public domain",
+    "artist": "illustrators of the 1728 Figures de la Bible, Gerard Hoet (1648–1733) and others, published by P. de Hondt in The Hague ",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Figures_The_Egyptian_Firstborn_Destroyed.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Figures_The_Egyptian_Firstborn_Destroyed.jpg"
+   },
+   {
+    "title": "File:Figures The Israelites' Cruel Bondage in Egypt.jpg",
+    "w": 639,
+    "h": 985,
+    "license": "Public domain",
+    "artist": "illustrators of the 1728 Figures de la Bible, Gerard Hoet (1648–1733) and others, published by P. de Hondt in The Hague ",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Figures_The_Israelites%27_Cruel_Bondage_in_Egypt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Figures_The_Israelites%27_Cruel_Bondage_in_Egypt.jpg"
+   },
+   {
+    "title": "File:Lintel of Raiay, the King's scribe, and the first god's servant of Sopdu Nakht. Both stand before Osiris. 19th Dynasty. From Egypt. The Petrie Museum of Egyptian Archaeology, London.jpg",
+    "w": 4988,
+    "h": 3807,
+    "license": "CC BY-SA 4.0",
+    "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Lintel_of_Raiay%2C_the_King%27s_scribe%2C_and_the_first_god%27s_servant_of_Sopdu_Nakht._Both_stand_before_Osiris._19th_Dynasty._From_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg/1920px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lintel_of_Raiay,_the_King%27s_scribe,_and_the_first_god%27s_servant_of_Sopdu_Nakht._Both_stand_before_Osiris._19th_Dynasty._From_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology,_London.jpg"
+   },
+   {
+    "title": "File:Troop of funerary servant figures (shabtis) in the name of Neferibreheb, around 500 BC, from Memphis (Egypt), Louvre Lens, France (26844646782).jpg",
+    "w": 4928,
+    "h": 3264,
+    "license": "CC BY-SA 2.0",
+    "artist": "Carole Raddato from FRANKFURT, Germany",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Troop_of_funerary_servant_figures_%28shabtis%29_in_the_name_of_Neferibreheb%2C_around_500_BC%2C_from_Memphis_%28Egypt%29%2C_Louvre_Lens%2C_France_%2826844646782%29.jpg/1920px-Troop_of_funerary_servant_figures_%28shabtis%29_in_the_name_of_Neferibreheb%2C_around_500_BC%2C_from_Memphis_%28Egypt%29%2C_Louvre_Lens%2C_France_%2826844646782%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Troop_of_funerary_servant_figures_(shabtis)_in_the_name_of_Neferibreheb,_around_500_BC,_from_Memphis_(Egypt),_Louvre_Lens,_France_(26844646782).jpg"
+   },
+   {
+    "title": "File:Figures Jacobs Body Carried to Canaan.jpg",
+    "w": 646,
+    "h": 1006,
+    "license": "Public domain",
+    "artist": "illustrators of Figures de la Bible, Gerard Hoet (1648-1733) and others, published by P. de Hondt in The Hague",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Figures_Jacobs_Body_Carried_to_Canaan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Figures_Jacobs_Body_Carried_to_Canaan.jpg"
+   },
+   {
+    "title": "File:Egyptian - Man with Calf and Dog - Walters 22422 - Detail A.jpg",
+    "w": 1800,
+    "h": 1661,
+    "license": "Public domain",
+    "artist": "Anonymous (Egypt)Unknown author",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Egyptian_-_Man_with_Calf_and_Dog_-_Walters_22422_-_Detail_A.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Egyptian_-_Man_with_Calf_and_Dog_-_Walters_22422_-_Detail_A.jpg"
+   }
+  ]
+ },
+ "14-00-1": {
+  "q": "Egyptian tomb model bakery brewery",
+  "cands": [
+   {
+    "title": "File:Model Bakery and Brewery from the Tomb of Meketre MET 20.3.12 EGDP014027.jpg",
+    "w": 2000,
+    "h": 1333,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014027.jpg/1920px-Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014027.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014027.jpg"
+   },
+   {
+    "title": "File:Model Bakery and Brewery from the Tomb of Meketre MET DT208237.jpg",
+    "w": 2970,
+    "h": 3722,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_DT208237.jpg/1920px-Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_DT208237.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_DT208237.jpg"
+   },
+   {
+    "title": "File:Tomb model of an Egyptian Brewery and Bakery Dynasty 11 2009-1998 BCE (1313214920).jpg",
+    "w": 533,
+    "h": 800,
+    "license": "CC BY 2.0",
+    "artist": "Mary Harrsch from Springfield, Oregon, USA",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Tomb_model_of_an_Egyptian_Brewery_and_Bakery_Dynasty_11_2009-1998_BCE_%281313214920%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tomb_model_of_an_Egyptian_Brewery_and_Bakery_Dynasty_11_2009-1998_BCE_(1313214920).jpg"
+   },
+   {
+    "title": "File:Model Bakery and Brewery from the Tomb of Meketre MET 20.3.12 EGDP014021.jpg",
+    "w": 2000,
+    "h": 1333,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014021.jpg/1920px-Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014021.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014021.jpg"
+   },
+   {
+    "title": "File:Model Bakery and Brewery from the Tomb of Meketre MET 20.3.12 EGDP014022.jpg",
+    "w": 2000,
+    "h": 1333,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014022.jpg/1920px-Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014022.jpg"
+   },
+   {
+    "title": "File:Model Bakery and Brewery from the Tomb of Meketre MET 20.3.12 EGDP014028.jpg",
+    "w": 1333,
+    "h": 2000,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014028.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014028.jpg"
+   }
+  ]
+ },
+ "14-01-0": {
+  "q": "model brewery Egypt",
+  "cands": [
+   {
+    "title": "File:Brewery Model (RC 483) Rosicrucian Egyptian Museum.jpg",
+    "w": 5088,
+    "h": 3392,
+    "license": "CC BY-SA 4.0",
+    "artist": "The wub",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Brewery_Model_%28RC_483%29_Rosicrucian_Egyptian_Museum.jpg/1920px-Brewery_Model_%28RC_483%29_Rosicrucian_Egyptian_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Brewery_Model_(RC_483)_Rosicrucian_Egyptian_Museum.jpg"
+   },
+   {
+    "title": "File:Model Bakery and Brewery from the Tomb of Meketre MET 20.3.12 EGDP014027.jpg",
+    "w": 2000,
+    "h": 1333,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014027.jpg/1920px-Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014027.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014027.jpg"
+   },
+   {
+    "title": "File:Bakers and Brewers from Meketre's Model Bakery and Brewery MET DT234925.jpg",
+    "w": 3811,
+    "h": 3049,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bakers_and_Brewers_from_Meketre%27s_Model_Bakery_and_Brewery_MET_DT234925.jpg/1920px-Bakers_and_Brewers_from_Meketre%27s_Model_Bakery_and_Brewery_MET_DT234925.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bakers_and_Brewers_from_Meketre%27s_Model_Bakery_and_Brewery_MET_DT234925.jpg"
+   },
+   {
+    "title": "File:Bakers and Brewers from Meketre's Model Bakery and Brewery MET DT238009.jpg",
+    "w": 3811,
+    "h": 3049,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bakers_and_Brewers_from_Meketre%27s_Model_Bakery_and_Brewery_MET_DT238009.jpg/1920px-Bakers_and_Brewers_from_Meketre%27s_Model_Bakery_and_Brewery_MET_DT238009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bakers_and_Brewers_from_Meketre%27s_Model_Bakery_and_Brewery_MET_DT238009.jpg"
+   },
+   {
+    "title": "File:Model Bakery and Brewery from the Tomb of Meketre MET DT208237.jpg",
+    "w": 2970,
+    "h": 3722,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_DT208237.jpg/1920px-Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_DT208237.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_DT208237.jpg"
+   },
+   {
+    "title": "File:Model Bakery and Brewery from the Tomb of Meketre MET 20.3.12 EGDP014021.jpg",
+    "w": 2000,
+    "h": 1333,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014021.jpg/1920px-Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014021.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_20.3.12_EGDP014021.jpg"
+   }
+  ]
+ },
+ "14-02-1": {
+  "q": "cattle relief Saqqara",
+  "cands": [
+   {
+    "title": "File:Egypt, Saqqara, Old Kingdom, Early Dynasty 6, 2311-2140 BC - Relief of Men Bringing Birds and Cattle - 1930.738 - Cleveland Museum of Art.tif",
+    "w": 5411,
+    "h": 3282,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Egypt%2C_Saqqara%2C_Old_Kingdom%2C_Early_Dynasty_6%2C_2311-2140_BC_-_Relief_of_Men_Bringing_Birds_and_Cattle_-_1930.738_-_Cleveland_Museum_of_Art.tif/lossy-page1-1920px-Egypt%2C_Saqqara%2C_Old_Kingdom%2C_Early_Dynasty_6%2C_2311-2140_BC_-_Relief_of_Men_Bringing_Birds_and_Cattle_-_1930.738_-_Cleveland_Museum_of_Art.tif.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Egypt,_Saqqara,_Old_Kingdom,_Early_Dynasty_6,_2311-2140_BC_-_Relief_of_Men_Bringing_Birds_and_Cattle_-_1930.738_-_Cleveland_Museum_of_Art.tif"
+   },
+   {
+    "title": "File:Relief from the tomb of Ni-anch-nesut - Egyptians butchering cattle - München SMAEK 5970 - 09.jpg",
+    "w": 8192,
+    "h": 5464,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Relief_from_the_tomb_of_Ni-anch-nesut_-_Egyptians_butchering_cattle_-_M%C3%BCnchen_SMAEK_5970_-_09.jpg/1920px-Relief_from_the_tomb_of_Ni-anch-nesut_-_Egyptians_butchering_cattle_-_M%C3%BCnchen_SMAEK_5970_-_09.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_from_the_tomb_of_Ni-anch-nesut_-_Egyptians_butchering_cattle_-_M%C3%BCnchen_SMAEK_5970_-_09.jpg"
+   },
+   {
+    "title": "File:Relief from the tomb of Ni-anch-nesut - Egyptians butchering cattle - München SMAEK 5970 - 11.jpg",
+    "w": 8192,
+    "h": 5464,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Relief_from_the_tomb_of_Ni-anch-nesut_-_Egyptians_butchering_cattle_-_M%C3%BCnchen_SMAEK_5970_-_11.jpg/1920px-Relief_from_the_tomb_of_Ni-anch-nesut_-_Egyptians_butchering_cattle_-_M%C3%BCnchen_SMAEK_5970_-_11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_from_the_tomb_of_Ni-anch-nesut_-_Egyptians_butchering_cattle_-_M%C3%BCnchen_SMAEK_5970_-_11.jpg"
+   },
+   {
+    "title": "File:Relief from the tomb of Ni-anch-nesut - Egyptians butchering cattle - München SMAEK 5970 - 10.jpg",
+    "w": 8192,
+    "h": 5464,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Relief_from_the_tomb_of_Ni-anch-nesut_-_Egyptians_butchering_cattle_-_M%C3%BCnchen_SMAEK_5970_-_10.jpg/1920px-Relief_from_the_tomb_of_Ni-anch-nesut_-_Egyptians_butchering_cattle_-_M%C3%BCnchen_SMAEK_5970_-_10.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_from_the_tomb_of_Ni-anch-nesut_-_Egyptians_butchering_cattle_-_M%C3%BCnchen_SMAEK_5970_-_10.jpg"
+   },
+   {
+    "title": "File:Cattle cutting up - Kagemni Mastaba.jpg",
+    "w": 1600,
+    "h": 1200,
+    "license": "CC BY-SA 4.0",
+    "artist": "Sémhur (talk)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Cattle_cutting_up_-_Kagemni_Mastaba.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cattle_cutting_up_-_Kagemni_Mastaba.jpg"
+   },
+   {
+    "title": "File:Relief from the tomb of Ni-anch-nesut 06.jpg",
+    "w": 5472,
+    "h": 3648,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Relief_from_the_tomb_of_Ni-anch-nesut_06.jpg/1920px-Relief_from_the_tomb_of_Ni-anch-nesut_06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_from_the_tomb_of_Ni-anch-nesut_06.jpg"
+   }
+  ]
+ },
+ "14-03-0": {
+  "q": "Old Kingdom relief offering bearers",
+  "cands": [
+   {
+    "title": "File:Egypt. Saqqara, Old Kingdom, Early Dynasty 6, 2311-2140 BC - Relief of Three Offering Bearers - 1930.737 - Cleveland Museum of Art.tif",
+    "w": 5241,
+    "h": 2940,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Egypt._Saqqara%2C_Old_Kingdom%2C_Early_Dynasty_6%2C_2311-2140_BC_-_Relief_of_Three_Offering_Bearers_-_1930.737_-_Cleveland_Museum_of_Art.tif/lossy-page1-1920px-Egypt._Saqqara%2C_Old_Kingdom%2C_Early_Dynasty_6%2C_2311-2140_BC_-_Relief_of_Three_Offering_Bearers_-_1930.737_-_Cleveland_Museum_of_Art.tif.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Egypt._Saqqara,_Old_Kingdom,_Early_Dynasty_6,_2311-2140_BC_-_Relief_of_Three_Offering_Bearers_-_1930.737_-_Cleveland_Museum_of_Art.tif"
+   },
+   {
+    "title": "File:Relief Fragment depicting offering bearers from the mastaba of Idut, daughter of King Unas (?) MET 66-99-80.jpg",
+    "w": 895,
+    "h": 452,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Relief_Fragment_depicting_offering_bearers_from_the_mastaba_of_Idut%2C_daughter_of_King_Unas_%28%3F%29_MET_66-99-80.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_Fragment_depicting_offering_bearers_from_the_mastaba_of_Idut,_daughter_of_King_Unas_(%3F)_MET_66-99-80.jpg"
+   },
+   {
+    "title": "File:Old Kindom limestone relief fragment depicting offering bearer.jpg",
+    "w": 3872,
+    "h": 2592,
+    "license": "CC BY 3.0",
+    "artist": "Picture taken by Marcus Cyron",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Old_Kindom_limestone_relief_fragment_depicting_offering_bearer.jpg/1920px-Old_Kindom_limestone_relief_fragment_depicting_offering_bearer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Kindom_limestone_relief_fragment_depicting_offering_bearer.jpg"
+   },
+   {
+    "title": "File:Fragmentary tomb reliefs from Saqqara showing offering bearers 02.jpg",
+    "w": 5472,
+    "h": 3648,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Fragmentary_tomb_reliefs_from_Saqqara_showing_offering_bearers_02.jpg/1920px-Fragmentary_tomb_reliefs_from_Saqqara_showing_offering_bearers_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fragmentary_tomb_reliefs_from_Saqqara_showing_offering_bearers_02.jpg"
+   },
+   {
+    "title": "File:Fragmentary tomb reliefs from Saqqara showing offering bearers 03.jpg",
+    "w": 5472,
+    "h": 2831,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Fragmentary_tomb_reliefs_from_Saqqara_showing_offering_bearers_03.jpg/1920px-Fragmentary_tomb_reliefs_from_Saqqara_showing_offering_bearers_03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fragmentary_tomb_reliefs_from_Saqqara_showing_offering_bearers_03.jpg"
+   },
+   {
+    "title": "File:Fragmentary tomb reliefs from Saqqara showing offering bearers 01.jpg",
+    "w": 5326,
+    "h": 3369,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Fragmentary_tomb_reliefs_from_Saqqara_showing_offering_bearers_01.jpg/1920px-Fragmentary_tomb_reliefs_from_Saqqara_showing_offering_bearers_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fragmentary_tomb_reliefs_from_Saqqara_showing_offering_bearers_01.jpg"
+   }
+  ]
+ },
+ "14-04-1": {
+  "q": "Seated scribe Louvre",
+  "cands": [
+   {
+    "title": "File:The seated scribe-E 3023-IMG 4267-gradient-contrast.jpg",
+    "w": 5000,
+    "h": 5000,
+    "license": "CC BY-SA 3.0 fr",
+    "artist": "Rama",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/The_seated_scribe-E_3023-IMG_4267-gradient-contrast.jpg/1920px-The_seated_scribe-E_3023-IMG_4267-gradient-contrast.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_seated_scribe-E_3023-IMG_4267-gradient-contrast.jpg"
+   },
+   {
+    "title": "File:Le Scribe accroupi - Musée du Louvre Antiquités égyptiennes E 3023.jpg",
+    "w": 7062,
+    "h": 7887,
+    "license": "CC0",
+    "artist": "Shonagon",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg/1920px-Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg"
+   },
+   {
+    "title": "File:The Seated Scribe at the Louvre, Paris 16 April 2009.jpg",
+    "w": 3920,
+    "h": 3920,
+    "license": "CC BY-SA 3.0",
+    "artist": "Gbaotic",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_Seated_Scribe_at_the_Louvre%2C_Paris_16_April_2009.jpg/1920px-The_Seated_Scribe_at_the_Louvre%2C_Paris_16_April_2009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Seated_Scribe_at_the_Louvre,_Paris_16_April_2009.jpg"
+   },
+   {
+    "title": "File:The seated scribe-E 3023-IMG 4267-gradient.jpg",
+    "w": 5000,
+    "h": 5000,
+    "license": "CC BY-SA 3.0 fr",
+    "artist": "Rama",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/The_seated_scribe-E_3023-IMG_4267-gradient.jpg/1920px-The_seated_scribe-E_3023-IMG_4267-gradient.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_seated_scribe-E_3023-IMG_4267-gradient.jpg"
+   },
+   {
+    "title": "File:Seated scribe-E 3023-p1020377-gradient.jpg",
+    "w": 3000,
+    "h": 3000,
+    "license": "CC BY-SA 3.0 fr",
+    "artist": "Rama",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Seated_scribe-E_3023-p1020377-gradient.jpg/1920px-Seated_scribe-E_3023-p1020377-gradient.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_scribe-E_3023-p1020377-gradient.jpg"
+   },
+   {
+    "title": "File:Seated Scribe, Louvre 23 June 2014.jpg",
+    "w": 3456,
+    "h": 5184,
+    "license": "CC BY-SA 2.0",
+    "artist": "Navin75",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Seated_Scribe%2C_Louvre_23_June_2014.jpg/1920px-Seated_Scribe%2C_Louvre_23_June_2014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_Scribe,_Louvre_23_June_2014.jpg"
+   }
+  ]
+ },
+ "15-00-0": {
+  "q": "Tombs of the pyramid builders Giza",
+  "cands": [
+   {
+    "title": "File:Tombs of the builders of the pyramids.jpg",
+    "w": 4274,
+    "h": 3053,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ahmed Yousry Mahfouz",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tombs_of_the_builders_of_the_pyramids.jpg/1920px-Tombs_of_the_builders_of_the_pyramids.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tombs_of_the_builders_of_the_pyramids.jpg"
+   },
+   {
+    "title": "File:The Sphinx of Egypt.jpg",
+    "w": 3952,
+    "h": 1813,
+    "license": "CC BY-SA 4.0",
+    "artist": "VEGANESTON",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/The_Sphinx_of_Egypt.jpg/1920px-The_Sphinx_of_Egypt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sphinx_of_Egypt.jpg"
+   }
+  ]
+ },
+ "15-01-0": {
+  "q": "Giza workers cemetery tombs",
+  "cands": []
+ },
+ "15-01-1": {
+  "q": "builders cemetery Giza overseer tomb",
+  "cands": []
+ },
+ "15-02-0": {
+  "q": "Zahi Hawass",
+  "cands": [
+   {
+    "title": "File:Zahi Hawass.jpg",
+    "w": 405,
+    "h": 554,
+    "license": "CC BY-SA 3.0",
+    "artist": "Archeologo",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Zahi_Hawass.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Zahi_Hawass.jpg"
+   },
+   {
+    "title": "File:President Barack Obama tours the Pyramids and Sphinx with Secretary General of the Egyptian Supreme Council of Antiquities (Hawass cropped).jpg",
+    "w": 566,
+    "h": 790,
+    "license": "Public domain",
+    "artist": "Pete Souza",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/President_Barack_Obama_tours_the_Pyramids_and_Sphinx_with_Secretary_General_of_the_Egyptian_Supreme_Council_of_Antiquities_%28Hawass_cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_tours_the_Pyramids_and_Sphinx_with_Secretary_General_of_the_Egyptian_Supreme_Council_of_Antiquities_(Hawass_cropped).jpg"
+   },
+   {
+    "title": "File:Dr. Zahi Hawass at the British Museum - Neil MacGregor Speech.jpg",
+    "w": 2100,
+    "h": 1400,
+    "license": "CC BY 2.0",
+    "artist": "Ann Wuyts",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Dr._Zahi_Hawass_at_the_British_Museum_-_Neil_MacGregor_Speech.jpg/1920px-Dr._Zahi_Hawass_at_the_British_Museum_-_Neil_MacGregor_Speech.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dr._Zahi_Hawass_at_the_British_Museum_-_Neil_MacGregor_Speech.jpg"
+   },
+   {
+    "title": "File:Dr. Zahi Hawass shows Laura Bush and Liz Cheney the Giza Pyramids.jpg",
+    "w": 515,
+    "h": 343,
+    "license": "Public domain",
+    "artist": "White House photo by Krisanne Johnson",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Dr._Zahi_Hawass_shows_Laura_Bush_and_Liz_Cheney_the_Giza_Pyramids.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dr._Zahi_Hawass_shows_Laura_Bush_and_Liz_Cheney_the_Giza_Pyramids.jpg"
+   },
+   {
+    "title": "File:Tamara Gee, Adam Gee, Zahi Hawass.jpg",
+    "w": 291,
+    "h": 375,
+    "license": "CC BY 2.0",
+    "artist": "Tamara Gee",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tamara_Gee%2C_Adam_Gee%2C_Zahi_Hawass.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tamara_Gee,_Adam_Gee,_Zahi_Hawass.jpg"
+   },
+   {
+    "title": "File:Dr. Zahi Hawass at the British Museum.jpg",
+    "w": 732,
+    "h": 776,
+    "license": "CC BY 2.0",
+    "artist": "Ann Wuyts",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Dr._Zahi_Hawass_at_the_British_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dr._Zahi_Hawass_at_the_British_Museum.jpg"
+   }
+  ]
+ },
+ "15-03-1": {
+  "q": "Edwin Smith papyrus",
+  "cands": [
+   {
+    "title": "File:Edwin Smith Papyrus v2.jpg",
+    "w": 2550,
+    "h": 1954,
+    "license": "Public domain",
+    "artist": "Jeff Dahl",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Edwin_Smith_Papyrus_v2.jpg/1920px-Edwin_Smith_Papyrus_v2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edwin_Smith_Papyrus_v2.jpg"
+   },
+   {
+    "title": "File:Images from Edwin Smith Papyrus Wellcome L0003140.jpg",
+    "w": 1700,
+    "h": 1106,
+    "license": "CC BY 4.0",
+    "artist": "",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Images_from_Edwin_Smith_Papyrus_Wellcome_L0003140.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Images_from_Edwin_Smith_Papyrus_Wellcome_L0003140.jpg"
+   },
+   {
+    "title": "File:Images from Edwin Smith Papyrus Wellcome L0003141.jpg",
+    "w": 5856,
+    "h": 3826,
+    "license": "CC BY 4.0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Images_from_Edwin_Smith_Papyrus_Wellcome_L0003141.jpg/1920px-Images_from_Edwin_Smith_Papyrus_Wellcome_L0003141.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Images_from_Edwin_Smith_Papyrus_Wellcome_L0003141.jpg"
+   },
+   {
+    "title": "File:Images from Edwin Smith Papyrus Wellcome L0004731.jpg",
+    "w": 1236,
+    "h": 1598,
+    "license": "CC BY 4.0",
+    "artist": "",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Images_from_Edwin_Smith_Papyrus_Wellcome_L0004731.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Images_from_Edwin_Smith_Papyrus_Wellcome_L0004731.jpg"
+   },
+   {
+    "title": "File:Page from Edwin Smith surgical papyrus.. Wellcome L0051967.jpg",
+    "w": 4632,
+    "h": 6222,
+    "license": "CC BY 4.0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Page_from_Edwin_Smith_surgical_papyrus.._Wellcome_L0051967.jpg/1920px-Page_from_Edwin_Smith_surgical_papyrus.._Wellcome_L0051967.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Page_from_Edwin_Smith_surgical_papyrus.._Wellcome_L0051967.jpg"
+   },
+   {
+    "title": "File:Page from Edwin Smith surgical papyrus.. Wellcome L0051970.jpg",
+    "w": 4566,
+    "h": 6232,
+    "license": "CC BY 4.0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Page_from_Edwin_Smith_surgical_papyrus.._Wellcome_L0051970.jpg/1920px-Page_from_Edwin_Smith_surgical_papyrus.._Wellcome_L0051970.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Page_from_Edwin_Smith_surgical_papyrus.._Wellcome_L0051970.jpg"
+   }
+  ]
+ },
+ "15-04-0": {
+  "q": "Great Pyramid from the south workers cemetery",
+  "cands": []
+ },
+ "16-03-0": {
+  "q": "Nile flood Giza pyramids 19th century photograph",
+  "cands": [
+   {
+    "title": "File:Egypt. Village and pyramids during the flood-time. ca. 189- LCCN2001705532.jpg",
+    "w": 5683,
+    "h": 4461,
+    "license": "Public domain",
+    "artist": "Frank and Frances Carpenter Collection",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Egypt._Village_and_pyramids_during_the_flood-time._ca._189-_LCCN2001705532.jpg/1920px-Egypt._Village_and_pyramids_during_the_flood-time._ca._189-_LCCN2001705532.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Egypt._Village_and_pyramids_during_the_flood-time._ca._189-_LCCN2001705532.jpg"
+   },
+   {
+    "title": "File:Distant View of Pyramids by Boston Public Library (cropped).jpg",
+    "w": 1051,
+    "h": 796,
+    "license": "Public domain",
+    "artist": "William Vaughn Tupper\n\nFlickr uploader BPL",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Distant_View_of_Pyramids_by_Boston_Public_Library_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Distant_View_of_Pyramids_by_Boston_Public_Library_(cropped).jpg"
+   },
+   {
+    "title": "File:Distant View of Pyramids by Boston Public Library.jpg",
+    "w": 1500,
+    "h": 1298,
+    "license": "Public domain",
+    "artist": "William Vaughn Tupper\n\nFlickr uploader BPL",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Distant_View_of_Pyramids_by_Boston_Public_Library.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Distant_View_of_Pyramids_by_Boston_Public_Library.jpg"
+   }
+  ]
+ },
+ "16-04-0": {
+  "q": "ancient Egyptian wooden sledge",
+  "cands": [
+   {
+    "title": "File:A threshing-floor. Peasants winnowing grain with large wooden forks, and a team dragging a sledge, the under surface of which is armed with sharp flints, to cut up the straw (NYPL b10607452-80401).jpg",
+    "w": 4369,
+    "h": 5057,
+    "license": "Public domain",
+    "artist": "Scan by NYPL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/A_threshing-floor._Peasants_winnowing_grain_with_large_wooden_forks%2C_and_a_team_dragging_a_sledge%2C_the_under_surface_of_which_is_armed_with_sharp_flints%2C_to_cut_up_the_straw_%28NYPL_b10607452-80401%29.jpg/1920px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_threshing-floor._Peasants_winnowing_grain_with_large_wooden_forks,_and_a_team_dragging_a_sledge,_the_under_surface_of_which_is_armed_with_sharp_flints,_to_cut_up_the_straw_(NYPL_b10607452-80401).jpg"
+   },
+   {
+    "title": "File:A threshing-floor. Peasants winnowing grain with large wooden forks, and a team dragging a sledge, the under surface of which is armed with sharp flints, to cut up the straw (NYPL b10607452-80401).tiff",
+    "w": 4369,
+    "h": 5057,
+    "license": "Public domain",
+    "artist": "Scan by NYPL",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/A_threshing-floor._Peasants_winnowing_grain_with_large_wooden_forks%2C_and_a_team_dragging_a_sledge%2C_the_under_surface_of_which_is_armed_with_sharp_flints%2C_to_cut_up_the_straw_%28NYPL_b10607452-80401%29.tiff/lossy-page1-1920px-thumbnail.tiff.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_threshing-floor._Peasants_winnowing_grain_with_large_wooden_forks,_and_a_team_dragging_a_sledge,_the_under_surface_of_which_is_armed_with_sharp_flints,_to_cut_up_the_straw_(NYPL_b10607452-80401).tiff"
+   }
+  ]
+ },
+ "16-04-1": {
+  "q": "Old Kingdom scribe statue Egyptian Museum",
+  "cands": [
+   {
+    "title": "File:Statue of a scribe, Granite, Old Kingdom, Saqqara.jpg",
+    "w": 2992,
+    "h": 4000,
+    "license": "CC BY-SA 4.0",
+    "artist": "Shrook M. Mahboub",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Statue_of_a_scribe%2C_Granite%2C_Old_Kingdom%2C_Saqqara.jpg/1920px-Statue_of_a_scribe%2C_Granite%2C_Old_Kingdom%2C_Saqqara.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_a_scribe,_Granite,_Old_Kingdom,_Saqqara.jpg"
+   },
+   {
+    "title": "File:Statue of a scribe, Granite, Old Kingdom, Saqqara side view.jpg",
+    "w": 2992,
+    "h": 4000,
+    "license": "CC BY-SA 4.0",
+    "artist": "Shrook M. Mahboub",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Statue_of_a_scribe%2C_Granite%2C_Old_Kingdom%2C_Saqqara_side_view.jpg/1920px-Statue_of_a_scribe%2C_Granite%2C_Old_Kingdom%2C_Saqqara_side_view.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_a_scribe,_Granite,_Old_Kingdom,_Saqqara_side_view.jpg"
+   },
+   {
+    "title": "File:Ancient Egypt Old Kingdom 5th Dynasty Funerary Statue of Scribe & His Wife (28718404046).jpg",
+    "w": 3456,
+    "h": 5184,
+    "license": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ancient_Egypt_Old_Kingdom_5th_Dynasty_Funerary_Statue_of_Scribe_%26_His_Wife_%2828718404046%29.jpg/1920px-Ancient_Egypt_Old_Kingdom_5th_Dynasty_Funerary_Statue_of_Scribe_%26_His_Wife_%2828718404046%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Old_Kingdom_5th_Dynasty_Funerary_Statue_of_Scribe_%26_His_Wife_(28718404046).jpg"
+   },
+   {
+    "title": "File:Seated portrait statue of Dersenedj - scribe and administrator of the Old Kingdom 01.jpg",
+    "w": 3482,
+    "h": 4685,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Seated_portrait_statue_of_Dersenedj_-_scribe_and_administrator_of_the_Old_Kingdom_01.jpg/1920px-Seated_portrait_statue_of_Dersenedj_-_scribe_and_administrator_of_the_Old_Kingdom_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_portrait_statue_of_Dersenedj_-_scribe_and_administrator_of_the_Old_Kingdom_01.jpg"
+   },
+   {
+    "title": "File:Seated portrait statue of Dersenedj - scribe and administrator of the Old Kingdom 02.jpg",
+    "w": 5472,
+    "h": 3648,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Seated_portrait_statue_of_Dersenedj_-_scribe_and_administrator_of_the_Old_Kingdom_02.jpg/1920px-Seated_portrait_statue_of_Dersenedj_-_scribe_and_administrator_of_the_Old_Kingdom_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_portrait_statue_of_Dersenedj_-_scribe_and_administrator_of_the_Old_Kingdom_02.jpg"
+   },
+   {
+    "title": "File:Seated portrait statue of Dersenedj - scribe and administrator of the Old Kingdom 03.jpg",
+    "w": 3527,
+    "h": 4776,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArchaiOptix",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Seated_portrait_statue_of_Dersenedj_-_scribe_and_administrator_of_the_Old_Kingdom_03.jpg/1920px-Seated_portrait_statue_of_Dersenedj_-_scribe_and_administrator_of_the_Old_Kingdom_03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_portrait_statue_of_Dersenedj_-_scribe_and_administrator_of_the_Old_Kingdom_03.jpg"
+   }
+  ]
+ },
+ "16-05-0": {
+  "q": "Queens pyramids Giza Khufu",
+  "cands": [
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (40936250113).jpg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2840936250113%29.jpg/1920px-Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2840936250113%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(40936250113).jpg"
+   },
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (47902752201).jpg",
+    "w": 3024,
+    "h": 4032,
+    "license": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2847902752201%29.jpg/1920px-Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2847902752201%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(47902752201).jpg"
+   },
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (47902765191).jpg",
+    "w": 3024,
+    "h": 4032,
+    "license": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2847902765191%29.jpg/1920px-Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2847902765191%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(47902765191).jpg"
+   },
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (40936215363).jpg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2840936215363%29.jpg/1920px-Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2840936215363%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(40936215363).jpg"
+   },
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (46986587925).jpg",
+    "w": 2828,
+    "h": 2120,
+    "license": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2846986587925%29.jpg/1920px-Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2846986587925%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(46986587925).jpg"
+   },
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (47902757481).jpg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2847902757481%29.jpg/1920px-Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2847902757481%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(47902757481).jpg"
+   }
+  ]
+ },
+ "17-00-0": {
+  "q": "Khufu boat pit Giza",
+  "cands": [
+   {
+    "title": "File:Giza pyramids and Khufu boat pit 2.jpg",
+    "w": 8000,
+    "h": 2885,
+    "license": "CC BY-SA 3.0",
+    "artist": "kallerna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Giza_pyramids_and_Khufu_boat_pit_2.jpg/1920px-Giza_pyramids_and_Khufu_boat_pit_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza_pyramids_and_Khufu_boat_pit_2.jpg"
+   },
+   {
+    "title": "File:Giza pyramids and Khufu boat pit.jpg",
+    "w": 7610,
+    "h": 2830,
+    "license": "CC BY-SA 4.0",
+    "artist": "kallerna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Giza_pyramids_and_Khufu_boat_pit.jpg/1920px-Giza_pyramids_and_Khufu_boat_pit.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza_pyramids_and_Khufu_boat_pit.jpg"
+   },
+   {
+    "title": "File:Pyramids of Giza and boat pit.jpg",
+    "w": 3300,
+    "h": 2200,
+    "license": "CC BY-SA 3.0",
+    "artist": "kallerna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Pyramids_of_Giza_and_boat_pit.jpg/1920px-Pyramids_of_Giza_and_boat_pit.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramids_of_Giza_and_boat_pit.jpg"
+   },
+   {
+    "title": "File:GizaBoatPit.jpg",
+    "w": 530,
+    "h": 800,
+    "license": "CC BY-SA 3.0",
+    "artist": "Roland Unger",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/GizaBoatPit.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:GizaBoatPit.jpg"
+   },
+   {
+    "title": "File:Khufu's Pyramid Complex (V).jpg",
+    "w": 2448,
+    "h": 3264,
+    "license": "CC BY 2.0",
+    "artist": "Institute for the Study of the Ancient World",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Khufu%27s_Pyramid_Complex_%28V%29.jpg/1920px-Khufu%27s_Pyramid_Complex_%28V%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khufu%27s_Pyramid_Complex_(V).jpg"
+   },
+   {
+    "title": "File:Khufu's Pyramid Complex (IV).jpg",
+    "w": 2448,
+    "h": 3264,
+    "license": "CC BY 2.0",
+    "artist": "Institute for the Study of the Ancient World",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Khufu%27s_Pyramid_Complex_%28IV%29.jpg/1920px-Khufu%27s_Pyramid_Complex_%28IV%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khufu%27s_Pyramid_Complex_(IV).jpg"
+   }
+  ]
+ },
+ "17-01-0": {
+  "q": "Khufu ship",
+  "cands": [
+   {
+    "title": "File:Grand Egyptian Museum - Khufu ship.jpg",
+    "w": 5712,
+    "h": 4284,
+    "license": "CC BY-SA 4.0",
+    "artist": "Alena Belova for Exhibo",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Grand_Egyptian_Museum_-_Khufu_ship.jpg/1920px-Grand_Egyptian_Museum_-_Khufu_ship.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_-_Khufu_ship.jpg"
+   },
+   {
+    "title": "File:Barque Solaire4.JPG",
+    "w": 614,
+    "h": 410,
+    "license": "CC BY-SA 3.0",
+    "artist": "No machine-readable author provided. Bradipus assumed (based on copyright claims).",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Barque_Solaire4.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Barque_Solaire4.JPG"
+   },
+   {
+    "title": "File:By ovedc - Khufu ship - 13.jpg",
+    "w": 5312,
+    "h": 2988,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ovedc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/By_ovedc_-_Khufu_ship_-_13.jpg/1920px-By_ovedc_-_Khufu_ship_-_13.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Khufu_ship_-_13.jpg"
+   },
+   {
+    "title": "File:By ovedc - Khufu ship - 19.jpg",
+    "w": 5312,
+    "h": 2988,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ovedc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/By_ovedc_-_Khufu_ship_-_19.jpg/1920px-By_ovedc_-_Khufu_ship_-_19.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Khufu_ship_-_19.jpg"
+   },
+   {
+    "title": "File:By ovedc - Khufu ship - 06.jpg",
+    "w": 5312,
+    "h": 2988,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ovedc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/By_ovedc_-_Khufu_ship_-_06.jpg/1920px-By_ovedc_-_Khufu_ship_-_06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Khufu_ship_-_06.jpg"
+   },
+   {
+    "title": "File:By ovedc - Khufu ship - 16.jpg",
+    "w": 5312,
+    "h": 2988,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ovedc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/By_ovedc_-_Khufu_ship_-_16.jpg/1920px-By_ovedc_-_Khufu_ship_-_16.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Khufu_ship_-_16.jpg"
+   }
+  ]
+ },
+ "17-02-0": {
+  "q": "Khufu ship detail rope",
+  "cands": []
+ },
+ "17-03-0": {
+  "q": "Grand Egyptian Museum",
+  "cands": [
+   {
+    "title": "File:Grand Egyptian Museum 2025.jpg",
+    "w": 4000,
+    "h": 3000,
+    "license": "Public domain",
+    "artist": "Amr F.Nagy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Grand_Egyptian_Museum_2025.jpg/1920px-Grand_Egyptian_Museum_2025.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025.jpg"
+   },
+   {
+    "title": "File:Grand Egyptian Museum 2025 (70046).jpg",
+    "w": 4000,
+    "h": 3000,
+    "license": "Public domain",
+    "artist": "Amr F.Nagy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Grand_Egyptian_Museum_2025_%2870046%29.jpg/1920px-Grand_Egyptian_Museum_2025_%2870046%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025_(70046).jpg"
+   },
+   {
+    "title": "File:Grand Egyptian Museum 2025 (79630).jpg",
+    "w": 3000,
+    "h": 4000,
+    "license": "Public domain",
+    "artist": "Amr F.Nagy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Grand_Egyptian_Museum_2025_%2879630%29.jpg/1920px-Grand_Egyptian_Museum_2025_%2879630%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025_(79630).jpg"
+   },
+   {
+    "title": "File:Grand Egyptian Museum 2025 (67482).jpg",
+    "w": 4000,
+    "h": 3000,
+    "license": "Public domain",
+    "artist": "Amr F.Nagy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Grand_Egyptian_Museum_2025_%2867482%29.jpg/1920px-Grand_Egyptian_Museum_2025_%2867482%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025_(67482).jpg"
+   },
+   {
+    "title": "File:Grand Egyptian Museum 2025 (81037).jpg",
+    "w": 3000,
+    "h": 4000,
+    "license": "Public domain",
+    "artist": "Amr F.Nagy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Grand_Egyptian_Museum_2025_%2881037%29.jpg/1920px-Grand_Egyptian_Museum_2025_%2881037%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025_(81037).jpg"
+   },
+   {
+    "title": "File:Grand Egyptian Museum 2025 (42292).jpg",
+    "w": 3000,
+    "h": 4000,
+    "license": "Public domain",
+    "artist": "Amr F.Nagy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Grand_Egyptian_Museum_2025_%2842292%29.jpg/1920px-Grand_Egyptian_Museum_2025_%2842292%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025_(42292).jpg"
+   }
+  ]
+ },
+ "17-04-0": {
+  "q": "felucca Nile sunset",
+  "cands": [
+   {
+    "title": "File:Sunset on the Nile R01.jpg",
+    "w": 4524,
+    "h": 3016,
+    "license": "CC BY-SA 4.0",
+    "artist": "Marc Ryckaert",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sunset_on_the_Nile_R01.jpg/1920px-Sunset_on_the_Nile_R01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_on_the_Nile_R01.jpg"
+   },
+   {
+    "title": "File:Felucca and Nile sunset.jpg",
+    "w": 2592,
+    "h": 1944,
+    "license": "Public domain",
+    "artist": "timsdad",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Felucca_and_Nile_sunset.jpg/1920px-Felucca_and_Nile_sunset.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Felucca_and_Nile_sunset.jpg"
+   },
+   {
+    "title": "File:Felucca, sunset (6201733590).jpg",
+    "w": 1710,
+    "h": 1164,
+    "license": "CC BY 2.0",
+    "artist": "Arian Zwegers from Brussels, Belgium",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Felucca%2C_sunset_%286201733590%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Felucca,_sunset_(6201733590).jpg"
+   },
+   {
+    "title": "File:Luxor, Egypt, Sunset on Nile River.jpg",
+    "w": 3072,
+    "h": 2048,
+    "license": "CC BY 4.0",
+    "artist": "Vyacheslav Argenberg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Luxor%2C_Egypt%2C_Sunset_on_Nile_River.jpg/1920px-Luxor%2C_Egypt%2C_Sunset_on_Nile_River.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Sunset_on_Nile_River.jpg"
+   },
+   {
+    "title": "File:Luxor Felucca.jpg",
+    "w": 3072,
+    "h": 4608,
+    "license": "CC BY-SA 4.0",
+    "artist": "Yaoshiiscool",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Luxor_Felucca.jpg/1920px-Luxor_Felucca.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxor_Felucca.jpg"
+   },
+   {
+    "title": "File:Felucca R08.jpg",
+    "w": 2891,
+    "h": 4440,
+    "license": "CC BY-SA 4.0",
+    "artist": "Marc Ryckaert",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Felucca_R08.jpg/1920px-Felucca_R08.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Felucca_R08.jpg"
+   }
+  ]
+ },
+ "18-00-0": {
+  "q": "Giza pyramids Sphinx panorama",
+  "cands": [
+   {
+    "title": "File:Sphinx and pyramids of Giza panorama.jpg",
+    "w": 6500,
+    "h": 1875,
+    "license": "CC BY-SA 3.0",
+    "artist": "kallerna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sphinx_and_pyramids_of_Giza_panorama.jpg/1920px-Sphinx_and_pyramids_of_Giza_panorama.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sphinx_and_pyramids_of_Giza_panorama.jpg"
+   },
+   {
+    "title": "File:Sphinx and the Great Pyramid of Giza panorama.jpg",
+    "w": 8780,
+    "h": 2500,
+    "license": "CC BY-SA 3.0",
+    "artist": "kallerna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sphinx_and_the_Great_Pyramid_of_Giza_panorama.jpg/1920px-Sphinx_and_the_Great_Pyramid_of_Giza_panorama.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sphinx_and_the_Great_Pyramid_of_Giza_panorama.jpg"
+   },
+   {
+    "title": "File:Sphinx and pyramids of Giza panorama (cropped).jpg",
+    "w": 5479,
+    "h": 782,
+    "license": "CC BY-SA 3.0",
+    "artist": "kallerna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sphinx_and_pyramids_of_Giza_panorama_%28cropped%29.jpg/1920px-Sphinx_and_pyramids_of_Giza_panorama_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sphinx_and_pyramids_of_Giza_panorama_(cropped).jpg"
+   },
+   {
+    "title": "File:Giza Plateau - Sphinx panorama.jpg",
+    "w": 4753,
+    "h": 1040,
+    "license": "CC BY-SA 4.0",
+    "artist": "Daniel Mayer",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Giza_Plateau_-_Sphinx_panorama.jpg/1920px-Giza_Plateau_-_Sphinx_panorama.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza_Plateau_-_Sphinx_panorama.jpg"
+   },
+   {
+    "title": "File:Giza, Pyramids, Pictures, F. Bonfils, photo 5 of 27 - Archivio fotografico Museo Egizio, Turin INV01 007.jpg",
+    "w": 6104,
+    "h": 4983,
+    "license": "CC0",
+    "artist": "Félix Bonfils",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Giza%2C_Pyramids%2C_Pictures%2C_F._Bonfils%2C_photo_5_of_27_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV01_007.jpg/1920px-Giza%2C_Pyramids%2C_Pictures%2C_F._Bonfils%2C_photo_5_of_27_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV01_007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza,_Pyramids,_Pictures,_F._Bonfils,_photo_5_of_27_-_Archivio_fotografico_Museo_Egizio,_Turin_INV01_007.jpg"
+   },
+   {
+    "title": "File:Great Sphinx of Giza forequarters.jpg",
+    "w": 3888,
+    "h": 2500,
+    "license": "CC BY-SA 4.0",
+    "artist": "Sphinx and the Great Pyramid of Giza panorama.jpg: User:kallerna\nderivative work: A. Parrot (talk)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Great_Sphinx_of_Giza_forequarters.jpg/1920px-Great_Sphinx_of_Giza_forequarters.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_forequarters.jpg"
+   }
+  ]
+ },
+ "18-00-1": {
+  "q": "Great Sphinx of Giza",
+  "cands": [
+   {
+    "title": "File:Great Sphinx (أبو الهول).jpg",
+    "w": 5472,
+    "h": 3536,
+    "license": "CC BY-SA 4.0",
+    "artist": "Petar Milošević",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Great_Sphinx_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg/1920px-Great_Sphinx_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg"
+   },
+   {
+    "title": "File:Egypt.Giza.Sphinx.01.jpg",
+    "w": 640,
+    "h": 480,
+    "license": "CC BY-SA 3.0",
+    "artist": "en:User:Hajor",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Egypt.Giza.Sphinx.01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Egypt.Giza.Sphinx.01.jpg"
+   },
+   {
+    "title": "File:The Great Sphinx, Pyramids of Gizeh-1839) by David Roberts, RA.jpg",
+    "w": 2560,
+    "h": 1626,
+    "license": "Public domain",
+    "artist": "David Roberts",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg/1920px-The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg"
+   },
+   {
+    "title": "File:Great Sphinx of Giza (أبو الهول).jpg",
+    "w": 5472,
+    "h": 3648,
+    "license": "CC BY-SA 4.0",
+    "artist": "Petar Milošević",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Great_Sphinx_of_Giza_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg/1920px-Great_Sphinx_of_Giza_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg"
+   },
+   {
+    "title": "File:Sphinx partially excavated2.jpg",
+    "w": 6453,
+    "h": 4741,
+    "license": "Public domain",
+    "artist": "Maison Bonfils (Beirut, Lebanon), photographers : Félix (1831-1885), his wife, Lydie (1837-1918) and his son, Adrien (18",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Sphinx_partially_excavated2.jpg/1920px-Sphinx_partially_excavated2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg"
+   },
+   {
+    "title": "File:Great Sphinx of Giza (2).jpg",
+    "w": 6016,
+    "h": 4016,
+    "license": "CC BY-SA 4.0",
+    "artist": "Hamerani",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Great_Sphinx_of_Giza_%282%29.jpg/1920px-Great_Sphinx_of_Giza_%282%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_(2).jpg"
+   }
+  ]
+ },
+ "18-01-1": {
+  "q": "Maarten van Heemskerck pyramids wonders engraving",
+  "cands": []
+ },
+ "18-02-0": {
+  "q": "Sultan Hassan mosque Cairo",
+  "cands": [
+   {
+    "title": "File:Mosque-Madrassa of Sultan Hassan.jpg",
+    "w": 1975,
+    "h": 3101,
+    "license": "CC BY-SA 3.0",
+    "artist": "Mohammed Moussa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mosque-Madrassa_of_Sultan_Hassan.jpg/1920px-Mosque-Madrassa_of_Sultan_Hassan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mosque-Madrassa_of_Sultan_Hassan.jpg"
+   },
+   {
+    "title": "File:Kairo Sultan Hassan Moschee BW 1.jpg",
+    "w": 2661,
+    "h": 2544,
+    "license": "CC BY 3.0",
+    "artist": "Berthold Werner",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kairo_Sultan_Hassan_Moschee_BW_1.jpg/1920px-Kairo_Sultan_Hassan_Moschee_BW_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kairo_Sultan_Hassan_Moschee_BW_1.jpg"
+   },
+   {
+    "title": "File:The Hour Of Prayer - Interior Of The Mosque Sultan Hassan, Cairo by Joseph Farquharson - Joseph Farquharson - ABDAG002304.jpg",
+    "w": 500,
+    "h": 561,
+    "license": "Public domain",
+    "artist": "Joseph Farquharson",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/The_Hour_Of_Prayer_-_Interior_Of_The_Mosque_Sultan_Hassan%2C_Cairo_by_Joseph_Farquharson_-_Joseph_Farquharson_-_ABDAG002304.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Hour_Of_Prayer_-_Interior_Of_The_Mosque_Sultan_Hassan,_Cairo_by_Joseph_Farquharson_-_Joseph_Farquharson_-_ABDAG002304.jpg"
+   },
+   {
+    "title": "File:Sultan Hassan Mosque, Cairo, Egypt 27.jpg",
+    "w": 3120,
+    "h": 4160,
+    "license": "Public domain",
+    "artist": "Hassan Hamdy wahidy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Sultan_Hassan_Mosque%2C_Cairo%2C_Egypt_27.jpg/1920px-Sultan_Hassan_Mosque%2C_Cairo%2C_Egypt_27.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sultan_Hassan_Mosque,_Cairo,_Egypt_27.jpg"
+   },
+   {
+    "title": "File:Sultan Hassan Mosque, Cairo, Egypt 12.jpg",
+    "w": 3120,
+    "h": 4160,
+    "license": "Public domain",
+    "artist": "Hassan Hamdy wahidy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sultan_Hassan_Mosque%2C_Cairo%2C_Egypt_12.jpg/1920px-Sultan_Hassan_Mosque%2C_Cairo%2C_Egypt_12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sultan_Hassan_Mosque,_Cairo,_Egypt_12.jpg"
+   },
+   {
+    "title": "File:Sultan Hassan Mosque, Cairo, Egypt 05.jpg",
+    "w": 4032,
+    "h": 3024,
+    "license": "Public domain",
+    "artist": "Hassan Hamdy wahidy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Sultan_Hassan_Mosque%2C_Cairo%2C_Egypt_05.jpg/1920px-Sultan_Hassan_Mosque%2C_Cairo%2C_Egypt_05.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sultan_Hassan_Mosque,_Cairo,_Egypt_05.jpg"
+   }
+  ]
+ },
+ "18-02-1": {
+  "q": "Great Pyramid casing stone close",
+  "cands": [
+   {
+    "title": "File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14823042753).jpg",
+    "w": 3787,
+    "h": 2425,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814823042753%29.jpg/1920px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814823042753%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14823042753).jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14797814994).jpg",
+    "w": 3522,
+    "h": 2300,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814797814994%29.jpg/1920px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814797814994%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14797814994).jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (14794652632).jpg",
+    "w": 1920,
+    "h": 1080,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_Great_Pyramid_of_Giza_%2814794652632%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(14794652632).jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14793442184).jpg",
+    "w": 4288,
+    "h": 2848,
+    "license": "CC BY 2.0",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg/1920px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14793442184).jpg"
+   },
+   {
+    "title": "File:Towards Pyramid of Khafre.jpg",
+    "w": 4096,
+    "h": 4096,
+    "license": "CC BY-SA 4.0",
+    "artist": "Bilal Detailz",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Towards_Pyramid_of_Khafre.jpg/1920px-Towards_Pyramid_of_Khafre.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Towards_Pyramid_of_Khafre.jpg"
+   },
+   {
+    "title": "File:Pyramid of Khafre (50283854781).jpg",
+    "w": 6016,
+    "h": 4000,
+    "license": "CC BY 2.0",
+    "artist": "Vincent Brown",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Pyramid_of_Khafre_%2850283854781%29.jpg/1920px-Pyramid_of_Khafre_%2850283854781%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Khafre_(50283854781).jpg"
+   }
+  ]
+ },
+ "18-03-0": {
+  "q": "Great Pyramid Mamun tunnel entrance",
+  "cands": []
+ },
+ "18-04-0": {
+  "q": "Description de l'Egypte pyramids plate",
+  "cands": [
+   {
+    "title": "File:Fayoum (Fayyûm). Vue et détails de l'obélisque de Begyg (Begig) (NYPL b14212718-1268166).jpg",
+    "w": 5013,
+    "h": 3736,
+    "license": "Public domain",
+    "artist": "Impr. impériale",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Fayoum_%28Fayy%C3%BBm%29._Vue_et_d%C3%A9tails_de_l%27ob%C3%A9lisque_de_Begyg_%28Begig%29_%28NYPL_b14212718-1268166%29.jpg/1920px-Fayoum_%28Fayy%C3%BBm%29._Vue_et_d%C3%A9tails_de_l%27ob%C3%A9lisque_de_Begyg_%28Begig%29_%28NYPL_b14212718-1268166%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fayoum_(Fayy%C3%BBm)._Vue_et_d%C3%A9tails_de_l%27ob%C3%A9lisque_de_Begyg_(Begig)_(NYPL_b14212718-1268166).jpg"
+   },
+   {
+    "title": "File:Fayoum (Fayyûm). Vue et détails de l'obélisque de Begyg (Begig) (NYPL b14212718-1268166).tiff",
+    "w": 6027,
+    "h": 4744,
+    "license": "Public domain",
+    "artist": "Impr. impériale",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Fayoum_%28Fayy%C3%BBm%29._Vue_et_d%C3%A9tails_de_l%27ob%C3%A9lisque_de_Begyg_%28Begig%29_%28NYPL_b14212718-1268166%29.tiff/lossy-page1-1920px-Fayoum_%28Fayy%C3%BBm%29._Vue_et_d%C3%A9tails_de_l%27ob%C3%A9lisque_de_Begyg_%28Begig%29_%28NYPL_b14212718-1268166%29.tiff.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fayoum_(Fayy%C3%BBm)._Vue_et_d%C3%A9tails_de_l%27ob%C3%A9lisque_de_Begyg_(Begig)_(NYPL_b14212718-1268166).tiff"
+   },
+   {
+    "title": "File:Planche 6 Memphis Et Environs, Pyramides de Memphis. Plan Topographique Des Pyramides Et Des Environs. Antiquites Tome (IA dr planche-6-memphis-et-environs-pyramides-de-memphis-plan-topographique-des-10404354).jpg",
+    "w": 32390,
+    "h": 22538,
+    "license": "Public domain",
+    "artist": "Panckoucke, C. L. F. (Charles Louis Fleury), 1780-1844\nFrance. Commission des sciences et arts d'Egypte\nConte, Nicolas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Planche_6_Memphis_Et_Environs%2C_Pyramides_de_Memphis._Plan_Topographique_Des_Pyramides_Et_Des_Environs._Antiquites_Tome_%28IA_dr_planche-6-memphis-et-environs-pyramides-de-memphis-plan-topographique-des-10404354%29.jpg/1920px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Planche_6_Memphis_Et_Environs,_Pyramides_de_Memphis._Plan_Topographique_Des_Pyramides_Et_Des_Environs._Antiquites_Tome_(IA_dr_planche-6-memphis-et-environs-pyramides-de-memphis-plan-topographique-des-10404354).jpg"
+   },
+   {
+    "title": "File:Planche 9 Memphis Et Environs, Pyramides de Memphis. Vue De l'Entree De La Grande Pyramide, Prise Au Soleil Levant. Antiquites (IA dr planche-9-memphis-et-environs-pyramides-de-memphis-vue-de-lentree-de-la-10404357).jpg",
+    "w": 22466,
+    "h": 16780,
+    "license": "Public domain",
+    "artist": "Panckoucke, C. L. F. (Charles Louis Fleury), 1780-1844\nFrance. Commission des sciences et arts d'Egypte\nConte, Nicolas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Planche_9_Memphis_Et_Environs%2C_Pyramides_de_Memphis._Vue_De_l%27Entree_De_La_Grande_Pyramide%2C_Prise_Au_Soleil_Levant._Antiquites_%28IA_dr_planche-9-memphis-et-environs-pyramides-de-memphis-vue-de-lentree-de-la-10404357%29.jpg/1920px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Planche_9_Memphis_Et_Environs,_Pyramides_de_Memphis._Vue_De_l%27Entree_De_La_Grande_Pyramide,_Prise_Au_Soleil_Levant._Antiquites_(IA_dr_planche-9-memphis-et-environs-pyramides-de-memphis-vue-de-lentree-de-la-10404357).jpg"
+   },
+   {
+    "title": "File:Planche 13 Memphis Et Environs, Pyramides de Memphis. Vues De La Galerie Haute De La Grande Pyramide, Prises Du Palier (IA dr planche-13-memphis-et-environs-pyramides-de-memphis-vues-de-la-galerie-ha-10404361).jpg",
+    "w": 16768,
+    "h": 22432,
+    "license": "Public domain",
+    "artist": "Panckoucke, C. L. F. (Charles Louis Fleury), 1780-1844\nFrance. Commission des sciences et arts d'Egypte\nConte, Nicolas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Planche_13_Memphis_Et_Environs%2C_Pyramides_de_Memphis._Vues_De_La_Galerie_Haute_De_La_Grande_Pyramide%2C_Prises_Du_Palier_%28IA_dr_planche-13-memphis-et-environs-pyramides-de-memphis-vues-de-la-galerie-ha-10404361%29.jpg/1920px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Planche_13_Memphis_Et_Environs,_Pyramides_de_Memphis._Vues_De_La_Galerie_Haute_De_La_Grande_Pyramide,_Prises_Du_Palier_(IA_dr_planche-13-memphis-et-environs-pyramides-de-memphis-vues-de-la-galerie-ha-10404361).jpg"
+   },
+   {
+    "title": "File:Planche 8 Memphis Et Environs, Pyramides de Memphis. Vue Générale Des Pyramides Et Du Sphinx, Prise Au Soleil Couchant. (IA dr planche-8-memphis-et-environs-pyramides-de-memphis-vue-gnrale-des-pyram-10404356).jpg",
+    "w": 32320,
+    "h": 22498,
+    "license": "Public domain",
+    "artist": "Panckoucke, C. L. F. (Charles Louis Fleury), 1780-1844\nFrance. Commission des sciences et arts d'Egypte\nConte, Nicolas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Planche_8_Memphis_Et_Environs%2C_Pyramides_de_Memphis._Vue_G%C3%A9n%C3%A9rale_Des_Pyramides_Et_Du_Sphinx%2C_Prise_Au_Soleil_Couchant._%28IA_dr_planche-8-memphis-et-environs-pyramides-de-memphis-vue-gnrale-des-pyram-10404356%29.jpg/1920px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Planche_8_Memphis_Et_Environs,_Pyramides_de_Memphis._Vue_G%C3%A9n%C3%A9rale_Des_Pyramides_Et_Du_Sphinx,_Prise_Au_Soleil_Couchant._(IA_dr_planche-8-memphis-et-environs-pyramides-de-memphis-vue-gnrale-des-pyram-10404356).jpg"
+   }
+  ]
+ },
+ "18-04-1": {
+  "q": "Flinders Petrie Giza tomb",
+  "cands": [
+   {
+    "title": "File:Petrie in Giza in 1880.jpg",
+    "w": 560,
+    "h": 416,
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Petrie_in_Giza_in_1880.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Petrie_in_Giza_in_1880.jpg"
+   },
+   {
+    "title": "File:Flinders Petrie outside the tomb he lived in during his survey of the Great Pyramid, 1881 - 499-2082-1-PB.jpeg",
+    "w": 640,
+    "h": 438,
+    "license": "CC BY 3.0",
+    "artist": "Stevenson, A 2012",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Flinders_Petrie_outside_the_tomb_he_lived_in_during_his_survey_of_the_Great_Pyramid%2C_1881_-_499-2082-1-PB.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flinders_Petrie_outside_the_tomb_he_lived_in_during_his_survey_of_the_Great_Pyramid,_1881_-_499-2082-1-PB.jpeg"
+   },
+   {
+    "title": "File:View from tomb Giza 1881.jpg",
+    "w": 1160,
+    "h": 1098,
+    "license": "Public domain",
+    "artist": "William Matthew Flinders Petrie (1853-1942)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/View_from_tomb_Giza_1881.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_tomb_Giza_1881.jpg"
+   },
+   {
+    "title": "File:Illustration by Cecil and Freda Firth.jpg",
+    "w": 682,
+    "h": 489,
+    "license": "Public domain",
+    "artist": "Cecil and Freda Firth",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Illustration_by_Cecil_and_Freda_Firth.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Illustration_by_Cecil_and_Freda_Firth.jpg"
+   },
+   {
+    "title": "File:Tjeri.jpg",
+    "w": 817,
+    "h": 559,
+    "license": "Public domain",
+    "artist": "W. M. Flinders Petrie: Gizeh and Rifeh. (= British School of Archaeology in Egypt and Egyptian Research Account. 13. Jah",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tjeri.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tjeri.jpg"
+   },
+   {
+    "title": "File:Day 5 - Coffin of Nekht-ankh (8157262322).jpg",
+    "w": 612,
+    "h": 419,
+    "license": "CC0",
+    "artist": "akhenatenator",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Day_5_-_Coffin_of_Nekht-ankh_%288157262322%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Day_5_-_Coffin_of_Nekht-ankh_(8157262322).jpg"
+   }
+  ]
+ },
+ "19-00-0": {
+  "q": "Great Pyramid north face",
+  "cands": [
+   {
+    "title": "File:North Face Corridor, Great Pyramid, muography.webp",
+    "w": 1349,
+    "h": 643,
+    "license": "CC BY 4.0",
+    "artist": "Sébastien Procureur et al.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/North_Face_Corridor%2C_Great_Pyramid%2C_muography.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:North_Face_Corridor,_Great_Pyramid,_muography.webp"
+   },
+   {
+    "title": "File:East-West cut view of the Great Pyramid and front view of the North face Chevron area.png",
+    "w": 949,
+    "h": 459,
+    "license": "CC BY 4.0",
+    "artist": "Sébastien Procureur, Kunihiro Morishima, Mitsuaki Kuno, Yuta Manabe, Nobuko Kitagawa, Akira Nishio, Hector Gomez, David ",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/East-West_cut_view_of_the_Great_Pyramid_and_front_view_of_the_North_face_Chevron_area.png",
+    "page": "https://commons.wikimedia.org/wiki/File:East-West_cut_view_of_the_Great_Pyramid_and_front_view_of_the_North_face_Chevron_area.png"
+   },
+   {
+    "title": "File:Entrance to the Great Pyramid, the sepulchre of Khufu (in north face), seen from below, Egypt. (23) (1904) - front - TIMEA.jpg",
+    "w": 1024,
+    "h": 555,
+    "license": "CC BY-SA 2.5",
+    "artist": "Underwood & Underwood",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Entrance_to_the_Great_Pyramid%2C_the_sepulchre_of_Khufu_%28in_north_face%29%2C_seen_from_below%2C_Egypt._%2823%29_%281904%29_-_front_-_TIMEA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Great_Pyramid,_the_sepulchre_of_Khufu_(in_north_face),_seen_from_below,_Egypt._(23)_(1904)_-_front_-_TIMEA.jpg"
+   },
+   {
+    "title": "File:Entrance to the Great Pyramid, the sepulchre of Khufu (in north face), seen from below, Egypt. (23) (1904) - front edited - TIMEA.jpg",
+    "w": 1024,
+    "h": 555,
+    "license": "CC BY-SA 2.5",
+    "artist": "Underwood & Underwood",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Entrance_to_the_Great_Pyramid%2C_the_sepulchre_of_Khufu_%28in_north_face%29%2C_seen_from_below%2C_Egypt._%2823%29_%281904%29_-_front_edited_-_TIMEA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Great_Pyramid,_the_sepulchre_of_Khufu_(in_north_face),_seen_from_below,_Egypt._(23)_(1904)_-_front_edited_-_TIMEA.jpg"
+   },
+   {
+    "title": "File:Entrance to the Great Pyramid, the sepulchre of Khufu (in north face), seen from below, Egypt. (23) (1904) - back - TIMEA.jpg",
+    "w": 1024,
+    "h": 567,
+    "license": "CC BY-SA 2.5",
+    "artist": "Underwood & Underwood",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Entrance_to_the_Great_Pyramid%2C_the_sepulchre_of_Khufu_%28in_north_face%29%2C_seen_from_below%2C_Egypt._%2823%29_%281904%29_-_back_-_TIMEA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Great_Pyramid,_the_sepulchre_of_Khufu_(in_north_face),_seen_from_below,_Egypt._(23)_(1904)_-_back_-_TIMEA.jpg"
+   },
+   {
+    "title": "File:Great Pyramid (5147211672).jpg",
+    "w": 640,
+    "h": 489,
+    "license": "CC BY 2.0",
+    "artist": "Vincent Brown",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Great_Pyramid_%285147211672%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(5147211672).jpg"
+   }
+  ]
+ },
+ "19-03-0": {
+  "q": "Great Pyramid chevrons north face",
+  "cands": [
+   {
+    "title": "File:East-West cut view of the Great Pyramid and front view of the North face Chevron area.png",
+    "w": 949,
+    "h": 459,
+    "license": "CC BY 4.0",
+    "artist": "Sébastien Procureur, Kunihiro Morishima, Mitsuaki Kuno, Yuta Manabe, Nobuko Kitagawa, Akira Nishio, Hector Gomez, David ",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/East-West_cut_view_of_the_Great_Pyramid_and_front_view_of_the_North_face_Chevron_area.png",
+    "page": "https://commons.wikimedia.org/wiki/File:East-West_cut_view_of_the_Great_Pyramid_and_front_view_of_the_North_face_Chevron_area.png"
+   },
+   {
+    "title": "File:North Face Corridor, Great Pyramid, muography.webp",
+    "w": 1349,
+    "h": 643,
+    "license": "CC BY 4.0",
+    "artist": "Sébastien Procureur et al.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/North_Face_Corridor%2C_Great_Pyramid%2C_muography.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:North_Face_Corridor,_Great_Pyramid,_muography.webp"
+   },
+   {
+    "title": "File:St Mary's church - stained glass - geograph.org.uk - 730912.jpg",
+    "w": 480,
+    "h": 640,
+    "license": "CC BY-SA 2.0",
+    "artist": "Evelyn Simak",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/St_Mary%27s_church_-_stained_glass_-_geograph.org.uk_-_730912.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_church_-_stained_glass_-_geograph.org.uk_-_730912.jpg"
+   }
+  ]
+ },
+ "19-04-0": {
+  "q": "Luis Walter Alvarez",
+  "cands": [
+   {
+    "title": "File:Luis Alvarez with a magnetic monopole detector - Restoration.jpg",
+    "w": 2851,
+    "h": 3690,
+    "license": "Public domain",
+    "artist": "Lawrence Berkeley National Laboratory / Department of Energy\n\n(Very minor restoration by Adam Cuerden)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.jpg/1920px-Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.jpg"
+   },
+   {
+    "title": "File:Luis Walter Alvarez 1961.jpg",
+    "w": 2381,
+    "h": 3680,
+    "license": "Public domain",
+    "artist": "Donald Cooksey / Lawrence Berkeley National Laboratory (per [3]",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Luis_Walter_Alvarez_1961.jpg/1920px-Luis_Walter_Alvarez_1961.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Luis_Walter_Alvarez_1961.jpg"
+   },
+   {
+    "title": "File:LWA Picture Final.jpg",
+    "w": 1854,
+    "h": 2734,
+    "license": "Public domain",
+    "artist": "Donald Cooksey / Lawrence Berkeley National Laboratory (per [3]",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/LWA_Picture_Final.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LWA_Picture_Final.jpg"
+   },
+   {
+    "title": "File:Luis Alvarez with a magnetic monopole detector.jpg",
+    "w": 2851,
+    "h": 3690,
+    "license": "Public domain",
+    "artist": "Lawrence Berkeley National Laboratory / Department of Energy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Luis_Alvarez_with_a_magnetic_monopole_detector.jpg/1920px-Luis_Alvarez_with_a_magnetic_monopole_detector.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Luis_Alvarez_with_a_magnetic_monopole_detector.jpg"
+   },
+   {
+    "title": "File:Arthur Compton and Luis Alvarez.jpg",
+    "w": 2400,
+    "h": 3600,
+    "license": "Public domain",
+    "artist": "Donald Cooksey / Lawrence Berkeley National Laboratory",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Arthur_Compton_and_Luis_Alvarez.jpg/1920px-Arthur_Compton_and_Luis_Alvarez.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Arthur_Compton_and_Luis_Alvarez.jpg"
+   },
+   {
+    "title": "File:Luis Alvarez with a magnetic monopole detector - Restoration.png",
+    "w": 2851,
+    "h": 3690,
+    "license": "Public domain",
+    "artist": "Lawrence Berkeley National Laboratory / Department of Energy\n\n(Very minor restoration by Adam Cuerden)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.png/1920px-Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.png"
+   }
+  ]
+ },
+ "19-05-0": {
+  "q": "Great Pyramid sunrise",
+  "cands": [
+   {
+    "title": "File:Egypt. Sphinx & pyramids. Sunrise scene from alongside the Sphinx LOC matpc.17966.jpg",
+    "w": 4430,
+    "h": 3186,
+    "license": "Public domain",
+    "artist": "Matson Collection",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Egypt._Sphinx_%26_pyramids._Sunrise_scene_from_alongside_the_Sphinx_LOC_matpc.17966.jpg/1920px-Egypt._Sphinx_%26_pyramids._Sunrise_scene_from_alongside_the_Sphinx_LOC_matpc.17966.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Egypt._Sphinx_%26_pyramids._Sunrise_scene_from_alongside_the_Sphinx_LOC_matpc.17966.jpg"
+   },
+   {
+    "title": "File:Pyramides de Memphis. Vue de l'entrée de la Grande Pyramide, prise au soleil levant (NYPL b14212718-1268177).jpg",
+    "w": 4890,
+    "h": 3368,
+    "license": "Public domain",
+    "artist": "Impr. impériale",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Pyramides_de_Memphis._Vue_de_l%27entr%C3%A9e_de_la_Grande_Pyramide%2C_prise_au_soleil_levant_%28NYPL_b14212718-1268177%29.jpg/1920px-Pyramides_de_Memphis._Vue_de_l%27entr%C3%A9e_de_la_Grande_Pyramide%2C_prise_au_soleil_levant_%28NYPL_b14212718-1268177%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramides_de_Memphis._Vue_de_l%27entr%C3%A9e_de_la_Grande_Pyramide,_prise_au_soleil_levant_(NYPL_b14212718-1268177).jpg"
+   },
+   {
+    "title": "File:On the way to the Pyramids (NBY 440256).jpg",
+    "w": 3600,
+    "h": 2340,
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/On_the_way_to_the_Pyramids_%28NBY_440256%29.jpg/1920px-On_the_way_to_the_Pyramids_%28NBY_440256%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:On_the_way_to_the_Pyramids_(NBY_440256).jpg"
+   },
+   {
+    "title": "File:Pyramides de Memphis. Vue de l'entrée de la Grande Pyramide, prise au soleil levant (NYPL b14212718-1268177).tiff",
+    "w": 6011,
+    "h": 4648,
+    "license": "Public domain",
+    "artist": "Impr. impériale",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Pyramides_de_Memphis._Vue_de_l%27entr%C3%A9e_de_la_Grande_Pyramide%2C_prise_au_soleil_levant_%28NYPL_b14212718-1268177%29.tiff/lossy-page1-1920px-Pyramides_de_Memphis._Vue_de_l%27entr%C3%A9e_de_la_Grande_Pyramide%2C_prise_au_soleil_levant_%28NYPL_b14212718-1268177%29.tiff.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramides_de_Memphis._Vue_de_l%27entr%C3%A9e_de_la_Grande_Pyramide,_prise_au_soleil_levant_(NYPL_b14212718-1268177).tiff"
+   },
+   {
+    "title": "File:Sfinge piramide.JPG",
+    "w": 2048,
+    "h": 1536,
+    "license": "CC BY 3.0",
+    "artist": "Ladyzebra",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sfinge_piramide.JPG/1920px-Sfinge_piramide.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Sfinge_piramide.JPG"
+   },
+   {
+    "title": "File:Amanecer en Cholula.JPG",
+    "w": 4912,
+    "h": 3264,
+    "license": "CC BY-SA 3.0",
+    "artist": "Lievanomx",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Amanecer_en_Cholula.JPG/1920px-Amanecer_en_Cholula.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Amanecer_en_Cholula.JPG"
+   }
+  ]
+ },
+ "20-00-0": {
+  "q": "Papyrus of Merer Egyptian Museum Cairo",
+  "cands": []
+ },
+ "20-01-0a": {
+  "q": "Giza quarry limestone",
+  "cands": [
+   {
+    "title": "File:PrinceKhuneraSeated MuseumOfFineArtsBoston.png",
+    "w": 1137,
+    "h": 1567,
+    "license": "CC BY-SA 2.5",
+    "artist": "Keith Schengili-Roberts",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/PrinceKhuneraSeated_MuseumOfFineArtsBoston.png",
+    "page": "https://commons.wikimedia.org/wiki/File:PrinceKhuneraSeated_MuseumOfFineArtsBoston.png"
+   },
+   {
+    "title": "File:Top of the Pyramid (8590203277).jpg",
+    "w": 1024,
+    "h": 768,
+    "license": "CC BY 2.0",
+    "artist": "David Stanley from Nanaimo, Canada",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Top_of_the_Pyramid_%288590203277%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Top_of_the_Pyramid_(8590203277).jpg"
+   }
+  ]
+ },
+ "20-01-0b": {
+  "q": "Papyrus Jarf A Diary of Merer",
+  "cands": []
+ },
+ "20-03-0a": {
+  "q": "Great Pyramid of Giza blocks close up",
+  "cands": [
+   {
+    "title": "File:Towards Pyramid of Khafre.jpg",
+    "w": 4096,
+    "h": 4096,
+    "license": "CC BY-SA 4.0",
+    "artist": "Bilal Detailz",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Towards_Pyramid_of_Khafre.jpg/1920px-Towards_Pyramid_of_Khafre.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Towards_Pyramid_of_Khafre.jpg"
+   },
+   {
+    "title": "File:The Destination.jpg",
+    "w": 1910,
+    "h": 2547,
+    "license": "CC BY-SA 4.0",
+    "artist": "Bilal Detailz",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/The_Destination.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Destination.jpg"
+   }
+  ]
+ },
+ "20-03-0b": {
+  "q": "Tombs of the pyramid builders Giza",
+  "cands": [
+   {
+    "title": "File:Tombs of the builders of the pyramids.jpg",
+    "w": 4274,
+    "h": 3053,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ahmed Yousry Mahfouz",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tombs_of_the_builders_of_the_pyramids.jpg/1920px-Tombs_of_the_builders_of_the_pyramids.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tombs_of_the_builders_of_the_pyramids.jpg"
+   },
+   {
+    "title": "File:The Sphinx of Egypt.jpg",
+    "w": 3952,
+    "h": 1813,
+    "license": "CC BY-SA 4.0",
+    "artist": "VEGANESTON",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/The_Sphinx_of_Egypt.jpg/1920px-The_Sphinx_of_Egypt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sphinx_of_Egypt.jpg"
+   }
+  ]
+ },
+ "20-04-0": {
+  "q": "Great Pyramid of Giza sunset",
+  "cands": [
+   {
+    "title": "File:Egypt-Anon-97315-002 - Anon - ‘Pyramids from Cairo – sunset’.jpg",
+    "w": 2250,
+    "h": 1316,
+    "license": "Public domain",
+    "artist": "AnonymousUnknown author",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Egypt-Anon-97315-002_-_Anon_-_%E2%80%98Pyramids_from_Cairo_%E2%80%93_sunset%E2%80%99.jpg/1920px-Egypt-Anon-97315-002_-_Anon_-_%E2%80%98Pyramids_from_Cairo_%E2%80%93_sunset%E2%80%99.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Egypt-Anon-97315-002_-_Anon_-_%E2%80%98Pyramids_from_Cairo_%E2%80%93_sunset%E2%80%99.jpg"
+   },
+   {
+    "title": "File:CarloManciniEgypte.jpg",
+    "w": 2982,
+    "h": 1542,
+    "license": "CC BY-SA 3.0",
+    "artist": "Jean-Marc Pascolo",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/CarloManciniEgypte.jpg/1920px-CarloManciniEgypte.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:CarloManciniEgypte.jpg"
+   },
+   {
+    "title": "File:Sandstorm approaching the sphinx at Gîza at sunset, Egypt. C Wellcome V0049386.jpg",
+    "w": 3212,
+    "h": 2178,
+    "license": "CC BY 4.0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sandstorm_approaching_the_sphinx_at_G%C3%AEza_at_sunset%2C_Egypt._C_Wellcome_V0049386.jpg/1920px-Sandstorm_approaching_the_sphinx_at_G%C3%AEza_at_sunset%2C_Egypt._C_Wellcome_V0049386.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sandstorm_approaching_the_sphinx_at_G%C3%AEza_at_sunset,_Egypt._C_Wellcome_V0049386.jpg"
+   },
+   {
+    "title": "File:Great Sphinx (235168875).jpeg",
+    "w": 1800,
+    "h": 1060,
+    "license": "CC BY 3.0",
+    "artist": "Ahnaf Saber",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Great_Sphinx_%28235168875%29.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_(235168875).jpeg"
+   },
+   {
+    "title": "File:On the Way to the Pyramids (NBY 442944).jpg",
+    "w": 3600,
+    "h": 2327,
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/On_the_Way_to_the_Pyramids_%28NBY_442944%29.jpg/1920px-On_the_Way_to_the_Pyramids_%28NBY_442944%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:On_the_Way_to_the_Pyramids_(NBY_442944).jpg"
+   },
+   {
+    "title": "File:Cairo--Evening (69) (n.d.) - front - TIMEA.jpg",
+    "w": 1024,
+    "h": 554,
+    "license": "CC BY-SA 2.5",
+    "artist": "Lehnert & Landrock",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Cairo--Evening_%2869%29_%28n.d.%29_-_front_-_TIMEA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cairo--Evening_(69)_(n.d.)_-_front_-_TIMEA.jpg"
+   }
+  ]
+ },
+ "10-03-0": {
+  "q": "Valley temple of Khafre",
+  "cands": [
+   {
+    "title": "File:Valley Temple of Khafre 哈夫拉谷寺 - panoramio.jpg",
+    "w": 2317,
+    "h": 1736,
+    "license": "CC BY 3.0",
+    "artist": "lienyuan lee",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Valley_Temple_of_Khafre_%E5%93%88%E5%A4%AB%E6%8B%89%E8%B0%B7%E5%AF%BA_-_panoramio.jpg/1920px-Valley_Temple_of_Khafre_%E5%93%88%E5%A4%AB%E6%8B%89%E8%B0%B7%E5%AF%BA_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Valley_Temple_of_Khafre_%E5%93%88%E5%A4%AB%E6%8B%89%E8%B0%B7%E5%AF%BA_-_panoramio.jpg"
+   },
+   {
+    "title": "File:Wall of cuboid blocks, Valley Temple of Khafre.jpg",
+    "w": 4608,
+    "h": 2592,
+    "license": "CC BY-SA 4.0",
+    "artist": "A. Parrot",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Wall_of_cuboid_blocks%2C_Valley_Temple_of_Khafre.jpg/1920px-Wall_of_cuboid_blocks%2C_Valley_Temple_of_Khafre.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_of_cuboid_blocks,_Valley_Temple_of_Khafre.jpg"
+   },
+   {
+    "title": "File:Khafre valley corner.jpg",
+    "w": 1200,
+    "h": 1600,
+    "license": "CC BY-SA 4.0",
+    "artist": "HoremWeb",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Khafre_valley_corner.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khafre_valley_corner.jpg"
+   },
+   {
+    "title": "File:Khafre valley roof window.jpg",
+    "w": 1600,
+    "h": 1200,
+    "license": "CC BY-SA 4.0",
+    "artist": "HoremWeb",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Khafre_valley_roof_window.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khafre_valley_roof_window.jpg"
+   },
+   {
+    "title": "File:Khafre valley statue sockets.jpg",
+    "w": 1200,
+    "h": 1600,
+    "license": "CC BY-SA 4.0",
+    "artist": "HoremWeb",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Khafre_valley_statue_sockets.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khafre_valley_statue_sockets.jpg"
+   },
+   {
+    "title": "File:Valley Temple of Khafre 卡夫勒谷廟 - panoramio.jpg",
+    "w": 2444,
+    "h": 1832,
+    "license": "CC BY 3.0",
+    "artist": "lienyuan lee",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Valley_Temple_of_Khafre_%E5%8D%A1%E5%A4%AB%E5%8B%92%E8%B0%B7%E5%BB%9F_-_panoramio.jpg/1920px-Valley_Temple_of_Khafre_%E5%8D%A1%E5%A4%AB%E5%8B%92%E8%B0%B7%E5%BB%9F_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Valley_Temple_of_Khafre_%E5%8D%A1%E5%A4%AB%E5%8B%92%E8%B0%B7%E5%BB%9F_-_panoramio.jpg"
+   }
+  ]
+ },
+ "14-00-0": {
+  "q": "ancient Egyptian bread mould pottery",
+  "cands": []
  }
 }
