@@ -1,6 +1,6 @@
 # Scene-by-scene QC report
 
-Runtime 31.9 min · 298 shots · 132/193 cuts on a sentence boundary · 4 shots failing
+Runtime 31.9 min · 298 shots · 132/193 cuts on a sentence boundary · 1 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Runtime 31.9 min · 298 shots · 132/193 cuts on a sentence boundary · 4 shots 
 | 02:56–03:02 | 01-03-2#2 | Within two years of the first finds, scholars had cracked it. | photo: A clay tablet from Ugarit in the Louvre | pass | pass | pass | pass | Approved |
 | 03:02–03:09 | 01-04-0 | The tablets held letters, contracts, poems about gods and heroes, and  | photo: An ivory duck-shaped cosmetic box from Ugarit, Louvre | pass | pass | pass | pass | Approved |
 | 03:09–03:15 | 01-04-0#1 | The tablets held letters, contracts, poems about gods and heroes, and  | photo: An ivory duck-shaped cosmetic box from Ugarit, Louvre | pass | pass | pass | pass | Approved |
-| 03:15–03:26 | 01-04-1 | The poems also gave scholars their first direct look at the Canaanite  | photo: Bronze statuette of the god Baal from Ugarit | pass | FAIL | pass | pass | FIX: ZOOM low source resolution (500 px across) |
+| 03:15–03:26 | 01-04-1 | The poems also gave scholars their first direct look at the Canaanite  | photo: Bronze statuette of the god Baal from Ugarit | pass | pass | pass | pass | Approved |
 | 03:26–03:32 | 01-05-0 | Then, around 1185 BC, Ugarit was destroyed, and never rebuilt. | stat: around 1185 BC :: Ugarit is destroyed | pass | pass | pass | pass | Approved |
 | 03:32–03:39 | 01-05-1 | Letters from its last years talk of enemy ships off the coast and of t | still: A Bronze Age coastal city burning at night, smoke over flat  | pass | pass | pass | pass | Approved |
 | 03:39–03:45 | 01-05-1#1 | Letters from its last years talk of enemy ships off the coast and of t | still: A Bronze Age coastal city burning at night, smoke over flat  | pass | pass | pass | pass | Approved |
@@ -87,7 +87,7 @@ Runtime 31.9 min · 298 shots · 132/193 cuts on a sentence boundary · 4 shots 
 | 08:30–08:36 | 03-03-2 | It was the capital of a powerful state that controlled the trade in go | still: Swahili traders unloading cloth, glass beads and blue and wh | pass | pass | pass | pass | Approved |
 | 08:36–08:43 | 03-03-2#1 | Archaeologists have found glass beads from India, Persian pottery and  | still: Swahili traders unloading cloth, glass beads and blue and wh | pass | pass | pass | pass | Approved |
 | 08:43–08:48 | 03-03-3 | At its height, perhaps ten to twenty thousand people lived there. | stat: about 11th to 15th centuries AD :: Great Zimbabwe is built a | pass | pass | pass | pass | Approved |
-| 08:48–08:55 | 03-04-0 | Its most famous objects are eight birds carved from soapstone, standin | photo: A carved soapstone bird from Great Zimbabwe | pass | FAIL | pass | pass | FIX: ZOOM low source resolution (500 px across) |
+| 08:48–08:55 | 03-04-0 | Its most famous objects are eight birds carved from soapstone, standin | photo: A carved soapstone bird from Great Zimbabwe | pass | pass | pass | pass | Approved |
 | 08:55–09:01 | 03-04-1 | They may have stood for royal ancestors. | still: A southern African craftsman carving a tall bird figure from | pass | pass | pass | pass | Approved |
 | 09:01–09:07 | 03-04-2 | Most were taken away to South Africa during the colonial period, and s | photo: The Zimbabwe bird on the national flag | pass | pass | pass | pass | Approved |
 | 09:07–09:16 | 03-05-0 | Even after the archaeology was settled, the myth was kept alive for po | stat: 1980 :: the country takes the name Zimbabwe | pass | pass | pass | pass | Approved |
@@ -141,7 +141,7 @@ Runtime 31.9 min · 298 shots · 132/193 cuts on a sentence boundary · 4 shots 
 | 14:15–14:19 | 05-03-3 | The Nabataeans cut channels into the cliffs, built dams and cisterns,  | photo: The Monastery, Ad Deir, at Petra | pass | pass | pass | pass | Approved |
 | 14:19–14:24 | 05-03-4 | The Nabataeans cut channels into the cliffs, built dams and cisterns,  | still: Workers on wooden scaffolding carving a huge classical templ | pass | pass | pass | pass | Approved |
 | 14:24–14:29 | 05-04-0 | Rome annexed the Nabataean kingdom in 106 AD. | stat: 106 AD :: Rome annexes the Nabataean kingdom | pass | pass | pass | pass | Approved |
-| 14:29–14:41 | 05-04-1 | Trade routes moved, and in 363 a great earthquake damaged the city. | photo: A Nabataean inscription carved in stone | pass | FAIL | pass | pass | FIX: ZOOM low source resolution (500 px across) |
+| 14:29–14:41 | 05-04-1 | Trade routes moved, and in 363 a great earthquake damaged the city. | photo: A Nabataean inscription carved in stone | pass | pass | pass | pass | Approved |
 | 14:41–14:47 | 05-04-2 | Their script, a form of Aramaic, developed over the centuries into the | photo: Petra's Colonnaded Street and ruins | pass | pass | pass | pass | Approved |
 | 14:47–14:52 | 05-04-2#1 | Their script, a form of Aramaic, developed over the centuries into the | photo: Petra's Colonnaded Street and ruins | pass | pass | pass | pass | Approved |
 | 14:52–14:58 | 05-05-0 | Archaeologists now think that only a small part of Petra has been exca | stat: 2016 :: a huge buried platform is found by satellite | pass | pass | pass | pass | Approved |

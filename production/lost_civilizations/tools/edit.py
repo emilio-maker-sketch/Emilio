@@ -485,7 +485,7 @@ def parchment(dark=True):
 def timeline_spec(desc):
     """Animated timeline on dark parchment: a line draws itself, dates pop in, the current one glows."""
     ents = [x.strip() for x in desc.split(';') if x.strip()]
-    n = len(ents); x0, x1, y = SW * 0.1, SW * 0.9, SH * 0.55; xs = [x0 + (x1 - x0) * i / max(1, n - 1) for i in range(n)]
+    n = len(ents); x0, x1, y = SW * 0.14, SW * 0.86, SH * 0.55; xs = [x0 + (x1 - x0) * i / max(1, n - 1) for i in range(n)]
     layers = [{'t': 'route', 'pts': [[x0 / SW, y / SH], [x1 / SW, y / SH]], 'col': [176, 132, 52], 'a': [0.02, 0.3], 'w': 4}]
     star = 0
     for i, e in enumerate(ents):
