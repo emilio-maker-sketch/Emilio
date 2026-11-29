@@ -862,18 +862,18 @@
  "08-04-0": {
   "status": "VERIFIED",
   "focus": [
-   0.5,
-   0.5
+   0.52,
+   0.19
   ],
-  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description; framed on the face"
  },
  "08-04-1": {
   "status": "VERIFIED",
   "focus": [
    0.5,
-   0.5
+   0.36
   ],
-  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description; framed on the face"
  },
  "08-05-0": {
   "status": "VERIFIED",
