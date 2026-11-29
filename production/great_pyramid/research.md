@@ -29,3 +29,23 @@ Evidence first: what the builders left behind tells us how it was done. Hook: th
 - The boat pits and Khufu's solar boat.
 - Herodotus Book 2.124–125 (machines, 20 years, 100,000 men) — quote only from a checked translation.
 - Fringe claims to address honestly: aliens, lost civilisations, "impossible precision".
+
+## Second pass (2026-11-29, web search). Wording rules for the script
+| Topic | Finding | Source | Script wording |
+|---|---|---|---|
+| Merer's diary date | Year 26 (current Wikipedia; arXiv 2411.08061) vs 27 (older) | Wikipedia "Diary of Merer"; arXiv | "late in Khufu's reign"; no year number on screen |
+| Merer finds | 2013, Wadi al-Jarf, French mission led by Pierre Tallet; Jarf A and B best preserved; Tura limestone to Giza by boat; Ankhhaf overseer of Ra-shi-Khufu; name Akhet-Khufu | Wikipedia; National Geographic; historyofinformation | ok as stated; "the oldest inscribed papyri yet found" is the consensus phrase |
+| Hatnub ramp (2018) | Central ramp + two staircases with post holes; rope and posts; two Khufu inscriptions; alabaster quarry, not the pyramid; peer-reviewed report not yet out; Cooney: "a stretch" to apply it to pyramids | Live Science; Archaeology mag; The Conversation (Gourdon & Enmarch) | "a quarry ramp from Khufu's reign; it shows the technique existed, not that the pyramid used it" |
+| Workers' town (Heit el-Ghurab) | AERA/Lehner excavations since Dec 1988, ~400 m south of the Sphinx; bakeries with bread-pot fragments; large cattle consumption (Redding); rotating workforce; also a port | AERA "Lost City"; PBS NOVA | "bakeries", "cattle, sheep and goats", "workers who came and went in shifts" (Lehner) |
+| Workers' tombs | Found 1990 (tourist's horse stumbled on a wall); Hawass: burial beside the king's pyramid argues against slavery; healed, set fractures; arthritis, hard lives | CBS/NBC/phys.org 2010; Biblical Archaeology Review | "not slaves in the modern sense" (Lehner); mention hard lives |
+| Khufu branch of the Nile | Sheisha et al. 2022, PNAS 10.1073/pnas.2202530119: pollen cores; high water in Khufu's reign, falling by end of 4th Dynasty; Macklin calls it speculative | PNAS; Eos; Live Science | "a branch of the Nile, now dried up, likely reached the foot of the plateau" |
+| Herodotus 2.124–125 | Gangs of 100,000 men, three months each; 10 years for the causeway and underground chambers; 20 years for the pyramid; levers ("short wooden logs") to raise stones; inscription about radishes, onions and garlic | Perseus (Godley tr.) | quote Godley only, marked "(translated)"; say he wrote 2,000 years later |
+| Tools | Copper chisels for limestone; granite worked by dolerite pounding, sand-abrasive sawing and drilling; Stocks (Antiquity 2001) cut granite at Aswan with copper saw + dry sand | Wikipedia (construction techniques); PBS NOVA; Stocks 2001 | no rates on screen; "sand did the cutting" |
+| Alignment | Sides within about 4 minutes of arc of true north (Dash) / 3.6′ mean (arXiv 1302.5622); base slightly a parallelogram, west side ~7 cm longer than east | Live Science (Dash 2018); Archaeology mag 2016 | "within a fifteenth of a degree of true north" |
+| Khufu's reign | c. 2589–2566 BC (British Museum dates); Turin Canon 23 years; graffiti of year 28/29 in boat pits | Wikipedia "Khufu" | "about 4,500 years ago"; reign "more than two decades" |
+| Khufu ship | Found 26 May 1954 by Kamal el-Mallakh, south side; cedar; 1,224 pieces; ~43 m; moved to GEM Aug 2021 | Wikipedia "Khufu ship"; Smithsonian | "about 43 metres"; "more than 1,200 pieces" |
+| ScanPyramids | Big Void (Nature, Nov 2017): ≥30 m long, above the Grand Gallery; purpose unknown. North Face Corridor (Nature Comms, 2023): ~9 m, ~2×2 m, filmed by endoscope | Nature 10.1038/nature24647; ScienceNews | keep both separate; purpose "unknown" |
+| Tallest structure | Tallest human-made structure for about 3,800 years until Lincoln Cathedral spire (c. 1311); casing removed later for Cairo buildings | historyrevealed; Wikipedia Lincoln | "for more than 3,800 years"; casing "taken for building stone in medieval Cairo" (no quake date) |
+
+Out (unsupported or false): slaves built it; 100,000 workers as fact; aliens / lost civilisation; "impossible precision"; built by Hebrews; exact block count; exact Merer year on screen.
+- Wadi al-Jarf (third pass): 119 km south of Suez; Wilkinson recorded the galleries in 1823 (one article says 1832); papyri found 2013; Merer's log covers roughly July to November. Crew size differs (Wikipedia ~40; Smithsonian "some 200"): script says "perhaps forty strong". French-pilots story not confirmed: left out. "Two or three trips per ten days" not confirmed: left out.

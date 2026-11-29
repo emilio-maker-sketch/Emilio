@@ -33,3 +33,14 @@ production/derinkuyu/build/framecheck/
 production/derinkuyu/build/photos_rejected/
 production/derinkuyu/build/timeline_before_fix*.json
 production/derinkuyu/build/*.mp4
+production/great_pyramid/build/photos/
+production/great_pyramid/build/prep/
+production/great_pyramid/build/parts/
+production/great_pyramid/build/narration/
+production/great_pyramid/build/audio/
+production/great_pyramid/build/framecheck/
+production/great_pyramid/build/cand*/
+production/great_pyramid/build/*.mp4
+production/great_pyramid/build/*.log
+production/great_pyramid/build/music
+production/great_pyramid/build/sfx
