@@ -8,16 +8,55 @@
    "chapter": "00_cold_open",
    "para": 0,
    "start": 0.0,
-   "dur": 18.051,
-   "kind": "card",
-   "size": "CARD",
+   "dur": 6.055,
+   "kind": "photo",
+   "size": "EWS",
    "grade": "neutral",
-   "desc": "MERER \u00b7 an inspector of Khufu's reign \u00b7 his logbook, about 4,500 years old",
+   "desc": "Egypt's Red Sea coast and the Gulf of Suez seen from space",
    "beat": 0,
-   "move": "drift",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/00-00-0.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "lt": [
+    "Egypt's Red Sea coast",
+    "the Gulf of Suez seen from space, today"
+   ],
+   "move": "aerial",
    "tr": [
     "dip",
     1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-00-0#1",
+   "sid": "00-00-0",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 6.055,
+   "dur": 6.055,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "neutral",
+   "desc": "Egypt's Red Sea coast and the Gulf of Suez seen from space",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/00-00-0.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "crop": [
+    0.12,
+    0.12,
+    0.78,
+    0.78
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -26,14 +65,56 @@
    "sid": "00-00-1",
    "chapter": "00_cold_open",
    "para": 0,
+   "start": 12.11,
+   "dur": 5.941,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "2013 :: the year the oldest inscribed papyri were found at Wadi al-Jarf",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/00-00-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-00-2",
+   "sid": "00-00-2",
+   "chapter": "00_cold_open",
+   "para": 0,
    "start": 18.051,
-   "dur": 6.973,
+   "dur": 6.17,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "MERER :: an inspector of Khufu's reign; his logbook is about 4,500 years old",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/00-00-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-00-3",
+   "sid": "00-00-3",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 24.221,
+   "dur": 6.055,
    "kind": "photo",
    "size": "EWS",
    "grade": "warm",
    "desc": "The Great Pyramid of Giza seen from the desert",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/00-00-1.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/00-00-3.jpg",
    "crop": [
     0,
     0,
@@ -50,24 +131,24 @@
    ],
    "move": "pan",
    "tr": [
-    "focus",
-    1.0
+    "dissolve",
+    0.7
    ]
   },
   {
    "type": "shot",
-   "id": "00-00-1#1",
-   "sid": "00-00-1",
+   "id": "00-00-3#1",
+   "sid": "00-00-3",
    "chapter": "00_cold_open",
    "para": 0,
-   "start": 25.024,
-   "dur": 6.973,
+   "start": 30.276,
+   "dur": 6.055,
    "kind": "photo",
    "size": "EWS",
    "grade": "warm",
    "desc": "The Great Pyramid of Giza seen from the desert",
    "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/00-00-1.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/00-00-3.jpg",
    "crop": [
     0.10999999999999999,
     0,
@@ -82,33 +163,6 @@
    "tr": [
     "dissolve",
     0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "00-00-2",
-   "sid": "00-00-2",
-   "chapter": "00_cold_open",
-   "para": 0,
-   "start": 31.997,
-   "dur": 4.334,
-   "kind": "stat",
-   "size": "STAT",
-   "grade": "neutral",
-   "desc": "2013 :: the year the oldest inscribed papyri were found at Wadi al-Jarf",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/00-00-1.jpg",
-   "crop": [
-    0,
-    0,
-    1,
-    0.6
-   ],
-   "bg_grade": "warm",
-   "move": "drift",
-   "tr": [
-    "focus",
-    0.8
    ]
   },
   {

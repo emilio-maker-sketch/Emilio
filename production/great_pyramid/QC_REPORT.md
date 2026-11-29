@@ -1,13 +1,15 @@
 # Scene-by-scene QC report
 
-Runtime 50.6 min · 391 shots · 175/201 cuts on a sentence boundary · 0 shots failing
+Runtime 50.6 min · 393 shots · 174/202 cuts on a sentence boundary · 0 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
-| 00:00–00:18 | 00-00-0 | In 2013, on a desolate stretch of the Red Sea coast of Egypt, archaeol | card: MERER · an inspector of Khufu's reign · his logbook, about 4 | pass | pass | pass | pass | Approved |
-| 00:18–00:25 | 00-00-1 | It was kept by a man named Merer, an inspector in charge of a crew of  | photo: The Great Pyramid of Giza seen from the desert | pass | pass | pass | pass | Approved |
-| 00:25–00:31 | 00-00-1#1 | It was kept by a man named Merer, an inspector in charge of a crew of  | photo: The Great Pyramid of Giza seen from the desert | pass | pass | pass | pass | Approved |
-| 00:31–00:36 | 00-00-2 | That building site was the Great Pyramid. | stat: 2013 :: the year the oldest inscribed papyri were found at W | pass | pass | pass | pass | Approved |
+| 00:00–00:06 | 00-00-0 | In 2013, on a desolate stretch of the Red Sea coast of Egypt, archaeol | photo: Egypt's Red Sea coast and the Gulf of Suez seen from space | pass | pass | pass | pass | Approved |
+| 00:06–00:12 | 00-00-0#1 | In 2013, on a desolate stretch of the Red Sea coast of Egypt, archaeol | photo: Egypt's Red Sea coast and the Gulf of Suez seen from space | pass | pass | pass | pass | Approved |
+| 00:12–00:18 | 00-00-1 | In 2013, on a desolate stretch of the Red Sea coast of Egypt, archaeol | stat: 2013 :: the year the oldest inscribed papyri were found at W | pass | pass | pass | pass | Approved |
+| 00:18–00:24 | 00-00-2 | It was kept by a man named Merer, an inspector in charge of a crew of  | stat: MERER :: an inspector of Khufu's reign; his logbook is about | pass | pass | pass | pass | Approved |
+| 00:24–00:30 | 00-00-3 | It was kept by a man named Merer, an inspector in charge of a crew of  | photo: The Great Pyramid of Giza seen from the desert | pass | pass | pass | pass | Approved |
+| 00:30–00:36 | 00-00-3#1 | It was kept by a man named Merer, an inspector in charge of a crew of  | photo: The Great Pyramid of Giza seen from the desert | pass | pass | pass | pass | Approved |
 | 00:36–00:41 | 00-01-0 | For more than two thousand years people have asked how the Great Pyram | photo: The Great Pyramid's stepped core blocks close up | pass | pass | pass | pass | Approved |
 | 00:41–00:46 | 00-01-0#1 | For more than two thousand years people have asked how the Great Pyram | photo: The Great Pyramid's stepped core blocks close up | pass | pass | pass | pass | Approved |
 | 00:46–00:51 | 00-01-0#2 | Today the question fills the internet with theories about lost technol | photo: The Great Pyramid's stepped core blocks close up | pass | pass | pass | pass | Approved |

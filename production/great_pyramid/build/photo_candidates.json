@@ -1,119 +1,15 @@
 {
  "00-00-0": {
-  "q": "Merer papyrus",
+  "q": "Red Sea coast from space",
   "cands": [
    {
-    "title": "File:Papyrus of Ani, plate 31 - Basti.jpg",
-    "w": 475,
-    "h": 1020,
+    "title": "File:ISS036-E-48650 - View of Egypt.jpg",
+    "w": 4256,
+    "h": 2832,
     "license": "Public domain",
-    "artist": "Unknown ancient Egyptian scribe and painter; facsimile published by the Trustees of the British Museum",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Papyrus_of_Ani%2C_plate_31_-_Basti.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_of_Ani,_plate_31_-_Basti.jpg"
-   },
-   {
-    "title": "File:Papyrus (cheval de course) - (photographie de presse) - (Agence Rol).jpg",
-    "w": 1420,
-    "h": 1054,
-    "license": "Public domain",
-    "artist": "Agence Rol",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Papyrus_%28cheval_de_course%29_-_%28photographie_de_presse%29_-_%28Agence_Rol%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_(cheval_de_course)_-_(photographie_de_presse)_-_(Agence_Rol).jpg"
-   },
-   {
-    "title": "File:Epiousion Papyrus 75.png",
-    "w": 759,
-    "h": 379,
-    "license": "Public domain",
-    "artist": "Unknown authorUnknown author",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Epiousion_Papyrus_75.png",
-    "page": "https://commons.wikimedia.org/wiki/File:Epiousion_Papyrus_75.png"
-   },
-   {
-    "title": "File:Papyrus (cheval de course) - btv1b531199958 (Cropped) 1.jpg",
-    "w": 7268,
-    "h": 5451,
-    "license": "Public domain",
-    "artist": "Agence Rol",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Papyrus_%28cheval_de_course%29_-_btv1b531199958_%28Cropped%29_1.jpg/1920px-Papyrus_%28cheval_de_course%29_-_btv1b531199958_%28Cropped%29_1.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_(cheval_de_course)_-_btv1b531199958_(Cropped)_1.jpg"
-   },
-   {
-    "title": "File:Embarquement de Papyrus (cheval de course) pour l'Amérique à bord de l'Aquitania (paquebot britannique, le 21 septembre 1923) - (photographie de presse) - (Agence Rol).jpg",
-    "w": 1391,
-    "h": 1054,
-    "license": "Public domain",
-    "artist": "Agence Rol",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Embarquement_de_Papyrus_%28cheval_de_course%29_pour_l%27Am%C3%A9rique_%C3%A0_bord_de_l%27Aquitania_%28paquebot_britannique%2C_le_21_septembre_1923%29_-_%28photographie_de_presse%29_-_%28Agence_Rol%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Embarquement_de_Papyrus_(cheval_de_course)_pour_l%27Am%C3%A9rique_%C3%A0_bord_de_l%27Aquitania_(paquebot_britannique,_le_21_septembre_1923)_-_(photographie_de_presse)_-_(Agence_Rol).jpg"
-   },
-   {
-    "title": "File:Papyrus funéraire (Louvre, E 6258 f01).jpg",
-    "w": 2816,
-    "h": 2112,
-    "license": "Public domain",
-    "artist": "Tangopaso",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Papyrus_fun%C3%A9raire_%28Louvre%2C_E_6258_f01%29.jpg/1920px-Papyrus_fun%C3%A9raire_%28Louvre%2C_E_6258_f01%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_fun%C3%A9raire_(Louvre,_E_6258_f01).jpg"
-   }
-  ]
- },
- "00-00-1": {
-  "q": "Kheops-Pyramid Great Pyramid of Giza",
-  "cands": [
-   {
-    "title": "File:Spelterini Pyramids.jpg",
-    "w": 1800,
-    "h": 1320,
-    "license": "Public domain",
-    "artist": "Eduard Spelterini",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Spelterini_Pyramids.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Spelterini_Pyramids.jpg"
-   },
-   {
-    "title": "File:Pyramid of Cheops - side.jpg",
-    "w": 3000,
-    "h": 2000,
-    "license": "CC BY-SA 3.0",
-    "artist": "kallerna",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Pyramid_of_Cheops_-_side.jpg/1920px-Pyramid_of_Cheops_-_side.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Cheops_-_side.jpg"
-   },
-   {
-    "title": "File:Sphinx and the Great Pyramid of Giza panorama.jpg",
-    "w": 8780,
-    "h": 2500,
-    "license": "CC BY-SA 3.0",
-    "artist": "kallerna",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sphinx_and_the_Great_Pyramid_of_Giza_panorama.jpg/1920px-Sphinx_and_the_Great_Pyramid_of_Giza_panorama.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Sphinx_and_the_Great_Pyramid_of_Giza_panorama.jpg"
-   },
-   {
-    "title": "File:Great Pyramid of Giza.jpg",
-    "w": 2960,
-    "h": 1850,
-    "license": "CC BY-SA 3.0",
-    "artist": "kallerna",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Great_Pyramid_of_Giza.jpg/1920px-Great_Pyramid_of_Giza.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza.jpg"
-   },
-   {
-    "title": "File:The Great Pyramid of Giza from southeast corner.JPG",
-    "w": 6000,
-    "h": 4000,
-    "license": "CC BY-SA 4.0",
-    "artist": "MusikAnimal",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Great_Pyramid_of_Giza_from_southeast_corner.JPG/1920px-The_Great_Pyramid_of_Giza_from_southeast_corner.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_from_southeast_corner.JPG"
-   },
-   {
-    "title": "File:Tourist buses and the Great Pyramid of Giza.jpg",
-    "w": 5000,
-    "h": 1930,
-    "license": "CC BY-SA 3.0",
-    "artist": "kallerna",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Tourist_buses_and_the_Great_Pyramid_of_Giza.jpg/1920px-Tourist_buses_and_the_Great_Pyramid_of_Giza.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Tourist_buses_and_the_Great_Pyramid_of_Giza.jpg"
+    "artist": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/ISS036-E-48650_-_View_of_Egypt.jpg/1920px-ISS036-E-48650_-_View_of_Egypt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ISS036-E-48650_-_View_of_Egypt.jpg"
    }
   ]
  },
@@ -6142,6 +6038,65 @@
     "artist": "Vineet Menon",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Compact_Muon_Solenoid_detector%2C_LHC_%282014%29.jpg/1920px-Compact_Muon_Solenoid_detector%2C_LHC_%282014%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Compact_Muon_Solenoid_detector,_LHC_(2014).jpg"
+   }
+  ]
+ },
+ "00-00-3": {
+  "q": "Kheops-Pyramid Great Pyramid of Giza",
+  "cands": [
+   {
+    "title": "File:Spelterini Pyramids.jpg",
+    "w": 1800,
+    "h": 1320,
+    "license": "Public domain",
+    "artist": "Eduard Spelterini",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Spelterini_Pyramids.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spelterini_Pyramids.jpg"
+   },
+   {
+    "title": "File:Pyramid of Cheops - side.jpg",
+    "w": 3000,
+    "h": 2000,
+    "license": "CC BY-SA 3.0",
+    "artist": "kallerna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Pyramid_of_Cheops_-_side.jpg/1920px-Pyramid_of_Cheops_-_side.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Cheops_-_side.jpg"
+   },
+   {
+    "title": "File:Sphinx and the Great Pyramid of Giza panorama.jpg",
+    "w": 8780,
+    "h": 2500,
+    "license": "CC BY-SA 3.0",
+    "artist": "kallerna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sphinx_and_the_Great_Pyramid_of_Giza_panorama.jpg/1920px-Sphinx_and_the_Great_Pyramid_of_Giza_panorama.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sphinx_and_the_Great_Pyramid_of_Giza_panorama.jpg"
+   },
+   {
+    "title": "File:Great Pyramid of Giza.jpg",
+    "w": 2960,
+    "h": 1850,
+    "license": "CC BY-SA 3.0",
+    "artist": "kallerna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Great_Pyramid_of_Giza.jpg/1920px-Great_Pyramid_of_Giza.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza.jpg"
+   },
+   {
+    "title": "File:The Great Pyramid of Giza from southeast corner.JPG",
+    "w": 6000,
+    "h": 4000,
+    "license": "CC BY-SA 4.0",
+    "artist": "MusikAnimal",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Great_Pyramid_of_Giza_from_southeast_corner.JPG/1920px-The_Great_Pyramid_of_Giza_from_southeast_corner.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_from_southeast_corner.JPG"
+   },
+   {
+    "title": "File:Tourist buses and the Great Pyramid of Giza.jpg",
+    "w": 5000,
+    "h": 1930,
+    "license": "CC BY-SA 3.0",
+    "artist": "kallerna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Tourist_buses_and_the_Great_Pyramid_of_Giza.jpg/1920px-Tourist_buses_and_the_Great_Pyramid_of_Giza.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tourist_buses_and_the_Great_Pyramid_of_Giza.jpg"
    }
   ]
  }

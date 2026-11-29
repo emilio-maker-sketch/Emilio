@@ -395,20 +395,6 @@
   ],
   "note": "real photograph, Wikimedia Commons; checked at full size; Middle Kingdom tomb model boat; lower third says it is a later model"
  },
- "00-00-1": {
-  "status": "VERIFIED",
-  "focus": [
-   0.5,
-   0.2
-  ],
-  "crop": [
-   0,
-   0,
-   1,
-   0.6
-  ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; Eduard Spelterini balloon photograph of Giza, 1904; lower third says so"
- },
  "01-03-0": {
   "status": "VERIFIED",
   "focus": [
@@ -1164,5 +1150,27 @@
    0.5
   ],
   "note": "real photograph/artwork, Wikimedia Commons; checked at full size; CMS detector at CERN; labelled as not the Giza equipment"
+ },
+ "00-00-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.2
+  ],
+  "crop": [
+   0,
+   0,
+   1,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Eduard Spelterini balloon photograph of Giza, 1904; lower third says so"
+ },
+ "00-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.45
+  ],
+  "note": "real photograph, NASA ISS036-E-48650 via Wikimedia Commons, public domain; checked at full size; Egypt with the Gulf of Suez and Red Sea coast seen from the ISS"
  }
 }
