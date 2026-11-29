@@ -1,10 +1,10 @@
-"""Build the upload package in delivery/great_pyramid/: description (with chapters), credits, titles, tags, captions, thumbnail."""
+"""Build the upload package in delivery/lost_civilizations/: description (with chapters), credits, titles, tags, captions, thumbnail."""
 import os, json, shutil
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.path.dirname(os.path.dirname(ROOT))
-OUT = os.path.join(REPO, 'delivery', 'great_pyramid')
+OUT = os.path.join(REPO, 'delivery', 'lost_civilizations')
 B = os.path.join(ROOT, 'build')
 FONTS = os.path.join(ROOT, '..', 'assets', 'fonts')
 
@@ -19,28 +19,29 @@ def ts(t): m, s = divmod(int(t), 60); h, m = divmod(m, 60); return f'{h}:{m:02d}
 def main():
     os.makedirs(OUT, exist_ok=True)
     tl = json.load(open(os.path.join(B, 'timeline.json')))
-    chapters = [(0, 'The diary in the cave')]
+    chapters = [(0, 'Introduction')]
+    NUM = {'TEN': 10, 'NINE': 9, 'EIGHT': 8, 'SEVEN': 7, 'SIX': 6, 'FIVE': 5, 'FOUR': 4, 'THREE': 3, 'TWO': 2, 'ONE': 1}
     for x in tl['items']:
-        if x['type'] == 'card' and x.get('line1', '').startswith('CHAPTER'): chapters.append((x['start'], nice_title(x['line2']).replace("Builders'", "Builders'")))
-    desc = ["How was the Great Pyramid really built? In 2013 archaeologists working in caves on Egypt's Red Sea coast found the oldest inscribed "
-            "papyri yet known, among them the logbook of an inspector named Merer, who recorded how his crew carried white limestone down the Nile "
-            "to Giza for Khufu's pyramid.",
+        if x['type'] == 'card' and x.get('line1', '').startswith(('NUMBER', 'EPILOGUE')): chapters.append((x['start'], (f"#{NUM[x['line1'].split()[-1]]} " if x['line1'].startswith('NUMBER') else 'Epilogue: ') + nice_title(x['line2'])))
+    desc = ["Ten civilisations that the world forgot, some for thousands of years, and the people who found them again: a farmer's plough at "
+            "Ugarit, a colossal stone head in a Mexican cane field, a Swiss explorer in disguise at Petra, railway engineers at Harappa, "
+            "a royal archive of clay tablets in Anatolia, and Schliemann's trench through the mound of Troy.",
             "",
-            "This documentary follows the evidence, not the myths: the quarry beside the pyramid, copper tools and sand, granite from Aswan, "
-            "the harbour at Wadi al-Jarf, a lost branch of the Nile that reached the plateau, the ramps and what the Hatnub quarry ramp does and "
-            "does not prove, the town where the builders lived, what they ate, how they were buried, how many there were, and the rooms that "
-            "scanning is still finding inside the pyramid today. No AI images: every picture is a real photograph or artwork.",
+            "Counting down from Ugarit to Troy: the Olmecs, Great Zimbabwe, the Kingdom of Kush, the Nabataeans of Petra, the Sumerians, the "
+            "Minoans, the Indus Valley civilisation and the Hittites. For each one: how it was lost, how it was found, and what we still "
+            "cannot read or explain.",
             "", "CHAPTERS"]
     desc += [f'{ts(t)} {name}' for t, name in chapters]
     desc += ["", "SOURCES AND FURTHER READING",
-             "P. Tallet & M. Lehner, The Red Sea Scrolls (2021) and the Wadi al-Jarf papyri (Papyrus Jarf A and B); "
-             "M. Lehner & Z. Hawass, Giza and the Pyramids (2017); AERA excavations at Heit el-Ghurab (the Lost City of the Pyramid Builders); "
-             "H. Sheisha et al., PNAS 2022 (the Khufu branch of the Nile); Y. Gourdon & R. Enmarch, Hatnub quarry ramp (2018); "
-             "K. Morishima et al., Nature 2017 (the Big Void); S. Procureur et al., Nature Communications 2023 (North Face Corridor); "
-             "Herodotus, Histories 2.124-125 (tr. A. D. Godley); D. Stocks, Experiments in Egyptian Archaeology (2003).",
+             "M. Yon, The City of Ugarit at Tell Ras Shamra (2006); E. Cline, 1177 BC (2014); C. Pool, Olmec Archaeology and Early Mesoamerica (2007); "
+             "I. Pikirayi, The Zimbabwe Culture (2001); UNESCO World Heritage listings for Great Zimbabwe, Meroe, Petra, Hattusa and Troy; "
+             "C. Rilly on Meroitic; S. Parcak & C. Tuttle, BASOR 2016 (Petra platform); British Museum and Penn Museum on the Royal Cemetery at Ur; "
+             "A. Evans, The Palace of Minos; G. Possehl, The Indus Civilization (2002); J. M. Kenoyer on Harappa; "
+             "T. Bryce, The Kingdom of the Hittites (2005); J. Latacz, Troy and Homer (2004).",
              "", "ABOUT THE IMAGES",
-             "Every picture is a real photograph, archive photograph or artwork; there are no AI images in this film. Maps and diagrams are drawn for "
-             "this video and are schematic. Reconstructions are labelled as models or later images. Narration is a synthetic voice (Kokoro).",
+             "Most pictures are real photographs, archive photographs and artworks. Some scenes are AI reconstructions, made to show places and "
+             "events that no camera ever saw; each one is labelled \"an AI reconstruction\" on screen and they are artistic impressions, not evidence. "
+             "Maps and the timeline are drawn for this video and are schematic. Narration is a synthetic voice (Kokoro).",
              "", "MUSIC", json.load(open(os.path.join(ROOT, 'music.json')))['credit']]
     used = sorted({c['file'].rsplit('.', 1)[0] for c in json.load(open(os.path.join(ROOT, 'music.json')))['cues']})
     desc += ['Tracks: ' + ', '.join(f'"{u}"' for u in used)]
@@ -65,35 +66,36 @@ def main():
     open(os.path.join(OUT, 'credits.txt'), 'w').write('\n'.join(full) + '\n')
     n = len('\n'.join(short)); print('description', n, 'chars'); assert n < 5000, 'description too long for YouTube'
     open(os.path.join(OUT, 'titles.txt'), 'w').write(
-        "How Was the Great Pyramid Really Built? The Diary That Explains It\n"
-        "The 4,500-Year-Old Diary That Explains How the Great Pyramid Was Built\n"
-        "How the Great Pyramid Was Built: The Evidence, Not the Myths (No AI)\n")
+        "10 Lost Civilizations That Were Forgotten for Thousands of Years\n"
+        "10 Lost Civilizations History Forgot, and How They Were Found\n"
+        "10 Ancient Civilizations That Vanished, Then Were Rediscovered\n")
     open(os.path.join(OUT, 'tags.txt'), 'w').write(', '.join([
-        'great pyramid', 'great pyramid of giza', 'how were the pyramids built', 'how was the great pyramid built', 'how pyramids were built',
-        'who built the pyramids', 'diary of merer', 'merer', 'wadi al-jarf', 'khufu', 'giza', 'pyramid builders', 'ancient egypt',
-        'egyptian pyramids', 'ancient engineering', 'history documentary', 'archaeology documentary', 'scanpyramids', 'ancient world files']) + '\n')
+        'lost civilizations', 'ancient civilizations', 'forgotten civilizations', 'lost cities', 'ancient history', 'ugarit', 'olmecs',
+        'great zimbabwe', 'kingdom of kush', 'meroe', 'petra', 'nabataeans', 'sumerians', 'minoans', 'knossos', 'indus valley civilization',
+        'mohenjo daro', 'harappa', 'hittites', 'hattusa', 'troy', 'archaeology documentary', 'history documentary', 'ancient world files']) + '\n')
     shutil.copy(os.path.join(B, 'captions.srt'), os.path.join(OUT, 'captions_en.srt'))
-    # Thumbnail: a real photograph of the Great Pyramid from the south (cropped above the buses), one short line in the sky.
+    # Thumbnail: the real photograph of the Treasury at Petra, two short lines over a dark band at the top.
     W, H = 1280, 720
-    src = Image.open(os.path.join(B, 'photos', '01-00-0.jpg')).convert('RGB'); sw, sh = src.size
-    cw = sw; ch = int(cw * 9 / 16); y0 = 0
-    th = src.crop((0, y0, cw, y0 + ch)).resize((W, H), Image.LANCZOS)
+    src = Image.open(os.path.join(B, 'photos', '05-01-1.jpg')).convert('RGB'); sw, sh = src.size
+    cw = sw; ch = int(cw * 9 / 16); y0 = max(0, min(sh - ch, int(sh * 0.30 - ch / 2)))
+    if ch > sh: ch = sh; cw = int(ch * 16 / 9); y0 = 0
+    th = src.crop(((sw - cw) // 2, y0, (sw - cw) // 2 + cw, y0 + ch)).resize((W, H), Image.LANCZOS)
     th = ImageEnhance.Color(ImageEnhance.Contrast(th).enhance(1.15)).enhance(1.1)
     g = Image.new('L', (W, H), 0); dg = ImageDraw.Draw(g)
-    for y in range(H): dg.line([0, y, W, y], fill=int(max(0, (H * 0.42 - y) / (H * 0.42)) * 190))
-    th = Image.composite(Image.new('RGB', (W, H), (8, 10, 20)), th, g)
+    for y in range(H): dg.line([0, y, W, y], fill=int(max(0, (H * 0.45 - y) / (H * 0.45)) * 200))
+    th = Image.composite(Image.new('RGB', (W, H), (12, 8, 6)), th, g)
     d = ImageDraw.Draw(th)
-    f1 = ImageFont.truetype(os.path.join(FONTS, 'Cinzel.ttf'), 112); f2 = ImageFont.truetype(os.path.join(FONTS, 'Cinzel.ttf'), 64)
+    f1 = ImageFont.truetype(os.path.join(FONTS, 'Cinzel.ttf'), 104); f2 = ImageFont.truetype(os.path.join(FONTS, 'Cinzel.ttf'), 60)
     for dx, dy in ((5, 5), (0, 0)):
-        d.text((W / 2 + dx, 95 + dy), "HIS DIARY", font=f1, fill=(0, 0, 0) if dx else (245, 226, 170), anchor='mm')
-        d.text((W / 2 + dx, 190 + dy), "4,500 YEARS OLD", font=f2, fill=(0, 0, 0) if dx else (255, 255, 255), anchor='mm')
+        d.text((W / 2 + dx, 92 + dy), "10 LOST", font=f1, fill=(0, 0, 0) if dx else (245, 226, 170), anchor='mm')
+        d.text((W / 2 + dx, 186 + dy), "CIVILIZATIONS", font=f2, fill=(0, 0, 0) if dx else (255, 255, 255), anchor='mm')
     th.save(os.path.join(OUT, 'thumbnail.jpg'), quality=92)
     open(os.path.join(OUT, 'README.md'), 'w').write(
-        "# How Was the Great Pyramid Really Built? (upload package)\n\n"
-        "- `great_pyramid.mp4`: the film (Git LFS)\n- `titles.txt`: recommended title first (vidIQ score 97)\n"
+        "# 10 Lost Civilizations (upload package)\n\n"
+        "- `lost_civilizations.mp4`: the film (Git LFS)\n- `titles.txt`: recommended title first (vidIQ score 88)\n"
         "- `description.txt`: paste as the YouTube description (chapters included)\n"
         "- `tags.txt`, `captions_en.srt`, `thumbnail.jpg`\n- `credits.txt`: full photo credits with links (post as the pinned comment)\n\n"
-        "Suggested posting date: 5-6 December, a few days after Derinkuyu. Add Derinkuyu as an end-screen card (both are 'How was it built?').\n")
+        "This film contains AI reconstructions (labelled on screen). When uploading, answer YES to YouTube's 'altered or synthetic content' question.\n")
     print('package written to', OUT)
 
 if __name__ == '__main__': main()

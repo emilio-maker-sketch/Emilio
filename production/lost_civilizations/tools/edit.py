@@ -485,7 +485,7 @@ def parchment(dark=True):
 def timeline_spec(desc):
     """Animated timeline on dark parchment: a line draws itself, dates pop in, the current one glows."""
     ents = [x.strip() for x in desc.split(';') if x.strip()]
-    n = len(ents); x0, x1, y = 480, SW - 480, SH * 0.55; xs = [x0 + (x1 - x0) * i / max(1, n - 1) for i in range(n)]
+    n = len(ents); x0, x1, y = SW * 0.1, SW * 0.9, SH * 0.55; xs = [x0 + (x1 - x0) * i / max(1, n - 1) for i in range(n)]
     layers = [{'t': 'route', 'pts': [[x0 / SW, y / SH], [x1 / SW, y / SH]], 'col': [176, 132, 52], 'a': [0.02, 0.3], 'w': 4}]
     star = 0
     for i, e in enumerate(ents):
@@ -499,7 +499,7 @@ def timeline_spec(desc):
         room = (xs[1] - xs[0]) * 2 * 0.9 if n > 1 else SW   # labels on the same side alternate, so each date has two gaps of width
         fs = 84 if cur else 64
         while fs > 40 and d.textlength(date.strip(), font=font(CAP, fs)) > room: fs -= 2
-        lns = wrap(lab.strip(), font(ITA, 54 if cur else 48), 440, d)
+        lns = wrap(lab.strip(), font(ITA, 54 if cur else 48), min(440, room * 0.92), d)   # never wider than the space between same-side labels
         if up: yd -= 58 * max(0, len(lns) - 2)   # long labels above the line grow upward, never into it
         d.text((xs[i], yd), date.strip(), font=font(CAP, fs), fill=col, anchor='mm')
         for j, ln in enumerate(lns):
