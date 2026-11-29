@@ -817,7 +817,7 @@
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-04-1.jpg",
    "focus": [
     0.5,
-    0.5
+    0.2
    ],
    "move": "push",
    "tr": [
@@ -3806,21 +3806,57 @@
    "chapter": "05_petra",
    "para": 4,
    "start": 869.957,
-   "dur": 11.5,
+   "dur": 5.75,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
    "desc": "A Nabataean inscription carved in stone",
    "beat": 0,
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-04-1.jpg",
+   "crop": [
+    0.08,
+    0.18,
+    0.72,
+    0.75
+   ],
    "focus": [
-    0.5,
-    0.5
+    0.4,
+    0.47
    ],
    "move": "scan",
    "tr": [
     "dissolve",
     0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-04-1#1",
+   "sid": "05-04-1",
+   "chapter": "05_petra",
+   "para": 4,
+   "start": 875.707,
+   "dur": 5.75,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A Nabataean inscription carved in stone",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-04-1.jpg",
+   "crop": [
+    0.1504,
+    0.24769999999999995,
+    0.6496000000000001,
+    0.6923
+   ],
+   "focus": [
+    0.4,
+    0.47
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
    ]
   },
   {
@@ -5881,10 +5917,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-02-0.jpg",
    "crop": [
-    0.33,
-    0.0,
-    0.73,
-    0.55
+    0.28,
+    0,
+    0.78,
+    0.62
    ],
    "focus": [
     0.53,
@@ -5911,10 +5947,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-02-0.jpg",
    "crop": [
-    0.33,
-    0.0,
-    0.73,
-    0.55
+    0.28,
+    0,
+    0.78,
+    0.62
    ],
    "bg_grade": "neutral",
    "move": "drift",
@@ -6139,8 +6175,8 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-04-0.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.52,
+    0.19
    ],
    "move": "push",
    "tr": [
@@ -6163,14 +6199,14 @@
    "beat": 1,
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-04-0.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.52,
+    0.19
    ],
    "crop": [
-    0.16999999999999998,
-    0.16999999999999998,
-    0.8300000000000001,
-    0.8300000000000001
+    0.19,
+    0,
+    0.8500000000000001,
+    0.66
    ],
    "move": "pull",
    "tr": [
@@ -6194,7 +6230,7 @@
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-04-1.jpg",
    "focus": [
     0.5,
-    0.5
+    0.36
    ],
    "move": "drift",
    "tr": [
@@ -6218,13 +6254,13 @@
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-04-1.jpg",
    "focus": [
     0.5,
-    0.5
+    0.36
    ],
    "crop": [
     0.10999999999999999,
-    0.10999999999999999,
+    0,
     0.89,
-    0.89
+    0.78
    ],
    "move": "push",
    "tr": [
