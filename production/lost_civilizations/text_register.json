@@ -1,0 +1,623 @@
+{
+ "A forgotten city | an AI image": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md (all sections)"
+ },
+ "Mohenjo-daro | Pakistan, today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md (all sections)"
+ },
+ "A farmer's plough, 1928 | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md (all sections)"
+ },
+ "10 LOST CIVILIZATIONS": {
+  "source": "film credits (film.json)"
+ },
+ "forgotten, then found again": {
+  "source": "film credits (film.json)"
+ },
+ "10": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "9": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "8": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "7": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "6": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "5": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "4": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "3": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "2": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "1": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "1  Troy": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "2  The Hittites": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "3  The Indus Valley": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "4  The Minoans": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "5  The Sumerians": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "6  The Nabataeans of Petra": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "7  The Kingdom of Kush": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "8  Great Zimbabwe": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "9  The Olmecs": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "10  Ugarit": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
+ },
+ "Minet el-Beida, 1928 | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+ },
+ "UGARIT": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+ },
+ "a port on the Syrian coast": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+ },
+ "Ugarit": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+ },
+ "Cyprus": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+ },
+ "Mediterranean Sea": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+ },
+ "1929": {
+  "source": "research.md: Ugarit (Yon 2006; Cline, 1177 BC); checked 2026-11-29"
+ },
+ "the first excavation season at Ras Shamra": {
+  "source": "research.md: Ugarit (Yon 2006; Cline, 1177 BC); checked 2026-11-29"
+ },
+ "Ugarit's harbour | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+ },
+ "30": {
+  "source": "research.md: Ugarit (Yon 2006; Cline, 1177 BC); checked 2026-11-29"
+ },
+ "letters in the Ugaritic cuneiform alphabet": {
+  "source": "research.md: Ugarit (Yon 2006; Cline, 1177 BC); checked 2026-11-29"
+ },
+ "around 1185 BC": {
+  "source": "research.md: Ugarit (Yon 2006; Cline, 1177 BC); checked 2026-11-29"
+ },
+ "Ugarit is destroyed": {
+  "source": "research.md: Ugarit (Yon 2006; Cline, 1177 BC); checked 2026-11-29"
+ },
+ "The end of Ugarit | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+ },
+ "Veracruz, 1862 | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)"
+ },
+ "THE OLMEC HEARTLAND": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Olmecs (Pool 2007)"
+ },
+ "the Gulf coast of Mexico": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Olmecs (Pool 2007)"
+ },
+ "Tres Zapotes": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Olmecs (Pool 2007)"
+ },
+ "San Lorenzo": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Olmecs (Pool 2007)"
+ },
+ "La Venta": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Olmecs (Pool 2007)"
+ },
+ "Gulf of Mexico": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Olmecs (Pool 2007)"
+ },
+ "Tuxtla Mountains": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Olmecs (Pool 2007)"
+ },
+ "1869": {
+  "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
+ },
+ "the first colossal head is published": {
+  "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
+ },
+ "An Olmec colossal head | La Venta park, Villahermosa, today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md: Olmecs (Pool 2007)"
+ },
+ "17": {
+  "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
+ },
+ "colossal heads known today": {
+  "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
+ },
+ "Carving a head | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)"
+ },
+ "Moving the stone | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)"
+ },
+ "around 1200 BC": {
+  "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
+ },
+ "San Lorenzo flourishes": {
+  "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
+ },
+ "La Venta | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)"
+ },
+ "around 400 BC": {
+  "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
+ },
+ "La Venta is abandoned": {
+  "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
+ },
+ "GREAT ZIMBABWE": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+ },
+ "southern Africa": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+ },
+ "Great Zimbabwe": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+ },
+ "Sofala": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+ },
+ "Zambezi": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+ },
+ "Limpopo": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+ },
+ "Indian Ocean": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+ },
+ "1871": {
+  "source": "research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001); checked 2026-11-29"
+ },
+ "Karl Mauch reaches the ruins": {
+  "source": "research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001); checked 2026-11-29"
+ },
+ "The ruins in 1871 | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+ },
+ "Caton-Thompson confirms an African origin": {
+  "source": "research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001); checked 2026-11-29"
+ },
+ "Great Zimbabwe | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+ },
+ "The Indian Ocean trade | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+ },
+ "about 11th to 15th centuries AD": {
+  "source": "research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001); checked 2026-11-29"
+ },
+ "Great Zimbabwe is built and occupied": {
+  "source": "research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001); checked 2026-11-29"
+ },
+ "1980": {
+  "source": "research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001); checked 2026-11-29"
+ },
+ "the country takes the name Zimbabwe": {
+  "source": "research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001); checked 2026-11-29"
+ },
+ "The pyramids of Meroë | an engraving, 1821": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md: Kush (Rilly; Welsby)"
+ },
+ "THE KINGDOM OF KUSH": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Kush (Rilly; Welsby)"
+ },
+ "the Nile south of Egypt": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Kush (Rilly; Welsby)"
+ },
+ "Aswan": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Kush (Rilly; Welsby)"
+ },
+ "Napata": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Kush (Rilly; Welsby)"
+ },
+ "Meroë": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Kush (Rilly; Welsby)"
+ },
+ "Egypt": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Kush (Rilly; Welsby)"
+ },
+ "Red Sea": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Kush (Rilly; Welsby)"
+ },
+ "Kush": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Kush (Rilly; Welsby)"
+ },
+ "about 744 to 656 BC": {
+  "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
+ },
+ "Kushite kings rule Egypt": {
+  "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
+ },
+ "Kush conquers Egypt | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Kush (Rilly; Welsby)"
+ },
+ "Meroë | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Kush (Rilly; Welsby)"
+ },
+ "1909": {
+  "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
+ },
+ "Griffith deciphers the sounds of Meroitic": {
+  "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
+ },
+ "1834": {
+  "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
+ },
+ "Ferlini breaks into the pyramids": {
+  "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
+ },
+ "4th century AD": {
+  "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
+ },
+ "Meroë declines": {
+  "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
+ },
+ "Burckhardt, 1812 | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+ },
+ "PETRA": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+ },
+ "southern Jordan": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+ },
+ "Petra": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+ },
+ "Gaza": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+ },
+ "Gulf of Aqaba": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+ },
+ "Mediterranean": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+ },
+ "1812": {
+  "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
+ },
+ "Burckhardt reaches Petra": {
+  "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
+ },
+ "Petra's caravans | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+ },
+ "perhaps 20,000": {
+  "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
+ },
+ "people living at Petra at its height": {
+  "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
+ },
+ "Carving Petra | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+ },
+ "106 AD": {
+  "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
+ },
+ "Rome annexes the Nabataean kingdom": {
+  "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
+ },
+ "2016": {
+  "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
+ },
+ "a huge buried platform is found by satellite": {
+  "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
+ },
+ "A Sumerian city | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)"
+ },
+ "SUMER": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Sumerians (Woolley; British Museum)"
+ },
+ "southern Mesopotamia": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Sumerians (Woolley; British Museum)"
+ },
+ "Uruk": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Sumerians (Woolley; British Museum)"
+ },
+ "Ur": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Sumerians (Woolley; British Museum)"
+ },
+ "Lagash": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Sumerians (Woolley; British Museum)"
+ },
+ "Euphrates": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Sumerians (Woolley; British Museum)"
+ },
+ "Tigris": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Sumerians (Woolley; British Museum)"
+ },
+ "Persian Gulf": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Sumerians (Woolley; British Museum)"
+ },
+ "modern coastline": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Sumerians (Woolley; British Museum)"
+ },
+ "about 2000 BC": {
+  "source": "research.md: Sumerians (Woolley; British Museum); checked 2026-11-29"
+ },
+ "Sumerian is no longer spoken": {
+  "source": "research.md: Sumerians (Woolley; British Museum); checked 2026-11-29"
+ },
+ "A Sumerian scribe | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)"
+ },
+ "Oppert names the Sumerian language": {
+  "source": "research.md: Sumerians (Woolley; British Museum); checked 2026-11-29"
+ },
+ "about 1,800": {
+  "source": "research.md: Sumerians (Woolley; British Museum); checked 2026-11-29"
+ },
+ "graves in the Royal Cemetery at Ur": {
+  "source": "research.md: Sumerians (Woolley; British Museum); checked 2026-11-29"
+ },
+ "A royal burial at Ur | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)"
+ },
+ "The Ziggurat of Ur | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)"
+ },
+ "CRETE": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "and the island of Thera": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "Knossos": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "Phaistos": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "Thera (Santorini)": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "Aegean Sea": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "Crete": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "in Greek myth, the palace of King Minos": {
+  "source": "research.md: Minoans (Evans; Ventris 1952); checked 2026-11-29"
+ },
+ "Arthur Evans | his bust at Knossos today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "the first Minoan palaces are built": {
+  "source": "research.md: Minoans (Evans; Ventris 1952); checked 2026-11-29"
+ },
+ "Knossos | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "Bull-leaping | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "1952": {
+  "source": "research.md: Minoans (Evans; Ventris 1952); checked 2026-11-29"
+ },
+ "Linear B is deciphered; Linear A still is not": {
+  "source": "research.md: Minoans (Evans; Ventris 1952); checked 2026-11-29"
+ },
+ "Santorini | the caldera left by the eruption, today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "The eruption of Thera | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Minoans (Evans; Ventris 1952)"
+ },
+ "Harappa, 1850s | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "THE INDUS VALLEY": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "Pakistan and north-west India": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "Harappa": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "Mohenjo-daro": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "Lothal": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "Arabian Sea": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "Indus": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "1924": {
+  "source": "research.md: Indus Valley (Possehl 2002; Kenoyer); checked 2026-11-29"
+ },
+ "John Marshall announces a new civilisation": {
+  "source": "research.md: Indus Valley (Possehl 2002; Kenoyer); checked 2026-11-29"
+ },
+ "about 2600 to 1900 BC": {
+  "source": "research.md: Indus Valley (Possehl 2002; Kenoyer); checked 2026-11-29"
+ },
+ "the mature Indus civilisation": {
+  "source": "research.md: Indus Valley (Possehl 2002; Kenoyer); checked 2026-11-29"
+ },
+ "Mohenjo-daro | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "A market | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "0": {
+  "source": "research.md: Indus Valley (Possehl 2002; Kenoyer); checked 2026-11-29"
+ },
+ "Indus inscriptions that can be read today": {
+  "source": "research.md: Indus Valley (Possehl 2002; Kenoyer); checked 2026-11-29"
+ },
+ "Mohenjo-daro | an early excavation photograph": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md: Indus Valley (Possehl 2002; Kenoyer)"
+ },
+ "THE HITTITE EMPIRE": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Hittites (Bryce 2005)"
+ },
+ "around 1300 BC": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Hittites (Bryce 2005)"
+ },
+ "Hattusa": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Hittites (Bryce 2005)"
+ },
+ "Kadesh": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Hittites (Bryce 2005)"
+ },
+ "Hittite Empire and its vassals": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Hittites (Bryce 2005)"
+ },
+ "borders approximate": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Hittites (Bryce 2005)"
+ },
+ "about 1650 to 1180 BC": {
+  "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
+ },
+ "the Hittite kingdom": {
+  "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
+ },
+ "Kadesh, 1274 BC | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Hittites (Bryce 2005)"
+ },
+ "1906": {
+  "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
+ },
+ "the archive of Hattusa is found": {
+  "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
+ },
+ "about 1259 BC": {
+  "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
+ },
+ "the Egyptian-Hittite peace treaty": {
+  "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
+ },
+ "1915": {
+  "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
+ },
+ "Hrozný deciphers Hittite": {
+  "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
+ },
+ "Hattusa | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Hittites (Bryce 2005)"
+ },
+ "TROY": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Troy (Latacz 2004)"
+ },
+ "Hisarlık, north-western Turkey": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Troy (Latacz 2004)"
+ },
+ "Troy": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Troy (Latacz 2004)"
+ },
+ "Dardanelles": {
+  "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Troy (Latacz 2004)"
+ },
+ "about 750 BC": {
+  "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
+ },
+ "the Iliad is composed, by common estimate": {
+  "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
+ },
+ "Hisarlık, 1870s | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Troy (Latacz 2004)"
+ },
+ "Schliemann starts digging at Hisarlık": {
+  "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
+ },
+ "at least 9": {
+  "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
+ },
+ "main layers of settlement at Troy": {
+  "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
+ },
+ "Troy | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Troy (Latacz 2004)"
+ },
+ "about 1300 BC": {
+  "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
+ },
+ "Troy VI, a strong walled city": {
+  "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
+ },
+ "Troy burns | an AI reconstruction": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Troy (Latacz 2004)"
+ },
+ "Wilusa": {
+  "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
+ },
+ "a kingdom in Hittite texts, possibly Troy": {
+  "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
+ },
+ "c. 3000 BC: Sumerian writing": {
+  "source": "research.md (all sections); checked 2026-11-29"
+ },
+ "c. 2600 BC: Indus cities": {
+  "source": "research.md (all sections); checked 2026-11-29"
+ },
+ "c. 2000 BC: Minoan palaces": {
+  "source": "research.md (all sections); checked 2026-11-29"
+ },
+ "c. 1650 BC: the Hittite kingdom": {
+  "source": "research.md (all sections); checked 2026-11-29"
+ },
+ "c. 1300 BC: Ugarit and Troy": {
+  "source": "research.md (all sections); checked 2026-11-29"
+ },
+ "c. 1200 BC: San Lorenzo, Olmec": {
+  "source": "research.md (all sections); checked 2026-11-29"
+ },
+ "c. 744 BC: Kush rules Egypt": {
+  "source": "research.md (all sections); checked 2026-11-29"
+ },
+ "c. 50 AD: Nabataean Petra": {
+  "source": "research.md (all sections); checked 2026-11-29"
+ },
+ "c. 1300 AD: Great Zimbabwe": {
+  "source": "research.md (all sections); checked 2026-11-29"
+ },
+ "An unexcavated mound | an AI image": {
+  "source": "label for an AI-generated reconstruction; scene described in research.md (all sections)"
+ },
+ "end card (credits)": {
+  "source": "film credits (film.json)"
+ },
+ "Troy | excavation trenches, today": {
+  "source": "Wikimedia Commons file page \"Troy Schliemann trench\"; research.md: Troy"
+ }
+}

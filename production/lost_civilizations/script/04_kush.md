@@ -1,7 +1,7 @@
 # NUMBER SEVEN: THE KINGDOM OF KUSH
 
 There are more pyramids in Sudan than in Egypt. Near the Nile, at a place called Meroë, around two hundred of them stand in rows on low desert ridges: smaller and steeper than the pyramids of Giza, many of them with their tops broken off. They were built by the kings and queens of Kush, a kingdom that lasted for well over a thousand years and was almost written out of history.
-> EWS | slow push | photo | desert | | The pyramids of Meroë in the desert of Sudan [q: Meroe pyramids]
+> EWS | slow push | photo | desert | | The pyramids of Meroë in the desert of Sudan {LT: The pyramids of Meroë | an engraving, 1821} [q: Meroe pyramids]
 > WS | drift | photo | desert | | A row of steep pyramids at Meroë with broken tops [q: Meroe pyramids north cemetery]
 > MAP | static | map | map | | The Kingdom of Kush on the Nile south of Egypt, with Napata and Meroë
 

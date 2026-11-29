@@ -22,7 +22,7 @@ And it was in those archives that the most important discovery was made. Thousan
 > MS | drift | photo | neutral | | A clay tablet from Ugarit in the Louvre [q: Ugarit tablet Louvre]
 
 The tablets held letters, contracts, poems about gods and heroes, and even a hymn with musical instructions, often called the oldest substantially complete piece of written music in the world. The poems also gave scholars their first direct look at the Canaanite religion described, from the outside, in the Hebrew Bible.
-> CU | slow push | photo | neutral | | Clay tablet with the Hurrian hymn from Ugarit [q: Hurrian hymn tablet Ugarit]
+> CU | slow push | photo | neutral | | An ivory duck-shaped cosmetic box from Ugarit, Louvre [q: Hurrian hymn tablet Ugarit]
 > WS | slow push | photo | neutral | | Bronze statuette of the god Baal from Ugarit [q: Baal Ugarit statuette Louvre]
 
 Then, around 1185 BC, Ugarit was destroyed, and never rebuilt. Letters from its last years talk of enemy ships off the coast and of the city's own troops and ships away elsewhere. It is one of the clearest records we have of the Late Bronze Age collapse, when one great city after another around the eastern Mediterranean was burned. The sand covered Ugarit, and its name was forgotten until a plough found it again.
