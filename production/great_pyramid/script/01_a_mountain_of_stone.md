@@ -11,7 +11,7 @@ It was built from an estimated two point three million blocks of stone. That num
 > CU | drift | photo | neutral | | A person standing beside the lowest blocks of the Great Pyramid for scale [q: Great Pyramid base person scale]
 
 Today the pyramid is about eight metres shorter than it was, and its surface is rough and stepped. That is not how it looked. It was once covered in a smooth casing of fine white limestone, polished to a gleam. Almost all of that casing is gone. A few casing stones still lie at the base on the north side, and they show what was lost.
-> WS | slow push | photo | neutral | | Surviving casing stones at the base of the Great Pyramid {LT: Casing stones | north side, the Great Pyramid} [q: Great Pyramid casing stones]
+> WS | slow push | photo | neutral | | Surviving casing stones at the base of the Great Pyramid {LT: A casing stone | from the Great Pyramid, British Museum} [q: Great Pyramid casing stones]
 > WS | drift | photo | neutral | | The pyramid of Khafre with its surviving casing at the top [q: Khafre pyramid casing top]
 
 You can see the effect on its neighbour. The pyramid of Khafre, Khufu's son, still keeps a cap of its original casing near the top. Imagine the whole of the Great Pyramid finished like that: a single, smooth, white mountain shining over the Nile valley.

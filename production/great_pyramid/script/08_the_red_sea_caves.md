@@ -2,7 +2,7 @@
 
 Wadi al-Jarf is an empty place: a dry valley running down to the Red Sea, about a hundred and twenty kilometres south of Suez. In 1823, the British traveller John Gardner Wilkinson noted galleries cut into the hills there and took them for tombs. No one excavated the site properly until 2011, when a French mission led by the Egyptologist Pierre Tallet began to dig.
 > MAP | slow push | map | map | | Map of Egypt: Giza, Wadi al-Jarf on the Red Sea, and the Sinai; distances computed
-> WS | slow push | photo | neutral | | The desert coast of the Gulf of Suez [q: Gulf of Suez coast desert]
+> WS | slow push | photo | neutral | | The desert coast of the Gulf of Suez {LT: Egypt and the Gulf of Suez | seen from space} [q: Gulf of Suez coast desert]
 
 What they found was a harbour, the oldest known harbour of its kind. There was a long stone jetty built out into the sea, stone anchors, and a set of thirty storage galleries cut into the rock, where boats were taken apart and stored between voyages. Inscriptions showed that it was in use under Khufu.
 > STAT | static | stat | neutral | | Wadi al-Jarf :: a Red Sea harbour from Khufu's reign

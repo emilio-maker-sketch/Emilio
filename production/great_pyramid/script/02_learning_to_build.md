@@ -4,7 +4,7 @@ The Great Pyramid did not appear out of nowhere. It was the end of a hundred yea
 > WS | slow push | photo | neutral | | The Step Pyramid of Djoser at Saqqara [q: Saqqara pyramid ver 2]
 
 The first pyramid was built for the king Djoser at Saqqara, around twenty-six hundred and seventy years before Christ. His architect, according to later Egyptian tradition, was Imhotep. It began as a flat tomb of the traditional kind and grew, stage by stage, into six steps of stone piled one on another. It was the first large building in the world made entirely of cut stone.
-> EWS | slow pan | photo | neutral | | The Step Pyramid of Djoser and its enclosure {LT: The Step Pyramid of Djoser | Saqqara, about 2670 BC} [q: Djoser step pyramid Saqqara]
+> EWS | slow pan | photo | neutral | | The Step Pyramid of Djoser and its enclosure {LT: The Step Pyramid of Djoser | Saqqara, about 2670 BC; modern scaffolding} [q: Djoser step pyramid Saqqara]
 > MAP | slow push | map | map | | Map of the Egyptian pyramid fields: Saqqara, Meidum, Dahshur and Giza along the Nile; distances computed
 
 The next great builder was Sneferu, Khufu's father. He built not one pyramid but at least three, and in them you can watch the Egyptians learning. At Meidum, a step pyramid was later filled out to make smooth sides. Its outer layers have since slumped away, leaving a strange tower standing in a mound of its own rubble.

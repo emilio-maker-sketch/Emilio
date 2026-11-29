@@ -8,7 +8,7 @@ Merer held the title of inspector. He led a crew of workmen, perhaps forty stron
 
 The entries describe a cycle that repeats. The team spends a day at the quarries of Tura, loading stone onto their boats. They sail across the Nile and downstream to Giza. They spend the night near the pyramid, unload, and go back for more. A round trip seems to have taken a few days, and the crew repeated it again and again, through the months of the Nile flood.
 > MAP | slow push | map | map | | Map: Merer's route from the Tura quarries across the Nile to Giza; distances computed
-> WS | slow push | photo | neutral | | Ancient Egyptian model boat from a tomb [q: Egyptian model boat Middle Kingdom museum]
+> WS | slow push | photo | neutral | | Ancient Egyptian model boat from a tomb {LT: A model boat | from a tomb some centuries later} [q: Egyptian model boat Middle Kingdom museum]
 
 The diary names the pyramid itself. It calls it Akhet-Khufu, the Horizon of Khufu, the name the Egyptians used for the Great Pyramid and the area around it. And it names the man in charge of the whole operation: Ankhhaf, Khufu's half-brother, whom it calls the overseer of a place called Ra-shi-Khufu, apparently a harbour or basin near Giza.
 > STAT | static | stat | neutral | | Akhet-Khufu :: "the Horizon of Khufu", the pyramid's name

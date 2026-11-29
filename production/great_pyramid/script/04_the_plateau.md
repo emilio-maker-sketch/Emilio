@@ -2,7 +2,7 @@
 
 Khufu's builders chose a bare limestone plateau on the west bank of the Nile, at Giza, just beyond the edge of the green valley. The west was the land of the setting sun, and of the dead. But the site was chosen for practical reasons too. The rock of the plateau was strong enough to carry the weight of the pyramid. And it was itself a quarry.
 > MAP | slow push | map | map | | Map of Giza: the plateau on the west bank, the Nile valley and Memphis to the south; distances computed
-> EWS | slow pan | photo | neutral | | Aerial view of the Giza plateau and the city beside it {LT: The Giza plateau | today, with Cairo beside it} [q: Giza plateau aerial view]
+> EWS | slow pan | photo | neutral | | Aerial view of the Giza plateau and the city beside it {LT: The Giza plateau | an early aerial photograph} [q: Giza plateau aerial view]
 
 The first task was to prepare the ground. The builders levelled a platform of rock for the base, and they did it with remarkable care. Modern surveys show that the base is almost perfectly level, and that its corners are very nearly right angles. It is not perfect. The base is slightly a parallelogram, and one side is a few centimetres longer than the other. But the errors are tiny for a square two hundred and thirty metres across.
 > WS | slow push | photo | neutral | | Bedrock and foundation at the corner of the Great Pyramid [q: Great Pyramid corner foundation bedrock]

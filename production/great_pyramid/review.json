@@ -1,0 +1,398 @@
+{
+ "00-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.2,
+   0.5
+  ],
+  "crop": [
+   0,
+   0,
+   0.86,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Great Pyramid core blocks, Khafre behind; crop removes a modern sign at right"
+ },
+ "00-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.35,
+   0.45
+  ],
+  "crop": [
+   0,
+   0,
+   0.85,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; quarry face south of the pyramids; crop removes a tourist at right"
+ },
+ "00-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the three Giza pyramids with the queens' pyramids of Menkaure in front"
+ },
+ "01-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.08,
+   0.12,
+   1,
+   0.8
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Great Pyramid from the south; crop removes buses and the boat-museum building"
+ },
+ "01-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.53,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Great Pyramid, courses of core blocks"
+ },
+ "01-01-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.7
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Great Pyramid side, blocks close up"
+ },
+ "01-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; casing stone from the Great Pyramid in the British Museum; lower third changed to say so"
+ },
+ "01-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.45
+  ],
+  "crop": [
+   0,
+   0,
+   1,
+   0.9
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Khafre pyramid with casing cap"
+ },
+ "01-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.35
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Lincoln Cathedral west front; lower third explains the spire"
+ },
+ "01-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.3,
+   0.45
+  ],
+  "crop": [
+   0,
+   0.1,
+   1,
+   0.95
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Giza pyramids across the plateau"
+ },
+ "02-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.55
+  ],
+  "crop": [
+   0.22,
+   0,
+   1,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Step Pyramid of Djoser; crop removes a saddled camel"
+ },
+ "02-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Step Pyramid of Djoser with modern restoration scaffolding; lower third says so"
+ },
+ "02-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the collapsed pyramid at Meidum"
+ },
+ "02-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.45
+  ],
+  "crop": [
+   0.35,
+   0.1,
+   1,
+   0.72
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Bent Pyramid; crop removes modern marker posts"
+ },
+ "02-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Red Pyramid at Dahshur"
+ },
+ "02-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; corbelled ceiling inside the Red Pyramid"
+ },
+ "03-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.3
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; ivory statuette of Khufu, Egyptian Museum Cairo"
+ },
+ "03-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.4
+  ],
+  "crop": [
+   0,
+   0.05,
+   1,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Turin King List (Royal Canon), Museo Egizio; crop removes colour chart"
+ },
+ "03-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Khufu statuette, a second view"
+ },
+ "03-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "note": "painting of Flinders Petrie by de Laszlo (Commons); checked at full size"
+ },
+ "03-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; bust of Ankhhaf, MFA Boston"
+ },
+ "03-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Westcar Papyrus, Berlin"
+ },
+ "03-06-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; pyramidion of Amenemhat III, Egyptian Museum Cairo"
+ },
+ "03-06-1": {
+  "status": "REJECTED",
+  "note": "heavily edited photo with a dramatised, probably composited sky; not a record of real light over Giza"
+ },
+ "04-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.3
+  ],
+  "crop": [
+   0.17,
+   0,
+   1,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; early aerial photograph of Giza; crop removes the damaged plate edge; lower third says early photograph"
+ },
+ "04-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; corner of the Great Pyramid"
+ },
+ "04-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.6
+  ],
+  "crop": [
+   0,
+   0.38,
+   1,
+   0.78
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; basalt pavement of Khufu's mortuary temple; crop removes modern railings"
+ },
+ "05-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; quarries at Giza with the Great Pyramid"
+ },
+ "05-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.6
+  ],
+  "crop": [
+   0,
+   0.25,
+   1,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; quarry floor with block outlines and channels, Giza"
+ },
+ "05-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.5
+  ],
+  "note": "museum photograph (Metropolitan Museum via Commons); a specimen of mortar from the Great Pyramid"
+ },
+ "05-03-0": {
+  "status": "REJECTED",
+  "note": "faint pencil sketch (Maasara quarries); unreadable on screen"
+ },
+ "06-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "museum photograph (Metropolitan Museum); a model copper chisel; lower third says model"
+ },
+ "06-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.5
+  ],
+  "note": "museum photograph (Metropolitan Museum); model copper chisel with wooden handle"
+ },
+ "06-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.68,
+   0.5
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; a dolerite pounder held up in the Aswan granite quarry today; lower third says today"
+ },
+ "07-00-0": {
+  "status": "REJECTED",
+  "note": "King's Chamber dominated by 1980s tourists; the granite walls are barely visible"
+ },
+ "07-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.6
+  ],
+  "crop": [
+   0.08,
+   0.36,
+   1,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Unfinished Obelisk, Aswan; crop removes modern houses and a radio mast"
+ },
+ "07-01-1": {
+  "status": "REJECTED",
+  "note": "shows wedge slots, not the pounding hollows the narration describes"
+ },
+ "07-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; granite boulders in the Nile near Philae, Aswan"
+ },
+ "07-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.25,
+   0.4
+  ],
+  "crop": [
+   0,
+   0,
+   0.6,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Sphinx and pyramid; crop removes the crowd at right"
+ },
+ "08-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.5
+  ],
+  "note": "NASA ISS photograph via Commons; Egypt seen from space; lower third says so"
+ },
+ "09-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "crop": [
+   0,
+   0.1,
+   0.92,
+   0.9
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Middle Kingdom tomb model boat; lower third says it is a later model"
+ }
+}
