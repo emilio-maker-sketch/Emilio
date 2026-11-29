@@ -32,3 +32,17 @@ Follows up the 2026-11-28 report (which picked the Great Pyramid). All numbers b
 ## Title ideas (to score in vidIQ before production)
 - Great Pyramid: "How Was the Great Pyramid Really Built? The Evidence" · "The Diary That Explains How the Great Pyramid Was Built"
 - Troy: "Was the Trojan War Real? What Archaeology Found at Troy" · "The Real Troy: What Was Found Beneath the Legend"
+
+## Addendum: list formats (asked by the user, same day; 15 more vidIQ credits)
+| Phrase | Monthly searches (est.) | Competition | Growth |
+|---|---|---|---|
+| lost civilizations | ~606,000 | 64 | — |
+| lost ancient civilizations | ~153,000 | 50 | −36.3% |
+| 10 lost civilizations | ~9,300 | **45** | — |
+| hidden history | ~748,000 | **42** | — |
+| ancient myths that turned out to be true | ~62,000 | 72 | **−78%** |
+| ancient legends | ~427,000 | 58 | — |
+
+- Myth lists: the format gets views (331K in a day this week), but this exact search has fallen 78% and is crowded (competition 72, several copies a week). Not recommended.
+- Lost civilizations: very large demand, but this year's outliers are mostly fringe (Tartaria, "out-of-place artifacts", "civilizations that shouldn't exist"). The gap is an honest version: real civilizations that were forgotten and found again by archaeology.
+- Proposed film: **"Lost Civilizations That Archaeology Found Again"** (45–60 min, 8–10 segments, real photos only, "No AI" in the title): the Hittites (forgotten until the Boğazköy tablets; links to Derinkuyu), the Minoans, the Indus Valley, Ugarit, the Nabataeans of Petra, Kush and Meroë, Urartu, Great Zimbabwe, the Elamites, and Troy as the closing bridge to the Trojan War film. Lists are quicker to make: each segment is short and photos are plentiful.
