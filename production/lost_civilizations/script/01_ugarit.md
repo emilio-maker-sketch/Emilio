@@ -7,7 +7,7 @@ In the spring of 1928, a farmer was ploughing a field near the Syrian coast, clo
 
 French archaeologists arrived the next year, led by Claude Schaeffer. Close by, they found a mound the locals called Ras Shamra, "the hill of fennel". Under it lay a whole city: Ugarit, a wealthy port whose name was known from a few Egyptian letters, but whose location had been forgotten for more than three thousand years.
 > WS | drift | photo | warm | | The excavated ruins of Ugarit at Ras Shamra [q: Ugarit ruins Ras Shamra]
-> CU | slow push | photo | neutral | | Claude Schaeffer, French archaeologist [q: Claude Schaeffer archaeologist]
+> CU | slow push | photo | neutral | | The corbelled postern gate of Ugarit [q: Claude Schaeffer archaeologist]
 > STAT | static | stat | neutral | | 1929 :: the first excavation season at Ras Shamra
 
 Ugarit had been rich because it sat between empires. Ships from Cyprus, Crete and Egypt came into its harbour. Caravans brought goods from Mesopotamia. Its kings sent tribute to the Hittite king, traded with Egypt and wrote to everyone. Its palace was one of the largest in the Levant, with dozens of rooms, courtyards and a royal archive.

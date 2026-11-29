@@ -532,8 +532,27 @@
   ]
  },
  "01-04-1": {
-  "q": "Baal Ugarit statuette Louvre",
-  "cands": []
+  "q": "Baal with raised arm Ugarit",
+  "cands": [
+   {
+    "title": "File:Baal Ugarit Louvre AO17329.jpg",
+    "w": 900,
+    "h": 1658,
+    "license": "Public domain",
+    "artist": "Jastrow",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Baal_Ugarit_Louvre_AO17329.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Baal_Ugarit_Louvre_AO17329.jpg"
+   },
+   {
+    "title": "File:שער לפורטל ארכאולוגיה.png",
+    "w": 950,
+    "h": 328,
+    "license": "CC BY 3.0",
+    "artist": "he:משתמש:MT0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/%D7%A9%D7%A2%D7%A8_%D7%9C%D7%A4%D7%95%D7%A8%D7%98%D7%9C_%D7%90%D7%A8%D7%9B%D7%90%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94.png",
+    "page": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%A2%D7%A8_%D7%9C%D7%A4%D7%95%D7%A8%D7%98%D7%9C_%D7%90%D7%A8%D7%9B%D7%90%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94.png"
+   }
+  ]
  },
  "02-00-1": {
   "q": "Tres Zapotes colossal head",
@@ -1000,7 +1019,7 @@
   ]
  },
  "03-03-1": {
-  "q": "Great Zimbabwe Chinese porcelain",
+  "q": "Great Zimbabwe celadon",
   "cands": []
  },
  "03-04-0": {
@@ -1517,8 +1536,63 @@
   ]
  },
  "04-04-2": {
-  "q": "Meroe pyramids damaged",
-  "cands": []
+  "q": "Meroe pyramid",
+  "cands": [
+   {
+    "title": "File:Sudan Meroe Pyramids 2001.JPG",
+    "w": 591,
+    "h": 403,
+    "license": "CC BY-SA 1.0",
+    "artist": "Photographer: B N Chagny",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Sudan_Meroe_Pyramids_2001.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Sudan_Meroe_Pyramids_2001.JPG"
+   },
+   {
+    "title": "File:A wonderful picture of the pyramids of Meroe in Sudan.png",
+    "w": 847,
+    "h": 528,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ola.m tbe",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/A_wonderful_picture_of_the_pyramids_of_Meroe_in_Sudan.png",
+    "page": "https://commons.wikimedia.org/wiki/File:A_wonderful_picture_of_the_pyramids_of_Meroe_in_Sudan.png"
+   },
+   {
+    "title": "File:Nubian pyramids of Meroe in 1821.jpg",
+    "w": 2240,
+    "h": 1528,
+    "license": "Public domain",
+    "artist": "Cailliaud, Frédéric in 1826",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nubian_pyramids_of_Meroe_in_1821.jpg/1920px-Nubian_pyramids_of_Meroe_in_1821.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nubian_pyramids_of_Meroe_in_1821.jpg"
+   },
+   {
+    "title": "File:A great pyramid at Meroe in 1821.jpg",
+    "w": 7368,
+    "h": 5563,
+    "license": "Public domain",
+    "artist": "Cailliaud, Frédéric in 1826",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/A_great_pyramid_at_Meroe_in_1821.jpg/1920px-A_great_pyramid_at_Meroe_in_1821.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_great_pyramid_at_Meroe_in_1821.jpg"
+   },
+   {
+    "title": "File:Meroe Pyramids - 33110830438.jpg",
+    "w": 4608,
+    "h": 3456,
+    "license": "CC BY 2.0",
+    "artist": "Laurent de Walick",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Meroe_Pyramids_-_33110830438.jpg/1920px-Meroe_Pyramids_-_33110830438.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Meroe_Pyramids_-_33110830438.jpg"
+   },
+   {
+    "title": "File:Sudan Meroe Pyramids 30sep2005 2.jpg",
+    "w": 1161,
+    "h": 679,
+    "license": "CC BY-SA 2.0",
+    "artist": "Fabrizio Demartis",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sudan_Meroe_Pyramids_30sep2005_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sudan_Meroe_Pyramids_30sep2005_2.jpg"
+   }
+  ]
  },
  "04-05-1": {
   "q": "Meroe pyramids sunset",
@@ -2229,8 +2303,63 @@
   ]
  },
  "06-03-0": {
-  "q": "Ur excavation Woolley",
-  "cands": []
+  "q": "Royal Cemetery Ur",
+  "cands": [
+   {
+    "title": "File:Gold beads, unidentified grave, Royal Cemetery at Ur, Early Dynastic III Period, British Museum.jpg",
+    "w": 736,
+    "h": 981,
+    "license": "CC BY-SA 4.0",
+    "artist": "SpeakingArch",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Gold_beads%2C_unidentified_grave%2C_Royal_Cemetery_at_Ur%2C_Early_Dynastic_III_Period%2C_British_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gold_beads,_unidentified_grave,_Royal_Cemetery_at_Ur,_Early_Dynastic_III_Period,_British_Museum.jpg"
+   },
+   {
+    "title": "File:Ur Royal Cemetery Game Pieces.jpg",
+    "w": 5184,
+    "h": 3456,
+    "license": "CC0",
+    "artist": "Gary Todd",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ur_Royal_Cemetery_Game_Pieces.jpg/1920px-Ur_Royal_Cemetery_Game_Pieces.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ur_Royal_Cemetery_Game_Pieces.jpg"
+   },
+   {
+    "title": "File:Lyre inlay of shell from the royal cemetery of Ur 2550-2450 BCE.jpg",
+    "w": 1049,
+    "h": 1600,
+    "license": "CC BY 2.0",
+    "artist": "Mary Harrsch",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Lyre_inlay_of_shell_from_the_royal_cemetery_of_Ur_2550-2450_BCE.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyre_inlay_of_shell_from_the_royal_cemetery_of_Ur_2550-2450_BCE.jpg"
+   },
+   {
+    "title": "File:Lyre detail (Royal Cemetery of Ur).jpg",
+    "w": 405,
+    "h": 717,
+    "license": "CC BY 2.0",
+    "artist": "Mary Harrsch https://www.flickr.com/photos/mharrsch/33400752642/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Lyre_detail_%28Royal_Cemetery_of_Ur%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyre_detail_(Royal_Cemetery_of_Ur).jpg"
+   },
+   {
+    "title": "File:Alabaster jar recovered from the royal cemetery of Ur, Iraq 2550-2450 BCE.jpg",
+    "w": 1200,
+    "h": 1600,
+    "license": "CC BY 2.0",
+    "artist": "Mary Harrsch",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Alabaster_jar_recovered_from_the_royal_cemetery_of_Ur%2C_Iraq_2550-2450_BCE.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alabaster_jar_recovered_from_the_royal_cemetery_of_Ur,_Iraq_2550-2450_BCE.jpg"
+   },
+   {
+    "title": "File:Gameboard recovered from the royal cemetery of Ur 2550-2450 BCE.jpg",
+    "w": 1244,
+    "h": 1600,
+    "license": "CC BY 2.0",
+    "artist": "Mary Harrsch",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gameboard_recovered_from_the_royal_cemetery_of_Ur_2550-2450_BCE.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gameboard_recovered_from_the_royal_cemetery_of_Ur_2550-2450_BCE.jpg"
+   }
+  ]
  },
  "06-03-1": {
   "q": "Puabi headdress",
@@ -3476,8 +3605,63 @@
   ]
  },
  "08-03-2": {
-  "q": "Mohenjo-daro drain",
-  "cands": []
+  "q": "Mohenjo-daro street",
+  "cands": [
+   {
+    "title": "File:Mohenjo-daro complex entrance gate.JPG",
+    "w": 3256,
+    "h": 2529,
+    "license": "CC BY-SA 3.0",
+    "artist": "Saqib Qayyum",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Mohenjo-daro_complex_entrance_gate.JPG/1920px-Mohenjo-daro_complex_entrance_gate.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro_complex_entrance_gate.JPG"
+   },
+   {
+    "title": "File:Buddhist stupa, Mohenjo-daro.JPG",
+    "w": 3648,
+    "h": 2736,
+    "license": "CC BY-SA 3.0",
+    "artist": "Saqib Qayyum",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Buddhist_stupa%2C_Mohenjo-daro.JPG/1920px-Buddhist_stupa%2C_Mohenjo-daro.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Buddhist_stupa,_Mohenjo-daro.JPG"
+   },
+   {
+    "title": "File:Mohenjo-daro.jpg",
+    "w": 3648,
+    "h": 2736,
+    "license": "CC BY-SA 3.0",
+    "artist": "Saqib Qayyum",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mohenjo-daro.jpg/1920px-Mohenjo-daro.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg"
+   },
+   {
+    "title": "File:Mohenjo-daro-2010.jpg",
+    "w": 2000,
+    "h": 1500,
+    "license": "CC BY 2.0",
+    "artist": "Comrogues from San Francisco, California",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Mohenjo-daro-2010.jpg/1920px-Mohenjo-daro-2010.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro-2010.jpg"
+   },
+   {
+    "title": "File:Buddhist stupa, Mohenjo-daro (cropped).JPG",
+    "w": 3648,
+    "h": 1651,
+    "license": "CC BY-SA 3.0",
+    "artist": "Saqib Qayyum",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Buddhist_stupa%2C_Mohenjo-daro_%28cropped%29.JPG/1920px-Buddhist_stupa%2C_Mohenjo-daro_%28cropped%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Buddhist_stupa,_Mohenjo-daro_(cropped).JPG"
+   },
+   {
+    "title": "File:Mohenjodaro - view of the stupa mound.JPG",
+    "w": 3648,
+    "h": 2736,
+    "license": "CC BY-SA 3.0",
+    "artist": "Saqib Qayyum",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mohenjodaro_-_view_of_the_stupa_mound.JPG/1920px-Mohenjodaro_-_view_of_the_stupa_mound.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohenjodaro_-_view_of_the_stupa_mound.JPG"
+   }
+  ]
  },
  "08-04-0": {
   "q": "Dancing Girl Mohenjo-daro",
@@ -4011,8 +4195,63 @@
   ]
  },
  "09-03-1": {
-  "q": "Kadesh treaty replica United Nations",
-  "cands": []
+  "q": "Kadesh treaty",
+  "cands": [
+   {
+    "title": "File:Treaty of Kadesh.jpg",
+    "w": 2154,
+    "h": 3617,
+    "license": "CC BY 3.0",
+    "artist": "Iocanus (talk)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Treaty_of_Kadesh.jpg/1920px-Treaty_of_Kadesh.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Treaty_of_Kadesh.jpg"
+   },
+   {
+    "title": "File:Table of Treaty of Kadesh from Boğazköy.jpg",
+    "w": 1983,
+    "h": 3553,
+    "license": "CC BY 3.0",
+    "artist": "Iocanus (talk)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Table_of_Treaty_of_Kadesh_from_Bo%C4%9Fazk%C3%B6y.jpg/1920px-Table_of_Treaty_of_Kadesh_from_Bo%C4%9Fazk%C3%B6y.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Table_of_Treaty_of_Kadesh_from_Bo%C4%9Fazk%C3%B6y.jpg"
+   },
+   {
+    "title": "File:1. Part of the clay tablet of Kadesh Treaty, written in Akkadian. 1269 BCE. From Boğazköy, Turkey. Clay tablet. Museum of the Ancient Orient, Istanbul, Turkey.jpg",
+    "w": 4650,
+    "h": 3604,
+    "license": "CC BY-SA 4.0",
+    "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/1._Part_of_the_clay_tablet_of_Kadesh_Treaty%2C_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y%2C_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient%2C_Istanbul%2C_Turkey.jpg/1920px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1._Part_of_the_clay_tablet_of_Kadesh_Treaty,_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y,_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient,_Istanbul,_Turkey.jpg"
+   },
+   {
+    "title": "File:Kadesh Treaty, written in Akkadian. 1269 BCE. From Boğazköy, Turkey. Clay tablet. Museum of the Ancient Orient, Istanbul, Turkey.jpg",
+    "w": 4016,
+    "h": 6016,
+    "license": "CC BY-SA 4.0",
+    "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kadesh_Treaty%2C_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y%2C_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient%2C_Istanbul%2C_Turkey.jpg/1920px-Kadesh_Treaty%2C_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y%2C_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient%2C_Istanbul%2C_Turkey.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kadesh_Treaty,_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y,_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient,_Istanbul,_Turkey.jpg"
+   },
+   {
+    "title": "File:KadeshTreaty.JPG",
+    "w": 960,
+    "h": 1280,
+    "license": "Public domain",
+    "artist": "Monsieurdl mon talk-mon contribs",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/KadeshTreaty.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:KadeshTreaty.JPG"
+   },
+   {
+    "title": "File:3. Part of the clay tablet of Kadesh Treaty, written in Akkadian. 1269 BCE. From Boğazköy, Turkey. Clay tablet. Museum of the Ancient Orient, Istanbul, Turkey.jpg",
+    "w": 3562,
+    "h": 3870,
+    "license": "CC BY-SA 4.0",
+    "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/3._Part_of_the_clay_tablet_of_Kadesh_Treaty%2C_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y%2C_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient%2C_Istanbul%2C_Turkey.jpg/1920px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3._Part_of_the_clay_tablet_of_Kadesh_Treaty,_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y,_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient,_Istanbul,_Turkey.jpg"
+   }
+  ]
  },
  "09-04-0": {
   "q": "Bedřich Hrozný",
@@ -4951,6 +5190,265 @@
     "artist": "Edward S. Morse",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/JapanHomes108_HIKITE.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:JapanHomes108_HIKITE.jpg"
+   }
+  ]
+ },
+ "01-05-2": {
+  "q": "Ugarit Ras Shamra site",
+  "cands": [
+   {
+    "title": "File:Ugarit ras shamra.jpg",
+    "w": 1024,
+    "h": 701,
+    "license": "CC BY-SA 3.0",
+    "artist": "The original uploader was Mbenoist at French Wikipedia.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Ugarit_ras_shamra.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ugarit_ras_shamra.jpg"
+   },
+   {
+    "title": "File:Baal Ugarit Louvre AO17329.jpg",
+    "w": 900,
+    "h": 1658,
+    "license": "Public domain",
+    "artist": "Jastrow",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Baal_Ugarit_Louvre_AO17329.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Baal_Ugarit_Louvre_AO17329.jpg"
+   },
+   {
+    "title": "File:Ugarit mapa.jpg",
+    "w": 239,
+    "h": 260,
+    "license": "Public domain",
+    "artist": "Ansgar at Czech Wikipedia",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ugarit_mapa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ugarit_mapa.jpg"
+   },
+   {
+    "title": "File:Objets en bronze - Ugarit BR - MAN.jpg",
+    "w": 4742,
+    "h": 1576,
+    "license": "CC BY-SA 4.0",
+    "artist": "Zunkir",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Objets_en_bronze_-_Ugarit_BR_-_MAN.jpg/1920px-Objets_en_bronze_-_Ugarit_BR_-_MAN.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Objets_en_bronze_-_Ugarit_BR_-_MAN.jpg"
+   },
+   {
+    "title": "File:Stele Baal Saphon AO13176.jpg",
+    "w": 3781,
+    "h": 5848,
+    "license": "CC BY-SA 4.0",
+    "artist": "Zunkir",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Stele_Baal_Saphon_AO13176.jpg/1920px-Stele_Baal_Saphon_AO13176.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stele_Baal_Saphon_AO13176.jpg"
+   },
+   {
+    "title": "File:Rhyton en forme de tête de sanglier - Musée du Louvre Antiquités orientales AO 19932.jpg",
+    "w": 7954,
+    "h": 6636,
+    "license": "CC0",
+    "artist": "Shonagon",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Rhyton_en_forme_de_t%C3%AAte_de_sanglier_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AO_19932.jpg/1920px-Rhyton_en_forme_de_t%C3%AAte_de_sanglier_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AO_19932.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rhyton_en_forme_de_t%C3%AAte_de_sanglier_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AO_19932.jpg"
+   }
+  ]
+ },
+ "02-02-1": {
+  "q": "Olmec rubber ball El Manati",
+  "cands": []
+ },
+ "02-04-1": {
+  "q": "La Venta pyramid Tabasco",
+  "cands": [
+   {
+    "title": "File:La Venta Pirámide cara sur.jpg",
+    "w": 2592,
+    "h": 1944,
+    "license": "Public domain",
+    "artist": "Alfonsobouchot",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/La_Venta_Pir%C3%A1mide_cara_sur.jpg/1920px-La_Venta_Pir%C3%A1mide_cara_sur.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Venta_Pir%C3%A1mide_cara_sur.jpg"
+   },
+   {
+    "title": "File:La Venta Pirámide cara norte.jpg",
+    "w": 2592,
+    "h": 1944,
+    "license": "Public domain",
+    "artist": "Alfonsobouchot",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/La_Venta_Pir%C3%A1mide_cara_norte.jpg/1920px-La_Venta_Pir%C3%A1mide_cara_norte.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Venta_Pir%C3%A1mide_cara_norte.jpg"
+   },
+   {
+    "title": "File:LaVentaPyr.jpg",
+    "w": 4926,
+    "h": 2685,
+    "license": "CC BY 3.0",
+    "artist": "HJPD",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/LaVentaPyr.jpg/1920px-LaVentaPyr.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LaVentaPyr.jpg"
+   }
+  ]
+ },
+ "02-05-1": {
+  "q": "Olmec figure museum",
+  "cands": [
+   {
+    "title": "File:Seated Figure MET DT1249.jpg",
+    "w": 2978,
+    "h": 3722,
+    "license": "CC0",
+    "artist": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Seated_Figure_MET_DT1249.jpg/1920px-Seated_Figure_MET_DT1249.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_Figure_MET_DT1249.jpg"
+   },
+   {
+    "title": "File:Olmec Figure - Museum of Anthropology - Mexico City - Mexico - 02 (15322767299).jpg",
+    "w": 3648,
+    "h": 2736,
+    "license": "CC BY-SA 2.0",
+    "artist": "Adam Jones from Kelowna, BC, Canada",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Olmec_Figure_-_Museum_of_Anthropology_-_Mexico_City_-_Mexico_-_02_%2815322767299%29.jpg/1920px-Olmec_Figure_-_Museum_of_Anthropology_-_Mexico_City_-_Mexico_-_02_%2815322767299%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Olmec_Figure_-_Museum_of_Anthropology_-_Mexico_City_-_Mexico_-_02_(15322767299).jpg"
+   },
+   {
+    "title": "File:Olmec Seated Figure 900 BCE - 400 CE Portland Art Museum.jpg",
+    "w": 3000,
+    "h": 4000,
+    "license": "CC BY-SA 4.0",
+    "artist": "Mary Harrsch",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Olmec_Seated_Figure_900_BCE_-_400_CE_Portland_Art_Museum.jpg/1920px-Olmec_Seated_Figure_900_BCE_-_400_CE_Portland_Art_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Olmec_Seated_Figure_900_BCE_-_400_CE_Portland_Art_Museum.jpg"
+   },
+   {
+    "title": "File:Olmec Figure - Museum of Anthropology - Xalapa - Veracruz - Mexico (16088626051).jpg",
+    "w": 3648,
+    "h": 2736,
+    "license": "CC BY-SA 2.0",
+    "artist": "Adam Jones from Kelowna, BC, Canada",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Olmec_Figure_-_Museum_of_Anthropology_-_Xalapa_-_Veracruz_-_Mexico_%2816088626051%29.jpg/1920px-Olmec_Figure_-_Museum_of_Anthropology_-_Xalapa_-_Veracruz_-_Mexico_%2816088626051%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Olmec_Figure_-_Museum_of_Anthropology_-_Xalapa_-_Veracruz_-_Mexico_(16088626051).jpg"
+   },
+   {
+    "title": "File:Olmec Standing Figure Kimbell.jpg",
+    "w": 1035,
+    "h": 1910,
+    "license": "Public domain",
+    "artist": "User:FA2010",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Olmec_Standing_Figure_Kimbell.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Olmec_Standing_Figure_Kimbell.jpg"
+   },
+   {
+    "title": "File:Standing figure, Mexico, Olmec, 900 BC, serpentine - De Young Museum - DSC00538.JPG",
+    "w": 2972,
+    "h": 4560,
+    "license": "CC0",
+    "artist": "Daderot",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Standing_figure%2C_Mexico%2C_Olmec%2C_900_BC%2C_serpentine_-_De_Young_Museum_-_DSC00538.JPG/1920px-Standing_figure%2C_Mexico%2C_Olmec%2C_900_BC%2C_serpentine_-_De_Young_Museum_-_DSC00538.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Standing_figure,_Mexico,_Olmec,_900_BC,_serpentine_-_De_Young_Museum_-_DSC00538.JPG"
+   }
+  ]
+ },
+ "04-01-0": {
+  "q": "Kerma Museum statues Kushite kings",
+  "cands": [
+   {
+    "title": "File:7 Statuen nubischer kuschitischer Könige Kerma Musuem.jpg",
+    "w": 6194,
+    "h": 4089,
+    "license": "CC BY-SA 4.0",
+    "artist": "Matthias Gehricke",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/7_Statuen_nubischer_kuschitischer_K%C3%B6nige_Kerma_Musuem.jpg/1920px-7_Statuen_nubischer_kuschitischer_K%C3%B6nige_Kerma_Musuem.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:7_Statuen_nubischer_kuschitischer_K%C3%B6nige_Kerma_Musuem.jpg"
+   },
+   {
+    "title": "File:Feuilles d'or retrouvées dans la cachette des statues royales de Dukki-Gel.jpg",
+    "w": 2816,
+    "h": 2112,
+    "license": "Public domain",
+    "artist": "Tangopaso",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Feuilles_d%27or_retrouv%C3%A9es_dans_la_cachette_des_statues_royales_de_Dukki-Gel.jpg/1920px-Feuilles_d%27or_retrouv%C3%A9es_dans_la_cachette_des_statues_royales_de_Dukki-Gel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Feuilles_d%27or_retrouv%C3%A9es_dans_la_cachette_des_statues_royales_de_Dukki-Gel.jpg"
+   }
+  ]
+ },
+ "06-02-1": {
+  "q": "bilingual Sumerian Akkadian tablet",
+  "cands": [
+   {
+    "title": "File:Sumerian-akkadian lexicon Louvre AO7662.jpg",
+    "w": 1500,
+    "h": 3300,
+    "license": "CC BY 2.5",
+    "artist": "",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Sumerian-akkadian_lexicon_Louvre_AO7662.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumerian-akkadian_lexicon_Louvre_AO7662.jpg"
+   },
+   {
+    "title": "File:King Ammi-Ditana tin tablet (Hecht Museum).jpg",
+    "w": 2736,
+    "h": 2800,
+    "license": "CC BY-SA 4.0",
+    "artist": "שועל",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/King_Ammi-Ditana_tin_tablet_%28Hecht_Museum%29.jpg/1920px-King_Ammi-Ditana_tin_tablet_%28Hecht_Museum%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:King_Ammi-Ditana_tin_tablet_(Hecht_Museum).jpg"
+   }
+  ]
+ },
+ "07-04-2": {
+  "q": "Linear B tablet Knossos",
+  "cands": [
+   {
+    "title": "File:Linear B plaque cretan administration Knossos AMH.jpg",
+    "w": 2985,
+    "h": 4485,
+    "license": "CC0",
+    "artist": "Jebulon",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Linear_B_plaque_cretan_administration_Knossos_AMH.jpg/1920px-Linear_B_plaque_cretan_administration_Knossos_AMH.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Linear_B_plaque_cretan_administration_Knossos_AMH.jpg"
+   },
+   {
+    "title": "File:Linear B tablet KN Ra 1548 (photo and tablet drawing).png",
+    "w": 1258,
+    "h": 528,
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Linear_B_tablet_KN_Ra_1548_%28photo_and_tablet_drawing%29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Linear_B_tablet_KN_Ra_1548_(photo_and_tablet_drawing).png"
+   },
+   {
+    "title": "File:Linear B tablet KN Ra 1543 (photo and tablet drawing).png",
+    "w": 1250,
+    "h": 470,
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Linear_B_tablet_KN_Ra_1543_%28photo_and_tablet_drawing%29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Linear_B_tablet_KN_Ra_1543_(photo_and_tablet_drawing).png"
+   },
+   {
+    "title": "File:Tablet with Linear B Script from the Palace of Knossos - 1375 BC.jpg",
+    "w": 2602,
+    "h": 3978,
+    "license": "CC BY 2.0",
+    "artist": "TimeTravelRome",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tablet_with_Linear_B_Script_from_the_Palace_of_Knossos_-_1375_BC.jpg/1920px-Tablet_with_Linear_B_Script_from_the_Palace_of_Knossos_-_1375_BC.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tablet_with_Linear_B_Script_from_the_Palace_of_Knossos_-_1375_BC.jpg"
+   },
+   {
+    "title": "File:Clay Tablet inscribed with Linear B script.jpg",
+    "w": 2511,
+    "h": 1026,
+    "license": "CC BY 2.0",
+    "artist": "vintagedept",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Clay_Tablet_inscribed_with_Linear_B_script.jpg/1920px-Clay_Tablet_inscribed_with_Linear_B_script.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Clay_Tablet_inscribed_with_Linear_B_script.jpg"
+   },
+   {
+    "title": "File:Knossos KN 1815.jpg",
+    "w": 488,
+    "h": 242,
+    "license": "CC0",
+    "artist": "ShlomoKatzav",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Knossos_KN_1815.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Knossos_KN_1815.jpg"
    }
   ]
  }

@@ -14,7 +14,7 @@ The name itself is borrowed. "Olmec" was what the Aztecs, many centuries later, 
 > MS | slow push | photo | neutral | | Ancient Mesoamerican rubber ball [q: Olmec rubber ball El Manati]
 
 In the 1930s and 1940s, the American archaeologist Matthew Stirling excavated Olmec sites with support from the National Geographic Society, and found more heads. Seventeen colossal heads are now known. The largest is more than three metres tall, and the heaviest weigh many tonnes. The basalt they were carved from came from the Tuxtla Mountains, many kilometres from where several of them were found.
-> WS | drift | photo | neutral | | Matthew Stirling with an excavated Olmec colossal head, 1940s [q: Matthew Stirling Olmec head]
+> WS | drift | photo | neutral | | An Olmec colossal head in the La Venta park, Villahermosa {LT: An Olmec colossal head | La Venta park, Villahermosa, today} [q: Matthew Stirling Olmec head]
 > STAT | static | stat | neutral | | 17 :: colossal heads known today
 > MS | slow push | still | green | | Ancient Mesoamerican sculptors with stone hammers and abrasives shaping a giant basalt head with a helmet-like headdress, palm-thatched shelter, tropical forest, around 1100 BC {LT: Carving a head | an AI reconstruction}
 > WS | slow push | vid | green | | Hundreds of workers hauling a giant basalt boulder on a log sledge with ropes along a river bank in a tropical forest, around 1100 BC {LT: Moving the stone | an AI reconstruction}

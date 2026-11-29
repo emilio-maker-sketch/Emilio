@@ -7,7 +7,7 @@ The ancient Greeks told a story about Crete. A king called Minos had a palace at
 
 Then, in March 1900, the British archaeologist Arthur Evans began digging on a hill at Knossos, near Heraklion, where a local merchant called Minos Kalokairinos had already found storage jars in 1878. Within weeks, Evans was uncovering a vast building: hundreds of rooms around a central court, corridors, staircases, storerooms full of giant jars, and walls painted with frescoes.
 > WS | drift | photo | warm | | The palace of Knossos with its reconstructed north entrance [q: Knossos palace north entrance]
-> CU | slow push | photo | neutral | | Arthur Evans, archaeologist [q: Arthur Evans Knossos]
+> CU | slow push | photo | neutral | | Bust of Arthur Evans at Knossos {LT: Arthur Evans | his bust at Knossos today} [q: Arthur Evans Knossos]
 > MS | slow push | photo | warm | | Giant storage jars, pithoi, at Knossos [q: Knossos pithoi]
 
 The people who built it had been completely forgotten. Evans named them after the mythical king: the Minoans. We still do not know what they called themselves. Their civilisation flourished from around 2000 BC, with palaces at Knossos, Phaistos, Malia and Zakros, and trade across the eastern Mediterranean, from Egypt to the Levant.
@@ -28,6 +28,6 @@ They also wrote, and we cannot read it. Their script, called Linear A, appears o
 > MS | drift | photo | neutral | | A Linear B tablet from Knossos [q: Linear B tablet Knossos]
 
 What brought the Minoans down is still debated. Around 1600 BC, the volcano on the island of Thera, now Santorini, blew apart in one of the largest eruptions of the last ten thousand years, burying the Minoan town of Akrotiri under ash. Around 1450 BC, many sites on Crete were destroyed by fire. The palaces were abandoned, the Minoans disappeared into legend, and only the story of the labyrinth survived.
-> EWS | slow push | photo | sea | | The caldera of Santorini seen from Oia [q: Santorini caldera]
+> EWS | slow push | photo | sea | | The flooded caldera of Santorini {LT: Santorini | the caldera left by the eruption, today} [q: Santorini caldera]
 > WS | drift | photo | neutral | | Excavated houses at Akrotiri under the protective roof [q: Akrotiri excavation Santorini]
 > WS | slow push | still | ash | | A huge volcanic eruption column rising from an island in the Aegean Sea, ash cloud over dark water, small Bronze Age ships fleeing in the foreground {LT: The eruption of Thera | an AI reconstruction}

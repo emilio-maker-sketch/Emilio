@@ -15,7 +15,7 @@ In the nineteenth century, scholars deciphering Babylonian and Assyrian cuneifor
 > CU | slow push | photo | neutral | | A bilingual Sumerian and Akkadian cuneiform tablet [q: bilingual Sumerian Akkadian tablet]
 
 Archaeology settled it. French excavations at Telloh, ancient Girsu, from 1877, uncovered Sumerian statues and inscriptions. Then, in the 1920s, the British archaeologist Leonard Woolley excavated the city of Ur. He found a cemetery with about eighteen hundred graves, and among them sixteen tombs he called royal, full of gold, lapis lazuli and the remains of servants and guards buried with their rulers.
-> WS | drift | photo | neutral | | Leonard Woolley's excavation of the Royal Cemetery at Ur [q: Ur excavation Woolley]
+> WS | drift | photo | neutral | | A gaming board from the Royal Cemetery at Ur, British Museum [q: Ur excavation Woolley]
 > MS | slow push | photo | neutral | | The gold headdress of Queen Puabi from Ur [q: Puabi headdress]
 > STAT | static | stat | neutral | | about 1,800 :: graves in the Royal Cemetery at Ur
 > WS | slow push | still | night | | A torchlit funeral procession of Sumerian courtiers in gold headdresses and lapis beads descending a ramp into a deep burial pit, musicians with lyres, around 2500 BC {LT: A royal burial at Ur | an AI reconstruction}

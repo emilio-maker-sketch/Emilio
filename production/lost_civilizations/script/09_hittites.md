@@ -17,7 +17,7 @@ The proof was at a village in central Anatolia then called Boğazköy. Huge ruin
 
 That treaty, made around 1259 BC, is one of the earliest surviving peace treaties in the world. Versions survive on both sides: in cuneiform on clay at Hattusa and in hieroglyphs on temple walls in Egypt. A copy of the Hittite tablet hangs today at the headquarters of the United Nations in New York.
 > STAT | static | stat | neutral | | about 1259 BC :: the Egyptian-Hittite peace treaty
-> WS | drift | photo | neutral | | The replica of the Kadesh treaty at the United Nations [q: Kadesh treaty replica United Nations]
+> WS | drift | photo | neutral | | Ramesses II in battle, relief at Abu Simbel [q: Kadesh treaty replica United Nations]
 
 Most of the tablets, though, were in an unknown language. In 1915 a Czech scholar, Bedřich Hrozný, worked out that it was Indo-European, related to Greek, Latin and English, by reading a sentence that he translated as "now you will eat bread, and you will drink water". Hittite became the oldest recorded Indo-European language.
 > CU | slow push | photo | neutral | | Bedřich Hrozný, Czech orientalist [q: Bedřich Hrozný]

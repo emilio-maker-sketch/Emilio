@@ -11,7 +11,7 @@ The people who lived around it never forgot it. But when European travellers rea
 > WS | slow push | still | gold | | A 19th-century European explorer in a pith helmet standing on rocks above huge ruined dry-stone walls in the African savanna, local guides beside him {LT: The ruins in 1871 | an AI reconstruction}
 
 Treasure hunters dug through the ruins, throwing away layers of evidence. Then professional archaeologists came. In 1905 David Randall-MacIver concluded that the site was African and medieval. In 1929 the British archaeologist Gertrude Caton-Thompson dug where no one had dug before and confirmed it: Great Zimbabwe had been built by the ancestors of the Shona people who still live in the region.
-> CU | drift | photo | neutral | | Gertrude Caton-Thompson, archaeologist [q: Gertrude Caton-Thompson]
+> CU | drift | photo | neutral | | The conical tower of Great Zimbabwe seen from below [q: Gertrude Caton-Thompson]
 > STAT | static | stat | neutral | | 1929 :: Caton-Thompson confirms an African origin
 > WS | drift | photo | warm | | Stone walls and passages on the Hill Complex at Great Zimbabwe [q: Great Zimbabwe Hill Complex]
 

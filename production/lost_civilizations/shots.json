@@ -176,7 +176,7 @@
   "grade": "neutral",
   "refs": [],
   "q": "Claude Schaeffer archaeologist",
-  "desc": "Claude Schaeffer, French archaeologist"
+  "desc": "The corbelled postern gate of Ugarit"
  },
  {
   "id": "01-01-2",
@@ -450,8 +450,12 @@
   "move": "drift",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "An Olmec colossal head",
+   "La Venta park, Villahermosa, today"
+  ],
   "q": "Matthew Stirling Olmec head",
-  "desc": "Matthew Stirling with an excavated Olmec colossal head, 1940s"
+  "desc": "An Olmec colossal head in the La Venta park, Villahermosa"
  },
  {
   "id": "02-03-1",
@@ -666,7 +670,7 @@
   "grade": "neutral",
   "refs": [],
   "q": "Gertrude Caton-Thompson",
-  "desc": "Gertrude Caton-Thompson, archaeologist"
+  "desc": "The conical tower of Great Zimbabwe seen from below"
  },
  {
   "id": "03-02-1",
@@ -1415,7 +1419,7 @@
   "grade": "neutral",
   "refs": [],
   "q": "Ur excavation Woolley",
-  "desc": "Leonard Woolley's excavation of the Royal Cemetery at Ur"
+  "desc": "A gaming board from the Royal Cemetery at Ur, British Museum"
  },
  {
   "id": "06-03-1",
@@ -1599,8 +1603,12 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Arthur Evans",
+   "his bust at Knossos today"
+  ],
   "q": "Arthur Evans Knossos",
-  "desc": "Arthur Evans, archaeologist"
+  "desc": "Bust of Arthur Evans at Knossos"
  },
  {
   "id": "07-01-2",
@@ -1771,8 +1779,12 @@
   "move": "slow push",
   "grade": "sea",
   "refs": [],
+  "lt": [
+   "Santorini",
+   "the caldera left by the eruption, today"
+  ],
   "q": "Santorini caldera",
-  "desc": "The caldera of Santorini seen from Oia"
+  "desc": "The flooded caldera of Santorini"
  },
  {
   "id": "07-05-1",
@@ -1880,7 +1892,7 @@
   "grade": "neutral",
   "refs": [],
   "q": "John Marshall archaeologist",
-  "desc": "Sir John Marshall, archaeologist"
+  "desc": "Portrait of Sir John Marshall in the Taxila Museum"
  },
  {
   "id": "08-02-1",
@@ -1947,7 +1959,7 @@
   "grade": "warm",
   "refs": [],
   "q": "Mohenjo-daro drain",
-  "desc": "A brick-lined drain in a street at Mohenjo-daro"
+  "desc": "The water channel of the Great Bath at Mohenjo-daro"
  },
  {
   "id": "08-03-3",
@@ -2038,8 +2050,12 @@
   "move": "slow push",
   "grade": "warm",
   "refs": [],
+  "lt": [
+   "Mohenjo-daro",
+   "an early excavation photograph"
+  ],
   "q": "Mohenjo-daro ruins street",
-  "desc": "Ruined brick houses at Mohenjo-daro"
+  "desc": "Mohenjo-daro in an early excavation photograph"
  },
  {
   "id": "09-00-0",
@@ -2181,7 +2197,7 @@
   "grade": "neutral",
   "refs": [],
   "q": "Kadesh treaty replica United Nations",
-  "desc": "The replica of the Kadesh treaty at the United Nations"
+  "desc": "Ramesses II in battle, relief at Abu Simbel"
  },
  {
   "id": "09-04-0",

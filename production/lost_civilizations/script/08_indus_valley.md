@@ -10,14 +10,14 @@ The ruins had been noticed before. A British traveller, Charles Masson, describe
 > STAT | static | stat | neutral | | 1924 :: John Marshall announces a new civilisation
 
 In September 1924, John Marshall, the head of the Archaeological Survey of India, announced the discovery in the Illustrated London News: an unknown civilisation, as old as Sumer. Today it is called the Indus Valley, or Harappan, civilisation. At its peak, between about 2600 and 1900 BC, it stretched across more than a thousand known settlements, from the borders of Afghanistan to near modern Delhi and down to Gujarat.
-> CU | drift | photo | neutral | | Sir John Marshall, archaeologist [q: John Marshall archaeologist]
+> CU | drift | photo | neutral | | Portrait of Sir John Marshall in the Taxila Museum [q: John Marshall archaeologist]
 > STAT | static | stat | neutral | | about 2600 to 1900 BC :: the mature Indus civilisation
 > EWS | slow push | photo | warm | | Mohenjo-daro with the stupa mound [q: Mohenjo-daro]
 
 Its cities were planned. Streets ran in a grid. Bricks were made in standard proportions. Many houses had their own wells and bathing platforms, with drains that ran into covered sewers along the streets. At Mohenjo-daro there is a great public bath, a watertight brick pool sealed with bitumen. Weights were standardised across the whole region.
 > EWS | slow push | vid | gold | | A planned Bronze Age city of baked brick houses on a grid of straight streets with covered drains, a great brick bath and citadel, the Indus river beyond, around 2300 BC {LT: Mohenjo-daro | an AI reconstruction}
 > WS | drift | photo | warm | | The Great Bath of Mohenjo-daro [q: Great Bath Mohenjo-daro]
-> MS | slow push | photo | warm | | A brick-lined drain in a street at Mohenjo-daro [q: Mohenjo-daro drain]
+> MS | slow push | photo | warm | | The water channel of the Great Bath at Mohenjo-daro [q: Mohenjo-daro drain]
 > MS | slow push | still | gold | | A busy street market in a Bronze Age Indus city, traders weighing goods with cube-shaped stone weights on balance scales, clay pots, beads and cotton cloth, around 2300 BC {LT: A market | an AI reconstruction}
 
 Yet some of what you might expect is missing. Archaeologists have found no grand royal tombs and no great palaces that are clearly identified as such, and no clear images of kings. The best-known figures are small: a bronze girl, often called the "Dancing Girl", and a stone bust of a bearded man, nicknamed the "Priest-King", although no one knows if he was either.
@@ -28,4 +28,4 @@ Yet some of what you might expect is missing. Archaeologists have found no grand
 And their writing remains a mystery. Short inscriptions, usually only a few signs long, appear on thousands of seals and objects, but the script has never been deciphered. After about 1900 BC the great cities were gradually abandoned, possibly because of changes in climate and in the rivers. The writing went out of use, and the civilisation was forgotten for nearly four thousand years.
 > CU | slow push | photo | neutral | | A group of Indus Valley seals with script [q: Indus script seals]
 > STAT | static | stat | neutral | | 0 :: Indus inscriptions that can be read today
-> WS | slow push | photo | warm | | Ruined brick houses at Mohenjo-daro [q: Mohenjo-daro ruins street]
+> WS | slow push | photo | warm | | Mohenjo-daro in an early excavation photograph {LT: Mohenjo-daro | an early excavation photograph} [q: Mohenjo-daro ruins street]
