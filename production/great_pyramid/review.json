@@ -878,5 +878,285 @@
    0.45
   ],
   "note": "19th-century oil painting of the pyramids at sunset (Commons, public domain); lower third says painting"
+ },
+ "03-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Pyramid Texts on the wall of Unas's burial chamber",
+  "crop": [
+   0,
+   0.15,
+   1,
+   1
+  ]
+ },
+ "03-07-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Great Pyramid in sunlight"
+ },
+ "04-00-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Giza pyramids with Cairo behind; panorama"
+ },
+ "04-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; rider on the road below the Great Pyramid, city behind"
+ },
+ "06-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; granite sarcophagus of Meresankh II (4th Dynasty, Giza), MFA Boston; visitors cropped out",
+  "crop": [
+   0,
+   0.25,
+   1,
+   1
+  ]
+ },
+ "07-00-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; ancient granite quarry at Aswan"
+ },
+ "07-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Grand Gallery of the Great Pyramid, visitor climbing"
+ },
+ "07-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; hollow of a block removed in the Aswan granite quarry"
+ },
+ "08-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; desert of Egypt's Red Sea Governorate"
+ },
+ "08-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Abusir papyrus on display, Cleveland exhibition"
+ },
+ "08-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.35,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Old Kingdom administrative papyrus from Gebelein (Met, CC0)"
+ },
+ "09-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Old Kingdom hieratic papyrus, legal judgement, about 2300 BC"
+ },
+ "09-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.5
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Papyrus Berlin 10500 B, Abusir archive accounts"
+ },
+ "12-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; visitor beside the lower courses of the Great Pyramid"
+ },
+ "12-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.62,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; 19th-century photograph of the entrance (Zangaki); album notes cropped out; shown as the whole album page (crop removed so the source is wide enough for detail framings)"
+ },
+ "13-01-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.5
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Giza pyramids from the south-west desert"
+ },
+ "13-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; felucca on the Nile"
+ },
+ "15-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; stone tombs at Giza with Khafre's pyramid behind"
+ },
+ "16-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; small queens' pyramids at Giza"
+ },
+ "20-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Giza pyramids across the desert; figure at right edge cropped",
+  "crop": [
+   0,
+   0,
+   0.95,
+   1
+  ]
+ },
+ "20-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; view from the summit of the Great Pyramid, Matson colour slide (LOC)"
+ },
+ "20-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Giza pyramids lit at night"
+ },
+ "10-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.3,
+   0.55
+  ],
+  "note": "real photograph/artwork, Wikimedia Commons; checked at full size; modern painted reproduction of the Djehutihotep colossus scene (Deir el-Bersha Youth Union); corner signatures cropped; labelled as a copy",
+  "crop": [
+   0.02,
+   0.07,
+   0.98,
+   1
+  ]
+ },
+ "15-00-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "note": "real photograph/artwork, Wikimedia Commons; checked at full size; Schiaparelli excavations, Giza eastern necropolis, early 1900s, Great Pyramid behind"
+ },
+ "13-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "real photograph/artwork, Wikimedia Commons; checked at full size; workmen at Schiaparelli excavation at Giza, early 1900s"
+ },
+ "09-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "note": "real photograph/artwork, Wikimedia Commons; checked at full size; Lepsius expedition drawing of the Tura quarries"
+ },
+ "05-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "real photograph/artwork, Wikimedia Commons; checked at full size; the Nile at Tura at dusk"
+ },
+ "09-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.55
+  ],
+  "note": "real photograph/artwork, Wikimedia Commons; checked at full size; feluccas on the Nile at Aswan"
+ },
+ "11-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.45
+  ],
+  "note": "real photograph/artwork, Wikimedia Commons; checked at full size; the Great Pyramid with a visitor and camel"
+ },
+ "11-07-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.45
+  ],
+  "note": "real photograph/artwork, Wikimedia Commons; checked at full size; Khufu (left, behind) and Khafre pyramids"
+ },
+ "19-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.5
+  ],
+  "note": "real photograph/artwork, Wikimedia Commons; checked at full size; Giza pyramids panorama"
+ },
+ "19-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph/artwork, Wikimedia Commons; checked at full size; CMS detector at CERN; labelled as not the Giza equipment"
  }
 }

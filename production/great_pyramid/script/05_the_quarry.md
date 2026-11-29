@@ -14,6 +14,7 @@ The core blocks are rough. They were not cut to fit perfectly, because no one wo
 That casing came from somewhere else: from Tura, on the other side of the Nile, where the limestone is finer and whiter. Tura stone was the best building limestone in Egypt, and it had to cross the river. That is exactly the stone that Merer's crew was moving.
 > WS | slow push | photo | neutral | | The limestone hills of Tura across the Nile [q: Tura limestone quarries]
 > STAT | static | stat | neutral | | Tura :: the source of the fine white casing stone
+> MS | slow push | photo | neutral | | Tura on the Nile at dusk {LT: Tura | on the east bank of the Nile, today} [q: FILL 05-03]
 
 And the hardest stone of all came from much farther away. To find it, the builders went almost seven hundred kilometres south, to Aswan.
 > MAP | slow push | map | map | | Map of Egypt: Giza, Tura and Aswan along the Nile; distances computed

@@ -157,7 +157,7 @@ def plan(_=None):
                          'refs': [], 'desc': '', 'src': last_src[0], 'crop': window(last_src[1], last_src[3], 0.8), 'focus': last_src[3]}]
                 SKIPPED.append((f'{ch[:2]}-{pi:02d}', 'paragraph had no verified picture: reused the previous one, reframed on its subject'))
             # cut points: proportional, then snapped to sentence boundaries
-            wts = [1.35 if s['kind'] in GRAPHIC else 0.8 if s['kind'] == 'detail' else 1.0 for s in keep]
+            wts = [(0.5 if s['kind'] == 'stat' and len(keep) > 1 else 1.35) if s['kind'] in GRAPHIC else 0.8 if s['kind'] == 'detail' else 1.0 for s in keep]   # a number reads in a few seconds; pictures carry the rest
             bounds = [lead + x['end'] + 0.12 for x in para['sentences'][:-1]]
             cuts, acc = [], 0.0
             for w_ in wts[:-1]:
@@ -459,14 +459,17 @@ def text_card(desc, sid):
     if desc.strip().lower() == 'end card':
         parts = json.load(open(os.path.join(ROOT, 'film.json')))['end_card']   # per film: title, credits, sources, image note, music
     else: parts = [x.strip() for x in desc.split('·')]
-    lays = []; y = H / 2 - (len(parts) - 1) * 62
+    lays = []; dm = ImageDraw.Draw(rgba())
+    fonts = [(font(CAP, 88 if len(p_) < 24 else 64) if i == 0 else font(ITA if i % 2 else SER, 52)) for i, p_ in enumerate(parts)]
+    wraps = [wrap(p_, fo, 1500, dm) for p_, fo in zip(parts, fonts)]
+    total = sum(164 if i == 0 else 112 + 64 * (len(w_) - 1) for i, w_ in enumerate(wraps)) - 112   # height of the whole block, wrapped lines included
+    y = H / 2 - total / 2
     for i, ptxt in enumerate(parts):
-        im = rgba(); d = ImageDraw.Draw(im)
-        if i == 0: fo, col = font(CAP, 88 if len(ptxt) < 24 else 64), ((196, 70, 56, 255) if ptxt == 'MYTH' else (232, 214, 170, 255))
-        else: fo, col = font(ITA if i % 2 else SER, 52), (214, 200, 172, 255)
-        for j, ln in enumerate(wrap(ptxt, fo, 1500, d)): d.text((W / 2, y + j * 64), ln, font=fo, fill=col, anchor='mm')
+        im = rgba(); d = ImageDraw.Draw(im); fo = fonts[i]
+        col = ((196, 70, 56, 255) if ptxt == 'MYTH' else (232, 214, 170, 255)) if i == 0 else (214, 200, 172, 255)
+        for j, ln in enumerate(wraps[i]): d.text((W / 2, y + j * 64), ln, font=fo, fill=col, anchor='mm')
         if i == 0: d.line([W / 2 - 120, y + 62, W / 2 + 120, y + 62], fill=(176, 132, 52, 230), width=2); y += 40
-        y += 124 if i == 0 else 112
+        y += (124 if i == 0 else 112) + 64 * (len(wraps[i]) - 1)
         lays.append(np.asarray(im, np.float32))
     return lays
 

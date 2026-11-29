@@ -93,7 +93,7 @@
   "move": "static",
   "grade": "neutral",
   "refs": [],
-  "desc": "THE GREAT PYRAMID · How It Was Really Built"
+  "desc": "THE EVIDENCE · not the myths"
  },
  {
   "id": "01-00-0",
@@ -382,6 +382,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "The Red Pyramid",
+   "its corbelled burial chamber, Dahshur"
+  ],
   "q": "Red Pyramid interior corbelled",
   "desc": "Interior corbelled ceiling of the Red Pyramid"
  },
@@ -532,6 +536,23 @@
   "desc": "a machine for eternity :: the king's journey to join the sun"
  },
  {
+  "id": "03-05-1",
+  "chapter": "03_khufu",
+  "para": 5,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Pyramid Texts",
+   "Unas's pyramid, about 200 years later"
+  ],
+  "q": "FILL 03-05",
+  "desc": "The Pyramid Texts carved in the burial chamber of Unas"
+ },
+ {
   "id": "03-06-0",
   "chapter": "03_khufu",
   "para": 6,
@@ -574,6 +595,23 @@
   "desc": "a stairway to the sky :: what the pyramid shape may have meant"
  },
  {
+  "id": "03-07-1",
+  "chapter": "03_khufu",
+  "para": 7,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Great Pyramid",
+   "Giza, today"
+  ],
+  "q": "FILL 03-07",
+  "desc": "The Great Pyramid in sunlight"
+ },
+ {
   "id": "04-00-0",
   "chapter": "04_the_plateau",
   "para": 0,
@@ -601,6 +639,23 @@
   ],
   "q": "Giza plateau aerial view",
   "desc": "Aerial view of the Giza plateau and the city beside it"
+ },
+ {
+  "id": "04-00-2",
+  "chapter": "04_the_plateau",
+  "para": 0,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Giza plateau",
+   "Cairo in the background, today"
+  ],
+  "q": "FILL 04-00",
+  "desc": "The Giza plateau with Cairo behind it"
  },
  {
   "id": "04-01-0",
@@ -690,6 +745,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Khufu's pyramid temple",
+   "its basalt pavement, today"
+  ],
   "q": "Khufu mortuary temple basalt pavement",
   "desc": "The remains of Khufu's mortuary temple pavement east of the Great Pyramid"
  },
@@ -704,6 +763,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "a building site with a port :: stone, food and people arrived by boat"
+ },
+ {
+  "id": "04-05-1",
+  "chapter": "04_the_plateau",
+  "para": 5,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Giza today",
+   "the city now covers the old valley floor"
+  ],
+  "q": "FILL 04-05",
+  "desc": "A rider on the road below the Great Pyramid"
  },
  {
   "id": "05-00-0",
@@ -765,6 +841,10 @@
   "move": "drift",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Mortar from the Great Pyramid",
+   "Metropolitan Museum, New York"
+  ],
   "q": "Great Pyramid core blocks mortar",
   "desc": "Rough core masonry and mortar of the Great Pyramid"
  },
@@ -792,6 +872,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "Tura :: the source of the fine white casing stone"
+ },
+ {
+  "id": "05-03-2",
+  "chapter": "05_the_quarry",
+  "para": 3,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Tura",
+   "on the east bank of the Nile, today"
+  ],
+  "q": "FILL 05-03",
+  "desc": "Tura on the Nile at dusk"
  },
  {
   "id": "05-04-0",
@@ -832,6 +929,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "A wooden mallet",
+   "ancient Egypt, date unknown"
+  ],
   "q": "ancient Egyptian wooden mallet",
   "desc": "An ancient Egyptian wooden mallet"
  },
@@ -845,6 +946,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "A model chisel",
+   "ancient Egypt; Metropolitan Museum"
+  ],
   "q": "chisel marks limestone Egypt",
   "desc": "Tool marks on ancient Egyptian limestone"
  },
@@ -895,6 +1000,23 @@
   "desc": "Granite sarcophagus in the King's Chamber of the Great Pyramid"
  },
  {
+  "id": "06-03-2",
+  "chapter": "06_copper_and_sand",
+  "para": 3,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A granite sarcophagus",
+   "4th Dynasty, Giza; Museum of Fine Arts, Boston"
+  ],
+  "q": "FILL 06-03",
+  "desc": "Granite sarcophagus of Meresankh II"
+ },
+ {
   "id": "06-04-0",
   "chapter": "06_copper_and_sand",
   "para": 4,
@@ -936,6 +1058,23 @@
   "desc": "Map: Aswan to Giza along the Nile, the granite's journey; distances computed"
  },
  {
+  "id": "07-00-2",
+  "chapter": "07_granite_from_aswan",
+  "para": 0,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The granite quarries",
+   "Aswan, today"
+  ],
+  "q": "FILL 07-00",
+  "desc": "The ancient granite quarries at Aswan"
+ },
+ {
   "id": "07-01-0",
   "chapter": "07_granite_from_aswan",
   "para": 1,
@@ -975,6 +1114,10 @@
   "move": "slow pan",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Granite boulders",
+   "on the Nile at Aswan, today"
+  ],
   "q": "Aswan granite Nile rocks",
   "desc": "Granite boulders on the Nile at Aswan"
  },
@@ -1003,6 +1146,23 @@
   "desc": "Section of the King's Chamber and the five relieving chambers above it, with the pointed limestone roof; schematic"
  },
  {
+  "id": "07-03-1",
+  "chapter": "07_granite_from_aswan",
+  "para": 3,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Grand Gallery",
+   "the way up to the King's Chamber"
+  ],
+  "q": "FILL 07-03",
+  "desc": "Climbing the Grand Gallery toward the King's Chamber"
+ },
+ {
   "id": "07-04-0",
   "chapter": "07_granite_from_aswan",
   "para": 4,
@@ -1013,6 +1173,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "about 25 to 80 tonnes :: estimated weight of the granite beams"
+ },
+ {
+  "id": "07-04-1",
+  "chapter": "07_granite_from_aswan",
+  "para": 4,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Where a block was cut out",
+   "Aswan granite quarry, today"
+  ],
+  "q": "FILL 07-04",
+  "desc": "Aswan granite quarry with the hollow of a removed block"
  },
  {
   "id": "07-05-0",
@@ -1069,6 +1246,23 @@
   "desc": "Wadi al-Jarf :: a Red Sea harbour from Khufu's reign"
  },
  {
+  "id": "08-01-1",
+  "chapter": "08_the_red_sea_caves",
+  "para": 1,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Desert near the Red Sea",
+   "Egypt, today"
+  ],
+  "q": "FILL 08-01",
+  "desc": "Desert near Egypt's Red Sea coast"
+ },
+ {
   "id": "08-02-0",
   "chapter": "08_the_red_sea_caves",
   "para": 2,
@@ -1093,6 +1287,23 @@
   "desc": "about 4,500 years :: the age of the Wadi al-Jarf papyri"
  },
  {
+  "id": "08-03-1",
+  "chapter": "08_the_red_sea_caves",
+  "para": 3,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Abusir papyri",
+   "temple accounts, about 150 years later"
+  ],
+  "q": "FILL 08-03",
+  "desc": "The Abusir papyri on display"
+ },
+ {
   "id": "08-04-0",
   "chapter": "08_the_red_sea_caves",
   "para": 4,
@@ -1103,6 +1314,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "45 centuries :: kept by the dry desert air"
+ },
+ {
+  "id": "08-04-1",
+  "chapter": "08_the_red_sea_caves",
+  "para": 4,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "An Old Kingdom account papyrus",
+   "Gebelein; Metropolitan Museum"
+  ],
+  "q": "FILL 08-04",
+  "desc": "Fragment of an Old Kingdom administrative papyrus from Gebelein"
  },
  {
   "id": "09-00-0",
@@ -1117,6 +1345,23 @@
   "desc": "THE DIARY OF MERER · Papyrus Jarf A and B"
  },
  {
+  "id": "09-00-1",
+  "chapter": "09_the_diary_of_merer",
+  "para": 0,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A hieratic papyrus",
+   "a legal record, about 2300 BC"
+  ],
+  "q": "FILL 09-00",
+  "desc": "An Old Kingdom hieratic papyrus with a legal judgement"
+ },
+ {
   "id": "09-01-0",
   "chapter": "09_the_diary_of_merer",
   "para": 1,
@@ -1127,6 +1372,23 @@
   "grade": "map",
   "refs": [],
   "desc": "How the logbook is laid out: a grid of days, two lines of entries for each day; schematic"
+ },
+ {
+  "id": "09-01-1",
+  "chapter": "09_the_diary_of_merer",
+  "para": 1,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Accounts in hieratic",
+   "Abusir archive; Egyptian Museum, Berlin"
+  ],
+  "q": "FILL 09-01",
+  "desc": "Hieratic account papyrus from the Abusir archive"
  },
  {
   "id": "09-02-0",
@@ -1199,6 +1461,23 @@
   "desc": "Tura limestone :: probably for the outer casing, Tallet thinks"
  },
  {
+  "id": "09-04-1",
+  "chapter": "09_the_diary_of_merer",
+  "para": 4,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Tura quarries",
+   "drawn by Lepsius's expedition, 1840s"
+  ],
+  "q": "FILL 09-04",
+  "desc": "Drawing of the ancient quarries at Tura"
+ },
+ {
   "id": "09-05-0",
   "chapter": "09_the_diary_of_merer",
   "para": 5,
@@ -1209,6 +1488,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "boats, the river and a timetable :: how Merer's stone reached Giza"
+ },
+ {
+  "id": "09-05-1",
+  "chapter": "09_the_diary_of_merer",
+  "para": 5,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Sailing boats on the Nile",
+   "Aswan, today"
+  ],
+  "q": "FILL 09-05",
+  "desc": "Sailing boats on the Nile"
  },
  {
   "id": "10-00-0",
@@ -1273,6 +1569,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Pollen grains",
+   "modern sample, electron microscope, false colour"
+  ],
   "q": "pollen grains microscope",
   "desc": "Pollen grains seen under a microscope"
  },
@@ -1318,6 +1618,23 @@
   "desc": "about half :: the pulling force saved by wetting the sand, in a 2014 experiment"
  },
  {
+  "id": "10-05-1",
+  "chapter": "10_the_lost_branch",
+  "para": 5,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The colossus of Djehutihotep",
+   "a modern painted copy of the tomb scene"
+  ],
+  "q": "FILL 10-05",
+  "desc": "Copy of the Djehutihotep painting: men drag a colossal statue on a sledge"
+ },
+ {
   "id": "11-00-0",
   "chapter": "11_raising_the_blocks",
   "para": 0,
@@ -1328,6 +1645,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "146 metres up :: how were the blocks raised?"
+ },
+ {
+  "id": "11-00-1",
+  "chapter": "11_raising_the_blocks",
+  "para": 0,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Great Pyramid",
+   "Giza, today"
+  ],
+  "q": "FILL 11-00",
+  "desc": "The Great Pyramid with a visitor and a camel at its foot"
  },
  {
   "id": "11-01-0",
@@ -1467,6 +1801,23 @@
   "desc": "ramps, sledges, ropes and levers :: the most likely combination"
  },
  {
+  "id": "11-07-1",
+  "chapter": "11_raising_the_blocks",
+  "para": 7,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Khufu's and Khafre's pyramids",
+   "Giza, today"
+  ],
+  "q": "FILL 11-07",
+  "desc": "The pyramids of Khufu and Khafre"
+ },
+ {
   "id": "12-00-0",
   "chapter": "12_inside_the_pyramid",
   "para": 0,
@@ -1525,6 +1876,23 @@
   "desc": "the Queen's Chamber :: a later name; no queen was buried there"
  },
  {
+  "id": "12-02-1",
+  "chapter": "12_inside_the_pyramid",
+  "para": 2,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Great Pyramid's lower courses",
+   "Giza, today"
+  ],
+  "q": "FILL 12-02",
+  "desc": "A visitor beside the Great Pyramid's huge lower blocks"
+ },
+ {
   "id": "12-03-0",
   "chapter": "12_inside_the_pyramid",
   "para": 3,
@@ -1576,6 +1944,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "four narrow shafts :: their purpose is still debated"
+ },
+ {
+  "id": "12-05-1",
+  "chapter": "12_inside_the_pyramid",
+  "para": 5,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The entrance",
+   "photograph, 19th century"
+  ],
+  "q": "FILL 12-05",
+  "desc": "Archive photograph of the Great Pyramid's entrance"
  },
  {
   "id": "12-06-0",
@@ -1632,6 +2017,23 @@
   "desc": "Portrait of Mark Lehner"
  },
  {
+  "id": "13-01-2",
+  "chapter": "13_the_lost_city",
+  "para": 1,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Giza pyramids",
+   "seen from the south-west"
+  ],
+  "q": "FILL 13-01",
+  "desc": "The Giza pyramids seen from the desert to the south-west"
+ },
+ {
   "id": "13-02-0",
   "chapter": "13_the_lost_city",
   "para": 2,
@@ -1656,6 +2058,23 @@
   "desc": "1988 :: excavation of the workers' town begins"
  },
  {
+  "id": "13-03-1",
+  "chapter": "13_the_lost_city",
+  "para": 3,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "An excavation at Giza",
+   "Italian mission, early 1900s"
+  ],
+  "q": "FILL 13-03",
+  "desc": "Workmen at an early excavation at Giza"
+ },
+ {
   "id": "13-04-0",
   "chapter": "13_the_lost_city",
   "para": 4,
@@ -1666,6 +2085,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "rotating crews :: workers who came and went in shifts"
+ },
+ {
+  "id": "13-04-1",
+  "chapter": "13_the_lost_city",
+  "para": 4,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Nile",
+   "the river linked Egypt's villages"
+  ],
+  "q": "FILL 13-04",
+  "desc": "A sailing boat on the Nile"
  },
  {
   "id": "14-00-0",
@@ -1694,6 +2130,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Bakers and brewers",
+   "a tomb model about 600 years later"
+  ],
   "q": "ancient Egyptian painting baking bread",
   "desc": "Painting of Egyptian bakers and brewers from a tomb"
  },
@@ -1719,6 +2159,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Cattle in a tomb relief",
+   "Saqqara, some 300 years later"
+  ],
   "q": "Egyptian relief cattle herd Saqqara",
   "desc": "Ancient Egyptian relief of cattle being driven"
  },
@@ -1732,6 +2176,10 @@
   "move": "drift",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Offering bearers",
+   "an Old Kingdom tomb relief"
+  ],
   "q": "Old Kingdom relief offering bearers",
   "desc": "Relief of offering bearers with food, Old Kingdom tomb"
  },
@@ -1757,6 +2205,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "The Seated Scribe",
+   "Old Kingdom, Saqqara; Louvre"
+  ],
   "q": "Seated scribe Louvre",
   "desc": "Seated scribe statue, Old Kingdom"
  },
@@ -1790,6 +2242,23 @@
   "desc": "1990 :: the builders' cemetery is found"
  },
  {
+  "id": "15-00-2",
+  "chapter": "15_the_builders_tombs",
+  "para": 0,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Excavating tombs at Giza",
+   "Italian mission, early 1900s"
+  ],
+  "q": "FILL 15-00",
+  "desc": "Early excavations of tombs beside the Great Pyramid"
+ },
+ {
   "id": "15-01-0",
   "chapter": "15_the_builders_tombs",
   "para": 1,
@@ -1800,6 +2269,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "mud brick below, stone above :: tombs ranked by status"
+ },
+ {
+  "id": "15-01-1",
+  "chapter": "15_the_builders_tombs",
+  "para": 1,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Stone tombs of officials",
+   "Giza"
+  ],
+  "q": "FILL 15-01",
+  "desc": "Stone mastaba tombs beside the Giza pyramids"
  },
  {
   "id": "15-02-0",
@@ -1968,6 +2454,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "A scribe",
+   "granite statue, Old Kingdom, Saqqara"
+  ],
   "q": "Old Kingdom scribe statue Egyptian Museum",
   "desc": "Old Kingdom statue of a scribe writing"
  },
@@ -1982,6 +2472,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "temples, a causeway, queens' pyramids :: the complex around the king's tomb"
+ },
+ {
+  "id": "16-05-1",
+  "chapter": "16_how_many_how_long",
+  "para": 5,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Small queens' pyramids",
+   "Giza"
+  ],
+  "q": "FILL 16-05",
+  "desc": "The small queens' pyramids beside Khufu's pyramid"
  },
  {
   "id": "17-00-0",
@@ -2245,6 +2752,23 @@
   "desc": "How muon imaging works: cosmic-ray muons pass through the pyramid; more arrive through empty spaces than through solid stone; schematic"
  },
  {
+  "id": "19-01-1",
+  "chapter": "19_still_finding_rooms",
+  "para": 1,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A muon detector",
+   "CERN, Switzerland; not the Giza equipment"
+  ],
+  "q": "FILL 19-01",
+  "desc": "A large muon detector at CERN"
+ },
+ {
   "id": "19-02-0",
   "chapter": "19_still_finding_rooms",
   "para": 2,
@@ -2327,6 +2851,23 @@
   "desc": "still teaching us :: about the people who built it"
  },
  {
+  "id": "19-05-1",
+  "chapter": "19_still_finding_rooms",
+  "para": 5,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The pyramids of Giza",
+   "today"
+  ],
+  "q": "FILL 19-05",
+  "desc": "The pyramids of Giza across the plateau"
+ },
+ {
   "id": "20-00-0",
   "chapter": "20_what_we_know",
   "para": 0,
@@ -2337,6 +2878,23 @@
   "grade": "map",
   "refs": [],
   "desc": "c. 2560 BC: the Great Pyramid is built* ; c. 450 BC: Herodotus visits Egypt ; 1837: Vyse finds the builders' marks ; 1954: Khufu's boat is found ; 1990: the builders' cemetery is found ; 2013: Merer's diary is found"
+ },
+ {
+  "id": "20-00-1",
+  "chapter": "20_what_we_know",
+  "para": 0,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Giza pyramids",
+   "today"
+  ],
+  "q": "FILL 20-00",
+  "desc": "The Giza pyramids across the desert"
  },
  {
   "id": "20-01-0",
@@ -2364,6 +2922,23 @@
   "desc": "still unknown :: exactly how the top blocks were raised"
  },
  {
+  "id": "20-02-1",
+  "chapter": "20_what_we_know",
+  "para": 2,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "From the summit",
+   "photograph, mid-20th century"
+  ],
+  "q": "FILL 20-02",
+  "desc": "Looking down from the summit of the Great Pyramid"
+ },
+ {
   "id": "20-03-0",
   "chapter": "20_what_we_know",
   "para": 3,
@@ -2374,6 +2949,23 @@
   "grade": "neutral",
   "refs": [],
   "desc": "no evidence :: for slaves, aliens or a lost civilisation"
+ },
+ {
+  "id": "20-03-1",
+  "chapter": "20_what_we_know",
+  "para": 3,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Giza at night",
+   "the sound and light show, today"
+  ],
+  "q": "FILL 20-03",
+  "desc": "The Giza pyramids lit at night"
  },
  {
   "id": "20-04-0",

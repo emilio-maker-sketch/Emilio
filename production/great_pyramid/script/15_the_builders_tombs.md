@@ -3,9 +3,11 @@
 In 1990, a tourist riding a horse near the pyramids had a fall when the horse stumbled over a low mud-brick wall in the sand. The wall turned out to be part of a tomb. It was the first of hundreds: the cemetery of the people who built the pyramids.
 > WS | slow push | photo | neutral | | Tombs of the pyramid builders at Giza {LT: The builders' cemetery | Giza} [q: Tombs of the pyramid builders Giza]
 > STAT | static | stat | neutral | | 1990 :: the builders' cemetery is found
+> MS | slow push | photo | neutral | | Early excavations of tombs beside the Great Pyramid {LT: Excavating tombs at Giza | Italian mission, early 1900s} [q: FILL 15-00]
 
 The cemetery lies on the slope above the workers' town. The lower tombs are small, made of mud brick and stone rubble, for ordinary workers. Higher up are larger tombs of stone, for the overseers and craftsmen. Some are shaped like miniature pyramids. Many contained jars that once held bread and beer for the afterlife.
 > STAT | static | stat | neutral | | mud brick below, stone above :: tombs ranked by status
+> MS | slow push | photo | neutral | | Stone mastaba tombs beside the Giza pyramids {LT: Stone tombs of officials | Giza} [q: FILL 15-01]
 
 The excavators, led by Zahi Hawass, made a point that has become famous. These people were buried right beside the king's pyramid, with the rituals and offerings of the afterlife. Slaves, Hawass argued, would never have been given that honour.
 > STAT | static | stat | neutral | | buried beside the king :: not slaves, Hawass argued

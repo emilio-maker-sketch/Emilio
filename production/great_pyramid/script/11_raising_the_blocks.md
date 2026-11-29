@@ -2,6 +2,7 @@
 
 Here is the biggest question of all. Getting the stone to the foot of the pyramid is one thing. Getting it up to the top, a hundred and forty-six metres into the air, is another. How did they raise the blocks?
 > STAT | static | stat | neutral | | 146 metres up :: how were the blocks raised?
+> MS | slow push | photo | neutral | | The Great Pyramid with a visitor and a camel at its foot {LT: The Great Pyramid | Giza, today} [q: FILL 11-00]
 
 The honest answer is that no one knows for certain. No Egyptian text describes the method, and no ramp survives at the Great Pyramid. What we have are clues, and several theories that try to fit them.
 > STAT | static | stat | neutral | | no surviving text :: describes how the blocks were raised
@@ -26,3 +27,4 @@ There is another clue in the stone itself. Many Egyptologists, including Mark Le
 
 That does not prove how the Great Pyramid was built. A quarry ramp is not a pyramid ramp, and some Egyptologists warn against reading too much into it. But it shows that in Khufu's time, engineers already knew how to haul heavy blocks up a very steep slope. The most likely answer is that several methods were combined: ramps for most of the height, and levers and careful handwork for the last metres, where there was no room for anything else.
 > STAT | static | stat | neutral | | ramps, sledges, ropes and levers :: the most likely combination
+> MS | slow push | photo | neutral | | The pyramids of Khufu and Khafre {LT: Khufu's and Khafre's pyramids | Giza, today} [q: FILL 11-07]

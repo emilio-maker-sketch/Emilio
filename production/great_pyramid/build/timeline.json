@@ -8,7 +8,7 @@
    "chapter": "00_cold_open",
    "para": 0,
    "start": 0.0,
-   "dur": 13.256,
+   "dur": 18.051,
    "kind": "card",
    "size": "CARD",
    "grade": "neutral",
@@ -26,8 +26,8 @@
    "sid": "00-00-1",
    "chapter": "00_cold_open",
    "para": 0,
-   "start": 13.256,
-   "dur": 4.91,
+   "start": 18.051,
+   "dur": 6.973,
    "kind": "photo",
    "size": "EWS",
    "grade": "warm",
@@ -60,8 +60,8 @@
    "sid": "00-00-1",
    "chapter": "00_cold_open",
    "para": 0,
-   "start": 18.166,
-   "dur": 4.91,
+   "start": 25.024,
+   "dur": 6.973,
    "kind": "photo",
    "size": "EWS",
    "grade": "warm",
@@ -90,8 +90,8 @@
    "sid": "00-00-2",
    "chapter": "00_cold_open",
    "para": 0,
-   "start": 23.075,
-   "dur": 13.256,
+   "start": 31.997,
+   "dur": 4.334,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -342,7 +342,7 @@
    "kind": "card",
    "size": "CARD",
    "grade": "neutral",
-   "desc": "THE GREAT PYRAMID \u00b7 How It Was Really Built",
+   "desc": "THE EVIDENCE \u00b7 not the myths",
    "beat": 0,
    "move": "drift",
    "tr": [
@@ -377,7 +377,7 @@
    "chapter": "01_a_mountain_of_stone",
    "para": 0,
    "start": 101.07,
-   "dur": 5.832,
+   "dur": 4.131,
    "kind": "photo",
    "size": "EWS",
    "grade": "warm",
@@ -402,12 +402,42 @@
   },
   {
    "type": "shot",
+   "id": "01-00-0#1",
+   "sid": "01-00-0",
+   "chapter": "01_a_mountain_of_stone",
+   "para": 0,
+   "start": 105.201,
+   "dur": 4.131,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The Great Pyramid seen from the south",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/01-00-0.jpg",
+   "crop": [
+    0.19639999999999996,
+    0.27559999999999996,
+    0.8036000000000001,
+    0.7243999999999999
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "crane-up",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
    "id": "01-00-1",
    "sid": "01-00-1",
    "chapter": "01_a_mountain_of_stone",
    "para": 0,
-   "start": 106.902,
-   "dur": 11.012,
+   "start": 109.332,
+   "dur": 3.52,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -433,8 +463,8 @@
    "sid": "01-00-2",
    "chapter": "01_a_mountain_of_stone",
    "para": 0,
-   "start": 117.914,
-   "dur": 6.704,
+   "start": 112.852,
+   "dur": 11.766,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -459,7 +489,7 @@
    "chapter": "01_a_mountain_of_stone",
    "para": 1,
    "start": 124.618,
-   "dur": 7.715,
+   "dur": 5.169,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -478,12 +508,42 @@
   },
   {
    "type": "shot",
+   "id": "01-01-0#1",
+   "sid": "01-01-0",
+   "chapter": "01_a_mountain_of_stone",
+   "para": 1,
+   "start": 129.787,
+   "dur": 5.169,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Courses of large limestone blocks on the side of the Great Pyramid",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/01-01-0.jpg",
+   "focus": [
+    0.53,
+    0.45
+   ],
+   "crop": [
+    0.2,
+    0.12,
+    0.8600000000000001,
+    0.78
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
    "id": "01-01-1",
    "sid": "01-01-1",
    "chapter": "01_a_mountain_of_stone",
    "para": 1,
-   "start": 132.333,
-   "dur": 11.376,
+   "start": 134.956,
+   "dur": 5.169,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -503,8 +563,8 @@
    "sid": "01-01-2",
    "chapter": "01_a_mountain_of_stone",
    "para": 1,
-   "start": 143.709,
-   "dur": 6.755,
+   "start": 140.126,
+   "dur": 5.169,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -519,6 +579,36 @@
    "tr": [
     "dissolve",
     0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-01-2#1",
+   "sid": "01-01-2",
+   "chapter": "01_a_mountain_of_stone",
+   "para": 1,
+   "start": 145.295,
+   "dur": 5.169,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A person standing beside the lowest blocks of the Great Pyramid for scale",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/01-01-2.jpg",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.33999999999999997,
+    0.8300000000000001,
+    1.0
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -549,7 +639,7 @@
     "A casing stone",
     "from the Great Pyramid, British Museum"
    ],
-   "move": "pull",
+   "move": "push",
    "tr": [
     "dissolve",
     1.0
@@ -1453,6 +1543,10 @@
     0.5,
     0.3
    ],
+   "lt": [
+    "The Red Pyramid",
+    "its corbelled burial chamber, Dahshur"
+   ],
    "move": "push",
    "tr": [
     "dissolve",
@@ -1766,7 +1860,7 @@
    "chapter": "03_khufu",
    "para": 2,
    "start": 434.62,
-   "dur": 11.508,
+   "dur": 7.082,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -1786,8 +1880,8 @@
    "sid": "03-02-2",
    "chapter": "03_khufu",
    "para": 2,
-   "start": 446.128,
-   "dur": 4.554,
+   "start": 441.702,
+   "dur": 6.767,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -1814,8 +1908,8 @@
    "sid": "03-02-2",
    "chapter": "03_khufu",
    "para": 2,
-   "start": 450.682,
-   "dur": 4.554,
+   "start": 448.469,
+   "dur": 6.767,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -2099,7 +2193,7 @@
    "chapter": "03_khufu",
    "para": 5,
    "start": 505.509,
-   "dur": 12.5,
+   "dur": 7.892,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -2115,27 +2209,61 @@
   },
   {
    "type": "shot",
-   "id": "03-05-0#r",
-   "sid": "03-05-0",
+   "id": "03-05-1",
+   "sid": "03-05-1",
    "chapter": "03_khufu",
    "para": 5,
-   "start": 518.009,
-   "dur": 7.754,
-   "kind": "still",
-   "size": "CU",
+   "start": 513.401,
+   "dur": 6.705,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/03-04-0.jpg",
+   "desc": "The Pyramid Texts carved in the burial chamber of Unas",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/03-05-1.jpg",
    "crop": [
-    0.15000000000000002,
-    0.10000000000000003,
-    0.85,
-    0.8
+    0,
+    0.15,
+    1,
+    1
    ],
    "focus": [
     0.5,
-    0.45
+    0.55
+   ],
+   "lt": [
+    "The Pyramid Texts",
+    "Unas's pyramid, about 200 years later"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-05-1#1",
+   "sid": "03-05-1",
+   "chapter": "03_khufu",
+   "para": 5,
+   "start": 520.106,
+   "dur": 6.705,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Pyramid Texts carved in the burial chamber of Unas",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/03-05-1.jpg",
+   "crop": [
+    0.16999999999999998,
+    0.2695,
+    0.8300000000000001,
+    0.8305
+   ],
+   "focus": [
+    0.5,
+    0.55
    ],
    "move": "drift",
    "tr": [
@@ -2145,29 +2273,29 @@
   },
   {
    "type": "shot",
-   "id": "03-05-0#r2",
-   "sid": "03-05-0",
+   "id": "03-05-1#2",
+   "sid": "03-05-1",
    "chapter": "03_khufu",
    "para": 5,
-   "start": 525.763,
-   "dur": 7.754,
-   "kind": "still",
-   "size": "CU",
+   "start": 526.811,
+   "dur": 6.705,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The Pyramid Texts carved in the burial chamber of Unas",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/03-04-0.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/03-05-1.jpg",
    "crop": [
-    0.03999999999999998,
-    0,
-    0.96,
-    0.92
+    0.13,
+    0.23550000000000004,
+    0.87,
+    0.8645
    ],
    "focus": [
     0.5,
-    0.45
+    0.55
    ],
-   "move": "push",
+   "move": "pull",
    "tr": [
     "focus",
     0.9
@@ -2201,7 +2329,7 @@
     "A pyramidion",
     "the capstone of a later pyramid"
    ],
-   "move": "pull",
+   "move": "push",
    "tr": [
     "dissolve",
     1.0
@@ -2231,7 +2359,7 @@
     0.8300000000000001,
     0.6799999999999999
    ],
-   "move": "pan",
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -2310,7 +2438,7 @@
    "chapter": "03_khufu",
    "para": 7,
    "start": 565.827,
-   "dur": 12.5,
+   "dur": 7.423,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -2326,29 +2454,57 @@
   },
   {
    "type": "shot",
-   "id": "03-07-0#r",
-   "sid": "03-07-0",
+   "id": "03-07-1",
+   "sid": "03-07-1",
    "chapter": "03_khufu",
    "para": 7,
-   "start": 578.327,
-   "dur": 7.979,
-   "kind": "still",
-   "size": "CU",
+   "start": 573.25,
+   "dur": 6.528,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/03-06-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.0,
-    0.85,
-    0.7
-   ],
+   "desc": "The Great Pyramid in sunlight",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/03-07-1.jpg",
    "focus": [
-    0.5,
-    0.35
+    0.6,
+    0.45
    ],
-   "move": "drift",
+   "lt": [
+    "The Great Pyramid",
+    "Giza, today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-07-1#1",
+   "sid": "03-07-1",
+   "chapter": "03_khufu",
+   "para": 7,
+   "start": 579.778,
+   "dur": 6.528,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Great Pyramid in sunlight",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/03-07-1.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "crop": [
+    0.26999999999999996,
+    0.12,
+    0.9299999999999999,
+    0.78
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -2375,7 +2531,7 @@
    "chapter": "04_the_plateau",
    "para": 0,
    "start": 591.906,
-   "dur": 12.5,
+   "dur": 13.223,
    "kind": "map",
    "size": "MAP",
    "grade": "map",
@@ -2389,42 +2545,12 @@
   },
   {
    "type": "shot",
-   "id": "04-00-0#r",
-   "sid": "04-00-0",
-   "chapter": "04_the_plateau",
-   "para": 0,
-   "start": 604.406,
-   "dur": 4.647,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/03-06-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.0,
-    0.85,
-    0.7
-   ],
-   "focus": [
-    0.5,
-    0.35
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
    "id": "04-00-1",
    "sid": "04-00-1",
    "chapter": "04_the_plateau",
    "para": 0,
-   "start": 609.053,
-   "dur": 6.054,
+   "start": 605.129,
+   "dur": 7.542,
    "kind": "photo",
    "size": "EWS",
    "grade": "neutral",
@@ -2447,33 +2573,61 @@
    ],
    "move": "pan",
    "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-00-2",
+   "sid": "04-00-2",
+   "chapter": "04_the_plateau",
+   "para": 0,
+   "start": 612.671,
+   "dur": 4.245,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Giza plateau with Cairo behind it",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/04-00-2.jpg",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "lt": [
+    "The Giza plateau",
+    "Cairo in the background, today"
+   ],
+   "move": "push",
+   "tr": [
     "dissolve",
     0.7
    ]
   },
   {
    "type": "shot",
-   "id": "04-00-1#1",
-   "sid": "04-00-1",
+   "id": "04-00-2#1",
+   "sid": "04-00-2",
    "chapter": "04_the_plateau",
    "para": 0,
-   "start": 615.108,
-   "dur": 6.054,
+   "start": 616.917,
+   "dur": 4.245,
    "kind": "photo",
-   "size": "EWS",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "Aerial view of the Giza plateau and the city beside it",
+   "desc": "The Giza plateau with Cairo behind it",
    "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/04-00-1.jpg",
-   "crop": [
-    0.17,
-    0,
-    0.7178,
-    0.66
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/04-00-2.jpg",
    "focus": [
     0.4,
-    0.3
+    0.6
+   ],
+   "crop": [
+    0.07,
+    0.26999999999999996,
+    0.73,
+    0.9299999999999999
    ],
    "move": "pull",
    "tr": [
@@ -2603,7 +2757,7 @@
    "chapter": "04_the_plateau",
    "para": 2,
    "start": 652.119,
-   "dur": 12.5,
+   "dur": 10.364,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -2619,42 +2773,12 @@
   },
   {
    "type": "shot",
-   "id": "04-02-0#r",
-   "sid": "04-02-0",
-   "chapter": "04_the_plateau",
-   "para": 2,
-   "start": 664.619,
-   "dur": 5.131,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/04-01-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.25,
-    0.85,
-    0.95
-   ],
-   "focus": [
-    0.5,
-    0.6
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
    "id": "04-02-1",
    "sid": "04-02-1",
    "chapter": "04_the_plateau",
    "para": 2,
-   "start": 669.75,
-   "dur": 12.5,
+   "start": 662.483,
+   "dur": 24.898,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -2664,36 +2788,6 @@
    "tr": [
     "wipe",
     1.0
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "04-02-1#r",
-   "sid": "04-02-1",
-   "chapter": "04_the_plateau",
-   "para": 2,
-   "start": 682.25,
-   "dur": 5.131,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/04-01-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.25,
-    0.85,
-    0.95
-   ],
-   "focus": [
-    0.5,
-    0.6
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -2726,7 +2820,7 @@
    ],
    "move": "push",
    "tr": [
-    "dissolve",
+    "wipe",
     1.0
    ]
   },
@@ -2839,6 +2933,10 @@
     0.45,
     0.6
    ],
+   "lt": [
+    "Khufu's pyramid temple",
+    "its basalt pavement, today"
+   ],
    "move": "push",
    "tr": [
     "wipe",
@@ -2888,7 +2986,7 @@
    "chapter": "04_the_plateau",
    "para": 5,
    "start": 736.886,
-   "dur": 12.5,
+   "dur": 7.223,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -2910,27 +3008,55 @@
   },
   {
    "type": "shot",
-   "id": "04-05-0#r",
-   "sid": "04-05-0",
+   "id": "04-05-1",
+   "sid": "04-05-1",
    "chapter": "04_the_plateau",
    "para": 5,
-   "start": 749.386,
-   "dur": 4.585,
-   "kind": "still",
-   "size": "CU",
+   "start": 744.109,
+   "dur": 4.815,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/04-04-1.jpg",
-   "crop": [
-    0.10000000000000003,
-    0.45999999999999996,
-    0.8,
-    0.74
-   ],
+   "desc": "A rider on the road below the Great Pyramid",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/04-05-1.jpg",
    "focus": [
-    0.45,
-    0.6
+    0.6,
+    0.55
+   ],
+   "lt": [
+    "Giza today",
+    "the city now covers the old valley floor"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-05-1#1",
+   "sid": "04-05-1",
+   "chapter": "04_the_plateau",
+   "para": 5,
+   "start": 748.924,
+   "dur": 4.815,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A rider on the road below the Great Pyramid",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/04-05-1.jpg",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "crop": [
+    0.26999999999999996,
+    0.22000000000000003,
+    0.9299999999999999,
+    0.8800000000000001
    ],
    "move": "drift",
    "tr": [
@@ -2940,29 +3066,29 @@
   },
   {
    "type": "shot",
-   "id": "04-05-0#r2",
-   "sid": "04-05-0",
+   "id": "04-05-1#2",
+   "sid": "04-05-1",
    "chapter": "04_the_plateau",
    "para": 5,
-   "start": 753.971,
-   "dur": 4.585,
-   "kind": "still",
-   "size": "CU",
+   "start": 753.74,
+   "dur": 4.815,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "A rider on the road below the Great Pyramid",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/04-04-1.jpg",
-   "crop": [
-    0,
-    0.412,
-    0.92,
-    0.78
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/04-05-1.jpg",
    "focus": [
-    0.45,
-    0.6
+    0.6,
+    0.55
    ],
-   "move": "push",
+   "crop": [
+    0.22999999999999998,
+    0.18000000000000005,
+    0.97,
+    0.92
+   ],
+   "move": "pull",
    "tr": [
     "focus",
     0.9
@@ -3000,7 +3126,7 @@
     0.4,
     0.6
    ],
-   "move": "pull",
+   "move": "push",
    "tr": [
     "dip",
     1.2
@@ -3164,6 +3290,10 @@
     0.6,
     0.5
    ],
+   "lt": [
+    "Mortar from the Great Pyramid",
+    "Metropolitan Museum, New York"
+   ],
    "move": "drift",
    "tr": [
     "wipe",
@@ -3243,7 +3373,7 @@
    "chapter": "05_the_quarry",
    "para": 3,
    "start": 824.765,
-   "dur": 12.5,
+   "dur": 8.565,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -3259,29 +3389,57 @@
   },
   {
    "type": "shot",
-   "id": "05-03-1#r",
-   "sid": "05-03-1",
+   "id": "05-03-2",
+   "sid": "05-03-2",
    "chapter": "05_the_quarry",
    "para": 3,
-   "start": 837.265,
-   "dur": 7.367,
-   "kind": "still",
-   "size": "CU",
+   "start": 833.33,
+   "dur": 5.651,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/05-02-0.jpg",
-   "crop": [
-    0.25,
-    0.15000000000000002,
-    0.95,
-    0.85
-   ],
+   "desc": "Tura on the Nile at dusk",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/05-03-2.jpg",
    "focus": [
-    0.6,
-    0.5
+    0.5,
+    0.55
    ],
-   "move": "drift",
+   "lt": [
+    "Tura",
+    "on the east bank of the Nile, today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-03-2#1",
+   "sid": "05-03-2",
+   "chapter": "05_the_quarry",
+   "para": 3,
+   "start": 838.981,
+   "dur": 5.651,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Tura on the Nile at dusk",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/05-03-2.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.22000000000000003,
+    0.8300000000000001,
+    0.8800000000000001
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -3402,6 +3560,10 @@
     0.45,
     0.4
    ],
+   "lt": [
+    "A wooden mallet",
+    "ancient Egypt, date unknown"
+   ],
    "move": "push",
    "tr": [
     "dissolve",
@@ -3431,6 +3593,10 @@
    "focus": [
     0.4,
     0.5
+   ],
+   "lt": [
+    "A model chisel",
+    "ancient Egypt; Metropolitan Museum"
    ],
    "move": "pull",
    "tr": [
@@ -3665,7 +3831,7 @@
    "chapter": "06_copper_and_sand",
    "para": 3,
    "start": 931.469,
-   "dur": 12.5,
+   "dur": 18.014,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -3679,87 +3845,61 @@
   },
   {
    "type": "shot",
-   "id": "06-03-0#r",
-   "sid": "06-03-0",
+   "id": "06-03-2",
+   "sid": "06-03-2",
    "chapter": "06_copper_and_sand",
    "para": 3,
-   "start": 943.969,
-   "dur": 6.487,
-   "kind": "still",
-   "size": "CU",
+   "start": 949.483,
+   "dur": 6.974,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/06-02-0.jpg",
+   "desc": "Granite sarcophagus of Meresankh II",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/06-03-2.jpg",
    "crop": [
-    0.30000000000000004,
-    0.15000000000000002,
-    1.0,
-    0.85
+    0,
+    0.25,
+    1,
+    1
    ],
    "focus": [
-    0.68,
-    0.5
+    0.45,
+    0.6
    ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "06-03-0#r2",
-   "sid": "06-03-0",
-   "chapter": "06_copper_and_sand",
-   "para": 3,
-   "start": 950.456,
-   "dur": 6.487,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/06-02-0.jpg",
-   "crop": [
-    0.07999999999999996,
-    0.03999999999999998,
-    1.0,
-    0.96
-   ],
-   "focus": [
-    0.68,
-    0.5
+   "lt": [
+    "A granite sarcophagus",
+    "4th Dynasty, Giza; Museum of Fine Arts, Boston"
    ],
    "move": "push",
    "tr": [
-    "focus",
-    0.9
+    "wipe",
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "06-03-0#r3",
-   "sid": "06-03-0",
+   "id": "06-03-2#1",
+   "sid": "06-03-2",
    "chapter": "06_copper_and_sand",
    "para": 3,
-   "start": 956.944,
-   "dur": 6.487,
-   "kind": "still",
-   "size": "CU",
+   "start": 956.457,
+   "dur": 6.974,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 3,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/06-02-0.jpg",
+   "desc": "Granite sarcophagus of Meresankh II",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/06-03-2.jpg",
    "crop": [
-    0.19999999999999996,
-    0.09999999999999998,
-    1.0,
-    0.9
+    0.12,
+    0.3525,
+    0.78,
+    0.8474999999999999
    ],
    "focus": [
-    0.68,
-    0.5
+    0.45,
+    0.6
    ],
    "move": "pull",
    "tr": [
@@ -3780,48 +3920,24 @@
    "chapter": "06_copper_and_sand",
    "para": 4,
    "start": 963.431,
-   "dur": 12.5,
+   "dur": 18.943,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "copper, sand and stone :: the tools that shaped the granite",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/06-02-0.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/06-03-2.jpg",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
     "focus",
     0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "06-04-0#r",
-   "sid": "06-04-0",
-   "chapter": "06_copper_and_sand",
-   "para": 4,
-   "start": 975.931,
-   "dur": 6.443,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/06-02-0.jpg",
-   "crop": [
-    0.30000000000000004,
-    0.15000000000000002,
-    1.0,
-    0.85
-   ],
-   "focus": [
-    0.68,
-    0.5
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -3845,7 +3961,7 @@
    "chapter": "07_granite_from_aswan",
    "para": 0,
    "start": 987.974,
-   "dur": 12.5,
+   "dur": 16.959,
    "kind": "map",
    "size": "MAP",
    "grade": "map",
@@ -3859,61 +3975,59 @@
   },
   {
    "type": "shot",
-   "id": "07-00-1#r",
-   "sid": "07-00-1",
+   "id": "07-00-2",
+   "sid": "07-00-2",
    "chapter": "07_granite_from_aswan",
    "para": 0,
-   "start": 1000.474,
-   "dur": 7.364,
-   "kind": "still",
-   "size": "CU",
+   "start": 1004.933,
+   "dur": 5.134,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/06-02-0.jpg",
-   "crop": [
-    0.30000000000000004,
-    0.15000000000000002,
-    1.0,
-    0.85
-   ],
+   "desc": "The ancient granite quarries at Aswan",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-00-2.jpg",
    "focus": [
-    0.68,
-    0.5
+    0.5,
+    0.6
    ],
-   "move": "drift",
+   "lt": [
+    "The granite quarries",
+    "Aswan, today"
+   ],
+   "move": "push",
    "tr": [
-    "dissolve",
-    0.9
+    "wipe",
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "07-00-1#r2",
-   "sid": "07-00-1",
+   "id": "07-00-2#1",
+   "sid": "07-00-2",
    "chapter": "07_granite_from_aswan",
    "para": 0,
-   "start": 1007.838,
-   "dur": 7.364,
-   "kind": "still",
-   "size": "CU",
+   "start": 1010.067,
+   "dur": 5.134,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/06-02-0.jpg",
-   "crop": [
-    0.07999999999999996,
-    0.03999999999999998,
-    1.0,
-    0.96
-   ],
+   "desc": "The ancient granite quarries at Aswan",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-00-2.jpg",
    "focus": [
-    0.68,
-    0.5
+    0.5,
+    0.6
    ],
-   "move": "push",
+   "crop": [
+    0.16999999999999998,
+    0.26999999999999996,
+    0.8300000000000001,
+    0.9299999999999999
+   ],
+   "move": "pull",
    "tr": [
-    "focus",
+    "dissolve",
     0.9
    ]
   },
@@ -4060,7 +4174,7 @@
    "chapter": "07_granite_from_aswan",
    "para": 2,
    "start": 1038.381,
-   "dur": 4.728,
+   "dur": 4.971,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -4070,6 +4184,10 @@
    "focus": [
     0.5,
     0.55
+   ],
+   "lt": [
+    "Granite boulders",
+    "on the Nile at Aswan, today"
    ],
    "move": "pan",
    "tr": [
@@ -4083,8 +4201,8 @@
    "sid": "07-02-0",
    "chapter": "07_granite_from_aswan",
    "para": 2,
-   "start": 1043.109,
-   "dur": 4.728,
+   "start": 1043.352,
+   "dur": 4.971,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -4109,12 +4227,42 @@
   },
   {
    "type": "shot",
+   "id": "07-02-0#2",
+   "sid": "07-02-0",
+   "chapter": "07_granite_from_aswan",
+   "para": 2,
+   "start": 1048.323,
+   "dur": 4.971,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Granite boulders on the Nile at Aswan",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-02-0.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "crop": [
+    0.13,
+    0.18000000000000005,
+    0.87,
+    0.92
+   ],
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
    "id": "07-02-1",
    "sid": "07-02-1",
    "chapter": "07_granite_from_aswan",
    "para": 2,
-   "start": 1047.838,
-   "dur": 12.766,
+   "start": 1053.294,
+   "dur": 7.31,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -4141,7 +4289,7 @@
    "chapter": "07_granite_from_aswan",
    "para": 3,
    "start": 1060.604,
-   "dur": 12.5,
+   "dur": 18.404,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -4155,89 +4303,57 @@
   },
   {
    "type": "shot",
-   "id": "07-03-0#r",
-   "sid": "07-03-0",
+   "id": "07-03-1",
+   "sid": "07-03-1",
    "chapter": "07_granite_from_aswan",
    "para": 3,
-   "start": 1073.104,
-   "dur": 5.669,
-   "kind": "still",
-   "size": "CU",
+   "start": 1079.008,
+   "dur": 5.551,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-02-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.20000000000000007,
-    0.85,
-    0.9
-   ],
+   "desc": "Climbing the Grand Gallery toward the King's Chamber",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-03-1.jpg",
    "focus": [
-    0.5,
-    0.55
+    0.45,
+    0.45
    ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "07-03-0#r2",
-   "sid": "07-03-0",
-   "chapter": "07_granite_from_aswan",
-   "para": 3,
-   "start": 1078.773,
-   "dur": 5.669,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-02-0.jpg",
-   "crop": [
-    0.03999999999999998,
-    0.07999999999999996,
-    0.96,
-    1.0
-   ],
-   "focus": [
-    0.5,
-    0.55
+   "lt": [
+    "The Grand Gallery",
+    "the way up to the King's Chamber"
    ],
    "move": "push",
    "tr": [
-    "focus",
-    0.9
+    "wipe",
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "07-03-0#r3",
-   "sid": "07-03-0",
+   "id": "07-03-1#1",
+   "sid": "07-03-1",
    "chapter": "07_granite_from_aswan",
    "para": 3,
-   "start": 1084.442,
-   "dur": 5.669,
-   "kind": "still",
-   "size": "CU",
+   "start": 1084.56,
+   "dur": 5.551,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 3,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-02-0.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.15000000000000002,
-    0.9,
-    0.9500000000000001
-   ],
+   "desc": "Climbing the Grand Gallery toward the King's Chamber",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-03-1.jpg",
    "focus": [
-    0.5,
-    0.55
+    0.45,
+    0.45
    ],
-   "move": "pull",
+   "crop": [
+    0.12,
+    0.12,
+    0.78,
+    0.78
+   ],
+   "move": "drift",
    "tr": [
     "dissolve",
     0.9
@@ -4256,13 +4372,13 @@
    "chapter": "07_granite_from_aswan",
    "para": 4,
    "start": 1090.111,
-   "dur": 12.5,
+   "dur": 6.75,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "about 25 to 80 tonnes :: estimated weight of the granite beams",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-02-0.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-03-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -4272,29 +4388,57 @@
   },
   {
    "type": "shot",
-   "id": "07-04-0#r",
-   "sid": "07-04-0",
+   "id": "07-04-1",
+   "sid": "07-04-1",
    "chapter": "07_granite_from_aswan",
    "para": 4,
-   "start": 1102.611,
-   "dur": 6.028,
-   "kind": "still",
-   "size": "CU",
+   "start": 1096.861,
+   "dur": 5.936,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-02-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.20000000000000007,
-    0.85,
-    0.9
-   ],
+   "desc": "Aswan granite quarry with the hollow of a removed block",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-04-1.jpg",
    "focus": [
-    0.5,
-    0.55
+    0.4,
+    0.6
    ],
-   "move": "drift",
+   "lt": [
+    "Where a block was cut out",
+    "Aswan granite quarry, today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-04-1#1",
+   "sid": "07-04-1",
+   "chapter": "07_granite_from_aswan",
+   "para": 4,
+   "start": 1102.797,
+   "dur": 5.936,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Aswan granite quarry with the hollow of a removed block",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-04-1.jpg",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "crop": [
+    0.07,
+    0.26999999999999996,
+    0.73,
+    0.9299999999999999
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -4302,29 +4446,29 @@
   },
   {
    "type": "shot",
-   "id": "07-04-0#r2",
-   "sid": "07-04-0",
+   "id": "07-04-1#2",
+   "sid": "07-04-1",
    "chapter": "07_granite_from_aswan",
    "para": 4,
-   "start": 1108.64,
-   "dur": 6.028,
-   "kind": "still",
-   "size": "CU",
+   "start": 1108.732,
+   "dur": 5.936,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Aswan granite quarry with the hollow of a removed block",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-02-0.jpg",
-   "crop": [
-    0.03999999999999998,
-    0.07999999999999996,
-    0.96,
-    1.0
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/07-04-1.jpg",
    "focus": [
-    0.5,
-    0.55
+    0.4,
+    0.6
    ],
-   "move": "push",
+   "crop": [
+    0.030000000000000027,
+    0.22999999999999998,
+    0.77,
+    0.97
+   ],
+   "move": "drift",
    "tr": [
     "focus",
     0.9
@@ -4360,7 +4504,7 @@
     0.25,
     0.4
    ],
-   "move": "drift",
+   "move": "push",
    "tr": [
     "dissolve",
     1.0
@@ -4500,7 +4644,7 @@
    "chapter": "08_the_red_sea_caves",
    "para": 1,
    "start": 1169.721,
-   "dur": 12.5,
+   "dur": 7.465,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -4516,29 +4660,57 @@
   },
   {
    "type": "shot",
-   "id": "08-01-0#r",
-   "sid": "08-01-0",
+   "id": "08-01-1",
+   "sid": "08-01-1",
    "chapter": "08_the_red_sea_caves",
    "para": 1,
-   "start": 1182.221,
-   "dur": 4.947,
-   "kind": "still",
-   "size": "CU",
+   "start": 1177.186,
+   "dur": 4.977,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.25,
-    0.15000000000000002,
-    0.95,
-    0.85
-   ],
+   "desc": "Desert near Egypt's Red Sea coast",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-01-1.jpg",
    "focus": [
-    0.6,
-    0.5
+    0.5,
+    0.6
    ],
-   "move": "drift",
+   "lt": [
+    "Desert near the Red Sea",
+    "Egypt, today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-01-1#1",
+   "sid": "08-01-1",
+   "chapter": "08_the_red_sea_caves",
+   "para": 1,
+   "start": 1182.163,
+   "dur": 4.977,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Desert near Egypt's Red Sea coast",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-01-1.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.26999999999999996,
+    0.8300000000000001,
+    0.9299999999999999
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -4546,27 +4718,27 @@
   },
   {
    "type": "shot",
-   "id": "08-01-0#r2",
-   "sid": "08-01-0",
+   "id": "08-01-1#2",
+   "sid": "08-01-1",
    "chapter": "08_the_red_sea_caves",
    "para": 1,
-   "start": 1187.169,
-   "dur": 4.947,
-   "kind": "still",
-   "size": "CU",
+   "start": 1187.139,
+   "dur": 4.977,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Desert near Egypt's Red Sea coast",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.07999999999999996,
-    0.03999999999999998,
-    1.0,
-    0.96
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-01-1.jpg",
    "focus": [
-    0.6,
-    0.5
+    0.5,
+    0.6
+   ],
+   "crop": [
+    0.13,
+    0.22999999999999998,
+    0.87,
+    0.97
    ],
    "move": "push",
    "tr": [
@@ -4587,7 +4759,7 @@
    "chapter": "08_the_red_sea_caves",
    "para": 2,
    "start": 1192.116,
-   "dur": 12.5,
+   "dur": 18.106,
    "kind": "map",
    "size": "MAP",
    "grade": "map",
@@ -4597,36 +4769,6 @@
    "tr": [
     "wipe",
     1.0
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "08-02-0#r",
-   "sid": "08-02-0",
-   "chapter": "08_the_red_sea_caves",
-   "para": 2,
-   "start": 1204.616,
-   "dur": 5.606,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.25,
-    0.15000000000000002,
-    0.95,
-    0.85
-   ],
-   "focus": [
-    0.6,
-    0.5
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -4642,45 +4784,73 @@
    "chapter": "08_the_red_sea_caves",
    "para": 3,
    "start": 1210.222,
-   "dur": 12.5,
+   "dur": 7.103,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "about 4,500 years :: the age of the Wadi al-Jarf papyri",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-01-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
-    "focus",
-    0.8
+    "wipe",
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "08-03-0#r",
-   "sid": "08-03-0",
+   "id": "08-03-1",
+   "sid": "08-03-1",
    "chapter": "08_the_red_sea_caves",
    "para": 3,
-   "start": 1222.722,
-   "dur": 5.967,
-   "kind": "still",
-   "size": "CU",
+   "start": 1217.325,
+   "dur": 5.777,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.25,
-    0.15000000000000002,
-    0.95,
-    0.85
-   ],
+   "desc": "The Abusir papyri on display",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-03-1.jpg",
    "focus": [
-    0.6,
+    0.5,
     0.5
    ],
-   "move": "drift",
+   "lt": [
+    "The Abusir papyri",
+    "temple accounts, about 150 years later"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-03-1#1",
+   "sid": "08-03-1",
+   "chapter": "08_the_red_sea_caves",
+   "para": 3,
+   "start": 1223.102,
+   "dur": 5.777,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Abusir papyri on display",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-03-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -4688,29 +4858,29 @@
   },
   {
    "type": "shot",
-   "id": "08-03-0#r2",
-   "sid": "08-03-0",
+   "id": "08-03-1#2",
+   "sid": "08-03-1",
    "chapter": "08_the_red_sea_caves",
    "para": 3,
-   "start": 1228.689,
-   "dur": 5.967,
-   "kind": "still",
-   "size": "CU",
+   "start": 1228.879,
+   "dur": 5.777,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The Abusir papyri on display",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.07999999999999996,
-    0.03999999999999998,
-    1.0,
-    0.96
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-03-1.jpg",
    "focus": [
-    0.6,
+    0.5,
     0.5
    ],
-   "move": "push",
+   "crop": [
+    0.13,
+    0.13,
+    0.87,
+    0.87
+   ],
+   "move": "drift",
    "tr": [
     "focus",
     0.9
@@ -4729,13 +4899,13 @@
    "chapter": "08_the_red_sea_caves",
    "para": 4,
    "start": 1234.656,
-   "dur": 12.5,
+   "dur": 9.885,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "45 centuries :: kept by the dry desert air",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-03-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -4745,27 +4915,55 @@
   },
   {
    "type": "shot",
-   "id": "08-04-0#r",
-   "sid": "08-04-0",
+   "id": "08-04-1",
+   "sid": "08-04-1",
    "chapter": "08_the_red_sea_caves",
    "para": 4,
-   "start": 1247.156,
-   "dur": 5.793,
-   "kind": "still",
-   "size": "CU",
+   "start": 1244.541,
+   "dur": 4.734,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.25,
-    0.15000000000000002,
-    0.95,
-    0.85
-   ],
+   "desc": "Fragment of an Old Kingdom administrative papyrus from Gebelein",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-04-1.jpg",
    "focus": [
-    0.6,
-    0.5
+    0.35,
+    0.45
+   ],
+   "lt": [
+    "An Old Kingdom account papyrus",
+    "Gebelein; Metropolitan Museum"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-04-1#1",
+   "sid": "08-04-1",
+   "chapter": "08_the_red_sea_caves",
+   "para": 4,
+   "start": 1249.275,
+   "dur": 4.734,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Fragment of an Old Kingdom administrative papyrus from Gebelein",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-04-1.jpg",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "crop": [
+    0.019999999999999962,
+    0.12,
+    0.6799999999999999,
+    0.78
    ],
    "move": "drift",
    "tr": [
@@ -4775,29 +4973,29 @@
   },
   {
    "type": "shot",
-   "id": "08-04-0#r2",
-   "sid": "08-04-0",
+   "id": "08-04-1#2",
+   "sid": "08-04-1",
    "chapter": "08_the_red_sea_caves",
    "para": 4,
-   "start": 1252.949,
-   "dur": 5.793,
-   "kind": "still",
-   "size": "CU",
+   "start": 1254.008,
+   "dur": 4.734,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Fragment of an Old Kingdom administrative papyrus from Gebelein",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.07999999999999996,
-    0.03999999999999998,
-    1.0,
-    0.96
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-04-1.jpg",
    "focus": [
-    0.6,
-    0.5
+    0.35,
+    0.45
    ],
-   "move": "push",
+   "crop": [
+    0,
+    0.08000000000000002,
+    0.74,
+    0.8200000000000001
+   ],
+   "move": "pull",
    "tr": [
     "focus",
     0.9
@@ -4824,7 +5022,7 @@
    "chapter": "09_the_diary_of_merer",
    "para": 0,
    "start": 1264.342,
-   "dur": 12.5,
+   "dur": 17.137,
    "kind": "card",
    "size": "CARD",
    "grade": "neutral",
@@ -4838,61 +5036,59 @@
   },
   {
    "type": "shot",
-   "id": "09-00-0#r",
-   "sid": "09-00-0",
+   "id": "09-00-1",
+   "sid": "09-00-1",
    "chapter": "09_the_diary_of_merer",
    "para": 0,
-   "start": 1276.842,
-   "dur": 7.508,
-   "kind": "still",
-   "size": "CU",
+   "start": 1281.479,
+   "dur": 5.189,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.25,
-    0.15000000000000002,
-    0.95,
-    0.85
-   ],
+   "desc": "An Old Kingdom hieratic papyrus with a legal judgement",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-00-1.jpg",
    "focus": [
-    0.6,
-    0.5
+    0.5,
+    0.45
    ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "09-00-0#r2",
-   "sid": "09-00-0",
-   "chapter": "09_the_diary_of_merer",
-   "para": 0,
-   "start": 1284.35,
-   "dur": 7.508,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.07999999999999996,
-    0.03999999999999998,
-    1.0,
-    0.96
-   ],
-   "focus": [
-    0.6,
-    0.5
+   "lt": [
+    "A hieratic papyrus",
+    "a legal record, about 2300 BC"
    ],
    "move": "push",
    "tr": [
     "focus",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-00-1#1",
+   "sid": "09-00-1",
+   "chapter": "09_the_diary_of_merer",
+   "para": 0,
+   "start": 1286.668,
+   "dur": 5.189,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "An Old Kingdom hieratic papyrus with a legal judgement",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-00-1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.12,
+    0.8300000000000001,
+    0.78
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
     0.9
    ]
   },
@@ -4909,7 +5105,7 @@
    "chapter": "09_the_diary_of_merer",
    "para": 1,
    "start": 1291.858,
-   "dur": 12.5,
+   "dur": 13.511,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -4923,61 +5119,59 @@
   },
   {
    "type": "shot",
-   "id": "09-01-0#r",
-   "sid": "09-01-0",
+   "id": "09-01-1",
+   "sid": "09-01-1",
    "chapter": "09_the_diary_of_merer",
    "para": 1,
-   "start": 1304.358,
-   "dur": 5.816,
-   "kind": "still",
-   "size": "CU",
+   "start": 1305.369,
+   "dur": 5.31,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.25,
-    0.15000000000000002,
-    0.95,
-    0.85
-   ],
+   "desc": "Hieratic account papyrus from the Abusir archive",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-01-1.jpg",
    "focus": [
     0.6,
     0.5
    ],
-   "move": "drift",
+   "lt": [
+    "Accounts in hieratic",
+    "Abusir archive; Egyptian Museum, Berlin"
+   ],
+   "move": "push",
    "tr": [
-    "dissolve",
-    0.9
+    "wipe",
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "09-01-0#r2",
-   "sid": "09-01-0",
+   "id": "09-01-1#1",
+   "sid": "09-01-1",
    "chapter": "09_the_diary_of_merer",
    "para": 1,
-   "start": 1310.174,
-   "dur": 5.816,
-   "kind": "still",
-   "size": "CU",
+   "start": 1310.679,
+   "dur": 5.31,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.07999999999999996,
-    0.03999999999999998,
-    1.0,
-    0.96
-   ],
+   "desc": "Hieratic account papyrus from the Abusir archive",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-01-1.jpg",
    "focus": [
     0.6,
     0.5
    ],
-   "move": "push",
+   "crop": [
+    0.26999999999999996,
+    0.16999999999999998,
+    0.9299999999999999,
+    0.8300000000000001
+   ],
+   "move": "pull",
    "tr": [
-    "focus",
+    "dissolve",
     0.9
    ]
   },
@@ -4994,7 +5188,7 @@
    "chapter": "09_the_diary_of_merer",
    "para": 2,
    "start": 1315.989,
-   "dur": 12.5,
+   "dur": 17.213,
    "kind": "map",
    "size": "MAP",
    "grade": "map",
@@ -5004,36 +5198,6 @@
    "tr": [
     "wipe",
     1.0
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "09-02-0#r",
-   "sid": "09-02-0",
-   "chapter": "09_the_diary_of_merer",
-   "para": 2,
-   "start": 1328.489,
-   "dur": 4.713,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/08-00-1.jpg",
-   "crop": [
-    0.25,
-    0.15000000000000002,
-    0.95,
-    0.85
-   ],
-   "focus": [
-    0.6,
-    0.5
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -5066,8 +5230,8 @@
    ],
    "move": "push",
    "tr": [
-    "dissolve",
-    0.7
+    "wipe",
+    1.0
    ]
   },
   {
@@ -5113,7 +5277,7 @@
    "chapter": "09_the_diary_of_merer",
    "para": 3,
    "start": 1342.481,
-   "dur": 15.35,
+   "dur": 8.907,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -5139,8 +5303,8 @@
    "sid": "09-03-1",
    "chapter": "09_the_diary_of_merer",
    "para": 3,
-   "start": 1357.831,
-   "dur": 11.371,
+   "start": 1351.388,
+   "dur": 17.814,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -5174,7 +5338,7 @@
    "chapter": "09_the_diary_of_merer",
    "para": 4,
    "start": 1369.202,
-   "dur": 23.077,
+   "dur": 5.653,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -5186,6 +5350,94 @@
    "tr": [
     "focus",
     0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-04-1",
+   "sid": "09-04-1",
+   "chapter": "09_the_diary_of_merer",
+   "para": 4,
+   "start": 1374.855,
+   "dur": 5.808,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Drawing of the ancient quarries at Tura",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-04-1.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "lt": [
+    "The Tura quarries",
+    "drawn by Lepsius's expedition, 1840s"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-04-1#1",
+   "sid": "09-04-1",
+   "chapter": "09_the_diary_of_merer",
+   "para": 4,
+   "start": 1380.663,
+   "dur": 5.808,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Drawing of the ancient quarries at Tura",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-04-1.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "crop": [
+    0.12,
+    0.16999999999999998,
+    0.78,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-04-1#2",
+   "sid": "09-04-1",
+   "chapter": "09_the_diary_of_merer",
+   "para": 4,
+   "start": 1386.471,
+   "dur": 5.808,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Drawing of the ancient quarries at Tura",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-04-1.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "crop": [
+    0.08000000000000002,
+    0.13,
+    0.8200000000000001,
+    0.87
+   ],
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.9
    ]
   },
   {
@@ -5201,18 +5453,76 @@
    "chapter": "09_the_diary_of_merer",
    "para": 5,
    "start": 1392.279,
-   "dur": 20.108,
+   "dur": 7.208,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "boats, the river and a timetable :: how Merer's stone reached Giza",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-03-1.png",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-04-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
     "focus",
     0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-05-1",
+   "sid": "09-05-1",
+   "chapter": "09_the_diary_of_merer",
+   "para": 5,
+   "start": 1399.487,
+   "dur": 6.45,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Sailing boats on the Nile",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-05-1.jpg",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "lt": [
+    "Sailing boats on the Nile",
+    "Aswan, today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-05-1#1",
+   "sid": "09-05-1",
+   "chapter": "09_the_diary_of_merer",
+   "para": 5,
+   "start": 1405.937,
+   "dur": 6.45,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Sailing boats on the Nile",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/09-05-1.jpg",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "crop": [
+    0.07,
+    0.22000000000000003,
+    0.73,
+    0.8800000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -5325,7 +5635,7 @@
    "chapter": "10_the_lost_branch",
    "para": 1,
    "start": 1437.592,
-   "dur": 12.5,
+   "dur": 17.78,
    "kind": "map",
    "size": "MAP",
    "grade": "map",
@@ -5335,36 +5645,6 @@
    "tr": [
     "wipe",
     1.0
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "10-01-0#r",
-   "sid": "10-01-0",
-   "chapter": "10_the_lost_branch",
-   "para": 1,
-   "start": 1450.092,
-   "dur": 5.28,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-00-1.jpg",
-   "crop": [
-    0.034999999999999976,
-    0.03,
-    0.665,
-    0.688
-   ],
-   "focus": [
-    0.35,
-    0.3
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -5380,7 +5660,7 @@
    "chapter": "10_the_lost_branch",
    "para": 2,
    "start": 1455.372,
-   "dur": 12.5,
+   "dur": 10.286,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -5396,38 +5676,8 @@
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
-    "focus",
-    0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "10-02-0#r",
-   "sid": "10-02-0",
-   "chapter": "10_the_lost_branch",
-   "para": 2,
-   "start": 1467.872,
-   "dur": 5.015,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-00-1.jpg",
-   "crop": [
-    0.034999999999999976,
-    0.03,
-    0.665,
-    0.688
-   ],
-   "focus": [
-    0.35,
-    0.3
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
+    "wipe",
+    1.0
    ]
   },
   {
@@ -5436,8 +5686,8 @@
    "sid": "10-02-1",
    "chapter": "10_the_lost_branch",
    "para": 2,
-   "start": 1472.887,
-   "dur": 10.729,
+   "start": 1465.658,
+   "dur": 17.958,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -5447,6 +5697,10 @@
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Pollen grains",
+    "modern sample, electron microscope, false colour"
    ],
    "move": "push",
    "tr": [
@@ -5597,7 +5851,7 @@
    "chapter": "10_the_lost_branch",
    "para": 4,
    "start": 1509.947,
-   "dur": 12.5,
+   "dur": 18.617,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -5607,36 +5861,6 @@
    "tr": [
     "wipe",
     1.0
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "10-04-0#r",
-   "sid": "10-04-0",
-   "chapter": "10_the_lost_branch",
-   "para": 4,
-   "start": 1522.447,
-   "dur": 6.117,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-03-0.jpg",
-   "crop": [
-    0.20000000000000007,
-    0.09,
-    0.9,
-    0.51
-   ],
-   "focus": [
-    0.55,
-    0.3
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -5652,7 +5876,7 @@
    "chapter": "10_the_lost_branch",
    "para": 5,
    "start": 1528.564,
-   "dur": 12.5,
+   "dur": 10.618,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -5668,35 +5892,69 @@
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
-    "focus",
-    0.8
+    "wipe",
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "10-05-0#r",
-   "sid": "10-05-0",
+   "id": "10-05-1",
+   "sid": "10-05-1",
    "chapter": "10_the_lost_branch",
    "para": 5,
-   "start": 1541.064,
-   "dur": 6.452,
-   "kind": "still",
-   "size": "CU",
+   "start": 1539.182,
+   "dur": 5.309,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-03-0.jpg",
+   "desc": "Copy of the Djehutihotep painting: men drag a colossal statue on a sledge",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-05-1.jpg",
    "crop": [
-    0.20000000000000007,
-    0.09,
-    0.9,
-    0.51
+    0.02,
+    0.07,
+    0.98,
+    1
    ],
    "focus": [
-    0.55,
-    0.3
+    0.3,
+    0.55
    ],
-   "move": "drift",
+   "lt": [
+    "The colossus of Djehutihotep",
+    "a modern painted copy of the tomb scene"
+   ],
+   "move": "pan",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-05-1#1",
+   "sid": "10-05-1",
+   "chapter": "10_the_lost_branch",
+   "para": 5,
+   "start": 1544.491,
+   "dur": 5.309,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Copy of the Djehutihotep painting: men drag a colossal statue on a sledge",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-05-1.jpg",
+   "crop": [
+    0.02,
+    0.24310000000000004,
+    0.6536000000000001,
+    0.8569
+   ],
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "move": "tilt",
    "tr": [
     "dissolve",
     0.9
@@ -5704,29 +5962,29 @@
   },
   {
    "type": "shot",
-   "id": "10-05-0#r2",
-   "sid": "10-05-0",
+   "id": "10-05-1#2",
+   "sid": "10-05-1",
    "chapter": "10_the_lost_branch",
    "para": 5,
-   "start": 1547.516,
-   "dur": 6.452,
-   "kind": "still",
-   "size": "CU",
+   "start": 1549.801,
+   "dur": 5.309,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Copy of the Djehutihotep painting: men drag a colossal statue on a sledge",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-03-0.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-05-1.jpg",
    "crop": [
-    0.07999999999999996,
-    0.023999999999999966,
-    1.0,
-    0.5760000000000001
+    0.02,
+    0.20590000000000008,
+    0.7303999999999999,
+    0.8941
    ],
    "focus": [
-    0.55,
-    0.3
+    0.3,
+    0.55
    ],
-   "move": "push",
+   "move": "pan",
    "tr": [
     "focus",
     0.9
@@ -5734,29 +5992,29 @@
   },
   {
    "type": "shot",
-   "id": "10-05-0#r3",
-   "sid": "10-05-0",
+   "id": "10-05-1#3",
+   "sid": "10-05-1",
    "chapter": "10_the_lost_branch",
    "para": 5,
-   "start": 1553.967,
-   "dur": 6.452,
-   "kind": "still",
-   "size": "CU",
+   "start": 1555.11,
+   "dur": 5.309,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Copy of the Djehutihotep painting: men drag a colossal statue on a sledge",
    "beat": 3,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-03-0.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-05-1.jpg",
    "crop": [
-    0.15000000000000002,
-    0.06,
-    0.9500000000000001,
-    0.54
+    0.02,
+    0.2710000000000001,
+    0.596,
+    0.829
    ],
    "focus": [
-    0.55,
-    0.3
+    0.3,
+    0.55
    ],
-   "move": "pull",
+   "move": "drift",
    "tr": [
     "dissolve",
     0.9
@@ -5783,18 +6041,18 @@
    "chapter": "11_raising_the_blocks",
    "para": 0,
    "start": 1566.019,
-   "dur": 12.5,
+   "dur": 6.353,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "146 metres up :: how were the blocks raised?",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-03-0.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-05-1.jpg",
    "crop": [
-    0,
-    0,
-    1,
-    0.6
+    0.02,
+    0.07,
+    0.98,
+    1
    ],
    "bg_grade": "neutral",
    "move": "drift",
@@ -5805,27 +6063,55 @@
   },
   {
    "type": "shot",
-   "id": "11-00-0#r",
-   "sid": "11-00-0",
+   "id": "11-00-1",
+   "sid": "11-00-1",
    "chapter": "11_raising_the_blocks",
    "para": 0,
-   "start": 1578.519,
-   "dur": 6.658,
-   "kind": "still",
-   "size": "CU",
+   "start": 1572.372,
+   "dur": 6.402,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-03-0.jpg",
-   "crop": [
-    0.20000000000000007,
-    0.09,
-    0.9,
-    0.51
-   ],
+   "desc": "The Great Pyramid with a visitor and a camel at its foot",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-00-1.jpg",
    "focus": [
-    0.55,
-    0.3
+    0.45,
+    0.45
+   ],
+   "lt": [
+    "The Great Pyramid",
+    "Giza, today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-00-1#1",
+   "sid": "11-00-1",
+   "chapter": "11_raising_the_blocks",
+   "para": 0,
+   "start": 1578.774,
+   "dur": 6.402,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Great Pyramid with a visitor and a camel at its foot",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-00-1.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "crop": [
+    0.12,
+    0.12,
+    0.78,
+    0.78
    ],
    "move": "drift",
    "tr": [
@@ -5852,13 +6138,7 @@
    "grade": "neutral",
    "desc": "no surviving text :: describes how the blocks were raised",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-03-0.jpg",
-   "crop": [
-    0,
-    0,
-    1,
-    0.6
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-00-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -5885,13 +6165,7 @@
    "grade": "neutral",
    "desc": "\"The pyramid itself was twenty years in the making.\" ~ Herodotus, Histories 2.124 (translated)",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/10-03-0.jpg",
-   "crop": [
-    0,
-    0,
-    1,
-    0.6
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-00-1.jpg",
    "quote": "The pyramid itself was twenty years in the making.",
    "attrib": "Herodotus, Histories 2.124 (translated)",
    "bg_grade": "neutral",
@@ -5972,7 +6246,7 @@
    "chapter": "11_raising_the_blocks",
    "para": 3,
    "start": 1624.751,
-   "dur": 12.5,
+   "dur": 24.617,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -5982,66 +6256,6 @@
    "tr": [
     "wipe",
     1.0
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "11-03-0#r",
-   "sid": "11-03-0",
-   "chapter": "11_raising_the_blocks",
-   "para": 3,
-   "start": 1637.251,
-   "dur": 6.059,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-02-1.jpg",
-   "crop": [
-    0.25,
-    0.0,
-    0.95,
-    0.7
-   ],
-   "focus": [
-    0.6,
-    0.35
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "11-03-0#r2",
-   "sid": "11-03-0",
-   "chapter": "11_raising_the_blocks",
-   "para": 3,
-   "start": 1643.309,
-   "dur": 6.059,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-02-1.jpg",
-   "crop": [
-    0.07999999999999996,
-    0,
-    1.0,
-    0.92
-   ],
-   "focus": [
-    0.6,
-    0.35
-   ],
-   "move": "push",
-   "tr": [
-    "focus",
-    0.9
    ]
   },
   {
@@ -6344,7 +6558,7 @@
    "chapter": "11_raising_the_blocks",
    "para": 7,
    "start": 1730.421,
-   "dur": 12.5,
+   "dur": 10.861,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -6366,91 +6580,89 @@
   },
   {
    "type": "shot",
-   "id": "11-07-0#r",
-   "sid": "11-07-0",
+   "id": "11-07-1",
+   "sid": "11-07-1",
    "chapter": "11_raising_the_blocks",
    "para": 7,
-   "start": 1742.921,
-   "dur": 6.102,
-   "kind": "still",
-   "size": "CU",
+   "start": 1741.282,
+   "dur": 6.648,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-06-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.23750000000000004,
-    0.85,
-    0.7625
-   ],
+   "desc": "The pyramids of Khufu and Khafre",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-07-1.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.55,
+    0.45
    ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "11-07-0#r2",
-   "sid": "11-07-0",
-   "chapter": "11_raising_the_blocks",
-   "para": 7,
-   "start": 1749.023,
-   "dur": 6.102,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-06-0.jpg",
-   "crop": [
-    0.03999999999999998,
-    0.15499999999999997,
-    0.96,
-    0.845
-   ],
-   "focus": [
-    0.5,
-    0.5
+   "lt": [
+    "Khufu's and Khafre's pyramids",
+    "Giza, today"
    ],
    "move": "push",
    "tr": [
-    "focus",
-    0.9
+    "dissolve",
+    0.7
    ]
   },
   {
    "type": "shot",
-   "id": "11-07-0#r3",
-   "sid": "11-07-0",
+   "id": "11-07-1#1",
+   "sid": "11-07-1",
    "chapter": "11_raising_the_blocks",
    "para": 7,
-   "start": 1755.124,
-   "dur": 6.102,
-   "kind": "still",
-   "size": "CU",
+   "start": 1747.93,
+   "dur": 6.648,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 3,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-06-0.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.19999999999999996,
-    0.9,
-    0.8
-   ],
+   "desc": "The pyramids of Khufu and Khafre",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-07-1.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.55,
+    0.45
+   ],
+   "crop": [
+    0.22000000000000003,
+    0.12,
+    0.8800000000000001,
+    0.78
    ],
    "move": "pull",
    "tr": [
     "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-07-1#2",
+   "sid": "11-07-1",
+   "chapter": "11_raising_the_blocks",
+   "para": 7,
+   "start": 1754.578,
+   "dur": 6.648,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The pyramids of Khufu and Khafre",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/11-07-1.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "crop": [
+    0.18000000000000005,
+    0.08000000000000002,
+    0.92,
+    0.8200000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "focus",
     0.9
    ]
   },
@@ -6688,7 +6900,7 @@
    "chapter": "12_inside_the_pyramid",
    "para": 2,
    "start": 1815.563,
-   "dur": 12.5,
+   "dur": 8.515,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -6704,27 +6916,55 @@
   },
   {
    "type": "shot",
-   "id": "12-02-0#r",
-   "sid": "12-02-0",
+   "id": "12-02-1",
+   "sid": "12-02-1",
    "chapter": "12_inside_the_pyramid",
    "para": 2,
-   "start": 1828.063,
-   "dur": 6.522,
-   "kind": "still",
-   "size": "CU",
+   "start": 1824.078,
+   "dur": 5.676,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-01-0.jpg",
-   "crop": [
-    0.25,
-    0.050000000000000044,
-    0.95,
-    0.75
-   ],
+   "desc": "A visitor beside the Great Pyramid's huge lower blocks",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-02-1.jpg",
    "focus": [
-    0.6,
-    0.4
+    0.5,
+    0.55
+   ],
+   "lt": [
+    "The Great Pyramid's lower courses",
+    "Giza, today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "12-02-1#1",
+   "sid": "12-02-1",
+   "chapter": "12_inside_the_pyramid",
+   "para": 2,
+   "start": 1829.754,
+   "dur": 5.676,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A visitor beside the Great Pyramid's huge lower blocks",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-02-1.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.22000000000000003,
+    0.8300000000000001,
+    0.8800000000000001
    ],
    "move": "drift",
    "tr": [
@@ -6734,29 +6974,29 @@
   },
   {
    "type": "shot",
-   "id": "12-02-0#r2",
-   "sid": "12-02-0",
+   "id": "12-02-1#2",
+   "sid": "12-02-1",
    "chapter": "12_inside_the_pyramid",
    "para": 2,
-   "start": 1834.585,
-   "dur": 6.522,
-   "kind": "still",
-   "size": "CU",
+   "start": 1835.431,
+   "dur": 5.676,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "A visitor beside the Great Pyramid's huge lower blocks",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-01-0.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-02-1.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
    "crop": [
-    0.07999999999999996,
-    0,
-    1.0,
+    0.13,
+    0.18000000000000005,
+    0.87,
     0.92
    ],
-   "focus": [
-    0.6,
-    0.4
-   ],
-   "move": "push",
+   "move": "pull",
    "tr": [
     "focus",
     0.9
@@ -6775,7 +7015,7 @@
    "chapter": "12_inside_the_pyramid",
    "para": 3,
    "start": 1841.107,
-   "dur": 4.983,
+   "dur": 5.112,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -6790,7 +7030,7 @@
     "The Grand Gallery",
     "about 47 m long, over 8 m high"
    ],
-   "move": "pull",
+   "move": "push",
    "tr": [
     "dissolve",
     1.0
@@ -6802,8 +7042,8 @@
    "sid": "12-03-0",
    "chapter": "12_inside_the_pyramid",
    "para": 3,
-   "start": 1846.09,
-   "dur": 4.983,
+   "start": 1846.219,
+   "dur": 5.112,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -6820,10 +7060,40 @@
     0.8300000000000001,
     0.6799999999999999
    ],
-   "move": "push",
+   "move": "pull",
    "tr": [
-    "zoom",
-    0.8
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "12-03-0#2",
+   "sid": "12-03-0",
+   "chapter": "12_inside_the_pyramid",
+   "para": 3,
+   "start": 1851.331,
+   "dur": 5.112,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The Grand Gallery inside the Great Pyramid",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-03-0.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "crop": [
+    0.13,
+    0,
+    0.87,
+    0.74
+   ],
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.9
    ]
   },
   {
@@ -6832,8 +7102,8 @@
    "sid": "12-03-1",
    "chapter": "12_inside_the_pyramid",
    "para": 3,
-   "start": 1851.073,
-   "dur": 13.454,
+   "start": 1856.443,
+   "dur": 8.084,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -6860,7 +7130,7 @@
    "chapter": "12_inside_the_pyramid",
    "para": 4,
    "start": 1864.527,
-   "dur": 12.5,
+   "dur": 19.432,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -6872,36 +7142,6 @@
    "tr": [
     "focus",
     0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "12-04-0#r",
-   "sid": "12-04-0",
-   "chapter": "12_inside_the_pyramid",
-   "para": 4,
-   "start": 1877.027,
-   "dur": 6.932,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-03-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.0,
-    0.85,
-    0.7
-   ],
-   "focus": [
-    0.5,
-    0.35
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -6917,7 +7157,7 @@
    "chapter": "12_inside_the_pyramid",
    "para": 5,
    "start": 1883.959,
-   "dur": 12.5,
+   "dur": 8.446,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -6933,29 +7173,57 @@
   },
   {
    "type": "shot",
-   "id": "12-05-0#r",
-   "sid": "12-05-0",
+   "id": "12-05-1",
+   "sid": "12-05-1",
    "chapter": "12_inside_the_pyramid",
    "para": 5,
-   "start": 1896.459,
-   "dur": 7.691,
-   "kind": "still",
-   "size": "CU",
+   "start": 1892.405,
+   "dur": 6.479,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-03-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.0,
-    0.85,
-    0.7
-   ],
+   "desc": "Archive photograph of the Great Pyramid's entrance",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-05-1.jpg",
    "focus": [
-    0.5,
-    0.35
+    0.62,
+    0.45
    ],
-   "move": "drift",
+   "lt": [
+    "The entrance",
+    "photograph, 19th century"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "12-05-1#1",
+   "sid": "12-05-1",
+   "chapter": "12_inside_the_pyramid",
+   "para": 5,
+   "start": 1898.884,
+   "dur": 6.479,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Archive photograph of the Great Pyramid's entrance",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-05-1.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "crop": [
+    0.21999999999999997,
+    0.06,
+    1.0,
+    0.8400000000000001
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -6963,29 +7231,29 @@
   },
   {
    "type": "shot",
-   "id": "12-05-0#r2",
-   "sid": "12-05-0",
+   "id": "12-05-1#2",
+   "sid": "12-05-1",
    "chapter": "12_inside_the_pyramid",
    "para": 5,
-   "start": 1904.15,
-   "dur": 7.691,
-   "kind": "still",
-   "size": "CU",
+   "start": 1905.362,
+   "dur": 6.479,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Archive photograph of the Great Pyramid's entrance",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-03-0.jpg",
-   "crop": [
-    0.03999999999999998,
-    0,
-    0.96,
-    0.92
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-05-1.jpg",
    "focus": [
-    0.5,
-    0.35
+    0.62,
+    0.45
    ],
-   "move": "push",
+   "crop": [
+    0.14,
+    0.020000000000000018,
+    1.0,
+    0.88
+   ],
+   "move": "drift",
    "tr": [
     "focus",
     0.9
@@ -7004,78 +7272,18 @@
    "chapter": "12_inside_the_pyramid",
    "para": 6,
    "start": 1911.841,
-   "dur": 12.5,
+   "dur": 25.465,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "1837 :: Howard Vyse finds the builders' painted marks",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-03-0.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-05-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
     "focus",
     0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "12-06-0#r",
-   "sid": "12-06-0",
-   "chapter": "12_inside_the_pyramid",
-   "para": 6,
-   "start": 1924.341,
-   "dur": 6.482,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-03-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.0,
-    0.85,
-    0.7
-   ],
-   "focus": [
-    0.5,
-    0.35
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "12-06-0#r2",
-   "sid": "12-06-0",
-   "chapter": "12_inside_the_pyramid",
-   "para": 6,
-   "start": 1930.823,
-   "dur": 6.482,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/12-03-0.jpg",
-   "crop": [
-    0.03999999999999998,
-    0,
-    0.96,
-    0.92
-   ],
-   "focus": [
-    0.5,
-    0.35
-   ],
-   "move": "push",
-   "tr": [
-    "focus",
-    0.9
    ]
   },
   {
@@ -7116,7 +7324,7 @@
     0.3,
     0.72
    ],
-   "move": "pull",
+   "move": "push",
    "tr": [
     "dip",
     1.2
@@ -7146,10 +7354,10 @@
     0.3,
     0.72
    ],
-   "move": "push",
+   "move": "pull",
    "tr": [
-    "zoom",
-    0.8
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -7225,7 +7433,7 @@
    "chapter": "13_the_lost_city",
    "para": 1,
    "start": 1965.088,
-   "dur": 12.5,
+   "dur": 14.143,
    "kind": "map",
    "size": "MAP",
    "grade": "map",
@@ -7239,61 +7447,59 @@
   },
   {
    "type": "shot",
-   "id": "13-01-0#r",
-   "sid": "13-01-0",
+   "id": "13-01-2",
+   "sid": "13-01-2",
    "chapter": "13_the_lost_city",
    "para": 1,
-   "start": 1977.588,
-   "dur": 7.707,
-   "kind": "still",
-   "size": "CU",
+   "start": 1979.231,
+   "dur": 6.886,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-00-0.jpg",
-   "crop": [
-    0,
-    0.4925,
-    0.7,
-    0.9475
-   ],
+   "desc": "The Giza pyramids seen from the desert to the south-west",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-01-2.jpg",
    "focus": [
-    0.3,
-    0.72
+    0.55,
+    0.5
    ],
-   "move": "drift",
+   "lt": [
+    "The Giza pyramids",
+    "seen from the south-west"
+   ],
+   "move": "push",
    "tr": [
-    "dissolve",
-    0.9
+    "wipe",
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "13-01-0#r2",
-   "sid": "13-01-0",
+   "id": "13-01-2#1",
+   "sid": "13-01-2",
    "chapter": "13_the_lost_city",
    "para": 1,
-   "start": 1985.295,
-   "dur": 7.707,
-   "kind": "still",
-   "size": "CU",
+   "start": 1986.116,
+   "dur": 6.886,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-00-0.jpg",
-   "crop": [
-    0,
-    0.4019999999999999,
-    0.92,
-    1.0
-   ],
+   "desc": "The Giza pyramids seen from the desert to the south-west",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-01-2.jpg",
    "focus": [
-    0.3,
-    0.72
+    0.55,
+    0.5
    ],
-   "move": "push",
+   "crop": [
+    0.22000000000000003,
+    0.16999999999999998,
+    0.8800000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
    "tr": [
-    "focus",
+    "dissolve",
     0.9
    ]
   },
@@ -7310,7 +7516,7 @@
    "chapter": "13_the_lost_city",
    "para": 2,
    "start": 1993.002,
-   "dur": 12.5,
+   "dur": 25.948,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -7320,66 +7526,6 @@
    "tr": [
     "wipe",
     1.0
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "13-02-0#r",
-   "sid": "13-02-0",
-   "chapter": "13_the_lost_city",
-   "para": 2,
-   "start": 2005.502,
-   "dur": 6.724,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-00-0.jpg",
-   "crop": [
-    0,
-    0.4925,
-    0.7,
-    0.9475
-   ],
-   "focus": [
-    0.3,
-    0.72
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "13-02-0#r2",
-   "sid": "13-02-0",
-   "chapter": "13_the_lost_city",
-   "para": 2,
-   "start": 2012.226,
-   "dur": 6.724,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-00-0.jpg",
-   "crop": [
-    0,
-    0.4019999999999999,
-    0.92,
-    1.0
-   ],
-   "focus": [
-    0.3,
-    0.72
-   ],
-   "move": "push",
-   "tr": [
-    "focus",
-    0.9
    ]
   },
   {
@@ -7395,83 +7541,75 @@
    "chapter": "13_the_lost_city",
    "para": 3,
    "start": 2018.95,
-   "dur": 12.5,
+   "dur": 7.982,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "1988 :: excavation of the workers' town begins",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-00-0.jpg",
-   "crop": [
-    0,
-    0.35,
-    1,
-    1
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-01-2.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
-    "focus",
-    0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "13-03-0#r",
-   "sid": "13-03-0",
-   "chapter": "13_the_lost_city",
-   "para": 3,
-   "start": 2031.45,
-   "dur": 4.447,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-00-0.jpg",
-   "crop": [
-    0,
-    0.4925,
-    0.7,
-    0.9475
-   ],
-   "focus": [
-    0.3,
-    0.72
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "13-03-0#r2",
-   "sid": "13-03-0",
-   "chapter": "13_the_lost_city",
-   "para": 3,
-   "start": 2035.897,
-   "dur": 4.447,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-00-0.jpg",
-   "crop": [
-    0,
-    0.4019999999999999,
-    0.92,
+    "wipe",
     1.0
-   ],
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "13-03-1",
+   "sid": "13-03-1",
+   "chapter": "13_the_lost_city",
+   "para": 3,
+   "start": 2026.932,
+   "dur": 6.707,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Workmen at an early excavation at Giza",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-03-1.jpg",
    "focus": [
-    0.3,
-    0.72
+    0.5,
+    0.55
+   ],
+   "lt": [
+    "An excavation at Giza",
+    "Italian mission, early 1900s"
    ],
    "move": "push",
    "tr": [
-    "focus",
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "13-03-1#1",
+   "sid": "13-03-1",
+   "chapter": "13_the_lost_city",
+   "para": 3,
+   "start": 2033.638,
+   "dur": 6.707,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Workmen at an early excavation at Giza",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-03-1.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.22000000000000003,
+    0.8300000000000001,
+    0.8800000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
     0.9
    ]
   },
@@ -7488,19 +7626,13 @@
    "chapter": "13_the_lost_city",
    "para": 4,
    "start": 2040.345,
-   "dur": 12.5,
+   "dur": 7.668,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "rotating crews :: workers who came and went in shifts",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-00-0.jpg",
-   "crop": [
-    0,
-    0.35,
-    1,
-    1
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-03-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -7510,29 +7642,57 @@
   },
   {
    "type": "shot",
-   "id": "13-04-0#r",
-   "sid": "13-04-0",
+   "id": "13-04-1",
+   "sid": "13-04-1",
    "chapter": "13_the_lost_city",
    "para": 4,
-   "start": 2052.845,
-   "dur": 5.252,
-   "kind": "still",
-   "size": "CU",
+   "start": 2048.013,
+   "dur": 5.112,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-00-0.jpg",
-   "crop": [
-    0,
-    0.4925,
-    0.7,
-    0.9475
-   ],
+   "desc": "A sailing boat on the Nile",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-04-1.jpg",
    "focus": [
-    0.3,
-    0.72
+    0.6,
+    0.55
    ],
-   "move": "drift",
+   "lt": [
+    "The Nile",
+    "the river linked Egypt's villages"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "13-04-1#1",
+   "sid": "13-04-1",
+   "chapter": "13_the_lost_city",
+   "para": 4,
+   "start": 2053.125,
+   "dur": 5.112,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A sailing boat on the Nile",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-04-1.jpg",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "crop": [
+    0.26999999999999996,
+    0.22000000000000003,
+    0.9299999999999999,
+    0.8800000000000001
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -7540,27 +7700,27 @@
   },
   {
    "type": "shot",
-   "id": "13-04-0#r2",
-   "sid": "13-04-0",
+   "id": "13-04-1#2",
+   "sid": "13-04-1",
    "chapter": "13_the_lost_city",
    "para": 4,
-   "start": 2058.097,
-   "dur": 5.252,
-   "kind": "still",
-   "size": "CU",
+   "start": 2058.237,
+   "dur": 5.112,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "A sailing boat on the Nile",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-00-0.jpg",
-   "crop": [
-    0,
-    0.4019999999999999,
-    0.92,
-    1.0
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/13-04-1.jpg",
    "focus": [
-    0.3,
-    0.72
+    0.6,
+    0.55
+   ],
+   "crop": [
+    0.22999999999999998,
+    0.18000000000000005,
+    0.97,
+    0.92
    ],
    "move": "push",
    "tr": [
@@ -7736,6 +7896,10 @@
     0.5,
     0.6
    ],
+   "lt": [
+    "Bakers and brewers",
+    "a tomb model about 600 years later"
+   ],
    "move": "pan",
    "tr": [
     "dissolve",
@@ -7815,7 +7979,7 @@
    "chapter": "14_bread_beer_and_beef",
    "para": 2,
    "start": 2109.0,
-   "dur": 12.5,
+   "dur": 9.543,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -7837,42 +8001,12 @@
   },
   {
    "type": "shot",
-   "id": "14-02-0#r",
-   "sid": "14-02-0",
-   "chapter": "14_bread_beer_and_beef",
-   "para": 2,
-   "start": 2121.5,
-   "dur": 3.263,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-01-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.3725,
-    0.85,
-    0.8274999999999999
-   ],
-   "focus": [
-    0.5,
-    0.6
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
    "id": "14-02-1",
    "sid": "14-02-1",
    "chapter": "14_bread_beer_and_beef",
    "para": 2,
-   "start": 2124.763,
-   "dur": 5.838,
+   "start": 2118.543,
+   "dur": 5.965,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -7882,6 +8016,10 @@
    "focus": [
     0.3,
     0.6
+   ],
+   "lt": [
+    "Cattle in a tomb relief",
+    "Saqqara, some 300 years later"
    ],
    "move": "scan",
    "tr": [
@@ -7895,8 +8033,8 @@
    "sid": "14-02-1",
    "chapter": "14_bread_beer_and_beef",
    "para": 2,
-   "start": 2130.601,
-   "dur": 5.838,
+   "start": 2124.508,
+   "dur": 5.965,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -7917,6 +8055,36 @@
    "tr": [
     "zoom",
     0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "14-02-1#2",
+   "sid": "14-02-1",
+   "chapter": "14_bread_beer_and_beef",
+   "para": 2,
+   "start": 2130.474,
+   "dur": 5.965,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Ancient Egyptian relief of cattle being driven",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-02-1.jpg",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "crop": [
+    0,
+    0.22999999999999998,
+    0.74,
+    0.97
+   ],
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.9
    ]
   },
   {
@@ -7949,7 +8117,11 @@
     0.5,
     0.45
    ],
-   "move": "drift",
+   "lt": [
+    "Offering bearers",
+    "an Old Kingdom tomb relief"
+   ],
+   "move": "push",
    "tr": [
     "dissolve",
     1.0
@@ -7979,10 +8151,10 @@
     0.5,
     0.45
    ],
-   "move": "push",
+   "move": "drift",
    "tr": [
-    "zoom",
-    0.8
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -8028,7 +8200,7 @@
    "chapter": "14_bread_beer_and_beef",
    "para": 4,
    "start": 2154.525,
-   "dur": 15.05,
+   "dur": 10.362,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -8054,8 +8226,8 @@
    "sid": "14-04-1",
    "chapter": "14_bread_beer_and_beef",
    "para": 4,
-   "start": 2169.575,
-   "dur": 5.574,
+   "start": 2164.887,
+   "dur": 5.279,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -8065,6 +8237,10 @@
    "focus": [
     0.5,
     0.3
+   ],
+   "lt": [
+    "The Seated Scribe",
+    "Old Kingdom, Saqqara; Louvre"
    ],
    "move": "push",
    "tr": [
@@ -8078,8 +8254,8 @@
    "sid": "14-04-1",
    "chapter": "14_bread_beer_and_beef",
    "para": 4,
-   "start": 2175.149,
-   "dur": 5.574,
+   "start": 2170.166,
+   "dur": 5.279,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -8099,6 +8275,36 @@
    "move": "pull",
    "tr": [
     "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "14-04-1#2",
+   "sid": "14-04-1",
+   "chapter": "14_bread_beer_and_beef",
+   "para": 4,
+   "start": 2175.444,
+   "dur": 5.279,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Seated scribe statue, Old Kingdom",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-04-1.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "crop": [
+    0.13,
+    0,
+    0.87,
+    0.74
+   ],
+   "move": "push",
+   "tr": [
+    "focus",
     0.9
    ]
   },
@@ -8123,7 +8329,7 @@
    "chapter": "15_the_builders_tombs",
    "para": 0,
    "start": 2186.323,
-   "dur": 12.5,
+   "dur": 7.525,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -8139,27 +8345,55 @@
   },
   {
    "type": "shot",
-   "id": "15-00-1#r",
-   "sid": "15-00-1",
+   "id": "15-00-2",
+   "sid": "15-00-2",
    "chapter": "15_the_builders_tombs",
    "para": 0,
-   "start": 2198.823,
-   "dur": 5.037,
-   "kind": "still",
-   "size": "CU",
+   "start": 2193.848,
+   "dur": 5.017,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-04-1.jpg",
-   "crop": [
-    0.15000000000000002,
-    0,
-    0.85,
-    0.7
-   ],
+   "desc": "Early excavations of tombs beside the Great Pyramid",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/15-00-2.jpg",
    "focus": [
-    0.5,
-    0.3
+    0.45,
+    0.5
+   ],
+   "lt": [
+    "Excavating tombs at Giza",
+    "Italian mission, early 1900s"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "15-00-2#1",
+   "sid": "15-00-2",
+   "chapter": "15_the_builders_tombs",
+   "para": 0,
+   "start": 2198.865,
+   "dur": 5.017,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Early excavations of tombs beside the Great Pyramid",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/15-00-2.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "crop": [
+    0.12,
+    0.16999999999999998,
+    0.78,
+    0.8300000000000001
    ],
    "move": "drift",
    "tr": [
@@ -8169,29 +8403,29 @@
   },
   {
    "type": "shot",
-   "id": "15-00-1#r2",
-   "sid": "15-00-1",
+   "id": "15-00-2#2",
+   "sid": "15-00-2",
    "chapter": "15_the_builders_tombs",
    "para": 0,
-   "start": 2203.86,
-   "dur": 5.037,
-   "kind": "still",
-   "size": "CU",
+   "start": 2203.881,
+   "dur": 5.017,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Early excavations of tombs beside the Great Pyramid",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-04-1.jpg",
-   "crop": [
-    0.03999999999999998,
-    0,
-    0.96,
-    0.92
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/15-00-2.jpg",
    "focus": [
-    0.5,
-    0.3
+    0.45,
+    0.5
    ],
-   "move": "push",
+   "crop": [
+    0.08000000000000002,
+    0.13,
+    0.8200000000000001,
+    0.87
+   ],
+   "move": "pull",
    "tr": [
     "focus",
     0.9
@@ -8210,13 +8444,13 @@
    "chapter": "15_the_builders_tombs",
    "para": 1,
    "start": 2208.898,
-   "dur": 12.5,
+   "dur": 10.374,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "mud brick below, stone above :: tombs ranked by status",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-04-1.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/15-00-2.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -8226,29 +8460,57 @@
   },
   {
    "type": "shot",
-   "id": "15-01-0#r",
-   "sid": "15-01-0",
+   "id": "15-01-1",
+   "sid": "15-01-1",
    "chapter": "15_the_builders_tombs",
    "para": 1,
-   "start": 2221.398,
-   "dur": 6.011,
-   "kind": "still",
-   "size": "CU",
+   "start": 2219.272,
+   "dur": 4.716,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-04-1.jpg",
-   "crop": [
-    0.15000000000000002,
-    0,
-    0.85,
-    0.7
-   ],
+   "desc": "Stone mastaba tombs beside the Giza pyramids",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/15-01-1.jpg",
    "focus": [
     0.5,
-    0.3
+    0.6
    ],
-   "move": "drift",
+   "lt": [
+    "Stone tombs of officials",
+    "Giza"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "15-01-1#1",
+   "sid": "15-01-1",
+   "chapter": "15_the_builders_tombs",
+   "para": 1,
+   "start": 2223.988,
+   "dur": 4.716,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Stone mastaba tombs beside the Giza pyramids",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/15-01-1.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.26999999999999996,
+    0.8300000000000001,
+    0.9299999999999999
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -8256,29 +8518,29 @@
   },
   {
    "type": "shot",
-   "id": "15-01-0#r2",
-   "sid": "15-01-0",
+   "id": "15-01-1#2",
+   "sid": "15-01-1",
    "chapter": "15_the_builders_tombs",
    "para": 1,
-   "start": 2227.409,
-   "dur": 6.011,
-   "kind": "still",
-   "size": "CU",
+   "start": 2228.704,
+   "dur": 4.716,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Stone mastaba tombs beside the Giza pyramids",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-04-1.jpg",
-   "crop": [
-    0.03999999999999998,
-    0,
-    0.96,
-    0.92
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/15-01-1.jpg",
    "focus": [
     0.5,
-    0.3
+    0.6
    ],
-   "move": "push",
+   "crop": [
+    0.13,
+    0.22999999999999998,
+    0.87,
+    0.97
+   ],
+   "move": "drift",
    "tr": [
     "focus",
     0.9
@@ -8297,48 +8559,18 @@
    "chapter": "15_the_builders_tombs",
    "para": 2,
    "start": 2233.42,
-   "dur": 12.5,
+   "dur": 17.65,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "buried beside the king :: not slaves, Hawass argued",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-04-1.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/15-01-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
     "focus",
     0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "15-02-0#r",
-   "sid": "15-02-0",
-   "chapter": "15_the_builders_tombs",
-   "para": 2,
-   "start": 2245.92,
-   "dur": 5.15,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-04-1.jpg",
-   "crop": [
-    0.15000000000000002,
-    0,
-    0.85,
-    0.7
-   ],
-   "focus": [
-    0.5,
-    0.3
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -8354,13 +8586,13 @@
    "chapter": "15_the_builders_tombs",
    "para": 3,
    "start": 2251.07,
-   "dur": 12.5,
+   "dur": 10.357,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "healed fractures :: injured workers were cared for",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-04-1.jpg",
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/15-01-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -8370,42 +8602,12 @@
   },
   {
    "type": "shot",
-   "id": "15-03-0#r",
-   "sid": "15-03-0",
-   "chapter": "15_the_builders_tombs",
-   "para": 3,
-   "start": 2263.57,
-   "dur": 5.398,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/14-04-1.jpg",
-   "crop": [
-    0.15000000000000002,
-    0,
-    0.85,
-    0.7
-   ],
-   "focus": [
-    0.5,
-    0.3
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
    "id": "15-03-1",
    "sid": "15-03-1",
    "chapter": "15_the_builders_tombs",
    "para": 3,
-   "start": 2268.968,
-   "dur": 4.838,
+   "start": 2261.427,
+   "dur": 5.739,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -8432,8 +8634,8 @@
    "sid": "15-03-1",
    "chapter": "15_the_builders_tombs",
    "para": 3,
-   "start": 2273.806,
-   "dur": 4.838,
+   "start": 2267.166,
+   "dur": 5.739,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -8453,6 +8655,36 @@
    "move": "pull",
    "tr": [
     "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "15-03-1#2",
+   "sid": "15-03-1",
+   "chapter": "15_the_builders_tombs",
+   "para": 3,
+   "start": 2272.906,
+   "dur": 5.739,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Ancient Egyptian medical papyrus",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/15-03-1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    0.13,
+    0.08000000000000002,
+    0.87,
+    0.8200000000000001
+   ],
+   "move": "push",
+   "tr": [
+    "focus",
     0.9
    ]
   },
@@ -8603,7 +8835,7 @@
    "chapter": "16_how_many_how_long",
    "para": 0,
    "start": 2315.092,
-   "dur": 13.332,
+   "dur": 17.593,
    "kind": "quote",
    "size": "QUOTE",
    "grade": "neutral",
@@ -8631,8 +8863,8 @@
    "sid": "16-00-1",
    "chapter": "16_how_many_how_long",
    "para": 0,
-   "start": 2328.424,
-   "dur": 9.478,
+   "start": 2332.685,
+   "dur": 5.217,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -8665,7 +8897,7 @@
    "chapter": "16_how_many_how_long",
    "para": 1,
    "start": 2337.902,
-   "dur": 14.456,
+   "dur": 9.717,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -8691,8 +8923,8 @@
    "sid": "16-01-1",
    "chapter": "16_how_many_how_long",
    "para": 1,
-   "start": 2352.357,
-   "dur": 14.456,
+   "start": 2347.619,
+   "dur": 19.194,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -8717,7 +8949,7 @@
    "chapter": "16_how_many_how_long",
    "para": 2,
    "start": 2366.813,
-   "dur": 14.932,
+   "dur": 6.894,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -8743,8 +8975,8 @@
    "sid": "16-02-1",
    "chapter": "16_how_many_how_long",
    "para": 2,
-   "start": 2381.745,
-   "dur": 10.574,
+   "start": 2373.707,
+   "dur": 18.612,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -8769,7 +9001,7 @@
    "chapter": "16_how_many_how_long",
    "para": 3,
    "start": 2392.319,
-   "dur": 6.942,
+   "dur": 6.764,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -8802,8 +9034,8 @@
    "sid": "16-03-0",
    "chapter": "16_how_many_how_long",
    "para": 3,
-   "start": 2399.261,
-   "dur": 6.942,
+   "start": 2399.083,
+   "dur": 6.764,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -8828,12 +9060,42 @@
   },
   {
    "type": "shot",
+   "id": "16-03-0#2",
+   "sid": "16-03-0",
+   "chapter": "16_how_many_how_long",
+   "para": 3,
+   "start": 2405.847,
+   "dur": 6.764,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The Nile in flood, an early photograph",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/16-03-0.jpg",
+   "crop": [
+    0.26,
+    0.12,
+    1.0,
+    0.6972
+   ],
+   "focus": [
+    0.65,
+    0.4
+   ],
+   "move": "push",
+   "tr": [
+    "focus",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
    "id": "16-03-1",
    "sid": "16-03-1",
    "chapter": "16_how_many_how_long",
    "para": 3,
-   "start": 2406.204,
-   "dur": 12.5,
+   "start": 2412.61,
+   "dur": 10.146,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -8851,36 +9113,6 @@
    "tr": [
     "focus",
     0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "16-03-1#r",
-   "sid": "16-03-1",
-   "chapter": "16_how_many_how_long",
-   "para": 3,
-   "start": 2418.704,
-   "dur": 4.052,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/16-03-0.jpg",
-   "crop": [
-    0.30000000000000004,
-    0.12700000000000006,
-    1.0,
-    0.673
-   ],
-   "focus": [
-    0.65,
-    0.4
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -8912,6 +9144,10 @@
    "focus": [
     0.45,
     0.35
+   ],
+   "lt": [
+    "A scribe",
+    "granite statue, Old Kingdom, Saqqara"
    ],
    "move": "push",
    "tr": [
@@ -9022,7 +9258,7 @@
    "chapter": "16_how_many_how_long",
    "para": 5,
    "start": 2457.602,
-   "dur": 12.5,
+   "dur": 8.69,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -9044,29 +9280,57 @@
   },
   {
    "type": "shot",
-   "id": "16-05-0#r",
-   "sid": "16-05-0",
+   "id": "16-05-1",
+   "sid": "16-05-1",
    "chapter": "16_how_many_how_long",
    "para": 5,
-   "start": 2470.102,
-   "dur": 6.786,
-   "kind": "still",
-   "size": "CU",
+   "start": 2466.292,
+   "dur": 5.794,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/16-04-0.jpg",
-   "crop": [
-    0.21550000000000005,
-    0.22,
-    0.6845,
-    0.6609999999999999
-   ],
+   "desc": "The small queens' pyramids beside Khufu's pyramid",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/16-05-1.jpg",
    "focus": [
-    0.45,
-    0.35
+    0.55,
+    0.55
    ],
-   "move": "drift",
+   "lt": [
+    "Small queens' pyramids",
+    "Giza"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "16-05-1#1",
+   "sid": "16-05-1",
+   "chapter": "16_how_many_how_long",
+   "para": 5,
+   "start": 2472.086,
+   "dur": 5.794,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The small queens' pyramids beside Khufu's pyramid",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/16-05-1.jpg",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "crop": [
+    0.22000000000000003,
+    0.22000000000000003,
+    0.8800000000000001,
+    0.8800000000000001
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -9074,27 +9338,27 @@
   },
   {
    "type": "shot",
-   "id": "16-05-0#r2",
-   "sid": "16-05-0",
+   "id": "16-05-1#2",
+   "sid": "16-05-1",
    "chapter": "16_how_many_how_long",
    "para": 5,
-   "start": 2476.887,
-   "dur": 6.786,
-   "kind": "still",
-   "size": "CU",
+   "start": 2477.879,
+   "dur": 5.794,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The small queens' pyramids beside Khufu's pyramid",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/16-04-0.jpg",
-   "crop": [
-    0.18,
-    0.22,
-    0.7964,
-    0.7996
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/16-05-1.jpg",
    "focus": [
-    0.45,
-    0.35
+    0.55,
+    0.55
+   ],
+   "crop": [
+    0.18000000000000005,
+    0.18000000000000005,
+    0.92,
+    0.92
    ],
    "move": "push",
    "tr": [
@@ -9123,7 +9387,7 @@
    "chapter": "17_the_boat",
    "para": 0,
    "start": 2489.273,
-   "dur": 4.912,
+   "dur": 5.763,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -9152,8 +9416,8 @@
    "sid": "17-00-0",
    "chapter": "17_the_boat",
    "para": 0,
-   "start": 2494.185,
-   "dur": 4.912,
+   "start": 2495.036,
+   "dur": 5.763,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -9178,12 +9442,42 @@
   },
   {
    "type": "shot",
+   "id": "17-00-0#2",
+   "sid": "17-00-0",
+   "chapter": "17_the_boat",
+   "para": 0,
+   "start": 2500.8,
+   "dur": 5.763,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The boat pits along the south side of the Great Pyramid",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/17-00-0.jpg",
+   "crop": [
+    0.22999999999999998,
+    0.15400000000000003,
+    0.97,
+    0.746
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "move": "push",
+   "tr": [
+    "focus",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
    "id": "17-00-1",
    "sid": "17-00-1",
    "chapter": "17_the_boat",
    "para": 0,
-   "start": 2499.098,
-   "dur": 13.263,
+   "start": 2506.563,
+   "dur": 5.798,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -9216,7 +9510,7 @@
    "chapter": "17_the_boat",
    "para": 1,
    "start": 2512.361,
-   "dur": 5.867,
+   "dur": 6.128,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -9243,8 +9537,8 @@
    "sid": "17-01-0",
    "chapter": "17_the_boat",
    "para": 1,
-   "start": 2518.228,
-   "dur": 5.867,
+   "start": 2518.489,
+   "dur": 6.128,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -9269,12 +9563,42 @@
   },
   {
    "type": "shot",
+   "id": "17-01-0#2",
+   "sid": "17-01-0",
+   "chapter": "17_the_boat",
+   "para": 1,
+   "start": 2524.617,
+   "dur": 6.128,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Khufu's ship reassembled",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/17-01-0.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "crop": [
+    0.22999999999999998,
+    0.13,
+    0.97,
+    0.87
+   ],
+   "move": "pull",
+   "tr": [
+    "focus",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
    "id": "17-01-1",
    "sid": "17-01-1",
    "chapter": "17_the_boat",
    "para": 1,
-   "start": 2524.095,
-   "dur": 12.5,
+   "start": 2530.744,
+   "dur": 9.192,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -9286,36 +9610,6 @@
    "tr": [
     "focus",
     0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "17-01-1#r",
-   "sid": "17-01-1",
-   "chapter": "17_the_boat",
-   "para": 1,
-   "start": 2536.595,
-   "dur": 3.341,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/17-01-0.jpg",
-   "crop": [
-    0.25,
-    0.15000000000000002,
-    0.95,
-    0.85
-   ],
-   "focus": [
-    0.6,
-    0.5
-   ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -9773,7 +10067,7 @@
    "chapter": "18_what_happened_next",
    "para": 1,
    "start": 2637.862,
-   "dur": 10.754,
+   "dur": 5.887,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -9793,8 +10087,8 @@
    "sid": "18-01-1",
    "chapter": "18_what_happened_next",
    "para": 1,
-   "start": 2648.616,
-   "dur": 5.568,
+   "start": 2643.749,
+   "dur": 5.334,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -9821,8 +10115,8 @@
    "sid": "18-01-1",
    "chapter": "18_what_happened_next",
    "para": 1,
-   "start": 2654.184,
-   "dur": 5.568,
+   "start": 2649.083,
+   "dur": 5.334,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -9842,6 +10136,36 @@
    "move": "pull",
    "tr": [
     "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "18-01-1#2",
+   "sid": "18-01-1",
+   "chapter": "18_what_happened_next",
+   "para": 1,
+   "start": 2654.418,
+   "dur": 5.334,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Old engraving of the Seven Wonders, the pyramids",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/18-01-1.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "crop": [
+    0.22999999999999998,
+    0.030000000000000027,
+    0.97,
+    0.77
+   ],
+   "move": "push",
+   "tr": [
+    "focus",
     0.9
    ]
   },
@@ -9879,7 +10203,7 @@
     "The mosque of Sultan Hassan",
     "Cairo, 14th century"
    ],
-   "move": "push",
+   "move": "pull",
    "tr": [
     "dissolve",
     1.0
@@ -10329,7 +10653,7 @@
    "chapter": "19_still_finding_rooms",
    "para": 1,
    "start": 2766.055,
-   "dur": 12.5,
+   "dur": 16.23,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -10343,91 +10667,89 @@
   },
   {
    "type": "shot",
-   "id": "19-01-0#r",
-   "sid": "19-01-0",
+   "id": "19-01-1",
+   "sid": "19-01-1",
    "chapter": "19_still_finding_rooms",
    "para": 1,
-   "start": 2778.555,
-   "dur": 6.019,
-   "kind": "still",
-   "size": "CU",
+   "start": 2782.285,
+   "dur": 4.776,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-00-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.20050000000000004,
-    0.85,
-    0.5995
-   ],
+   "desc": "A large muon detector at CERN",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-01-1.jpg",
    "focus": [
     0.5,
-    0.4
+    0.5
    ],
-   "move": "drift",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "19-01-0#r2",
-   "sid": "19-01-0",
-   "chapter": "19_still_finding_rooms",
-   "para": 1,
-   "start": 2784.574,
-   "dur": 6.019,
-   "kind": "still",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-00-0.jpg",
-   "crop": [
-    0.03999999999999998,
-    0.09560000000000002,
-    0.96,
-    0.62
-   ],
-   "focus": [
-    0.5,
-    0.4
+   "lt": [
+    "A muon detector",
+    "CERN, Switzerland; not the Giza equipment"
    ],
    "move": "push",
    "tr": [
-    "focus",
-    0.9
+    "wipe",
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "19-01-0#r3",
-   "sid": "19-01-0",
+   "id": "19-01-1#1",
+   "sid": "19-01-1",
    "chapter": "19_still_finding_rooms",
    "para": 1,
-   "start": 2790.593,
-   "dur": 6.019,
-   "kind": "still",
-   "size": "CU",
+   "start": 2787.061,
+   "dur": 4.776,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 3,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-00-0.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.16400000000000003,
-    0.9,
-    0.62
-   ],
+   "desc": "A large muon detector at CERN",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-01-1.jpg",
    "focus": [
     0.5,
-    0.4
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
    ],
    "move": "pull",
    "tr": [
     "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "19-01-1#2",
+   "sid": "19-01-1",
+   "chapter": "19_still_finding_rooms",
+   "para": 1,
+   "start": 2791.836,
+   "dur": 4.776,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A large muon detector at CERN",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.13,
+    0.13,
+    0.87,
+    0.87
+   ],
+   "move": "push",
+   "tr": [
+    "focus",
     0.9
    ]
   },
@@ -10444,19 +10766,13 @@
    "chapter": "19_still_finding_rooms",
    "para": 2,
    "start": 2796.612,
-   "dur": 12.994,
+   "dur": 7.193,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "at least 30 m :: the length of the Big Void, announced in 2017",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-00-0.jpg",
-   "crop": [
-    0,
-    0.05,
-    1,
-    0.62
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-01-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -10470,8 +10786,8 @@
    "sid": "19-02-1",
    "chapter": "19_still_finding_rooms",
    "para": 2,
-   "start": 2809.606,
-   "dur": 13.619,
+   "start": 2803.805,
+   "dur": 19.42,
    "kind": "diagram",
    "size": "DIAGRAM",
    "grade": "map",
@@ -10496,7 +10812,7 @@
    "chapter": "19_still_finding_rooms",
    "para": 3,
    "start": 2823.225,
-   "dur": 6.307,
+   "dur": 5.909,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -10523,8 +10839,8 @@
    "sid": "19-03-0",
    "chapter": "19_still_finding_rooms",
    "para": 3,
-   "start": 2829.532,
-   "dur": 6.307,
+   "start": 2829.134,
+   "dur": 5.909,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -10549,12 +10865,42 @@
   },
   {
    "type": "shot",
+   "id": "19-03-0#2",
+   "sid": "19-03-0",
+   "chapter": "19_still_finding_rooms",
+   "para": 3,
+   "start": 2835.043,
+   "dur": 5.909,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The chevron blocks above the original entrance of the Great Pyramid",
+   "beat": 2,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-03-0.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "crop": [
+    0.13,
+    0.18000000000000005,
+    0.87,
+    0.92
+   ],
+   "move": "push",
+   "tr": [
+    "focus",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
    "id": "19-03-1",
    "sid": "19-03-1",
    "chapter": "19_still_finding_rooms",
    "para": 3,
-   "start": 2835.839,
-   "dur": 13.977,
+   "start": 2840.952,
+   "dur": 8.864,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -10705,7 +11051,7 @@
    "chapter": "19_still_finding_rooms",
    "para": 5,
    "start": 2874.986,
-   "dur": 12.5,
+   "dur": 5.203,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -10721,29 +11067,57 @@
   },
   {
    "type": "shot",
-   "id": "19-05-0#r",
-   "sid": "19-05-0",
+   "id": "19-05-1",
+   "sid": "19-05-1",
    "chapter": "19_still_finding_rooms",
    "para": 5,
-   "start": 2887.486,
-   "dur": 4.587,
-   "kind": "still",
-   "size": "CU",
+   "start": 2880.189,
+   "dur": 5.49,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-04-0.jpg",
-   "crop": [
-    0.050000000000000044,
-    0,
-    0.75,
-    0.7
-   ],
+   "desc": "The pyramids of Giza across the plateau",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-05-1.jpg",
    "focus": [
     0.4,
-    0.3
+    0.5
    ],
-   "move": "drift",
+   "lt": [
+    "The pyramids of Giza",
+    "today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "19-05-1#1",
+   "sid": "19-05-1",
+   "chapter": "19_still_finding_rooms",
+   "para": 5,
+   "start": 2885.679,
+   "dur": 5.49,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The pyramids of Giza across the plateau",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-05-1.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "crop": [
+    0.07,
+    0.16999999999999998,
+    0.73,
+    0.8300000000000001
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -10751,27 +11125,27 @@
   },
   {
    "type": "shot",
-   "id": "19-05-0#r2",
-   "sid": "19-05-0",
+   "id": "19-05-1#2",
+   "sid": "19-05-1",
    "chapter": "19_still_finding_rooms",
    "para": 5,
-   "start": 2892.073,
-   "dur": 4.587,
-   "kind": "still",
-   "size": "CU",
+   "start": 2891.17,
+   "dur": 5.49,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The pyramids of Giza across the plateau",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-04-0.jpg",
-   "crop": [
-    0,
-    0,
-    0.92,
-    0.92
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-05-1.jpg",
    "focus": [
     0.4,
-    0.3
+    0.5
+   ],
+   "crop": [
+    0.030000000000000027,
+    0.13,
+    0.77,
+    0.87
    ],
    "move": "push",
    "tr": [
@@ -10800,7 +11174,7 @@
    "chapter": "20_what_we_know",
    "para": 0,
    "start": 2902.26,
-   "dur": 12.5,
+   "dur": 14.468,
    "kind": "timeline",
    "size": "TL",
    "grade": "map",
@@ -10814,61 +11188,65 @@
   },
   {
    "type": "shot",
-   "id": "20-00-0#r",
-   "sid": "20-00-0",
+   "id": "20-00-1",
+   "sid": "20-00-1",
    "chapter": "20_what_we_know",
    "para": 0,
-   "start": 2914.76,
-   "dur": 7.649,
-   "kind": "still",
-   "size": "CU",
+   "start": 2916.728,
+   "dur": 6.665,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-04-0.jpg",
+   "desc": "The Giza pyramids across the desert",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-00-1.jpg",
    "crop": [
-    0.050000000000000044,
     0,
-    0.75,
-    0.7
+    0,
+    0.95,
+    1
    ],
    "focus": [
-    0.4,
-    0.3
+    0.5,
+    0.6
    ],
-   "move": "drift",
+   "lt": [
+    "The Giza pyramids",
+    "today"
+   ],
+   "move": "push",
    "tr": [
-    "dissolve",
-    0.9
+    "wipe",
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "20-00-0#r2",
-   "sid": "20-00-0",
+   "id": "20-00-1#1",
+   "sid": "20-00-1",
    "chapter": "20_what_we_know",
    "para": 0,
-   "start": 2922.409,
-   "dur": 7.649,
-   "kind": "still",
-   "size": "CU",
+   "start": 2923.393,
+   "dur": 6.665,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/19-04-0.jpg",
+   "desc": "The Giza pyramids across the desert",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-00-1.jpg",
    "crop": [
-    0,
-    0,
-    0.92,
-    0.92
+    0.1865,
+    0.26999999999999996,
+    0.8135,
+    0.9299999999999999
    ],
    "focus": [
-    0.4,
-    0.3
+    0.5,
+    0.6
    ],
-   "move": "push",
+   "move": "drift",
    "tr": [
-    "focus",
+    "dissolve",
     0.9
    ]
   },
@@ -10902,7 +11280,7 @@
     0.5,
     0.5
    ],
-   "move": "pull",
+   "move": "push",
    "tr": [
     "dissolve",
     1.0
@@ -10932,10 +11310,10 @@
     0.5,
     0.5
    ],
-   "move": "push",
+   "move": "pull",
    "tr": [
-    "zoom",
-    0.8
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -11011,7 +11389,7 @@
    "chapter": "20_what_we_know",
    "para": 2,
    "start": 2956.646,
-   "dur": 12.5,
+   "dur": 7.511,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -11033,29 +11411,57 @@
   },
   {
    "type": "shot",
-   "id": "20-02-0#r",
-   "sid": "20-02-0",
+   "id": "20-02-1",
+   "sid": "20-02-1",
    "chapter": "20_what_we_know",
    "para": 2,
-   "start": 2969.146,
-   "dur": 5.017,
-   "kind": "still",
-   "size": "CU",
+   "start": 2964.157,
+   "dur": 5.007,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-01-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.28,
-    0.85,
-    0.784
-   ],
+   "desc": "Looking down from the summit of the Great Pyramid",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-02-1.jpg",
    "focus": [
     0.5,
-    0.5
+    0.4
    ],
-   "move": "drift",
+   "lt": [
+    "From the summit",
+    "photograph, mid-20th century"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "20-02-1#1",
+   "sid": "20-02-1",
+   "chapter": "20_what_we_know",
+   "para": 2,
+   "start": 2969.164,
+   "dur": 5.007,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Looking down from the summit of the Great Pyramid",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-02-1.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.07,
+    0.8300000000000001,
+    0.73
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -11063,27 +11469,27 @@
   },
   {
    "type": "shot",
-   "id": "20-02-0#r2",
-   "sid": "20-02-0",
+   "id": "20-02-1#2",
+   "sid": "20-02-1",
    "chapter": "20_what_we_know",
    "para": 2,
-   "start": 2974.162,
-   "dur": 5.017,
-   "kind": "still",
-   "size": "CU",
+   "start": 2974.172,
+   "dur": 5.007,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Looking down from the summit of the Great Pyramid",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-01-0.jpg",
-   "crop": [
-    0.03999999999999998,
-    0.28,
-    0.96,
-    0.9424
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-02-1.jpg",
    "focus": [
     0.5,
-    0.5
+    0.4
+   ],
+   "crop": [
+    0.13,
+    0.030000000000000027,
+    0.87,
+    0.77
    ],
    "move": "push",
    "tr": [
@@ -11104,19 +11510,13 @@
    "chapter": "20_what_we_know",
    "para": 3,
    "start": 2979.179,
-   "dur": 12.5,
+   "dur": 10.837,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
    "desc": "no evidence :: for slaves, aliens or a lost civilisation",
    "beat": 0,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-01-0.jpg",
-   "crop": [
-    0,
-    0.28,
-    1,
-    1
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-02-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -11126,29 +11526,57 @@
   },
   {
    "type": "shot",
-   "id": "20-03-0#r",
-   "sid": "20-03-0",
+   "id": "20-03-1",
+   "sid": "20-03-1",
    "chapter": "20_what_we_know",
    "para": 3,
-   "start": 2991.679,
-   "dur": 6.67,
-   "kind": "still",
-   "size": "CU",
+   "start": 2990.016,
+   "dur": 5.418,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-01-0.jpg",
-   "crop": [
-    0.15000000000000002,
-    0.28,
-    0.85,
-    0.784
-   ],
+   "desc": "The Giza pyramids lit at night",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-03-1.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.55,
+    0.6
    ],
-   "move": "drift",
+   "lt": [
+    "Giza at night",
+    "the sound and light show, today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "20-03-1#1",
+   "sid": "20-03-1",
+   "chapter": "20_what_we_know",
+   "para": 3,
+   "start": 2995.434,
+   "dur": 5.418,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Giza pyramids lit at night",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-03-1.jpg",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "crop": [
+    0.22000000000000003,
+    0.26999999999999996,
+    0.8800000000000001,
+    0.9299999999999999
+   ],
+   "move": "pull",
    "tr": [
     "dissolve",
     0.9
@@ -11156,29 +11584,29 @@
   },
   {
    "type": "shot",
-   "id": "20-03-0#r2",
-   "sid": "20-03-0",
+   "id": "20-03-1#2",
+   "sid": "20-03-1",
    "chapter": "20_what_we_know",
    "para": 3,
-   "start": 2998.349,
-   "dur": 6.67,
-   "kind": "still",
-   "size": "CU",
+   "start": 3000.852,
+   "dur": 5.418,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The Giza pyramids lit at night",
    "beat": 2,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-01-0.jpg",
-   "crop": [
-    0.03999999999999998,
-    0.28,
-    0.96,
-    0.9424
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-03-1.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.55,
+    0.6
    ],
-   "move": "push",
+   "crop": [
+    0.18000000000000005,
+    0.22999999999999998,
+    0.92,
+    0.97
+   ],
+   "move": "drift",
    "tr": [
     "focus",
     0.9
@@ -11186,27 +11614,27 @@
   },
   {
    "type": "shot",
-   "id": "20-03-0#r3",
-   "sid": "20-03-0",
+   "id": "20-03-1#3",
+   "sid": "20-03-1",
    "chapter": "20_what_we_know",
    "para": 3,
-   "start": 3005.019,
-   "dur": 6.67,
-   "kind": "still",
-   "size": "CU",
+   "start": 3006.271,
+   "dur": 5.418,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The Giza pyramids lit at night",
    "beat": 3,
-   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-01-0.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.28,
-    0.9,
-    0.856
-   ],
+   "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-03-1.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.55,
+    0.6
+   ],
+   "crop": [
+    0.25000000000000006,
+    0.3,
+    0.8500000000000001,
+    0.8999999999999999
    ],
    "move": "pull",
    "tr": [

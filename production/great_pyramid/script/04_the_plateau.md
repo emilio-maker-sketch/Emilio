@@ -3,6 +3,7 @@
 Khufu's builders chose a bare limestone plateau on the west bank of the Nile, at Giza, just beyond the edge of the green valley. The west was the land of the setting sun, and of the dead. But the site was chosen for practical reasons too. The rock of the plateau was strong enough to carry the weight of the pyramid. And it was itself a quarry.
 > MAP | slow push | map | map | | Map of Giza: the plateau on the west bank, the Nile valley and Memphis to the south; distances computed
 > EWS | slow pan | photo | neutral | | Aerial view of the Giza plateau and the city beside it {LT: The Giza plateau | an early aerial photograph} [q: Giza plateau aerial view]
+> MS | slow push | photo | neutral | | The Giza plateau with Cairo behind it {LT: The Giza plateau | Cairo in the background, today} [q: FILL 04-00]
 
 The first task was to prepare the ground. The builders levelled a platform of rock for the base, and they did it with remarkable care. Modern surveys show that the base is almost perfectly level, and that its corners are very nearly right angles. It is not perfect. The base is slightly a parallelogram, and one side is a few centimetres longer than the other. But the errors are tiny for a square two hundred and thirty metres across.
 > WS | slow push | photo | neutral | | Bedrock and foundation at the corner of the Great Pyramid [q: Great Pyramid corner foundation bedrock]
@@ -21,3 +22,4 @@ A pyramid was never built alone. Each one was the centre of a complex. Beside th
 
 The plateau gave the builders one more gift. Its surface sloped down to the east, toward the Nile, where, as we will see, water could reach the foot of the hill. Stone, food and people could arrive by boat. Giza was not just a burial ground. It was a building site with a port.
 > STAT | static | stat | neutral | | a building site with a port :: stone, food and people arrived by boat
+> MS | slow push | photo | neutral | | A rider on the road below the Great Pyramid {LT: Giza today | the city now covers the old valley floor} [q: FILL 04-05]

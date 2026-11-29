@@ -21,3 +21,4 @@ That sounds impossible until you remember how much of the work was happening at 
 
 When the work stopped, the pyramid was finished. Its white casing was polished, and its capstone, perhaps gilded, caught the first light of the sun each morning before the valley below. Khufu was buried inside. And around his pyramid stood a whole complex: temples, a causeway, smaller pyramids for his queens, and something else, buried in pits along its sides.
 > STAT | static | stat | neutral | | temples, a causeway, queens' pyramids :: the complex around the king's tomb
+> MS | slow push | photo | neutral | | The small queens' pyramids beside Khufu's pyramid {LT: Small queens' pyramids | Giza} [q: FILL 16-05]

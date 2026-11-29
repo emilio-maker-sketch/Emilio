@@ -84,7 +84,7 @@ def m_mines(G):
     cities(G, P, [(*PLG['Jarf'], 'Wadi al-Jarf', 60, -330, 0, True)], [0.05, 0.2])
     cities(G, P, [(*PLG['Maghara'], 'Wadi Maghara', 56, 250, 45), (*PLG['Serabit'], 'Serabit el-Khadim', 56, 60, -75)], [0.2, 0.35])
     G.route(RD(P, 'Jarf', (33.15, 28.75), 'Maghara'), (40, 110, 80), [0.35, 0.65], w=10)
-    G.add(text_layer([(P(32.85, 29.45), 'Gulf of Suez', 60, ITA, NILE, 'mm'), (P(33.95, 28.55), 'copper and turquoise', 56, ITA, INK, 'mm')]), [0.55, 0.7])
+    G.add(text_layer([(P(32.89, 28.92), 'Gulf of Suez', 46, ITA, (236, 228, 210), 'mm'), (P(33.95, 28.55), 'copper and turquoise', 56, ITA, INK, 'mm')]), [0.55, 0.7])
     G.add(legend([((40, 110, 80), 'sea crossing')], 'routes approximate'), [0.7, 0.85], fix=True); G.focus = None; G.zoom = 1.03; finish(G, base)
 
 def m_merer(G):

@@ -9,6 +9,7 @@ A descending passage runs down into the bedrock to an unfinished chamber far bel
 
 The name Queen's Chamber was given much later, by early Arab explorers. Its roof is gabled, like the tombs they associated with women, and the name stuck. Its real purpose is unknown. It may have been meant for a statue of the king, or it may be the remains of an earlier plan, abandoned when the builders decided to raise the burial chamber higher.
 > STAT | static | stat | neutral | | the Queen's Chamber :: a later name; no queen was buried there
+> MS | slow push | photo | neutral | | A visitor beside the Great Pyramid's huge lower blocks {LT: The Great Pyramid's lower courses | Giza, today} [q: FILL 12-02]
 
 The Grand Gallery is a sloping hall almost forty-seven metres long and more than eight metres high. Its walls step inward as they rise, in seven layers of stone, until the roof is narrow enough to span with single slabs. It is the same corbelled roofing the builders had practised at Dahshur, taken to its greatest scale.
 > WS | slow push | photo | neutral | | The Grand Gallery inside the Great Pyramid {LT: The Grand Gallery | about 47 m long, over 8 m high} [q: Grand Gallery Great Pyramid]
@@ -19,6 +20,7 @@ At the top of the gallery is the King's Chamber, with the granite sarcophagus th
 
 Two narrow shafts lead out from the King's Chamber toward the outside of the pyramid, and two more from the Queen's Chamber. Their purpose is debated. They may have been symbolic, pointing toward stars the king would join after death. Robots sent up the Queen's Chamber shafts in recent decades found small stone doors with copper handles, and behind one of them, another small space.
 > STAT | static | stat | neutral | | four narrow shafts :: their purpose is still debated
+> MS | slow push | photo | neutral | | Archive photograph of the Great Pyramid's entrance {LT: The entrance | photograph, 19th century} [q: FILL 12-05]
 
 And above the King's Chamber, in the relieving chambers, is the most human thing in the whole building. When the explorer Howard Vyse blasted his way into the upper chambers in 1837, he found the walls covered with painted marks: levelling lines, instructions and the names of work gangs. One of the names contains the name of Khufu himself.
 > STAT | static | stat | neutral | | 1837 :: Howard Vyse finds the builders' painted marks

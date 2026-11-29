@@ -19,3 +19,4 @@ So the Great Pyramid was not built in the middle of a dry desert. It was built a
 
 How was it dragged? The Egyptians themselves left us a picture. In a tomb at Deir el-Bersha, painted more than six hundred years after Khufu, a colossal statue sits on a sledge pulled by rows of men. In front of the sledge, a man pours liquid onto the sand. In 2014, physicists in Amsterdam showed why: wetting sand to the right degree can halve the force needed to drag a heavy load across it.
 > STAT | static | stat | neutral | | about half :: the pulling force saved by wetting the sand, in a 2014 experiment
+> MS | slow push | photo | neutral | | Copy of the Djehutihotep painting: men drag a colossal statue on a sledge {LT: The colossus of Djehutihotep | a modern painted copy of the tomb scene} [q: FILL 10-05]
