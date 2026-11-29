@@ -1,0 +1,19 @@
+{
+ "title": "10 Lost Civilizations",
+ "style": {"negative": "text, letters, writing, watermark, logo, modern objects, cars, plastic, deformed hands, extra fingers, blurry"},
+ "grades": {
+  "gold": "warm late-afternoon sunlight, honey and ochre tones, soft haze",
+  "dawn": "cool early-morning light, mist, soft pastel sky",
+  "dusk": "golden-hour dusk light, long shadows, warm sky",
+  "night": "night, moonlight blue with orange torchlight",
+  "desert": "bright desert sun, pale sand and rock, heat haze",
+  "green": "humid tropical light, deep green vegetation, soft overcast",
+  "sea": "bright Mediterranean light, deep blue sea, white highlights",
+  "ash": "muted grey light, smoke and dust, quiet aftermath",
+  "neutral": "museum photograph",
+  "warm": "warm natural light",
+  "map": "aged parchment map texture"
+ },
+ "refs": {},
+ "costs": {}
+}
