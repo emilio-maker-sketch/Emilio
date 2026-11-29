@@ -1061,9 +1061,15 @@
   "status": "VERIFIED",
   "focus": [
    0.5,
-   0.4
+   0.55
   ],
-  "note": "real photograph, Wikimedia Commons; checked at full size; view from the summit of the Great Pyramid, Matson colour slide (LOC)"
+  "crop": [
+   0.03,
+   0.1,
+   0.485,
+   0.93
+  ],
+  "note": "real photograph, Wikimedia Commons (LOC Matson matpc.01500); checked at full size; stereo pair, left half used; a man on the summit of the Great Pyramid, Khafre's pyramid behind"
  },
  "20-03-1": {
   "status": "VERIFIED",

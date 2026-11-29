@@ -11420,16 +11420,22 @@
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
-   "desc": "Looking down from the summit of the Great Pyramid",
+   "desc": "A man seated on the summit of the Great Pyramid, Khafre's pyramid beyond",
    "beat": 0,
    "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-02-1.jpg",
+   "crop": [
+    0.03,
+    0.1,
+    0.485,
+    0.93
+   ],
    "focus": [
     0.5,
-    0.4
+    0.55
    ],
    "lt": [
     "From the summit",
-    "photograph, mid-20th century"
+    "Khafre's pyramid beyond; an old stereo photograph"
    ],
    "move": "push",
    "tr": [
@@ -11448,18 +11454,18 @@
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
-   "desc": "Looking down from the summit of the Great Pyramid",
+   "desc": "A man seated on the summit of the Great Pyramid, Khafre's pyramid beyond",
    "beat": 1,
    "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-02-1.jpg",
+   "crop": [
+    0.18469999999999998,
+    0.2761,
+    0.485,
+    0.8239000000000001
+   ],
    "focus": [
     0.5,
-    0.4
-   ],
-   "crop": [
-    0.16999999999999998,
-    0.07,
-    0.8300000000000001,
-    0.73
+    0.55
    ],
    "move": "pull",
    "tr": [
@@ -11478,18 +11484,18 @@
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
-   "desc": "Looking down from the summit of the Great Pyramid",
+   "desc": "A man seated on the summit of the Great Pyramid, Khafre's pyramid beyond",
    "beat": 2,
    "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-02-1.jpg",
+   "crop": [
+    0.14830000000000004,
+    0.2429,
+    0.485,
+    0.8571000000000001
+   ],
    "focus": [
     0.5,
-    0.4
-   ],
-   "crop": [
-    0.13,
-    0.030000000000000027,
-    0.87,
-    0.77
+    0.55
    ],
    "move": "push",
    "tr": [
@@ -11517,6 +11523,12 @@
    "desc": "no evidence :: for slaves, aliens or a lost civilisation",
    "beat": 0,
    "src": "/home/user/Emilio/production/great_pyramid/build/photos/20-02-1.jpg",
+   "crop": [
+    0.03,
+    0.1,
+    0.485,
+    0.93
+   ],
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [

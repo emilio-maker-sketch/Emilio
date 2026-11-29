@@ -9,7 +9,7 @@ We know a great deal about how it was built. The stone was cut from quarries nex
 
 And we know what we do not know. We do not know exactly how the blocks were raised to the top, although ramps, levers and sledges probably all played a part. We do not know the exact size of the workforce. We do not know what fills the Big Void. Those are real questions, and archaeologists are still working on them.
 > STAT | static | stat | neutral | | still unknown :: exactly how the top blocks were raised
-> MS | slow push | photo | neutral | | Looking down from the summit of the Great Pyramid {LT: From the summit | photograph, mid-20th century} [q: FILL 20-02]
+> MS | slow push | photo | neutral | | A man seated on the summit of the Great Pyramid, Khafre's pyramid beyond {LT: From the summit | Khafre's pyramid beyond; an old stereo photograph} [q: FILL 20-02]
 
 What the evidence does not support are the popular myths. It was not built by slaves. It was not built by aliens or by a lost civilisation thousands of years older than Egypt: the builders' marks, the papyri, the tools and the town all belong to Khufu's time. And it does not need impossible precision to explain it. It is extraordinarily accurate, but its small errors are exactly the kind that careful people with simple tools would make.
 > STAT | static | stat | neutral | | no evidence :: for slaves, aliens or a lost civilisation

@@ -99,6 +99,16 @@ def main():
         h = hashlib.md5(open(s_, 'rb').read()).hexdigest() if os.path.exists(s_) else s_
         if h in seen: fails[ids[0]].append(f'REUSE same picture as {seen[h]} (different file)')
         else: seen[h] = ids[0]
+    # the same Commons file in another format (.tif and .jpg of one archive photo) is also a reuse
+    try:
+        pk = json.load(open(os.path.join(ROOT, 'build', 'picks.json'))); pc = json.load(open(os.path.join(ROOT, 'build', 'photo_candidates.json')))
+        base = {}
+        for sid, (k, i) in sorted(pk.items()):
+            if k not in pc or i >= len(pc[k]['cands']) or sid not in {x['sid'] for x in sh}: continue
+            b = os.path.splitext(pc[k]['cands'][i]['title'])[0].lower()
+            if b in base and base[b] != sid: fails[sid].append(f'REUSE same archive photo as {base[b]} (other file format)')
+            else: base.setdefault(b, sid)
+    except FileNotFoundError: pass
     # TECH
     for a, b_ in zip(sh, sh[1:]):
         if a['chapter'] == b_['chapter'] and b_['start'] - (a['start'] + a['dur']) > 0.05: fails[a['id']].append('TECH gap after shot')

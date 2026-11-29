@@ -1136,9 +1136,6 @@
  "The Giza pyramids | today": {
   "source": "Wikimedia Commons file page (title, description, museum record) for the photo; checked 2026-11-29"
  },
- "From the summit | photograph, mid-20th century": {
-  "source": "Library of Congress Matson collection (matpc); Wikimedia Commons file page (title, description, museum record) for the photo; checked 2026-11-29"
- },
  "Giza at night | the sound and light show, today": {
   "source": "Wikimedia Commons file page (title, description, museum record) for the photo; checked 2026-11-29"
  },
@@ -1168,5 +1165,8 @@
  },
  "A muon detector | CERN, Switzerland; not the Giza equipment": {
   "source": "CMS detector, LHC (Commons title); Wikimedia Commons file page for the photo; checked 2026-11-29"
+ },
+ "From the summit | Khafre's pyramid beyond; an old stereo photograph": {
+  "source": "Library of Congress Matson collection, stereograph matpc.01500 \"Second pyramid from the summit of Great Pyramid\"; Wikimedia Commons file page; checked 2026-11-29"
  }
 }

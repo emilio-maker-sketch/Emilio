@@ -440,10 +440,10 @@ def stat_draw(text, label, p):
     im = rgba(); d = ImageDraw.Draw(im); e = ease(p / 0.55)
     # Only quantities count up (9,000 / about 85 / at least 8). Years, centuries and citations are shown as written.
     qty = re.match(r'(about|at least|more than|up to)\b', text.strip(), re.I)
-    if re.search(r'\d\s*(to|-|–)\s*\d', text): qty = None   # ranges are shown as written, never counted
+    rng = re.search(r'\d\s*(to|-|–)\s*\d', text)   # ranges are shown as written, never counted
     def cnt(m):
         g = m.group()
-        if ',' not in g and not qty: return g
+        if rng or (',' not in g and not qty): return g
         return f"{int(round(int(g.replace(',', '')) * e)):,}"
     shown = NUM.sub(cnt, text)
     size = 120 if len(text) < 14 else 84 if len(text) < 30 else 64

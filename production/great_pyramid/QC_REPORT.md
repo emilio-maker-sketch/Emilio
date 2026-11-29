@@ -384,9 +384,9 @@ Runtime 50.6 min · 391 shots · 175/201 cuts on a sentence boundary · 0 shots 
 | 49:03–49:09 | 20-01-0#2 | It was carried by boat on the Nile and on a branch of the river that h | photo: The Unfinished Obelisk in its granite quarry at Aswan | pass | pass | pass | pass | Approved |
 | 49:09–49:16 | 20-01-0#3 | It was shaped with copper tools, sand and stone pounders, and dragged  | photo: The Unfinished Obelisk in its granite quarry at Aswan | pass | pass | pass | pass | Approved |
 | 49:16–49:24 | 20-02-0 | And we know what we do not know. | stat: still unknown :: exactly how the top blocks were raised | pass | pass | pass | pass | Approved |
-| 49:24–49:29 | 20-02-1 | We do not know exactly how the blocks were raised to the top, although | photo: Looking down from the summit of the Great Pyramid | pass | pass | pass | pass | Approved |
-| 49:29–49:34 | 20-02-1#1 | We do not know the exact size of the workforce. | photo: Looking down from the summit of the Great Pyramid | pass | pass | pass | pass | Approved |
-| 49:34–49:39 | 20-02-1#2 | Those are real questions, and archaeologists are still working on them | photo: Looking down from the summit of the Great Pyramid | pass | pass | pass | pass | Approved |
+| 49:24–49:29 | 20-02-1 | We do not know exactly how the blocks were raised to the top, although | photo: A man seated on the summit of the Great Pyramid, Khafre's py | pass | pass | pass | pass | Approved |
+| 49:29–49:34 | 20-02-1#1 | We do not know the exact size of the workforce. | photo: A man seated on the summit of the Great Pyramid, Khafre's py | pass | pass | pass | pass | Approved |
+| 49:34–49:39 | 20-02-1#2 | Those are real questions, and archaeologists are still working on them | photo: A man seated on the summit of the Great Pyramid, Khafre's py | pass | pass | pass | pass | Approved |
 | 49:39–49:50 | 20-03-0 | What the evidence does not support are the popular myths. | stat: no evidence :: for slaves, aliens or a lost civilisation | pass | pass | pass | pass | Approved |
 | 49:50–49:55 | 20-03-1 | It was not built by aliens or by a lost civilisation thousands of year | photo: The Giza pyramids lit at night | pass | pass | pass | pass | Approved |
 | 49:55–50:00 | 20-03-1#1 | It was not built by aliens or by a lost civilisation thousands of year | photo: The Giza pyramids lit at night | pass | pass | pass | pass | Approved |
