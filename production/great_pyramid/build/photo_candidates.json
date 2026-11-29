@@ -4917,8 +4917,63 @@
   ]
  },
  "18-01-1": {
-  "q": "Maarten van Heemskerck pyramids wonders engraving",
-  "cands": []
+  "q": "Heemskerck pyramids",
+  "cands": [
+   {
+    "title": "File:Philip Galle, after Maerten van Heemskerck, Piramides Aegypti (The Pyramids of Egypt), 1572, NGA 156116.jpg",
+    "w": 4000,
+    "h": 3293,
+    "license": "CC0",
+    "artist": "Philip Galle, after Maerten van Heemskerck",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Philip_Galle%2C_after_Maerten_van_Heemskerck%2C_Piramides_Aegypti_%28The_Pyramids_of_Egypt%29%2C_1572%2C_NGA_156116.jpg/1920px-Philip_Galle%2C_after_Maerten_van_Heemskerck%2C_Piramides_Aegypti_%28The_Pyramids_of_Egypt%29%2C_1572%2C_NGA_156116.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Philip_Galle,_after_Maerten_van_Heemskerck,_Piramides_Aegypti_(The_Pyramids_of_Egypt),_1572,_NGA_156116.jpg"
+   },
+   {
+    "title": "File:Vuurtoren van Alexandrië, RP-P-2005-214-24-2 (cropped).jpg",
+    "w": 2652,
+    "h": 2208,
+    "license": "CC0",
+    "artist": "Rijksmuseum",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Vuurtoren_van_Alexandri%C3%AB%2C_RP-P-2005-214-24-2_%28cropped%29.jpg/1920px-Vuurtoren_van_Alexandri%C3%AB%2C_RP-P-2005-214-24-2_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vuurtoren_van_Alexandri%C3%AB,_RP-P-2005-214-24-2_(cropped).jpg"
+   },
+   {
+    "title": "File:Bernard rantwyck, le sette meraviglie del mondo, 1611 (da incisioni su dis. di maarten van henskerk), piramidi d'egitto.jpg",
+    "w": 2936,
+    "h": 2192,
+    "license": "CC BY-SA 4.0",
+    "artist": "Francesco Bini",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bernard_rantwyck%2C_le_sette_meraviglie_del_mondo%2C_1611_%28da_incisioni_su_dis._di_maarten_van_henskerk%29%2C_piramidi_d%27egitto.jpg/1920px-Bernard_rantwyck%2C_le_sette_meraviglie_del_mondo%2C_1611_%28da_incisioni_su_dis._di_maarten_van_henskerk%29%2C_piramidi_d%27egitto.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bernard_rantwyck,_le_sette_meraviglie_del_mondo,_1611_(da_incisioni_su_dis._di_maarten_van_henskerk),_piramidi_d%27egitto.jpg"
+   },
+   {
+    "title": "File:Piramiden van Egypte, RP-P-2005-214-24-1.jpg",
+    "w": 4992,
+    "h": 6264,
+    "license": "CC0",
+    "artist": "Rijksmuseum",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Piramiden_van_Egypte%2C_RP-P-2005-214-24-1.jpg/1920px-Piramiden_van_Egypte%2C_RP-P-2005-214-24-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Piramiden_van_Egypte,_RP-P-2005-214-24-1.jpg"
+   },
+   {
+    "title": "File:Samuel zalft Saul tot koning, RP-P-BI-6494X.jpg",
+    "w": 5766,
+    "h": 3676,
+    "license": "CC0",
+    "artist": "Rijksmuseum",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Samuel_zalft_Saul_tot_koning%2C_RP-P-BI-6494X.jpg/1920px-Samuel_zalft_Saul_tot_koning%2C_RP-P-BI-6494X.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Samuel_zalft_Saul_tot_koning,_RP-P-BI-6494X.jpg"
+   },
+   {
+    "title": "File:Piramiden van Egypte Piramides Aegypti (titel op object) De acht wereldwonderen (serietitel), RP-P-1891-A-16450.jpg",
+    "w": 4948,
+    "h": 4060,
+    "license": "CC0",
+    "artist": "Rijksmuseum",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Piramiden_van_Egypte_Piramides_Aegypti_%28titel_op_object%29_De_acht_wereldwonderen_%28serietitel%29%2C_RP-P-1891-A-16450.jpg/1920px-Piramiden_van_Egypte_Piramides_Aegypti_%28titel_op_object%29_De_acht_wereldwonderen_%28serietitel%29%2C_RP-P-1891-A-16450.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Piramiden_van_Egypte_Piramides_Aegypti_(titel_op_object)_De_acht_wereldwonderen_(serietitel),_RP-P-1891-A-16450.jpg"
+   }
+  ]
  },
  "18-02-0": {
   "q": "Sultan Hassan mosque Cairo",
@@ -5039,8 +5094,18 @@
   ]
  },
  "18-03-0": {
-  "q": "Great Pyramid Mamun tunnel entrance",
-  "cands": []
+  "q": "Great Pyramid tunnel entrance",
+  "cands": [
+   {
+    "title": "File:TunnelPyramidCholula.JPG",
+    "w": 3872,
+    "h": 2592,
+    "license": "CC BY-SA 4.0",
+    "artist": "AlejandroLinaresGarcia",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/TunnelPyramidCholula.JPG/1920px-TunnelPyramidCholula.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:TunnelPyramidCholula.JPG"
+   }
+  ]
  },
  "18-04-0": {
   "q": "Description de l'Egypte pyramids plate",
@@ -5370,8 +5435,63 @@
   ]
  },
  "20-00-0": {
-  "q": "Papyrus of Merer Egyptian Museum Cairo",
-  "cands": []
+  "q": "Merer",
+  "cands": [
+   {
+    "title": "File:Mere - geograph.org.uk - 975588.jpg",
+    "w": 640,
+    "h": 480,
+    "license": "CC BY-SA 2.0",
+    "artist": "Andrew Smith",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mere_-_geograph.org.uk_-_975588.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mere_-_geograph.org.uk_-_975588.jpg"
+   },
+   {
+    "title": "File:Mere - Nursery.jpg",
+    "w": 640,
+    "h": 480,
+    "license": "CC BY-SA 2.0",
+    "artist": "Mike Faherty",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Mere_-_Nursery.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mere_-_Nursery.jpg"
+   },
+   {
+    "title": "File:Mere, Wiltshire - geograph.org.uk - 3435590.jpg",
+    "w": 3876,
+    "h": 2132,
+    "license": "CC BY-SA 2.0",
+    "artist": "Len Williams",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mere%2C_Wiltshire_-_geograph.org.uk_-_3435590.jpg/1920px-Mere%2C_Wiltshire_-_geograph.org.uk_-_3435590.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mere,_Wiltshire_-_geograph.org.uk_-_3435590.jpg"
+   },
+   {
+    "title": "File:Clock Tower, Mere, Wiltshire - geograph.org.uk - 3435561.jpg",
+    "w": 4990,
+    "h": 1993,
+    "license": "CC BY-SA 2.0",
+    "artist": "Len Williams",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Clock_Tower%2C_Mere%2C_Wiltshire_-_geograph.org.uk_-_3435561.jpg/1920px-Clock_Tower%2C_Mere%2C_Wiltshire_-_geograph.org.uk_-_3435561.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Clock_Tower,_Mere,_Wiltshire_-_geograph.org.uk_-_3435561.jpg"
+   },
+   {
+    "title": "File:Milestone, Mere, Wiltshire - geograph.org.uk - 3435618.jpg",
+    "w": 2134,
+    "h": 2848,
+    "license": "CC BY-SA 2.0",
+    "artist": "Len Williams",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Milestone%2C_Mere%2C_Wiltshire_-_geograph.org.uk_-_3435618.jpg/1920px-Milestone%2C_Mere%2C_Wiltshire_-_geograph.org.uk_-_3435618.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Milestone,_Mere,_Wiltshire_-_geograph.org.uk_-_3435618.jpg"
+   },
+   {
+    "title": "File:Museum, Mere, Wiltshire - geograph.org.uk - 3435587.jpg",
+    "w": 2134,
+    "h": 2848,
+    "license": "CC BY-SA 2.0",
+    "artist": "Len Williams",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Museum%2C_Mere%2C_Wiltshire_-_geograph.org.uk_-_3435587.jpg/1920px-Museum%2C_Mere%2C_Wiltshire_-_geograph.org.uk_-_3435587.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum,_Mere,_Wiltshire_-_geograph.org.uk_-_3435587.jpg"
+   }
+  ]
  },
  "20-01-0a": {
   "q": "Giza quarry limestone",
@@ -5397,8 +5517,63 @@
   ]
  },
  "20-01-0b": {
-  "q": "Papyrus Jarf A Diary of Merer",
-  "cands": []
+  "q": "Diary of Merer",
+  "cands": [
+   {
+    "title": "File:Cover of the diary of Anne Frank.jpg",
+    "w": 450,
+    "h": 427,
+    "license": "Public domain",
+    "artist": "AnonymousUnknown author",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Cover_of_the_diary_of_Anne_Frank.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cover_of_the_diary_of_Anne_Frank.jpg"
+   },
+   {
+    "title": "File:Diary of Michael Shiner page 60 the white carpenters made the black caulkers quick work.jpg",
+    "w": 400,
+    "h": 552,
+    "license": "Public domain",
+    "artist": "Michael Shiner (1805 -1880 ) Diary, page 60 dated 1835, Collection of the Library of Congress",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Diary_of_Michael_Shiner_page_60_the_white_carpenters_made_the_black_caulkers_quick_work.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Diary_of_Michael_Shiner_page_60_the_white_carpenters_made_the_black_caulkers_quick_work.jpg"
+   },
+   {
+    "title": "File:Khalsa Darbar record of the Sikh Empire, consisting of the daily diary of Fakir Syed Nooruddin.jpg",
+    "w": 1399,
+    "h": 933,
+    "license": "Public domain",
+    "artist": "Unknown scribe [possibly Fakir Syed Nooruddin himself?]. Photographs taken by Tahir Iqbal.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Khalsa_Darbar_record_of_the_Sikh_Empire%2C_consisting_of_the_daily_diary_of_Fakir_Syed_Nooruddin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Khalsa_Darbar_record_of_the_Sikh_Empire,_consisting_of_the_daily_diary_of_Fakir_Syed_Nooruddin.jpg"
+   },
+   {
+    "title": "File:Cover of the diary of Anne Frank 2.jpg",
+    "w": 1225,
+    "h": 1378,
+    "license": "Public domain",
+    "artist": "AnonymousUnknown author",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Cover_of_the_diary_of_Anne_Frank_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cover_of_the_diary_of_Anne_Frank_2.jpg"
+   },
+   {
+    "title": "File:Elizabeth Coatsworth - The Sun's Diary (page 20 crop)B.jpg",
+    "w": 2082,
+    "h": 2061,
+    "license": "Public domain",
+    "artist": "Elizabeth Coatsworth",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_20_crop%29B.jpg/1920px-Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_20_crop%29B.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Coatsworth_-_The_Sun%27s_Diary_(page_20_crop)B.jpg"
+   },
+   {
+    "title": "File:Elizabeth Coatsworth - The Sun's Diary (page 88 crop)B.jpg",
+    "w": 2110,
+    "h": 2108,
+    "license": "Public domain",
+    "artist": "Elizabeth Coatsworth",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_88_crop%29B.jpg/1920px-Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_88_crop%29B.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Coatsworth_-_The_Sun%27s_Diary_(page_88_crop)B.jpg"
+   }
+  ]
  },
  "20-03-0a": {
   "q": "Great Pyramid of Giza blocks close up",
