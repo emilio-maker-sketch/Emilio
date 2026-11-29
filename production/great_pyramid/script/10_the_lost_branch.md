@@ -2,7 +2,7 @@
 
 There is a puzzle in Merer's route. Today the Nile flows several kilometres east of the pyramids. Boats could not sail up to the plateau. So how did Merer's crew deliver stone to the foot of the Great Pyramid?
 > MAP | slow push | map | map | | Map: the Nile today, several kilometres east of the Giza pyramids; distances computed
-> EWS | slow pan | photo | neutral | | The pyramids seen from the green valley to the east [q: Giza pyramids from the Nile valley fields]
+> EWS | slow pan | photo | neutral | | The pyramids seen from the green valley to the east {LT: The Nile valley from the Great Pyramid | early colour photograph} [q: Giza pyramids from the Nile valley fields]
 
 The answer seems to be that the landscape was different. Four and a half thousand years ago, a branch of the Nile, now dried up and buried under modern Cairo, flowed close to the edge of the plateau. Researchers call it the Khufu branch.
 > MAP | slow push | map | map | | Map: the former Khufu branch of the Nile near the Giza plateau and the harbour basins; positions approximate

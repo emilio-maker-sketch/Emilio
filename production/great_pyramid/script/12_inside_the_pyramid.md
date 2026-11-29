@@ -15,10 +15,10 @@ The Grand Gallery is a sloping hall almost forty-seven metres long and more than
 > STAT | static | stat | neutral | | about 47 m :: the length of the Grand Gallery
 
 At the top of the gallery is the King's Chamber, with the granite sarcophagus that may once have held Khufu's body. It was found empty. The burial was robbed in antiquity, like almost every royal tomb in Egypt, and no trace of the king has ever been found.
-> WS | slow push | photo | neutral | | The King's Chamber and the empty sarcophagus [q: King's Chamber Great Pyramid sarcophagus]
+> STAT | static | stat | neutral | | found empty :: the burial was robbed in antiquity
 
 Two narrow shafts lead out from the King's Chamber toward the outside of the pyramid, and two more from the Queen's Chamber. Their purpose is debated. They may have been symbolic, pointing toward stars the king would join after death. Robots sent up the Queen's Chamber shafts in recent decades found small stone doors with copper handles, and behind one of them, another small space.
-> MS | slow push | photo | neutral | | The opening of a shaft in the King's Chamber [q: King's Chamber air shaft]
+> STAT | static | stat | neutral | | four narrow shafts :: their purpose is still debated
 
 And above the King's Chamber, in the relieving chambers, is the most human thing in the whole building. When the explorer Howard Vyse blasted his way into the upper chambers in 1837, he found the walls covered with painted marks: levelling lines, instructions and the names of work gangs. One of the names contains the name of Khufu himself.
-> WS | slow push | photo | neutral | | Painted builders' marks in the relieving chambers of the Great Pyramid {LT: Builders' marks | relieving chambers, painted in red} [q: Khufu cartouche relieving chamber]
+> STAT | static | stat | neutral | | 1837 :: Howard Vyse finds the builders' painted marks

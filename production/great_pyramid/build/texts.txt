@@ -1,0 +1,361 @@
+00-00-0    card         MERER
+00-00-0    card         an inspector of Khufu's reign
+00-00-0    card         his logbook, about 4,500 years old
+00-00-1    lower third  Giza from a balloon | photograph, 1904
+00-00-2    statistic    2013
+00-00-2    statistic    the year the oldest inscribed papyri were found at Wadi al-Jarf
+00-01-0    lower third  The Great Pyramid | Giza, Egypt
+00-02-1    card         THE GREAT PYRAMID
+00-02-1    card         How It Was Really Built
+01-00-1    statistic    about 146 m
+01-00-1    statistic    the original height of the Great Pyramid
+01-00-2    map text     THE GREAT PYRAMID
+01-00-2    map text     original size; schematic
+01-00-2    map text     about 146 m
+01-00-2    map text     about 230 m
+01-01-1    statistic    about 2.3 million
+01-01-1    statistic    blocks, by common estimate
+01-02-0    lower third  A casing stone | from the Great Pyramid, British Museum
+01-04-0    statistic    more than 3,800 years
+01-04-0    statistic    the tallest structure built by humans
+01-04-1    lower third  Lincoln Cathedral | its spire, finished about 1311, has since fallen
+02-01-0    lower third  The Step Pyramid of Djoser | Saqqara, about 2670 BC; modern scaffolding
+02-01-1    map text     THE PYRAMID FIELDS
+02-01-1    map text     west bank of the Nile
+02-01-1    map text     Saqqara
+02-01-1    map text     Dahshur
+02-01-1    map text     Meidum
+02-01-1    map text     Giza
+02-01-1    map text     about 66 km
+02-01-1    map text     Nile
+02-01-1    map text     pyramid site
+02-01-1    map text     positions from map coordinates
+02-02-0    lower third  The pyramid at Meidum | today
+02-03-0    lower third  The Bent Pyramid | Dahshur
+02-03-1    map text     THE BENT PYRAMID
+02-03-1    map text     the angle changes partway up; schematic
+02-03-1    map text     steep lower part
+02-03-1    map text     shallower upper part
+02-03-1    map text     if the steep angle had continued
+02-04-0    lower third  The Red Pyramid | Dahshur
+02-04-1    timeline     c. 2670 BC: Djoser's Step Pyramid
+02-04-1    timeline     c. 2600 BC: Meidum
+02-04-1    timeline     c. 2600 BC: The Bent Pyramid
+02-04-1    timeline     c. 2590 BC: The Red Pyramid
+02-04-1    timeline     c. 2560 BC: The Great Pyramid
+03-00-0    lower third  Khufu | ivory figurine, Egyptian Museum, Cairo
+03-00-1    card         KHUFU
+03-00-1    card         called Cheops by the Greeks
+03-01-0    timeline     c. 2613 BC: Sneferu becomes king
+03-01-0    timeline     c. 2589 BC: Khufu becomes king
+03-01-0    timeline     c. 2566 BC: Khufu dies
+03-01-0    timeline     c. 2558 BC: Khafre becomes king
+03-01-1    lower third  The Turin King List | written about 1,300 years after Khufu
+03-02-1    statistic    about 7.5 cm
+03-02-1    statistic    the only complete statue known of Khufu
+03-02-2    lower third  Flinders Petrie | archaeologist
+03-03-0    lower third  Ankhhaf | Khufu's half-brother, Museum of Fine Arts, Boston
+03-04-0    lower third  The Westcar Papyrus | Egyptian Museum, Berlin
+03-06-0    lower third  A pyramidion | the capstone of a later pyramid
+03-07-0    statistic    a stairway to the sky
+03-07-0    statistic    what the pyramid shape may have meant
+04-00-0    map text     GIZA
+04-00-0    map text     the edge of the desert, west of the Nile
+04-00-0    map text     Giza
+04-00-0    map text     Memphis
+04-00-0    map text     Cairo (modern)
+04-00-0    map text     about 19 km
+04-00-0    map text     Nile
+04-00-0    map text     desert
+04-00-0    map text     valley
+04-00-1    lower third  The Giza plateau | an early aerial photograph
+04-01-1    map text     THE BASE
+04-01-1    map text     about 230 m a side; errors exaggerated; schematic
+04-01-1    map text     N
+04-01-1    map text     S
+04-01-1    map text     W
+04-01-1    map text     E
+04-01-1    map text     almost square
+04-01-1    map text     almost level
+04-01-1    map text     within about 1/15 of a degree of north
+04-02-0    statistic    within about 1/15 of a degree
+04-02-0    statistic    of true north
+04-02-1    map text     FINDING NORTH WITH A SHADOW
+04-02-1    map text     one method, tested by Glen Dash; schematic
+04-02-1    map text     a vertical stick
+04-02-1    map text     tips of the shadow through the day
+04-02-1    map text     east
+04-02-1    map text     west
+04-02-1    map text     on the equinox the tips run almost straight east to west
+04-03-0    lower third  A merkhet | surveying instrument, later period
+04-04-0    map text     A PYRAMID COMPLEX
+04-04-0    map text     Khufu's, simplified; schematic
+04-04-0    map text     the pyramid
+04-04-0    map text     mortuary temple
+04-04-0    map text     causeway
+04-04-0    map text     valley temple
+04-04-0    map text     water
+04-04-0    map text     queens' pyramids
+04-04-0    map text     boat pits
+05-00-1    map text     THE GIZA PLATEAU
+05-00-1    map text     positions approximate; not to scale
+05-00-1    map text     valley floor
+05-00-1    map text     Great Pyramid
+05-00-1    map text     Khafre
+05-00-1    map text     Menkaure
+05-00-1    map text     Sphinx
+05-00-1    map text     main quarry
+05-00-1    map text     Wall of the Crow
+05-00-1    map text     workers' town
+05-00-1    map text     Heit el-Ghurab
+05-01-1    map text     CUTTING A BLOCK
+05-01-1    map text     schematic
+05-01-1    map text     channels cut down around the block
+05-01-1    map text     wedges and levers split it free underneath
+05-03-1    statistic    Tura
+05-03-1    statistic    the source of the fine white casing stone
+05-04-0    map text     STONE FOR THE PYRAMID
+05-04-0    map text     Giza, Tura and Aswan
+05-04-0    map text     Giza
+05-04-0    map text     Tura
+05-04-0    map text     Aswan
+05-04-0    map text     about 680 km
+05-04-0    map text     in a straight line
+05-04-0    map text     Nile
+06-00-0    lower third  A model copper chisel | ancient Egypt
+06-02-0    lower third  A dolerite pounder | Aswan granite quarry, today
+06-03-0    map text     SAWING GRANITE
+06-03-0    map text     the sand does the cutting; schematic
+06-03-0    map text     granite
+06-03-0    map text     copper blade, pushed and pulled
+06-03-0    map text     quartz sand
+06-04-0    statistic    copper, sand and stone
+06-04-0    statistic    the tools that shaped the granite
+07-00-1    map text     GRANITE FROM ASWAN
+07-00-1    map text     carried down the Nile
+07-00-1    map text     Giza
+07-00-1    map text     Aswan
+07-00-1    map text     about 680 km
+07-00-1    map text     in a straight line
+07-00-1    map text     Nile
+07-01-0    lower third  The Unfinished Obelisk | Aswan, a later period
+07-02-1    statistic    almost 700 km
+07-02-1    statistic    from Aswan to Giza in a straight line
+07-03-0    map text     ABOVE THE KING'S CHAMBER
+07-03-0    map text     five relieving chambers; schematic
+07-03-0    map text     King's Chamber
+07-03-0    map text     granite beams
+07-03-0    map text     about 25 to 80 tonnes each
+07-03-0    map text     pointed limestone roof
+07-04-0    statistic    about 25 to 80 tonnes
+07-04-0    statistic    estimated weight of the granite beams
+08-00-0    map text     WADI AL-JARF
+08-00-0    map text     a harbour of Khufu's reign
+08-00-0    map text     Giza
+08-00-0    map text     Wadi al-Jarf
+08-00-0    map text     about 190 km
+08-00-0    map text     Red Sea
+08-00-0    map text     Sinai
+08-00-0    map text     Nile
+08-00-1    lower third  Egypt and the Gulf of Suez | seen from space
+08-01-0    statistic    Wadi al-Jarf
+08-01-0    statistic    a Red Sea harbour from Khufu's reign
+08-02-0    map text     ACROSS THE GULF
+08-02-0    map text     to the mines of Sinai
+08-02-0    map text     Wadi al-Jarf
+08-02-0    map text     Wadi Maghara
+08-02-0    map text     Serabit el-Khadim
+08-02-0    map text     Gulf of Suez
+08-02-0    map text     copper and turquoise
+08-02-0    map text     sea crossing
+08-02-0    map text     routes approximate
+08-03-0    statistic    about 4,500 years
+08-03-0    statistic    the age of the Wadi al-Jarf papyri
+08-04-0    statistic    45 centuries
+08-04-0    statistic    kept by the dry desert air
+09-00-0    card         THE DIARY OF MERER
+09-00-0    card         Papyrus Jarf A and B
+09-01-0    map text     MISSING GRAPHIC
+09-02-0    map text     MERER'S ROUTE
+09-02-0    map text     from Tura to Giza
+09-02-0    map text     Giza
+09-02-0    map text     Tura quarries
+09-02-0    map text     about 16 km in a straight line
+09-02-0    map text     Nile
+09-02-0    map text     Merer's boats with limestone
+09-02-0    map text     route approximate
+09-02-1    lower third  A model boat | from a tomb some centuries later
+09-03-0    statistic    Akhet-Khufu
+09-03-0    statistic    "the Horizon of Khufu", the pyramid's name
+09-03-1    lower third  Ankhhaf | named in the diary as the man in charge
+09-05-0    statistic    boats, the river and a timetable
+09-05-0    statistic    how Merer's stone reached Giza
+10-00-0    map text     THE NILE TODAY
+10-00-0    map text     Giza
+10-00-0    map text     Nile
+10-00-0    map text     about 9 km to the river
+10-00-1    lower third  The Nile valley from the Great Pyramid | early colour photograph
+10-01-0    map text     THE KHUFU BRANCH
+10-01-0    map text     a former arm of the Nile; positions approximate
+10-01-0    map text     Nile today
+10-01-0    map text     desert plateau
+10-01-0    map text     Great Pyramid
+10-01-0    map text     Khufu branch (dried up)
+10-01-0    map text     harbour basin
+10-01-0    map text     causeway
+10-02-0    statistic    2022
+10-02-0    statistic    pollen cores show the Khufu branch was high in the pyramid age
+10-03-0    lower third  The valley temple of Khafre | Giza
+10-04-0    map text     THE STONE'S JOURNEY
+10-04-0    map text     schematic
+10-04-0    map text     by boat
+10-04-0    map text     by sledge, up a prepared track
+10-05-0    statistic    about half
+10-05-0    statistic    the pulling force saved by wetting the sand, in a 2014 experiment
+11-01-0    statistic    no surviving text
+11-01-0    statistic    describes how the blocks were raised
+11-02-0    quote        The pyramid itself was twenty years in the making.
+11-02-0    attribution  Herodotus, Histories 2.124 (translated)
+11-02-1    lower third  Herodotus | Greek historian, 5th century BC
+11-03-0    map text     THEORY 1: A STRAIGHT RAMP
+11-03-0    map text     schematic
+11-03-0    map text     as the pyramid rises,
+11-03-0    map text     the ramp must grow longer
+11-04-0    map text     THEORY 2: A SPIRAL RAMP
+11-04-0    map text     schematic
+11-04-0    map text     a ramp wrapped around the faces
+11-04-0    map text     hides the corners and edges
+11-04-1    map text     THEORY 3: AN INTERNAL RAMP
+11-04-1    map text     proposed by Jean-Pierre Houdin; unproven; schematic
+11-04-1    map text     a tunnel-ramp inside the pyramid,
+11-04-1    map text     zig-zagging upward
+11-05-0    lower third  Hatnub | an alabaster quarry used under Khufu
+11-05-1    map text     THE HATNUB RAMP
+11-05-1    map text     a quarry ramp from Khufu's reign; schematic
+11-05-1    map text     central ramp
+11-05-1    map text     stairs with post holes
+11-05-1    map text     ropes around wooden posts
+11-06-0    lower third  The pyramid of Menkaure | casing left unfinished
+11-07-0    statistic    ramps, sledges, ropes and levers
+11-07-0    statistic    the most likely combination
+12-00-0    lower third  The original entrance | north face
+12-00-1    map text     INSIDE THE GREAT PYRAMID
+12-00-1    map text     north on the left; schematic
+12-00-1    map text     original entrance
+12-00-1    map text     ascending passage
+12-00-1    map text     Grand Gallery
+12-00-1    map text     descending passage
+12-00-1    map text     King's Chamber
+12-00-1    map text     Queen's Chamber
+12-00-1    map text     unfinished chamber
+12-00-1    map text     in the bedrock
+12-01-0    lower third  The visitors' entrance | today
+12-02-0    statistic    the Queen's Chamber
+12-02-0    statistic    a later name; no queen was buried there
+12-03-0    lower third  The Grand Gallery | about 47 m long, over 8 m high
+12-03-1    statistic    about 47 m
+12-03-1    statistic    the length of the Grand Gallery
+13-01-0    map text     THE GIZA PLATEAU
+13-01-0    map text     positions approximate; not to scale
+13-01-0    map text     valley floor
+13-01-0    map text     Great Pyramid
+13-01-0    map text     Khafre
+13-01-0    map text     Menkaure
+13-01-0    map text     Sphinx
+13-01-0    map text     main quarry
+13-01-0    map text     Wall of the Crow
+13-01-0    map text     workers' town
+13-01-0    map text     Heit el-Ghurab
+13-02-0    map text     THE WORKERS' TOWN
+13-02-0    map text     Heit el-Ghurab; schematic, after AERA plans
+13-02-0    map text     gallery blocks (crews?)
+13-02-0    map text     houses of different sizes
+13-02-0    map text     bakeries
+13-02-0    map text     large enclosure
+13-03-0    statistic    1988
+13-03-0    statistic    excavation of the workers' town begins
+13-04-0    statistic    rotating crews
+13-04-0    statistic    workers who came and went in shifts
+14-00-0    lower third  A model bakery and brewery | from a tomb about 600 years later
+14-02-0    statistic    cattle, sheep and goats
+14-02-0    statistic    meat on the menu at Giza
+14-04-0    statistic    a feat of organisation
+14-04-0    statistic    farmers, bakers, boatmen and scribes
+15-00-1    statistic    1990
+15-00-1    statistic    the builders' cemetery is found
+15-01-0    statistic    mud brick below, stone above
+15-01-0    statistic    tombs ranked by status
+15-03-0    statistic    healed fractures
+15-03-0    statistic    injured workers were cared for
+15-03-1    lower third  The Edwin Smith Papyrus | a medical text, about 1600 BC
+16-00-0    quote        They worked in gangs of a hundred thousand men, each gang for three months.
+16-00-0    attribution  Herodotus, Histories 2.124 (translated)
+16-00-1    statistic    100,000
+16-00-1    statistic    the number Herodotus was told, 2,000 years after the fact
+16-01-0    statistic    about 20,000 to 30,000
+16-01-0    statistic    modern estimates of the whole workforce
+16-01-1    map text     WHO BUILT THE PYRAMID
+16-01-1    map text     schematic
+16-01-1    map text     skilled craftsmen
+16-01-1    map text     rotating work crews
+16-01-1    map text     farmers, bakers, brewers, boatmen, scribes
+16-01-1    map text     modern estimates: about 20,000 to 30,000 people in all
+16-02-0    statistic    a few hundred
+16-02-0    statistic    blocks a day, over about twenty years
+16-02-1    map text     THE ARITHMETIC
+16-02-1    map text     rough; schematic
+16-02-1    map text     about 2,300,000 blocks
+16-02-1    map text     ÷ about 20 years
+16-02-1    map text     ÷ 365 days
+16-02-1    map text     ≈ 300 blocks a day
+16-02-1    map text     if work went on every day of the year
+16-03-0    lower third  The flood reaches Giza | photograph, 19th century
+16-03-1    statistic    the flood season
+16-03-1    statistic    when the water came closest to Giza
+17-00-1    statistic    1954
+17-00-1    statistic    Khufu's boat is found
+17-01-0    lower third  Khufu's ship | cedar wood, about 43 m long
+17-01-1    statistic    about 43 m
+17-01-1    statistic    the length of Khufu's ship
+17-03-0    lower third  The Grand Egyptian Museum | Giza
+18-00-1    lower third  The Great Sphinx | Giza
+18-01-0    statistic    1 of 7
+18-01-0    statistic    the only ancient Wonder of the World still standing
+18-01-1    lower third  The pyramids imagined | engraving, 16th century
+18-02-0    lower third  The mosque of Sultan Hassan | Cairo, 14th century
+18-03-0    lower third  The forced entrance | traditionally said to be about AD 820
+18-04-0    lower third  Description de l'Égypte | Napoleon's scholars, about 1809
+19-00-1    card         SCANPYRAMIDS
+19-00-1    card         looking through stone with cosmic rays
+19-01-0    map text     MUON IMAGING
+19-01-0    map text     schematic
+19-01-0    map text     empty space
+19-01-0    map text     muons from cosmic rays
+19-01-0    map text     detector inside the pyramid
+19-01-0    map text     more muons arrive through empty space than through stone
+19-02-0    statistic    at least 30 m
+19-02-0    statistic    the length of the Big Void, announced in 2017
+19-02-1    map text     THE NEW SPACES
+19-02-1    map text     ScanPyramids; positions approximate; schematic
+19-02-1    map text     the Big Void (2017)
+19-02-1    map text     at least 30 m long
+19-02-1    map text     corridor behind the north face
+19-02-1    map text     (2023), about 9 m
+19-02-1    map text     Grand Gallery and
+19-02-1    map text     King's Chamber (known)
+19-03-0    lower third  The chevron blocks | north face
+19-03-1    statistic    about 9 m
+19-03-1    statistic    the hidden corridor confirmed in 2023
+19-04-0    lower third  Luis Alvarez | physicist
+20-00-0    timeline     c. 2560 BC: the Great Pyramid is built
+20-00-0    timeline     c. 450 BC: Herodotus visits Egypt
+20-00-0    timeline     1837: Vyse finds the builders' marks
+20-00-0    timeline     1954: Khufu's boat is found
+20-00-0    timeline     1990: the builders' cemetery is found
+20-00-0    timeline     2013: Merer's diary is found
+20-02-0    statistic    still unknown
+20-02-0    statistic    exactly how the top blocks were raised
+20-03-0    statistic    no evidence
+20-03-0    statistic    for slaves, aliens or a lost civilisation
+20-04-0    lower third  The pyramids at sunset | painting, 19th century
+20-04-1    card         end card (credits)

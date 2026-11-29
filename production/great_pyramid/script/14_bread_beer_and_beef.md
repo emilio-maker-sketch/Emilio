@@ -1,7 +1,7 @@
 # CHAPTER FOURTEEN: BREAD, BEER AND BEEF
 
 How do you feed thousands of workers every day for twenty years? The workers' town gives a detailed answer. Among its first discoveries were bakeries: rooms full of ash and broken bread moulds, where loaves were baked in heavy clay pots set into hot embers.
-> CU | slow push | photo | neutral | | Tomb model of an Egyptian bakery and brewery [q: Egyptian tomb model bakery brewery]
+> CU | slow push | photo | neutral | | Tomb model of an Egyptian bakery and brewery {LT: A model bakery and brewery | from a tomb about 600 years later} [q: Egyptian tomb model bakery brewery]
 
 Bread was the basic food of Egypt, and beer, thick and nourishing, was the basic drink. Both were made from grain, and the state stored grain in enormous quantities to pay its workers. Wages were paid in food.
 > WS | slow push | photo | neutral | | Painting of Egyptian bakers and brewers from a tomb [q: ancient Egyptian painting baking bread]

@@ -15,7 +15,7 @@ The diary names the pyramid itself. It calls it Akhet-Khufu, the Horizon of Khuf
 > WS | slow push | photo | neutral | | Bust of Ankhhaf {LT: Ankhhaf | named in the diary as the man in charge} [q: Bust of Ankhhaf Museum of Fine Arts Boston]
 
 What were they carrying? Limestone from Tura: the fine white stone. Pierre Tallet believes it was for the outer casing of the pyramid, which suggests that by this point, late in the reign, the building was close to completion. The diary does not say so in words. It is an interpretation, but a reasonable one.
-> WS | slow push | photo | neutral | | Fine white Tura limestone casing blocks at Giza [q: Tura limestone casing block Giza]
+> STAT | static | stat | neutral | | Tura limestone :: probably for the outer casing, Tallet thinks
 
 Think about what this means. For centuries, people have argued about how the stone reached Giza. Now we have a document written by one of the men who carried it. His crew did not use magic or lost machines. They used boats, the river and an organised timetable.
 > STAT | static | stat | neutral | | boats, the river and a timetable :: how Merer's stone reached Giza

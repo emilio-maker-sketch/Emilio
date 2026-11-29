@@ -1,7 +1,7 @@
 # CHAPTER ELEVEN: RAISING THE BLOCKS
 
 Here is the biggest question of all. Getting the stone to the foot of the pyramid is one thing. Getting it up to the top, a hundred and forty-six metres into the air, is another. How did they raise the blocks?
-> WS | slow push | photo | warm | | Looking up the face of the Great Pyramid [q: Great Pyramid looking up side]
+> STAT | static | stat | neutral | | 146 metres up :: how were the blocks raised?
 
 The honest answer is that no one knows for certain. No Egyptian text describes the method, and no ramp survives at the Great Pyramid. What we have are clues, and several theories that try to fit them.
 > STAT | static | stat | neutral | | no surviving text :: describes how the blocks were raised

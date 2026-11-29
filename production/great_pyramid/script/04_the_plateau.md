@@ -20,4 +20,4 @@ A pyramid was never built alone. Each one was the centre of a complex. Beside th
 > WS | slow push | photo | neutral | | The remains of Khufu's mortuary temple pavement east of the Great Pyramid [q: Khufu mortuary temple basalt pavement]
 
 The plateau gave the builders one more gift. Its surface sloped down to the east, toward the Nile, where, as we will see, water could reach the foot of the hill. Stone, food and people could arrive by boat. Giza was not just a burial ground. It was a building site with a port.
-> WS | slow push | photo | neutral | | The Giza plateau falling away toward the Nile valley [q: Giza plateau view Nile valley]
+> STAT | static | stat | neutral | | a building site with a port :: stone, food and people arrived by boat

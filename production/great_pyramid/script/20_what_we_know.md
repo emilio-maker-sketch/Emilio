@@ -13,5 +13,5 @@ What the evidence does not support are the popular myths. It was not built by sl
 > STAT | static | stat | neutral | | no evidence :: for slaves, aliens or a lost civilisation
 
 That is the real wonder of the Great Pyramid. Not that it is impossible, but that it was possible: that thousands of ordinary people, with bread, beer, boats and copper tools, organised by scribes who wrote everything down, built a mountain of stone that has outlasted every empire since. And one of them, an inspector named Merer, left us his notes.
-> EWS | slow push | photo | warm | | The Great Pyramid at sunset [q: Great Pyramid of Giza sunset]
+> EWS | slow push | photo | warm | | The Great Pyramid at sunset {LT: The pyramids at sunset | painting, 19th century} [q: Great Pyramid of Giza sunset]
 > CARD | static | card | neutral | | end card

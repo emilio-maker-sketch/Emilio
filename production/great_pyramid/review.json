@@ -394,5 +394,489 @@
    0.9
   ],
   "note": "real photograph, Wikimedia Commons; checked at full size; Middle Kingdom tomb model boat; lower third says it is a later model"
+ },
+ "00-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.2
+  ],
+  "crop": [
+   0,
+   0,
+   1,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Eduard Spelterini balloon photograph of Giza, 1904; lower third says so"
+ },
+ "01-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.65,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; top of Khafre's pyramid with surviving casing"
+ },
+ "03-05-0": {
+  "status": "REJECTED",
+  "note": "19th-century painting at only 500 px; too soft for full screen"
+ },
+ "04-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.45
+  ],
+  "note": "museum photograph; inscribed merkhet with plumb bob, a later period; lower third says later period"
+ },
+ "04-05-0": {
+  "status": "REJECTED",
+  "note": "only 500 px wide"
+ },
+ "06-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.4
+  ],
+  "note": "museum photograph (Fitzwilliam Museum); ancient Egyptian wooden mallet; 960 px, so no detail framings"
+ },
+ "06-03-1": {
+  "status": "REJECTED",
+  "note": "extremely grainy black-and-white frame; the sarcophagus is barely legible"
+ },
+ "09-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.25
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; bust of Ankhhaf in partial profile, MFA Boston (deliberate second view: he is named in the diary)"
+ },
+ "09-04-0": {
+  "status": "REJECTED",
+  "note": "only 500 px wide"
+ },
+ "10-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.35,
+   0.3
+  ],
+  "crop": [
+   0.02,
+   0.03,
+   0.92,
+   0.97
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; early colour lantern slide (Library of Congress): the Nile valley seen from the top of the Great Pyramid; crop removes slide border; lower third says early photograph"
+ },
+ "10-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "colourised electron-microscope image of pollen (Commons, public domain); 960 px, so no detail framings"
+ },
+ "10-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.3
+  ],
+  "crop": [
+   0,
+   0,
+   1,
+   0.6
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; granite pillars of the valley temple of Khafre; crop removes tourists"
+ },
+ "11-00-0": {
+  "status": "REJECTED",
+  "note": "pyramid edge with railings and modern buildings; does not look up the face"
+ },
+ "11-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.35
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Roman copy bust of Herodotus, Palazzo Massimo, Rome"
+ },
+ "11-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.4
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Hatnub alabaster quarry with visitors today"
+ },
+ "11-06-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0,
+   0.1,
+   1,
+   0.85
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; undressed granite casing of Menkaure's pyramid"
+ },
+ "12-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.25
+  ],
+  "crop": [
+   0,
+   0,
+   1,
+   0.75
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; north face of the Great Pyramid with the chevron blocks above the entrance; crop removes most tourists"
+ },
+ "12-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.4
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; visitors climbing to the robbers' entrance today; lower third says today"
+ },
+ "12-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Grand Gallery looking up"
+ },
+ "12-04-0": {
+  "status": "REJECTED",
+  "note": "King's Chamber dominated by two tourists; cropping them out leaves under 900 px"
+ },
+ "12-05-0": {
+  "status": "REJECTED",
+  "note": "only 500 px wide"
+ },
+ "12-06-0": {
+  "status": "REJECTED",
+  "note": "only 500 px wide (a line drawing of the gang names)"
+ },
+ "13-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.3,
+   0.72
+  ],
+  "crop": [
+   0,
+   0.35,
+   1,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Giza pyramids seen from the south; crop removes empty sky"
+ },
+ "13-01-1": {
+  "status": "REJECTED",
+  "note": "only 577 px; too soft"
+ },
+ "14-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.45
+  ],
+  "crop": [
+   0,
+   0.07,
+   1,
+   1
+  ],
+  "note": "museum photograph via Wikimedia Commons; checked at full size; bakery and brewery model from the tomb of Meketre, Middle Kingdom; lower third says it is later"
+ },
+ "14-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.6
+  ],
+  "crop": [
+   0,
+   0.25,
+   1,
+   0.9
+  ],
+  "note": "museum photograph via Wikimedia Commons; checked at full size; bakers from Meketre's model bakery (Metropolitan Museum)"
+ },
+ "14-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.3,
+   0.6
+  ],
+  "note": "museum photograph via Wikimedia Commons; checked at full size; Old Kingdom relief from Saqqara with cattle led by herdsmen"
+ },
+ "14-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "crop": [
+   0.03,
+   0.12,
+   0.98,
+   0.95
+  ],
+  "note": "museum photograph via Wikimedia Commons; checked at full size; Old Kingdom limestone relief of offering bearers"
+ },
+ "14-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "note": "museum photograph via Wikimedia Commons; checked at full size; the Seated Scribe, Louvre, Old Kingdom"
+ },
+ "15-00-0": {
+  "status": "REJECTED",
+  "note": "file title says builders' tombs, but the lit pillared interior with a wooden floor does not match the open-air builders' cemetery; location not confirmed"
+ },
+ "15-02-0": {
+  "status": "REJECTED",
+  "note": "Hawass is a small figure at the edge; cropping to him leaves under 900 px"
+ },
+ "15-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "museum photograph via Wikimedia Commons; checked at full size; Edwin Smith surgical papyrus, about 1600 BC; lower third gives the date"
+ },
+ "15-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "crop": [
+   0,
+   0,
+   1,
+   0.76
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Great Pyramid from the south; crop removes buses and crowds"
+ },
+ "16-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.65,
+   0.4
+  ],
+  "crop": [
+   0,
+   0.12,
+   1,
+   0.9
+  ],
+  "note": "19th-century photograph by Bonfils, \"Village et pyramides pendant l'inondation\"; crop removes the printed caption; lower third gives the date"
+ },
+ "16-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.35
+  ],
+  "crop": [
+   0.18,
+   0.22,
+   0.85,
+   0.85
+  ],
+  "note": "museum photograph; Old Kingdom granite statue of a scribe from Saqqara, Egyptian Museum"
+ },
+ "16-05-0": {
+  "status": "REJECTED",
+  "note": "parked cars and a tourist van fill the foreground; crop leaves too thin a strip"
+ },
+ "17-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.45
+  ],
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; boat-pit area on the south side of the Great Pyramid; crop removes tourists"
+ },
+ "17-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.5
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; Khufu's ship in the Grand Egyptian Museum"
+ },
+ "17-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "crop": [
+   0.2,
+   0.15,
+   1,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; planks and lashings of Khufu's ship in its old museum; crop removes a visitor"
+ },
+ "17-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Grand Staircase atrium of the Grand Egyptian Museum"
+ },
+ "17-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; feluccas on the Nile at sunset, today"
+ },
+ "18-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.35,
+   0.45
+  ],
+  "crop": [
+   0.03,
+   0,
+   0.6,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Sphinx with Khafre's pyramid; crop keeps the left part of the panorama"
+ },
+ "18-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.35,
+   0.4
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Great Sphinx in profile"
+ },
+ "18-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.4
+  ],
+  "note": "16th-century engraving by Philips Galle after Maarten van Heemskerck (Rijksmuseum via Commons); a fanciful image; lower third says so"
+ },
+ "18-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.4
+  ],
+  "crop": [
+   0.05,
+   0,
+   0.95,
+   0.86
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; mosque-madrasa of Sultan Hassan, Cairo; crop removes buses and road signs"
+ },
+ "18-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the north face with the robbers' tunnel entrance below the chevrons"
+ },
+ "18-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.35,
+   0.55
+  ],
+  "note": "engraving from the Description de l'Égypte, A. Vol. V, pl. 9 (Commons, public domain)"
+ },
+ "18-04-1": {
+  "status": "REJECTED",
+  "note": "only 560 px wide"
+ },
+ "19-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "crop": [
+   0,
+   0.05,
+   1,
+   0.62
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Great Pyramid; crop removes a horse carriage"
+ },
+ "19-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; chevron blocks above the original entrance, north face"
+ },
+ "19-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.3
+  ],
+  "note": "portrait photograph of Luis Alvarez (Commons, public domain)"
+ },
+ "19-05-0": {
+  "status": "REJECTED",
+  "note": "early photograph of the Sphinx at dusk; the narration is about the Great Pyramid"
+ },
+ "20-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0,
+   0.28,
+   1,
+   1
+  ],
+  "note": "real photograph, Wikimedia Commons; checked at full size; the Unfinished Obelisk close up, Aswan; crop removes modern posts"
+ },
+ "20-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.45
+  ],
+  "note": "19th-century oil painting of the pyramids at sunset (Commons, public domain); lower third says painting"
  }
 }

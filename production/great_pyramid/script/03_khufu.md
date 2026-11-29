@@ -20,7 +20,7 @@ About a thousand years after his death, Egyptians were still telling stories abo
 > WS | slow push | photo | neutral | | The Westcar Papyrus in the Egyptian Museum, Berlin {LT: The Westcar Papyrus | Egyptian Museum, Berlin} [q: Westcar Papyrus]
 
 A pyramid was not a monument to a king's vanity in the modern sense. It was a machine for eternity. The Egyptians believed that the king, at his death, would join the gods and the sun, and that the safety of the whole country depended on his journey. Building his tomb was a national project, perhaps the largest that Egypt ever undertook. And it began with a choice of site.
-> WS | slow pan | photo | warm | | The sun setting behind the Giza pyramids [q: Giza pyramids sunset]
+> STAT | static | stat | neutral | | a machine for eternity :: the king's journey to join the sun
 
 Why a pyramid at all? The shape had deep meaning. In Egyptian belief, the world began when a mound of earth rose out of the waters of chaos, and the sun god appeared upon it. At Heliopolis, the centre of the sun cult, a sacred stone called the benben stood for that first mound. A pyramid echoed it, and it may also have echoed the slanting rays of the sun breaking through the clouds, a stairway for the king to climb to the sky.
 > WS | slow push | photo | neutral | | A pyramidion capstone in the Egyptian Museum, Cairo {LT: A pyramidion | the capstone of a later pyramid} [q: pyramidion Amenemhat III Egyptian Museum]

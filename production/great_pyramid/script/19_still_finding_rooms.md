@@ -19,4 +19,4 @@ The muon method was not new. In the 1960s, the American physicist Luis Alvarez u
 > MS | slow push | photo | neutral | | Portrait of Luis Alvarez {LT: Luis Alvarez | physicist} [q: Luis Walter Alvarez]
 
 Neither space has been entered, and neither is likely to hold treasure. Both are probably part of how the builders managed the enormous weight above their passages. But they show something important. Even now, after all the theories, the Great Pyramid is still teaching us about the people who built it.
-> WS | slow pan | photo | warm | | The Great Pyramid at dawn [q: Great Pyramid sunrise]
+> STAT | static | stat | neutral | | still teaching us :: about the people who built it

@@ -21,6 +21,10 @@
   "move": "slow pan",
   "grade": "warm",
   "refs": [],
+  "lt": [
+   "Giza from a balloon",
+   "photograph, 1904"
+  ],
   "q": "Kheops-Pyramid Great Pyramid of Giza",
   "desc": "The Great Pyramid of Giza seen from the desert"
  },
@@ -177,8 +181,8 @@
   "grade": "neutral",
   "refs": [],
   "lt": [
-   "Casing stones",
-   "north side, the Great Pyramid"
+   "A casing stone",
+   "from the Great Pyramid, British Museum"
   ],
   "q": "Great Pyramid casing stones",
   "desc": "Surviving casing stones at the base of the Great Pyramid"
@@ -276,7 +280,7 @@
   "refs": [],
   "lt": [
    "The Step Pyramid of Djoser",
-   "Saqqara, about 2670 BC"
+   "Saqqara, about 2670 BC; modern scaffolding"
   ],
   "q": "Djoser step pyramid Saqqara",
   "desc": "The Step Pyramid of Djoser and its enclosure"
@@ -520,13 +524,12 @@
   "chapter": "03_khufu",
   "para": 5,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow pan",
-  "grade": "warm",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
+  "grade": "neutral",
   "refs": [],
-  "q": "Giza pyramids sunset",
-  "desc": "The sun setting behind the Giza pyramids"
+  "desc": "a machine for eternity :: the king's journey to join the sun"
  },
  {
   "id": "03-06-0",
@@ -594,7 +597,7 @@
   "refs": [],
   "lt": [
    "The Giza plateau",
-   "today, with Cairo beside it"
+   "an early aerial photograph"
   ],
   "q": "Giza plateau aerial view",
   "desc": "Aerial view of the Giza plateau and the city beside it"
@@ -695,13 +698,12 @@
   "chapter": "04_the_plateau",
   "para": 5,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "q": "Giza plateau view Nile valley",
-  "desc": "The Giza plateau falling away toward the Nile valley"
+  "desc": "a building site with a port :: stone, food and people arrived by boat"
  },
  {
   "id": "05-00-0",
@@ -814,7 +816,7 @@
   "grade": "neutral",
   "refs": [],
   "lt": [
-   "Copper chisels",
+   "A model copper chisel",
    "ancient Egypt"
   ],
   "q": "ancient Egyptian copper chisel",
@@ -856,6 +858,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "A dolerite pounder",
+   "Aswan granite quarry, today"
+  ],
   "q": "dolerite pounder Aswan",
   "desc": "A dolerite pounding stone from Aswan"
  },
@@ -1043,6 +1049,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Egypt and the Gulf of Suez",
+   "seen from space"
+  ],
   "q": "Gulf of Suez coast desert",
   "desc": "The desert coast of the Gulf of Suez"
  },
@@ -1140,6 +1150,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "A model boat",
+   "from a tomb some centuries later"
+  ],
   "q": "Egyptian model boat Middle Kingdom museum",
   "desc": "Ancient Egyptian model boat from a tomb"
  },
@@ -1177,13 +1191,12 @@
   "chapter": "09_the_diary_of_merer",
   "para": 4,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "q": "Tura limestone casing block Giza",
-  "desc": "Fine white Tura limestone casing blocks at Giza"
+  "desc": "Tura limestone :: probably for the outer casing, Tallet thinks"
  },
  {
   "id": "09-05-0",
@@ -1219,6 +1232,10 @@
   "move": "slow pan",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "The Nile valley from the Great Pyramid",
+   "early colour photograph"
+  ],
   "q": "Giza pyramids from the Nile valley fields",
   "desc": "The pyramids seen from the green valley to the east"
  },
@@ -1305,13 +1322,12 @@
   "chapter": "11_raising_the_blocks",
   "para": 0,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "warm",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
+  "grade": "neutral",
   "refs": [],
-  "q": "Great Pyramid looking up side",
-  "desc": "Looking up the face of the Great Pyramid"
+  "desc": "146 metres up :: how were the blocks raised?"
  },
  {
   "id": "11-01-0",
@@ -1542,43 +1558,36 @@
   "chapter": "12_inside_the_pyramid",
   "para": 4,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "q": "King's Chamber Great Pyramid sarcophagus",
-  "desc": "The King's Chamber and the empty sarcophagus"
+  "desc": "found empty :: the burial was robbed in antiquity"
  },
  {
   "id": "12-05-0",
   "chapter": "12_inside_the_pyramid",
   "para": 5,
   "idx": 0,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "q": "King's Chamber air shaft",
-  "desc": "The opening of a shaft in the King's Chamber"
+  "desc": "four narrow shafts :: their purpose is still debated"
  },
  {
   "id": "12-06-0",
   "chapter": "12_inside_the_pyramid",
   "para": 6,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "lt": [
-   "Builders' marks",
-   "relieving chambers, painted in red"
-  ],
-  "q": "Khufu cartouche relieving chamber",
-  "desc": "Painted builders' marks in the relieving chambers of the Great Pyramid"
+  "desc": "1837 :: Howard Vyse finds the builders' painted marks"
  },
  {
   "id": "13-00-0",
@@ -1668,6 +1677,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "A model bakery and brewery",
+   "from a tomb about 600 years later"
+  ],
   "q": "Egyptian tomb model bakery brewery",
   "desc": "Tomb model of an Egyptian bakery and brewery"
  },
@@ -1793,17 +1806,12 @@
   "chapter": "15_the_builders_tombs",
   "para": 2,
   "idx": 0,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "lt": [
-   "Zahi Hawass",
-   "Egyptologist"
-  ],
-  "q": "Zahi Hawass",
-  "desc": "Portrait of Zahi Hawass"
+  "desc": "buried beside the king :: not slaves, Hawass argued"
  },
  {
   "id": "15-03-0",
@@ -1827,6 +1835,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "The Edwin Smith Papyrus",
+   "a medical text, about 1600 BC"
+  ],
   "q": "Edwin Smith papyrus",
   "desc": "Ancient Egyptian medical papyrus"
  },
@@ -1927,6 +1939,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "The flood reaches Giza",
+   "photograph, 19th century"
+  ],
   "q": "Nile flood Giza pyramids 19th century photograph",
   "desc": "The Nile in flood, an early photograph"
  },
@@ -1960,17 +1976,12 @@
   "chapter": "16_how_many_how_long",
   "para": 5,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow pan",
-  "grade": "warm",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
+  "grade": "neutral",
   "refs": [],
-  "lt": [
-   "The queens' pyramids",
-   "east of the Great Pyramid"
-  ],
-  "q": "Queens pyramids Giza Khufu",
-  "desc": "The queens' pyramids beside the Great Pyramid"
+  "desc": "temples, a causeway, queens' pyramids :: the complex around the king's tomb"
  },
  {
   "id": "17-00-0",
@@ -2121,6 +2132,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "The pyramids imagined",
+   "engraving, 16th century"
+  ],
   "q": "Maarten van Heemskerck pyramids wonders engraving",
   "desc": "Old engraving of the Seven Wonders, the pyramids"
  },
@@ -2134,6 +2149,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "The mosque of Sultan Hassan",
+   "Cairo, 14th century"
+  ],
   "q": "Sultan Hassan mosque Cairo",
   "desc": "Medieval Cairo mosques built partly from reused stone"
  },
@@ -2300,13 +2319,12 @@
   "chapter": "19_still_finding_rooms",
   "para": 5,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow pan",
-  "grade": "warm",
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
+  "grade": "neutral",
   "refs": [],
-  "q": "Great Pyramid sunrise",
-  "desc": "The Great Pyramid at dawn"
+  "desc": "still teaching us :: about the people who built it"
  },
  {
   "id": "20-00-0",
@@ -2367,6 +2385,10 @@
   "move": "slow push",
   "grade": "warm",
   "refs": [],
+  "lt": [
+   "The pyramids at sunset",
+   "painting, 19th century"
+  ],
   "q": "Great Pyramid of Giza sunset",
   "desc": "The Great Pyramid at sunset"
  },

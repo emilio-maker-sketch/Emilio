@@ -13,11 +13,11 @@ And how long did it take? Herodotus said twenty years for the pyramid itself, an
 > DIAGRAM | slow push | diagram | map | | The arithmetic: 2.3 million blocks over about 20 years is a few hundred blocks a day; schematic
 
 The timing of Merer's diary offers a hint about how the year was organised. His entries run from the summer into the autumn: the season of the Nile flood, when the river rose over the fields. Farming stopped, and the water came closest to Giza. That was the best time to move heavy stone by boat, and the time when the most farmers were free to work for the king. The building site probably had a rhythm that followed the river.
-> WS | slow push | photo | neutral | | The Nile in flood, an early photograph [q: Nile flood Giza pyramids 19th century photograph]
+> WS | slow push | photo | neutral | | The Nile in flood, an early photograph {LT: The flood reaches Giza | photograph, 19th century} [q: Nile flood Giza pyramids 19th century photograph]
 > STAT | static | stat | neutral | | the flood season :: when the water came closest to Giza
 
 That sounds impossible until you remember how much of the work was happening at once. Quarrymen cutting new blocks a few hundred metres away. Boats arriving with stone from Tura and Aswan. Teams dragging sledges up ramps. Masons setting blocks on several faces at the same time. It is not one task repeated two million times. It is thousands of people doing many tasks in parallel, organised by scribes who kept records of everything, records like Merer's.
 > WS | slow push | photo | neutral | | Old Kingdom statue of a scribe writing [q: Old Kingdom scribe statue Egyptian Museum]
 
 When the work stopped, the pyramid was finished. Its white casing was polished, and its capstone, perhaps gilded, caught the first light of the sun each morning before the valley below. Khufu was buried inside. And around his pyramid stood a whole complex: temples, a causeway, smaller pyramids for his queens, and something else, buried in pits along its sides.
-> WS | slow pan | photo | warm | | The queens' pyramids beside the Great Pyramid {LT: The queens' pyramids | east of the Great Pyramid} [q: Queens pyramids Giza Khufu]
+> STAT | static | stat | neutral | | temples, a causeway, queens' pyramids :: the complex around the king's tomb
