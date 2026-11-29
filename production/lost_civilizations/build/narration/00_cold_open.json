@@ -1,0 +1,84 @@
+{
+ "id": "00_cold_open",
+ "title": "COLD OPEN",
+ "paras": [
+  {
+   "wav": "build/narration/00_cold_open/00.wav",
+   "dur": 18.308,
+   "sentences": [
+    {
+     "text": "Some civilisations were never forgotten.",
+     "start": 0.0,
+     "end": 2.905
+    },
+    {
+     "text": "Egypt had its pyramids, Rome had its roads, and China kept its own history.",
+     "start": 3.285,
+     "end": 8.681
+    },
+    {
+     "text": "But others vanished so completely that their cities, their languages and even their names disappeared from human memory for thousands of years.",
+     "start": 9.061,
+     "end": 18.308
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/01.wav",
+   "dur": 22.332,
+   "sentences": [
+    {
+     "text": "Then, one by one, they were found again.",
+     "start": 0.0,
+     "end": 2.641
+    },
+    {
+     "text": "A farmer's plough broke into a tomb in Syria.",
+     "start": 3.021,
+     "end": 6.019
+    },
+    {
+     "text": "A Swiss traveller in disguise walked into a hidden valley in Jordan.",
+     "start": 6.399,
+     "end": 10.852
+    },
+    {
+     "text": "Railway builders in British India dug up bricks that were more than four thousand years old.",
+     "start": 11.232,
+     "end": 16.829
+    },
+    {
+     "text": "A German businessman with a copy of Homer started digging into a hill in Turkey.",
+     "start": 17.209,
+     "end": 22.332
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/02.wav",
+   "dur": 20.112,
+   "sentences": [
+    {
+     "text": "This film is about ten of those civilisations: who they were, how they were forgotten, and how archaeology brought them back.",
+     "start": 0.0,
+     "end": 7.888
+    },
+    {
+     "text": "Some of their writing still cannot be read.",
+     "start": 8.268,
+     "end": 11.016
+    },
+    {
+     "text": "Some of the stories told about them were lies.",
+     "start": 11.396,
+     "end": 14.31
+    },
+    {
+     "text": "And in many cases the people living nearby had known the ruins were there all along.",
+     "start": 14.69,
+     "end": 20.112
+    }
+   ]
+  }
+ ]
+}

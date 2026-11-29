@@ -10,14 +10,21 @@ from script_parse import chapters, ROOT
 
 OUT = os.path.join(ROOT, 'build', 'narration')
 VOICE, SPEED, LANG, SR, GAP = 'bm_lewis', 0.92, 'en-gb', 24000, 0.38
-SUBS = [('Khufu', 'Koo-foo'), ('Khafre', 'Kaf-ray'), ('Menkaure', 'Men-kow-ray'), ('Sneferu', 'Sneh-feh-roo'), ('Djoser', 'Djo-ser'), ('Imhotep', 'Im-ho-tep'),
-        ('Saqqara', 'Sa-kah-ra'), ('Meidum', 'May-doom'), ('Dahshur', 'Dah-shoor'), ('Giza', 'Gee-za'), ('Tura', 'Too-ra'), ('Aswan', 'As-wahn'),
-        ('Merer', 'Meh-rer'), ('Ankhhaf', 'Ank-haf'), ('Akhet-Khufu', 'Ah-ket Koo-foo'), ('Ra-shi-Khufu', 'Rah-shee Koo-foo'), ('Wadi al-Jarf', 'Wah-dee al Jarf'),
-        ('Jarf', 'Jarf'), ('Hatnub', 'Hat-noob'), ('Heit el-Ghurab', 'Hait el Goo-rahb'), ('Deir el-Bersha', 'Dair el Ber-sha'), ('Djehutihotep', 'Djeh-hoo-tee-ho-tep'),
-        ('hieratic', 'hy-uh-rat-ik'), ('merkhet', 'mer-ket'), ('Herodotus', 'Heh-rod-o-tus'), ('Cheops', 'Kee-ops'), ('Abydos', 'A-by-dos'),
-        ('Sheisha', 'Shay-sha'), ('Houdin', 'Oo-dan'), ('Moustafa', 'Moos-ta-fa'), ('el-Mallakh', 'el Mal-lak'), ('Hawass', 'Ha-wass'),
-        ('al-Ma\'mun', 'al Mah-moon'), ('benben', 'ben-ben'), ('Heliopolis', 'Hee-lee-op-o-lis'), ('Westcar', 'West-car'), ('Lehner', 'Lay-ner'),
-        ('Gourdon', 'Goor-don'), ('Enmarch', 'En-mark'), ('muons', 'mew-ons'), ('muon', 'mew-on')]
+SUBS = [('Ugarit', 'Oo-ga-reet'), ('Minet el-Beida', 'Mee-net el Bay-da'), ('Ras Shamra', 'Rass Sham-ra'), ('Schaeffer', 'Shef-fer'), ('Ugaritic', 'Oo-ga-rit-ik'),
+        ('Hurrian', 'Hoo-ree-an'), ('Canaanite', 'Kay-nan-ite'), ('Olmecs', 'Ol-meks'), ('Olmec', 'Ol-mek'), ('Melgar', 'Mel-gar'), ('Tuxtla', 'Toosh-tla'),
+        ('San Lorenzo', 'San Lo-ren-zo'), ('La Venta', 'La Ven-ta'), ('Mauch', 'Mowk'), ('Randall-MacIver', 'Randall Mac-Iver'), ('Caton-Thompson', 'Kay-ton Tomson'),
+        ('Shona', 'Show-na'), ('Swahili', 'Swa-hee-lee'), ('Meroitic', 'Meh-ro-it-ik'), ('Meroë', 'Meh-ro-ee'), ('Piye', 'Pee-yeh'), ('Taharqa', 'Ta-har-ka'),
+        ('kandake', 'kan-da-kay'), ('Aksum', 'Ak-soom'), ('Ferlini', 'Fer-lee-nee'), ('Amanishakheto', 'Ah-mah-nee-sha-keh-to'), ('Kush', 'Koosh'),
+        ('Burckhardt', 'Burk-hart'), ('Wadi Musa', 'Wah-dee Moo-sa'), ('Nabataeans', 'Na-ba-tee-ans'), ('Nabataean', 'Na-ba-tee-an'), ('Siq', 'Seek'),
+        ('Oppert', 'Op-pair'), ('Halévy', 'Ah-lay-vee'), ('Telloh', 'Tel-lo'), ('Girsu', 'Geer-soo'), ('Puabi', 'Poo-ah-bee'), ('Uruk', 'Oo-rook'),
+        ('Knossos', 'Kuh-nos-os'), ('Minoans', 'Mi-no-ans'), ('Minoan', 'Mi-no-an'), ('Kalokairinos', 'Ka-lo-kay-ree-nos'), ('Heraklion', 'Heh-rak-lee-on'),
+        ('Phaistos', 'Fes-tos'), ('Malia', 'Ma-lee-a'), ('Zakros', 'Zak-ros'), ('Thera', 'Theer-a'), ('Akrotiri', 'Ak-ro-tee-ree'), ('pithoi', 'pith-oy'),
+        ('Harappa', 'Ha-rap-pa'), ('Harappan', 'Ha-rap-pan'), ('Mohenjo-daro', 'Mo-hen-jo Daa-ro'), ('Sahni', 'Saa-nee'), ('Banerji', 'Ban-er-jee'),
+        ('Lothal', 'Lo-tal'), ('Hittites', 'Hit-tites'), ('Hattusa', 'Hat-too-sa'), ('Boğazköy', 'Bo-az-koy'), ('Winckler', 'Vink-ler'), ('Makridi', 'Mak-ree-dee'),
+        ('Hattusili', 'Hat-too-see-lee'), ('Hrozný', 'Hroz-nee'), ('Bedřich', 'Bed-rzhikh'), ('Kheta', 'Keh-ta'), ('Hatti', 'Hat-tee'), ('Kadesh', 'Kay-desh'),
+        ('Wilusa', 'Wi-loo-sa'), ('Alaksandu', 'A-lak-san-doo'), ('Ahhiyawa', 'Ah-hee-ya-wa'), ('Hisarlık', 'His-ar-lik'), ('Schliemann', 'Shlee-man'),
+        ('Dörpfeld', 'Derp-felt'), ('Blegen', 'Bleg-en'), ('Korfmann', 'Korf-man'), ('Alexandros', 'Al-ex-an-dros'), ('Ilios', 'Ill-ee-os'),
+        ('Achaeans', 'A-kee-ans'), ('Sayce', 'Sayss'), ('Shaeffer', 'Shef-fer')]
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
 def two(n): return ONES[n] if n < 20 else TENS[n // 10] + ('' if n % 10 == 0 else '-' + ONES[n % 10])

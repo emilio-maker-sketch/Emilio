@@ -2518,11 +2518,11 @@
   "para": 0,
   "idx": 0,
   "kind": "timeline",
-  "size": "TIMELINE",
+  "size": "TL",
   "move": "static",
   "grade": "map",
   "refs": [],
-  "desc": "When each civilisation flourished, from Sumer to Great Zimbabwe"
+  "desc": "c. 3000 BC: Sumerian writing ; c. 2600 BC: Indus cities ; c. 2000 BC: Minoan palaces ; c. 1650 BC: the Hittite kingdom ; c. 1300 BC: Ugarit and Troy ; c. 1200 BC: San Lorenzo, Olmec ; c. 744 BC: Kush rules Egypt ; c. 50 AD: Nabataean Petra ; c. 1300 AD: Great Zimbabwe*"
  },
  {
   "id": "11-00-1",
