@@ -327,7 +327,11 @@ def render_segment(task):
     t0 = min(x['start'] for x in items if x['type'] != 'overlay')
     for x in items: x['end'] = x['start'] + x['dur']
     shots = [x for x in items if x['type'] == 'shot']
-    for a, b in zip(shots, shots[1:]): a['end'] = max(a['end'], b['start'] + b['tr'][1])
+    cards = [x for x in items if x['type'] in ('card', 'title')]
+    for a, b in zip(shots, shots[1:]):
+        gap = [c for c in cards if a['start'] < c['start'] <= b['start']]
+        if gap: a['end'] = min(a['end'], gap[0]['start'] + 0.9)   # a title/card covers the gap: the shot before it must not show through as the title fades out
+        else: a['end'] = max(a['end'], b['start'] + b['tr'][1])
     nxt = [x['start'] for x in data['items'] if x['type'] in ('shot', 'card') and x['start'] > t0 and x.get('chapter') != ch]
     t_end = min(nxt) if nxt else data['duration']
     if shots: shots[-1]['end'] = max(shots[-1]['end'], t_end)

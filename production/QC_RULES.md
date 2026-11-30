@@ -83,3 +83,10 @@ Each rule exists because a mistake happened. The tools enforce the rules; the ey
 - Credit only the photos that are actually on screen. `package.py` reads them from the timeline.
 - No still holds longer than about 8 s. When a graphic outlasts its animation, the tail is split into several reframings of the last picture, each kept above 900 source pixels across.
 - `qc.py` also compares file contents, so one picture saved under two names counts as a reuse.
+
+## Added 30 Nov (viewer feedback, Sample H)
+- A shot never reappears after a title or chapter card. The shot before a title ends when the title has faded in. It must not keep running underneath and flash up as the title fades out (fixed in engine2.render_segment).
+- Never reuse the same clip within about a minute, and never under a title right after it was on screen.
+- Don't use AI clips that morph or look fake (e.g. a face appearing out of smooth sand). Prefer real photos or a believable clip.
+- Photos of objects are framed so the whole object is visible; no tight crops of seals or tablets.
+- Chapter openers: 5 s card plus 1.5 s before the narration. Never 10 s or more of music only.
