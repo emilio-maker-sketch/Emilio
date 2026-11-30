@@ -35,6 +35,7 @@ SW, SH = 2304, 1296
 LEAD, GAP = 0.6, 1.4
 CH_LEAD, CARD = 4.0, 6.0
 MAX_HOLD = 8.2
+ENGINE = json.load(open(os.path.join(ROOT, 'film.json'))).get('engine', 1)   # 2 = cinematic engine (tools/engine2.py, tools/cine.py)
 TITLE = tuple(json.load(open(os.path.join(ROOT, 'film.json')))['title'])   # the film's own title card (after the cold open)
 LETTERBOX = ('08_cannae', '16_the_fall')
 GRAPHIC = ('map', 'diagram', 'timeline', 'stat', 'split', 'card', 'quote')
@@ -213,6 +214,7 @@ def plan(_=None):
                 elif s['kind'] in GRAPHIC and du > 15.5 and prev_img and prev_img[4] == (ch, pi) and detail_px(prev_img[0], prev_img[1], 0.7) >= 900:   # reprise only a picture from this same paragraph
                     nr = math.ceil((du - 12.5) / MAX_HOLD); beats = [12.5] + [(du - 12.5) / nr] * nr   # graphic, then detail reprises of the last picture, none longer than MAX_HOLD
                 else: beats = [du]
+                if ENGINE == 2: beats = [du]           # v2 films one picture as one continuous camera path, never re-cut
                 bt = st
                 for bi, bd in enumerate(beats):
                     if bi and s['kind'] in GRAPHIC:
@@ -241,7 +243,10 @@ def plan(_=None):
             t += seg
         if ch.startswith('00') and not title_done:
             tl.append({'type': 'title', 'start': t, 'dur': 7.5, 'chapter': ch}); t += 7.5; prev = None
-    json.dump({'duration': t, 'items': tl}, open(os.path.join(B, 'timeline.json'), 'w'), indent=1)
+    data = {'duration': t, 'items': tl}
+    if ENGINE == 2:
+        import engine2; data = engine2.direct(data)
+    json.dump(data, open(os.path.join(B, 'timeline.json'), 'w'), indent=1)
     with open(os.path.join(B, 'captions.srt'), 'w') as f:
         def ts(x): h, r = divmod(x, 3600); m, s = divmod(r, 60); return f'{int(h):02d}:{int(m):02d}:{s:06.3f}'.replace('.', ',')
         for i, (a, b_, tx) in enumerate(caps, 1): f.write(f'{i}\n{ts(a)} --> {ts(b_)}\n{tx}\n\n')
@@ -860,8 +865,9 @@ def mux(name, chs):
 if __name__ == '__main__':
     cmd, args = sys.argv[1], sys.argv[2:]
     if cmd == 'plan': plan()
-    elif cmd == 'prep': prep(args)
-    elif cmd == 'video': video(args)
-    elif cmd == 'audio': audio()
+    elif cmd == 'prep': (__import__('engine2').prep if ENGINE == 2 else prep)(args)
+    elif cmd == 'video': (__import__('engine2').video if ENGINE == 2 else video)(args)
+    elif cmd == 'audio': (__import__('engine2').audio if ENGINE == 2 else audio)()
+    elif cmd == 'sound': __import__('engine2').sound_design()
     elif cmd == 'mux': mux(args[0], args[1:])
-    elif cmd == 'frames': render_chapter(args[0], [float(x) for x in args[1:]])
+    elif cmd == 'frames': (__import__('engine2').frames if ENGINE == 2 else render_chapter)(args[0], [float(x) for x in args[1:]])
