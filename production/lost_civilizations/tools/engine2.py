@@ -120,7 +120,8 @@ def direct(data):
         if c['type'] == 'card':                     # a reconstruction from later in the chapter, so the opener is not the next shot again
             cands = [y for y in shots if y['chapter'] == c['chapter'] and y['kind'] in ('still', 'vid', 'photo')]
             bg = next((y for y in cands if y['kind'] in ('still', 'vid') and y['start'] > c['start'] + 30), None) or next((y for y in cands if y['start'] > c['start'] + 30), None) or (cands[0] if cands else None)
-        else: bg = next((y for y in reversed(shots) if y['start'] < c['start'] and y['kind'] in ('still', 'photo', 'vid')), None)
+        else: bg = next((y for y in reversed(shots) if y['start'] < c['start'] and y.get('clip') and y['chapter'] == c['chapter']), None) or \
+                   next((y for y in reversed(shots) if y['start'] < c['start'] and y['kind'] in ('still', 'photo', 'vid')), None)   # a moving picture under the title
         if bg: c['bg'] = {'id': bg['id'], 'grade': bg['grade'], 'desc': bg.get('desc', ''), 'clip': bg.get('clip'), 'clip_from': bg['start'], 'clip_dur': bg['dur'] + bg['tr'][1]}
     if STYLE == 'doc':                          # the reference cuts hard on the rhythm of the voice; soft only into and out of graphics
         last_shot = None
@@ -291,7 +292,8 @@ class Title2:
             raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', bg['clip'], '-vf', f'fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}',
                                   '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
             self.clip = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
-            self.speed = min(1.0, len(self.clip) / max(1, (bg['clip_dur'] + it['dur']) * FPS)); self.off = max(0.0, (it['start'] - bg['clip_from']) * FPS * self.speed)   # an opener before its shot starts the clip from the beginning
+            self.speed = min(1.0, len(self.clip) / max(1, (bg['clip_dur'] + it['dur']) * FPS)); self.off = max(0.0, (it['start'] - bg['clip_from']) * FPS * self.speed)
+            if it['type'] == 'title': self.speed = min(1.0, len(self.clip) / (it['dur'] * FPS)); self.off = 0.0   # the film title plays its clip from the start, never a frozen last frame   # an opener before its shot starts the clip from the beginning
         if it['type'] == 'title': self.tt = D.ChapterTitle(E.TITLE[1], E.TITLE[0], big=True) if STYLE == 'doc' else C.TitleText(E.TITLE[1].upper(), E.TITLE[0], (F_CAP, F_SER), big=True)
         elif STYLE == 'doc': self.tt = D.ChapterTitle(it['line1'], E.nice_title(it['line2']))
         else: self.tt = C.TitleText('   '.join(it['line1'].split()), E.nice_title(it['line2']), (F_CAP, F_SER))

@@ -727,12 +727,12 @@
    "dur": 7.5,
    "chapter": "00_cold_open",
    "bg": {
-    "id": "00-03-5",
-    "grade": "neutral",
-    "desc": "Brick walls of Mohenjo-daro during the excavations of 1924",
-    "clip": null,
-    "clip_from": 79.539,
-    "clip_dur": 4.067
+    "id": "00-03-4",
+    "grade": "dusk",
+    "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk",
+    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-00-0.mp4",
+    "clip_from": 74.955,
+    "clip_dur": 5.584
    }
   },
   {
