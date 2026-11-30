@@ -612,14 +612,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-indus-elephant.jpg",
    "crop": [
-    0.28,
+    0.0,
     0.0,
     1.0,
     1.0
    ],
    "focus": [
-    0.72,
-    0.45
+    0.62,
+    0.5
    ],
    "lt": [
     "An Indus seal",
@@ -6361,14 +6361,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-indus-elephant.jpg",
    "crop": [
-    0.28,
+    0.0,
     0.0,
     1.0,
     1.0
    ],
    "focus": [
-    0.72,
-    0.45
+    0.62,
+    0.5
    ],
    "move": "scan",
    "tr": [

@@ -1188,14 +1188,14 @@
  "x-indus-elephant": {
   "status": "VERIFIED",
   "crop": [
-   0.28,
+   0.0,
    0.0,
    1.0,
    1.0
   ],
   "focus": [
-   0.72,
-   0.45
+   0.62,
+   0.5
   ],
   "note": "real photograph, Wikimedia Commons: Indus elephant seal display, Indian Museum Kolkata; cropped to the large impression with the script signs; checked at full size; 30 Nov: crop widened to the whole seal (viewer: too zoomed)"
  },
