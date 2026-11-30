@@ -771,7 +771,7 @@
    "chapter": "00_cold_open",
    "para": 4,
    "start": 94.133,
-   "dur": 5.854,
+   "dur": 3.01,
    "kind": "still",
    "size": "WS",
    "grade": "dawn",
@@ -789,6 +789,34 @@
     0.5
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-01-0.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-04-3",
+   "sid": "00-04-3",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 97.143,
+   "dur": 2.844,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "map",
+   "desc": "Satellite zoom from the eastern Mediterranean onto modern Syria",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/mapcast/syria_coast.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/mapcast/syria_coast.mp4",
    "tone": "explain",
    "anchored": true,
    "lb": 0

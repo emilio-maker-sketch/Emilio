@@ -393,6 +393,20 @@
   "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn, 1928"
  },
  {
+  "id": "00-04-3",
+  "chapter": "00_cold_open",
+  "para": 4,
+  "idx": 3,
+  "kind": "vid",
+  "size": "EWS",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "on the coast of Syria",
+  "src": "build/mapcast/syria_coast.mp4",
+  "desc": "Satellite zoom from the eastern Mediterranean onto modern Syria"
+ },
+ {
   "id": "01-00-0",
   "chapter": "01_ugarit",
   "para": 0,

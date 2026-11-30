@@ -1,0 +1,9 @@
+{
+ "note": "Custom score for the cold open and the Ugarit opener (vidIQ music, generated 30 Nov). Track A's big drop (48.0 s into the track) lands on 'Ten civilisations' at 58.9 s; track B's opening impact (0.5 s in) lands on the film title at 82.6 s.",
+ "until": 124.0,
+ "cues": [
+  {"file": "Score A - Cold open build.mp3", "start": 10.9, "end": 88.0, "gain": 0.72, "fade_in": 2.5, "fade_out": 3.0},
+  {"file": "Score B - Ugarit title.mp3", "start": 82.1, "end": 123.8, "gain": 0.78, "fade_in": 0.05, "fade_out": 3.0}
+ ],
+ "silence": [[26.2, 27.95]]
+}

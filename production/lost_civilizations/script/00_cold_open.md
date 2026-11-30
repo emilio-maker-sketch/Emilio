@@ -35,3 +35,4 @@ This is their story, counting down from number ten. And it begins where that far
 > CARD | static | card | neutral | | TITLE
 > MAP | static | map | map | | The ten civilisations in this film on a map of the Old World and Mesoamerica {src: gfx/00-02-1}
 > WS | slow push | still | dawn | | A farmer with an ox-drawn wooden plough in a field near the sea at dawn, 1928 {src: build/gen/z_00-01-0.png} {in: 2.5} {at: And it begins}
+> EWS | static | vid | map | | Satellite zoom from the eastern Mediterranean onto modern Syria {src: build/mapcast/syria_coast.mp4} {at: on the coast of Syria}
