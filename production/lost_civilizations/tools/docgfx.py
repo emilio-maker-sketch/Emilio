@@ -116,7 +116,7 @@ def _tile(z, x, y):
 def satellite(lon, lat, ppd):
     """RGB canvas sampled from web-mercator satellite tiles. lon: (W,) lat: (H,) in degrees; ppd: canvas pixels per degree."""
     from concurrent.futures import ThreadPoolExecutor
-    z = int(min(10, max(3, math.ceil(math.log2(max(1e-6, ppd) * 360 / 256)))))
+    z = int(min(8, max(3, math.ceil(math.log2(max(1e-6, ppd) * 360 / 256)))))
     n = 2 ** z * 256
     mx = (lon + 180) / 360 * n
     la = np.clip(lat, -85, 85) * math.pi / 180; my = (1 - np.log(np.tan(la) + 1 / np.cos(la)) / math.pi) / 2 * n
