@@ -2,19 +2,27 @@
  "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0",
  "cues": [
   {
-   "file": "Unwritten Return.mp3",
-   "start": 0.0,
-   "end": 101.99,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 3
+   "file": "Score A - Cold open build.mp3",
+   "start": 10.9,
+   "end": 88.0,
+   "gain": 0.72,
+   "fade_in": 2.5,
+   "fade_out": 3.0
+  },
+  {
+   "file": "Score B - Ugarit title.mp3",
+   "start": 82.1,
+   "end": 123.8,
+   "gain": 0.78,
+   "fade_in": 0.05,
+   "fade_out": 3.0
   },
   {
    "file": "Long Note One.mp3",
-   "start": 99.99,
+   "start": 123.0,
    "end": 128.74,
    "gain": 0.8,
-   "fade_in": 3,
+   "fade_in": 3.0,
    "fade_out": 3
   },
   {
@@ -176,14 +184,6 @@
    "gain": 0.8,
    "fade_in": 3,
    "fade_out": 3
-  },
-  {
-   "file": "Despair and Triumph.mp3",
-   "start": 81.106,
-   "end": 97.606,
-   "gain": 0.95,
-   "fade_in": 1.0,
-   "fade_out": 5
   }
  ],
  "sfx": [
@@ -364,13 +364,13 @@
   {
    "file": "waves.wav",
    "start": 94.13,
-   "end": 100.99,
+   "end": 98.14,
    "gain": 0.22
   },
   {
    "file": "wind.wav",
    "start": 94.13,
-   "end": 100.99,
+   "end": 98.14,
    "gain": 0.16
   },
   {
@@ -2289,11 +2289,6 @@
  ],
  "ducks": [
   [
-   27.291,
-   30.457,
-   0.25
-  ],
-  [
    190.37400000000002,
    193.672,
    0.25
@@ -2327,6 +2322,11 @@
    1941.2350000000001,
    1946.1180000000002,
    0.25
+  ],
+  [
+   26.2,
+   27.95,
+   0.0
   ]
  ]
 }
