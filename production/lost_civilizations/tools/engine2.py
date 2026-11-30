@@ -283,7 +283,7 @@ class Title2:
     """Chapter opener / film title over the chapter's first picture (or the picture before the title), moving."""
     def __init__(self, it):
         self.it = it; bg = it.get('bg'); self.plate = None
-        if bg:
+        if bg and not bg.get('clip'):
             z = np.load(os.path.join(E.PREP, bg['id'].replace('#', '_') + '.npz'))
             self.plate = C.Plate(z['img'], z['depth'].astype(np.float32), z['target'], bg['grade'], bg['desc'], 7, sky_ok=bool(re.search(EXTERIOR, bg['desc'].lower())))
             self.atm = C.Atmos(self.plate, bg['grade'], bg['desc'], 'photo', 7)
