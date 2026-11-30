@@ -170,6 +170,10 @@ def plan(_=None):
                          'refs': [], 'desc': '', 'src': last_src[0], 'crop': window(last_src[1], last_src[3], 0.8), 'focus': last_src[3]}]
                 SKIPPED.append((f'{ch[:2]}-{pi:02d}', 'paragraph had no verified picture: reused the previous one, reframed on its subject'))
             # cut points: proportional, then snapped to sentence boundaries
+            for k_, s_ in enumerate(keep):   # a statistic that opens a paragraph sits over that paragraph's own first picture, not the last one
+                if s_['kind'] == 'stat' and k_ == 0:
+                    nx = next((x for x in keep[1:] if x['kind'] in ('still', 'vid', 'photo')), None)
+                    if nx: s_['src'], s_['crop'] = nx['src'], nx.get('crop')
             wts = [(0.5 if s['kind'] == 'stat' and len(keep) > 1 else 1.35) if s['kind'] in GRAPHIC else 0.8 if s['kind'] == 'detail' else 1.0 for s in keep]   # a number reads in a few seconds; pictures carry the rest
             bounds = [lead + x['end'] + 0.12 for x in para['sentences'][:-1]]
             cuts, acc = [], 0.0

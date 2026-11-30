@@ -534,7 +534,7 @@
    "chapter": "01_ugarit",
    "para": 1,
    "start": 123.741,
-   "dur": 4.764,
+   "dur": 7.146,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -557,8 +557,8 @@
    "sid": "01-01-0",
    "chapter": "01_ugarit",
    "para": 1,
-   "start": 128.505,
-   "dur": 4.764,
+   "start": 130.886,
+   "dur": 7.146,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -579,27 +579,6 @@
    "tr": [
     "dissolve",
     0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "01-01-1",
-   "sid": "01-01-1",
-   "chapter": "01_ugarit",
-   "para": 1,
-   "start": 133.268,
-   "dur": 4.764,
-   "kind": "stat",
-   "size": "STAT",
-   "grade": "neutral",
-   "desc": "1929 :: the first excavation season at Ras Shamra",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-01-1.jpg",
-   "bg_grade": "neutral",
-   "move": "drift",
-   "tr": [
-    "focus",
-    0.8
    ]
   },
   {
@@ -644,7 +623,7 @@
    "chapter": "01_ugarit",
    "para": 2,
    "start": 143.632,
-   "dur": 2.938,
+   "dur": 3.078,
    "kind": "vid",
    "size": "EWS",
    "grade": "sea",
@@ -673,32 +652,8 @@
    "sid": "01-02-1",
    "chapter": "01_ugarit",
    "para": 2,
-   "start": 146.57,
-   "dur": 3.174,
-   "kind": "photo",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "The entrance to the royal palace of Ugarit",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-02-1.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "move": "push",
-   "tr": [
-    "dissolve",
-    0.7
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "01-02-2",
-   "sid": "01-02-2",
-   "chapter": "01_ugarit",
-   "para": 2,
-   "start": 149.744,
-   "dur": 5.844,
+   "start": 146.71,
+   "dur": 4.509,
    "kind": "still",
    "size": "MS",
    "grade": "gold",
@@ -709,7 +664,61 @@
     0.5,
     0.45
    ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-02-1#1",
+   "sid": "01-02-1",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 151.219,
+   "dur": 4.509,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "A Bronze Age royal courtyard with a paved floor, a stone well and a colonnade, merchants in long fringed robes bringing jars and bolts of purple cloth to officials, around 1300 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-02-2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.06,
+    0.89,
+    0.8400000000000001
+   ],
    "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-02-2",
+   "sid": "01-02-2",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 155.728,
+   "dur": 5.625,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The entrance to the royal palace of Ugarit",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-02-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
    "tr": [
     "dissolve",
     0.7
@@ -721,8 +730,8 @@
    "sid": "01-02-3",
    "chapter": "01_ugarit",
    "para": 2,
-   "start": 155.588,
-   "dur": 4.329,
+   "start": 161.353,
+   "dur": 2.892,
    "kind": "still",
    "size": "MS",
    "grade": "gold",
@@ -737,36 +746,6 @@
    "tr": [
     "dissolve",
     0.7
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "01-02-3#1",
-   "sid": "01-02-3",
-   "chapter": "01_ugarit",
-   "para": 2,
-   "start": 159.916,
-   "dur": 4.329,
-   "kind": "still",
-   "size": "MS",
-   "grade": "gold",
-   "desc": "Scribes in a Bronze Age palace archive room pressing a reed stylus into soft clay tablets, shelves of tablets behind them, around 1300 BC",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-02-3.png",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.16999999999999998,
-    0.16999999999999998,
-    0.8300000000000001,
-    0.8300000000000001
-   ],
-   "move": "pull",
-   "tr": [
-    "dissolve",
-    0.9
    ]
   },
   {
@@ -963,7 +942,7 @@
    "grade": "neutral",
    "desc": "around 1185 BC :: Ugarit is destroyed",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-04-1.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-05-1.png",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -1221,7 +1200,7 @@
    "grade": "neutral",
    "desc": "1869 :: the first colossal head is published",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-00-1.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-01-0.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -1564,7 +1543,7 @@
    "grade": "neutral",
    "desc": "around 1200 BC :: San Lorenzo flourishes",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_02-03-3.png",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-04-1.jpg",
    "bg_grade": "green",
    "move": "drift",
    "tr": [
@@ -2481,7 +2460,7 @@
    "grade": "neutral",
    "desc": "1980 :: the country takes the name Zimbabwe",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-04-2.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-05-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [
@@ -3246,7 +3225,7 @@
    "grade": "neutral",
    "desc": "4th century AD :: Mero\u00eb declines",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-04-2.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-05-1.jpg",
    "bg_grade": "desert",
    "move": "drift",
    "tr": [
@@ -3823,7 +3802,13 @@
    "grade": "neutral",
    "desc": "106 AD :: Rome annexes the Nabataean kingdom",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_05-03-4.png",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-04-1.jpg",
+   "crop": [
+    0.08,
+    0.18,
+    0.72,
+    0.75
+   ],
    "bg_grade": "gold",
    "move": "drift",
    "tr": [
@@ -3964,7 +3949,7 @@
    "grade": "neutral",
    "desc": "2016 :: a huge buried platform is found by satellite",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-04-2.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-05-1.jpg",
    "bg_grade": "warm",
    "move": "drift",
    "tr": [
@@ -5044,7 +5029,7 @@
    "grade": "neutral",
    "desc": "about 2000 BC :: the first Minoan palaces are built",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-01-2.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_07-02-1.png",
    "bg_grade": "warm",
    "move": "drift",
    "tr": [
@@ -6745,7 +6730,7 @@
    "grade": "neutral",
    "desc": "about 1259 BC :: the Egyptian-Hittite peace treaty",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-02-2.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-03-1.jpg",
    "bg_grade": "neutral",
    "move": "drift",
    "tr": [

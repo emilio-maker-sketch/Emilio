@@ -6,13 +6,12 @@ The farmer's find brought French archaeologists to the coast the very next year,
 
 Under it lay a whole city: Ugarit. It had been a wealthy port, and its name was known from a few Egyptian letters, but its location had been forgotten for more than three thousand years.
 > CU | slow push | photo | neutral | | The corbelled postern gate of Ugarit {src: build/photos/01-01-1.jpg}
-> STAT | static | stat | neutral | | 1929 :: the first excavation season at Ras Shamra
 
 Ugarit had been rich because it sat between empires. Ships from Cyprus, Crete and Egypt came into its harbour. Caravans brought goods from Mesopotamia. Its kings sent tribute to the Hittite king, traded with Egypt and wrote to everyone. Its palace was one of the largest in the Levant, with dozens of rooms, courtyards and a royal archive.
 > EWS | slow push | vid | sea | | A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC {LT: Ugarit's harbour | an AI reconstruction}
-> WS | drift | photo | warm | | The entrance to the royal palace of Ugarit [q: Ugarit royal palace entrance]
-> MS | slow push | still | gold | | A Bronze Age royal courtyard with a paved floor, a stone well and a colonnade, merchants in long fringed robes bringing jars and bolts of purple cloth to officials, around 1300 BC
-> MS | slow push | still | gold | | Scribes in a Bronze Age palace archive room pressing a reed stylus into soft clay tablets, shelves of tablets behind them, around 1300 BC
+> MS | slow push | still | gold | | A Bronze Age royal courtyard with a paved floor, a stone well and a colonnade, merchants in long fringed robes bringing jars and bolts of purple cloth to officials, around 1300 BC {src: build/gen/z_01-02-2.png} {at: Caravans brought}
+> WS | drift | photo | warm | | The entrance to the royal palace of Ugarit {src: build/photos/01-02-1.jpg} {at: Its palace was}
+> MS | slow push | still | gold | | Scribes in a Bronze Age palace archive room pressing a reed stylus into soft clay tablets, shelves of tablets behind them, around 1300 BC {src: build/gen/z_01-02-3.png} {at: and a royal archive}
 
 And it was in those archives that the most important discovery was made. Thousands of clay tablets came out of the ruins, written in at least half a dozen languages. Some were in a script no one had seen before: wedge-shaped cuneiform signs, but only about thirty of them. Within two years of the first finds, scholars had cracked it. It was an alphabet.
 > MS | drift | photo | neutral | | A clay tablet from Ugarit in the Louvre {src: build/photos/01-03-2.jpg}

@@ -263,18 +263,6 @@
   "desc": "The corbelled postern gate of Ugarit"
  },
  {
-  "id": "01-01-1",
-  "chapter": "01_ugarit",
-  "para": 1,
-  "idx": 1,
-  "kind": "stat",
-  "size": "STAT",
-  "move": "static",
-  "grade": "neutral",
-  "refs": [],
-  "desc": "1929 :: the first excavation season at Ras Shamra"
- },
- {
   "id": "01-02-0",
   "chapter": "01_ugarit",
   "para": 2,
@@ -295,25 +283,28 @@
   "chapter": "01_ugarit",
   "para": 2,
   "idx": 1,
-  "kind": "photo",
-  "size": "WS",
-  "move": "drift",
-  "grade": "warm",
+  "kind": "still",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "gold",
   "refs": [],
-  "q": "Ugarit royal palace entrance",
-  "desc": "The entrance to the royal palace of Ugarit"
+  "at": "Caravans brought",
+  "src": "build/gen/z_01-02-2.png",
+  "desc": "A Bronze Age royal courtyard with a paved floor, a stone well and a colonnade, merchants in long fringed robes bringing jars and bolts of purple cloth to officials, around 1300 BC"
  },
  {
   "id": "01-02-2",
   "chapter": "01_ugarit",
   "para": 2,
   "idx": 2,
-  "kind": "still",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "gold",
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
   "refs": [],
-  "desc": "A Bronze Age royal courtyard with a paved floor, a stone well and a colonnade, merchants in long fringed robes bringing jars and bolts of purple cloth to officials, around 1300 BC"
+  "at": "Its palace was",
+  "src": "build/photos/01-02-1.jpg",
+  "desc": "The entrance to the royal palace of Ugarit"
  },
  {
   "id": "01-02-3",
@@ -325,6 +316,8 @@
   "move": "slow push",
   "grade": "gold",
   "refs": [],
+  "at": "and a royal archive",
+  "src": "build/gen/z_01-02-3.png",
   "desc": "Scribes in a Bronze Age palace archive room pressing a reed stylus into soft clay tablets, shelves of tablets behind them, around 1300 BC"
  },
  {
