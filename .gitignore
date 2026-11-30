@@ -71,3 +71,4 @@ production/lost_civilizations/build/*.mp4
 production/lost_civilizations/build/narration/
 production/lost_civilizations/build/fcv/
 production/lost_civilizations/build/finish.sh
+production/*/build/tiles/
