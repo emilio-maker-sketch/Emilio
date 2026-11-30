@@ -10,5 +10,7 @@
   "Real photographs and artworks; reconstructions marked as AI · synthetic narration voice",
   "Music: Kevin MacLeod (incompetech.com), CC BY 4.0"
  ],
- "engine": 2
+ "engine": 2,
+ "style": "doc",
+ "card_dur": 9.0
 }

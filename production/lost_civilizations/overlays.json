@@ -1,0 +1,28 @@
+[
+ {
+  "chapter": "00_cold_open",
+  "para": 0,
+  "at": "Underneath it",
+  "dur": 7.0,
+  "kind": "context",
+  "text": "The tomb was found in 1928 at Minet el-Beida, a bay on the Syrian coast that served as Ugarit's harbour.",
+  "source": "M. Yon, The City of Ugarit at Tell Ras Shamra (2006)"
+ },
+ {
+  "chapter": "00_cold_open",
+  "para": 1,
+  "at": "Then it had burned",
+  "dur": 2.4,
+  "kind": "punch",
+  "text": "Then it had burned."
+ },
+ {
+  "chapter": "01_ugarit",
+  "para": 1,
+  "at": "It had been a wealthy port",
+  "dur": 8.0,
+  "kind": "context",
+  "text": "The Egyptian letters are the Amarna letters, royal correspondence of the 14th century BC; some were written by the king of Ugarit.",
+  "source": "W. Moran, The Amarna Letters (1992); M. Yon (2006)"
+ }
+]

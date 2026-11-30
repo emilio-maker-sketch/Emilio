@@ -12,11 +12,16 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np, cv2
 import edit as E
 import cine as C
+import docstyle as D
 
 W, H, FPS = E.W, E.H, E.FPS
 PIC = ('still', 'vid', 'photo', 'detail', 'footage')
 GFX = ('map', 'diagram', 'timeline')
 F_CAP, F_SER, F_ITA = (os.path.join(E.FONTS, f) for f in (E.CAP, E.SER, E.ITA))
+FILM = json.load(open(os.path.join(E.ROOT, 'film.json')))
+STYLE = FILM.get('style', 'cinema')            # 'doc' = the clean explainer house style of production/REFERENCE_ANALYSIS.md
+FMAPS = json.load(open(os.path.join(E.ROOT, 'flatmaps.json'))) if os.path.exists(os.path.join(E.ROOT, 'flatmaps.json')) else {}
+STAT_FONTS = (D.F_BLACK, D.F_MED) if STYLE == 'doc' else (F_CAP, F_ITA)
 
 TONES = {'tension': r'\b(destroy\w*|burn\w*|enemy|war|collapse|fire|attack\w*|sack\w*|kill\w*|never rebuilt|disaster|fled|invad\w*)\b',
          'discovery': r'\b(found|struck|discover\w*|uncover\w*|cracked|decipher\w*|dug|excavat\w*|realis\w*|announc\w*|turned out|identified|read)\b',
@@ -114,6 +119,26 @@ def direct(data):
             bg = next((y for y in cands if y['kind'] in ('still', 'vid') and y['start'] > c['start'] + 30), None) or next((y for y in cands if y['start'] > c['start'] + 30), None) or (cands[0] if cands else None)
         else: bg = next((y for y in reversed(shots) if y['start'] < c['start'] and y['kind'] in ('still', 'photo', 'vid')), None)
         if bg: c['bg'] = {'id': bg['id'], 'grade': bg['grade'], 'desc': bg.get('desc', ''), 'clip': bg.get('clip'), 'clip_from': bg['start'], 'clip_dur': bg['dur'] + bg['tr'][1]}
+    if STYLE == 'doc':                          # the reference cuts hard on the rhythm of the voice; soft only into and out of graphics
+        last_shot = None
+        for x in shots:
+            k = x['tr'][0]; pk = last_shot['kind'] if last_shot else None
+            if last_shot is None or last_shot['chapter'] != x['chapter']: x['tr'] = ['dissolve', 0.8]
+            elif x['kind'] in GFX or pk in GFX: x['tr'] = ['dissolve', 0.5]
+            elif x['kind'] == 'card': x['tr'] = ['dissolve', 1.0]
+            elif last_in_ch.get(x['chapter']) == x['id']: x['tr'] = ['dissolve', 0.9]
+            else: x['tr'] = ['cut', 0.0]
+            x['lb'] = 0
+            if x['move'] == 'handheld': x['move'] = 'dolly_in'
+            last_shot = x
+        ov = os.path.join(E.ROOT, 'overlays.json')
+        voices = [v for v in items if v['type'] == 'voice']
+        for o in (json.load(open(ov)) if os.path.exists(ov) else []):
+            n = narr.get(o['chapter']); vs = [v for v in voices if v['chapter'] == o['chapter']]
+            if not n or o['para'] >= len(n['paras']) or o['para'] >= len(vs): continue
+            ta = E.word_time(n['paras'][o['para']], o['at'])
+            if ta is None: raise SystemExit(f"overlay anchor {o['at']!r} is not in the narration")
+            out.append(dict(o, type='overlay', id=f"ov-{o['chapter'][:2]}-{o['para']}-{o['kind']}", start=round(vs[o['para']]['start'] + ta - 0.1, 3)))
     data['items'] = sorted(out, key=lambda x: (x['start'], x['type'] != 'card'))
     data['engine'] = 2
     return data
@@ -183,11 +208,14 @@ class Shot2:
                 cb = C.camera2(it['move'], 0.0, it['dur'], self.plate.tgt, self.seed, flat=self.plate.flat)
                 sb = screen_xy(cb, *self.plate.tgt); s = (W / E.SW) * cb['z']
                 self.align = ((sb[0] - sa[0]) / s, (sb[1] - sa[1]) / s, it['tr'][1] + 1.2)
-        if k == 'stat': self.stat = C.StatOverlay(it['desc'].split('::')[0].strip(), (it['desc'].split('::') + [''])[1].strip(), (F_CAP, F_ITA))
+        if k == 'stat': self.stat = C.StatOverlay(it['desc'].split('::')[0].strip(), (it['desc'].split('::') + [''])[1].strip(), STAT_FONTS)
         if it.get('clip'):
             self.clip = self._decode(it['clip'], it.get('clip_in', 0.0), it['dur'] + 1.5)
             self.speed = min(1.0, len(self.clip) / max(1, (it['dur'] + it['tr'][1]) * FPS))   # an AI clip shorter than its shot is slowed, frames blended
-        self.flight = None
+        self.flight = None; self.fmap = None
+        gid = it.get('gfx') or it['sid']
+        if STYLE == 'doc' and k == 'map' and gid in FMAPS:
+            os.makedirs(os.path.join(E.B, 'flatmaps'), exist_ok=True); self.fmap = D.FlatMap(FMAPS[gid], os.path.join(E.B, 'flatmaps', gid + '.png'))
         if k in ('map', 'diagram'):
             self.gfx = E.prime_layers(E.load_gfx(it.get('gfx') or it['sid']))
             if k == 'map':                           # a 3D flight over the map, toward the place it marks
@@ -197,7 +225,7 @@ class Shot2:
                 else: self.flight = ((0.5, 0.5), True)
         if k == 'timeline': self.gfx = E.prime_layers(E.timeline_spec(it['desc']))
         if k == 'card': self.cards = E.text_card(it['desc'], it['id'])
-        if it.get('lt'): self.lt = C.LowerThird(*it['lt'], (F_CAP, F_ITA))
+        if it.get('lt'): self.lt = D.LowerThird2(*it['lt']) if STYLE == 'doc' else C.LowerThird(*it['lt'], (F_CAP, F_ITA))
 
     def _decode(self, path, t0, dur):
         raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t0:.2f}', '-t', f'{dur:.2f}', '-i', path, '-vf',
@@ -220,6 +248,7 @@ class Shot2:
             ch_, cw_ = c.shape[:2]; z = 1.0 + 0.06 * lt
             w_, h_ = int(cw_ / z), int(ch_ / z); x0, y0 = (cw_ - w_) // 2, (ch_ - h_) // 2
             fr = cv2.resize(c[y0:y0 + h_, x0:x0 + w_], (W, H), interpolation=cv2.INTER_AREA).astype(np.float32)
+        elif self.fmap is not None: fr = self.fmap.frame(lt, it['dur'])
         elif self.gfx is not None:
             if k in ('map', 'diagram') and self.flight is not None:
                 can, fixed = gfx_canvas(self.gfx, lt)
@@ -248,7 +277,8 @@ class Title2:
                                   '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
             self.clip = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
             self.speed = min(1.0, len(self.clip) / max(1, (bg['clip_dur'] + it['dur']) * FPS)); self.off = max(0.0, (it['start'] - bg['clip_from']) * FPS * self.speed)   # an opener before its shot starts the clip from the beginning
-        if it['type'] == 'title': self.tt = C.TitleText(E.TITLE[1].upper(), E.TITLE[0], (F_CAP, F_SER), big=True)
+        if it['type'] == 'title': self.tt = D.ChapterTitle(E.TITLE[1], E.TITLE[0], big=True) if STYLE == 'doc' else C.TitleText(E.TITLE[1].upper(), E.TITLE[0], (F_CAP, F_SER), big=True)
+        elif STYLE == 'doc': self.tt = D.ChapterTitle(it['line1'], E.nice_title(it['line2']))
         else: self.tt = C.TitleText('   '.join(it['line1'].split()), E.nice_title(it['line2']), (F_CAP, F_SER))
     def frame(self, t_abs):
         it = self.it; ts = t_abs - it['start']; p = ts / it['dur']
@@ -293,7 +323,7 @@ def render_segment(task):
         return cache[key]
     p = None if only else subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                           '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
-    ovs = {x['id']: x for x in items if x['type'] == 'overlay'}; stat_ov = {}
+    ovs = {x['id']: x for x in items if x['type'] == 'overlay'}; stat_ov = {}; doc_ov = {}; WM = D.Watermark()
     for kf in (only if only else range(k0, k1)):
         t = t0 + kf / FPS
         act = sorted([x for x in items if x['type'] != 'overlay' and x['start'] <= t < x['end']], key=lambda x: x['start'])
@@ -319,17 +349,23 @@ def render_segment(task):
                 fr = get(it).frame(t); a = min(1.0, (t - it['start']) / 0.9, (it['start'] + it['dur'] - t) / 0.9)
                 acc = fr if acc is None else acc * (1 - max(0, a)) + fr * max(0, a)
         if acc is None: acc = np.zeros((H, W, 3), np.float32)
-        for o in ovs.values():
+        for o in [o_ for o_ in ovs.values() if o_.get('kind') == 'stat']:
             host = next((x for x in shots if x['start'] <= o['start'] + 0.01 < x['start'] + x['dur']), None)
             o_in = max(o['start'], host['start'] + host['tr'][1] + 0.2) if host else o['start']   # appear once the picture has arrived
             if o_in <= t < o['start'] + o['dur']:
-                so = stat_ov.setdefault(o['id'], C.StatOverlay(o['desc'].split('::')[0].strip(), (o['desc'].split('::') + [''])[1].strip(), (F_CAP, F_ITA)))
+                so = stat_ov.setdefault(o['id'], C.StatOverlay(o['desc'].split('::')[0].strip(), (o['desc'].split('::') + [''])[1].strip(), STAT_FONTS))
                 pp = (t - o_in) / max(1.0, o['start'] + o['dur'] - o_in); fade = C.sstep((o['start'] + o['dur'] - t) / 0.6)
                 side = 'right' if (host and host.get('lt') and t - host['start'] < 7.4) else 'left'   # keep clear of the lower third
                 acc = acc * (1 - fade) + so.draw(acc.copy(), pp, counted(so.text, pp), side) * fade
         gfx_on = any(x['type'] == 'shot' and x['kind'] in GFX and x['start'] <= t for x in act[-1:])
         lb = 0.0 if gfx_on else lb_at(t, shots)
-        fin = C.finish2(acc, t, lb)
+        if STYLE == 'doc':
+            for o in ovs.values():                   # context cards and punchline titles
+                if o.get('kind') in ('context', 'punch') and o['start'] <= t < o['start'] + o['dur']:
+                    g = doc_ov.setdefault(o['id'], D.ContextCard(o['text'], o['source']) if o['kind'] == 'context' else D.PunchTitle(o['text']))
+                    acc = g.draw(acc, t - o['start'], o['dur'])
+            fin = D.finish_doc(acc, t).astype(np.float32); fin = WM.draw(fin).clip(0, 255).astype(np.uint8)
+        else: fin = C.finish2(acc, t, lb)
         if p is None: cv2.imwrite(os.path.join(E.B, f'test2_{ch}_{t:.1f}.jpg'), cv2.cvtColor(fin, cv2.COLOR_RGB2BGR)); continue
         p.stdin.write(fin.tobytes())
     if p is None: return None

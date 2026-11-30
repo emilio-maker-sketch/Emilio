@@ -45,3 +45,4 @@ Checked 2026-11-29 against standard references; hedged in the script wherever th
 ## Troy
 - Frank Calvert; Schliemann from 1871; "Priam's Treasure" 1873 from Troy II (c. 2500–2300 BC); Dörpfeld, Blegen; Korfmann from 1988 (lower town).
 - Wilusa, Alaksandu treaty (c. 1280 BC), Ahhiyawa (Latacz, *Troy and Homer*, 2004). UNESCO 1998. Iliad c. 8th century BC.
+- Minet el-Beida was the harbour of Ugarit, about a kilometre from the tell (Yon 2006). Ugarit appears in the Amarna letters (14th century BC), including letters from its king (EA 45–49; Moran, *The Amarna Letters*, 1992).

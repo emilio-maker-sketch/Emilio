@@ -679,5 +679,26 @@
  },
  "Harappa | Pakistan, today": {
   "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md (Indus): Harappa, Punjab, Pakistan"
+ },
+ "The tomb was found in 1928 at Minet el-Beida, a bay on the Syrian coast that served as Ugarit's harbour.": {
+  "source": "M. Yon, The City of Ugarit at Tell Ras Shamra (2006)"
+ },
+ "SOURCE: M. Yon, The City of Ugarit at Tell Ras Shamra (2006)": {
+  "source": "source line of a context card"
+ },
+ "Then it had burned.": {
+  "source": "narration, spoken word for word"
+ },
+ "The Egyptian letters are the Amarna letters, royal correspondence of the 14th century BC; some were written by the king of Ugarit.": {
+  "source": "W. Moran, The Amarna Letters (1992); M. Yon (2006)"
+ },
+ "SOURCE: W. Moran, The Amarna Letters (1992); M. Yon (2006)": {
+  "source": "source line of a context card"
+ },
+ "◆  CONTEXT": {
+  "source": "house style label"
+ },
+ "◆ ANCIENT MYSTERIES": {
+  "source": "channel watermark"
  }
 }

@@ -1,5 +1,5 @@
 {
- "duration": 1926.9340000000004,
+ "duration": 1959.9340000000004,
  "items": [
   {
    "type": "shot",
@@ -25,13 +25,13 @@
    ],
    "move": "footage",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-01-0.mp4",
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
@@ -63,13 +63,13 @@
    ],
    "move": "footage",
    "tr": [
-    "depth",
-    1.0
+    "cut",
+    0.0
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-00-0.mp4",
    "tone": "discovery",
    "anchored": true,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -95,12 +95,24 @@
    ],
    "move": "reveal",
    "tr": [
-    "depth",
-    1.0
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": true,
    "lb": 0
+  },
+  {
+   "chapter": "00_cold_open",
+   "para": 0,
+   "at": "Underneath it",
+   "dur": 7.0,
+   "kind": "context",
+   "text": "The tomb was found in 1928 at Minet el-Beida, a bay on the Syrian coast that served as Ugarit's harbour.",
+   "source": "M. Yon, The City of Ugarit at Tell Ras Shamra (2006)",
+   "type": "overlay",
+   "id": "ov-00-0-context",
+   "start": 8.674
   },
   {
    "type": "shot",
@@ -126,8 +138,8 @@
    ],
    "move": "crane",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": true,
@@ -163,12 +175,23 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": true,
    "lb": 0
+  },
+  {
+   "chapter": "00_cold_open",
+   "para": 1,
+   "at": "Then it had burned",
+   "dur": 2.4,
+   "kind": "punch",
+   "text": "Then it had burned.",
+   "type": "overlay",
+   "id": "ov-00-1-punch",
+   "start": 27.891
   },
   {
    "type": "shot",
@@ -190,8 +213,8 @@
    ],
    "move": "track",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": true,
@@ -227,8 +250,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "depth",
-    1.0
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": true,
@@ -254,8 +277,8 @@
    ],
    "move": "reveal",
    "tr": [
-    "depth",
-    1.0
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": true,
@@ -281,8 +304,8 @@
    ],
    "move": "scan",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -314,8 +337,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "depth",
-    1.0
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": true,
@@ -345,13 +368,13 @@
    ],
    "move": "footage",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-00-0.mp4",
    "tone": "discovery",
    "anchored": true,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "title",
@@ -383,8 +406,8 @@
    "gfx": "00-02-1",
    "move": "gfx",
    "tr": [
-    "whip",
-    0.55
+    "dissolve",
+    0.5
    ],
    "tone": "explain",
    "anchored": false,
@@ -399,7 +422,7 @@
   {
    "type": "card",
    "start": 99.987,
-   "dur": 6.0,
+   "dur": 9.0,
    "line1": "NUMBER TEN",
    "line2": "UGARIT",
    "chapter": "01_ugarit",
@@ -408,7 +431,7 @@
     "grade": "sea",
     "desc": "A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC",
     "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-0.mp4",
-    "clip_from": 138.032,
+    "clip_from": 141.032,
     "clip_dur": 10.878
    }
   },
@@ -418,7 +441,7 @@
    "sid": "01-00-0",
    "chapter": "01_ugarit",
    "para": 0,
-   "start": 105.587,
+   "start": 108.587,
    "dur": 10.928,
    "kind": "map",
    "size": "MAP",
@@ -428,8 +451,8 @@
    "gfx": "01-00-2",
    "move": "gfx",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "discovery",
    "anchored": false,
@@ -437,7 +460,7 @@
   },
   {
    "type": "voice",
-   "start": 109.587,
+   "start": 112.587,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/00.wav",
    "chapter": "01_ugarit"
   },
@@ -447,7 +470,7 @@
    "sid": "01-00-1",
    "chapter": "01_ugarit",
    "para": 0,
-   "start": 116.515,
+   "start": 119.515,
    "dur": 7.226,
    "kind": "photo",
    "size": "WS",
@@ -461,8 +484,8 @@
    ],
    "move": "track",
    "tr": [
-    "mapzoom",
-    1.2
+    "dissolve",
+    0.5
    ],
    "tone": "discovery",
    "anchored": true,
@@ -474,7 +497,7 @@
    "sid": "01-01-0",
    "chapter": "01_ugarit",
    "para": 1,
-   "start": 123.741,
+   "start": 126.741,
    "dur": 14.291,
    "kind": "photo",
    "size": "CU",
@@ -488,8 +511,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -497,9 +520,21 @@
   },
   {
    "type": "voice",
-   "start": 124.341,
+   "start": 127.341,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/01.wav",
    "chapter": "01_ugarit"
+  },
+  {
+   "chapter": "01_ugarit",
+   "para": 1,
+   "at": "It had been a wealthy port",
+   "dur": 8.0,
+   "kind": "context",
+   "text": "The Egyptian letters are the Amarna letters, royal correspondence of the 14th century BC; some were written by the king of Ugarit.",
+   "source": "W. Moran, The Amarna Letters (1992); M. Yon (2006)",
+   "type": "overlay",
+   "id": "ov-01-1-context",
+   "start": 130.253
   },
   {
    "type": "shot",
@@ -507,7 +542,7 @@
    "sid": "01-02-0",
    "chapter": "01_ugarit",
    "para": 2,
-   "start": 138.032,
+   "start": 141.032,
    "dur": 8.678,
    "kind": "vid",
    "size": "EWS",
@@ -526,16 +561,16 @@
    ],
    "move": "footage",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 138.632,
+   "start": 141.632,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/02.wav",
    "chapter": "01_ugarit"
   },
@@ -545,7 +580,7 @@
    "sid": "01-02-1",
    "chapter": "01_ugarit",
    "para": 2,
-   "start": 146.71,
+   "start": 149.71,
    "dur": 9.018,
    "kind": "still",
    "size": "MS",
@@ -559,13 +594,13 @@
    ],
    "move": "footage",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-2.mp4",
    "tone": "wonder",
    "anchored": true,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -573,7 +608,7 @@
    "sid": "01-02-2",
    "chapter": "01_ugarit",
    "para": 2,
-   "start": 155.728,
+   "start": 158.728,
    "dur": 5.625,
    "kind": "photo",
    "size": "WS",
@@ -587,8 +622,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": true,
@@ -600,7 +635,7 @@
    "sid": "01-02-3",
    "chapter": "01_ugarit",
    "para": 2,
-   "start": 161.353,
+   "start": 164.353,
    "dur": 2.892,
    "kind": "still",
    "size": "MS",
@@ -614,13 +649,13 @@
    ],
    "move": "footage",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-3.mp4",
    "tone": "wonder",
    "anchored": true,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -628,7 +663,7 @@
    "sid": "01-03-0",
    "chapter": "01_ugarit",
    "para": 3,
-   "start": 164.245,
+   "start": 167.245,
    "dur": 26.62700000000001,
    "kind": "photo",
    "size": "MS",
@@ -642,8 +677,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -651,7 +686,7 @@
   },
   {
    "type": "voice",
-   "start": 164.845,
+   "start": 167.845,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/03.wav",
    "chapter": "01_ugarit"
   },
@@ -660,7 +695,7 @@
    "kind": "stat",
    "id": "01-03-1",
    "chapter": "01_ugarit",
-   "start": 181.316,
+   "start": 184.316,
    "dur": 9.556,
    "desc": "30 :: letters in the Ugaritic cuneiform alphabet"
   },
@@ -670,7 +705,7 @@
    "sid": "01-04-0",
    "chapter": "01_ugarit",
    "para": 4,
-   "start": 190.872,
+   "start": 193.872,
    "dur": 13.082,
    "kind": "photo",
    "size": "CU",
@@ -694,8 +729,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -703,7 +738,7 @@
   },
   {
    "type": "voice",
-   "start": 191.472,
+   "start": 194.472,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/04.wav",
    "chapter": "01_ugarit"
   },
@@ -713,7 +748,7 @@
    "sid": "01-04-1",
    "chapter": "01_ugarit",
    "para": 4,
-   "start": 203.954,
+   "start": 206.954,
    "dur": 10.363,
    "kind": "photo",
    "size": "WS",
@@ -727,8 +762,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": true,
@@ -740,7 +775,7 @@
    "sid": "01-05-1",
    "chapter": "01_ugarit",
    "para": 5,
-   "start": 214.317,
+   "start": 217.317,
    "dur": 14.347999999999992,
    "kind": "still",
    "size": "WS",
@@ -758,26 +793,26 @@
    ],
    "move": "footage",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-05-1.mp4",
    "tone": "tension",
    "anchored": true,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "overlay",
    "kind": "stat",
    "id": "01-05-0",
    "chapter": "01_ugarit",
-   "start": 214.317,
+   "start": 217.317,
    "dur": 6.802,
    "desc": "around 1185 BC :: Ugarit is destroyed"
   },
   {
    "type": "voice",
-   "start": 214.917,
+   "start": 217.917,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/05.wav",
    "chapter": "01_ugarit"
   },
@@ -787,7 +822,7 @@
    "sid": "01-05-2",
    "chapter": "01_ugarit",
    "para": 5,
-   "start": 228.665,
+   "start": 231.665,
    "dur": 10.01,
    "kind": "photo",
    "size": "WS",
@@ -824,7 +859,7 @@
    "sid": "01-05-3",
    "chapter": "01_ugarit",
    "para": 5,
-   "start": 238.675,
+   "start": 241.675,
    "dur": 7.239,
    "kind": "photo",
    "size": "WS",
@@ -838,8 +873,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "tone": "tension",
    "anchored": true,
@@ -847,8 +882,8 @@
   },
   {
    "type": "card",
-   "start": 245.914,
-   "dur": 6.0,
+   "start": 248.914,
+   "dur": 9.0,
    "line1": "NUMBER NINE",
    "line2": "THE OLMECS",
    "chapter": "02_olmecs",
@@ -857,7 +892,7 @@
     "grade": "green",
     "desc": "Ancient Mesoamerican sculptors with stone hammers and abrasives shaping a giant basalt head with a helmet-like headdress, palm-thatched shelter, tropical forest, around 1100 BC",
     "clip": null,
-    "clip_from": 337.61,
+    "clip_from": 343.61,
     "clip_dur": 9.073
    }
   },
@@ -867,7 +902,7 @@
    "sid": "02-00-0",
    "chapter": "02_olmecs",
    "para": 0,
-   "start": 251.514,
+   "start": 257.514,
    "dur": 7.956,
    "kind": "still",
    "size": "WS",
@@ -885,16 +920,16 @@
    ],
    "move": "track",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 255.514,
+   "start": 261.514,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/00.wav",
    "chapter": "02_olmecs"
   },
@@ -904,7 +939,7 @@
    "sid": "02-00-1",
    "chapter": "02_olmecs",
    "para": 0,
-   "start": 259.47,
+   "start": 265.47,
    "dur": 8.717,
    "kind": "photo",
    "size": "MS",
@@ -918,8 +953,8 @@
    ],
    "move": "reveal",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -931,7 +966,7 @@
    "sid": "02-00-2",
    "chapter": "02_olmecs",
    "para": 0,
-   "start": 268.187,
+   "start": 274.187,
    "dur": 9.981,
    "kind": "map",
    "size": "MAP",
@@ -940,8 +975,8 @@
    "beat": 0,
    "move": "gfx",
    "tr": [
-    "whip",
-    0.55
+    "dissolve",
+    0.5
    ],
    "tone": "discovery",
    "anchored": false,
@@ -953,7 +988,7 @@
    "sid": "02-01-1",
    "chapter": "02_olmecs",
    "para": 1,
-   "start": 278.168,
+   "start": 284.168,
    "dur": 24.805999999999973,
    "kind": "photo",
    "size": "WS",
@@ -967,8 +1002,8 @@
    ],
    "move": "explore",
    "tr": [
-    "mapzoom",
-    1.2
+    "dissolve",
+    0.5
    ],
    "tone": "discovery",
    "anchored": true,
@@ -979,13 +1014,13 @@
    "kind": "stat",
    "id": "02-01-0",
    "chapter": "02_olmecs",
-   "start": 278.168,
+   "start": 284.168,
    "dur": 6.304,
    "desc": "1869 :: the first colossal head is published"
   },
   {
    "type": "voice",
-   "start": 278.768,
+   "start": 284.768,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/01.wav",
    "chapter": "02_olmecs"
   },
@@ -995,7 +1030,7 @@
    "sid": "02-02-1",
    "chapter": "02_olmecs",
    "para": 2,
-   "start": 302.974,
+   "start": 308.974,
    "dur": 20.121,
    "kind": "photo",
    "size": "CU",
@@ -1009,8 +1044,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": true,
@@ -1018,7 +1053,7 @@
   },
   {
    "type": "voice",
-   "start": 303.574,
+   "start": 309.574,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/02.wav",
    "chapter": "02_olmecs"
   },
@@ -1028,7 +1063,7 @@
    "sid": "02-03-0",
    "chapter": "02_olmecs",
    "para": 3,
-   "start": 323.095,
+   "start": 329.095,
    "dur": 14.514999999999986,
    "kind": "photo",
    "size": "WS",
@@ -1046,8 +1081,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -1055,7 +1090,7 @@
   },
   {
    "type": "voice",
-   "start": 323.695,
+   "start": 329.695,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/03.wav",
    "chapter": "02_olmecs"
   },
@@ -1064,7 +1099,7 @@
    "kind": "stat",
    "id": "02-03-1",
    "chapter": "02_olmecs",
-   "start": 332.136,
+   "start": 338.136,
    "dur": 5.474,
    "desc": "17 :: colossal heads known today"
   },
@@ -1074,7 +1109,7 @@
    "sid": "02-03-2",
    "chapter": "02_olmecs",
    "para": 3,
-   "start": 337.61,
+   "start": 343.61,
    "dur": 8.273,
    "kind": "still",
    "size": "MS",
@@ -1092,12 +1127,12 @@
    ],
    "move": "reveal",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -1105,7 +1140,7 @@
    "sid": "02-03-3",
    "chapter": "02_olmecs",
    "para": 3,
-   "start": 345.883,
+   "start": 351.883,
    "dur": 8.856,
    "kind": "vid",
    "size": "WS",
@@ -1124,12 +1159,12 @@
    ],
    "move": "footage",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -1137,7 +1172,7 @@
    "sid": "02-04-1",
    "chapter": "02_olmecs",
    "para": 4,
-   "start": 354.739,
+   "start": 360.739,
    "dur": 15.73600000000002,
    "kind": "photo",
    "size": "WS",
@@ -1151,8 +1186,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -1163,13 +1198,13 @@
    "kind": "stat",
    "id": "02-04-0",
    "chapter": "02_olmecs",
-   "start": 354.739,
+   "start": 360.739,
    "dur": 3.891,
    "desc": "around 1200 BC :: San Lorenzo flourishes"
   },
   {
    "type": "voice",
-   "start": 355.339,
+   "start": 361.339,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/04.wav",
    "chapter": "02_olmecs"
   },
@@ -1179,7 +1214,7 @@
    "sid": "02-04-2",
    "chapter": "02_olmecs",
    "para": 4,
-   "start": 370.475,
+   "start": 376.475,
    "dur": 10.491,
    "kind": "still",
    "size": "EWS",
@@ -1197,12 +1232,12 @@
    ],
    "move": "arc",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -1210,7 +1245,7 @@
    "sid": "02-05-0",
    "chapter": "02_olmecs",
    "para": 5,
-   "start": 380.966,
+   "start": 386.966,
    "dur": 14.966,
    "kind": "photo",
    "size": "MS",
@@ -1224,8 +1259,8 @@
    ],
    "move": "explore",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -1233,7 +1268,7 @@
   },
   {
    "type": "voice",
-   "start": 381.566,
+   "start": 387.566,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/05.wav",
    "chapter": "02_olmecs"
   },
@@ -1243,7 +1278,7 @@
    "sid": "02-05-1",
    "chapter": "02_olmecs",
    "para": 5,
-   "start": 395.932,
+   "start": 401.932,
    "dur": 17.57299999999998,
    "kind": "photo",
    "size": "CU",
@@ -1257,8 +1292,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "tone": "discovery",
    "anchored": false,
@@ -1269,14 +1304,14 @@
    "kind": "stat",
    "id": "02-05-2",
    "chapter": "02_olmecs",
-   "start": 405.057,
+   "start": 411.057,
    "dur": 8.448,
    "desc": "around 400 BC :: La Venta is abandoned"
   },
   {
    "type": "card",
-   "start": 413.50499999999994,
-   "dur": 6.0,
+   "start": 419.50499999999994,
+   "dur": 9.0,
    "line1": "NUMBER EIGHT",
    "line2": "GREAT ZIMBABWE",
    "chapter": "03_great_zimbabwe",
@@ -1285,7 +1320,7 @@
     "grade": "gold",
     "desc": "A 19th-century European explorer in a pith helmet standing on rocks above huge ruined dry-stone walls in the African savanna, local guides beside him",
     "clip": null,
-    "clip_from": 464.059,
+    "clip_from": 473.059,
     "clip_dur": 11.095
    }
   },
@@ -1295,7 +1330,7 @@
    "sid": "03-00-0",
    "chapter": "03_great_zimbabwe",
    "para": 0,
-   "start": 419.105,
+   "start": 428.105,
    "dur": 8.81,
    "kind": "photo",
    "size": "EWS",
@@ -1309,8 +1344,8 @@
    ],
    "move": "crane",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "wonder",
    "anchored": false,
@@ -1318,7 +1353,7 @@
   },
   {
    "type": "voice",
-   "start": 423.105,
+   "start": 432.105,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/00.wav",
    "chapter": "03_great_zimbabwe"
   },
@@ -1328,7 +1363,7 @@
    "sid": "03-00-1",
    "chapter": "03_great_zimbabwe",
    "para": 0,
-   "start": 427.915,
+   "start": 436.915,
    "dur": 8.81,
    "kind": "photo",
    "size": "WS",
@@ -1342,8 +1377,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -1355,7 +1390,7 @@
    "sid": "03-00-2",
    "chapter": "03_great_zimbabwe",
    "para": 0,
-   "start": 436.724,
+   "start": 445.724,
    "dur": 11.893,
    "kind": "map",
    "size": "MAP",
@@ -1364,8 +1399,8 @@
    "beat": 0,
    "move": "gfx",
    "tr": [
-    "whip",
-    0.55
+    "dissolve",
+    0.5
    ],
    "tone": "wonder",
    "anchored": false,
@@ -1377,7 +1412,7 @@
    "sid": "03-01-0",
    "chapter": "03_great_zimbabwe",
    "para": 1,
-   "start": 448.617,
+   "start": 457.617,
    "dur": 15.44199999999995,
    "kind": "photo",
    "size": "MS",
@@ -1391,8 +1426,8 @@
    ],
    "move": "explore",
    "tr": [
-    "mapzoom",
-    1.2
+    "dissolve",
+    0.5
    ],
    "tone": "wonder",
    "anchored": false,
@@ -1400,7 +1435,7 @@
   },
   {
    "type": "voice",
-   "start": 449.217,
+   "start": 458.217,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/01.wav",
    "chapter": "03_great_zimbabwe"
   },
@@ -1409,7 +1444,7 @@
    "kind": "stat",
    "id": "03-01-1",
    "chapter": "03_great_zimbabwe",
-   "start": 459.794,
+   "start": 468.794,
    "dur": 4.265,
    "desc": "1871 :: Karl Mauch reaches the ruins"
   },
@@ -1419,7 +1454,7 @@
    "sid": "03-01-2",
    "chapter": "03_great_zimbabwe",
    "para": 1,
-   "start": 464.059,
+   "start": 473.059,
    "dur": 10.295,
    "kind": "still",
    "size": "WS",
@@ -1437,12 +1472,12 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -1450,7 +1485,7 @@
    "sid": "03-02-0",
    "chapter": "03_great_zimbabwe",
    "para": 2,
-   "start": 474.354,
+   "start": 483.354,
    "dur": 19.348000000000013,
    "kind": "photo",
    "size": "CU",
@@ -1464,8 +1499,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -1473,7 +1508,7 @@
   },
   {
    "type": "voice",
-   "start": 474.954,
+   "start": 483.954,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/02.wav",
    "chapter": "03_great_zimbabwe"
   },
@@ -1482,7 +1517,7 @@
    "kind": "stat",
    "id": "03-02-1",
    "chapter": "03_great_zimbabwe",
-   "start": 487.253,
+   "start": 496.253,
    "dur": 6.449,
    "desc": "1929 :: Caton-Thompson confirms an African origin"
   },
@@ -1492,7 +1527,7 @@
    "sid": "03-02-2",
    "chapter": "03_great_zimbabwe",
    "para": 2,
-   "start": 493.702,
+   "start": 502.702,
    "dur": 12.899,
    "kind": "photo",
    "size": "WS",
@@ -1506,8 +1541,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -1519,7 +1554,7 @@
    "sid": "03-03-0",
    "chapter": "03_great_zimbabwe",
    "para": 3,
-   "start": 506.601,
+   "start": 515.601,
    "dur": 12.14,
    "kind": "vid",
    "size": "EWS",
@@ -1538,16 +1573,16 @@
    ],
    "move": "footage",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 507.201,
+   "start": 516.201,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/03.wav",
    "chapter": "03_great_zimbabwe"
   },
@@ -1557,7 +1592,7 @@
    "sid": "03-03-2",
    "chapter": "03_great_zimbabwe",
    "para": 3,
-   "start": 518.741,
+   "start": 527.741,
    "dur": 18.211000000000013,
    "kind": "still",
    "size": "WS",
@@ -1575,19 +1610,19 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "overlay",
    "kind": "stat",
    "id": "03-03-3",
    "chapter": "03_great_zimbabwe",
-   "start": 531.406,
+   "start": 540.406,
    "dur": 5.546,
    "desc": "about 11th to 15th centuries AD :: Great Zimbabwe is built and occupied"
   },
@@ -1597,7 +1632,7 @@
    "sid": "03-04-0",
    "chapter": "03_great_zimbabwe",
    "para": 4,
-   "start": 536.952,
+   "start": 545.952,
    "dur": 6.688,
    "kind": "photo",
    "size": "MS",
@@ -1611,8 +1646,8 @@
    ],
    "move": "arc",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -1620,7 +1655,7 @@
   },
   {
    "type": "voice",
-   "start": 537.552,
+   "start": 546.552,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/04.wav",
    "chapter": "03_great_zimbabwe"
   },
@@ -1630,7 +1665,7 @@
    "sid": "03-04-1",
    "chapter": "03_great_zimbabwe",
    "para": 4,
-   "start": 543.64,
+   "start": 552.64,
    "dur": 5.458,
    "kind": "still",
    "size": "MS",
@@ -1650,12 +1685,12 @@
    ],
    "move": "track",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -1663,7 +1698,7 @@
    "sid": "03-04-2",
    "chapter": "03_great_zimbabwe",
    "para": 4,
-   "start": 549.098,
+   "start": 558.098,
    "dur": 6.073,
    "kind": "photo",
    "size": "CU",
@@ -1677,8 +1712,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -1690,7 +1725,7 @@
    "sid": "03-05-1",
    "chapter": "03_great_zimbabwe",
    "para": 5,
-   "start": 555.171,
+   "start": 564.171,
    "dur": 27.911,
    "kind": "photo",
    "size": "WS",
@@ -1704,8 +1739,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "tone": "mystery",
    "anchored": true,
@@ -1716,20 +1751,20 @@
    "kind": "stat",
    "id": "03-05-0",
    "chapter": "03_great_zimbabwe",
-   "start": 555.171,
+   "start": 564.171,
    "dur": 6.274,
    "desc": "1980 :: the country takes the name Zimbabwe"
   },
   {
    "type": "voice",
-   "start": 555.771,
+   "start": 564.771,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/05.wav",
    "chapter": "03_great_zimbabwe"
   },
   {
    "type": "card",
-   "start": 583.0820000000001,
-   "dur": 6.0,
+   "start": 592.0820000000001,
+   "dur": 9.0,
    "line1": "NUMBER SEVEN",
    "line2": "THE KINGDOM OF KUSH",
    "chapter": "04_kush",
@@ -1738,7 +1773,7 @@
     "grade": "desert",
     "desc": "An ancient Nubian army with archers, chariots and boats moving north along the Nile past palm groves and Egyptian temples, around 728 BC",
     "clip": null,
-    "clip_from": 629.055,
+    "clip_from": 641.055,
     "clip_dur": 9.26
    }
   },
@@ -1748,7 +1783,7 @@
    "sid": "04-00-0",
    "chapter": "04_kush",
    "para": 0,
-   "start": 588.682,
+   "start": 600.682,
    "dur": 15.744,
    "kind": "photo",
    "size": "EWS",
@@ -1766,8 +1801,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "explain",
    "anchored": false,
@@ -1775,7 +1810,7 @@
   },
   {
    "type": "voice",
-   "start": 592.682,
+   "start": 604.682,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/00.wav",
    "chapter": "04_kush"
   },
@@ -1785,7 +1820,7 @@
    "sid": "04-00-1",
    "chapter": "04_kush",
    "para": 0,
-   "start": 604.426,
+   "start": 616.426,
    "dur": 1.83,
    "kind": "photo",
    "size": "WS",
@@ -1803,8 +1838,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": true,
@@ -1816,7 +1851,7 @@
    "sid": "04-00-2",
    "chapter": "04_kush",
    "para": 0,
-   "start": 606.255,
+   "start": 618.255,
    "dur": 3.091,
    "kind": "photo",
    "size": "WS",
@@ -1830,8 +1865,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": true,
@@ -1843,7 +1878,7 @@
    "sid": "04-00-3",
    "chapter": "04_kush",
    "para": 0,
-   "start": 609.346,
+   "start": 621.346,
    "dur": 10.445,
    "kind": "map",
    "size": "MAP",
@@ -1853,8 +1888,8 @@
    "gfx": "04-00-2",
    "move": "gfx",
    "tr": [
-    "whip",
-    0.55
+    "dissolve",
+    0.5
    ],
    "tone": "explain",
    "anchored": true,
@@ -1866,7 +1901,7 @@
    "sid": "04-01-0",
    "chapter": "04_kush",
    "para": 1,
-   "start": 619.791,
+   "start": 631.791,
    "dur": 9.263999999999896,
    "kind": "photo",
    "size": "MS",
@@ -1880,8 +1915,8 @@
    ],
    "move": "arc",
    "tr": [
-    "mapzoom",
-    1.2
+    "dissolve",
+    0.5
    ],
    "tone": "explain",
    "anchored": false,
@@ -1889,7 +1924,7 @@
   },
   {
    "type": "voice",
-   "start": 620.391,
+   "start": 632.391,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/01.wav",
    "chapter": "04_kush"
   },
@@ -1898,7 +1933,7 @@
    "kind": "stat",
    "id": "04-01-1",
    "chapter": "04_kush",
-   "start": 625.251,
+   "start": 637.251,
    "dur": 3.804,
    "desc": "about 744 to 656 BC :: Kushite kings rule Egypt"
   },
@@ -1908,7 +1943,7 @@
    "sid": "04-01-2",
    "chapter": "04_kush",
    "para": 1,
-   "start": 629.055,
+   "start": 641.055,
    "dur": 7.06,
    "kind": "still",
    "size": "EWS",
@@ -1926,12 +1961,12 @@
    ],
    "move": "track",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -1939,7 +1974,7 @@
    "sid": "04-01-3",
    "chapter": "04_kush",
    "para": 1,
-   "start": 636.115,
+   "start": 648.115,
    "dur": 6.53,
    "kind": "photo",
    "size": "CU",
@@ -1953,8 +1988,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -1966,7 +2001,7 @@
    "sid": "04-02-0",
    "chapter": "04_kush",
    "para": 2,
-   "start": 642.645,
+   "start": 654.645,
    "dur": 10.138,
    "kind": "vid",
    "size": "EWS",
@@ -1985,16 +2020,16 @@
    ],
    "move": "footage",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 643.245,
+   "start": 655.245,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/02.wav",
    "chapter": "04_kush"
   },
@@ -2004,7 +2039,7 @@
    "sid": "04-02-1",
    "chapter": "04_kush",
    "para": 2,
-   "start": 652.783,
+   "start": 664.783,
    "dur": 2.925,
    "kind": "photo",
    "size": "WS",
@@ -2018,8 +2053,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": true,
@@ -2031,7 +2066,7 @@
    "sid": "04-02-2",
    "chapter": "04_kush",
    "para": 2,
-   "start": 655.708,
+   "start": 667.708,
    "dur": 10.186,
    "kind": "still",
    "size": "MS",
@@ -2045,12 +2080,12 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": true,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -2058,7 +2093,7 @@
    "sid": "04-02-3",
    "chapter": "04_kush",
    "para": 2,
-   "start": 665.895,
+   "start": 677.895,
    "dur": 6.252,
    "kind": "photo",
    "size": "MS",
@@ -2072,8 +2107,8 @@
    ],
    "move": "rack",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": true,
@@ -2085,7 +2120,7 @@
    "sid": "04-03-0",
    "chapter": "04_kush",
    "para": 3,
-   "start": 672.147,
+   "start": 684.147,
    "dur": 21.791999999999916,
    "kind": "photo",
    "size": "CU",
@@ -2099,8 +2134,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": false,
@@ -2108,7 +2143,7 @@
   },
   {
    "type": "voice",
-   "start": 672.747,
+   "start": 684.747,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/03.wav",
    "chapter": "04_kush"
   },
@@ -2117,7 +2152,7 @@
    "kind": "stat",
    "id": "04-03-1",
    "chapter": "04_kush",
-   "start": 686.675,
+   "start": 698.675,
    "dur": 7.264,
    "desc": "1909 :: Griffith deciphers the sounds of Meroitic"
   },
@@ -2127,7 +2162,7 @@
    "sid": "04-03-2",
    "chapter": "04_kush",
    "para": 3,
-   "start": 693.94,
+   "start": 705.94,
    "dur": 14.528,
    "kind": "photo",
    "size": "MS",
@@ -2141,8 +2176,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": false,
@@ -2154,7 +2189,7 @@
    "sid": "04-04-0",
    "chapter": "04_kush",
    "para": 4,
-   "start": 708.468,
+   "start": 720.468,
    "dur": 15.836000000000013,
    "kind": "photo",
    "size": "MS",
@@ -2168,8 +2203,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -2177,7 +2212,7 @@
   },
   {
    "type": "voice",
-   "start": 709.068,
+   "start": 721.068,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/04.wav",
    "chapter": "04_kush"
   },
@@ -2186,7 +2221,7 @@
    "kind": "stat",
    "id": "04-04-1",
    "chapter": "04_kush",
-   "start": 720.182,
+   "start": 732.182,
    "dur": 4.122,
    "desc": "1834 :: Ferlini breaks into the pyramids"
   },
@@ -2196,7 +2231,7 @@
    "sid": "04-04-2",
    "chapter": "04_kush",
    "para": 4,
-   "start": 724.304,
+   "start": 736.304,
    "dur": 10.557,
    "kind": "photo",
    "size": "WS",
@@ -2210,8 +2245,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -2223,7 +2258,7 @@
    "sid": "04-05-2",
    "chapter": "04_kush",
    "para": 5,
-   "start": 734.861,
+   "start": 746.861,
    "dur": 26.045999999999996,
    "kind": "photo",
    "size": "EWS",
@@ -2237,8 +2272,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "tone": "wonder",
    "anchored": true,
@@ -2249,20 +2284,20 @@
    "kind": "stat",
    "id": "04-05-0",
    "chapter": "04_kush",
-   "start": 734.861,
+   "start": 746.861,
    "dur": 10.88,
    "desc": "4th century AD :: Mero\u00eb declines"
   },
   {
    "type": "voice",
-   "start": 735.461,
+   "start": 747.461,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/05.wav",
    "chapter": "04_kush"
   },
   {
    "type": "card",
-   "start": 760.9070000000003,
-   "dur": 6.0,
+   "start": 772.9070000000003,
+   "dur": 9.0,
    "line1": "NUMBER SIX",
    "line2": "THE NABATAEANS OF PETRA",
    "chapter": "05_petra",
@@ -2271,7 +2306,7 @@
     "grade": "gold",
     "desc": "A long camel caravan loaded with sacks of incense entering a city of rock-cut tomb facades in red sandstone cliffs, merchants in robes, around 50 AD",
     "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/05-02-0.mp4",
-    "clip_from": 825.625,
+    "clip_from": 840.625,
     "clip_dur": 14.104
    }
   },
@@ -2281,7 +2316,7 @@
    "sid": "05-00-0",
    "chapter": "05_petra",
    "para": 0,
-   "start": 766.507,
+   "start": 781.507,
    "dur": 9.584,
    "kind": "still",
    "size": "WS",
@@ -2299,16 +2334,16 @@
    ],
    "move": "track",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "explain",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 770.507,
+   "start": 785.507,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/00.wav",
    "chapter": "05_petra"
   },
@@ -2318,7 +2353,7 @@
    "sid": "05-00-1",
    "chapter": "05_petra",
    "para": 0,
-   "start": 776.091,
+   "start": 791.091,
    "dur": 7.604,
    "kind": "photo",
    "size": "CU",
@@ -2332,8 +2367,8 @@
    ],
    "move": "rack",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -2345,7 +2380,7 @@
    "sid": "05-00-2",
    "chapter": "05_petra",
    "para": 0,
-   "start": 783.695,
+   "start": 798.695,
    "dur": 14.92,
    "kind": "map",
    "size": "MAP",
@@ -2354,8 +2389,8 @@
    "beat": 0,
    "move": "gfx",
    "tr": [
-    "whip",
-    0.55
+    "dissolve",
+    0.5
    ],
    "tone": "explain",
    "anchored": false,
@@ -2367,7 +2402,7 @@
    "sid": "05-01-0",
    "chapter": "05_petra",
    "para": 1,
-   "start": 798.615,
+   "start": 813.615,
    "dur": 10.804,
    "kind": "photo",
    "size": "WS",
@@ -2381,8 +2416,8 @@
    ],
    "move": "crane",
    "tr": [
-    "mapzoom",
-    1.2
+    "dissolve",
+    0.5
    ],
    "tone": "wonder",
    "anchored": false,
@@ -2390,7 +2425,7 @@
   },
   {
    "type": "voice",
-   "start": 799.215,
+   "start": 814.215,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/01.wav",
    "chapter": "05_petra"
   },
@@ -2400,7 +2435,7 @@
    "sid": "05-01-1",
    "chapter": "05_petra",
    "para": 1,
-   "start": 809.419,
+   "start": 824.419,
    "dur": 16.206000000000017,
    "kind": "photo",
    "size": "EWS",
@@ -2414,8 +2449,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -2426,7 +2461,7 @@
    "kind": "stat",
    "id": "05-01-2",
    "chapter": "05_petra",
-   "start": 818.447,
+   "start": 833.447,
    "dur": 7.178,
    "desc": "1812 :: Burckhardt reaches Petra"
   },
@@ -2436,7 +2471,7 @@
    "sid": "05-02-0",
    "chapter": "05_petra",
    "para": 2,
-   "start": 825.625,
+   "start": 840.625,
    "dur": 13.004,
    "kind": "vid",
    "size": "WS",
@@ -2455,16 +2490,16 @@
    ],
    "move": "footage",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 826.225,
+   "start": 841.225,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/02.wav",
    "chapter": "05_petra"
   },
@@ -2474,7 +2509,7 @@
    "sid": "05-02-1",
    "chapter": "05_petra",
    "para": 2,
-   "start": 838.629,
+   "start": 853.629,
    "dur": 13.004,
    "kind": "photo",
    "size": "MS",
@@ -2488,8 +2523,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -2501,7 +2536,7 @@
    "sid": "05-03-0",
    "chapter": "05_petra",
    "para": 3,
-   "start": 851.633,
+   "start": 866.633,
    "dur": 5.862,
    "kind": "photo",
    "size": "CU",
@@ -2515,8 +2550,8 @@
    ],
    "move": "arc",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -2524,7 +2559,7 @@
   },
   {
    "type": "voice",
-   "start": 852.233,
+   "start": 867.233,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/03.wav",
    "chapter": "05_petra"
   },
@@ -2534,7 +2569,7 @@
    "sid": "05-03-1",
    "chapter": "05_petra",
    "para": 3,
-   "start": 857.495,
+   "start": 872.495,
    "dur": 6.052000000000021,
    "kind": "still",
    "size": "MS",
@@ -2548,19 +2583,19 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "overlay",
    "kind": "stat",
    "id": "05-03-2",
    "chapter": "05_petra",
-   "start": 860.947,
+   "start": 875.947,
    "dur": 2.6,
    "desc": "perhaps 20,000 :: people living at Petra at its height"
   },
@@ -2570,7 +2605,7 @@
    "sid": "05-03-3",
    "chapter": "05_petra",
    "para": 3,
-   "start": 863.547,
+   "start": 878.547,
    "dur": 4.385,
    "kind": "photo",
    "size": "EWS",
@@ -2584,8 +2619,8 @@
    ],
    "move": "arc",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -2597,7 +2632,7 @@
    "sid": "05-03-4",
    "chapter": "05_petra",
    "para": 3,
-   "start": 867.932,
+   "start": 882.932,
    "dur": 4.657,
    "kind": "still",
    "size": "WS",
@@ -2615,12 +2650,12 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -2628,7 +2663,7 @@
    "sid": "05-04-1",
    "chapter": "05_petra",
    "para": 4,
-   "start": 872.589,
+   "start": 887.589,
    "dur": 16.942999999999984,
    "kind": "photo",
    "size": "CU",
@@ -2648,8 +2683,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -2660,13 +2695,13 @@
    "kind": "stat",
    "id": "05-04-0",
    "chapter": "05_petra",
-   "start": 872.589,
+   "start": 887.589,
    "dur": 5.443,
    "desc": "106 AD :: Rome annexes the Nabataean kingdom"
   },
   {
    "type": "voice",
-   "start": 873.189,
+   "start": 888.189,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/04.wav",
    "chapter": "05_petra"
   },
@@ -2676,7 +2711,7 @@
    "sid": "05-04-2",
    "chapter": "05_petra",
    "para": 4,
-   "start": 889.532,
+   "start": 904.532,
    "dur": 11.102,
    "kind": "photo",
    "size": "WS",
@@ -2690,8 +2725,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -2703,7 +2738,7 @@
    "sid": "05-05-1",
    "chapter": "05_petra",
    "para": 5,
-   "start": 900.634,
+   "start": 915.634,
    "dur": 21.119999999999955,
    "kind": "photo",
    "size": "EWS",
@@ -2717,8 +2752,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "tone": "discovery",
    "anchored": false,
@@ -2729,20 +2764,20 @@
    "kind": "stat",
    "id": "05-05-0",
    "chapter": "05_petra",
-   "start": 900.634,
+   "start": 915.634,
    "dur": 6.223,
    "desc": "2016 :: a huge buried platform is found by satellite"
   },
   {
    "type": "voice",
-   "start": 901.234,
+   "start": 916.234,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/05.wav",
    "chapter": "05_petra"
   },
   {
    "type": "card",
-   "start": 921.7540000000002,
-   "dur": 6.0,
+   "start": 936.7540000000002,
+   "dur": 9.0,
    "line1": "NUMBER FIVE",
    "line2": "THE SUMERIANS",
    "chapter": "06_sumerians",
@@ -2751,7 +2786,7 @@
     "grade": "gold",
     "desc": "A Mesopotamian scribe with a shaved head sitting cross-legged, pressing a reed stylus into a soft clay tablet, more tablets drying in the sun, around 2400 BC",
     "clip": null,
-    "clip_from": 976.356,
+    "clip_from": 994.356,
     "clip_dur": 14.59
    }
   },
@@ -2761,7 +2796,7 @@
    "sid": "06-00-0",
    "chapter": "06_sumerians",
    "para": 0,
-   "start": 927.354,
+   "start": 945.354,
    "dur": 7.242,
    "kind": "vid",
    "size": "EWS",
@@ -2780,16 +2815,16 @@
    ],
    "move": "footage",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 931.354,
+   "start": 949.354,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/00.wav",
    "chapter": "06_sumerians"
   },
@@ -2799,7 +2834,7 @@
    "sid": "06-00-1",
    "chapter": "06_sumerians",
    "para": 0,
-   "start": 934.596,
+   "start": 952.596,
    "dur": 9.531,
    "kind": "photo",
    "size": "CU",
@@ -2813,8 +2848,8 @@
    ],
    "move": "scan",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -2826,7 +2861,7 @@
    "sid": "06-00-2",
    "chapter": "06_sumerians",
    "para": 0,
-   "start": 944.127,
+   "start": 962.127,
    "dur": 13.645,
    "kind": "map",
    "size": "MAP",
@@ -2835,8 +2870,8 @@
    "beat": 0,
    "move": "gfx",
    "tr": [
-    "whip",
-    0.55
+    "dissolve",
+    0.5
    ],
    "tone": "wonder",
    "anchored": false,
@@ -2848,7 +2883,7 @@
    "sid": "06-01-0",
    "chapter": "06_sumerians",
    "para": 1,
-   "start": 957.772,
+   "start": 975.772,
    "dur": 18.583999999999946,
    "kind": "photo",
    "size": "MS",
@@ -2862,8 +2897,8 @@
    ],
    "move": "explore",
    "tr": [
-    "mapzoom",
-    1.2
+    "dissolve",
+    0.5
    ],
    "tone": "mystery",
    "anchored": false,
@@ -2871,7 +2906,7 @@
   },
   {
    "type": "voice",
-   "start": 958.372,
+   "start": 976.372,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/01.wav",
    "chapter": "06_sumerians"
   },
@@ -2880,7 +2915,7 @@
    "kind": "stat",
    "id": "06-01-1",
    "chapter": "06_sumerians",
-   "start": 968.552,
+   "start": 986.552,
    "dur": 7.804,
    "desc": "about 2000 BC :: Sumerian is no longer spoken"
   },
@@ -2890,7 +2925,7 @@
    "sid": "06-01-2",
    "chapter": "06_sumerians",
    "para": 1,
-   "start": 976.356,
+   "start": 994.356,
    "dur": 12.39,
    "kind": "still",
    "size": "MS",
@@ -2908,12 +2943,12 @@
    ],
    "move": "explore",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -2921,8 +2956,8 @@
    "sid": "06-02-0",
    "chapter": "06_sumerians",
    "para": 2,
-   "start": 988.746,
-   "dur": 31.922000000000025,
+   "start": 1006.746,
+   "dur": 31.921999999999912,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -2935,8 +2970,8 @@
    ],
    "move": "explore",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -2944,7 +2979,7 @@
   },
   {
    "type": "voice",
-   "start": 989.346,
+   "start": 1007.346,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/02.wav",
    "chapter": "06_sumerians"
   },
@@ -2953,7 +2988,7 @@
    "kind": "stat",
    "id": "06-02-1",
    "chapter": "06_sumerians",
-   "start": 999.923,
+   "start": 1017.923,
    "dur": 20.745,
    "desc": "1869 :: Oppert names the Sumerian language"
   },
@@ -2963,7 +2998,7 @@
    "sid": "06-03-0",
    "chapter": "06_sumerians",
    "para": 3,
-   "start": 1020.668,
+   "start": 1038.668,
    "dur": 11.677,
    "kind": "photo",
    "size": "WS",
@@ -2977,8 +3012,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -2986,7 +3021,7 @@
   },
   {
    "type": "voice",
-   "start": 1021.268,
+   "start": 1039.268,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/03.wav",
    "chapter": "06_sumerians"
   },
@@ -2996,7 +3031,7 @@
    "sid": "06-03-1",
    "chapter": "06_sumerians",
    "para": 3,
-   "start": 1032.345,
+   "start": 1050.345,
    "dur": 12.562999999999874,
    "kind": "photo",
    "size": "MS",
@@ -3010,8 +3045,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3022,7 +3057,7 @@
    "kind": "stat",
    "id": "06-03-2",
    "chapter": "06_sumerians",
-   "start": 1040.07,
+   "start": 1058.07,
    "dur": 4.838,
    "desc": "about 1,800 :: graves in the Royal Cemetery at Ur"
   },
@@ -3032,7 +3067,7 @@
    "sid": "06-03-3",
    "chapter": "06_sumerians",
    "para": 3,
-   "start": 1044.908,
+   "start": 1062.908,
    "dur": 9.696,
    "kind": "still",
    "size": "WS",
@@ -3050,12 +3085,12 @@
    ],
    "move": "arc",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -3063,7 +3098,7 @@
    "sid": "06-04-0",
    "chapter": "06_sumerians",
    "para": 4,
-   "start": 1054.604,
+   "start": 1072.604,
    "dur": 7.371,
    "kind": "photo",
    "size": "MS",
@@ -3077,8 +3112,8 @@
    ],
    "move": "track",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -3086,7 +3121,7 @@
   },
   {
    "type": "voice",
-   "start": 1055.204,
+   "start": 1073.204,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/04.wav",
    "chapter": "06_sumerians"
   },
@@ -3096,7 +3131,7 @@
    "sid": "06-04-1",
    "chapter": "06_sumerians",
    "para": 4,
-   "start": 1061.975,
+   "start": 1079.975,
    "dur": 6.479,
    "kind": "photo",
    "size": "CU",
@@ -3110,8 +3145,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -3123,7 +3158,7 @@
    "sid": "06-04-2",
    "chapter": "06_sumerians",
    "para": 4,
-   "start": 1068.454,
+   "start": 1086.454,
    "dur": 8.264,
    "kind": "photo",
    "size": "MS",
@@ -3137,8 +3172,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -3150,7 +3185,7 @@
    "sid": "06-05-0",
    "chapter": "06_sumerians",
    "para": 5,
-   "start": 1076.718,
+   "start": 1094.718,
    "dur": 8.516,
    "kind": "photo",
    "size": "EWS",
@@ -3164,8 +3199,8 @@
    ],
    "move": "crane",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -3173,7 +3208,7 @@
   },
   {
    "type": "voice",
-   "start": 1077.318,
+   "start": 1095.318,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/05.wav",
    "chapter": "06_sumerians"
   },
@@ -3183,7 +3218,7 @@
    "sid": "06-05-1",
    "chapter": "06_sumerians",
    "para": 5,
-   "start": 1085.234,
+   "start": 1103.234,
    "dur": 10.793,
    "kind": "still",
    "size": "WS",
@@ -3201,12 +3236,12 @@
    ],
    "move": "arc",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -3214,7 +3249,7 @@
    "sid": "06-05-2",
    "chapter": "06_sumerians",
    "para": 5,
-   "start": 1096.027,
+   "start": 1114.027,
    "dur": 7.582,
    "kind": "photo",
    "size": "CU",
@@ -3228,8 +3263,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "thennow",
-    2.2
+    "dissolve",
+    0.9
    ],
    "tone": "wonder",
    "anchored": false,
@@ -3237,8 +3272,8 @@
   },
   {
    "type": "card",
-   "start": 1103.6090000000004,
-   "dur": 6.0,
+   "start": 1121.6090000000004,
+   "dur": 9.0,
    "line1": "NUMBER FOUR",
    "line2": "THE MINOANS",
    "chapter": "07_minoans",
@@ -3247,7 +3282,7 @@
     "grade": "sea",
     "desc": "Bronze Age Minoan merchant ships with oars and a single square sail decorated with painted designs sailing into a harbour on Crete, around 1600 BC",
     "clip": null,
-    "clip_from": 1167.247,
+    "clip_from": 1188.247,
     "clip_dur": 18.13699999999996
    }
   },
@@ -3257,7 +3292,7 @@
    "sid": "07-00-0",
    "chapter": "07_minoans",
    "para": 0,
-   "start": 1109.209,
+   "start": 1130.209,
    "dur": 9.332,
    "kind": "photo",
    "size": "MS",
@@ -3271,8 +3306,8 @@
    ],
    "move": "rack",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "wonder",
    "anchored": false,
@@ -3280,7 +3315,7 @@
   },
   {
    "type": "voice",
-   "start": 1113.209,
+   "start": 1134.209,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/00.wav",
    "chapter": "07_minoans"
   },
@@ -3290,7 +3325,7 @@
    "sid": "07-00-1",
    "chapter": "07_minoans",
    "para": 0,
-   "start": 1118.541,
+   "start": 1139.541,
    "dur": 12.599,
    "kind": "map",
    "size": "MAP",
@@ -3299,8 +3334,8 @@
    "beat": 0,
    "move": "gfx",
    "tr": [
-    "whip",
-    0.55
+    "dissolve",
+    0.5
    ],
    "tone": "wonder",
    "anchored": false,
@@ -3312,7 +3347,7 @@
    "sid": "07-00-2",
    "chapter": "07_minoans",
    "para": 0,
-   "start": 1131.14,
+   "start": 1152.14,
    "dur": 4.666,
    "kind": "stat",
    "size": "STAT",
@@ -3323,8 +3358,8 @@
    "bg_grade": "neutral",
    "move": "track",
    "tr": [
-    "mapzoom",
-    1.2
+    "dissolve",
+    0.5
    ],
    "tone": "wonder",
    "anchored": false,
@@ -3336,7 +3371,7 @@
    "sid": "07-01-0",
    "chapter": "07_minoans",
    "para": 1,
-   "start": 1135.806,
+   "start": 1156.806,
    "dur": 10.48,
    "kind": "photo",
    "size": "WS",
@@ -3350,8 +3385,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3359,7 +3394,7 @@
   },
   {
    "type": "voice",
-   "start": 1136.406,
+   "start": 1157.406,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/01.wav",
    "chapter": "07_minoans"
   },
@@ -3369,7 +3404,7 @@
    "sid": "07-01-1",
    "chapter": "07_minoans",
    "para": 1,
-   "start": 1146.286,
+   "start": 1167.286,
    "dur": 10.48,
    "kind": "photo",
    "size": "CU",
@@ -3387,8 +3422,8 @@
    ],
    "move": "reveal",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3400,7 +3435,7 @@
    "sid": "07-01-2",
    "chapter": "07_minoans",
    "para": 1,
-   "start": 1156.767,
+   "start": 1177.767,
    "dur": 10.48,
    "kind": "photo",
    "size": "MS",
@@ -3414,8 +3449,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3427,7 +3462,7 @@
    "sid": "07-02-1",
    "chapter": "07_minoans",
    "para": 2,
-   "start": 1167.247,
+   "start": 1188.247,
    "dur": 15.93699999999996,
    "kind": "still",
    "size": "WS",
@@ -3441,25 +3476,25 @@
    ],
    "move": "explore",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "overlay",
    "kind": "stat",
    "id": "07-02-0",
    "chapter": "07_minoans",
-   "start": 1167.247,
+   "start": 1188.247,
    "dur": 4.069,
    "desc": "about 2000 BC :: the first Minoan palaces are built"
   },
   {
    "type": "voice",
-   "start": 1167.847,
+   "start": 1188.847,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/02.wav",
    "chapter": "07_minoans"
   },
@@ -3469,7 +3504,7 @@
    "sid": "07-02-2",
    "chapter": "07_minoans",
    "para": 2,
-   "start": 1183.184,
+   "start": 1204.184,
    "dur": 10.624,
    "kind": "vid",
    "size": "EWS",
@@ -3488,12 +3523,12 @@
    ],
    "move": "footage",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -3501,7 +3536,7 @@
    "sid": "07-03-0",
    "chapter": "07_minoans",
    "para": 3,
-   "start": 1193.808,
+   "start": 1214.808,
    "dur": 6.87,
    "kind": "photo",
    "size": "MS",
@@ -3515,8 +3550,8 @@
    ],
    "move": "rack",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -3524,7 +3559,7 @@
   },
   {
    "type": "voice",
-   "start": 1194.408,
+   "start": 1215.408,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/03.wav",
    "chapter": "07_minoans"
   },
@@ -3534,7 +3569,7 @@
    "sid": "07-03-1",
    "chapter": "07_minoans",
    "para": 3,
-   "start": 1200.678,
+   "start": 1221.678,
    "dur": 5.12,
    "kind": "still",
    "size": "WS",
@@ -3552,12 +3587,12 @@
    ],
    "move": "arc",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -3565,7 +3600,7 @@
    "sid": "07-03-2",
    "chapter": "07_minoans",
    "para": 3,
-   "start": 1205.798,
+   "start": 1226.798,
    "dur": 8.011,
    "kind": "photo",
    "size": "CU",
@@ -3579,8 +3614,8 @@
    ],
    "move": "rack",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -3592,7 +3627,7 @@
    "sid": "07-03-3",
    "chapter": "07_minoans",
    "para": 3,
-   "start": 1213.809,
+   "start": 1234.809,
    "dur": 7.479,
    "kind": "photo",
    "size": "MS",
@@ -3606,8 +3641,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -3619,7 +3654,7 @@
    "sid": "07-04-0",
    "chapter": "07_minoans",
    "para": 4,
-   "start": 1221.288,
+   "start": 1242.288,
    "dur": 18.073000000000093,
    "kind": "photo",
    "size": "CU",
@@ -3633,8 +3668,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3642,7 +3677,7 @@
   },
   {
    "type": "voice",
-   "start": 1221.888,
+   "start": 1242.888,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/04.wav",
    "chapter": "07_minoans"
   },
@@ -3651,7 +3686,7 @@
    "kind": "stat",
    "id": "07-04-1",
    "chapter": "07_minoans",
-   "start": 1231.981,
+   "start": 1252.981,
    "dur": 7.38,
    "desc": "1952 :: Linear B is deciphered; Linear A still is not"
   },
@@ -3661,7 +3696,7 @@
    "sid": "07-04-2",
    "chapter": "07_minoans",
    "para": 4,
-   "start": 1239.361,
+   "start": 1260.361,
    "dur": 10.846,
    "kind": "photo",
    "size": "MS",
@@ -3675,8 +3710,8 @@
    ],
    "move": "scan",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3688,7 +3723,7 @@
    "sid": "07-05-0",
    "chapter": "07_minoans",
    "para": 5,
-   "start": 1250.207,
+   "start": 1271.207,
    "dur": 9.589,
    "kind": "photo",
    "size": "EWS",
@@ -3704,10 +3739,10 @@
     "Santorini",
     "the caldera left by the eruption, today"
    ],
-   "move": "handheld",
+   "move": "dolly_in",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "tension",
    "anchored": false,
@@ -3715,7 +3750,7 @@
   },
   {
    "type": "voice",
-   "start": 1250.807,
+   "start": 1271.807,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/05.wav",
    "chapter": "07_minoans"
   },
@@ -3725,7 +3760,7 @@
    "sid": "07-05-1",
    "chapter": "07_minoans",
    "para": 5,
-   "start": 1259.796,
+   "start": 1280.796,
    "dur": 6.071,
    "kind": "still",
    "size": "WS",
@@ -3748,7 +3783,7 @@
    ],
    "tone": "tension",
    "anchored": true,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -3756,7 +3791,7 @@
    "sid": "07-05-2",
    "chapter": "07_minoans",
    "para": 5,
-   "start": 1265.867,
+   "start": 1286.867,
    "dur": 4.104,
    "kind": "photo",
    "size": "WS",
@@ -3768,7 +3803,7 @@
     0.5,
     0.5
    ],
-   "move": "handheld",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -3783,7 +3818,7 @@
    "sid": "07-05-3",
    "chapter": "07_minoans",
    "para": 5,
-   "start": 1269.971,
+   "start": 1290.971,
    "dur": 14.436,
    "kind": "photo",
    "size": "WS",
@@ -3801,8 +3836,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "tone": "tension",
    "anchored": true,
@@ -3810,8 +3845,8 @@
   },
   {
    "type": "card",
-   "start": 1284.4070000000004,
-   "dur": 6.0,
+   "start": 1305.4070000000004,
+   "dur": 9.0,
    "line1": "NUMBER THREE",
    "line2": "THE INDUS VALLEY CIVILISATION",
    "chapter": "08_indus_valley",
@@ -3820,7 +3855,7 @@
     "grade": "gold",
     "desc": "A planned Bronze Age city of baked brick houses on a grid of straight streets with covered drains, a great brick bath and citadel, the Indus river beyond, around 2300 BC",
     "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/08-03-0.mp4",
-    "clip_from": 1394.787,
+    "clip_from": 1418.787,
     "clip_dur": 9.625
    }
   },
@@ -3830,7 +3865,7 @@
    "sid": "08-00-0",
    "chapter": "08_indus_valley",
    "para": 0,
-   "start": 1290.007,
+   "start": 1314.007,
    "dur": 8.963,
    "kind": "still",
    "size": "WS",
@@ -3848,16 +3883,16 @@
    ],
    "move": "track",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 1294.007,
+   "start": 1318.007,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/00.wav",
    "chapter": "08_indus_valley"
   },
@@ -3867,7 +3902,7 @@
    "sid": "08-00-1",
    "chapter": "08_indus_valley",
    "para": 0,
-   "start": 1298.97,
+   "start": 1322.97,
    "dur": 10.818,
    "kind": "photo",
    "size": "WS",
@@ -3881,8 +3916,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3894,7 +3929,7 @@
    "sid": "08-00-2",
    "chapter": "08_indus_valley",
    "para": 0,
-   "start": 1309.788,
+   "start": 1333.788,
    "dur": 10.244,
    "kind": "map",
    "size": "MAP",
@@ -3903,8 +3938,8 @@
    "beat": 0,
    "move": "gfx",
    "tr": [
-    "whip",
-    0.55
+    "dissolve",
+    0.5
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3916,7 +3951,7 @@
    "sid": "08-01-2",
    "chapter": "08_indus_valley",
    "para": 1,
-   "start": 1320.032,
+   "start": 1344.032,
    "dur": 39.47900000000004,
    "kind": "photo",
    "size": "CU",
@@ -3930,8 +3965,8 @@
    ],
    "move": "explore",
    "tr": [
-    "mapzoom",
-    1.2
+    "dissolve",
+    0.5
    ],
    "tone": "discovery",
    "anchored": true,
@@ -3939,7 +3974,7 @@
   },
   {
    "type": "voice",
-   "start": 1320.632,
+   "start": 1344.632,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/01.wav",
    "chapter": "08_indus_valley"
   },
@@ -3948,7 +3983,7 @@
    "kind": "stat",
    "id": "08-01-4",
    "chapter": "08_indus_valley",
-   "start": 1355.599,
+   "start": 1379.599,
    "dur": 3.912,
    "desc": "1924 :: John Marshall announces a new civilisation"
   },
@@ -3958,7 +3993,7 @@
    "sid": "08-02-0",
    "chapter": "08_indus_valley",
    "para": 2,
-   "start": 1359.511,
+   "start": 1383.511,
    "dur": 19.547000000000025,
    "kind": "photo",
    "size": "CU",
@@ -3978,8 +4013,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3987,7 +4022,7 @@
   },
   {
    "type": "voice",
-   "start": 1360.111,
+   "start": 1384.111,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/02.wav",
    "chapter": "08_indus_valley"
   },
@@ -3996,7 +4031,7 @@
    "kind": "stat",
    "id": "08-02-1",
    "chapter": "08_indus_valley",
-   "start": 1373.917,
+   "start": 1397.917,
    "dur": 5.141,
    "desc": "about 2600 to 1900 BC :: the mature Indus civilisation"
   },
@@ -4006,7 +4041,7 @@
    "sid": "08-02-2",
    "chapter": "08_indus_valley",
    "para": 2,
-   "start": 1379.058,
+   "start": 1403.058,
    "dur": 15.729,
    "kind": "photo",
    "size": "EWS",
@@ -4020,8 +4055,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -4033,7 +4068,7 @@
    "sid": "08-03-0",
    "chapter": "08_indus_valley",
    "para": 3,
-   "start": 1394.787,
+   "start": 1418.787,
    "dur": 7.425,
    "kind": "vid",
    "size": "EWS",
@@ -4052,16 +4087,16 @@
    ],
    "move": "footage",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 1395.387,
+   "start": 1419.387,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/03.wav",
    "chapter": "08_indus_valley"
   },
@@ -4071,7 +4106,7 @@
    "sid": "08-03-1",
    "chapter": "08_indus_valley",
    "para": 3,
-   "start": 1402.212,
+   "start": 1426.212,
    "dur": 7.738,
    "kind": "photo",
    "size": "WS",
@@ -4085,8 +4120,8 @@
    ],
    "move": "arc",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4098,7 +4133,7 @@
    "sid": "08-03-2",
    "chapter": "08_indus_valley",
    "para": 3,
-   "start": 1409.95,
+   "start": 1433.95,
    "dur": 6.892,
    "kind": "photo",
    "size": "MS",
@@ -4112,8 +4147,8 @@
    ],
    "move": "track",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4125,7 +4160,7 @@
    "sid": "08-03-3",
    "chapter": "08_indus_valley",
    "para": 3,
-   "start": 1416.842,
+   "start": 1440.842,
    "dur": 4.778,
    "kind": "still",
    "size": "MS",
@@ -4143,12 +4178,12 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -4156,7 +4191,7 @@
    "sid": "08-04-0",
    "chapter": "08_indus_valley",
    "para": 4,
-   "start": 1421.62,
+   "start": 1445.62,
    "dur": 8.849,
    "kind": "photo",
    "size": "MS",
@@ -4170,8 +4205,8 @@
    ],
    "move": "reveal",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -4179,7 +4214,7 @@
   },
   {
    "type": "voice",
-   "start": 1422.22,
+   "start": 1446.22,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/04.wav",
    "chapter": "08_indus_valley"
   },
@@ -4189,7 +4224,7 @@
    "sid": "08-04-1",
    "chapter": "08_indus_valley",
    "para": 4,
-   "start": 1430.469,
+   "start": 1454.469,
    "dur": 8.849,
    "kind": "photo",
    "size": "MS",
@@ -4203,8 +4238,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -4216,7 +4251,7 @@
    "sid": "08-04-2",
    "chapter": "08_indus_valley",
    "para": 4,
-   "start": 1439.319,
+   "start": 1463.319,
    "dur": 8.849,
    "kind": "still",
    "size": "MS",
@@ -4230,12 +4265,12 @@
    ],
    "move": "reveal",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -4243,7 +4278,7 @@
    "sid": "08-05-0",
    "chapter": "08_indus_valley",
    "para": 5,
-   "start": 1448.168,
+   "start": 1472.168,
    "dur": 17.75299999999993,
    "kind": "photo",
    "size": "CU",
@@ -4257,8 +4292,8 @@
    ],
    "move": "explore",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4266,7 +4301,7 @@
   },
   {
    "type": "voice",
-   "start": 1448.768,
+   "start": 1472.768,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/05.wav",
    "chapter": "08_indus_valley"
   },
@@ -4275,7 +4310,7 @@
    "kind": "stat",
    "id": "08-05-1",
    "chapter": "08_indus_valley",
-   "start": 1460.485,
+   "start": 1484.485,
    "dur": 5.436,
    "desc": "0 :: Indus inscriptions that can be read today"
   },
@@ -4285,7 +4320,7 @@
    "sid": "08-05-2",
    "chapter": "08_indus_valley",
    "para": 5,
-   "start": 1465.921,
+   "start": 1489.921,
    "dur": 11.836,
    "kind": "photo",
    "size": "WS",
@@ -4303,8 +4338,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4312,8 +4347,8 @@
   },
   {
    "type": "card",
-   "start": 1477.7570000000005,
-   "dur": 6.0,
+   "start": 1501.7570000000005,
+   "dur": 9.0,
    "line1": "NUMBER TWO",
    "line2": "THE HITTITES",
    "chapter": "09_hittites",
@@ -4322,7 +4357,7 @@
     "grade": "desert",
     "desc": "Hundreds of Bronze Age Hittite war chariots, each with three men, charging across a dusty plain beside a river towards an Egyptian army camp, 1274 BC",
     "clip": null,
-    "clip_from": 1521.418,
+    "clip_from": 1548.418,
     "clip_dur": 10.552000000000001
    }
   },
@@ -4332,7 +4367,7 @@
    "sid": "09-00-0",
    "chapter": "09_hittites",
    "para": 0,
-   "start": 1483.357,
+   "start": 1510.357,
    "dur": 9.933,
    "kind": "photo",
    "size": "MS",
@@ -4346,8 +4381,8 @@
    ],
    "move": "rack",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4355,7 +4390,7 @@
   },
   {
    "type": "voice",
-   "start": 1487.357,
+   "start": 1514.357,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/00.wav",
    "chapter": "09_hittites"
   },
@@ -4365,7 +4400,7 @@
    "sid": "09-00-1",
    "chapter": "09_hittites",
    "para": 0,
-   "start": 1493.29,
+   "start": 1520.29,
    "dur": 13.41,
    "kind": "map",
    "size": "MAP",
@@ -4374,8 +4409,8 @@
    "beat": 0,
    "move": "gfx",
    "tr": [
-    "whip",
-    0.55
+    "dissolve",
+    0.5
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4387,7 +4422,7 @@
    "sid": "09-00-2",
    "chapter": "09_hittites",
    "para": 0,
-   "start": 1506.7,
+   "start": 1533.7,
    "dur": 4.966,
    "kind": "stat",
    "size": "STAT",
@@ -4398,8 +4433,8 @@
    "bg_grade": "neutral",
    "move": "dolly_in",
    "tr": [
-    "mapzoom",
-    1.2
+    "dissolve",
+    0.5
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4411,7 +4446,7 @@
    "sid": "09-01-0",
    "chapter": "09_hittites",
    "para": 1,
-   "start": 1511.666,
+   "start": 1538.666,
    "dur": 9.752,
    "kind": "photo",
    "size": "WS",
@@ -4425,8 +4460,8 @@
    ],
    "move": "scan",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4434,7 +4469,7 @@
   },
   {
    "type": "voice",
-   "start": 1512.266,
+   "start": 1539.266,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/01.wav",
    "chapter": "09_hittites"
   },
@@ -4444,7 +4479,7 @@
    "sid": "09-01-1",
    "chapter": "09_hittites",
    "para": 1,
-   "start": 1521.418,
+   "start": 1548.418,
    "dur": 9.752,
    "kind": "still",
    "size": "EWS",
@@ -4462,12 +4497,12 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -4475,7 +4510,7 @@
    "sid": "09-01-2",
    "chapter": "09_hittites",
    "para": 1,
-   "start": 1531.171,
+   "start": 1558.171,
    "dur": 9.752,
    "kind": "photo",
    "size": "CU",
@@ -4489,8 +4524,8 @@
    ],
    "move": "scan",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4502,7 +4537,7 @@
    "sid": "09-02-0",
    "chapter": "09_hittites",
    "para": 2,
-   "start": 1540.923,
+   "start": 1567.923,
    "dur": 30.02800000000002,
    "kind": "photo",
    "size": "WS",
@@ -4516,8 +4551,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -4525,7 +4560,7 @@
   },
   {
    "type": "voice",
-   "start": 1541.523,
+   "start": 1568.523,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/02.wav",
    "chapter": "09_hittites"
   },
@@ -4534,7 +4569,7 @@
    "kind": "stat",
    "id": "09-02-2",
    "chapter": "09_hittites",
-   "start": 1559.648,
+   "start": 1586.648,
    "dur": 11.303,
    "desc": "1906 :: the archive of Hattusa is found"
   },
@@ -4544,7 +4579,7 @@
    "sid": "09-02-3",
    "chapter": "09_hittites",
    "para": 2,
-   "start": 1570.951,
+   "start": 1597.951,
    "dur": 12.014,
    "kind": "photo",
    "size": "MS",
@@ -4558,8 +4593,8 @@
    ],
    "move": "explore",
    "tr": [
-    "depth",
-    1.0
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": true,
@@ -4571,7 +4606,7 @@
    "sid": "09-03-1",
    "chapter": "09_hittites",
    "para": 3,
-   "start": 1582.965,
+   "start": 1609.965,
    "dur": 24.278000000000127,
    "kind": "photo",
    "size": "WS",
@@ -4585,8 +4620,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4597,13 +4632,13 @@
    "kind": "stat",
    "id": "09-03-0",
    "chapter": "09_hittites",
-   "start": 1582.965,
+   "start": 1609.965,
    "dur": 7.735,
    "desc": "about 1259 BC :: the Egyptian-Hittite peace treaty"
   },
   {
    "type": "voice",
-   "start": 1583.565,
+   "start": 1610.565,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/03.wav",
    "chapter": "09_hittites"
   },
@@ -4613,7 +4648,7 @@
    "sid": "09-04-0",
    "chapter": "09_hittites",
    "para": 4,
-   "start": 1607.243,
+   "start": 1634.243,
    "dur": 11.179000000000087,
    "kind": "photo",
    "size": "CU",
@@ -4627,8 +4662,8 @@
    ],
    "move": "arc",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": false,
@@ -4636,7 +4671,7 @@
   },
   {
    "type": "voice",
-   "start": 1607.843,
+   "start": 1634.843,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/04.wav",
    "chapter": "09_hittites"
   },
@@ -4645,7 +4680,7 @@
    "kind": "stat",
    "id": "09-04-1",
    "chapter": "09_hittites",
-   "start": 1614.696,
+   "start": 1641.696,
    "dur": 3.726,
    "desc": "1915 :: Hrozn\u00fd deciphers Hittite"
   },
@@ -4655,7 +4690,7 @@
    "sid": "09-04-2",
    "chapter": "09_hittites",
    "para": 4,
-   "start": 1618.422,
+   "start": 1645.422,
    "dur": 9.223,
    "kind": "photo",
    "size": "CU",
@@ -4669,8 +4704,8 @@
    ],
    "move": "scan",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": false,
@@ -4682,7 +4717,7 @@
    "sid": "09-04-3",
    "chapter": "09_hittites",
    "para": 4,
-   "start": 1627.645,
+   "start": 1654.645,
    "dur": 5.682,
    "kind": "still",
    "size": "MS",
@@ -4696,12 +4731,12 @@
    ],
    "move": "rack",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -4709,7 +4744,7 @@
    "sid": "09-05-0",
    "chapter": "09_hittites",
    "para": 5,
-   "start": 1633.327,
+   "start": 1660.327,
    "dur": 11.246,
    "kind": "vid",
    "size": "EWS",
@@ -4728,16 +4763,16 @@
    ],
    "move": "footage",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "tension",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 1633.927,
+   "start": 1660.927,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/05.wav",
    "chapter": "09_hittites"
   },
@@ -4747,7 +4782,7 @@
    "sid": "09-05-1",
    "chapter": "09_hittites",
    "para": 5,
-   "start": 1644.573,
+   "start": 1671.573,
    "dur": 9.381,
    "kind": "photo",
    "size": "WS",
@@ -4759,10 +4794,10 @@
     0.5,
     0.5
    ],
-   "move": "handheld",
+   "move": "dolly_in",
    "tr": [
-    "thennow",
-    2.2
+    "cut",
+    0.0
    ],
    "tone": "tension",
    "anchored": false,
@@ -4774,7 +4809,7 @@
    "sid": "09-05-2",
    "chapter": "09_hittites",
    "para": 5,
-   "start": 1653.954,
+   "start": 1680.954,
    "dur": 13.111,
    "kind": "photo",
    "size": "WS",
@@ -4788,8 +4823,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "tone": "tension",
    "anchored": false,
@@ -4797,8 +4832,8 @@
   },
   {
    "type": "card",
-   "start": 1667.0650000000005,
-   "dur": 6.0,
+   "start": 1694.0650000000005,
+   "dur": 9.0,
    "line1": "NUMBER ONE",
    "line2": "TROY",
    "chapter": "10_troy",
@@ -4807,7 +4842,7 @@
     "grade": "dusk",
     "desc": "Dozens of 1870s Ottoman workmen with picks and baskets digging a deep trench into a large earth mound, a European man in a suit and hat directing them",
     "clip": null,
-    "clip_from": 1714.109,
+    "clip_from": 1744.109,
     "clip_dur": 12.966000000000168
    }
   },
@@ -4817,7 +4852,7 @@
    "sid": "10-00-0",
    "chapter": "10_troy",
    "para": 0,
-   "start": 1672.665,
+   "start": 1702.665,
    "dur": 8.85,
    "kind": "photo",
    "size": "MS",
@@ -4831,8 +4866,8 @@
    ],
    "move": "rack",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "tension",
    "anchored": false,
@@ -4840,7 +4875,7 @@
   },
   {
    "type": "voice",
-   "start": 1676.665,
+   "start": 1706.665,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/00.wav",
    "chapter": "10_troy"
   },
@@ -4850,7 +4885,7 @@
    "sid": "10-00-1",
    "chapter": "10_troy",
    "para": 0,
-   "start": 1681.515,
+   "start": 1711.515,
    "dur": 11.948,
    "kind": "map",
    "size": "MAP",
@@ -4859,8 +4894,8 @@
    "beat": 0,
    "move": "gfx",
    "tr": [
-    "whip",
-    0.55
+    "dissolve",
+    0.5
    ],
    "tone": "tension",
    "anchored": false,
@@ -4872,7 +4907,7 @@
    "sid": "10-00-2",
    "chapter": "10_troy",
    "para": 0,
-   "start": 1693.463,
+   "start": 1723.463,
    "dur": 4.425,
    "kind": "stat",
    "size": "STAT",
@@ -4881,10 +4916,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-00-0.png",
    "bg_grade": "neutral",
-   "move": "handheld",
+   "move": "dolly_in",
    "tr": [
-    "mapzoom",
-    1.2
+    "dissolve",
+    0.5
    ],
    "tone": "tension",
    "anchored": false,
@@ -4896,7 +4931,7 @@
    "sid": "10-01-0",
    "chapter": "10_troy",
    "para": 1,
-   "start": 1697.888,
+   "start": 1727.888,
    "dur": 8.111,
    "kind": "photo",
    "size": "CU",
@@ -4910,8 +4945,8 @@
    ],
    "move": "rack",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -4919,7 +4954,7 @@
   },
   {
    "type": "voice",
-   "start": 1698.488,
+   "start": 1728.488,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/01.wav",
    "chapter": "10_troy"
   },
@@ -4929,7 +4964,7 @@
    "sid": "10-01-1",
    "chapter": "10_troy",
    "para": 1,
-   "start": 1705.999,
+   "start": 1735.999,
    "dur": 8.111,
    "kind": "photo",
    "size": "WS",
@@ -4943,8 +4978,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -4956,7 +4991,7 @@
    "sid": "10-01-2",
    "chapter": "10_troy",
    "para": 1,
-   "start": 1714.109,
+   "start": 1744.109,
    "dur": 12.166000000000167,
    "kind": "still",
    "size": "WS",
@@ -4974,19 +5009,19 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "overlay",
    "kind": "stat",
    "id": "10-01-3",
    "chapter": "10_troy",
-   "start": 1722.22,
+   "start": 1752.22,
    "dur": 4.055,
    "desc": "1871 :: Schliemann starts digging at Hisarl\u0131k"
   },
@@ -4996,7 +5031,7 @@
    "sid": "10-02-0",
    "chapter": "10_troy",
    "para": 2,
-   "start": 1726.275,
+   "start": 1756.275,
    "dur": 20.031999999999925,
    "kind": "photo",
    "size": "MS",
@@ -5010,8 +5045,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -5019,7 +5054,7 @@
   },
   {
    "type": "voice",
-   "start": 1726.875,
+   "start": 1756.875,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/02.wav",
    "chapter": "10_troy"
   },
@@ -5028,7 +5063,7 @@
    "kind": "stat",
    "id": "10-02-1",
    "chapter": "10_troy",
-   "start": 1737.949,
+   "start": 1767.949,
    "dur": 8.358,
    "desc": "at least 9 :: main layers of settlement at Troy"
   },
@@ -5038,7 +5073,7 @@
    "sid": "10-02-2",
    "chapter": "10_troy",
    "para": 2,
-   "start": 1746.307,
+   "start": 1776.307,
    "dur": 13.354,
    "kind": "photo",
    "size": "WS",
@@ -5052,8 +5087,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -5065,7 +5100,7 @@
    "sid": "10-03-0",
    "chapter": "10_troy",
    "para": 3,
-   "start": 1759.661,
+   "start": 1789.661,
    "dur": 8.32,
    "kind": "vid",
    "size": "EWS",
@@ -5084,16 +5119,16 @@
    ],
    "move": "footage",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "voice",
-   "start": 1760.261,
+   "start": 1790.261,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/03.wav",
    "chapter": "10_troy"
   },
@@ -5103,7 +5138,7 @@
    "sid": "10-03-1",
    "chapter": "10_troy",
    "para": 3,
-   "start": 1767.981,
+   "start": 1797.981,
    "dur": 14.30099999999993,
    "kind": "photo",
    "size": "WS",
@@ -5117,8 +5152,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -5129,7 +5164,7 @@
    "kind": "stat",
    "id": "10-03-2",
    "chapter": "10_troy",
-   "start": 1774.274,
+   "start": 1804.274,
    "dur": 8.008,
    "desc": "about 1300 BC :: Troy VI, a strong walled city"
   },
@@ -5139,7 +5174,7 @@
    "sid": "10-03-3",
    "chapter": "10_troy",
    "para": 3,
-   "start": 1782.282,
+   "start": 1812.282,
    "dur": 6.5,
    "kind": "still",
    "size": "WS",
@@ -5157,12 +5192,12 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -5170,7 +5205,7 @@
    "sid": "10-04-0",
    "chapter": "10_troy",
    "para": 4,
-   "start": 1788.782,
+   "start": 1818.782,
    "dur": 27.741999999999962,
    "kind": "photo",
    "size": "CU",
@@ -5184,8 +5219,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -5193,7 +5228,7 @@
   },
   {
    "type": "voice",
-   "start": 1789.382,
+   "start": 1819.382,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/04.wav",
    "chapter": "10_troy"
   },
@@ -5202,7 +5237,7 @@
    "kind": "stat",
    "id": "10-04-1",
    "chapter": "10_troy",
-   "start": 1796.445,
+   "start": 1826.445,
    "dur": 20.079,
    "desc": "Wilusa :: a kingdom in Hittite texts, possibly Troy"
   },
@@ -5212,7 +5247,7 @@
    "sid": "10-05-0",
    "chapter": "10_troy",
    "para": 5,
-   "start": 1816.524,
+   "start": 1846.524,
    "dur": 13.123,
    "kind": "photo",
    "size": "WS",
@@ -5226,8 +5261,8 @@
    ],
    "move": "explore",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "tension",
    "anchored": false,
@@ -5235,7 +5270,7 @@
   },
   {
    "type": "voice",
-   "start": 1817.124,
+   "start": 1847.124,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/05.wav",
    "chapter": "10_troy"
   },
@@ -5245,7 +5280,7 @@
    "sid": "10-05-1",
    "chapter": "10_troy",
    "para": 5,
-   "start": 1829.648,
+   "start": 1859.648,
    "dur": 13.123,
    "kind": "photo",
    "size": "WS",
@@ -5259,8 +5294,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "tone": "tension",
    "anchored": false,
@@ -5268,8 +5303,8 @@
   },
   {
    "type": "card",
-   "start": 1842.7710000000004,
-   "dur": 6.0,
+   "start": 1872.7710000000004,
+   "dur": 9.0,
    "line1": "EPILOGUE",
    "line2": "FORGOTTEN AND FOUND",
    "chapter": "11_forgotten_and_found",
@@ -5278,7 +5313,7 @@
     "grade": "dawn",
     "desc": "An unexcavated ancient mound covered in grass in a misty plain at dawn, a single archaeologist with a surveying pole on top",
     "clip": null,
-    "clip_from": 1915.348,
+    "clip_from": 1948.348,
     "clip_dur": 6.986000000000001
    }
   },
@@ -5288,7 +5323,7 @@
    "sid": "11-00-0",
    "chapter": "11_forgotten_and_found",
    "para": 0,
-   "start": 1848.371,
+   "start": 1881.371,
    "dur": 8.253,
    "kind": "timeline",
    "size": "TL",
@@ -5297,8 +5332,8 @@
    "beat": 0,
    "move": "drift",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.8
    ],
    "tone": "tension",
    "anchored": false,
@@ -5306,7 +5341,7 @@
   },
   {
    "type": "voice",
-   "start": 1852.371,
+   "start": 1885.371,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/11_forgotten_and_found/00.wav",
    "chapter": "11_forgotten_and_found"
   },
@@ -5316,7 +5351,7 @@
    "sid": "11-00-1",
    "chapter": "11_forgotten_and_found",
    "para": 0,
-   "start": 1856.624,
+   "start": 1889.624,
    "dur": 5.93,
    "kind": "photo",
    "size": "WS",
@@ -5332,10 +5367,10 @@
     "Yerkap\u0131, Hattusa",
     "today"
    ],
-   "move": "handheld",
+   "move": "dolly_in",
    "tr": [
-    "layered",
-    1.0
+    "dissolve",
+    0.5
    ],
    "tone": "tension",
    "anchored": true,
@@ -5347,7 +5382,7 @@
    "sid": "11-00-2",
    "chapter": "11_forgotten_and_found",
    "para": 0,
-   "start": 1862.554,
+   "start": 1895.554,
    "dur": 4.959,
    "kind": "photo",
    "size": "CU",
@@ -5374,7 +5409,7 @@
    "sid": "11-00-3",
    "chapter": "11_forgotten_and_found",
    "para": 0,
-   "start": 1867.513,
+   "start": 1900.513,
    "dur": 8.316,
    "kind": "photo",
    "size": "CU",
@@ -5407,7 +5442,7 @@
    "sid": "11-01-0",
    "chapter": "11_forgotten_and_found",
    "para": 1,
-   "start": 1875.829,
+   "start": 1908.829,
    "dur": 5.404,
    "kind": "photo",
    "size": "MS",
@@ -5421,8 +5456,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": true,
@@ -5430,7 +5465,7 @@
   },
   {
    "type": "voice",
-   "start": 1876.429,
+   "start": 1909.429,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/11_forgotten_and_found/01.wav",
    "chapter": "11_forgotten_and_found"
   },
@@ -5440,7 +5475,7 @@
    "sid": "11-01-1",
    "chapter": "11_forgotten_and_found",
    "para": 1,
-   "start": 1881.233,
+   "start": 1914.233,
    "dur": 2.728,
    "kind": "photo",
    "size": "WS",
@@ -5454,8 +5489,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": true,
@@ -5467,7 +5502,7 @@
    "sid": "11-01-2",
    "chapter": "11_forgotten_and_found",
    "para": 1,
-   "start": 1883.961,
+   "start": 1916.961,
    "dur": 13.695,
    "kind": "photo",
    "size": "WS",
@@ -5485,8 +5520,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "mystery",
    "anchored": true,
@@ -5498,7 +5533,7 @@
    "sid": "11-02-0",
    "chapter": "11_forgotten_and_found",
    "para": 2,
-   "start": 1897.656,
+   "start": 1930.656,
    "dur": 5.643,
    "kind": "photo",
    "size": "WS",
@@ -5516,8 +5551,8 @@
    ],
    "move": "track",
    "tr": [
-    "layered",
-    1.1
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": false,
@@ -5525,7 +5560,7 @@
   },
   {
    "type": "voice",
-   "start": 1898.256,
+   "start": 1931.256,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/11_forgotten_and_found/02.wav",
    "chapter": "11_forgotten_and_found"
   },
@@ -5535,7 +5570,7 @@
    "sid": "11-02-1",
    "chapter": "11_forgotten_and_found",
    "para": 2,
-   "start": 1903.299,
+   "start": 1936.299,
    "dur": 12.049,
    "kind": "photo",
    "size": "MS",
@@ -5549,8 +5584,8 @@
    ],
    "move": "explore",
    "tr": [
-    "depth",
-    1.0
+    "cut",
+    0.0
    ],
    "tone": "discovery",
    "anchored": true,
@@ -5562,7 +5597,7 @@
    "sid": "11-02-2",
    "chapter": "11_forgotten_and_found",
    "para": 2,
-   "start": 1915.348,
+   "start": 1948.348,
    "dur": 5.586,
    "kind": "still",
    "size": "EWS",
@@ -5580,12 +5615,12 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "layered",
-    1.4
+    "dissolve",
+    0.9
    ],
    "tone": "discovery",
    "anchored": true,
-   "lb": 1
+   "lb": 0
   },
   {
    "type": "shot",
@@ -5593,7 +5628,7 @@
    "sid": "11-02-3",
    "chapter": "11_forgotten_and_found",
    "para": 2,
-   "start": 1920.934,
+   "start": 1953.934,
    "dur": 6.0,
    "kind": "card",
    "size": "CARD",
@@ -5602,8 +5637,8 @@
    "beat": 0,
    "move": "drift",
    "tr": [
-    "dip",
-    1.4
+    "dissolve",
+    1.0
    ],
    "tone": "discovery",
    "anchored": false,
