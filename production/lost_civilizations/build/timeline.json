@@ -332,7 +332,7 @@
    "chapter": "00_cold_open",
    "para": 3,
    "start": 58.928,
-   "dur": 7.833,
+   "dur": 5.574,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -351,30 +351,32 @@
   },
   {
    "type": "shot",
-   "id": "00-03-1",
-   "sid": "00-03-1",
+   "id": "00-03-0#1",
+   "sid": "00-03-0",
    "chapter": "00_cold_open",
    "para": 3,
-   "start": 66.761,
-   "dur": 3.315,
+   "start": 64.502,
+   "dur": 5.574,
    "kind": "photo",
-   "size": "CU",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "A Minoan clay tablet in Linear A, a script still undeciphered",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-lineara.jpg",
+   "desc": "Clay tablets with cuneiform writing in a museum case",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-00-2.jpg",
    "focus": [
     0.5,
-    0.45
+    0.4
    ],
-   "lt": [
-    "Linear A, Crete",
-    "still undeciphered"
+   "crop": [
+    0.10999999999999999,
+    0.010000000000000009,
+    0.89,
+    0.79
    ],
    "move": "push",
    "tr": [
-    "dissolve",
-    0.7
+    "zoom",
+    0.8
    ]
   },
   {

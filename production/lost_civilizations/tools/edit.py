@@ -142,7 +142,7 @@ def plan(_=None):
                 o = ed.get(s['id'], {})
                 if s['kind'] in ('still', 'vid', 'photo'):
                     s['src'] = os.path.join(ROOT, o['src']) if 'src' in o else os.path.join(ROOT, s['src']) if s.get('src') else src_of(s['id'])
-                    if not s['src']: SKIPPED.append((s['id'], 'missing image')); continue
+                    if not s['src'] or not os.path.exists(s['src']): SKIPPED.append((s['id'], 'missing image')); continue
                     rv = review_of(s['src'])
                     if not rv: SKIPPED.append((s['id'], 'not verified: ' + REVIEW.get(os.path.splitext(os.path.basename(s['src']))[0], {}).get('note', 'not reviewed'))); continue
                     s['crop'] = rv.get('crop', o.get('crop')); s['focus'] = rv.get('focus', [0.5, 0.45]); s['focus2'] = rv.get('focus2')
