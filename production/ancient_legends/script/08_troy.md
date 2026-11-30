@@ -55,6 +55,10 @@ Homer's poems themselves contain clues that they are older than Homer. The Iliad
 > MS | slow push | photo | neutral | | A Mycenaean boar's tusk helmet in the National Archaeological Museum, Athens [q: boar's tusk helmet Mycenaean] {at: and a helmet covered in rows} {LT: A boar's tusk helmet | Mycenaean, Athens}
 > MS | slow push | photo | neutral | | Ancient bust of Homer {src: build/photos/07-10-1.jpg} {at: The poems had carried}
 
+There is another clue in the second book of the Iliad, the long list of the Greek forces known as the Catalogue of Ships. It names well over a hundred places in Greece. Many of them, archaeologists have found, were important in the Bronze Age, and some had been abandoned, or shrunk to villages, long before Homer's time. Many scholars think the list preserves a picture of the Mycenaean world, not of the Greece Homer himself knew.
+> MS | slow push | photo | neutral | | A page of the Venetus A manuscript of the Iliad [q: Venetus A Iliad manuscript] {LT: The Iliad | Venetus A manuscript, 10th century AD}
+> WS | drift | photo | warm | | The Cyclopean walls of the Mycenaean citadel of Tiryns [q: Tiryns cyclopean walls] {at: were important in the Bronze Age} {LT: Tiryns | named in the Catalogue of Ships}
+
 We still do not know whether there was a single great war, a woman named Helen, or a wooden horse. Those may be the poetry. But there was a rich, walled city at Troy, in the right place, at the right time, known to its neighbours by the name Homer used, fought over by the Greeks of the Bronze Age, and in the end destroyed by fire. The most famous legend of all turned out to have a real city at its heart.
 > WS | drift | photo | warm | | Visitors among the ruins of Troy today {src: ../lost_civilizations/build/photos/10-05-0.jpg} {at: We still do not know}
 > WS | slow push | photo | warm | | The modern wooden horse at Troy {src: ../lost_civilizations/build/photos/10-05-1.jpg} {at: or a wooden horse} {LT: The wooden horse | a modern replica at Troy}

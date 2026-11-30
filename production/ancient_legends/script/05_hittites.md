@@ -36,6 +36,10 @@ Most of the tablets, though, were in an unknown language. In 1915, the Czech sch
 Hittite turned out to be the oldest written Indo-European language known, recorded centuries before the earliest Greek. Its discovery changed the study of the whole language family, from Sanskrit to English.
 > PILLS | static | diagram | map | | The oldest written Indo-European language: Hittite, from about 1650 BC {src: gfx/hittite_oldest} {at: Hittite turned out to be}
 
+Even older traces have turned up since. At Kültepe, ancient Kanesh, in central Turkey, archaeologists have found more than twenty thousand clay tablets left by Assyrian merchants who traded tin and textiles there around 1900 BC. Among the names in their letters are Hittite ones: the earliest written traces of the language. The Hittites themselves never called it Hittite. They called it Nesite, the language of Nesa, their name for Kanesh.
+> WS | drift | photo | warm | | The excavated mound of Kültepe, ancient Kanesh [q: Kültepe Kanesh excavation] {at: At Kültepe} {LT: Kültepe | ancient Kanesh, Turkey}
+> CU | slow push | photo | neutral | | An Old Assyrian merchant's clay tablet and envelope from Kanesh [q: Kültepe tablet envelope Old Assyrian] {at: more than twenty thousand}
+
 The Hittites were not a small tribe. From about 1650 to 1180 BC, they ruled one of the great powers of the ancient world, an empire that stretched across Anatolia into Syria. Their kings wrote to the pharaohs as equals, and fought them to a standstill at the Battle of Kadesh, in 1274 BC.
 > MAP | static | map | map | | The Hittite Empire at its height, about 1300 BC, from Anatolia into Syria {src: gfx/hittite_empire} {at: The Hittites were not}
 > EWS | slow push | still | desert | | Hundreds of Bronze Age Hittite war chariots, each with three men, charging across a dusty plain towards an Egyptian army camp, 1274 BC {src: ../lost_civilizations/build/gen/z_09-01-1.png} {at: and fought them to a standstill} {LT: Kadesh | 1274 BC}

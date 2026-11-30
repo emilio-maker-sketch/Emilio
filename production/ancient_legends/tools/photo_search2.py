@@ -32,8 +32,10 @@ def variants(q):
     vs = [q, ' '.join(w[:4]), ' '.join(w[:3]), ' '.join(w[:2])]
     return list(dict.fromkeys(v for v in vs if v))
 todo = [(s['id'], s['q']) for s in shots if s['kind'] == 'photo' and s.get('q')]
+byq = {v['q']: v for v in out.values() if len(v['cands']) >= 3}
 for sid, q in todo:
     if sid in out and out[sid]['q'] == q and len(out[sid]['cands']) >= 3: continue
+    if q in byq: out[sid] = byq[q]; json.dump(out, open(out_p, 'w'), indent=1, ensure_ascii=False); continue   # same query under a new shot id
     got, seen = [], set()
     for v in variants(q):
         js = api(v, 12)
