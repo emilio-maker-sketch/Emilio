@@ -41,8 +41,8 @@ for sid, q in todo:
         for c in parse(js):
             if c['title'] not in seen: seen.add(c['title']); got.append(dict(c, via=v))
         if len(got) >= 6: break
-        time.sleep(1.5)
+        time.sleep(6)
     if got is None: print(sid, 'RETRY LATER', flush=True); continue
     out[sid] = {'q': q, 'cands': got[:8]}; json.dump(out, open(out_p, 'w'), indent=1, ensure_ascii=False)
-    print(sid, len(got), q, flush=True); time.sleep(1.5)
+    print(sid, len(got), q, flush=True); time.sleep(6)
 print('SEARCH_DONE', len(todo))
