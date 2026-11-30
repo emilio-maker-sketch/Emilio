@@ -276,7 +276,7 @@ def transition2(A, B, p, kind, seed, Bdep=None, info=None):
         Bw = cv2.warpAffine(B, np.array([[zb, 0, W / 2 * (1 - zb)], [0, zb, H / 2 * (1 - zb)]], np.float32), (W, H), borderMode=cv2.BORDER_REFLECT)
         return Aw * (1 - e) + Bw * e
     if kind == 'depth' and Bdep is not None:        # the new place appears plane by plane, far first
-        m = np.clip((e * 1.5 - (Bdep * 0.9 + noise_field(seed)[:, :W] * 0.25)) / 0.18, 0, 1)[..., None]
+        m = np.clip((e * 1.7 - Bdep * 0.9) / 0.8, 0, 1)[..., None]          # smooth, graded: the distance resolves first
         return A * (1 - m) + B * m
     if kind == 'whip':
         side = 1 if seed % 2 else -1; sh = int(W * 0.45 * e) * side; k = int(10 + 120 * math.sin(math.pi * p))
@@ -371,20 +371,20 @@ class StatOverlay:
     """A date or number over the live picture: left-hand dark band, a gold rule that draws, the figure, the label."""
     def __init__(self, text, label, fonts):
         self.text, self.label, self.fonts = text, label, fonts
-        self.lab = sprite(label, fonts[1], 44, (226, 212, 184, 255))
+        self.lab = sprite(label, fonts[1], 56, (236, 224, 198, 255))
         self.cache = {}
     def figure(self, s):
         if s not in self.cache:
-            size = 128 if len(s) < 12 else 92 if len(s) < 22 else 66
-            self.cache[s] = sprite(s, self.fonts[0], size, (240, 214, 156, 255), track=3)
+            size = 172 if len(s) < 12 else 120 if len(s) < 22 else 84
+            self.cache[s] = sprite(s, self.fonts[0], size, (246, 222, 166, 255), track=4)
         return self.cache[s]
     def draw(self, a, p, shown):
-        a = gradient_band(a, 'left', 0.66 * sstep(p / 0.12), 0.68)
-        x = 150; fig = self.figure(shown); y = H / 2 - fig.shape[0] + 10
+        a = gradient_band(a, 'left', 0.72 * sstep(p / 0.12), 0.72)
+        x = 150; fig = self.figure(shown); y = H / 2 - fig.shape[0] + 26
         a = paste(a, fig, x, y + 18 * (1 - sstep(p / 0.18)), sstep(p / 0.14))
         L = int(220 * sstep((p - 0.12) / 0.2))
-        if L > 2: cv2.line(a, (x + 20, int(H / 2 + 26)), (x + 20 + L, int(H / 2 + 26)), (190, 146, 60), 3, cv2.LINE_AA)
-        a = paste(a, self.lab, x, H / 2 + 46 + 10 * (1 - sstep((p - 0.2) / 0.2)), sstep((p - 0.2) / 0.2))
+        if L > 2: cv2.line(a, (x + 20, int(H / 2 + 40)), (x + 20 + L, int(H / 2 + 40)), (200, 156, 64), 4, cv2.LINE_AA)
+        a = paste(a, self.lab, x, H / 2 + 58 + 10 * (1 - sstep((p - 0.2) / 0.2)), sstep((p - 0.2) / 0.2))
         return a
 
 class TitleText:

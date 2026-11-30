@@ -271,9 +271,11 @@ def render_segment(task):
                 acc = fr if acc is None else acc * (1 - max(0, a)) + fr * max(0, a)
         if acc is None: acc = np.zeros((H, W, 3), np.float32)
         for o in ovs.values():
-            if o['start'] <= t < o['start'] + o['dur']:
+            host = next((x for x in shots if x['start'] <= o['start'] + 0.01 < x['start'] + x['dur']), None)
+            o_in = max(o['start'], host['start'] + host['tr'][1] + 0.2) if host else o['start']   # appear once the picture has arrived
+            if o_in <= t < o['start'] + o['dur']:
                 so = stat_ov.setdefault(o['id'], C.StatOverlay(o['desc'].split('::')[0].strip(), (o['desc'].split('::') + [''])[1].strip(), (F_CAP, F_ITA)))
-                pp = (t - o['start']) / o['dur']; fade = C.sstep((o['start'] + o['dur'] - t) / 0.6)
+                pp = (t - o_in) / max(1.0, o['start'] + o['dur'] - o_in); fade = C.sstep((o['start'] + o['dur'] - t) / 0.6)
                 acc = acc * (1 - fade) + so.draw(acc.copy(), pp, counted(so.text, pp)) * fade
         gfx_on = any(x['type'] == 'shot' and x['kind'] in GFX and x['start'] <= t for x in act[-1:])
         lb = 0.0 if gfx_on else lb_at(t, shots)
