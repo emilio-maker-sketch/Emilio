@@ -39,9 +39,9 @@ def main():
              "A. Evans, The Palace of Minos; G. Possehl, The Indus Civilization (2002); J. M. Kenoyer on Harappa; "
              "T. Bryce, The Kingdom of the Hittites (2005); J. Latacz, Troy and Homer (2004).",
              "", "ABOUT THE IMAGES",
-             "Most pictures are real photographs, archive photographs and artworks. Some scenes are AI reconstructions, made to show places and "
-             "events that no camera ever saw; each one is labelled \"an AI reconstruction\" on screen and they are artistic impressions, not evidence. "
-             "Maps and the timeline are drawn for this video and are schematic. Narration is a synthetic voice (Kokoro).",
+             "Artefacts, sites and documents are shown in real photographs and archive photographs. Dramatised scenes (people at work, cities "
+             "as they may have looked, the 1928 discovery) are AI-generated reconstructions: artistic impressions of events no camera saw, not "
+             "evidence or archive footage. Maps are drawn for this video from real coordinates; routes on them are schematic. Narration is a synthetic voice (Kokoro).",
              "", "MUSIC", json.load(open(os.path.join(ROOT, 'music.json')))['credit']]
     used = sorted({c['file'].rsplit('.', 1)[0] for c in json.load(open(os.path.join(ROOT, 'music.json')))['cues']})
     desc += ['Tracks: ' + ', '.join(f'"{u}"' for u in used)]
@@ -95,7 +95,7 @@ def main():
         "- `lost_civilizations.mp4`: the film (Git LFS)\n- `titles.txt`: recommended title first (vidIQ score 88)\n"
         "- `description.txt`: paste as the YouTube description (chapters included)\n"
         "- `tags.txt`, `captions_en.srt`, `thumbnail.jpg`\n- `credits.txt`: full photo credits with links (post as the pinned comment)\n\n"
-        "This film contains AI reconstructions (labelled on screen). When uploading, answer YES to YouTube's 'altered or synthetic content' question.\n")
+        "This film contains AI-generated dramatisations (not labelled on screen; disclosed in the description). When uploading, answer YES to YouTube's 'altered or synthetic content' question.\n")
     print('package written to', OUT)
 
 if __name__ == '__main__': main()

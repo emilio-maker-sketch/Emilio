@@ -13,6 +13,7 @@ import numpy as np, cv2
 import edit as E
 import cine as C
 import docstyle as D
+import docgfx as DG
 
 W, H, FPS = E.W, E.H, E.FPS
 PIC = ('still', 'vid', 'photo', 'detail', 'footage')
@@ -21,6 +22,7 @@ F_CAP, F_SER, F_ITA = (os.path.join(E.FONTS, f) for f in (E.CAP, E.SER, E.ITA))
 FILM = json.load(open(os.path.join(E.ROOT, 'film.json')))
 STYLE = FILM.get('style', 'cinema')            # 'doc' = the clean explainer house style of production/REFERENCE_ANALYSIS.md
 FMAPS = json.load(open(os.path.join(E.ROOT, 'flatmaps.json'))) if os.path.exists(os.path.join(E.ROOT, 'flatmaps.json')) else {}
+DOCGFX = json.load(open(os.path.join(E.ROOT, 'docgfx.json'))) if os.path.exists(os.path.join(E.ROOT, 'docgfx.json')) else {}
 STAT_FONTS = (D.F_BLACK, D.F_MED) if STYLE == 'doc' else (F_CAP, F_ITA)
 
 TONES = {'tension': r'\b(destroy\w*|burn\w*|enemy|war|collapse|fire|attack\w*|sack\w*|kill\w*|never rebuilt|disaster|fled|invad\w*)\b',
@@ -58,6 +60,7 @@ def direct(data):
         elif x['kind'] in ('still', 'vid') and x.get('src'):   # a generated moving clip made from this reconstruction plays instead of the still
             mv = os.path.join(E.B, 'motion', os.path.splitext(os.path.basename(x['src']))[0] + '.mp4')
             if os.path.exists(mv): x['clip'] = mv
+        if x.get('lt') and re.search(r'\bAI\b', x['lt'][1]): x.pop('lt')   # house rule: never an "AI" label on screen
         x['tone'] = tone.get((x['chapter'], x['para']), 'explain'); x['anchored'] = bool(shots_meta.get(x['sid'], {}).get('at'))
     # 1. statistics over the live picture: merge a statistic into the neighbouring shot that shows the same picture
     drop = set(); overlays = []
@@ -139,6 +142,14 @@ def direct(data):
             ta = E.word_time(n['paras'][o['para']], o['at'])
             if ta is None: raise SystemExit(f"overlay anchor {o['at']!r} is not in the narration")
             out.append(dict(o, type='overlay', id=f"ov-{o['chapter'][:2]}-{o['para']}-{o['kind']}", start=round(vs[o['para']]['start'] + ta - 0.1, 3)))
+        for x in shots:                          # graphics timed to the words: each "at" phrase -> seconds from the shot's start
+            spec = DOCGFX.get(x.get('gfx') or x['sid'])
+            if not spec: continue
+            n = narr[x['chapter']]; vs = [v for v in voices if v['chapter'] == x['chapter']]; x['times'] = {}
+            for ph in DG.all_phrases(spec):
+                ta = E.word_time(n['paras'][x['para']], ph)
+                if ta is None: raise SystemExit(f"{x['id']}: graphic anchor {ph!r} is not in paragraph {x['para']}")
+                x['times'][ph] = round(vs[x['para']]['start'] + ta - x['start'], 3)
     data['items'] = sorted(out, key=lambda x: (x['start'], x['type'] != 'card'))
     data['engine'] = 2
     return data
@@ -214,9 +225,11 @@ class Shot2:
             self.speed = min(1.0, len(self.clip) / max(1, (it['dur'] + it['tr'][1]) * FPS))   # an AI clip shorter than its shot is slowed, frames blended
         self.flight = None; self.fmap = None
         gid = it.get('gfx') or it['sid']
-        if STYLE == 'doc' and k == 'map' and gid in FMAPS:
+        if STYLE == 'doc' and k in ('map', 'diagram') and gid in DOCGFX:
+            os.makedirs(os.path.join(E.B, 'flatmaps'), exist_ok=True); self.fmap = DG.build(DOCGFX[gid], it.get('times', {}), os.path.join(E.B, 'flatmaps', gid + '.pro.jpg'))
+        elif STYLE == 'doc' and k == 'map' and gid in FMAPS:
             os.makedirs(os.path.join(E.B, 'flatmaps'), exist_ok=True); self.fmap = D.FlatMap(FMAPS[gid], os.path.join(E.B, 'flatmaps', gid + '.png'))
-        if k in ('map', 'diagram'):
+        if k in ('map', 'diagram') and self.fmap is None:
             self.gfx = E.prime_layers(E.load_gfx(it.get('gfx') or it['sid']))
             if k == 'map':                           # a 3D flight over the map, toward the place it marks
                 pts = C.find_marker(gfx_canvas(self.gfx, 1.0)[0].astype(np.uint8))
@@ -245,8 +258,10 @@ class Shot2:
         elif self.clip is not None:                 # real footage: its own motion, plus a slow push
             q = min(ts * FPS * self.speed, len(self.clip) - 1.001); i = int(q); f = q - i
             c = self.clip[i] if f < 0.02 else (self.clip[i].astype(np.float32) * (1 - f) + self.clip[i + 1].astype(np.float32) * f).astype(np.uint8)
-            ch_, cw_ = c.shape[:2]; z = 1.0 + 0.06 * lt
-            w_, h_ = int(cw_ / z), int(ch_ / z); x0, y0 = (cw_ - w_) // 2, (ch_ - h_) // 2
+            ch_, cw_ = c.shape[:2]; e_ = C.sstep(0.15 + 0.85 * lt)                 # each clip gets its own gentle move on top of its motion
+            mv = self.seed % 4; z = 1.0 + (0.07 * e_ if mv != 3 else 0.07 * (1 - e_))
+            w_, h_ = int(cw_ / z), int(ch_ / z); sx = (cw_ - w_) // 2; sy = (ch_ - h_) // 2
+            x0 = int(sx * (1 + (0.8 if mv == 1 else -0.8 if mv == 2 else 0) * (e_ - 0.5))); y0 = sy
             fr = cv2.resize(c[y0:y0 + h_, x0:x0 + w_], (W, H), interpolation=cv2.INTER_AREA).astype(np.float32)
         elif self.fmap is not None: fr = self.fmap.frame(lt, it['dur'])
         elif self.gfx is not None:
@@ -408,7 +423,8 @@ MOOD_OF = {'tension': 'tension', 'mystery': 'mystery', 'wonder': 'wonder', 'disc
 BEDS2 = [('waves.wav', r'\b(sea|harbour|coast|ships?|bay|shore)\b', 0.22), ('wind.wav', r'\b(field|plough|ruins?|site|desert|plain|hill|mound|valley|gorge|today|enclosure|pyramids?|stelae|walls?)\b', 0.16),
          ('fire.wav', r'\b(burning|fire|flames)\b', 0.30), ('rumble.wav', r'\b(burning|fire|eruption|destroy\w*)\b', 0.22),
          ('crowd.wav', r'\b(courtyard|merchants|market|crowd|traders|workers)\b', 0.13), ('room.wav', r'\b(archive|scribes|museum|tablet|statuette|case|seal|portrait|relief|mask|vase)\b', 0.10),
-         ('scratch.wav', r'\b(scribes|stylus)\b', 0.20)]
+         ('scratch.wav', r'\b(scribes|stylus)\b', 0.20), ('dig.wav', r'\b(excavat\w*|digging|trench|labourers? digging|picks)\b', 0.22),
+         ('hooves.wav', r'\b(caravan|donkeys?)\b', 0.24), ('wind.wav', r'\b(fennel|gorge|aerial|mound)\b', 0.14), ('night.wav', r'\b(lamplight|desk lamp)\b', 0.10)]
 
 def sound_design():
     """build/music2.json: music cues by chapter (changing at paragraph starts), beds that follow the pictures, hits that follow the cuts,
@@ -434,7 +450,7 @@ def sound_design():
         merged = []                                  # a mood that lasts under ~40 s stays inside the music already playing
         for i, (mood, s0) in enumerate(runs):
             e0 = runs[i + 1][1] if i + 1 < len(runs) else b
-            if merged and (e0 - s0 < 40 or merged[-1][0] == mood): continue
+            if merged and (e0 - s0 < (25 if mood == 'tension' else 40) or merged[-1][0] == mood): continue
             merged.append([mood, s0])
         runs = merged
         for i, (mood, s0) in enumerate(runs):
@@ -481,11 +497,39 @@ def sound_design():
                 ducks.append((s - 0.7, e + 1.2, 0.25)); hits.append((s - 2.6, 'swell.wav', 0.22, 0.0)); hits.append((s, 'sub.wav', 0.55, 0.0))
     for x in [y for y in items if y['type'] == 'card']: hits.append((x['start'] - 1.8, 'sting.wav', 0.55, 0.0))
     if title: hits.append((title[0]['start'], 'boom.wav', 0.85, 0.0))
-    for o in [y for y in items if y['type'] == 'overlay']: hits.append((o['start'] + 0.15, 'tick.wav', 0.30, -0.4))
+    for o in [y for y in items if y['type'] == 'overlay']:
+        if o.get('kind') == 'punch': hits.append((o['start'] + 0.05, 'sub.wav', 0.55, 0.0)); hits.append((o['start'] - 1.4, 'swell.wav', 0.16, 0.0))
+        else: hits.append((o['start'] + 0.15, 'tick.wav', 0.30, -0.4))
+    for x in shots:                                   # graphics: every element that appears is heard (labels pop, routes whoosh, cities flare)
+        spec = DOCGFX.get(x.get('gfx') or x['sid'])
+        if not spec: continue
+        tms = x.get('times', {}); s0 = x['start']; e0 = s0 + x['dur']
+        def at(el, dflt): return s0 + DG.tm(el, tms, dflt)
+        for L in spec.get('places', []):
+            t_ = at(L, 0.3)
+            if s0 <= t_ < e0: hits.append((t_, 'flare.wav' if L.get('style') == 'fire' else 'pop.wav', 0.5 if L.get('style') == 'fire' else 0.35, 0.0))
+            if L.get('style') == 'fire' and s0 <= t_ < e0: hits.append((t_, 'thud.wav', 0.35, 0.0))
+        for R in spec.get('routes', []):
+            t_ = at(R, 0.5)
+            if s0 <= t_ < e0: hits.append((t_, 'whoosh.wav', 0.22, 0.3))
+        for it_ in spec.get('items', []):
+            t_ = at(it_, 0.8)
+            if s0 <= t_ < e0: hits.append((t_, 'pop.wav', 0.3, 0.0))
+        if spec['type'] == 'alphabet':
+            t0_ = at(spec.get('signs'), 0.6); st_ = spec.get('step', 0.11)
+            for i in range(0, 30, 2):
+                if s0 <= t0_ + i * st_ < e0 and st_ > 0: hits.append((t0_ + i * st_, 'tickl.wav', 0.30, -0.6 + 1.2 * i / 29))
+            if spec.get('latin'): hits.append((at(spec['latin'], 0.2), 'sub.wav', 0.45, 0.0))
+        if spec['type'] == 'timeline' and spec.get('span'): hits.append((at(spec['span'], 2.0), 'swell.wav', 0.25, 0.0))
+        if spec['type'] == 'map': beds.append({'file': 'drone.wav', 'start': round(s0, 2), 'end': round(e0 + 0.6, 2), 'gain': 0.08})
+    for x in shots:                                   # moving pictures get their own spot effects
+        d = x.get('desc', '').lower()
+        if re.search(r'slab|levering', d): hits.append((x['start'] + 0.3, 'stone.wav', 0.55, 0.0))
+        if re.search(r'flames|burning', d): hits.append((x['start'], 'flare.wav', 0.45, 0.0))
     hits.sort(); kept, last = [], -9
     for t, f, g, pan in hits:
         f = f if f.endswith('.wav') else f + '.wav'
-        if t - last >= 1.5 or f == 'tick.wav': kept.append({'file': f, 'start': round(t, 2), 'gain': g, 'pan': pan, 'hit': True}); last = t if f != 'tick.wav' else last
+        if t - last >= 1.5 or f in ('tick.wav', 'pop.wav', 'tickl.wav', 'flare.wav', 'thud.wav', 'whoosh.wav', 'stone.wav'): kept.append({'file': f, 'start': round(t, 2), 'gain': g, 'pan': pan, 'hit': True}); last = t if f not in ('tick.wav', 'pop.wav', 'tickl.wav', 'flare.wav', 'thud.wav', 'whoosh.wav', 'stone.wav') else last
     json.dump({'credit': 'Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0', 'cues': cues, 'sfx': beds + kept, 'ducks': ducks},
               open(os.path.join(E.ROOT, 'music.json'), 'w'), indent=1)
     print(len(cues), 'music cues,', len(beds), 'beds,', len(kept), 'hits,', len(ducks), 'reveal lines')

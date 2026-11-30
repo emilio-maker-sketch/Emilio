@@ -41,3 +41,37 @@ The narration is final and is not part of this audit.
 | Linked transitions | Built: subject-matched dissolve, depth-mask reveal, map-to-place zoom, whip pan, cut-on-impact. |
 | Graphic identity | Built: statistics and dates over the live picture, animated lower thirds, chapter openers and title over the moving first picture. |
 | Stereo sound design | Built: stereo mix, place-based ambience, a riser and low hit into reveal lines, music pulled back for punchlines, and a chapter sting. |
+
+---
+# Audit 3, 30 Nov: why Sample D still looked basic, and what Sample E changes
+
+## Why it still looked basic (findings)
+1. **Too little real motion.** Sample D had 7 moving clips; everything else was a still with a 2.5D camera move, and stills read as a slideshow however well they move. The reference is about 80–85% moving footage.
+2. **Shots were too long for the words.** Holds ran 7–26 s, so the picture stayed on one subject while the narration moved on (Petra → Indus → Troy in 20 s with three photos; "Ships from Cyprus, Crete and Egypt… caravans… tribute… palace" on one harbour shot).
+3. **Maps were flat and static.** There was no terrain, no routes, and nothing animated with the words. "Between empires", "tribute to the Hittite king" and "one great city after another was burned" were never shown on a map.
+4. **Explanations were told but not shown.** The 30-sign alphabet, the six languages and the 3,000-year gap were only narrated, or shown as a single number card.
+5. **Sound was generic.** Beds were picked from keyword matches. Graphics and key moments had no sound, and the destruction paragraph kept the calm "wonder" music.
+6. **On-screen AI labels** (now banned by the brief) broke the immersion.
+
+## What was built (reusable for every film)
+- `tools/docgfx.py`, driven by `docgfx.json` and referenced from shot lines as `{src: gfx/<id>}`:
+  - **MapPro**: Natural Earth shaded-relief terrain, a coastal shallow-water glow, real rivers, and a keyframed camera. It adds region names, place pills, animated routes with travelling arrowheads (sea, land, tribute and letters styles), and destruction markers that flare one after another. Each map has a header and a small honest footnote ("Routes are schematic", "Dates are approximate").
+  - **Timeline** (the gap counts up as a bar grows), **Alphabet** (the 30 Ugaritic signs, then their Latin values), and **Pills** (named items with a source line). Each is drawn over a blurred real photograph.
+  - Every element is timed to a phrase of the narration (`"at": "Crete"`), and the engine resolves it to the moment those words are spoken.
+- Shot lines take `{in: s}` to start a clip a few seconds in, which skips a model's warm-up or morph.
+- Moving clips get their own gentle push, pull or drift on top of their own motion.
+- AI lower-third labels are removed at the engine level. Reconstructions are disclosed in the description instead, never on screen. Lower thirds now name only places, objects and dates.
+- **Sound:**
+  - new synthesized effects: digging, hooves, a stone slab, map pops, fire flares, letter ticks
+  - every graphic element is heard: labels pop, routes whoosh, cities flare
+  - punchline titles get a riser and a sub hit
+  - a 25 s or longer tension paragraph now changes the music
+
+## Footage
+- 13 new 6-second moving shots (vidIQ, MiniMax H3, 520 plan credits), each written for one specific sentence: the slab lifted, the pottery in the tomb, the mound, the city, the roof on fire, the Siq in 1812, Schliemann's trench, the 1929 dig, the fennel, the caravan, the tablet lifted from burnt earth, the scholar with a magnifier, and the enemy ships.
+- 6 new real photographs: an Amarna letter (Met), Mohenjo-daro in 1924, the Baal stele (Louvre), the Great Isaiah Scroll, plus Hattusa and Knossos from the library.
+
+## Limits (honest)
+- Moving shots in the 4-minute sample: about 20 of about 60 shots are real motion (13 new + 7 earlier); the rest are real photographs and graphics. That is far more than before but less than the reference, because artefacts and sites are kept as **real photographs** for accuracy.
+- AI clips are 6 s long. Two of them morph in their first seconds and are used only from the stable part.
+- Terrain on close zooms is soft, because the relief raster is 1/30° per pixel.

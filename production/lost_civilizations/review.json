@@ -5,7 +5,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_00-01-0": {
   "status": "VERIFIED",
@@ -13,7 +13,7 @@
    0.6,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_01-00-0": {
   "status": "VERIFIED",
@@ -21,7 +21,7 @@
    0.5,
    0.7
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_01-02-0": {
   "status": "VERIFIED",
@@ -29,7 +29,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_01-02-2": {
   "status": "VERIFIED",
@@ -37,7 +37,7 @@
    0.5,
    0.45
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_01-02-3": {
   "status": "VERIFIED",
@@ -45,7 +45,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_01-05-1": {
   "status": "VERIFIED",
@@ -53,7 +53,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_02-00-0": {
   "status": "VERIFIED",
@@ -61,7 +61,7 @@
    0.55,
    0.7
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_02-03-2": {
   "status": "VERIFIED",
@@ -69,7 +69,7 @@
    0.65,
    0.45
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_02-03-3": {
   "status": "VERIFIED",
@@ -77,7 +77,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_02-04-2": {
   "status": "VERIFIED",
@@ -85,7 +85,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_03-01-2": {
   "status": "VERIFIED",
@@ -93,7 +93,7 @@
    0.6,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_03-03-0": {
   "status": "VERIFIED",
@@ -101,7 +101,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_03-03-2": {
   "status": "VERIFIED",
@@ -109,7 +109,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_03-04-1": {
   "status": "VERIFIED",
@@ -117,7 +117,7 @@
    0.45,
    0.45
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen; cropped above a sheet of paper on the table",
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description; cropped above a sheet of paper on the table",
   "crop": [
    0,
    0,
@@ -131,7 +131,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_04-02-0": {
   "status": "VERIFIED",
@@ -139,7 +139,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_04-02-3": {
   "status": "VERIFIED",
@@ -147,7 +147,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_05-00-0": {
   "status": "VERIFIED",
@@ -155,7 +155,7 @@
    0.55,
    0.6
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_05-02-0": {
   "status": "VERIFIED",
@@ -163,7 +163,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_05-03-1": {
   "status": "VERIFIED",
@@ -171,7 +171,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_05-03-4": {
   "status": "VERIFIED",
@@ -179,7 +179,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_06-00-0": {
   "status": "VERIFIED",
@@ -187,7 +187,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_06-01-2": {
   "status": "VERIFIED",
@@ -195,7 +195,7 @@
    0.5,
    0.45
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_06-03-3": {
   "status": "VERIFIED",
@@ -203,7 +203,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_06-05-1": {
   "status": "VERIFIED",
@@ -211,7 +211,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_07-02-1": {
   "status": "VERIFIED",
@@ -219,7 +219,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_07-02-2": {
   "status": "VERIFIED",
@@ -227,7 +227,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_07-03-1": {
   "status": "VERIFIED",
@@ -235,7 +235,7 @@
    0.6,
    0.4
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_07-05-2": {
   "status": "VERIFIED",
@@ -243,7 +243,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_08-00-0": {
   "status": "VERIFIED",
@@ -251,7 +251,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_08-03-0": {
   "status": "VERIFIED",
@@ -259,7 +259,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_08-03-3": {
   "status": "VERIFIED",
@@ -267,7 +267,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_08-04-2": {
   "status": "VERIFIED",
@@ -275,7 +275,7 @@
    0.5,
    0.55
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_09-01-1": {
   "status": "VERIFIED",
@@ -283,7 +283,7 @@
    0.4,
    0.6
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_09-04-3": {
   "status": "VERIFIED",
@@ -291,7 +291,7 @@
    0.55,
    0.4
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_09-05-0": {
   "status": "VERIFIED",
@@ -299,7 +299,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_10-01-2": {
   "status": "VERIFIED",
@@ -307,7 +307,7 @@
    0.45,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_10-03-0": {
   "status": "VERIFIED",
@@ -315,7 +315,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_10-03-3": {
   "status": "VERIFIED",
@@ -323,7 +323,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "z_11-02-1": {
   "status": "VERIFIED",
@@ -331,7 +331,7 @@
    0.5,
    0.5
   ],
-  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; labelled as AI on screen"
+  "note": "AI reconstruction (Z Image), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
  },
  "00-00-1": {
   "status": "VERIFIED",
@@ -1262,5 +1262,141 @@
    0.45
   ],
   "note": "public-domain line drawing of the Medinet Habu naval battle relief of Ramesses III against the Sea Peoples; checked at full size; framed on the ships"
+ },
+ "v_tomb_slab": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "v_tomb_pottery": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK; generic Late Bronze Age pottery, no lettering"
+ },
+ "v_mound": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "v_city_aerial": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK; a generic reconstruction, not a plan of Ugarit"
+ },
+ "v_roof_fire": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK from 1.4 s (flames start)"
+ },
+ "v_siq_1812": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "v_troy_trench": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. the hill morphs into walls in the first 1.8 s: used from 1.9 s"
+ },
+ "v_scholar": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK; white patches on the lens read as window reflections"
+ },
+ "v_dig_1929": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. walls appear between 1.6 and 2.5 s: used from 2.6 s"
+ },
+ "v_fennel": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "v_caravan": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK; donkeys, no camels (correct for the period)"
+ },
+ "v_tablet_lift": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "v_ships": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK; square sails and bird-head prows as on the Medinet Habu relief"
+ },
+ "x-amarna": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons (CC0, Metropolitan Museum 24.2.12): Amarna letter from Abi-milku of Tyre to the king of Egypt; captioned only as \"An Amarna letter\"; checked at full size"
+ },
+ "x-mohenjo1924": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real archive photograph, Wikimedia Commons, \"Mohenja-daro excavations 1924\": excavated brick walls; checked at full size"
+ },
+ "x-baal-stele": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "note": "real photograph, Wikimedia Commons (public domain photo by Jastrow): the Baal with thunderbolt stele from Ugarit, Louvre AO 15775; checked at 1280 px"
+ },
+ "x-isaiah": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons (public domain): Great Isaiah Scroll, chapter 53 (1QIsa-a); checked at full size"
  }
 }

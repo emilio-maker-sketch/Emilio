@@ -9,12 +9,8 @@
   "move": "slow push",
   "grade": "dawn",
   "refs": [],
-  "lt": [
-   "A farmer's plough, 1928",
-   "an AI reconstruction"
-  ],
   "src": "build/gen/z_00-01-0.png",
-  "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn"
+  "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn, 1928"
  },
  {
   "id": "00-00-1",
@@ -26,10 +22,6 @@
   "move": "slow push",
   "grade": "dawn",
   "refs": [],
-  "lt": [
-   "Minet el-Beida, 1928",
-   "an AI reconstruction"
-  ],
   "at": "struck a large stone",
   "src": "build/gen/z_01-00-0.png",
   "desc": "A farmer kneeling beside his plough, looking down at a cut stone slab in the furrow"
@@ -39,24 +31,65 @@
   "chapter": "00_cold_open",
   "para": 0,
   "idx": 2,
-  "kind": "photo",
+  "kind": "vid",
   "size": "MS",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "warm",
   "refs": [],
-  "lt": [
-   "A stone tomb at Ugarit",
-   "today"
-  ],
   "at": "Underneath it",
-  "src": "build/photos/01-00-1.jpg",
-  "desc": "A corbelled stone tomb at Ras Shamra, Ugarit"
+  "src": "build/motion/vidiq/v_tomb_slab.mp4",
+  "desc": "Labourers levering up a cut-stone slab to reveal steps down into a stone-built tomb, 1928"
+ },
+ {
+  "id": "00-00-3",
+  "chapter": "00_cold_open",
+  "para": 0,
+  "idx": 3,
+  "kind": "vid",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Inside lay pottery",
+  "src": "build/motion/vidiq/v_tomb_pottery.mp4",
+  "desc": "Pottery and bronze objects in the dust of a stone tomb chamber, lit by a beam of daylight"
  },
  {
   "id": "00-01-0",
   "chapter": "00_cold_open",
   "para": 1,
   "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A tomb at Ugarit",
+   "today"
+  ],
+  "src": "build/photos/01-00-1.jpg",
+  "desc": "A corbelled stone tomb at Ras Shamra, Ugarit"
+ },
+ {
+  "id": "00-01-1",
+  "chapter": "00_cold_open",
+  "para": 1,
+  "idx": 1,
+  "kind": "vid",
+  "size": "EWS",
+  "move": "slow push",
+  "grade": "dawn",
+  "refs": [],
+  "at": "Close by, under",
+  "src": "build/motion/vidiq/v_mound.mp4",
+  "desc": "Aerial push toward a low grassy mound near the Syrian coast at dawn"
+ },
+ {
+  "id": "00-01-2",
+  "chapter": "00_cold_open",
+  "para": 1,
+  "idx": 2,
   "kind": "photo",
   "size": "WS",
   "move": "drift",
@@ -66,27 +99,52 @@
    "Ras Shamra, Syria",
    "today"
   ],
-  "at": "Close by, under",
+  "at": "lay an entire city",
   "src": "build/photos/x-ugarit-site.jpg",
   "desc": "The excavated ruins of Ugarit at Ras Shamra, Syria"
  },
  {
-  "id": "00-01-1",
+  "id": "00-01-3",
   "chapter": "00_cold_open",
   "para": 1,
-  "idx": 1,
-  "kind": "photo",
-  "size": "WS",
+  "idx": 3,
+  "kind": "vid",
+  "size": "EWS",
   "move": "slow push",
-  "grade": "warm",
+  "grade": "gold",
   "refs": [],
-  "lt": [
-   "The royal palace of Ugarit",
-   "today"
-  ],
   "at": "It had once been rich",
-  "src": "build/photos/x-ugarit-palace.jpg",
-  "desc": "The royal palace of Ugarit, its stone walls and courtyards"
+  "src": "build/motion/vidiq/v_city_aerial.mp4",
+  "desc": "Aerial view of a wealthy Late Bronze Age Levantine city with its royal palace, about 1300 BC"
+ },
+ {
+  "id": "00-01-4",
+  "chapter": "00_cold_open",
+  "para": 1,
+  "idx": 4,
+  "kind": "vid",
+  "size": "CU",
+  "move": "static",
+  "grade": "ash",
+  "refs": [],
+  "at": "Then it had burned",
+  "clip_in": 1.4,
+  "src": "build/motion/vidiq/v_roof_fire.mp4",
+  "desc": "Flames consuming the wooden roof beams of a stone house at night"
+ },
+ {
+  "id": "00-01-5",
+  "chapter": "00_cold_open",
+  "para": 1,
+  "idx": 5,
+  "kind": "still",
+  "size": "EWS",
+  "move": "slow push",
+  "grade": "dusk",
+  "refs": [],
+  "at": "And for more than",
+  "src": "build/gen/z_00-00-0.png",
+  "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk"
  },
  {
   "id": "00-02-0",
@@ -94,19 +152,68 @@
   "para": 2,
   "idx": 0,
   "kind": "photo",
-  "size": "EWS",
+  "size": "WS",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "at": "A Swiss traveller",
-  "src": "build/photos/00-01-1.jpg",
-  "desc": "The Treasury at Petra seen from the narrow gorge of the Siq"
+  "src": "build/photos/x-hattusa-kingsgate.jpg",
+  "desc": "The King's Gate at Hattusa, capital of the Hittites"
  },
  {
   "id": "00-02-1",
   "chapter": "00_cold_open",
   "para": 2,
   "idx": 1,
+  "kind": "vid",
+  "size": "WS",
+  "move": "track",
+  "grade": "warm",
+  "refs": [],
+  "at": "A Swiss traveller",
+  "src": "build/motion/vidiq/v_siq_1812.mp4",
+  "desc": "A traveller in Arab dress walking with a guide through the narrow sandstone gorge of the Siq, 1812"
+ },
+ {
+  "id": "00-02-2",
+  "chapter": "00_cold_open",
+  "para": 2,
+  "idx": 2,
+  "kind": "photo",
+  "size": "EWS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "Petra",
+   "Jordan, today"
+  ],
+  "at": "and found a city carved",
+  "src": "build/photos/00-01-1.jpg",
+  "desc": "The Treasury at Petra seen from the narrow gorge of the Siq"
+ },
+ {
+  "id": "00-02-3",
+  "chapter": "00_cold_open",
+  "para": 2,
+  "idx": 3,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Mohenjo-daro",
+   "excavation photograph, 1924"
+  ],
+  "at": "In the Indus valley",
+  "src": "build/photos/x-mohenjo1924.jpg",
+  "desc": "Brick walls of Mohenjo-daro during the excavations of 1924"
+ },
+ {
+  "id": "00-02-4",
+  "chapter": "00_cold_open",
+  "para": 2,
+  "idx": 4,
   "kind": "photo",
   "size": "WS",
   "move": "drift",
@@ -116,21 +223,40 @@
    "Mohenjo-daro",
    "Pakistan, today"
   ],
-  "at": "In the Indus valley",
+  "at": "turned out to be",
   "src": "build/photos/00-00-1.jpg",
   "desc": "The ruins of Mohenjo-daro with the stupa mound behind"
  },
  {
-  "id": "00-02-2",
+  "id": "00-02-5",
   "chapter": "00_cold_open",
   "para": 2,
-  "idx": 2,
+  "idx": 5,
+  "kind": "vid",
+  "size": "WS",
+  "move": "crane",
+  "grade": "warm",
+  "refs": [],
+  "at": "And in Turkey",
+  "clip_in": 1.9,
+  "src": "build/motion/vidiq/v_troy_trench.mp4",
+  "desc": "Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s"
+ },
+ {
+  "id": "00-02-6",
+  "chapter": "00_cold_open",
+  "para": 2,
+  "idx": 6,
   "kind": "photo",
   "size": "MS",
   "move": "drift",
   "grade": "neutral",
   "refs": [],
-  "at": "And in Turkey",
+  "lt": [
+   "Troy",
+   "Hisarlik, Turkey, today"
+  ],
+  "at": "looking for Troy",
   "src": "build/photos/00-01-2.jpg",
   "desc": "The excavated walls of the ancient city of Troy at Hisarlik"
  },
@@ -140,12 +266,12 @@
   "para": 3,
   "idx": 0,
   "kind": "photo",
-  "size": "MS",
+  "size": "WS",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "warm",
   "refs": [],
-  "src": "build/photos/00-00-2.jpg",
-  "desc": "Clay tablets with cuneiform writing in a museum case"
+  "src": "build/photos/x-knossos.jpg",
+  "desc": "Excavated walls of the Minoan palace at Knossos, Crete"
  },
  {
   "id": "00-03-1",
@@ -157,13 +283,9 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "lt": [
-   "Linear A, Crete",
-   "still undeciphered"
-  ],
-  "at": "and some of their writing",
-  "src": "build/photos/x-lineara.jpg",
-  "desc": "A Minoan clay tablet in Linear A, a script still undeciphered"
+  "at": "Whole languages",
+  "src": "build/photos/x-sumer-tablet.jpg",
+  "desc": "A Sumerian clay tablet written in cuneiform"
  },
  {
   "id": "00-03-2",
@@ -171,31 +293,64 @@
   "para": 3,
   "idx": 2,
   "kind": "photo",
-  "size": "WS",
+  "size": "CU",
   "move": "slow push",
-  "grade": "warm",
+  "grade": "neutral",
   "refs": [],
-  "at": "One of them was buried",
-  "src": "build/photos/x-zim-tower.jpg",
-  "desc": "The conical tower inside the Great Enclosure, Great Zimbabwe"
+  "lt": [
+   "An Indus seal",
+   "its script is still undeciphered"
+  ],
+  "at": "and some of their writing",
+  "src": "build/photos/x-indus-elephant.jpg",
+  "desc": "An Indus seal with an elephant and a line of Indus script"
  },
  {
   "id": "00-03-3",
   "chapter": "00_cold_open",
   "para": 3,
   "idx": 3,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "Great Zimbabwe",
+   "today"
+  ],
+  "at": "One of them was buried",
+  "src": "build/photos/x-zim-tower.jpg",
+  "desc": "The conical tower inside the Great Enclosure, Great Zimbabwe"
+ },
+ {
+  "id": "00-03-4",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 4,
   "kind": "still",
   "size": "EWS",
   "move": "slow push",
   "grade": "dusk",
   "refs": [],
-  "lt": [
-   "A forgotten city",
-   "an AI image"
-  ],
   "at": "So how does",
+  "clip_in": 5.0,
   "src": "build/gen/z_00-00-0.png",
   "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk"
+ },
+ {
+  "id": "00-03-5",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 5,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "neutral",
+  "refs": [],
+  "at": "And how do we",
+  "src": "build/photos/x-mohenjo1924.jpg",
+  "desc": "Brick walls of Mohenjo-daro during the excavations of 1924"
  },
  {
   "id": "00-04-0",
@@ -223,6 +378,21 @@
   "desc": "The ten civilisations in this film on a map of the Old World and Mesoamerica"
  },
  {
+  "id": "00-04-2",
+  "chapter": "00_cold_open",
+  "para": 4,
+  "idx": 2,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "dawn",
+  "refs": [],
+  "at": "And it begins",
+  "clip_in": 2.5,
+  "src": "build/gen/z_00-01-0.png",
+  "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn, 1928"
+ },
+ {
   "id": "01-00-0",
   "chapter": "01_ugarit",
   "para": 0,
@@ -232,7 +402,7 @@
   "move": "static",
   "grade": "map",
   "refs": [],
-  "src": "gfx/01-00-2",
+  "src": "gfx/ug_loc",
   "desc": "Ugarit on the Syrian coast, opposite Cyprus"
  },
  {
@@ -240,14 +410,47 @@
   "chapter": "01_ugarit",
   "para": 0,
   "idx": 1,
+  "kind": "vid",
+  "size": "WS",
+  "move": "track",
+  "grade": "warm",
+  "refs": [],
+  "at": "the very next year",
+  "clip_in": 2.6,
+  "src": "build/motion/vidiq/v_dig_1929.mp4",
+  "desc": "Archaeologists in sun helmets directing workers on an excavation by the Syrian coast, 1929"
+ },
+ {
+  "id": "01-00-2",
+  "chapter": "01_ugarit",
+  "para": 0,
+  "idx": 2,
   "kind": "photo",
   "size": "WS",
   "move": "drift",
   "grade": "warm",
   "refs": [],
+  "lt": [
+   "Ras Shamra",
+   "Syria, today"
+  ],
   "at": "Close by",
   "src": "build/photos/01-01-0.jpg",
   "desc": "The excavated ruins of Ugarit at Ras Shamra"
+ },
+ {
+  "id": "01-00-3",
+  "chapter": "01_ugarit",
+  "para": 0,
+  "idx": 3,
+  "kind": "vid",
+  "size": "CU",
+  "move": "track",
+  "grade": "gold",
+  "refs": [],
+  "at": "the hill of fennel",
+  "src": "build/motion/vidiq/v_fennel.mp4",
+  "desc": "Wild fennel in flower swaying on a hillside above the Mediterranean"
  },
  {
   "id": "01-01-0",
@@ -259,58 +462,152 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Ugarit",
+   "Ras Shamra, today"
+  ],
   "src": "build/photos/01-01-1.jpg",
   "desc": "The corbelled postern gate of Ugarit"
+ },
+ {
+  "id": "01-01-1",
+  "chapter": "01_ugarit",
+  "para": 1,
+  "idx": 1,
+  "kind": "vid",
+  "size": "EWS",
+  "move": "slow push",
+  "grade": "sea",
+  "refs": [],
+  "at": "It had been a wealthy port",
+  "src": "build/gen/z_01-02-0.png",
+  "desc": "A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC"
+ },
+ {
+  "id": "01-01-2",
+  "chapter": "01_ugarit",
+  "para": 1,
+  "idx": 2,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "An Amarna letter",
+   "Egypt, 14th century BC"
+  ],
+  "at": "and its name was known",
+  "src": "build/photos/x-amarna.jpg",
+  "desc": "An Amarna letter: a clay tablet in Akkadian cuneiform sent to the king of Egypt"
+ },
+ {
+  "id": "01-01-3",
+  "chapter": "01_ugarit",
+  "para": 1,
+  "idx": 3,
+  "kind": "diagram",
+  "size": "TL",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "but its location",
+  "src": "gfx/ug_forgotten",
+  "desc": "Timeline: Ugarit destroyed about 1185 BC, rediscovered 1928"
  },
  {
   "id": "01-02-0",
   "chapter": "01_ugarit",
   "para": 2,
   "idx": 0,
-  "kind": "vid",
-  "size": "EWS",
-  "move": "slow push",
-  "grade": "sea",
+  "kind": "map",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
   "refs": [],
-  "lt": [
-   "Ugarit's harbour",
-   "an AI reconstruction"
-  ],
-  "desc": "A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC"
+  "src": "gfx/ug_trade1",
+  "desc": "Ugarit between the Hittite empire, Egypt and Mesopotamia, with sea links to Cyprus, Crete and Egypt"
  },
  {
   "id": "01-02-1",
   "chapter": "01_ugarit",
   "para": 2,
   "idx": 1,
-  "kind": "still",
-  "size": "MS",
+  "kind": "vid",
+  "size": "EWS",
   "move": "slow push",
-  "grade": "gold",
+  "grade": "sea",
   "refs": [],
-  "at": "Caravans brought",
-  "src": "build/gen/z_01-02-2.png",
-  "desc": "A Bronze Age royal courtyard with a paved floor, a stone well and a colonnade, merchants in long fringed robes bringing jars and bolts of purple cloth to officials, around 1300 BC"
+  "at": "its harbour",
+  "clip_in": 4.5,
+  "src": "build/gen/z_01-02-0.png",
+  "desc": "A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC"
  },
  {
   "id": "01-02-2",
   "chapter": "01_ugarit",
   "para": 2,
   "idx": 2,
-  "kind": "photo",
+  "kind": "vid",
   "size": "WS",
-  "move": "drift",
-  "grade": "warm",
+  "move": "track",
+  "grade": "gold",
   "refs": [],
-  "at": "Its palace was",
-  "src": "build/photos/01-02-1.jpg",
-  "desc": "The entrance to the royal palace of Ugarit"
+  "at": "Caravans brought",
+  "src": "build/motion/vidiq/v_caravan.mp4",
+  "desc": "A donkey caravan with jars and bundles approaching a walled city gate, about 1300 BC"
  },
  {
   "id": "01-02-3",
   "chapter": "01_ugarit",
   "para": 2,
   "idx": 3,
+  "kind": "map",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "Its kings sent tribute",
+  "src": "gfx/ug_trade2",
+  "desc": "Ugarit's tribute to the Hittite king and its letters to Egypt, Cyprus and Mesopotamia"
+ },
+ {
+  "id": "01-02-4",
+  "chapter": "01_ugarit",
+  "para": 2,
+  "idx": 4,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "The royal palace",
+   "Ugarit, today"
+  ],
+  "at": "Its palace was",
+  "src": "build/photos/01-02-1.jpg",
+  "desc": "The entrance to the royal palace of Ugarit"
+ },
+ {
+  "id": "01-02-5",
+  "chapter": "01_ugarit",
+  "para": 2,
+  "idx": 5,
+  "kind": "still",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "courtyards",
+  "src": "build/gen/z_01-02-2.png",
+  "desc": "A Bronze Age royal courtyard with a paved floor, a stone well and a colonnade, merchants in long fringed robes bringing jars and bolts of purple cloth to officials, around 1300 BC"
+ },
+ {
+  "id": "01-02-6",
+  "chapter": "01_ugarit",
+  "para": 2,
+  "idx": 6,
   "kind": "still",
   "size": "MS",
   "move": "slow push",
@@ -326,25 +623,86 @@
   "para": 3,
   "idx": 0,
   "kind": "photo",
-  "size": "MS",
-  "move": "drift",
-  "grade": "neutral",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
   "refs": [],
-  "src": "build/photos/01-03-2.jpg",
-  "desc": "A clay tablet from Ugarit in the Louvre"
+  "lt": [
+   "The palace archives",
+   "Ugarit, today"
+  ],
+  "src": "build/photos/x-ugarit-palace.jpg",
+  "desc": "The royal palace of Ugarit, its stone walls and courtyards"
  },
  {
   "id": "01-03-1",
   "chapter": "01_ugarit",
   "para": 3,
   "idx": 1,
-  "kind": "stat",
-  "size": "STAT",
-  "move": "static",
-  "grade": "neutral",
+  "kind": "vid",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
   "refs": [],
-  "at": "but only about thirty",
-  "desc": "30 :: letters in the Ugaritic cuneiform alphabet"
+  "at": "Thousands of clay tablets",
+  "src": "build/motion/vidiq/v_tablet_lift.mp4",
+  "desc": "An archaeologist's hands lifting a baked clay tablet with cuneiform signs out of burnt earth"
+ },
+ {
+  "id": "01-03-2",
+  "chapter": "01_ugarit",
+  "para": 3,
+  "idx": 2,
+  "kind": "diagram",
+  "size": "GFX",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "written in at least",
+  "src": "gfx/ug_langs",
+  "desc": "Languages found in the tablets of Ugarit"
+ },
+ {
+  "id": "01-03-3",
+  "chapter": "01_ugarit",
+  "para": 3,
+  "idx": 3,
+  "kind": "diagram",
+  "size": "GFX",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "Some were in a script",
+  "src": "gfx/ug_alpha1",
+  "desc": "The thirty signs of the Ugaritic alphabet"
+ },
+ {
+  "id": "01-03-4",
+  "chapter": "01_ugarit",
+  "para": 3,
+  "idx": 4,
+  "kind": "vid",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Within two years",
+  "src": "build/motion/vidiq/v_scholar.mp4",
+  "desc": "A scholar studying a cuneiform tablet with a magnifying glass by lamplight, about 1930"
+ },
+ {
+  "id": "01-03-5",
+  "chapter": "01_ugarit",
+  "para": 3,
+  "idx": 5,
+  "kind": "diagram",
+  "size": "GFX",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "It was an alphabet",
+  "src": "gfx/ug_alpha2",
+  "desc": "The Ugaritic alphabet with the Latin values of its signs"
  },
  {
   "id": "01-04-0",
@@ -352,16 +710,16 @@
   "para": 4,
   "idx": 0,
   "kind": "photo",
-  "size": "CU",
-  "move": "slow push",
+  "size": "MS",
+  "move": "drift",
   "grade": "neutral",
   "refs": [],
   "lt": [
-   "Musical tablet from Ugarit",
-   "National Museum, Damascus"
+   "A tablet from Ugarit",
+   "Louvre, Paris"
   ],
-  "src": "build/photos/x-music-tablet.jpg",
-  "desc": "A clay tablet from Ugarit with musical scales, National Museum of Damascus"
+  "src": "build/photos/01-03-2.jpg",
+  "desc": "A clay tablet from Ugarit in the Louvre"
  },
  {
   "id": "01-04-1",
@@ -373,21 +731,104 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "The poems also",
+  "lt": [
+   "Baal",
+   "bronze figure from Ugarit"
+  ],
+  "at": "poems about gods",
   "src": "build/photos/01-04-1.jpg",
   "desc": "Bronze statuette of the god Baal from Ugarit"
+ },
+ {
+  "id": "01-04-2",
+  "chapter": "01_ugarit",
+  "para": 4,
+  "idx": 2,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Musical tablet from Ugarit",
+   "National Museum, Damascus"
+  ],
+  "at": "and even a hymn",
+  "src": "build/photos/x-music-tablet.jpg",
+  "desc": "A clay tablet from Ugarit with musical scales, National Museum of Damascus"
+ },
+ {
+  "id": "01-04-3",
+  "chapter": "01_ugarit",
+  "para": 4,
+  "idx": 3,
+  "kind": "detail",
+  "size": "ECU",
+  "move": "drift",
+  "grade": "neutral",
+  "refs": [],
+  "at": "often called the oldest",
+  "crop": [
+   0.2,
+   0.3,
+   0.8,
+   0.81
+  ],
+  "parent": "01-04-2",
+  "desc": "The lines of cuneiform on the musical tablet"
+ },
+ {
+  "id": "01-04-4",
+  "chapter": "01_ugarit",
+  "para": 4,
+  "idx": 4,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Baal with the thunderbolt",
+   "stele from Ugarit, Louvre"
+  ],
+  "at": "The poems also",
+  "src": "build/photos/x-baal-stele.jpg",
+  "desc": "The stele of Baal with the thunderbolt, from Ugarit, in the Louvre"
+ },
+ {
+  "id": "01-04-5",
+  "chapter": "01_ugarit",
+  "para": 4,
+  "idx": 5,
+  "kind": "photo",
+  "size": "CU",
+  "move": "drift",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Great Isaiah Scroll",
+   "Dead Sea Scrolls, 2nd century BC"
+  ],
+  "at": "in the Hebrew Bible",
+  "src": "build/photos/x-isaiah.jpg",
+  "desc": "The Great Isaiah Scroll, one of the Dead Sea Scrolls"
  },
  {
   "id": "01-05-0",
   "chapter": "01_ugarit",
   "para": 5,
   "idx": 0,
-  "kind": "stat",
-  "size": "STAT",
-  "move": "static",
-  "grade": "neutral",
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "ash",
   "refs": [],
-  "desc": "around 1185 BC :: Ugarit is destroyed"
+  "lt": [
+   "Ugarit",
+   "c. 1185 BC"
+  ],
+  "src": "build/gen/z_01-05-1.png",
+  "desc": "A Bronze Age coastal city burning at night, smoke over flat roofs, ships with square sails on the dark sea beyond"
  },
  {
   "id": "01-05-1",
@@ -395,23 +836,34 @@
   "para": 5,
   "idx": 1,
   "kind": "still",
-  "size": "WS",
+  "size": "MS",
   "move": "slow push",
-  "grade": "ash",
+  "grade": "gold",
   "refs": [],
-  "lt": [
-   "The end of Ugarit",
-   "an AI reconstruction"
-  ],
   "at": "Letters from its last",
-  "src": "build/gen/z_01-05-1.png",
-  "desc": "A Bronze Age coastal city burning at night, smoke over flat roofs, ships with square sails on the dark sea beyond"
+  "clip_in": 2.5,
+  "src": "build/gen/z_01-02-3.png",
+  "desc": "Scribes in a Bronze Age palace archive room pressing a reed stylus into soft clay tablets, shelves of tablets behind them, around 1300 BC"
  },
  {
   "id": "01-05-2",
   "chapter": "01_ugarit",
   "para": 5,
   "idx": 2,
+  "kind": "vid",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "ash",
+  "refs": [],
+  "at": "talk of enemy ships",
+  "src": "build/motion/vidiq/v_ships.mp4",
+  "desc": "Late Bronze Age warships with square sails approaching the coast at dusk under storm clouds"
+ },
+ {
+  "id": "01-05-3",
+  "chapter": "01_ugarit",
+  "para": 5,
+  "idx": 3,
   "kind": "photo",
   "size": "WS",
   "move": "drift",
@@ -426,18 +878,50 @@
   "desc": "Drawing of the naval battle against the Sea Peoples, relief of Ramesses III at Medinet Habu"
  },
  {
-  "id": "01-05-3",
+  "id": "01-05-4",
   "chapter": "01_ugarit",
   "para": 5,
-  "idx": 3,
+  "idx": 4,
+  "kind": "map",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "when one great city",
+  "src": "gfx/collapse",
+  "desc": "Great cities destroyed around the eastern Mediterranean, about 1200 to 1180 BC"
+ },
+ {
+  "id": "01-05-5",
+  "chapter": "01_ugarit",
+  "para": 5,
+  "idx": 5,
   "kind": "photo",
   "size": "WS",
   "move": "drift",
   "grade": "warm",
   "refs": [],
+  "lt": [
+   "Ugarit",
+   "today"
+  ],
   "at": "The sand covered",
   "src": "build/photos/01-05-2.jpg",
   "desc": "Stone walls and a doorway in the ruins of Ugarit today"
+ },
+ {
+  "id": "01-05-6",
+  "chapter": "01_ugarit",
+  "para": 5,
+  "idx": 6,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "dawn",
+  "refs": [],
+  "at": "until a plough",
+  "src": "build/gen/z_00-01-0.png",
+  "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn, 1928"
  },
  {
   "id": "02-00-0",

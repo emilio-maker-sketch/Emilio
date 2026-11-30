@@ -224,7 +224,7 @@ def plan(_=None):
                         it['tr'] = list(choose_trans(prev, it, False, False)); tl.append(it); prev = it; prev_move = it['move']; bt += bd; continue
                     it = {'type': 'shot', 'id': s['id'] + (f'#{bi}' if bi else ''), 'sid': s['id'], 'chapter': ch, 'para': pi, 'start': round(bt, 3), 'dur': round(bd, 3),
                           'kind': s['kind'], 'size': s['size'], 'grade': s['grade'], 'desc': s['desc'], 'beat': bi}
-                    for key in ('src', 'crop', 'quote', 'attrib', 'sides', 'bg_grade', 'focus', 'gfx'):
+                    for key in ('src', 'crop', 'quote', 'attrib', 'sides', 'bg_grade', 'focus', 'gfx', 'clip_in'):
                         if s.get(key) is not None: it[key] = s[key]
                     if bi and s.get('focus'):
                         f = s['focus2'] if (bi == 2 and s.get('focus2')) else s['focus']

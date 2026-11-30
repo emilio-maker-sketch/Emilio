@@ -12,6 +12,7 @@ LT_RE = re.compile(r'\{LT:\s*([^|}]+)\|\s*([^}]+)\}')
 Q_RE = re.compile(r'\[q:\s*([^\]]+)\]')
 Z_RE = re.compile(r'\{z:\s*([^}]+)\}')
 AT_RE = re.compile(r'\{at:\s*([^}]+)\}')   # the shot starts on these spoken words
+IN_RE = re.compile(r'\{in:\s*([0-9.]+)\}')   # start a moving clip this many seconds in (skips a model's warm-up or a morph)
 SRC_RE = re.compile(r'\{src:\s*([^}]+)\}')   # reuse an already verified asset under a new shot id, e.g. {src: build/photos/01-00-1.jpg} or {src: gfx/01-00-2}
 SAFE = []
 SIZE = {'EWS': 'Extreme wide establishing shot', 'WS': 'Wide shot', 'MS': 'Medium shot', 'CU': 'Close-up', 'ECU': 'Extreme close-up'}
@@ -39,6 +40,8 @@ def main():
                 if m: x['lt'] = [m.group(1).strip(), m.group(2).strip()]; d = LT_RE.sub('', d).strip()
                 m = AT_RE.search(d)
                 if m: x['at'] = m.group(1).strip(); d = AT_RE.sub('', d).strip()
+                m = IN_RE.search(d)
+                if m: x['clip_in'] = float(m.group(1)); d = IN_RE.sub('', d).strip()
                 m = SRC_RE.search(d)
                 if m: x['src'] = m.group(1).strip(); d = SRC_RE.sub('', d).strip()
                 if s['kind'] == 'photo':

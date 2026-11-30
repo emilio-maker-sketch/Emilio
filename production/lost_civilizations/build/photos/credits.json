@@ -1078,5 +1078,30 @@
   "artist": "Unknown authorUnknown author",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Codex_Mendoza_folio_57r.jpg/1920px-Codex_Mendoza_folio_57r.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Codex_Mendoza_folio_57r.jpg"
+ },
+ "x-amarna": {
+  "title": "File:Amarna letter- Royal Letter from Abi-milku of Tyre to the king of Egypt MET 24.2.12 EGDP021809.jpg",
+  "w": 3000,
+  "h": 4000,
+  "license": "CC0",
+  "artist": "",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Amarna_letter-_Royal_Letter_from_Abi-milku_of_Tyre_to_the_king_of_Egypt_MET_24.2.12_EGDP021809.jpg/1920px-Amarna_letter-_Royal_Letter_from_Abi-milku_of_Tyre_to_the_king_of_Egypt_MET_24.2.12_EGDP021809.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Amarna_letter-_Royal_Letter_from_Abi-milku_of_Tyre_to_the_king_of_Egypt_MET_24.2.12_EGDP021809.jpg"
+ },
+ "x-isaiah": {
+  "title": "File:Great Isaiah Scroll Ch53.jpg",
+  "w": 2040,
+  "h": 2319,
+  "license": "Public domain",
+  "artist": "Photography by Ardon Bar Hama (see [2], author of original document is unknown.",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Great_Isaiah_Scroll_Ch53.jpg/1920px-Great_Isaiah_Scroll_Ch53.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg"
+ },
+ "x-baal-stele": {
+  "title": "File:Baal thunderbolt Louvre AO15775.jpg",
+  "license": "Public domain",
+  "artist": "Jastrow (photograph)",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Baal_thunderbolt_Louvre_AO15775.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baal_thunderbolt_Louvre_AO15775.jpg"
  }
 }

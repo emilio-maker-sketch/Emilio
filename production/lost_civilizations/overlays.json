@@ -19,10 +19,18 @@
  {
   "chapter": "01_ugarit",
   "para": 1,
-  "at": "It had been a wealthy port",
-  "dur": 8.0,
+  "at": "and its name was known",
+  "dur": 4.4,
   "kind": "context",
   "text": "The Egyptian letters are the Amarna letters, royal correspondence of the 14th century BC; some were written by the king of Ugarit.",
   "source": "W. Moran, The Amarna Letters (1992); M. Yon (2006)"
+ },
+ {
+  "chapter": "01_ugarit",
+  "para": 5,
+  "at": "and never rebuilt",
+  "dur": 2.3,
+  "kind": "punch",
+  "text": "Never rebuilt."
  }
 ]

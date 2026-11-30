@@ -1,0 +1,662 @@
+{
+ "ug_loc": {
+  "type": "map",
+  "bounds": [
+   24,
+   42,
+   30.0,
+   40.5
+  ],
+  "rivers": [
+   "Euphrates",
+   "Tigris",
+   "Nile"
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 32.5,
+    "lat": 35.2,
+    "z": 1.0
+   },
+   {
+    "at": "French archaeologists",
+    "lon": 35.7,
+    "lat": 35.6,
+    "z": 2.7
+   }
+  ],
+  "regions": [
+   {
+    "text": "Mediterranean Sea",
+    "lon": 30.5,
+    "lat": 33.4,
+    "size": 34,
+    "t": 0.6
+   },
+   {
+    "text": "Cyprus",
+    "lon": 33.2,
+    "lat": 35.05,
+    "size": 26,
+    "t": 1.0
+   },
+   {
+    "text": "Syria",
+    "lon": 38.3,
+    "lat": 35.0,
+    "size": 40,
+    "t": 1.4
+   }
+  ],
+  "places": [
+   {
+    "text": "Ugarit",
+    "sub": "Ras Shamra, on the Syrian coast",
+    "lon": 35.784,
+    "lat": 35.602,
+    "style": "major",
+    "at": "The farmer's find",
+    "d": 0.4,
+    "off": [
+     46,
+     -78
+    ]
+   }
+  ],
+  "note": "Modern coastline"
+ },
+ "ug_trade1": {
+  "type": "map",
+  "bounds": [
+   21,
+   47,
+   27.5,
+   42.5
+  ],
+  "rivers": [
+   "Euphrates",
+   "Tigris",
+   "Nile"
+  ],
+  "header": {
+   "kicker": "Ugarit, c. 1300 BC",
+   "title": "Between empires",
+   "t": 0.5
+  },
+  "cam": [
+   {
+    "t": 0,
+    "lon": 34.0,
+    "lat": 35.0,
+    "z": 1.05
+   },
+   {
+    "at": "Egypt came",
+    "lon": 33.6,
+    "lat": 34.6,
+    "z": 1.2
+   }
+  ],
+  "regions": [
+   {
+    "text": "Hittite Empire",
+    "lon": 36.3,
+    "lat": 39.0,
+    "at": "between empires",
+    "d": -0.6
+   },
+   {
+    "text": "Egypt",
+    "lon": 31.0,
+    "lat": 29.4,
+    "at": "between empires",
+    "d": -0.2
+   },
+   {
+    "text": "Mesopotamia",
+    "lon": 43.6,
+    "lat": 33.9,
+    "at": "between empires",
+    "d": 0.2
+   }
+  ],
+  "places": [
+   {
+    "text": "Ugarit",
+    "lon": 35.784,
+    "lat": 35.602,
+    "style": "major",
+    "t": 0.4,
+    "off": [
+     44,
+     -74
+    ]
+   },
+   {
+    "text": "Cyprus",
+    "lon": 33.3,
+    "lat": 35.05,
+    "at": "Ships from Cyprus",
+    "d": 0.6,
+    "off": [
+     -50,
+     -64
+    ]
+   },
+   {
+    "text": "Crete",
+    "lon": 24.9,
+    "lat": 35.25,
+    "at": "Crete",
+    "off": [
+     -40,
+     -70
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      33.95,
+      35.25
+     ],
+     [
+      34.9,
+      35.5
+     ],
+     [
+      35.7,
+      35.6
+     ]
+    ],
+    "style": "sea",
+    "at": "Ships from Cyprus",
+    "d": 0.6,
+    "len": 1.0
+   },
+   {
+    "pts": [
+     [
+      25.7,
+      35.05
+     ],
+     [
+      29.5,
+      34.3
+     ],
+     [
+      33.2,
+      34.35
+     ],
+     [
+      35.0,
+      35.1
+     ],
+     [
+      35.7,
+      35.58
+     ]
+    ],
+    "style": "sea",
+    "at": "Crete",
+    "len": 1.4
+   },
+   {
+    "pts": [
+     [
+      31.9,
+      31.6
+     ],
+     [
+      33.7,
+      32.2
+     ],
+     [
+      34.75,
+      33.6
+     ],
+     [
+      35.3,
+      34.8
+     ],
+     [
+      35.7,
+      35.55
+     ]
+    ],
+    "style": "sea",
+    "at": "Egypt came",
+    "len": 0.8,
+    "d": -0.45
+   }
+  ],
+  "note": "Routes are schematic"
+ },
+ "ug_trade2": {
+  "type": "map",
+  "bounds": [
+   21,
+   47,
+   27.5,
+   42.5
+  ],
+  "rivers": [
+   "Euphrates",
+   "Tigris",
+   "Nile"
+  ],
+  "header": {
+   "kicker": "Ugarit, c. 1300 BC",
+   "title": "Tribute, trade, letters",
+   "t": 0.3
+  },
+  "cam": [
+   {
+    "t": 0,
+    "lon": 35.0,
+    "lat": 36.4,
+    "z": 1.25
+   },
+   {
+    "at": "wrote to everyone",
+    "lon": 35.8,
+    "lat": 36.6,
+    "z": 1.35
+   }
+  ],
+  "regions": [
+   {
+    "text": "Hittite Empire",
+    "lon": 36.3,
+    "lat": 39.0,
+    "t": -5
+   },
+   {
+    "text": "Egypt",
+    "lon": 31.0,
+    "lat": 29.4,
+    "t": -5
+   },
+   {
+    "text": "Mesopotamia",
+    "lon": 43.6,
+    "lat": 33.9,
+    "t": -5
+   }
+  ],
+  "places": [
+   {
+    "text": "Ugarit",
+    "lon": 35.784,
+    "lat": 35.602,
+    "style": "major",
+    "t": -5,
+    "off": [
+     44,
+     -74
+    ]
+   },
+   {
+    "text": "Hattusa",
+    "sub": "the Hittite king",
+    "lon": 34.615,
+    "lat": 40.02,
+    "at": "Hittite king",
+    "d": -0.4,
+    "off": [
+     56,
+     24
+    ]
+   },
+   {
+    "text": "Carchemish",
+    "lon": 38.01,
+    "lat": 36.83,
+    "at": "wrote to everyone",
+    "d": 0.2,
+    "off": [
+     40,
+     -56
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      44.4,
+      32.6
+     ],
+     [
+      42.0,
+      34.4
+     ],
+     [
+      40.1,
+      35.4
+     ],
+     [
+      38.1,
+      36.0
+     ],
+     [
+      37.1,
+      36.2
+     ],
+     [
+      35.85,
+      35.62
+     ]
+    ],
+    "style": "land",
+    "t": 0.2,
+    "len": 1.4,
+    "label": "caravans",
+    "lpos": 0.45
+   },
+   {
+    "pts": [
+     [
+      35.82,
+      35.72
+     ],
+     [
+      36.25,
+      36.7
+     ],
+     [
+      35.4,
+      38.3
+     ],
+     [
+      34.7,
+      39.85
+     ]
+    ],
+    "style": "tribute",
+    "label": "tribute",
+    "lpos": 0.55,
+    "at": "sent tribute",
+    "len": 1.6
+   },
+   {
+    "pts": [
+     [
+      35.7,
+      35.55
+     ],
+     [
+      35.3,
+      34.8
+     ],
+     [
+      34.75,
+      33.6
+     ],
+     [
+      33.7,
+      32.2
+     ],
+     [
+      31.9,
+      31.6
+     ]
+    ],
+    "style": "sea",
+    "label": "trade",
+    "lpos": 0.6,
+    "at": "traded with Egypt",
+    "len": 1.3
+   },
+   {
+    "pts": [
+     [
+      35.7,
+      35.62
+     ],
+     [
+      34.9,
+      35.45
+     ],
+     [
+      33.95,
+      35.25
+     ]
+    ],
+    "style": "letters",
+    "at": "wrote to everyone",
+    "len": 0.9
+   },
+   {
+    "pts": [
+     [
+      35.9,
+      35.7
+     ],
+     [
+      37.0,
+      36.4
+     ],
+     [
+      37.95,
+      36.8
+     ]
+    ],
+    "style": "letters",
+    "at": "wrote to everyone",
+    "d": 0.3,
+    "len": 0.9
+   }
+  ],
+  "note": "Routes are schematic"
+ },
+ "ug_forgotten": {
+  "type": "timeline",
+  "kicker": "Ugarit",
+  "title": "Forgotten",
+  "range": [
+   -1450,
+   2150
+  ],
+  "ticks": [
+   [
+    -1000,
+    "1000 BC"
+   ],
+   [
+    1,
+    "AD 1"
+   ],
+   [
+    1000,
+    "AD 1000"
+   ],
+   [
+    2000,
+    "2000"
+   ]
+  ],
+  "events": [
+   {
+    "year": -1185,
+    "date": "c. 1185 BC",
+    "label": "Ugarit destroyed",
+    "t": 0.5
+   },
+   {
+    "year": 1928,
+    "date": "1928",
+    "label": "a plough strikes a tomb",
+    "at": "three thousand years",
+    "d": -0.4
+   }
+  ],
+  "span": {
+   "from": -1185,
+   "to": 1928,
+   "at": "forgotten for more",
+   "len": 2.6,
+   "count": 3000,
+   "text": "{n}+ YEARS"
+  },
+  "bg": "build/photos/01-05-2.jpg"
+ },
+ "ug_langs": {
+  "type": "pills",
+  "kicker": "The tablets of Ugarit",
+  "title": "At least six languages",
+  "items": [
+   {
+    "text": "Ugaritic",
+    "t": 0.25
+   },
+   {
+    "text": "Akkadian",
+    "t": 0.5
+   },
+   {
+    "text": "Sumerian",
+    "t": 0.75
+   },
+   {
+    "text": "Hurrian",
+    "t": 1.0
+   },
+   {
+    "text": "Hittite",
+    "t": 1.25
+   },
+   {
+    "text": "Egyptian",
+    "t": 1.5
+   }
+  ],
+  "source": "M. Yon, The City of Ugarit (2006); W. Watson & N. Wyatt (eds), Handbook of Ugaritic Studies (1999)",
+  "bg": "build/photos/01-03-2.jpg"
+ },
+ "ug_alpha1": {
+  "type": "alphabet",
+  "kicker": "Ras Shamra, 1929",
+  "title": "A script no one had seen",
+  "signs": {
+   "at": "wedge-shaped"
+  },
+  "step": 0.13,
+  "counter": true,
+  "bg": "build/photos/x-music-tablet.jpg"
+ },
+ "ug_alpha2": {
+  "type": "alphabet",
+  "kicker": "Ugaritic",
+  "title": "It was an alphabet",
+  "signs": {
+   "t": -6
+  },
+  "step": 0.0,
+  "latin": {
+   "t": 0.2
+  },
+  "bg": "build/photos/x-music-tablet.jpg"
+ },
+ "collapse": {
+  "type": "map",
+  "bounds": [
+   19.5,
+   41.5,
+   29.0,
+   42.2
+  ],
+  "rivers": [
+   "Euphrates",
+   "Nile"
+  ],
+  "header": {
+   "kicker": "c. 1190 – 1180 BC",
+   "title": "The Late Bronze Age collapse",
+   "t": 0.2
+  },
+  "cam": [
+   {
+    "t": 0,
+    "lon": 29.5,
+    "lat": 36.6,
+    "z": 1.0
+   },
+   {
+    "t": 9,
+    "lon": 30.0,
+    "lat": 36.8,
+    "z": 1.12
+   }
+  ],
+  "regions": [],
+  "places": [
+   {
+    "text": "Mycenae",
+    "sub": "c. 1190 BC",
+    "lon": 22.756,
+    "lat": 37.731,
+    "style": "fire",
+    "at": "when one great city",
+    "d": 0.7,
+    "off": [
+     -40,
+     -66
+    ]
+   },
+   {
+    "text": "Ugarit",
+    "sub": "c. 1185 BC",
+    "lon": 35.784,
+    "lat": 35.602,
+    "style": "fire",
+    "at": "after another",
+    "off": [
+     -40,
+     70
+    ]
+   },
+   {
+    "text": "Emar",
+    "sub": "c. 1185 BC",
+    "lon": 38.11,
+    "lat": 35.99,
+    "style": "fire",
+    "at": "after another",
+    "d": 1.1,
+    "off": [
+     40,
+     66
+    ]
+   },
+   {
+    "text": "Pylos",
+    "sub": "c. 1180 BC",
+    "lon": 21.698,
+    "lat": 37.027,
+    "style": "fire",
+    "at": "eastern Mediterranean",
+    "off": [
+     -40,
+     70
+    ]
+   },
+   {
+    "text": "Hattusa",
+    "sub": "c. 1180 BC",
+    "lon": 34.615,
+    "lat": 40.02,
+    "style": "fire",
+    "at": "eastern Mediterranean",
+    "d": 1.1,
+    "off": [
+     40,
+     -64
+    ]
+   }
+  ],
+  "note": "Dates are approximate (after E. H. Cline, 1177 B.C., 2014)"
+ }
+}

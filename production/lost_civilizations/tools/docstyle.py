@@ -6,7 +6,7 @@ Clean modern explainer graphics instead of parchment and serif cards:
   ContextCard   "◆ CONTEXT" fact card, lower left, with its source line
   PunchTitle    a key line of the narration in big condensed capitals over the picture
   ChapterTitle  kicker + big capitals over moving footage, with a light flare
-  LowerThird2   name and role on a dark panel; AI reconstructions carry an accent "AI RECONSTRUCTION" pill
+  LowerThird2   place / name and a second line (date, "today", collection); never an "AI" label
   Watermark     channel name, top right
   finish_doc    clean warm grade: no grain, no bars, light vignette, teal shadows and warm highlights
 """
@@ -178,8 +178,7 @@ class ChapterTitle:
 class LowerThird2:
     def __init__(self, name, role):
         self.n = rgba_text(name.upper(), F_BOLD, 34, (255, 255, 255, 255), track=0.06, shadow=5)
-        ai = 'AI' in role
-        self.r = pill(role.upper(), 22, fg=(20, 20, 30), bg=ACCENT, pad=(14, 6), fpath=F_BOLD) if ai else rgba_text(role, F_MED, 28, (226, 228, 236, 255), shadow=5)
+        self.r = rgba_text(role, F_MED, 28, (226, 228, 236, 255), shadow=5)   # no "AI" tags on screen (house rule); reconstructions are disclosed in the description
     def draw(self, a, t):
         if t < 0 or t > 6.0: return a
         k = min(sstep(t / 0.45), sstep((6.0 - t) / 0.5)); x = 96 - 40 * (1 - k); y = H - 230

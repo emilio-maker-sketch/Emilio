@@ -1,12 +1,14 @@
 {
  "A forgotten city | an AI image": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md (all sections)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md (all sections)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "Mohenjo-daro | Pakistan, today": {
   "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md (all sections)"
  },
  "A farmer's plough, 1928 | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md (all sections)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md (all sections)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "10 LOST CIVILIZATIONS": {
   "source": "film credits (film.json)"
@@ -75,7 +77,8 @@
   "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md (all sections)"
  },
  "Minet el-Beida, 1928 | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Ugarit (Yon 2006; Cline, 1177 BC)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "UGARIT": {
   "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
@@ -99,7 +102,8 @@
   "source": "research.md: Ugarit (Yon 2006; Cline, 1177 BC); checked 2026-11-29"
  },
  "Ugarit's harbour | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Ugarit (Yon 2006; Cline, 1177 BC)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "30": {
   "source": "research.md: Ugarit (Yon 2006; Cline, 1177 BC); checked 2026-11-29"
@@ -114,10 +118,12 @@
   "source": "research.md: Ugarit (Yon 2006; Cline, 1177 BC); checked 2026-11-29"
  },
  "The end of Ugarit | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Ugarit (Yon 2006; Cline, 1177 BC)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Ugarit (Yon 2006; Cline, 1177 BC)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "Veracruz, 1862 | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "THE OLMEC HEARTLAND": {
   "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Olmecs (Pool 2007)"
@@ -156,10 +162,12 @@
   "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
  },
  "Carving a head | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "Moving the stone | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "around 1200 BC": {
   "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
@@ -168,7 +176,8 @@
   "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
  },
  "La Venta | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Olmecs (Pool 2007)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "around 400 BC": {
   "source": "research.md: Olmecs (Pool 2007); checked 2026-11-29"
@@ -204,16 +213,19 @@
   "source": "research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001); checked 2026-11-29"
  },
  "The ruins in 1871 | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "Caton-Thompson confirms an African origin": {
   "source": "research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001); checked 2026-11-29"
  },
  "Great Zimbabwe | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "The Indian Ocean trade | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "about 11th to 15th centuries AD": {
   "source": "research.md: Great Zimbabwe (UNESCO WHS 364; Pikirayi 2001); checked 2026-11-29"
@@ -261,10 +273,12 @@
   "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
  },
  "Kush conquers Egypt | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Kush (Rilly; Welsby)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Kush (Rilly; Welsby)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "Meroë | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Kush (Rilly; Welsby)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Kush (Rilly; Welsby)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "1909": {
   "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
@@ -285,7 +299,8 @@
   "source": "research.md: Kush (Rilly; Welsby); checked 2026-11-29"
  },
  "Burckhardt, 1812 | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "PETRA": {
   "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
@@ -312,7 +327,8 @@
   "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
  },
  "Petra's caravans | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "perhaps 20,000": {
   "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
@@ -321,7 +337,8 @@
   "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
  },
  "Carving Petra | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "106 AD": {
   "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
@@ -336,7 +353,8 @@
   "source": "research.md: Petra (Burckhardt 1822; Parcak & Tuttle 2016); checked 2026-11-29"
  },
  "A Sumerian city | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "SUMER": {
   "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Sumerians (Woolley; British Museum)"
@@ -372,7 +390,8 @@
   "source": "research.md: Sumerians (Woolley; British Museum); checked 2026-11-29"
  },
  "A Sumerian scribe | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "Oppert names the Sumerian language": {
   "source": "research.md: Sumerians (Woolley; British Museum); checked 2026-11-29"
@@ -384,10 +403,12 @@
   "source": "research.md: Sumerians (Woolley; British Museum); checked 2026-11-29"
  },
  "A royal burial at Ur | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "The Ziggurat of Ur | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Sumerians (Woolley; British Museum)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "CRETE": {
   "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Minoans (Evans; Ventris 1952)"
@@ -420,10 +441,12 @@
   "source": "research.md: Minoans (Evans; Ventris 1952); checked 2026-11-29"
  },
  "Knossos | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Minoans (Evans; Ventris 1952)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Minoans (Evans; Ventris 1952)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "Bull-leaping | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Minoans (Evans; Ventris 1952)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Minoans (Evans; Ventris 1952)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "1952": {
   "source": "research.md: Minoans (Evans; Ventris 1952); checked 2026-11-29"
@@ -435,10 +458,12 @@
   "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md: Minoans (Evans; Ventris 1952)"
  },
  "The eruption of Thera | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Minoans (Evans; Ventris 1952)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Minoans (Evans; Ventris 1952)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "Harappa, 1850s | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Indus Valley (Possehl 2002; Kenoyer)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Indus Valley (Possehl 2002; Kenoyer)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "THE INDUS VALLEY": {
   "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Indus Valley (Possehl 2002; Kenoyer)"
@@ -474,10 +499,12 @@
   "source": "research.md: Indus Valley (Possehl 2002; Kenoyer); checked 2026-11-29"
  },
  "Mohenjo-daro | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Indus Valley (Possehl 2002; Kenoyer)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Indus Valley (Possehl 2002; Kenoyer)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "A market | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Indus Valley (Possehl 2002; Kenoyer)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Indus Valley (Possehl 2002; Kenoyer)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "0": {
   "source": "research.md: Indus Valley (Possehl 2002; Kenoyer); checked 2026-11-29"
@@ -513,7 +540,8 @@
   "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
  },
  "Kadesh, 1274 BC | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Hittites (Bryce 2005)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Hittites (Bryce 2005)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "1906": {
   "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
@@ -534,7 +562,8 @@
   "source": "research.md: Hittites (Bryce 2005); checked 2026-11-29"
  },
  "Hattusa | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Hittites (Bryce 2005)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Hittites (Bryce 2005)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "TROY": {
   "source": "map: place names and positions from standard gazetteer coordinates (Natural Earth); research.md: Troy (Latacz 2004)"
@@ -555,7 +584,8 @@
   "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
  },
  "Hisarlık, 1870s | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Troy (Latacz 2004)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Troy (Latacz 2004)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "Schliemann starts digging at Hisarlık": {
   "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
@@ -567,7 +597,8 @@
   "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
  },
  "Troy | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Troy (Latacz 2004)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Troy (Latacz 2004)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "about 1300 BC": {
   "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
@@ -576,7 +607,8 @@
   "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
  },
  "Troy burns | an AI reconstruction": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md: Troy (Latacz 2004)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md: Troy (Latacz 2004)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "Wilusa": {
   "source": "research.md: Troy (Latacz 2004); checked 2026-11-29"
@@ -612,7 +644,8 @@
   "source": "research.md (all sections); checked 2026-11-29"
  },
  "An unexcavated mound | an AI image": {
-  "source": "label for an AI-generated reconstruction; scene described in research.md (all sections)"
+  "source": "label for an AI-generated reconstruction; scene described in research.md (all sections)",
+  "note": "retired: AI labels are no longer shown on screen (house rule, 30 Nov)"
  },
  "end card (credits)": {
   "source": "film credits (film.json)"
@@ -700,5 +733,194 @@
  },
  "◆ ANCIENT MYSTERIES": {
   "source": "channel watermark"
+ },
+ "A tomb at Ugarit | today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json)"
+ },
+ "Petra | Jordan, today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json)"
+ },
+ "Mohenjo-daro | excavation photograph, 1924": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json) (\"Mohenja-daro excavations 1924\")"
+ },
+ "Troy | Hisarlik, Turkey, today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json)"
+ },
+ "An Indus seal | its script is still undeciphered": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md (Indus script undeciphered)"
+ },
+ "Great Zimbabwe | today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json)"
+ },
+ "Ras Shamra | Syria, today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json)"
+ },
+ "Ugarit | Ras Shamra, today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json)"
+ },
+ "An Amarna letter | Egypt, 14th century BC": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json) (Metropolitan Museum 24.2.12); Moran, The Amarna Letters (1992)"
+ },
+ "The royal palace | Ugarit, today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json)"
+ },
+ "The palace archives | Ugarit, today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); Yon 2006 (archives in the royal palace)"
+ },
+ "A tablet from Ugarit | Louvre, Paris": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json)"
+ },
+ "Baal | bronze figure from Ugarit": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json)"
+ },
+ "Baal with the thunderbolt | stele from Ugarit, Louvre": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json) (Louvre AO 15775)"
+ },
+ "The Great Isaiah Scroll | Dead Sea Scrolls, 2nd century BC": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); Israel Museum (1QIsa-a, dated c. 125 BC)"
+ },
+ "Ugarit | c. 1185 BC": {
+  "source": "research.md: Ugarit destroyed c. 1185 BC (Yon 2006; Cline 2014)"
+ },
+ "Ugarit | today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json)"
+ },
+ "Never rebuilt.": {
+  "source": "narration (01_ugarit para 5: \"and never rebuilt\"); Yon 2006"
+ },
+ "Syria": {
+  "source": "modern country, as in the narration (\"the coast of Syria\")"
+ },
+ "Ras Shamra, on the Syrian coast": {
+  "source": "research.md (Yon 2006)"
+ },
+ "Modern coastline": {
+  "source": "editorial note on the map"
+ },
+ "Ugarit, c. 1300 BC": {
+  "source": "research.md (Late Bronze Age Ugarit at its height, 14th-13th c. BC)"
+ },
+ "Between empires": {
+  "source": "narration (01_ugarit para 2)"
+ },
+ "Hittite Empire": {
+  "source": "research.md: Ugarit a vassal of the Hittite king from Suppiluliuma I (14th c. BC); Yon 2006"
+ },
+ "Mesopotamia": {
+  "source": "map name"
+ },
+ "Routes are schematic": {
+  "source": "editorial note on a schematic map (routes are not surveyed paths)"
+ },
+ "Tribute, trade, letters": {
+  "source": "narration (01_ugarit para 2)"
+ },
+ "the Hittite king": {
+  "source": "narration (01_ugarit para 2)"
+ },
+ "Carchemish": {
+  "source": "research.md: seat of the Hittite viceroy in Syria, correspondent of Ugarit (Yon 2006); 38.01 E 36.83 N"
+ },
+ "tribute": {
+  "source": "narration"
+ },
+ "trade": {
+  "source": "narration"
+ },
+ "caravans": {
+  "source": "narration (01_ugarit para 2)"
+ },
+ "Forgotten": {
+  "source": "narration (01_ugarit para 1)"
+ },
+ "c. 1185 BC": {
+  "source": "research.md (Yon 2006; Cline 2014)"
+ },
+ "Ugarit destroyed": {
+  "source": "narration"
+ },
+ "1928": {
+  "source": "narration (00_cold_open para 0)"
+ },
+ "a plough strikes a tomb": {
+  "source": "narration (00_cold_open para 0)"
+ },
+ "3,000+ YEARS": {
+  "source": "narration (\"more than three thousand years\"); 1185 BC to AD 1928 = 3,112 years"
+ },
+ "1000 BC": {
+  "source": "timeline tick"
+ },
+ "AD 1": {
+  "source": "timeline tick"
+ },
+ "AD 1000": {
+  "source": "timeline tick"
+ },
+ "2000": {
+  "source": "timeline tick"
+ },
+ "The tablets of Ugarit": {
+  "source": "narration (01_ugarit para 3)"
+ },
+ "At least six languages": {
+  "source": "narration (\"at least half a dozen languages\")"
+ },
+ "Ugaritic": {
+  "source": "Yon 2006; Watson & Wyatt 1999"
+ },
+ "Akkadian": {
+  "source": "Yon 2006; Watson & Wyatt 1999"
+ },
+ "Sumerian": {
+  "source": "Yon 2006; Watson & Wyatt 1999"
+ },
+ "Hurrian": {
+  "source": "Yon 2006; Watson & Wyatt 1999"
+ },
+ "Hittite": {
+  "source": "Yon 2006; Watson & Wyatt 1999"
+ },
+ "Egyptian": {
+  "source": "Yon 2006 (Egyptian hieroglyphic inscriptions from Ugarit)"
+ },
+ "Ras Shamra, 1929": {
+  "source": "research.md: first tablets found 1929 (Yon 2006)"
+ },
+ "A script no one had seen": {
+  "source": "narration (01_ugarit para 3)"
+ },
+ "30 SIGNS": {
+  "source": "narration (\"about thirty\"); the Ugaritic alphabet has 30 letters (Unicode U+10380-1039D)"
+ },
+ "It was an alphabet": {
+  "source": "narration (01_ugarit para 3)"
+ },
+ "Ugaritic alphabet signs and Latin values": {
+  "source": "Unicode Standard, Ugaritic block (abecedary order); Watson & Wyatt 1999"
+ },
+ "c. 1190 – 1180 BC": {
+  "source": "Cline, 1177 B.C. (2014)"
+ },
+ "The Late Bronze Age collapse": {
+  "source": "narration (01_ugarit para 5)"
+ },
+ "Mycenae": {
+  "source": "Cline 2014: destruction c. 1190 BC; 22.756 E 37.731 N"
+ },
+ "c. 1190 BC": {
+  "source": "Cline 2014"
+ },
+ "Pylos": {
+  "source": "Cline 2014: palace burned c. 1180 BC; 21.698 E 37.027 N"
+ },
+ "c. 1180 BC": {
+  "source": "Cline 2014"
+ },
+ "Emar": {
+  "source": "Cline 2014: destroyed c. 1185 BC; 38.11 E 35.99 N"
+ },
+ "Dates are approximate (after E. H. Cline, 1177 B.C., 2014)": {
+  "source": "editorial note"
  }
 }

@@ -46,3 +46,16 @@ Checked 2026-11-29 against standard references; hedged in the script wherever th
 - Frank Calvert; Schliemann from 1871; "Priam's Treasure" 1873 from Troy II (c. 2500–2300 BC); Dörpfeld, Blegen; Korfmann from 1988 (lower town).
 - Wilusa, Alaksandu treaty (c. 1280 BC), Ahhiyawa (Latacz, *Troy and Homer*, 2004). UNESCO 1998. Iliad c. 8th century BC.
 - Minet el-Beida was the harbour of Ugarit, about a kilometre from the tell (Yon 2006). Ugarit appears in the Amarna letters (14th century BC), including letters from its king (EA 45–49; Moran, *The Amarna Letters*, 1992).
+
+## Sample E additions (30 Nov): claims shown in the new graphics
+- **Languages at Ugarit.** Texts in Ugaritic, Akkadian (the diplomatic language), Sumerian (scribal lists), Hurrian, Hittite and Egyptian (hieroglyphic inscriptions), plus Cypro-Minoan and Luwian. Sources: M. Yon, *The City of Ugarit at Tell Ras Shamra* (2006); W. Watson & N. Wyatt (eds), *Handbook of Ugaritic Studies* (1999). The graphic shows six, matching "at least half a dozen".
+- **The Ugaritic alphabet** has 30 letters: 27 consonants plus 3 additional signs (ʾi, ʾu, s̀). They are shown in the order of the ancient abecedaries, which is also the order of the Unicode block U+10380–1039D.
+- **Political setting.** From the 14th century BC Ugarit was a vassal of the Hittite king (it paid tribute) and dealt with the Hittite viceroy at Carchemish. It traded with Egypt, Cyprus (Alashiya) and the Aegean, and caravans came along the Euphrates via Emar (Yon 2006). The map routes are schematic and labelled as such.
+- **Destructions c. 1190–1180 BC** (approximate; after E. H. Cline, *1177 B.C.: The Year Civilization Collapsed*, 2014):
+  - Mycenae c. 1190
+  - Ugarit c. 1185
+  - Emar c. 1185 (dated by a tablet)
+  - Pylos c. 1180 (the fire baked the Linear B tablets)
+  - Hattusa c. 1180 (burned after it was abandoned)
+- **Time forgotten.** From c. 1185 BC to AD 1928 is 3,112 years. The graphic counts to "3,000+", as the narration says "more than three thousand years".
+- **The Amarna letter** shown is Metropolitan Museum 24.2.12, a letter from Abi-milku of Tyre. It is captioned only as "An Amarna letter", because the Ugarit letters are in other collections.
