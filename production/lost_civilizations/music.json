@@ -350,18 +350,6 @@
    "gain": 0.16
   },
   {
-   "file": "wind.wav",
-   "start": 79.54,
-   "end": 83.61,
-   "gain": 0.16
-  },
-  {
-   "file": "dig.wav",
-   "start": 79.54,
-   "end": 83.61,
-   "gain": 0.22
-  },
-  {
    "file": "waves.wav",
    "start": 94.13,
    "end": 98.14,
@@ -1221,6 +1209,12 @@
   },
   {
    "file": "drone.wav",
+   "start": 90.11,
+   "end": 94.73,
+   "gain": 0.08
+  },
+  {
+   "file": "drone.wav",
    "start": 108.59,
    "end": 116.94,
    "gain": 0.08
@@ -1293,10 +1287,80 @@
    "hit": true
   },
   {
+   "file": "pop.wav",
+   "start": 90.36,
+   "gain": 0.35,
+   "pan": 0.0,
+   "hit": true
+  },
+  {
    "file": "paper.wav",
    "start": 90.41,
    "gain": 0.22,
    "pan": -0.3,
+   "hit": true
+  },
+  {
+   "file": "pop.wav",
+   "start": 90.54,
+   "gain": 0.35,
+   "pan": 0.0,
+   "hit": true
+  },
+  {
+   "file": "pop.wav",
+   "start": 90.72,
+   "gain": 0.35,
+   "pan": 0.0,
+   "hit": true
+  },
+  {
+   "file": "pop.wav",
+   "start": 90.9,
+   "gain": 0.35,
+   "pan": 0.0,
+   "hit": true
+  },
+  {
+   "file": "pop.wav",
+   "start": 91.08,
+   "gain": 0.35,
+   "pan": 0.0,
+   "hit": true
+  },
+  {
+   "file": "pop.wav",
+   "start": 91.26,
+   "gain": 0.35,
+   "pan": 0.0,
+   "hit": true
+  },
+  {
+   "file": "pop.wav",
+   "start": 91.44,
+   "gain": 0.35,
+   "pan": 0.0,
+   "hit": true
+  },
+  {
+   "file": "pop.wav",
+   "start": 91.62,
+   "gain": 0.35,
+   "pan": 0.0,
+   "hit": true
+  },
+  {
+   "file": "pop.wav",
+   "start": 91.8,
+   "gain": 0.35,
+   "pan": 0.0,
+   "hit": true
+  },
+  {
+   "file": "pop.wav",
+   "start": 91.98,
+   "gain": 0.35,
+   "pan": 0.0,
    "hit": true
   },
   {

@@ -96,6 +96,38 @@ def arc(a, b, bend=0.18):
     a, b = np.array(a, np.float32), np.array(b, np.float32); m = (a + b) / 2; d = b - a
     nrm = np.array([-d[1], d[0]], np.float32); return [list(a), list(m + nrm * bend), list(b)]
 
+# ------------------------------------------------------------------ satellite basemap (the imagery mapcast uses)
+GIBS = 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_ShadedRelief_Bathymetry/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg'
+EOX = 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg'
+def _tile(z, x, y):
+    d = os.path.join(os.path.dirname(GEO), '..', 'lost_civilizations', 'build', 'tiles', str(z)); os.makedirs(d, exist_ok=True)
+    f = os.path.join(d, f'{x}_{y}.jpg')
+    if not os.path.exists(f):
+        import requests
+        url = (GIBS if z <= 8 else EOX).format(z=z, x=x % (2 ** z), y=y)
+        for _ in range(3):
+            try:
+                r = requests.get(url, timeout=30, headers={'User-Agent': 'documentary-map-renderer'})
+                if r.ok: open(f, 'wb').write(r.content); break
+            except Exception: pass
+    im = cv2.imread(f) if os.path.exists(f) else None
+    return np.zeros((256, 256, 3), np.uint8) if im is None else cv2.cvtColor(im, cv2.COLOR_BGR2RGB)
+
+def satellite(lon, lat, ppd):
+    """RGB canvas sampled from web-mercator satellite tiles. lon: (W,) lat: (H,) in degrees; ppd: canvas pixels per degree."""
+    from concurrent.futures import ThreadPoolExecutor
+    z = int(min(10, max(3, math.ceil(math.log2(max(1e-6, ppd) * 360 / 256)))))
+    n = 2 ** z * 256
+    mx = (lon + 180) / 360 * n
+    la = np.clip(lat, -85, 85) * math.pi / 180; my = (1 - np.log(np.tan(la) + 1 / np.cos(la)) / math.pi) / 2 * n
+    tx0, tx1 = int(mx.min() // 256), int(mx.max() // 256); ty0, ty1 = int(my.min() // 256), int(my.max() // 256)
+    keys = [(x, y) for y in range(ty0, ty1 + 1) for x in range(tx0, tx1 + 1)]
+    with ThreadPoolExecutor(16) as ex: tiles = dict(zip(keys, ex.map(lambda k: _tile(z, *k), keys)))
+    mosaic = np.zeros(((ty1 - ty0 + 1) * 256, (tx1 - tx0 + 1) * 256, 3), np.uint8)
+    for (x, y), t in tiles.items(): mosaic[(y - ty0) * 256:(y - ty0 + 1) * 256, (x - tx0) * 256:(x - tx0 + 1) * 256] = t
+    gx, gy = np.meshgrid((mx - tx0 * 256).astype(np.float32), (my - ty0 * 256).astype(np.float32))
+    return cv2.remap(mosaic, gx, gy, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT), z
+
 # ------------------------------------------------------------------ the relief map
 class MapPro:
     S = 2.4
@@ -128,8 +160,13 @@ class MapPro:
             yy = np.linspace(0, 1, CH, dtype=np.float32)[:, None, None]
             sea = deep * (0.92 + 0.12 * yy) * (1 - np.exp(-dist / 70)[..., None]) + shal * np.exp(-dist / 70)[..., None]
             img = sea * (1 - m[..., None]) + land * m[..., None]
+            if spec.get('basemap') == 'satellite':          # the satellite look of mapcast: real imagery, a darker, cinematic grade
+                sat, zz = satellite(lon, lat, P.cos * P.s)
+                img = sat.astype(np.float32) * 0.92
+                img = img * (1 - 0.0 * m[..., None])
             edge = cv2.morphologyEx((m > 0.5).astype(np.uint8), cv2.MORPH_GRADIENT, np.ones((5, 5), np.uint8)).astype(np.float32)
-            img = img * (1 - 0.55 * edge[..., None]) + np.array([236, 244, 230], np.float32) * 0.55 * edge[..., None]
+            ew = 0.22 if spec.get('basemap') == 'satellite' else 0.55   # only a faint coastline over real imagery
+            img = img * (1 - ew * edge[..., None]) + np.array([236, 244, 230], np.float32) * ew * edge[..., None]
             img8 = img.clip(0, 255).astype(np.uint8)
             if spec.get('rivers'):
                 g = json.load(open(os.path.join(GEO, 'ne_10m_rivers_lake_centerlines.geojson')))
@@ -150,12 +187,21 @@ class MapPro:
         self.places = []
         for L in spec.get('places', []):
             st = L.get('style', 'place')
-            spr = D.pill(L['text'], 40 if st == 'major' else 32, sub=L.get('sub'))
+            spr = D.pill(L['text'], 30, fg=(20, 20, 30), bg=ACC, pad=(13, 7), fpath=D.F_BOLD) if st == 'num' else D.pill(L['text'], 40 if st == 'major' else 32, sub=L.get('sub'))
             self.places.append((L, spr, self.proj(L['lon'], L['lat'])))
         self.routes = []
         for R in spec.get('routes', []):
             ll = R['pts'] if len(R['pts']) > 2 or not R.get('bend') else arc(R['pts'][0], R['pts'][1], R['bend'])
             self.routes.append((R, smooth([self.proj(*p) for p in ll], 30)))
+        self.legend = None
+        if spec.get('legend'):                            # numbered key, lower right
+            rows = spec['legend']; h = 40 + 46 * len(rows); im = Image.new('RGBA', (470, h), (0, 0, 0, 0)); dd = ImageDraw.Draw(im)
+            dd.rounded_rectangle([0, 0, 469, h - 1], 16, fill=D.NAVY + (215,))
+            for i, r_ in enumerate(rows):
+                n_, _, name = r_.partition('  '); y = 22 + 46 * i
+                dd.rounded_rectangle([20, y, 64, y + 32], 16, fill=ACC + (255,)); dd.text((42, y + 16), n_, font=D.font(D.F_BOLD, 20), fill=(20, 20, 30, 255), anchor='mm')
+                dd.text((80, y + 16), name, font=D.font(D.F_SEMI, 25), fill=(245, 245, 250, 255), anchor='lm')
+            self.legend = (np.asarray(im, np.float32), tm(spec.get('legend_at'), times, 1.5))
         self.note = D.rgba_text(spec['note'], D.F_MED, 21, (235, 238, 245, 215), shadow=4) if spec.get('note') else None
         cam = spec.get('cam') or [{'t': 0, 'lon': (lon0 + lon1) / 2, 'lat': (lat0 + lat1) / 2, 'z': 1.0}]
         self.cam = sorted([(tm(c, times), self.proj(c['lon'], c['lat']), c['z']) for c in cam], key=lambda c: c[0])
@@ -226,9 +272,17 @@ class MapPro:
                 if ph < 0.95: cv2.circle(a, (int(x), int(y)), int(12 + 36 * ph), ACC, 3, cv2.LINE_AA)
                 cv2.circle(a, (int(x), int(y)), 12 if st == 'major' else 10, (255, 255, 255), -1, cv2.LINE_AA)
                 cv2.circle(a, (int(x), int(y)), 8 if st == 'major' else 7, ACC, -1, cv2.LINE_AA)
+            if st == 'num':                              # numbered marker: pill centred on its leader line's end
+                dx, dy = L.get('off', [0, -46])
+                if dx or dy: cv2.line(a, (int(x), int(y)), (int(x + dx * k), int(y + dy * k)), (255, 255, 255), 2, cv2.LINE_AA)
+                a = D.paste(a, spr, x + dx * k - spr.shape[1] / 2, y + dy * k - spr.shape[0] / 2, k, 0.8 + 0.2 * k); continue
             dx, dy = L.get('off', [40, -70])
             cv2.line(a, (int(x), int(y)), (int(x + dx * k), int(y + dy * k)), (255, 255, 255), 2, cv2.LINE_AA)
             a = D.paste(a, spr, x + dx - (spr.shape[1] if dx < 0 else 0), y + dy - spr.shape[0] / 2, k, 0.85 + 0.15 * k)
+        if self.legend is not None:
+            k = sstep((t - self.legend[1]) / 0.4); lw = self.legend[0].shape[1]
+            lx = 70 - 50 * (1 - k) if self.spec.get('legend_pos') == 'left' else W - lw - 70 + 50 * (1 - k)
+            a = D.paste(a, self.legend[0], lx, H - self.legend[0].shape[0] - 60, k)
         a = draw_header(a, self.hd, t, tm(self.spec.get('header'), self.times, 0.2))
         if self.note is not None: a = D.paste(a, self.note, 80, H - 70, 0.9 * sstep((t - 1.0) / 0.6))
         return a

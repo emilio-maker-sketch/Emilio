@@ -553,6 +553,14 @@ def audio():
     voice = np.zeros(n, np.float32); music = np.zeros((n, 2), np.float32); amb = np.zeros((n, 2), np.float32); fx = np.zeros((n, 2), np.float32)
     for it in data['items']:
         if it['type'] == 'voice': a = E.read_mono(it['wav']) * 0.9; i = int(it['start'] * SR); voice[i:i + len(a)] += a[:n - i]
+    # narration clean-up (OpenMontage sound-design guide, AI-voice chain): rumble cut, less boxiness, more presence,
+    # gentle 3:1 compression so the level stays steady. The words and their timing are untouched.
+    vtmp = os.path.join(E.B, 'audio', 'voice_dry.wav'); os.makedirs(os.path.dirname(vtmp), exist_ok=True); sf.write(vtmp, voice, SR)
+    vout = os.path.join(E.B, 'audio', 'voice_proc.wav')
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', vtmp, '-af',
+                    'highpass=f=80,equalizer=f=500:t=q:w=1.2:g=-2.5,equalizer=f=3000:t=q:w=1.0:g=2,equalizer=f=7000:t=q:w=1.5:g=-1.5,'
+                    'acompressor=threshold=-24dB:ratio=3:attack=5:release=80:makeup=2', '-ar', str(SR), '-ac', '1', vout], check=True)
+    vp, _ = sf.read(vout, dtype='float32'); voice = np.zeros(n, np.float32); voice[:min(n, len(vp))] = vp[:n]
     mp = E.load(os.path.join(E.ROOT, 'music.json'))
     for cue in mp['cues']:
         a = read_stereo(os.path.join(E.B, 'music', cue['file'])); s, e = int(max(0, cue['start']) * SR), int(min(cue['end'], D) * SR)
@@ -581,7 +589,12 @@ def audio():
     duck = np.convolve(duck, np.ones(SR // 2, np.float32) / (SR // 2), mode='same')
     mix = voice[:, None] + music * (duck * 0.55)[:, None] + amb * (0.6 + 0.4 * duck)[:, None] + fx * (0.75 + 0.25 * duck)[:, None]
     os.makedirs(os.path.join(E.B, 'audio'), exist_ok=True); raw = os.path.join(E.B, 'audio', 'raw.wav'); sf.write(raw, mix, SR)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', str(SR), '-ac', '2', os.path.join(E.B, 'audio', 'mix.wav')], check=True)
+    # loudness: measure first, then ONE fixed gain (linear mode), so the level never rides up and down under the voice
+    meas = subprocess.run(['ffmpeg', '-hide_banner', '-i', raw, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    j = json.loads(meas[meas.rindex('{'):meas.rindex('}') + 1])
+    ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:measured_I={j['input_i']}:measured_TP={j['input_tp']}:"
+          f"measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}")
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-af', ln, '-ar', str(SR), '-ac', '2', os.path.join(E.B, 'audio', 'mix.wav')], check=True)
     print('audio done (stereo)', f'{D/60:.1f} min')
 
 # ------------------------------------------------------------------ the visual plan, written before the render

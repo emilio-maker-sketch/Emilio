@@ -29,10 +29,10 @@ Ten civilisations, forgotten and then found again. Whole languages had to be dec
 > CU | slow push | photo | neutral | | An Indus seal with an elephant and a line of Indus script {src: build/photos/x-indus-elephant.jpg} {at: and some of their writing} {LT: An Indus seal | its script is still undeciphered}
 > WS | slow push | photo | warm | | The conical tower inside the Great Enclosure, Great Zimbabwe {src: build/photos/x-zim-tower.jpg} {at: One of them was buried} {LT: Great Zimbabwe | today}
 > EWS | slow push | still | dusk | | A vast ruined Bronze Age city half buried under grass and earth at dusk {src: build/gen/z_00-00-0.png} {in: 5.0} {at: So how does}
-> WS | drift | photo | neutral | | Brick walls of Mohenjo-daro during the excavations of 1924 {src: build/photos/x-mohenjo1924.jpg} {at: And how do we}
+> CU | slow push | vid | warm | | An archaeologist's brush sweeping earth from a buried carved stone face {src: build/motion/vidiq/v_brush.mp4} {at: And how do we}
 
 This is their story, counting down from number ten. And it begins where that farmer's plough stopped: on the coast of Syria.
 > CARD | static | card | neutral | | TITLE
-> MAP | static | map | map | | The ten civilisations in this film on a map of the Old World and Mesoamerica {src: gfx/00-02-1}
+> MAP | static | map | map | | The ten civilisations in this film on a map of the Old World and Mesoamerica {src: gfx/world10}
 > WS | slow push | still | dawn | | A farmer with an ox-drawn wooden plough in a field near the sea at dawn, 1928 {src: build/gen/z_00-01-0.png} {in: 2.5} {at: And it begins}
 > EWS | static | vid | map | | Satellite zoom from the eastern Mediterranean onto modern Syria {src: build/mapcast/syria_coast.mp4} {at: on the coast of Syria}

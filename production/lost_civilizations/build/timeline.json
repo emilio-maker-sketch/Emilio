@@ -702,21 +702,22 @@
    "para": 3,
    "start": 79.539,
    "dur": 3.067,
-   "kind": "photo",
-   "size": "WS",
-   "grade": "neutral",
-   "desc": "Brick walls of Mohenjo-daro during the excavations of 1924",
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "An archaeologist's brush sweeping earth from a buried carved stone face",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-mohenjo1924.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_brush.mp4",
    "focus": [
     0.5,
     0.5
    ],
-   "move": "dolly_in",
+   "move": "footage",
    "tr": [
     "cut",
     0.0
    ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_brush.mp4",
    "tone": "discovery",
    "anchored": true,
    "lb": 0
@@ -727,12 +728,12 @@
    "dur": 7.5,
    "chapter": "00_cold_open",
    "bg": {
-    "id": "00-03-4",
-    "grade": "dusk",
-    "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk",
-    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-00-0.mp4",
-    "clip_from": 74.955,
-    "clip_dur": 5.584
+    "id": "00-03-5",
+    "grade": "warm",
+    "desc": "An archaeologist's brush sweeping earth from a buried carved stone face",
+    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_brush.mp4",
+    "clip_from": 79.539,
+    "clip_dur": 4.067
    }
   },
   {
@@ -748,7 +749,7 @@
    "grade": "map",
    "desc": "The ten civilisations in this film on a map of the Old World and Mesoamerica",
    "beat": 0,
-   "gfx": "00-02-1",
+   "gfx": "world10",
    "move": "gfx",
    "tr": [
     "dissolve",
@@ -756,7 +757,8 @@
    ],
    "tone": "explain",
    "anchored": false,
-   "lb": 0
+   "lb": 0,
+   "times": {}
   },
   {
    "type": "voice",

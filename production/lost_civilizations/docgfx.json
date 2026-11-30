@@ -64,7 +64,8 @@
     ]
    }
   ],
-  "note": "Modern coastline"
+  "note": "Modern coastline",
+  "basemap": "satellite"
  },
  "ug_trade1": {
   "type": "map",
@@ -232,7 +233,8 @@
     "d": -0.45
    }
   ],
-  "note": "Routes are schematic"
+  "note": "Routes are schematic",
+  "basemap": "satellite"
  },
  "ug_trade2": {
   "type": "map",
@@ -450,7 +452,8 @@
     "len": 0.9
    }
   ],
-  "note": "Routes are schematic"
+  "note": "Routes are schematic",
+  "basemap": "satellite"
  },
  "ug_forgotten": {
   "type": "timeline",
@@ -657,6 +660,159 @@
     ]
    }
   ],
-  "note": "Dates are approximate (after E. H. Cline, 1177 B.C., 2014)"
+  "note": "Dates are approximate (after E. H. Cline, 1177 B.C., 2014)",
+  "basemap": "satellite"
+ },
+ "world10": {
+  "type": "map",
+  "basemap": "satellite",
+  "bounds": [
+   -112,
+   82,
+   -38,
+   52
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": -15,
+    "lat": 12,
+    "z": 1.0
+   },
+   {
+    "t": 5,
+    "lon": -12,
+    "lat": 14,
+    "z": 1.05
+   }
+  ],
+  "places": [
+   {
+    "text": "10",
+    "lon": 35.784,
+    "lat": 35.602,
+    "style": "num",
+    "t": 0.25,
+    "off": [
+     80,
+     -20
+    ]
+   },
+   {
+    "text": "9",
+    "lon": -94.04,
+    "lat": 18.1,
+    "style": "num",
+    "t": 0.43,
+    "off": [
+     0,
+     -46
+    ]
+   },
+   {
+    "text": "8",
+    "lon": 30.93,
+    "lat": -20.27,
+    "style": "num",
+    "t": 0.61,
+    "off": [
+     0,
+     -46
+    ]
+   },
+   {
+    "text": "7",
+    "lon": 33.75,
+    "lat": 16.94,
+    "style": "num",
+    "t": 0.79,
+    "off": [
+     0,
+     -46
+    ]
+   },
+   {
+    "text": "6",
+    "lon": 35.44,
+    "lat": 30.33,
+    "style": "num",
+    "t": 0.97,
+    "off": [
+     70,
+     40
+    ]
+   },
+   {
+    "text": "5",
+    "lon": 46.1,
+    "lat": 30.96,
+    "style": "num",
+    "t": 1.15,
+    "off": [
+     0,
+     -46
+    ]
+   },
+   {
+    "text": "4",
+    "lon": 25.16,
+    "lat": 35.3,
+    "style": "num",
+    "t": 1.33,
+    "off": [
+     -90,
+     10
+    ]
+   },
+   {
+    "text": "3",
+    "lon": 68.14,
+    "lat": 27.33,
+    "style": "num",
+    "t": 1.51,
+    "off": [
+     0,
+     -46
+    ]
+   },
+   {
+    "text": "2",
+    "lon": 34.62,
+    "lat": 40.02,
+    "style": "num",
+    "t": 1.69,
+    "off": [
+     40,
+     -80
+    ]
+   },
+   {
+    "text": "1",
+    "lon": 26.24,
+    "lat": 39.96,
+    "style": "num",
+    "t": 1.8699999999999999,
+    "off": [
+     -70,
+     -60
+    ]
+   }
+  ],
+  "legend": [
+   "10  Ugarit",
+   "9  The Olmecs",
+   "8  Great Zimbabwe",
+   "7  The Kingdom of Kush",
+   "6  The Nabataeans of Petra",
+   "5  The Sumerians",
+   "4  The Minoans",
+   "3  The Indus Valley",
+   "2  The Hittites",
+   "1  Troy"
+  ],
+  "legend_at": {
+   "t": 1.6
+  },
+  "legend_pos": "left"
  }
 }

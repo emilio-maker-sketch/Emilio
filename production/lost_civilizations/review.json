@@ -1406,5 +1406,13 @@
    0.5
   ],
   "note": "mapcast render (NASA Blue Marble satellite, public domain); modern borders of Syria, labelled \"today\"; checked frame by frame"
+ },
+ "v_brush": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s): a brush revealing a carved face in earth; generic, not a specific artefact; watched frame by frame; disclosed in the description"
  }
 }

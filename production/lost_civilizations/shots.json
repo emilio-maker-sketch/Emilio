@@ -343,14 +343,14 @@
   "chapter": "00_cold_open",
   "para": 3,
   "idx": 5,
-  "kind": "photo",
-  "size": "WS",
-  "move": "drift",
-  "grade": "neutral",
+  "kind": "vid",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
   "refs": [],
   "at": "And how do we",
-  "src": "build/photos/x-mohenjo1924.jpg",
-  "desc": "Brick walls of Mohenjo-daro during the excavations of 1924"
+  "src": "build/motion/vidiq/v_brush.mp4",
+  "desc": "An archaeologist's brush sweeping earth from a buried carved stone face"
  },
  {
   "id": "00-04-0",
@@ -374,7 +374,7 @@
   "move": "static",
   "grade": "map",
   "refs": [],
-  "src": "gfx/00-02-1",
+  "src": "gfx/world10",
   "desc": "The ten civilisations in this film on a map of the Old World and Mesoamerica"
  },
  {
