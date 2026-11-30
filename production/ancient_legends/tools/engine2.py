@@ -243,8 +243,9 @@ class Shot2:
         if it.get('lt'): self.lt = D.LowerThird2(*it['lt']) if STYLE == 'doc' else C.LowerThird(*it['lt'], (F_CAP, F_ITA))
 
     def _decode(self, path, t0, dur):
+        c = self.it.get('crop'); pre = (f'crop=iw*{c[2]-c[0]:.4f}:ih*{c[3]-c[1]:.4f}:iw*{c[0]:.4f}:ih*{c[1]:.4f},' if c else '')
         raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t0:.2f}', '-t', f'{dur:.2f}', '-i', path, '-vf',
-                              f'fps={FPS},scale={int(W*1.08)}:{int(H*1.08)}:force_original_aspect_ratio=increase,crop={int(W*1.08)}:{int(H*1.08)}',
+                              pre + f'fps={FPS},scale={int(W*1.08)}:{int(H*1.08)}:force_original_aspect_ratio=increase,crop={int(W*1.08)}:{int(H*1.08)}',
                               '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
         return np.frombuffer(raw, np.uint8).reshape(-1, int(H * 1.08), int(W * 1.08), 3)
 
@@ -625,7 +626,7 @@ def write_plan(chs):
         sound = ', '.join(snd) + ('; music: ' + ', '.join(mus) if mus else '')
         if x['type'] == 'shot':
             src = os.path.basename(x.get('src') or x.get('gfx') or x.get('clip') or '') or ('map ' + (x.get('gfx') or x['sid']) if x['kind'] in GFX else '')
-            key = os.path.splitext(os.path.basename(x.get('src', '')))[0]
+            key = E.rkey(x['src']) if x.get('src') else ''
             ver = (rv.get(key, {}).get('status', '') + ' — ' + rv.get(key, {}).get('note', '')[:90]) if key in rv else ('map: Natural Earth, labels in text register' if x['kind'] in GFX else '')
             lab = (' · caption: ' + ' / '.join(x['lt'])) if x.get('lt') else ''
             liv = ''

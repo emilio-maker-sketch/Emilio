@@ -1,0 +1,510 @@
+{
+ "../lost_civilizations/build/gen/z_07-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
+ },
+ "../lost_civilizations/build/gen/z_07-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.4
+  ],
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
+ },
+ "../lost_civilizations/build/gen/z_07-05-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
+ },
+ "../lost_civilizations/build/gen/z_09-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.4,
+   0.6
+  ],
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
+ },
+ "../lost_civilizations/build/gen/z_09-04-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.4
+  ],
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
+ },
+ "../lost_civilizations/build/gen/z_09-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
+ },
+ "../lost_civilizations/build/gen/z_10-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
+ },
+ "../lost_civilizations/build/gen/z_10-03-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI reconstruction (GPT Image 2.6), checked at 1000 px for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
+ },
+ "../lost_civilizations/build/motion/vidiq/v_mound": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "../lost_civilizations/build/motion/vidiq/v_roof_fire": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK from 1.4 s (flames start)"
+ },
+ "../lost_civilizations/build/motion/vidiq/v_scholar": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK; white patches on the lens read as window reflections"
+ },
+ "../lost_civilizations/build/motion/vidiq/v_ships": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK; square sails and bird-head prows as on the Medinet Habu relief"
+ },
+ "../lost_civilizations/build/motion/vidiq/v_tablet_lift": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "../lost_civilizations/build/motion/vidiq/v_troy_trench": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (vidIQ, MiniMax H3, 768p, 6 s), watched frame by frame at 1344 px for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. the hill morphs into walls in the first 1.8 s: used from 1.9 s"
+ },
+ "../lost_civilizations/build/photos/07-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/07-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/07-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/07-01-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/07-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/07-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/07-03-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/07-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/07-04-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/07-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/07-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/09-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/09-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/09-01-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/09-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/09-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/09-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/09-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/09-04-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/09-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/09-05-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/10-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/10-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/10-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/10-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/10-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/10-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/10-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/10-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/10-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size on the photo sheet; matches the shot description"
+ },
+ "../lost_civilizations/build/photos/x-knossos": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons, \"Ruins of the Minoan Palace in Knossos\"; checked at full size: excavated walls of the palace, visitors walkway top left"
+ },
+ "../lost_civilizations/build/clips/07-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), re-watched 30 Nov, frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK Knossos palace reconstruction, red columns."
+ },
+ "../lost_civilizations/build/clips/09-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), watched frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK Hattusa Lion Gate reconstruction."
+ },
+ "../lost_civilizations/build/clips/10-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), watched frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK Troy VI citadel and lower town."
+ },
+ "../lost_civilizations/build/photos/x-paris": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size; matches the shot description (Louvre F287, black-figure, Judgement of Paris procession)"
+ },
+ "../lost_civilizations/build/photos/x-mycenae": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked at full size; matches the shot description (Lion Gate, Mycenae)"
+ },
+ "z_bird": {
+  "status": "VERIFIED",
+  "crop": [
+   0,
+   0.35,
+   1,
+   1
+  ],
+  "focus": [
+   0.3,
+   0.65
+  ],
+  "note": "AI reconstruction (Higgsfield Z Image), checked at full size for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description; cropped to remove a Colosseum-like background"
+ },
+ "z_cave_mouth": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI reconstruction (Higgsfield Z Image), checked at full size for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
+ },
+ "z_warrior_grave": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "note": "AI reconstruction (Higgsfield Z Image), checked at full size for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description; modern excavation tools are intended (it shows a dig)"
+ },
+ "z_wreck": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "AI reconstruction (Higgsfield Z Image), checked at full size for period accuracy, hands, modern objects and lettering; not labelled on screen (house rule); disclosed in the description"
+ },
+ "clip_bull": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.55
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), watched frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK Cropped to remove garbled carving at top right.",
+  "crop": [
+   0,
+   0.1,
+   0.74,
+   1
+  ]
+ },
+ "clip_mist": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), watched frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "clip_diver": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.45
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), watched frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "clip_flood": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), watched frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "clip_horsemen": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), watched frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "clip_kurgan": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), watched frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "clip_tent": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), watched frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ },
+ "clip_mask": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.5
+  ],
+  "note": "AI dramatisation (Higgsfield, MiniMax Hailuo 2.3 fast, 768p, 6 s), watched frame by frame for period, hands, modern objects and lettering; not labelled on screen (house rule), disclosed in the description. OK"
+ }
+}

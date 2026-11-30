@@ -35,6 +35,10 @@ He was wrong about the treasure. It came from the second city, about 2400 BC, mo
 Frank Calvert, the man who had pointed Schliemann to the hill, was written out of the story. Schliemann rarely gave him credit. Only in recent decades have historians restored Calvert to his place as one of the true discoverers of Troy.
 > WS | drift | photo | warm | | The Dardanelles strait near Çanakkale [q: Dardanelles Çanakkale strait] {at: Frank Calvert, the man who}
 
+How did that burned city end? In its ruins, excavators have found arrowheads and sling stones, and human remains that were never given a proper burial. To many archaeologists, that looks like a city that fell in fighting. Others think an earthquake, or a fire that spread on its own, could explain the destruction. The evidence fits a war. It cannot prove one.
+> WS | slow push | photo | warm | | The excavated ruins of Troy VII [q: Troy VII ruins houses] {LT: Troy VIIa | destroyed about 1180 BC}
+> WS | slow push | still | night | | A Late Bronze Age walled citadel on fire at night, flames above sloping stone walls and towers {src: ../lost_civilizations/build/gen/z_10-03-3.png} {at: a city that fell in fighting}
+
 Then the evidence came from an unexpected direction: the archives of the Hittites. Hittite tablets mention a kingdom in western Anatolia called Wilusa, which most scholars now identify with Wilios, the older form of Homer's Ilios, Troy. One treaty, from about 1280 BC, was made with a king of Wilusa named Alaksandu. Homer's Paris had another name. In the Iliad, he is often called Alexandros.
 > CU | slow push | photo | neutral | | Hittite cuneiform clay tablet from Hattusa in a museum {src: ../lost_civilizations/build/photos/10-04-0.jpg} {at: the archives of the Hittites}
 > PILLS | static | diagram | map | | Wilusa = (W)ilios, Troy. Alaksandu = Alexandros, Paris {src: gfx/wilusa} {at: which most scholars now identify}

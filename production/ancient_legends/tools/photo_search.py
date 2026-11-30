@@ -7,7 +7,7 @@ out_p = os.path.join(ROOT, 'build', 'photo_candidates.json')
 out = json.load(open(out_p)) if os.path.exists(out_p) else {}
 todo = []
 for s in shots:
-    if s['kind'] == 'photo': todo.append((s['id'], s['q']))
+    if s['kind'] == 'photo' and s.get('q'): todo.append((s['id'], s['q']))
     for k, side in enumerate(s.get('sides', [])):
         if side.get('q') and not side.get('z'): todo.append((s['id'] + 'ab'[k], side['q']))
 REQ = json.load(open(os.path.join(ROOT, 'build', 'requery.json'))) if os.path.exists(os.path.join(ROOT, 'build', 'requery.json')) else {}

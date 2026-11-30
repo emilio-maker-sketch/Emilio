@@ -42,7 +42,10 @@ The Hittites were not a small tribe. From about 1650 to 1180 BC, they ruled one 
 
 Kadesh shows how the Hittites could vanish from memory. Ramesses carved his version of the battle on temple after temple in Egypt, a glorious victory won single-handed by the pharaoh. In reality, the Hittite king Muwatalli had ambushed the Egyptian army and very nearly destroyed it, and the battle ended in a stalemate. For three thousand years, only the Egyptian side of the story could be read.
 > WS | drift | photo | warm | | Relief of Ramesses II in his chariot at the Battle of Kadesh [q: Ramesses II chariot Kadesh relief Ramesseum] {at: Ramesses carved his version}
-> WS | slow push | photo | warm | | The rock sanctuary of Yazılıkaya near Hattusa, with carved gods [q: Yazılıkaya reliefs] {at: For three thousand years} {LT: Yazılıkaya | Hittite rock sanctuary}
+
+The archives also opened up the Hittites' own world. Their scribes spoke of the thousand gods of Hatti, because the kings adopted the gods of the peoples they ruled. At Yazılıkaya, a rock sanctuary a short walk from the capital, a procession of those gods is still carved into the stone, marching towards the great storm god and his consort, the goddess Hebat.
+> WS | slow push | photo | warm | | The rock sanctuary of Yazılıkaya near Hattusa, with carved gods [q: Yazılıkaya reliefs] {at: At Yazılıkaya} {LT: Yazılıkaya | Hittite rock sanctuary}
+> MS | drift | photo | neutral | | Relief of a procession of Hittite gods at Yazılıkaya [q: Yazılıkaya twelve gods relief] {at: a procession of those gods}
 
 The empire collapsed around 1180 BC, in the same wave of destruction that swept the eastern Mediterranean, and its name faded. But small Hittite kingdoms survived for centuries in Syria, and many scholars think those are the Hittites the Bible remembers. The empire that scholars had doubted had been real all along. It had simply been forgotten.
 > WS | drift | photo | warm | | The reconstructed section of the walls of Hattusa {src: ../lost_civilizations/build/photos/09-05-1.jpg} {at: The empire collapsed}

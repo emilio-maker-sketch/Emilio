@@ -34,7 +34,8 @@ SUBS = [('Hierapolis', 'Hi-er-ap-olis'), ('Pamukkale', 'Pa-mook-ka-leh'), ('Gall
         ('Carchemish', 'Kar-keh-mish'), ('Makridi', 'Mak-ree-dee'), ('Kephala', 'Keh-fa-la'), ('Thucydides', 'Thoo-sid-i-deez'), ('Keftiu', 'Kef-tee-oo'),
         ('labrys', 'lab-ris'), ('Pausanias', 'Paw-say-nee-as'), ('Aegisthus', 'Ee-jis-thus'), ('Atreus', 'Ay-tree-us'), ('Mycenaean', 'My-se-nee-an'),
         ('Mycenae', 'My-see-nee'), ('Pylos', 'Pie-los'), ('Wilios', 'Wil-ee-os'), ('Aeneas', 'Ee-nee-as'), ('Hrozný', 'Hroz-nee'), ('Bedřich', 'Bed-rzhikh'),
-        ('beit David', 'bayt Da-veed'), ('Beit David', 'Bayt Da-veed'), ('Olbia', 'Ol-bee-a'), ('Solokha', 'So-lo-kha')] + SUBS
+        ('beit David', 'bayt Da-veed'), ('Beit David', 'Bayt Da-veed'), ('Olbia', 'Ol-bee-a'), ('Solokha', 'So-lo-kha'), ('Yazılıkaya', 'Ya-zuh-luh-ka-ya'), ('Hebat', 'Heh-bat'),
+        ('Idanthyrsus', 'Eye-dan-thur-sus'), ('Stamatakis', 'Sta-ma-ta-kis'), ('Panagiotis', 'Pa-na-yo-tis')] + SUBS
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
 def two(n): return ONES[n] if n < 20 else TENS[n // 10] + ('' if n % 10 == 0 else '-' + ONES[n % 10])

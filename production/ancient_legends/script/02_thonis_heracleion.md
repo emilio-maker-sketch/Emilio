@@ -9,11 +9,11 @@ The priests' version of the story was a startling one. When Paris reached Egypt,
 > MS | slow push | photo | neutral | | Ancient Greek vase painting of Menelaus and Helen [q: Menelaus Helen vase painting Louvre] {at: and Menelaus sailed to Egypt}
 
 The warden of that river mouth, a man named Thonis, reported the strangers to the king. Other Greek writers mention a port called Heracleion, near the mouth of the Nile, a busy harbour where ships from the Greek world entered Egypt. For centuries, this was where every ship coming from the Aegean had to pay its duties.
-> WS | slow push | vid | gold | | A busy ancient Egyptian river port at the mouth of the Nile with temple pylons, palm trees and Greek merchant ships unloading jars, about 400 BC {src: build/motion/clip_port.mp4} {at: Other Greek writers}
+> MS | slow push | photo | neutral | | Ancient Greek vase painting of a merchant ship with a square sail [q: Greek merchant ship black-figure kylix British Museum] {at: Other Greek writers}
 > MS | slow push | photo | neutral | | Greek transport amphoras of the classical period in a museum [q: Greek transport amphorae museum] {at: For centuries}
 
 It was a rich place. A decree of the pharaoh Nectanebo the First, from 380 BC, ordered that a tenth of the duties paid on everything arriving from the Greek sea at Thonis should go to the temple of the goddess Neith at Sais. Grain, wine, oil, silver, timber and luxury goods poured in and out. Every year, a great procession of boats carried the image of the god Osiris along the canals from Heracleion to the neighbouring town of Canopus.
-> WS | slow push | vid | gold | | A busy ancient Egyptian river port at the mouth of the Nile with temple pylons, palm trees and Greek merchant ships unloading jars {src: build/motion/clip_port.mp4} {in: 2.5} {at: Grain, wine, oil}
+> EWS | slow push | photo | warm | | Palm groves and canals of the Nile delta [q: Nile Delta landscape palm trees canal] {at: Grain, wine, oil}
 > MS | slow push | photo | neutral | | An Egyptian statue of Osiris [q: Osiris statue Late Period bronze] {at: Every year, a great procession}
 
 But by the time scholars went looking for it, Heracleion had vanished. No ruins stood on the coast. Some thought it had never been very important. Others suspected that Thonis and Heracleion were two different places, or that the whole story was one of the tall tales Herodotus was so often accused of repeating. Some critics went further and called him the father of lies.
@@ -33,7 +33,7 @@ Finding it was a feat in itself. The bay is murky, with almost no visibility, an
 > WS | slow push | vid | sea | | A diver with a torch swimming slowly over the sandy seabed towards the dark outline of a fallen stone wall {src: build/motion/clip_diver.mp4} {in: 2.5} {at: Only then did the divers}
 
 What came out of the seabed was spectacular. Colossal red granite statues of a king and a queen, more than five metres tall. A statue of Hapy, the god of the Nile flood. The great temple of the god Amun. Gold coins, bronze ritual vessels, and the remains of dozens of ancient ships, along with hundreds of stone anchors.
-> WS | slow push | vid | sea | | A colossal granite statue lying on the seabed in murky green water, a diver's torch beam sweeping across it {src: build/motion/clip_statue_seabed.mp4} {at: What came out}
+> MS | slow push | photo | neutral | | Colossal red granite statue of a Ptolemaic king raised from Thonis-Heracleion, on display [q: Heracleion colossal statue king red granite] {at: Colossal red granite statues}
 > MS | slow push | photo | neutral | | The colossal statue of Hapy raised from Thonis-Heracleion, on display [q: Hapy colossal statue Heracleion exhibition] {at: A statue of Hapy} {LT: Hapy, god of the Nile flood | red granite, Thonis-Heracleion}
 > CU | slow push | photo | neutral | | Objects recovered from Thonis-Heracleion on display [q: Sunken Cities exhibition Thonis Heracleion] {at: Gold coins}
 > PILLS | static | diagram | map | | Finds from Heracleion: colossal statues, a temple of Amun, gold coins, dozens of shipwrecks, hundreds of anchors {src: gfx/thonis_finds} {at: and the remains of dozens}
@@ -43,14 +43,18 @@ And then came the piece of proof. Divers raised a black granite stele, an inscri
 > CU | slow push | photo | neutral | | The Naukratis stele of Nectanebo I in the Egyptian Museum, Cairo [q: Naukratis stele Nectanebo I] {at: An almost identical twin} {LT: The Naukratis stele | Egyptian Museum, Cairo}
 > PILLS | static | diagram | map | | Thonis = Heracleion: the Egyptian and the Greek name of one city {src: gfx/thonis_name} {at: Together they settled}
 
+The stele also explains why the city mattered so much. In it, Nectanebo ordered that a tenth of the duties on goods arriving from the Sea of the Greeks, and a tenth of everything made in the Greek trading town of Naukratis, should go to the temple of the goddess Neith at Sais. Thonis was Egypt's customs gate to the Greek world. Every ship from the Aegean passed its officials, just as, in Herodotus' story, the warden of the river mouth detained the Trojan prince.
+> CU | slow push | photo | neutral | | The hieroglyphic text of the Thonis-Heracleion stele, close view [q: Thonis-Heracleion stele hieroglyphs detail]
+> MS | slow push | photo | neutral | | A bronze statuette of the goddess Neith [q: Neith bronze statuette] {at: temple of the goddess Neith} {LT: Neith | goddess of Sais}
+
 The seabed even confirmed one of Herodotus' most technical descriptions. He described a strange kind of Nile cargo boat, built from short planks of acacia wood laid like courses of bricks, steered by a rudder passed through a hole in the keel. Scholars had never seen one. Among the wrecks of Heracleion, the divers found a ship built exactly that way. Herodotus had been an accurate observer.
-> WS | slow push | vid | sea | | The dark wooden hull of an ancient Egyptian ship half buried in sand on the seabed, a diver's torch moving along its planks {src: build/motion/clip_wreck.mp4} {at: Among the wrecks of Heracleion}
+> WS | slow push | still | sea | | The dark wooden hull of an ancient Egyptian ship half buried in sand on the seabed, a diver's torch moving along its planks {src: build/gen/z_wreck.png} {at: Among the wrecks of Heracleion}
 > DIAGRAM | static | diagram | map | | Herodotus' Nile boat: short planks laid like brickwork, a rudder through the keel {src: gfx/baris} {at: He described a strange kind}
 
 How does a whole city disappear into the sea? Not in a single night. Heracleion was built on soft, waterlogged clay in the Nile delta. Over centuries, heavy temples and houses sank into it, earthquakes struck, and the ground in places turned almost liquid and slid away. The sea level rose. Alexandria, founded nearby in 331 BC, took its trade. By the eighth century AD, what was left of Heracleion had slipped beneath the waves, and with it, the proof that Herodotus had been told the truth, at least about the place.
 > WS | slow push | vid | sea | | Shallow sea water slowly flooding across the stone courtyard of an abandoned Egyptian temple, columns half submerged, grey sky {src: build/motion/clip_flood.mp4} {at: How does a whole city}
 > WS | drift | photo | neutral | | Columns and ruins of ancient Alexandria [q: Alexandria Pompey's Pillar] {at: Alexandria, founded nearby} {LT: Alexandria | founded 331 BC}
-> WS | slow push | vid | sea | | A colossal granite statue lying on the seabed in murky green water {src: build/motion/clip_statue_seabed.mp4} {in: 3.0} {at: By the eighth century}
+> EWS | slow push | photo | sea | | The sea over Aboukir Bay, off the Nile delta coast [q: Aboukir Bay sea coast] {at: By the eighth century}
 
 Did Paris and Helen ever land there? That we cannot know, and no inscription will ever tell us. But the city where Herodotus placed them, with its temple of Heracles at the mouth of the Nile, was waiting at the bottom of the bay all along.
 > MS | slow push | photo | neutral | | Ancient Greek vase painting of Paris and Helen [q: Paris Helen vase painting] {at: Did Paris and Helen}

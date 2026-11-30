@@ -1,0 +1,5835 @@
+{
+ "duration": 3200.361999999998,
+ "items": [
+  {
+   "type": "shot",
+   "id": "00-00-0",
+   "sid": "00-00-0",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 0.0,
+   "dur": 1.159,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 1.9,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 0.6,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/00_cold_open/00.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-00-1",
+   "sid": "00-00-1",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 1.159,
+   "dur": 7.774,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Portrait of Heinrich Schliemann",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-01-0.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Heinrich Schliemann",
+    "1822\u20131890"
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-00-2",
+   "sid": "00-00-2",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 8.933,
+   "dur": 12.192,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Ancient Greek vase painting of a scene from the Trojan War",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-00-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-01-0",
+   "sid": "00-01-0",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 21.125,
+   "dur": 3.384,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Schliemann's great trench through the mound at Troy",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Troy",
+    "Hisarl\u0131k, Turkey, today"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 21.725,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/00_cold_open/01.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-01-1",
+   "sid": "00-01-1",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 24.509,
+   "dur": 5.448,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "A Late Bronze Age citadel with sloping stone walls and towers on a low hill above a plain and a wide bay, around 1250 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_10-03-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-x",
+   "sid": "00-02-x",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 29.957,
+   "dur": 22.266,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_10-03-0.png",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 30.557,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/00_cold_open/02.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-03-0",
+   "sid": "00-03-0",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 52.223,
+   "dur": 10.674,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Ancient Greek vase painting of Theseus killing the Minotaur",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-00-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 52.823,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/00_cold_open/03.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-03-1",
+   "sid": "00-03-1",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 62.897,
+   "dur": 3.097,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The palace of Knossos with its reconstructed north entrance",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-2",
+   "sid": "00-03-2",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 65.994,
+   "dur": 3.764,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The Lion Gate at Hattusa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-02-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-3",
+   "sid": "00-03-3",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 69.758,
+   "dur": 2.566,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "A diver swimming over a fallen carved column on the seabed in green water",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_diver.mp4",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "clip_in": 1.0,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_diver.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-4",
+   "sid": "00-03-4",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 72.324,
+   "dur": 8.283,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "White mist pooling over ancient stone steps in front of a dark cave mouth at dawn, a dead sparrow on the step",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mist.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mist.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-04-0",
+   "sid": "00-04-0",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 80.607,
+   "dur": 14.13,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "An archaeologist's hands lifting a baked clay tablet with cuneiform signs out of burnt earth",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 81.207,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/00_cold_open/04.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-04-1",
+   "sid": "00-04-1",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 94.737,
+   "dur": 2.877,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "A scholar studying a cuneiform tablet with a magnifying glass by lamplight, about 1930",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-04-2",
+   "sid": "00-04-2",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 97.614,
+   "dur": 6.575,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Visitors among the ruins of Troy today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "title",
+   "start": 104.189,
+   "dur": 7.5,
+   "chapter": "00_cold_open",
+   "bg": {
+    "id": "00-04-1",
+    "grade": "warm",
+    "desc": "A scholar studying a cuneiform tablet with a magnifying glass by lamplight, about 1930",
+    "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+    "clip_from": 94.737,
+    "clip_dur": 3.877
+   }
+  },
+  {
+   "type": "shot",
+   "id": "00-05-1",
+   "sid": "00-05-1",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 111.689,
+   "dur": 8.316,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The eight legends on a satellite map of the eastern Mediterranean and the steppe",
+   "beat": 0,
+   "gfx": "legends8",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0,
+   "times": {}
+  },
+  {
+   "type": "voice",
+   "start": 112.289,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/00_cold_open/05.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "card",
+   "start": 120.005,
+   "dur": 5.0,
+   "line1": "LEGEND EIGHT",
+   "line2": "THE GATE TO HELL",
+   "chapter": "01_gate_to_hell",
+   "bg": {
+    "id": "01-07-3",
+    "grade": "dawn",
+    "desc": "A small dead bird lying on pale stone at the edge of an ancient arena, wisps of mist drifting",
+    "clip": null,
+    "clip_from": 308.571,
+    "clip_dur": 35.244
+   }
+  },
+  {
+   "type": "shot",
+   "id": "01-00-0",
+   "sid": "01-00-0",
+   "chapter": "01_gate_to_hell",
+   "para": 0,
+   "start": 124.605,
+   "dur": 15.429,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Hierapolis near modern Pamukkale in western Turkey",
+   "beat": 0,
+   "gfx": "hierapolis_loc",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0,
+   "times": {
+    "a city called Hierapolis": 9.285
+   }
+  },
+  {
+   "type": "voice",
+   "start": 126.105,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/00.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-00-4",
+   "sid": "01-00-4",
+   "chapter": "01_gate_to_hell",
+   "para": 0,
+   "start": 140.034,
+   "dur": 8.122,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "A dark rock opening at the foot of a hillside below a small stone temple, thin mist spilling out, ancient Roman Asia Minor",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/gen/z_cave_mouth.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-01-x",
+   "sid": "01-01-x",
+   "chapter": "01_gate_to_hell",
+   "para": 1,
+   "start": 148.156,
+   "dur": 31.878,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/gen/z_cave_mouth.png",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 148.756,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/01.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-02-0",
+   "sid": "01-02-0",
+   "chapter": "01_gate_to_hell",
+   "para": 2,
+   "start": 180.034,
+   "dur": 12.812,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "White mist pooling over ancient stone steps in front of a dark cave mouth at dawn, a dead sparrow on the step",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mist.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 0.5,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mist.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 180.634,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/02.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-02-1",
+   "sid": "01-02-1",
+   "chapter": "01_gate_to_hell",
+   "para": 2,
+   "start": 192.846,
+   "dur": 11.531,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "Roman-era priests in long robes leading a white bull on a rope towards a steaming cave entrance at dawn",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_bull.mp4",
+   "crop": [
+    0,
+    0.1,
+    0.74,
+    1
+   ],
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_bull.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-03-x",
+   "sid": "01-03-x",
+   "chapter": "01_gate_to_hell",
+   "para": 3,
+   "start": 204.377,
+   "dur": 21.869,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_bull.mp4",
+   "crop": [
+    0.14800000000000002,
+    0.19,
+    0.74,
+    0.9100000000000001
+   ],
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_bull.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 204.977,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/03.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-04-x",
+   "sid": "01-04-x",
+   "chapter": "01_gate_to_hell",
+   "para": 4,
+   "start": 226.246,
+   "dur": 31.662,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_bull.mp4",
+   "crop": [
+    0.14800000000000002,
+    0.19,
+    0.74,
+    0.9100000000000001
+   ],
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_bull.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 226.846,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/04.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-05-x",
+   "sid": "01-05-x",
+   "chapter": "01_gate_to_hell",
+   "para": 5,
+   "start": 257.908,
+   "dur": 23.506,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_bull.mp4",
+   "crop": [
+    0.14800000000000002,
+    0.19,
+    0.74,
+    0.9100000000000001
+   ],
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_bull.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 258.508,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/05.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-06-x",
+   "sid": "01-06-x",
+   "chapter": "01_gate_to_hell",
+   "para": 6,
+   "start": 281.414,
+   "dur": 27.157,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_bull.mp4",
+   "crop": [
+    0.14800000000000002,
+    0.19,
+    0.74,
+    0.9100000000000001
+   ],
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_bull.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 282.014,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/06.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-07-3",
+   "sid": "01-07-3",
+   "chapter": "01_gate_to_hell",
+   "para": 7,
+   "start": 308.571,
+   "dur": 34.144,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "A small dead bird lying on pale stone at the edge of an ancient arena, wisps of mist drifting",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/gen/z_bird.png",
+   "crop": [
+    0,
+    0.35,
+    1,
+    1
+   ],
+   "focus": [
+    0.3,
+    0.65
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 309.171,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/07.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-08-x",
+   "sid": "01-08-x",
+   "chapter": "01_gate_to_hell",
+   "para": 8,
+   "start": 342.715,
+   "dur": 27.112,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/gen/z_bird.png",
+   "crop": [
+    0,
+    0.39,
+    0.8,
+    0.91
+   ],
+   "focus": [
+    0.3,
+    0.65
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 343.315,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/08.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-09-0",
+   "sid": "01-09-0",
+   "chapter": "01_gate_to_hell",
+   "para": 9,
+   "start": 369.827,
+   "dur": 30.928,
+   "kind": "diagram",
+   "size": "DIAGRAM",
+   "grade": "map",
+   "desc": "Carbon dioxide at the Plutonium: up to 91 per cent in the grotto, a lethal layer near the floor at dawn",
+   "beat": 0,
+   "gfx": "co2_layer",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "up to ninety-one per cent": 13.345,
+    "around thirty-five per cent": 24.708
+   }
+  },
+  {
+   "type": "voice",
+   "start": 370.427,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/09.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-09-1",
+   "sid": "01-09-1",
+   "chapter": "01_gate_to_hell",
+   "para": 9,
+   "start": 400.755,
+   "dur": 5.614,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "White mist pooling over ancient stone steps at dawn, low sun rising",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mist.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 3.0,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mist.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-10-0",
+   "sid": "01-10-0",
+   "chapter": "01_gate_to_hell",
+   "para": 10,
+   "start": 406.369,
+   "dur": 42.076,
+   "kind": "diagram",
+   "size": "DIAGRAM",
+   "grade": "map",
+   "desc": "Carbon dioxide is heavier than air: it flows downhill and pools in hollows",
+   "beat": 0,
+   "gfx": "co2_heavy",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "It flows downhill": 10.401,
+    "it is heavier than air": 4.267
+   }
+  },
+  {
+   "type": "voice",
+   "start": 406.969,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/10.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "shot",
+   "id": "01-11-0",
+   "sid": "01-11-0",
+   "chapter": "01_gate_to_hell",
+   "para": 11,
+   "start": 448.445,
+   "dur": 24.915,
+   "kind": "diagram",
+   "size": "DIAGRAM",
+   "grade": "map",
+   "desc": "Why the priests survived: a bull's head inside the gas layer, a standing priest's head above it",
+   "beat": 0,
+   "gfx": "co2_bull",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "A bull's head hangs low": 2.807,
+    "A tall priest": 7.004
+   }
+  },
+  {
+   "type": "voice",
+   "start": 449.045,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/01_gate_to_hell/11.wav",
+   "chapter": "01_gate_to_hell"
+  },
+  {
+   "type": "card",
+   "start": 473.36000000000007,
+   "dur": 5.0,
+   "line1": "LEGEND SEVEN",
+   "line2": "THE CITY UNDER THE SEA",
+   "chapter": "02_thonis_heracleion",
+   "bg": {
+    "id": "02-10-0",
+    "grade": "sea",
+    "desc": "The dark wooden hull of an ancient Egyptian ship half buried in sand on the seabed, a diver's torch moving along its planks",
+    "clip": null,
+    "clip_from": 764.859,
+    "clip_dur": 7.058
+   }
+  },
+  {
+   "type": "shot",
+   "id": "02-00-1",
+   "sid": "02-00-1",
+   "chapter": "02_thonis_heracleion",
+   "para": 0,
+   "start": 477.96,
+   "dur": 19.688,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "Late Bronze Age warships with square sails approaching the coast at dusk under storm clouds",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 479.46,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/00.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-00-2",
+   "sid": "02-00-2",
+   "chapter": "02_thonis_heracleion",
+   "para": 0,
+   "start": 497.648,
+   "dur": 6.666,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The Canopic mouth of the Nile and Aboukir Bay, east of Alexandria",
+   "beat": 0,
+   "gfx": "thonis_loc",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "a temple of Heracles": 2.816
+   }
+  },
+  {
+   "type": "shot",
+   "id": "02-01-x",
+   "sid": "02-01-x",
+   "chapter": "02_thonis_heracleion",
+   "para": 1,
+   "start": 504.314,
+   "dur": 39.821,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 504.914,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/01.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-02-x",
+   "sid": "02-02-x",
+   "chapter": "02_thonis_heracleion",
+   "para": 2,
+   "start": 544.135,
+   "dur": 23.514,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 544.735,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/02.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-03-x",
+   "sid": "02-03-x",
+   "chapter": "02_thonis_heracleion",
+   "para": 3,
+   "start": 567.649,
+   "dur": 34.081,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 568.249,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/03.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-04-x",
+   "sid": "02-04-x",
+   "chapter": "02_thonis_heracleion",
+   "para": 4,
+   "start": 601.73,
+   "dur": 27.356,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 602.33,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/04.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-05-0",
+   "sid": "02-05-0",
+   "chapter": "02_thonis_heracleion",
+   "para": 5,
+   "start": 629.086,
+   "dur": 10.108,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "A diver with a torch swimming slowly over the sandy seabed towards the dark outline of a fallen stone wall, green water",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_diver.mp4",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_diver.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 629.686,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/05.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-05-1",
+   "sid": "02-05-1",
+   "chapter": "02_thonis_heracleion",
+   "para": 5,
+   "start": 639.194,
+   "dur": 11.686,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Heracleion on the floor of Aboukir Bay, about 6.5 km offshore",
+   "beat": 0,
+   "gfx": "thonis_bay",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "about six and a half": 2.293,
+    "Heracleion lay in Aboukir Bay": 0.12,
+    "Heracleion lay": 0.12
+   }
+  },
+  {
+   "type": "shot",
+   "id": "02-06-x",
+   "sid": "02-06-x",
+   "chapter": "02_thonis_heracleion",
+   "para": 6,
+   "start": 650.88,
+   "dur": 24.286,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_diver.mp4",
+   "crop": [
+    0.15000000000000002,
+    0.04999999999999999,
+    0.9500000000000001,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_diver.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 651.48,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/06.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-07-0",
+   "sid": "02-07-0",
+   "chapter": "02_thonis_heracleion",
+   "para": 7,
+   "start": 675.166,
+   "dur": 20.139,
+   "kind": "diagram",
+   "size": "DIAGRAM",
+   "grade": "map",
+   "desc": "Searching the bay: magnetometer and sonar surveys before any diving",
+   "beat": 0,
+   "gfx": "thonis_survey",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "first mapped the seabed": 9.955,
+    "sensitive magnetometers": 11.886,
+    "and sonar": 13.485,
+    "the shapes of buried": 15.283
+   }
+  },
+  {
+   "type": "voice",
+   "start": 675.766,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/07.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-07-1",
+   "sid": "02-07-1",
+   "chapter": "02_thonis_heracleion",
+   "para": 7,
+   "start": 695.305,
+   "dur": 7.475,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "A diver with a torch swimming slowly over the sandy seabed towards the dark outline of a fallen stone wall",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_diver.mp4",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "clip_in": 2.5,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_diver.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-08-3",
+   "sid": "02-08-3",
+   "chapter": "02_thonis_heracleion",
+   "para": 8,
+   "start": 702.78,
+   "dur": 25.397,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "Finds from Heracleion: colossal statues, a temple of Amun, gold coins, dozens of shipwrecks, hundreds of anchors",
+   "beat": 0,
+   "gfx": "thonis_finds",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "hundreds of stone anchors": 22.136
+   }
+  },
+  {
+   "type": "voice",
+   "start": 703.38,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/08.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-09-2",
+   "sid": "02-09-2",
+   "chapter": "02_thonis_heracleion",
+   "para": 9,
+   "start": 728.177,
+   "dur": 36.682,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "Thonis = Heracleion: the Egyptian and the Greek name of one city",
+   "beat": 0,
+   "gfx": "thonis_name",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "Thonis was the Egyptian name": 25.687,
+    "Heracleion was the Greek name": 27.672
+   }
+  },
+  {
+   "type": "voice",
+   "start": 728.777,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/09.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-10-0",
+   "sid": "02-10-0",
+   "chapter": "02_thonis_heracleion",
+   "para": 10,
+   "start": 764.859,
+   "dur": 5.858,
+   "kind": "still",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "The dark wooden hull of an ancient Egyptian ship half buried in sand on the seabed, a diver's torch moving along its planks",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/gen/z_wreck.png",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 765.459,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/10.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-10-1",
+   "sid": "02-10-1",
+   "chapter": "02_thonis_heracleion",
+   "para": 10,
+   "start": 770.717,
+   "dur": 23.471,
+   "kind": "diagram",
+   "size": "DIAGRAM",
+   "grade": "map",
+   "desc": "Herodotus' Nile boat: short planks laid like brickwork, a rudder through the keel",
+   "beat": 0,
+   "gfx": "baris",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "built from short planks": 3.21,
+    "steered by a rudder": 7.586,
+    "laid like courses": 5.72,
+    "a rudder passed": 8.294
+   }
+  },
+  {
+   "type": "shot",
+   "id": "02-11-0",
+   "sid": "02-11-0",
+   "chapter": "02_thonis_heracleion",
+   "para": 11,
+   "start": 794.188,
+   "dur": 40.637,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "Shallow sea water slowly flooding across the stone courtyard of an abandoned Egyptian temple, columns half submerged, grey sky",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_flood.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_flood.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 794.788,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/11.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-12-x",
+   "sid": "02-12-x",
+   "chapter": "02_thonis_heracleion",
+   "para": 12,
+   "start": 834.825,
+   "dur": 16.91,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_flood.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_flood.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 835.425,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/12.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "02-13-x",
+   "sid": "02-13-x",
+   "chapter": "02_thonis_heracleion",
+   "para": 13,
+   "start": 851.735,
+   "dur": 19.893,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_flood.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_flood.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 852.335,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/02_thonis_heracleion/13.wav",
+   "chapter": "02_thonis_heracleion"
+  },
+  {
+   "type": "card",
+   "start": 871.6280000000003,
+   "dur": 5.0,
+   "line1": "LEGEND SIX",
+   "line2": "THE TOMBS OF THE SCYTHIAN KINGS",
+   "chapter": "03_scythian_kings",
+   "bg": {
+    "id": "03-12-1",
+    "grade": "warm",
+    "desc": "An archaeologist's hands brushing earth from a bronze arrowhead and a bow fitting beside a skeleton in a steppe grave",
+    "clip": null,
+    "clip_from": 1212.337,
+    "clip_dur": 30.610000000000003
+   }
+  },
+  {
+   "type": "shot",
+   "id": "03-00-0",
+   "sid": "03-00-0",
+   "chapter": "03_scythian_kings",
+   "para": 0,
+   "start": 876.228,
+   "dur": 5.674,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "A band of Scythian horsemen in felt caps and leather riding across the open steppe at sunset, long shadows on the grass",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_horsemen.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_horsemen.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 877.728,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/00.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-00-1",
+   "sid": "03-00-1",
+   "chapter": "03_scythian_kings",
+   "para": 0,
+   "start": 881.902,
+   "dur": 12.325,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The Eurasian steppe, from the Black Sea to the Altai Mountains",
+   "beat": 0,
+   "gfx": "steppe",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "the great grasslands": 0.77,
+    "north of the Black Sea": 2.137
+   }
+  },
+  {
+   "type": "shot",
+   "id": "03-01-0",
+   "sid": "03-01-0",
+   "chapter": "03_scythian_kings",
+   "para": 1,
+   "start": 894.227,
+   "dur": 37.782,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "A band of Scythian horsemen in felt caps and leather riding across the open steppe at sunset",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_horsemen.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 1.0,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_horsemen.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 894.827,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/01.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-02-1",
+   "sid": "03-02-1",
+   "chapter": "03_scythian_kings",
+   "para": 2,
+   "start": 932.009,
+   "dur": 29.574,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "dawn",
+   "desc": "An enormous grass-covered burial mound rising from the flat steppe at dawn, mist around its base, a rider on a horse in the distance",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_kurgan.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_kurgan.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 932.609,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/02.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-03-0",
+   "sid": "03-03-0",
+   "chapter": "03_scythian_kings",
+   "para": 3,
+   "start": 961.583,
+   "dur": 15.798,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "What Herodotus described: a king embalmed, servants and horses buried with him, fifty horsemen around the mound, hemp smoked on hot stones",
+   "beat": 0,
+   "gfx": "herodotus_claims",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "strangled fifty": 4.398,
+    "a ring of dead horsemen": 12.88,
+    "a small tent of felt": 19.418,
+    "threw hemp seeds": 20.843
+   }
+  },
+  {
+   "type": "voice",
+   "start": 962.183,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/03.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-03-1",
+   "sid": "03-03-1",
+   "chapter": "03_scythian_kings",
+   "para": 3,
+   "start": 977.381,
+   "dur": 11.954,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "Inside a small dark felt tent, smoke rising from hot stones glowing in a bronze cauldron, firelight on the felt walls",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-04-1",
+   "sid": "03-04-1",
+   "chapter": "03_scythian_kings",
+   "para": 4,
+   "start": 989.335,
+   "dur": 13.719,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Pazyryk and Arzhan in the Altai and Tuva, far east of the Black Sea",
+   "beat": 0,
+   "gfx": "kurgans",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "to Siberia": 11.579,
+    "from Ukraine": 10.705
+   }
+  },
+  {
+   "type": "voice",
+   "start": 989.935,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/04.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-05-x",
+   "sid": "03-05-x",
+   "chapter": "03_scythian_kings",
+   "para": 5,
+   "start": 1003.054,
+   "dur": 20.996,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.15000000000000002,
+    0.9,
+    0.9500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1003.654,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/05.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-06-x",
+   "sid": "03-06-x",
+   "chapter": "03_scythian_kings",
+   "para": 6,
+   "start": 1024.05,
+   "dur": 43.471,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.15000000000000002,
+    0.9,
+    0.9500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1024.65,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/06.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-07-x",
+   "sid": "03-07-x",
+   "chapter": "03_scythian_kings",
+   "para": 7,
+   "start": 1067.521,
+   "dur": 24.46,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.15000000000000002,
+    0.9,
+    0.9500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1068.121,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/07.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-08-x",
+   "sid": "03-08-x",
+   "chapter": "03_scythian_kings",
+   "para": 8,
+   "start": 1091.981,
+   "dur": 34.409,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.15000000000000002,
+    0.9,
+    0.9500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1092.581,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/08.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-09-0",
+   "sid": "03-09-0",
+   "chapter": "03_scythian_kings",
+   "para": 9,
+   "start": 1126.39,
+   "dur": 17.262,
+   "kind": "diagram",
+   "size": "DIAGRAM",
+   "grade": "map",
+   "desc": "Pazyryk tomb 2: a frame of six poles over a cauldron of stones, with charred hemp seeds",
+   "beat": 0,
+   "gfx": "hemp_tent",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "which had once held a covering": 8.762,
+    "a bronze cauldron": 11.487,
+    "charred hemp seeds": 15.761,
+    "six poles": 8.032
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1126.99,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/09.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-09-1",
+   "sid": "03-09-1",
+   "chapter": "03_scythian_kings",
+   "para": 9,
+   "start": 1143.652,
+   "dur": 13.175,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "Inside a small dark felt tent, smoke rising from hot stones glowing in a bronze cauldron",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "clip_in": 3.0,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_tent.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-10-0",
+   "sid": "03-10-0",
+   "chapter": "03_scythian_kings",
+   "para": 10,
+   "start": 1156.827,
+   "dur": 31.623,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "dawn",
+   "desc": "An enormous grass-covered burial mound rising from the flat steppe at dawn",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_kurgan.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 2.5,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_kurgan.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1157.427,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/10.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-11-x",
+   "sid": "03-11-x",
+   "chapter": "03_scythian_kings",
+   "para": 11,
+   "start": 1188.45,
+   "dur": 23.887,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_kurgan.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_kurgan.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1189.05,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/11.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-12-1",
+   "sid": "03-12-1",
+   "chapter": "03_scythian_kings",
+   "para": 12,
+   "start": 1212.337,
+   "dur": 29.51,
+   "kind": "still",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "An archaeologist's hands brushing earth from a bronze arrowhead and a bow fitting beside a skeleton in a steppe grave",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/gen/z_warrior_grave.png",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1212.937,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/12.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-13-0",
+   "sid": "03-13-0",
+   "chapter": "03_scythian_kings",
+   "para": 13,
+   "start": 1241.847,
+   "dur": 16.999,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "Confirmed: great mounds, horses and servants in royal graves, gold, the hemp tent. Not yet found: a ring of fifty stuffed horsemen",
+   "beat": 0,
+   "gfx": "herodotus_check",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "the great mounds": 8.888,
+    "the horses and servants": 10.037,
+    "the gold, and even": 13.101,
+    "even the hemp smoke": 13.994,
+    "No one has yet": 3.352
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1242.447,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/03_scythian_kings/13.wav",
+   "chapter": "03_scythian_kings"
+  },
+  {
+   "type": "shot",
+   "id": "03-13-1",
+   "sid": "03-13-1",
+   "chapter": "03_scythian_kings",
+   "para": 13,
+   "start": 1258.846,
+   "dur": 5.755,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "A band of Scythian horsemen riding across the open steppe at sunset",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_horsemen.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 2.5,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_horsemen.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 1264.6010000000003,
+   "dur": 5.0,
+   "line1": "LEGEND FIVE",
+   "line2": "THE HOUSE OF DAVID",
+   "chapter": "04_house_of_david",
+   "bg": {
+    "id": "04-02-x",
+    "grade": "neutral",
+    "desc": "",
+    "clip": null,
+    "clip_from": 1325.12,
+    "clip_dur": 26.073
+   }
+  },
+  {
+   "type": "shot",
+   "id": "04-00-0",
+   "sid": "04-00-0",
+   "chapter": "04_house_of_david",
+   "para": 0,
+   "start": 1269.201,
+   "dur": 20.562,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A medieval manuscript illumination of David and Bathsheba",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-00-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "King David",
+    "medieval manuscript"
+   ],
+   "move": "explore",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1270.701,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/00.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-01-x",
+   "sid": "04-01-x",
+   "chapter": "04_house_of_david",
+   "para": 1,
+   "start": 1289.763,
+   "dur": 35.357,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-00-0.jpg",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1290.363,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/01.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-02-x",
+   "sid": "04-02-x",
+   "chapter": "04_house_of_david",
+   "para": 2,
+   "start": 1325.12,
+   "dur": 24.973,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-00-0.jpg",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1325.72,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/02.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-03-x",
+   "sid": "04-03-x",
+   "chapter": "04_house_of_david",
+   "para": 3,
+   "start": 1350.093,
+   "dur": 28.84,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-00-0.jpg",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1350.693,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/03.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-04-0",
+   "sid": "04-04-0",
+   "chapter": "04_house_of_david",
+   "para": 4,
+   "start": 1378.933,
+   "dur": 16.364,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "A scholar studying a cuneiform tablet with a magnifying glass by lamplight",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 2.5,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1379.533,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/04.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-05-x",
+   "sid": "04-05-x",
+   "chapter": "04_house_of_david",
+   "para": 5,
+   "start": 1395.297,
+   "dur": 27.919,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1395.897,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/05.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-06-0",
+   "sid": "04-06-0",
+   "chapter": "04_house_of_david",
+   "para": 6,
+   "start": 1423.216,
+   "dur": 19.8,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Tel Dan in the far north of Israel, below Mount Hermon",
+   "beat": 0,
+   "gfx": "teldan_loc",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0,
+   "times": {
+    "in the far north of Israel": 5.37,
+    "at Tel Dan": 2.796,
+    "in the far north": 5.37
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1423.816,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/06.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-07-1",
+   "sid": "04-07-1",
+   "chapter": "04_house_of_david",
+   "para": 7,
+   "start": 1443.016,
+   "dur": 24.989,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Aram-Damascus, Israel and Judah in the ninth century BC",
+   "beat": 0,
+   "gfx": "aram",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "king of Aram-Damascus": 13.32,
+    "the great enemy of Israel": 14.919,
+    "a king of the House of David": 21.789
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1443.616,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/07.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-08-x",
+   "sid": "04-08-x",
+   "chapter": "04_house_of_david",
+   "para": 8,
+   "start": 1468.005,
+   "dur": 36.715,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1468.605,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/08.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-09-0",
+   "sid": "04-09-0",
+   "chapter": "04_house_of_david",
+   "para": 9,
+   "start": 1504.72,
+   "dur": 21.853,
+   "kind": "diagram",
+   "size": "DIAGRAM",
+   "grade": "map",
+   "desc": "The six letters, beit David, House of David",
+   "beat": 0,
+   "gfx": "bytdwd",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "bet, yod": 3.866,
+    "Beit David": 6.752,
+    "House of David": 8.335
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1505.32,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/09.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-10-x",
+   "sid": "04-10-x",
+   "chapter": "04_house_of_david",
+   "para": 10,
+   "start": 1526.573,
+   "dur": 25.052,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1527.173,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/10.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-11-x",
+   "sid": "04-11-x",
+   "chapter": "04_house_of_david",
+   "para": 11,
+   "start": 1551.625,
+   "dur": 37.428,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1552.225,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/11.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-12-0",
+   "sid": "04-12-0",
+   "chapter": "04_house_of_david",
+   "para": 12,
+   "start": 1589.053,
+   "dur": 25.304,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "What the stele shows: a dynasty called the House of David, by the 9th century BC. What it does not show: the stories of David's life",
+   "beat": 0,
+   "gfx": "david_check",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "A dynasty named after him": 15.699,
+    "Not that David killed": 2.197
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1589.653,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/12.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-13-x",
+   "sid": "04-13-x",
+   "chapter": "04_house_of_david",
+   "para": 13,
+   "start": 1614.357,
+   "dur": 35.663,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1614.957,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/13.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "card",
+   "start": 1650.02,
+   "dur": 5.0,
+   "line1": "LEGEND FOUR",
+   "line2": "THE FORGOTTEN EMPIRE OF THE BIBLE",
+   "chapter": "05_hittites",
+   "bg": {
+    "id": "05-04-2",
+    "grade": "dusk",
+    "desc": "A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills",
+    "clip": null,
+    "clip_from": 1787.849,
+    "clip_dur": 5.865
+   }
+  },
+  {
+   "type": "shot",
+   "id": "05-00-x",
+   "sid": "05-00-x",
+   "chapter": "05_hittites",
+   "para": 0,
+   "start": 1654.62,
+   "dur": 26.717,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1656.12,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/00.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-01-x",
+   "sid": "05-01-x",
+   "chapter": "05_hittites",
+   "para": 1,
+   "start": 1681.337,
+   "dur": 27.243,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1681.937,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/01.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-02-0",
+   "sid": "05-02-0",
+   "chapter": "05_hittites",
+   "para": 2,
+   "start": 1708.58,
+   "dur": 13.454,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Relief of the Battle of Kadesh at Abu Simbel",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The Battle of Kadesh",
+    "relief at Abu Simbel"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1709.18,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/02.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-02-1",
+   "sid": "05-02-1",
+   "chapter": "05_hittites",
+   "para": 2,
+   "start": 1722.034,
+   "dur": 20.837,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A stone inscription in Anatolian hieroglyphs",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-01-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-03-0",
+   "sid": "05-03-0",
+   "chapter": "05_hittites",
+   "para": 3,
+   "start": 1742.871,
+   "dur": 16.516,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Hattusa, near the village of Bo\u011fazk\u00f6y in central Turkey",
+   "beat": 0,
+   "gfx": "hattusa_loc",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "near the village of Bo\u011fazk\u00f6y": 12.641
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1743.471,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/03.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-03-1",
+   "sid": "05-03-1",
+   "chapter": "05_hittites",
+   "para": 3,
+   "start": 1759.387,
+   "dur": 2.709,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The Lion Gate at Hattusa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-02-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The Lion Gate",
+    "Hattusa, Turkey"
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-03-2",
+   "sid": "05-03-2",
+   "chapter": "05_hittites",
+   "para": 3,
+   "start": 1762.096,
+   "dur": 5.341,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "An archaeologist's hands lifting a baked clay tablet with cuneiform signs out of burnt earth",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-04-0",
+   "sid": "05-04-0",
+   "chapter": "05_hittites",
+   "para": 4,
+   "start": 1767.437,
+   "dur": 12.755,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Egyptian-Hittite peace treaty tablet in the Istanbul Archaeology Museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The treaty between Hatti and Egypt",
+    "about 1259 BC \u00b7 Istanbul"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1768.037,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/04.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-04-1",
+   "sid": "05-04-1",
+   "chapter": "05_hittites",
+   "para": 4,
+   "start": 1780.192,
+   "dur": 7.657,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Ramesses II in battle, relief at Abu Simbel",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-03-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "scan",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-04-2",
+   "sid": "05-04-2",
+   "chapter": "05_hittites",
+   "para": 4,
+   "start": 1787.849,
+   "dur": 5.065,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_09-05-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-05-x",
+   "sid": "05-05-x",
+   "chapter": "05_hittites",
+   "para": 5,
+   "start": 1792.914,
+   "dur": 28.263,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dusk",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_09-05-0.png",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1793.514,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/05.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-06-0",
+   "sid": "05-06-0",
+   "chapter": "05_hittites",
+   "para": 6,
+   "start": 1821.177,
+   "dur": 8.61,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Bed\u0159ich Hrozn\u00fd, Czech orientalist",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-04-0.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "lt": [
+    "Bed\u0159ich Hrozn\u00fd",
+    "1879\u20131952"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1821.777,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/06.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-06-1",
+   "sid": "05-06-1",
+   "chapter": "05_hittites",
+   "para": 6,
+   "start": 1829.786,
+   "dur": 3.252,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Hittite cuneiform clay tablet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-06-2",
+   "sid": "05-06-2",
+   "chapter": "05_hittites",
+   "para": 6,
+   "start": 1833.038,
+   "dur": 3.167,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "Hittite: an Indo-European language, related to Greek, Latin and English",
+   "beat": 0,
+   "gfx": "hittite_family",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "it was Indo-European": -1.583,
+    "related to Greek": 0.12,
+    "Latin and English": 1.514,
+    "and English": 1.978
+   }
+  },
+  {
+   "type": "shot",
+   "id": "05-06-3",
+   "sid": "05-06-3",
+   "chapter": "05_hittites",
+   "para": 6,
+   "start": 1836.205,
+   "dur": 7.279,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "Hittite scribes in long robes in a stone storeroom lined with wooden shelves of clay tablets",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_09-04-3.png",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "move": "rack",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-07-0",
+   "sid": "05-07-0",
+   "chapter": "05_hittites",
+   "para": 7,
+   "start": 1843.484,
+   "dur": 15.722,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "The oldest written Indo-European language: Hittite, from about 1650 BC",
+   "beat": 0,
+   "gfx": "hittite_oldest",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "before the earliest Greek": 6.552,
+    "from Sanskrit to English": 12.677
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1844.084,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/07.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-08-0",
+   "sid": "05-08-0",
+   "chapter": "05_hittites",
+   "para": 8,
+   "start": 1859.206,
+   "dur": 17.468,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The Hittite Empire at its height, about 1300 BC, from Anatolia into Syria",
+   "beat": 0,
+   "gfx": "hittite_empire",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "an empire that stretched": 9.922,
+    "into Syria": 13.055
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1859.806,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/08.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-08-1",
+   "sid": "05-08-1",
+   "chapter": "05_hittites",
+   "para": 8,
+   "start": 1876.674,
+   "dur": 6.526,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "desert",
+   "desc": "Hundreds of Bronze Age Hittite war chariots, each with three men, charging across a dusty plain towards an Egyptian army camp, 1274 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_09-01-1.png",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "lt": [
+    "Kadesh",
+    "1274 BC"
+   ],
+   "move": "crane",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-09-x",
+   "sid": "05-09-x",
+   "chapter": "05_hittites",
+   "para": 9,
+   "start": 1883.2,
+   "dur": 29.95,
+   "kind": "still",
+   "size": "WS",
+   "grade": "desert",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_09-01-1.png",
+   "crop": [
+    0.0,
+    0.19999999999999996,
+    0.8,
+    1.0
+   ],
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1883.8,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/09.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-10-0",
+   "sid": "05-10-0",
+   "chapter": "05_hittites",
+   "para": 10,
+   "start": 1913.15,
+   "dur": 22.822,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The reconstructed section of the walls of Hattusa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1913.75,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/10.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-10-2",
+   "sid": "05-10-2",
+   "chapter": "05_hittites",
+   "para": 10,
+   "start": 1935.972,
+   "dur": 3.34,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The ruins of the Great Temple at Hattusa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/09-05-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-11-0",
+   "sid": "05-11-0",
+   "chapter": "05_hittites",
+   "para": 11,
+   "start": 1939.312,
+   "dur": 25.393,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dusk",
+   "desc": "A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/09-05-0.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 2.0,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/09-05-0.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1939.912,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/11.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-12-x",
+   "sid": "05-12-x",
+   "chapter": "05_hittites",
+   "para": 12,
+   "start": 1964.705,
+   "dur": 28.147,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dusk",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/09-05-0.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/09-05-0.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1965.305,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/12.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "card",
+   "start": 1992.8519999999999,
+   "dur": 5.0,
+   "line1": "LEGEND THREE",
+   "line2": "THE PALACE OF THE LABYRINTH",
+   "chapter": "06_labyrinth",
+   "bg": {
+    "id": "06-01-1",
+    "grade": "sea",
+    "desc": "Bronze Age Minoan merchant ships with oars and a single square sail sailing into a harbour on Crete",
+    "clip": null,
+    "clip_from": 2027.641,
+    "clip_dur": 20.8
+   }
+  },
+  {
+   "type": "shot",
+   "id": "06-00-0",
+   "sid": "06-00-0",
+   "chapter": "06_labyrinth",
+   "para": 0,
+   "start": 1997.452,
+   "dur": 30.189,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Crete in the Aegean Sea, with Knossos on its north coast",
+   "beat": 0,
+   "gfx": "crete_loc",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0,
+   "times": {
+    "ruled King Minos": 5.856,
+    "On the island of Crete": 4.26
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1998.952,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/00.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-01-1",
+   "sid": "06-01-1",
+   "chapter": "06_labyrinth",
+   "para": 1,
+   "start": 2027.641,
+   "dur": 19.6,
+   "kind": "still",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "Bronze Age Minoan merchant ships with oars and a single square sail sailing into a harbour on Crete",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_07-02-1.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2028.241,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/01.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-02-0",
+   "sid": "06-02-0",
+   "chapter": "06_labyrinth",
+   "para": 2,
+   "start": 2047.241,
+   "dur": 15.334,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "warm",
+   "desc": "Giant storage jars, pithoi, at Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-01-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2047.841,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/02.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-02-1",
+   "sid": "06-02-1",
+   "chapter": "06_labyrinth",
+   "para": 2,
+   "start": 2062.575,
+   "dur": 6.914,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Portrait of Heinrich Schliemann",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-01-0.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-02-2",
+   "sid": "06-02-2",
+   "chapter": "06_labyrinth",
+   "para": 2,
+   "start": 2069.489,
+   "dur": 9.31,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Bust of Arthur Evans at Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Arthur Evans",
+    "1851\u20131941"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-03-x",
+   "sid": "06-03-x",
+   "chapter": "06_labyrinth",
+   "para": 3,
+   "start": 2078.799,
+   "dur": 16.712,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-01-1.jpg",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2079.399,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/03.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-04-0",
+   "sid": "06-04-0",
+   "chapter": "06_labyrinth",
+   "para": 4,
+   "start": 2095.511,
+   "dur": 17.18,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "A great Bronze Age palace complex of several storeys with red columns and light wells on a green hill on Crete",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/07-02-2.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Knossos",
+    "as it may have looked, about 1600 BC"
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/07-02-2.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2096.111,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/04.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-04-2",
+   "sid": "06-04-2",
+   "chapter": "06_labyrinth",
+   "para": 4,
+   "start": 2112.691,
+   "dur": 12.405,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The palace of Knossos with its reconstructed north entrance",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-05-x",
+   "sid": "06-05-x",
+   "chapter": "06_labyrinth",
+   "para": 5,
+   "start": 2125.096,
+   "dur": 28.491,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-01-0.jpg",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2125.696,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/05.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-06-0",
+   "sid": "06-06-0",
+   "chapter": "06_labyrinth",
+   "para": 6,
+   "start": 2153.587,
+   "dur": 11.028,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Bull-Leaping Fresco from Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-03-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The Bull-Leaping Fresco",
+    "Knossos, about 1450 BC"
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2154.187,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/06.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-06-2",
+   "sid": "06-06-2",
+   "chapter": "06_labyrinth",
+   "para": 6,
+   "start": 2164.615,
+   "dur": 7.014,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "A young athlete somersaulting over the back of a charging bull in a paved palace courtyard, spectators on balconies, Bronze Age Crete",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_07-03-1.png",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-06-3",
+   "sid": "06-06-3",
+   "chapter": "06_labyrinth",
+   "para": 6,
+   "start": 2171.629,
+   "dur": 8.002,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Prince of the Lilies fresco from Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-03-3.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-07-1",
+   "sid": "06-07-1",
+   "chapter": "06_labyrinth",
+   "para": 7,
+   "start": 2179.631,
+   "dur": 36.6,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A Linear A clay tablet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-04-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2180.231,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/07.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-08-0",
+   "sid": "06-08-0",
+   "chapter": "06_labyrinth",
+   "para": 8,
+   "start": 2216.231,
+   "dur": 15.678,
+   "kind": "still",
+   "size": "WS",
+   "grade": "ash",
+   "desc": "A huge volcanic eruption column rising from an island in the Aegean Sea, ash cloud over dark water",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_07-05-2.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The eruption of Thera",
+    "about 1600 BC"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2216.831,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/08.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-08-1",
+   "sid": "06-08-1",
+   "chapter": "06_labyrinth",
+   "para": 8,
+   "start": 2231.909,
+   "dur": 13.827,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Excavated houses at Akrotiri under the protective roof",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-09-1",
+   "sid": "06-09-1",
+   "chapter": "06_labyrinth",
+   "para": 9,
+   "start": 2245.736,
+   "dur": 25.802,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A Linear B tablet from Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "A Linear B tablet",
+    "Knossos"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2246.336,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/09.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-09-2",
+   "sid": "06-09-2",
+   "chapter": "06_labyrinth",
+   "para": 9,
+   "start": 2271.537,
+   "dur": 6.7,
+   "kind": "diagram",
+   "size": "DIAGRAM",
+   "grade": "map",
+   "desc": "Knossos tablet Gg 702: da-pu-ri-to-jo po-ti-ni-ja, to the Mistress of the Labyrinth, honey",
+   "beat": 0,
+   "gfx": "labyrinth_tablet",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "one records an offering": 0.12,
+    "Mistress of the Labyrinth": 3.678
+   }
+  },
+  {
+   "type": "shot",
+   "id": "06-10-0",
+   "sid": "06-10-0",
+   "chapter": "06_labyrinth",
+   "para": 10,
+   "start": 2278.237,
+   "dur": 21.704,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "Knossos tablets: around 100,000 sheep counted for the palace wool industry",
+   "beat": 0,
+   "gfx": "knossos_sheep",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "around a hundred thousand": 7.87
+   }
+  },
+  {
+   "type": "voice",
+   "start": 2278.837,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/10.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-11-0",
+   "sid": "06-11-0",
+   "chapter": "06_labyrinth",
+   "para": 11,
+   "start": 2299.941,
+   "dur": 10.313,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The ruins of the Minoan palace at Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/x-knossos.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "lt": [
+    "Knossos",
+    "Crete, today"
+   ],
+   "move": "crane",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2300.541,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/11.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-11-1",
+   "sid": "06-11-1",
+   "chapter": "06_labyrinth",
+   "para": 11,
+   "start": 2310.254,
+   "dur": 19.117,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "The Dolphin Fresco at Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-03-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-12-0",
+   "sid": "06-12-0",
+   "chapter": "06_labyrinth",
+   "para": 12,
+   "start": 2329.371,
+   "dur": 9.882,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Ancient Greek vase painting of Theseus and the Minotaur",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-00-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "rack",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2329.971,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/12.wav",
+   "chapter": "06_labyrinth"
+  },
+  {
+   "type": "shot",
+   "id": "06-12-1",
+   "sid": "06-12-1",
+   "chapter": "06_labyrinth",
+   "para": 12,
+   "start": 2339.253,
+   "dur": 16.049,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Crete and the Greek mainland, Knossos and Athens, across the Aegean",
+   "beat": 0,
+   "gfx": "crete_athens",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "the mainland Greeks": 4.828,
+    "Crete was the dominant power": 1.815,
+    "until they took Knossos": 7.716
+   }
+  },
+  {
+   "type": "card",
+   "start": 2355.302,
+   "dur": 5.0,
+   "line1": "LEGEND TWO",
+   "line2": "MYCENAE, RICH IN GOLD",
+   "chapter": "07_mycenae",
+   "bg": {
+    "id": "07-02-0",
+    "grade": "warm",
+    "desc": "The Lion Gate of Mycenae",
+    "clip": null,
+    "clip_from": 2400.182,
+    "clip_dur": 26.396
+   }
+  },
+  {
+   "type": "shot",
+   "id": "07-00-1",
+   "sid": "07-00-1",
+   "chapter": "07_mycenae",
+   "para": 0,
+   "start": 2359.902,
+   "dur": 16.296,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Mycenae in the Argolid, in the north-east Peloponnese",
+   "beat": 0,
+   "gfx": "mycenae_loc",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {}
+  },
+  {
+   "type": "voice",
+   "start": 2361.402,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/00.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-01-x",
+   "sid": "07-01-x",
+   "chapter": "07_mycenae",
+   "para": 1,
+   "start": 2376.198,
+   "dur": 23.984,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-00-0.jpg",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2376.798,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/01.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-02-0",
+   "sid": "07-02-0",
+   "chapter": "07_mycenae",
+   "para": 2,
+   "start": 2400.182,
+   "dur": 25.296,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The Lion Gate of Mycenae",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/x-mycenae.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "lt": [
+    "The Lion Gate",
+    "Mycenae, about 1250 BC"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2400.782,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/02.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-03-2",
+   "sid": "07-03-2",
+   "chapter": "07_mycenae",
+   "para": 3,
+   "start": 2425.478,
+   "dur": 26.08,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "Hands brushing earth away from gold ornaments and a gold mask in a deep stone-lined shaft grave, 1870s excavation, warm light",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mask.mp4",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mask.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2426.078,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/03.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-04-x",
+   "sid": "07-04-x",
+   "chapter": "07_mycenae",
+   "para": 4,
+   "start": 2451.558,
+   "dur": 29.558,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mask.mp4",
+   "crop": [
+    0.15000000000000002,
+    0.09999999999999998,
+    0.9500000000000001,
+    0.9
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mask.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2452.158,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/04.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-05-0",
+   "sid": "07-05-0",
+   "chapter": "07_mycenae",
+   "para": 5,
+   "start": 2481.116,
+   "dur": 27.171,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "The shaft graves: about 1600 to 1500 BC. A Trojan War, if it happened: about 1250 to 1180 BC",
+   "beat": 0,
+   "gfx": "mask_dates",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "The shaft graves date": 3.967,
+    "centuries before any likely": 8.183
+   }
+  },
+  {
+   "type": "voice",
+   "start": 2481.716,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/05.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-06-x",
+   "sid": "07-06-x",
+   "chapter": "07_mycenae",
+   "para": 6,
+   "start": 2508.287,
+   "dur": 33.125,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mask.mp4",
+   "crop": [
+    0.15000000000000002,
+    0.09999999999999998,
+    0.9500000000000001,
+    0.9
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/build/motion/clip_mask.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2508.887,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/06.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-07-2",
+   "sid": "07-07-2",
+   "chapter": "07_mycenae",
+   "para": 7,
+   "start": 2541.412,
+   "dur": 29.113,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "A scholar studying a clay tablet with a magnifying glass by lamplight",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 1.0,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2542.012,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/07.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-08-0",
+   "sid": "07-08-0",
+   "chapter": "07_mycenae",
+   "para": 8,
+   "start": 2570.525,
+   "dur": 18.359,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A Linear B tablet from Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2571.125,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/08.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-09-0",
+   "sid": "07-09-0",
+   "chapter": "07_mycenae",
+   "para": 9,
+   "start": 2588.884,
+   "dur": 33.412,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "Names in Linear B: Zeus, Hera, Poseidon; and men called Achilles and Hector",
+   "beat": 0,
+   "gfx": "linearb_names",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "the gods Zeus": 8.479,
+    "Hera and Poseidon": 9.48,
+    "and Poseidon": 9.813,
+    "men called Achilles": 14.011,
+    "and Hector": 15.293
+   }
+  },
+  {
+   "type": "voice",
+   "start": 2589.484,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/09.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-10-0",
+   "sid": "07-10-0",
+   "chapter": "07_mycenae",
+   "para": 10,
+   "start": 2622.296,
+   "dur": 33.92,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "Flames consuming the wooden roof beams of a stone house at night",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_roof_fire.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 1.4,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_roof_fire.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2622.896,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/10.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "shot",
+   "id": "07-11-x",
+   "sid": "07-11-x",
+   "chapter": "07_mycenae",
+   "para": 11,
+   "start": 2656.216,
+   "dur": 27.746,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_roof_fire.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_roof_fire.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2656.816,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/11.wav",
+   "chapter": "07_mycenae"
+  },
+  {
+   "type": "card",
+   "start": 2683.961999999999,
+   "dur": 5.0,
+   "line1": "LEGEND ONE",
+   "line2": "TROY",
+   "chapter": "08_troy",
+   "bg": {
+    "id": "08-02-x",
+    "grade": "night",
+    "desc": "",
+    "clip": null,
+    "clip_from": 2731.009,
+    "clip_dur": 33.199
+   }
+  },
+  {
+   "type": "shot",
+   "id": "08-00-0",
+   "sid": "08-00-0",
+   "chapter": "08_troy",
+   "para": 0,
+   "start": 2688.562,
+   "dur": 12.836,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Ancient Greek vase painting of the Judgement of Paris",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/x-paris.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The Judgement of Paris",
+    "Greek vase, Louvre"
+   ],
+   "move": "explore",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2690.062,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/00.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-00-1",
+   "sid": "08-00-1",
+   "chapter": "08_troy",
+   "para": 0,
+   "start": 2701.398,
+   "dur": 9.214,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "Late Bronze Age warships with square sails approaching the coast at dusk under storm clouds",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 1.5,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-00-3",
+   "sid": "08-00-3",
+   "chapter": "08_troy",
+   "para": 0,
+   "start": 2710.612,
+   "dur": 2.482,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "A Late Bronze Age walled citadel on fire at night, flames above sloping stone walls and towers",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_10-03-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-01-1",
+   "sid": "08-01-1",
+   "chapter": "08_troy",
+   "para": 1,
+   "start": 2713.094,
+   "dur": 17.915,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The Troad, at the entrance to the Dardanelles, north-western Turkey",
+   "beat": 0,
+   "gfx": "troad",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0,
+   "times": {}
+  },
+  {
+   "type": "voice",
+   "start": 2713.694,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/01.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-02-x",
+   "sid": "08-02-x",
+   "chapter": "08_troy",
+   "para": 2,
+   "start": 2731.009,
+   "dur": 31.999,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_10-03-3.png",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2731.609,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/02.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-03-1",
+   "sid": "08-03-1",
+   "chapter": "08_troy",
+   "para": 3,
+   "start": 2763.008,
+   "dur": 26.251,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Portrait of Heinrich Schliemann",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-01-0.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2763.608,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/03.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-04-0",
+   "sid": "08-04-0",
+   "chapter": "08_troy",
+   "para": 4,
+   "start": 2789.259,
+   "dur": 8.066,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 2.5,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2789.859,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/04.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-04-1",
+   "sid": "08-04-1",
+   "chapter": "08_troy",
+   "para": 4,
+   "start": 2797.325,
+   "dur": 13.915,
+   "kind": "diagram",
+   "size": "DIAGRAM",
+   "grade": "map",
+   "desc": "The layers of Troy, from Troy I, about 3000 BC, to Troy IX, Roman Ilion",
+   "beat": 0,
+   "gfx": "troy_layers",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "He found city after city": 0.12,
+    "near the bottom": 7.369
+   }
+  },
+  {
+   "type": "shot",
+   "id": "08-04-2",
+   "sid": "08-04-2",
+   "chapter": "08_troy",
+   "para": 4,
+   "start": 2811.24,
+   "dur": 6.971,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Sophia Schliemann wearing the jewels of Priam's Treasure",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-02-0.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "lt": [
+    "Sophia Schliemann",
+    "wearing the jewels of the treasure, 1870s"
+   ],
+   "move": "reveal",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-05-x",
+   "sid": "08-05-x",
+   "chapter": "08_troy",
+   "para": 5,
+   "start": 2818.211,
+   "dur": 35.428,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-02-0.jpg",
+   "crop": [
+    0.09999999999999998,
+    0,
+    0.9,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2818.811,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/05.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-06-0",
+   "sid": "08-06-0",
+   "chapter": "08_troy",
+   "para": 6,
+   "start": 2853.639,
+   "dur": 18.256,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "Priam's Treasure: Troy II, about 2400 BC. Homer's Troy: Troy VI and VIIa, about 1700 to 1180 BC",
+   "beat": 0,
+   "gfx": "troy_dates",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "It came from the second city": 2.831,
+    "more than a thousand years": 6.538
+   }
+  },
+  {
+   "type": "voice",
+   "start": 2854.239,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/06.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-06-1",
+   "sid": "08-06-1",
+   "chapter": "08_troy",
+   "para": 6,
+   "start": 2871.895,
+   "dur": 6.029,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The walls of the Troy VI city",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Troy VI",
+    "walls, about 1300 BC"
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-06-2",
+   "sid": "08-06-2",
+   "chapter": "08_troy",
+   "para": 6,
+   "start": 2877.924,
+   "dur": 6.751,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "Flames consuming the wooden roof beams of a stone house at night",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_roof_fire.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 1.4,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_roof_fire.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-06-3",
+   "sid": "08-06-3",
+   "chapter": "08_troy",
+   "para": 6,
+   "start": 2884.675,
+   "dur": 13.693,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "A Late Bronze Age citadel with sloping stone walls and towers on a low hill above a plain, a lower town around it, around 1250 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/10-03-0.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/10-03-0.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-07-x",
+   "sid": "08-07-x",
+   "chapter": "08_troy",
+   "para": 7,
+   "start": 2898.368,
+   "dur": 17.84,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/10-03-0.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/10-03-0.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2898.968,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/07.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-08-0",
+   "sid": "08-08-0",
+   "chapter": "08_troy",
+   "para": 8,
+   "start": 2916.208,
+   "dur": 11.169,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Hittite cuneiform clay tablet from Hattusa in a museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-04-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "scan",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2916.808,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/08.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-08-1",
+   "sid": "08-08-1",
+   "chapter": "08_troy",
+   "para": 8,
+   "start": 2927.377,
+   "dur": 21.165,
+   "kind": "diagram",
+   "size": "PILLS",
+   "grade": "map",
+   "desc": "Wilusa = (W)ilios, Troy. Alaksandu = Alexandros, Paris",
+   "beat": 0,
+   "gfx": "wilusa",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "called Wilusa": -0.995,
+    "the older form": 3.541,
+    "named Alaksandu": 12.186,
+    "Homer's Paris had": 13.946
+   }
+  },
+  {
+   "type": "shot",
+   "id": "08-09-0",
+   "sid": "08-09-0",
+   "chapter": "08_troy",
+   "para": 9,
+   "start": 2948.542,
+   "dur": 27.497,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Troy at the entrance to the Dardanelles, between the Aegean and the Black Sea",
+   "beat": 0,
+   "gfx": "dardanelles",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "between the Aegean and the Black Sea": 9.111,
+    "It stands at the mouth": 5.515,
+    "ships often had to wait": 17.729,
+    "the Dardanelles": 7.048,
+    "strong winds and currents": 13.06
+   }
+  },
+  {
+   "type": "voice",
+   "start": 2949.142,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/09.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-10-0",
+   "sid": "08-10-0",
+   "chapter": "08_troy",
+   "para": 10,
+   "start": 2976.039,
+   "dur": 15.063,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Ahhiyawa across the Aegean, Wilusa in the north-west of Anatolia, the Hittite Empire to the east",
+   "beat": 0,
+   "gfx": "ahhiyawa",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "king of the Ahhiyawa": 3.831,
+    "between the Hittites": 12.245,
+    "a quarrel over Wilusa": 10.764
+   }
+  },
+  {
+   "type": "voice",
+   "start": 2976.639,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/10.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-10-1",
+   "sid": "08-10-1",
+   "chapter": "08_troy",
+   "para": 10,
+   "start": 2991.102,
+   "dur": 15.677,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The east gate and tower of Troy VI",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-03-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-11-x",
+   "sid": "08-11-x",
+   "chapter": "08_troy",
+   "para": 11,
+   "start": 3006.779,
+   "dur": 39.624,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-03-1.jpg",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 3007.379,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/11.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-12-0",
+   "sid": "08-12-0",
+   "chapter": "08_troy",
+   "para": 12,
+   "start": 3046.403,
+   "dur": 5.527,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Visitors among the ruins of Troy today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 3047.003,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/12.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-12-1",
+   "sid": "08-12-1",
+   "chapter": "08_troy",
+   "para": 12,
+   "start": 3051.93,
+   "dur": 3.714,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The modern wooden horse at Troy",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The wooden horse",
+    "a modern replica at Troy"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-12-2",
+   "sid": "08-12-2",
+   "chapter": "08_troy",
+   "para": 12,
+   "start": 3055.644,
+   "dur": 20.218,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "A Late Bronze Age citadel with sloping stone walls on a low hill above a plain",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/10-03-0.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "clip_in": 3.0,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/10-03-0.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 3075.8619999999983,
+   "dur": 5.0,
+   "line1": "EPILOGUE",
+   "line2": "THE LEGENDS STILL WAITING",
+   "chapter": "09_finale",
+   "bg": {
+    "id": "09-02-x",
+    "grade": "warm",
+    "desc": "",
+    "clip": null,
+    "clip_from": 3133.836,
+    "clip_dur": 32.571
+   }
+  },
+  {
+   "type": "shot",
+   "id": "09-00-1",
+   "sid": "09-00-1",
+   "chapter": "09_finale",
+   "para": 0,
+   "start": 3080.462,
+   "dur": 26.984,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "sea",
+   "desc": "The flooded caldera of Santorini",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/07-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Santorini",
+    "often linked to Atlantis, without evidence"
+   ],
+   "move": "explore",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 3081.962,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/00.wav",
+   "chapter": "09_finale"
+  },
+  {
+   "type": "shot",
+   "id": "09-01-0",
+   "sid": "09-01-0",
+   "chapter": "09_finale",
+   "para": 1,
+   "start": 3107.446,
+   "dur": 26.39,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The ruins of the Minoan palace at Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/x-knossos.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 3108.046,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/01.wav",
+   "chapter": "09_finale"
+  },
+  {
+   "type": "shot",
+   "id": "09-02-x",
+   "sid": "09-02-x",
+   "chapter": "09_finale",
+   "para": 2,
+   "start": 3133.836,
+   "dur": 31.471,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/x-knossos.jpg",
+   "crop": [
+    0.19999999999999996,
+    0.04999999999999999,
+    1.0,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 3134.436,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/02.wav",
+   "chapter": "09_finale"
+  },
+  {
+   "type": "shot",
+   "id": "09-03-0",
+   "sid": "09-03-0",
+   "chapter": "09_finale",
+   "para": 3,
+   "start": 3165.307,
+   "dur": 6.255,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "An archaeologist's hands lifting a baked clay tablet with cuneiform signs out of burnt earth",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 2.0,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 3165.907,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/03.wav",
+   "chapter": "09_finale"
+  },
+  {
+   "type": "shot",
+   "id": "09-03-1",
+   "sid": "09-03-1",
+   "chapter": "09_finale",
+   "para": 3,
+   "start": 3171.562,
+   "dur": 6.354,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "dawn",
+   "desc": "Aerial push toward a low grassy mound near the coast at dawn",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_mound.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_mound.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-03-2",
+   "sid": "09-03-2",
+   "chapter": "09_finale",
+   "para": 3,
+   "start": 3177.916,
+   "dur": 6.0,
+   "kind": "card",
+   "size": "CARD",
+   "grade": "neutral",
+   "desc": "END",
+   "beat": 0,
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    1.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-04-0",
+   "sid": "09-04-0",
+   "chapter": "09_finale",
+   "para": 4,
+   "start": 3183.916,
+   "dur": 16.446,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 3.5,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 3184.516,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/04.wav",
+   "chapter": "09_finale"
+  }
+ ],
+ "engine": 2
+}

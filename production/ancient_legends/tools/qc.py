@@ -54,7 +54,7 @@ def main():
     # IMAGE + ZOOM
     for x in sh:
         if x.get('src') and x['kind'] in ('still', 'vid', 'photo', 'detail'):
-            key = os.path.splitext(os.path.basename(x['src']))[0]; r = review.get(key)
+            rel = os.path.relpath(os.path.abspath(x['src']), ROOT); key = os.path.splitext(rel if rel.startswith('..') else os.path.basename(x['src']))[0]; r = review.get(key)
             if not r or r.get('status') != 'VERIFIED': fails[x['id']].append(f'IMAGE not verified ({key})')
             if not x.get('focus'): fails[x['id']].append('ZOOM no subject point')
             npz = os.path.join(B, 'prep', x['id'].replace('#', '_') + '.npz')
@@ -63,7 +63,7 @@ def main():
                 if 'srcw' in z and int(z['srcw']) < 900: fails[x['id']].append(f"ZOOM low source resolution ({int(z['srcw'])} px across)")
         if x['kind'] == 'split':
             for sd in x['sides']:
-                key = os.path.splitext(os.path.basename(sd['src']))[0]
+                rel = os.path.relpath(os.path.abspath(sd['src']), ROOT); key = os.path.splitext(rel if rel.startswith('..') else os.path.basename(sd['src']))[0]
                 if review.get(key, {}).get('status') != 'VERIFIED': fails[x['id']].append(f'IMAGE split side not verified ({key})')
     # TEXT
     for sid, kind, t in texts:

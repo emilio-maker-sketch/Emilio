@@ -53,6 +53,9 @@ There was no Minotaur, of course. But there was a vast, maze-like palace on Cret
 > WS | slow push | photo | warm | | Horns of consecration on the palace of Knossos [q: Knossos horns of consecration] {at: The legend had grown wild}
 
 
+The Greeks of Crete never forgot the connection. Long after the palace had fallen, from the fifth century BC onwards, the city of Knossos struck silver coins stamped with a labyrinth, and some of them carried the Minotaur on the other side. The people living beside the ruins were proud to claim the maze as their own.
+> CU | slow push | photo | neutral | | A silver coin of Knossos with a labyrinth design [q: Knossos coin labyrinth] {LT: A coin of Knossos | silver, about 400 BC}
+
 Some historians wonder whether the myth also remembers power. In the legend, Athens must send its young people to Crete as tribute. In the age of the palaces, Crete was the dominant power of the Aegean, and the mainland Greeks were the lesser partners, until they took Knossos for themselves. It is impossible to prove. But it is a striking echo.
 > MS | slow push | photo | neutral | | Ancient Greek vase painting of Theseus and the Minotaur {src: ../lost_civilizations/build/photos/07-00-0.jpg} {at: In the legend, Athens}
 > MAP | static | map | map | | Crete and the Greek mainland, Knossos and Athens, across the Aegean {src: gfx/crete_athens} {at: In the age of the palaces}

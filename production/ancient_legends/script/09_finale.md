@@ -15,6 +15,10 @@ There is a lesson in that for how we read the past. The people who wrote these s
 > MS | slow push | photo | neutral | | Bust of Herodotus {src: build/photos/02-00-0.jpg} {at: Strabo and Herodotus}
 > CU | drift | photo | neutral | | The Tel Dan stele inscription, close view {src: build/photos/04-06-2.jpg} {at: The Bible preserved}
 
+Some of the old stories still wait for their proof. Ancient writers describe the tomb of Alexander the Great in Alexandria, where the emperor Augustus came to see the body of the conqueror and laid a golden crown on it. Roman emperors were still visiting the tomb in the third century AD. Then the records fall silent, and no one knows where it is today.
+> MS | slow push | photo | neutral | | Statue of the emperor Augustus [q: Augustus Prima Porta statue] {at: the emperor Augustus} {LT: Augustus | visited the tomb in 30 BC}
+> WS | slow push | photo | warm | | The modern city and harbour of Alexandria [q: Alexandria Egypt eastern harbour] {at: Then the records fall silent}
+
 That is why archaeologists still read the old texts carefully, and why they still dig. Somewhere, under a field, a hill, or the sea, the next legend is waiting to be proved true.
 > CU | slow push | vid | warm | | An archaeologist's hands lifting a baked clay tablet with cuneiform signs out of burnt earth {src: ../lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4} {in: 2.0} {at: That is why archaeologists}
 > EWS | slow push | vid | dawn | | Aerial push toward a low grassy mound near the coast at dawn {src: ../lost_civilizations/build/motion/vidiq/v_mound.mp4} {at: Somewhere, under a field}

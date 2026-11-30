@@ -42,7 +42,7 @@
   "grade": "neutral",
   "refs": [],
   "at": "Most scholars",
-  "src": "../lost_civilizations/build/photos/10-00-0.jpg",
+  "src": "../lost_civilizations/build/photos/10-00-0.png",
   "desc": "Ancient Greek vase painting of a scene from the Trojan War"
  },
  {
@@ -157,8 +157,9 @@
   "grade": "sea",
   "refs": [],
   "at": "A city that slid",
-  "src": "build/motion/clip_statue_seabed.mp4",
-  "desc": "A colossal granite statue lying on the seabed in murky green water, a diver's torch beam sweeping across it"
+  "clip_in": 1.0,
+  "src": "build/motion/clip_diver.mp4",
+  "desc": "A diver swimming over a fallen carved column on the seabed in green water"
  },
  {
   "id": "00-03-4",
@@ -305,13 +306,13 @@
   "chapter": "01_gate_to_hell",
   "para": 0,
   "idx": 4,
-  "kind": "vid",
+  "kind": "still",
   "size": "WS",
   "move": "slow push",
   "grade": "dawn",
   "refs": [],
   "at": "there was an opening",
-  "src": "build/motion/clip_cave_mouth.mp4",
+  "src": "build/gen/z_cave_mouth.png",
   "desc": "A dark rock opening at the foot of a hillside below a small stone temple, thin mist spilling out, ancient Roman Asia Minor"
  },
  {
@@ -440,15 +441,14 @@
   "chapter": "01_gate_to_hell",
   "para": 4,
   "idx": 1,
-  "kind": "vid",
+  "kind": "photo",
   "size": "WS",
-  "move": "slow push",
-  "grade": "dawn",
+  "move": "drift",
+  "grade": "warm",
   "refs": [],
   "at": "They sat on stone steps",
-  "clip_in": 1.5,
-  "src": "build/motion/clip_bull.mp4",
-  "desc": "Roman-era priests in long robes leading a white bull on a rope towards a steaming cave entrance at dawn"
+  "q": "Ploutonion Hierapolis steps seating",
+  "desc": "The stone seating steps above the sacred enclosure of the Plutonium at Hierapolis"
  },
  {
   "id": "01-05-0",
@@ -547,19 +547,33 @@
   "chapter": "01_gate_to_hell",
   "para": 7,
   "idx": 3,
-  "kind": "vid",
+  "kind": "still",
   "size": "WS",
   "move": "slow push",
   "grade": "dawn",
   "refs": [],
   "at": "And around the entrance",
-  "src": "build/motion/clip_bird.mp4",
+  "src": "build/gen/z_bird.png",
   "desc": "A small dead bird lying on pale stone at the edge of an ancient arena, wisps of mist drifting"
  },
  {
   "id": "01-08-0",
   "chapter": "01_gate_to_hell",
   "para": 8,
+  "idx": 0,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "The match with Strabo's account",
+  "q": "Hierapolis Plutonium arena seats",
+  "desc": "The arena and the grotto of the Plutonium at Hierapolis, wider view"
+ },
+ {
+  "id": "01-09-0",
+  "chapter": "01_gate_to_hell",
+  "para": 9,
   "idx": 0,
   "kind": "diagram",
   "size": "DIAGRAM",
@@ -571,9 +585,9 @@
   "desc": "Carbon dioxide at the Plutonium: up to 91 per cent in the grotto, a lethal layer near the floor at dawn"
  },
  {
-  "id": "01-08-1",
+  "id": "01-09-1",
   "chapter": "01_gate_to_hell",
-  "para": 8,
+  "para": 9,
   "idx": 1,
   "kind": "vid",
   "size": "WS",
@@ -586,9 +600,37 @@
   "desc": "White mist pooling over ancient stone steps at dawn, low sun rising"
  },
  {
-  "id": "01-09-0",
+  "id": "01-10-0",
   "chapter": "01_gate_to_hell",
-  "para": 9,
+  "para": 10,
+  "idx": 0,
+  "kind": "diagram",
+  "size": "DIAGRAM",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "Carbon dioxide has no colour",
+  "src": "gfx/co2_heavy",
+  "desc": "Carbon dioxide is heavier than air: it flows downhill and pools in hollows"
+ },
+ {
+  "id": "01-10-1",
+  "chapter": "01_gate_to_hell",
+  "para": 10,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "at": "What made Hierapolis special",
+  "q": "Hierapolis Temple of Apollo ruins",
+  "desc": "Ruins of the temple of Apollo at Hierapolis, above the Plutonium"
+ },
+ {
+  "id": "01-11-0",
+  "chapter": "01_gate_to_hell",
+  "para": 11,
   "idx": 0,
   "kind": "diagram",
   "size": "DIAGRAM",
@@ -600,25 +642,10 @@
   "desc": "Why the priests survived: a bull's head inside the gas layer, a standing priest's head above it"
  },
  {
-  "id": "01-09-1",
+  "id": "01-11-1",
   "chapter": "01_gate_to_hell",
-  "para": 9,
+  "para": 11,
   "idx": 1,
-  "kind": "vid",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "dawn",
-  "refs": [],
-  "at": "What Strabo saw",
-  "clip_in": 3.0,
-  "src": "build/motion/clip_bull.mp4",
-  "desc": "Roman-era priests in long robes standing upright beside a steaming cave entrance at dawn"
- },
- {
-  "id": "01-09-2",
-  "chapter": "01_gate_to_hell",
-  "para": 9,
-  "idx": 2,
   "kind": "photo",
   "size": "WS",
   "move": "drift",
@@ -678,43 +705,28 @@
   "chapter": "02_thonis_heracleion",
   "para": 1,
   "idx": 0,
-  "kind": "vid",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "gold",
-  "refs": [],
-  "at": "Other Greek writers",
-  "src": "build/motion/clip_port.mp4",
-  "desc": "A busy ancient Egyptian river port at the mouth of the Nile with temple pylons, palm trees and Greek merchant ships unloading jars, about 400 BC"
- },
- {
-  "id": "02-01-1",
-  "chapter": "02_thonis_heracleion",
-  "para": 1,
-  "idx": 1,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "For centuries",
-  "q": "Greek transport amphorae museum",
-  "desc": "Greek transport amphoras of the classical period in a museum"
+  "at": "and Menelaus sailed to Egypt",
+  "q": "Menelaus Helen vase painting Louvre",
+  "desc": "Ancient Greek vase painting of Menelaus and Helen"
  },
  {
   "id": "02-02-0",
   "chapter": "02_thonis_heracleion",
   "para": 2,
   "idx": 0,
-  "kind": "vid",
-  "size": "WS",
+  "kind": "photo",
+  "size": "MS",
   "move": "slow push",
-  "grade": "gold",
+  "grade": "neutral",
   "refs": [],
-  "at": "Grain, wine, oil",
-  "clip_in": 2.5,
-  "src": "build/motion/clip_port.mp4",
-  "desc": "A busy ancient Egyptian river port at the mouth of the Nile with temple pylons, palm trees and Greek merchant ships unloading jars"
+  "at": "Other Greek writers",
+  "q": "Greek merchant ship black-figure kylix British Museum",
+  "desc": "Ancient Greek vase painting of a merchant ship with a square sail"
  },
  {
   "id": "02-02-1",
@@ -726,14 +738,42 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "Every year, a great procession",
-  "q": "Osiris statue Late Period bronze",
-  "desc": "An Egyptian statue of Osiris"
+  "at": "For centuries",
+  "q": "Greek transport amphorae museum",
+  "desc": "Greek transport amphoras of the classical period in a museum"
  },
  {
   "id": "02-03-0",
   "chapter": "02_thonis_heracleion",
   "para": 3,
+  "idx": 0,
+  "kind": "photo",
+  "size": "EWS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Grain, wine, oil",
+  "q": "Nile Delta landscape palm trees canal",
+  "desc": "Palm groves and canals of the Nile delta"
+ },
+ {
+  "id": "02-03-1",
+  "chapter": "02_thonis_heracleion",
+  "para": 3,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Every year, a great procession",
+  "q": "Osiris statue Late Period bronze",
+  "desc": "An Egyptian statue of Osiris"
+ },
+ {
+  "id": "02-04-0",
+  "chapter": "02_thonis_heracleion",
+  "para": 4,
   "idx": 0,
   "kind": "photo",
   "size": "EWS",
@@ -745,9 +785,9 @@
   "desc": "The empty shoreline of Aboukir Bay in Egypt today"
  },
  {
-  "id": "02-03-1",
+  "id": "02-04-1",
   "chapter": "02_thonis_heracleion",
-  "para": 3,
+  "para": 4,
   "idx": 1,
   "kind": "photo",
   "size": "CU",
@@ -759,9 +799,9 @@
   "desc": "An early printed edition of Herodotus' Histories"
  },
  {
-  "id": "02-03-2",
+  "id": "02-04-2",
   "chapter": "02_thonis_heracleion",
-  "para": 3,
+  "para": 4,
   "idx": 2,
   "kind": "photo",
   "size": "CU",
@@ -773,9 +813,9 @@
   "desc": "A medieval Greek manuscript of Herodotus"
  },
  {
-  "id": "02-04-0",
+  "id": "02-05-0",
   "chapter": "02_thonis_heracleion",
-  "para": 4,
+  "para": 5,
   "idx": 0,
   "kind": "vid",
   "size": "WS",
@@ -787,9 +827,9 @@
   "desc": "A diver with a torch swimming slowly over the sandy seabed towards the dark outline of a fallen stone wall, green water"
  },
  {
-  "id": "02-04-1",
+  "id": "02-05-1",
   "chapter": "02_thonis_heracleion",
-  "para": 4,
+  "para": 5,
   "idx": 1,
   "kind": "map",
   "size": "MAP",
@@ -801,9 +841,27 @@
   "desc": "Heracleion on the floor of Aboukir Bay, about 6.5 km offshore"
  },
  {
-  "id": "02-05-0",
+  "id": "02-06-0",
   "chapter": "02_thonis_heracleion",
-  "para": 5,
+  "para": 6,
+  "idx": 0,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Battle of the Nile",
+   "1 August 1798"
+  ],
+  "at": "On the first of August 1798",
+  "q": "Battle of the Nile L'Orient explosion painting",
+  "desc": "Painting of the destruction of L'Orient at the Battle of the Nile, 1798"
+ },
+ {
+  "id": "02-07-0",
+  "chapter": "02_thonis_heracleion",
+  "para": 7,
   "idx": 0,
   "kind": "diagram",
   "size": "DIAGRAM",
@@ -815,9 +873,9 @@
   "desc": "Searching the bay: magnetometer and sonar surveys before any diving"
  },
  {
-  "id": "02-05-1",
+  "id": "02-07-1",
   "chapter": "02_thonis_heracleion",
-  "para": 5,
+  "para": 7,
   "idx": 1,
   "kind": "vid",
   "size": "WS",
@@ -830,23 +888,23 @@
   "desc": "A diver with a torch swimming slowly over the sandy seabed towards the dark outline of a fallen stone wall"
  },
  {
-  "id": "02-06-0",
+  "id": "02-08-0",
   "chapter": "02_thonis_heracleion",
-  "para": 6,
+  "para": 8,
   "idx": 0,
-  "kind": "vid",
-  "size": "WS",
+  "kind": "photo",
+  "size": "MS",
   "move": "slow push",
-  "grade": "sea",
+  "grade": "neutral",
   "refs": [],
-  "at": "What came out",
-  "src": "build/motion/clip_statue_seabed.mp4",
-  "desc": "A colossal granite statue lying on the seabed in murky green water, a diver's torch beam sweeping across it"
+  "at": "Colossal red granite statues",
+  "q": "Heracleion colossal statue king red granite",
+  "desc": "Colossal red granite statue of a Ptolemaic king raised from Thonis-Heracleion, on display"
  },
  {
-  "id": "02-06-1",
+  "id": "02-08-1",
   "chapter": "02_thonis_heracleion",
-  "para": 6,
+  "para": 8,
   "idx": 1,
   "kind": "photo",
   "size": "MS",
@@ -862,9 +920,9 @@
   "desc": "The colossal statue of Hapy raised from Thonis-Heracleion, on display"
  },
  {
-  "id": "02-06-2",
+  "id": "02-08-2",
   "chapter": "02_thonis_heracleion",
-  "para": 6,
+  "para": 8,
   "idx": 2,
   "kind": "photo",
   "size": "CU",
@@ -876,9 +934,9 @@
   "desc": "Objects recovered from Thonis-Heracleion on display"
  },
  {
-  "id": "02-06-3",
+  "id": "02-08-3",
   "chapter": "02_thonis_heracleion",
-  "para": 6,
+  "para": 8,
   "idx": 3,
   "kind": "diagram",
   "size": "PILLS",
@@ -890,9 +948,9 @@
   "desc": "Finds from Heracleion: colossal statues, a temple of Amun, gold coins, dozens of shipwrecks, hundreds of anchors"
  },
  {
-  "id": "02-07-0",
+  "id": "02-09-0",
   "chapter": "02_thonis_heracleion",
-  "para": 7,
+  "para": 9,
   "idx": 0,
   "kind": "photo",
   "size": "MS",
@@ -908,9 +966,9 @@
   "desc": "The stele of Thonis-Heracleion, black granite, 380 BC"
  },
  {
-  "id": "02-07-1",
+  "id": "02-09-1",
   "chapter": "02_thonis_heracleion",
-  "para": 7,
+  "para": 9,
   "idx": 1,
   "kind": "photo",
   "size": "CU",
@@ -926,9 +984,9 @@
   "desc": "The Naukratis stele of Nectanebo I in the Egyptian Museum, Cairo"
  },
  {
-  "id": "02-07-2",
+  "id": "02-09-2",
   "chapter": "02_thonis_heracleion",
-  "para": 7,
+  "para": 9,
   "idx": 2,
   "kind": "diagram",
   "size": "PILLS",
@@ -940,9 +998,37 @@
   "desc": "Thonis = Heracleion: the Egyptian and the Greek name of one city"
  },
  {
-  "id": "02-08-0",
+  "id": "02-10-0",
   "chapter": "02_thonis_heracleion",
-  "para": 8,
+  "para": 10,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "sea",
+  "refs": [],
+  "at": "Among the wrecks of Heracleion",
+  "src": "build/gen/z_wreck.png",
+  "desc": "The dark wooden hull of an ancient Egyptian ship half buried in sand on the seabed, a diver's torch moving along its planks"
+ },
+ {
+  "id": "02-10-1",
+  "chapter": "02_thonis_heracleion",
+  "para": 10,
+  "idx": 1,
+  "kind": "diagram",
+  "size": "DIAGRAM",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "He described a strange kind",
+  "src": "gfx/baris",
+  "desc": "Herodotus' Nile boat: short planks laid like brickwork, a rudder through the keel"
+ },
+ {
+  "id": "02-11-0",
+  "chapter": "02_thonis_heracleion",
+  "para": 11,
   "idx": 0,
   "kind": "vid",
   "size": "WS",
@@ -954,9 +1040,9 @@
   "desc": "Shallow sea water slowly flooding across the stone courtyard of an abandoned Egyptian temple, columns half submerged, grey sky"
  },
  {
-  "id": "02-08-1",
+  "id": "02-11-1",
   "chapter": "02_thonis_heracleion",
-  "para": 8,
+  "para": 11,
   "idx": 1,
   "kind": "photo",
   "size": "WS",
@@ -972,24 +1058,23 @@
   "desc": "Columns and ruins of ancient Alexandria"
  },
  {
-  "id": "02-08-2",
+  "id": "02-11-2",
   "chapter": "02_thonis_heracleion",
-  "para": 8,
+  "para": 11,
   "idx": 2,
-  "kind": "vid",
-  "size": "WS",
+  "kind": "photo",
+  "size": "EWS",
   "move": "slow push",
   "grade": "sea",
   "refs": [],
   "at": "By the eighth century",
-  "clip_in": 3.0,
-  "src": "build/motion/clip_statue_seabed.mp4",
-  "desc": "A colossal granite statue lying on the seabed in murky green water"
+  "q": "Aboukir Bay sea coast",
+  "desc": "The sea over Aboukir Bay, off the Nile delta coast"
  },
  {
-  "id": "02-09-0",
+  "id": "02-12-0",
   "chapter": "02_thonis_heracleion",
-  "para": 9,
+  "para": 12,
   "idx": 0,
   "kind": "photo",
   "size": "MS",
@@ -1001,9 +1086,9 @@
   "desc": "Ancient Greek vase painting of Paris and Helen"
  },
  {
-  "id": "02-09-1",
+  "id": "02-12-1",
   "chapter": "02_thonis_heracleion",
-  "para": 9,
+  "para": 12,
   "idx": 1,
   "kind": "photo",
   "size": "EWS",
@@ -1015,9 +1100,9 @@
   "desc": "Fishing boats on the water off Aboukir, Egypt"
  },
  {
-  "id": "02-10-0",
+  "id": "02-13-0",
   "chapter": "02_thonis_heracleion",
-  "para": 10,
+  "para": 13,
   "idx": 0,
   "kind": "photo",
   "size": "MS",
@@ -1212,6 +1297,20 @@
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Almost every great kurgan",
+  "q": "Scythian kurgan Ukraine",
+  "desc": "A large Scythian kurgan in southern Ukraine"
+ },
+ {
+  "id": "03-06-0",
+  "chapter": "03_scythian_kings",
+  "para": 6,
+  "idx": 0,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
   "grade": "neutral",
   "refs": [],
   "lt": [
@@ -1223,9 +1322,9 @@
   "desc": "The Pazyryk felt hanging of a horseman, Hermitage Museum"
  },
  {
-  "id": "03-05-1",
+  "id": "03-06-1",
   "chapter": "03_scythian_kings",
-  "para": 5,
+  "para": 6,
   "idx": 1,
   "kind": "photo",
   "size": "MS",
@@ -1241,9 +1340,9 @@
   "desc": "The Pazyryk carpet, the oldest known pile carpet"
  },
  {
-  "id": "03-05-2",
+  "id": "03-06-2",
   "chapter": "03_scythian_kings",
-  "para": 5,
+  "para": 6,
   "idx": 2,
   "kind": "photo",
   "size": "MS",
@@ -1255,9 +1354,23 @@
   "desc": "Tattoo drawing of the Pazyryk chief"
  },
  {
-  "id": "03-06-0",
+  "id": "03-07-0",
   "chapter": "03_scythian_kings",
-  "para": 6,
+  "para": 7,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The chieftain himself",
+  "q": "Pazyryk saddle Hermitage",
+  "desc": "Pazyryk felt saddle cover or horse harness with animal designs, Hermitage"
+ },
+ {
+  "id": "03-08-0",
+  "chapter": "03_scythian_kings",
+  "para": 8,
   "idx": 0,
   "kind": "photo",
   "size": "EWS",
@@ -1273,9 +1386,9 @@
   "desc": "The high Ukok plateau in the Altai Mountains"
  },
  {
-  "id": "03-06-1",
+  "id": "03-08-1",
   "chapter": "03_scythian_kings",
-  "para": 6,
+  "para": 8,
   "idx": 1,
   "kind": "photo",
   "size": "MS",
@@ -1287,9 +1400,9 @@
   "desc": "Reconstruction of the tattoos of the Pazyryk Ice Maiden"
  },
  {
-  "id": "03-07-0",
+  "id": "03-09-0",
   "chapter": "03_scythian_kings",
-  "para": 7,
+  "para": 9,
   "idx": 0,
   "kind": "diagram",
   "size": "DIAGRAM",
@@ -1301,9 +1414,9 @@
   "desc": "Pazyryk tomb 2: a frame of six poles over a cauldron of stones, with charred hemp seeds"
  },
  {
-  "id": "03-07-1",
+  "id": "03-09-1",
   "chapter": "03_scythian_kings",
-  "para": 7,
+  "para": 9,
   "idx": 1,
   "kind": "vid",
   "size": "WS",
@@ -1316,9 +1429,9 @@
   "desc": "Inside a small dark felt tent, smoke rising from hot stones glowing in a bronze cauldron"
  },
  {
-  "id": "03-08-0",
+  "id": "03-10-0",
   "chapter": "03_scythian_kings",
-  "para": 8,
+  "para": 10,
   "idx": 0,
   "kind": "vid",
   "size": "EWS",
@@ -1331,9 +1444,9 @@
   "desc": "An enormous grass-covered burial mound rising from the flat steppe at dawn"
  },
  {
-  "id": "03-08-1",
+  "id": "03-10-1",
   "chapter": "03_scythian_kings",
-  "para": 8,
+  "para": 10,
   "idx": 1,
   "kind": "photo",
   "size": "CU",
@@ -1349,9 +1462,9 @@
   "desc": "Gold animal-style objects from the Arzhan 2 royal burial"
  },
  {
-  "id": "03-09-0",
+  "id": "03-11-0",
   "chapter": "03_scythian_kings",
-  "para": 9,
+  "para": 11,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -1367,9 +1480,9 @@
   "desc": "The Scythian gold pectoral from Tovsta Mohyla"
  },
  {
-  "id": "03-09-1",
+  "id": "03-11-1",
   "chapter": "03_scythian_kings",
-  "para": 9,
+  "para": 11,
   "idx": 1,
   "kind": "photo",
   "size": "CU",
@@ -1381,9 +1494,37 @@
   "desc": "Detail of the Tovsta Mohyla pectoral: two men sewing a sheepskin shirt"
  },
  {
-  "id": "03-10-0",
+  "id": "03-12-0",
   "chapter": "03_scythian_kings",
-  "para": 10,
+  "para": 12,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "descendants, he said, of the Amazons",
+  "q": "Amazon Scythian dress vase painting",
+  "desc": "Ancient Greek vase painting of an Amazon in Scythian dress with a bow"
+ },
+ {
+  "id": "03-12-1",
+  "chapter": "03_scythian_kings",
+  "para": 12,
+  "idx": 1,
+  "kind": "still",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Archaeologists working in the steppe",
+  "src": "build/gen/z_warrior_grave.png",
+  "desc": "An archaeologist's hands brushing earth from a bronze arrowhead and a bow fitting beside a skeleton in a steppe grave"
+ },
+ {
+  "id": "03-13-0",
+  "chapter": "03_scythian_kings",
+  "para": 13,
   "idx": 0,
   "kind": "diagram",
   "size": "PILLS",
@@ -1395,9 +1536,9 @@
   "desc": "Confirmed: great mounds, horses and servants in royal graves, gold, the hemp tent. Not yet found: a ring of fifty stuffed horsemen"
  },
  {
-  "id": "03-10-1",
+  "id": "03-13-1",
   "chapter": "03_scythian_kings",
-  "para": 10,
+  "para": 13,
   "idx": 1,
   "kind": "vid",
   "size": "WS",
@@ -1576,6 +1717,20 @@
   "chapter": "04_house_of_david",
   "para": 5,
   "idx": 0,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Their scribes wrote on papyrus",
+  "q": "Elephantine papyrus Aramaic",
+  "desc": "A fragment of an ancient papyrus with Hebrew or Aramaic writing"
+ },
+ {
+  "id": "04-06-0",
+  "chapter": "04_house_of_david",
+  "para": 6,
+  "idx": 0,
   "kind": "map",
   "size": "MAP",
   "move": "static",
@@ -1585,9 +1740,9 @@
   "desc": "Tel Dan in the far north of Israel, below Mount Hermon"
  },
  {
-  "id": "04-05-1",
+  "id": "04-06-1",
   "chapter": "04_house_of_david",
-  "para": 5,
+  "para": 6,
   "idx": 1,
   "kind": "photo",
   "size": "WS",
@@ -1603,23 +1758,9 @@
   "desc": "The excavations of Tel Dan"
  },
  {
-  "id": "04-05-2",
+  "id": "04-07-0",
   "chapter": "04_house_of_david",
-  "para": 5,
-  "idx": 2,
-  "kind": "vid",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "warm",
-  "refs": [],
-  "at": "a member of the archaeologist",
-  "src": "build/motion/clip_basalt.mp4",
-  "desc": "A hand brushing dust from a fragment of dark basalt with carved letters, set in an old stone wall, evening light"
- },
- {
-  "id": "04-06-0",
-  "chapter": "04_house_of_david",
-  "para": 6,
+  "para": 7,
   "idx": 0,
   "kind": "photo",
   "size": "MS",
@@ -1635,9 +1776,9 @@
   "desc": "The Tel Dan stele in the Israel Museum"
  },
  {
-  "id": "04-06-1",
+  "id": "04-07-1",
   "chapter": "04_house_of_david",
-  "para": 6,
+  "para": 7,
   "idx": 1,
   "kind": "map",
   "size": "MAP",
@@ -1649,9 +1790,9 @@
   "desc": "Aram-Damascus, Israel and Judah in the ninth century BC"
  },
  {
-  "id": "04-06-2",
+  "id": "04-07-2",
   "chapter": "04_house_of_david",
-  "para": 6,
+  "para": 7,
   "idx": 2,
   "kind": "photo",
   "size": "CU",
@@ -1663,9 +1804,9 @@
   "desc": "The Tel Dan stele inscription, close view"
  },
  {
-  "id": "04-07-0",
+  "id": "04-08-0",
   "chapter": "04_house_of_david",
-  "para": 7,
+  "para": 8,
   "idx": 0,
   "kind": "photo",
   "size": "MS",
@@ -1681,9 +1822,9 @@
   "desc": "The Black Obelisk of Shalmaneser III in the British Museum"
  },
  {
-  "id": "04-08-0",
+  "id": "04-09-0",
   "chapter": "04_house_of_david",
-  "para": 8,
+  "para": 9,
   "idx": 0,
   "kind": "diagram",
   "size": "DIAGRAM",
@@ -1695,9 +1836,9 @@
   "desc": "The six letters, beit David, House of David"
  },
  {
-  "id": "04-08-1",
+  "id": "04-09-1",
   "chapter": "04_house_of_david",
-  "para": 8,
+  "para": 9,
   "idx": 1,
   "kind": "photo",
   "size": "MS",
@@ -1709,9 +1850,9 @@
   "desc": "The Tel Dan stele from a second angle, Israel Museum"
  },
  {
-  "id": "04-09-0",
+  "id": "04-10-0",
   "chapter": "04_house_of_david",
-  "para": 9,
+  "para": 10,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -1727,9 +1868,41 @@
   "desc": "The Mesha Stele in the Louvre"
  },
  {
-  "id": "04-10-0",
+  "id": "04-11-0",
   "chapter": "04_house_of_david",
-  "para": 10,
+  "para": 11,
+  "idx": 0,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "The City of David",
+   "Jerusalem"
+  ],
+  "at": "In Jerusalem itself",
+  "q": "City of David excavations Jerusalem stepped stone structure",
+  "desc": "Excavations in the City of David, Jerusalem"
+ },
+ {
+  "id": "04-11-1",
+  "chapter": "04_house_of_david",
+  "para": 11,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "A fortified town of the tenth century",
+  "q": "Khirbet Qeiyafa",
+  "desc": "The fortified site of Khirbet Qeiyafa"
+ },
+ {
+  "id": "04-12-0",
+  "chapter": "04_house_of_david",
+  "para": 12,
   "idx": 0,
   "kind": "diagram",
   "size": "PILLS",
@@ -1741,9 +1914,9 @@
   "desc": "What the stele shows: a dynasty called the House of David, by the 9th century BC. What it does not show: the stories of David's life"
  },
  {
-  "id": "04-10-1",
+  "id": "04-12-1",
   "chapter": "04_house_of_david",
-  "para": 10,
+  "para": 12,
   "idx": 1,
   "kind": "photo",
   "size": "MS",
@@ -1753,6 +1926,38 @@
   "at": "The founder that some",
   "src": "build/photos/04-00-2.jpg",
   "desc": "Medieval illumination of King David playing the harp"
+ },
+ {
+  "id": "04-13-0",
+  "chapter": "04_house_of_david",
+  "para": 13,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Sennacherib's prism",
+   "Assyrian, about 690 BC"
+  ],
+  "at": "Assyrian records describe",
+  "q": "Taylor Prism Sennacherib",
+  "desc": "The Taylor Prism of Sennacherib"
+ },
+ {
+  "id": "04-13-1",
+  "chapter": "04_house_of_david",
+  "para": 13,
+  "idx": 1,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "And in 2015",
+  "q": "Hezekiah bulla seal impression",
+  "desc": "The clay seal impression of King Hezekiah"
  },
  {
   "id": "05-00-0",
@@ -2049,6 +2254,20 @@
   "chapter": "05_hittites",
   "para": 7,
   "idx": 0,
+  "kind": "diagram",
+  "size": "PILLS",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "Hittite turned out to be",
+  "src": "gfx/hittite_oldest",
+  "desc": "The oldest written Indo-European language: Hittite, from about 1650 BC"
+ },
+ {
+  "id": "05-08-0",
+  "chapter": "05_hittites",
+  "para": 8,
+  "idx": 0,
   "kind": "map",
   "size": "MAP",
   "move": "static",
@@ -2059,9 +2278,9 @@
   "desc": "The Hittite Empire at its height, about 1300 BC, from Anatolia into Syria"
  },
  {
-  "id": "05-07-1",
+  "id": "05-08-1",
   "chapter": "05_hittites",
-  "para": 7,
+  "para": 8,
   "idx": 1,
   "kind": "still",
   "size": "EWS",
@@ -2077,9 +2296,9 @@
   "desc": "Hundreds of Bronze Age Hittite war chariots, each with three men, charging across a dusty plain towards an Egyptian army camp, 1274 BC"
  },
  {
-  "id": "05-08-0",
+  "id": "05-09-0",
   "chapter": "05_hittites",
-  "para": 8,
+  "para": 9,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -2091,9 +2310,9 @@
   "desc": "Relief of Ramesses II in his chariot at the Battle of Kadesh"
  },
  {
-  "id": "05-08-1",
+  "id": "05-09-1",
   "chapter": "05_hittites",
-  "para": 8,
+  "para": 9,
   "idx": 1,
   "kind": "photo",
   "size": "WS",
@@ -2109,9 +2328,9 @@
   "desc": "The rock sanctuary of Yazılıkaya near Hattusa, with carved gods"
  },
  {
-  "id": "05-09-0",
+  "id": "05-10-0",
   "chapter": "05_hittites",
-  "para": 9,
+  "para": 10,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -2123,9 +2342,9 @@
   "desc": "The reconstructed section of the walls of Hattusa"
  },
  {
-  "id": "05-09-1",
+  "id": "05-10-1",
   "chapter": "05_hittites",
-  "para": 9,
+  "para": 10,
   "idx": 1,
   "kind": "photo",
   "size": "WS",
@@ -2141,9 +2360,9 @@
   "desc": "A Syro-Hittite relief from Carchemish"
  },
  {
-  "id": "05-09-2",
+  "id": "05-10-2",
   "chapter": "05_hittites",
-  "para": 9,
+  "para": 10,
   "idx": 2,
   "kind": "photo",
   "size": "WS",
@@ -2153,6 +2372,53 @@
   "at": "It had simply been",
   "src": "../lost_civilizations/build/photos/09-05-2.jpg",
   "desc": "The ruins of the Great Temple at Hattusa"
+ },
+ {
+  "id": "05-11-0",
+  "chapter": "05_hittites",
+  "para": 11,
+  "idx": 0,
+  "kind": "vid",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "dusk",
+  "refs": [],
+  "at": "At Hattusa itself",
+  "clip_in": 2.0,
+  "src": "../lost_civilizations/build/clips/09-05-0.mp4",
+  "desc": "A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills"
+ },
+ {
+  "id": "05-12-0",
+  "chapter": "05_hittites",
+  "para": 12,
+  "idx": 0,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "excavated just before the First World War",
+  "q": "Carchemish excavation 1911 Lawrence Woolley",
+  "desc": "Excavations at Carchemish, early 20th century"
+ },
+ {
+  "id": "05-12-1",
+  "chapter": "05_hittites",
+  "para": 12,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "T. E. Lawrence",
+   "at Carchemish, 1911 to 1914"
+  ],
+  "at": "Among the young archaeologists",
+  "q": "T. E. Lawrence 1910s photograph",
+  "desc": "T. E. Lawrence as a young man"
  },
  {
   "id": "06-00-0",
@@ -2282,6 +2548,20 @@
   "chapter": "06_labyrinth",
   "para": 3,
   "idx": 0,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "at": "The hill itself turned out",
+  "q": "Knossos palace view hills",
+  "desc": "The palace of Knossos and the hills of central Crete"
+ },
+ {
+  "id": "06-04-0",
+  "chapter": "06_labyrinth",
+  "para": 4,
+  "idx": 0,
   "kind": "vid",
   "size": "EWS",
   "move": "slow push",
@@ -2296,9 +2576,9 @@
   "desc": "A great Bronze Age palace complex of several storeys with red columns and light wells on a green hill on Crete"
  },
  {
-  "id": "06-03-1",
+  "id": "06-04-1",
   "chapter": "06_labyrinth",
-  "para": 3,
+  "para": 4,
   "idx": 1,
   "kind": "photo",
   "size": "WS",
@@ -2310,9 +2590,9 @@
   "desc": "The grand staircase of the palace of Knossos"
  },
  {
-  "id": "06-03-2",
+  "id": "06-04-2",
   "chapter": "06_labyrinth",
-  "para": 3,
+  "para": 4,
   "idx": 2,
   "kind": "photo",
   "size": "WS",
@@ -2324,9 +2604,9 @@
   "desc": "The palace of Knossos with its reconstructed north entrance"
  },
  {
-  "id": "06-04-0",
+  "id": "06-05-0",
   "chapter": "06_labyrinth",
-  "para": 4,
+  "para": 5,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -2338,9 +2618,9 @@
   "desc": "Evans' reconstructed red columns at the palace of Knossos"
  },
  {
-  "id": "06-05-0",
+  "id": "06-06-0",
   "chapter": "06_labyrinth",
-  "para": 5,
+  "para": 6,
   "idx": 0,
   "kind": "photo",
   "size": "MS",
@@ -2356,9 +2636,9 @@
   "desc": "The Bull-Leaping Fresco from Knossos"
  },
  {
-  "id": "06-05-1",
+  "id": "06-06-1",
   "chapter": "06_labyrinth",
-  "para": 5,
+  "para": 6,
   "idx": 1,
   "kind": "photo",
   "size": "MS",
@@ -2370,9 +2650,9 @@
   "desc": "The bull's head rhyton from Knossos, Heraklion Archaeological Museum"
  },
  {
-  "id": "06-05-2",
+  "id": "06-06-2",
   "chapter": "06_labyrinth",
-  "para": 5,
+  "para": 6,
   "idx": 2,
   "kind": "still",
   "size": "WS",
@@ -2384,9 +2664,9 @@
   "desc": "A young athlete somersaulting over the back of a charging bull in a paved palace courtyard, spectators on balconies, Bronze Age Crete"
  },
  {
-  "id": "06-05-3",
+  "id": "06-06-3",
   "chapter": "06_labyrinth",
-  "para": 5,
+  "para": 6,
   "idx": 3,
   "kind": "photo",
   "size": "MS",
@@ -2398,9 +2678,9 @@
   "desc": "The Prince of the Lilies fresco from Knossos"
  },
  {
-  "id": "06-06-0",
+  "id": "06-07-0",
   "chapter": "06_labyrinth",
-  "para": 6,
+  "para": 7,
   "idx": 0,
   "kind": "photo",
   "size": "MS",
@@ -2416,9 +2696,9 @@
   "desc": "Egyptian tomb painting of Keftiu envoys from the tomb of Rekhmire"
  },
  {
-  "id": "06-06-1",
+  "id": "06-07-1",
   "chapter": "06_labyrinth",
-  "para": 6,
+  "para": 7,
   "idx": 1,
   "kind": "photo",
   "size": "CU",
@@ -2430,9 +2710,41 @@
   "desc": "A Linear A clay tablet"
  },
  {
-  "id": "06-07-0",
+  "id": "06-08-0",
   "chapter": "06_labyrinth",
-  "para": 7,
+  "para": 8,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "ash",
+  "refs": [],
+  "lt": [
+   "The eruption of Thera",
+   "about 1600 BC"
+  ],
+  "at": "Around 1600 BC",
+  "src": "../lost_civilizations/build/gen/z_07-05-2.png",
+  "desc": "A huge volcanic eruption column rising from an island in the Aegean Sea, ash cloud over dark water"
+ },
+ {
+  "id": "06-08-1",
+  "chapter": "06_labyrinth",
+  "para": 8,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "neutral",
+  "refs": [],
+  "at": "burying the Minoan town",
+  "src": "../lost_civilizations/build/photos/07-05-1.jpg",
+  "desc": "Excavated houses at Akrotiri under the protective roof"
+ },
+ {
+  "id": "06-09-0",
+  "chapter": "06_labyrinth",
+  "para": 9,
   "idx": 0,
   "kind": "photo",
   "size": "CU",
@@ -2448,9 +2760,9 @@
   "desc": "A Minoan gold double axe, labrys"
  },
  {
-  "id": "06-07-1",
+  "id": "06-09-1",
   "chapter": "06_labyrinth",
-  "para": 7,
+  "para": 9,
   "idx": 1,
   "kind": "photo",
   "size": "CU",
@@ -2466,9 +2778,9 @@
   "desc": "A Linear B tablet from Knossos"
  },
  {
-  "id": "06-07-2",
+  "id": "06-09-2",
   "chapter": "06_labyrinth",
-  "para": 7,
+  "para": 9,
   "idx": 2,
   "kind": "diagram",
   "size": "DIAGRAM",
@@ -2480,9 +2792,23 @@
   "desc": "Knossos tablet Gg 702: da-pu-ri-to-jo po-ti-ni-ja, to the Mistress of the Labyrinth, honey"
  },
  {
-  "id": "06-08-0",
+  "id": "06-10-0",
   "chapter": "06_labyrinth",
-  "para": 8,
+  "para": 10,
+  "idx": 0,
+  "kind": "diagram",
+  "size": "PILLS",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "around a hundred thousand",
+  "src": "gfx/knossos_sheep",
+  "desc": "Knossos tablets: around 100,000 sheep counted for the palace wool industry"
+ },
+ {
+  "id": "06-11-0",
+  "chapter": "06_labyrinth",
+  "para": 11,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -2498,9 +2824,9 @@
   "desc": "The ruins of the Minoan palace at Knossos"
  },
  {
-  "id": "06-08-1",
+  "id": "06-11-1",
   "chapter": "06_labyrinth",
-  "para": 8,
+  "para": 11,
   "idx": 1,
   "kind": "photo",
   "size": "CU",
@@ -2512,9 +2838,9 @@
   "desc": "The Dolphin Fresco at Knossos"
  },
  {
-  "id": "06-08-2",
+  "id": "06-11-2",
   "chapter": "06_labyrinth",
-  "para": 8,
+  "para": 11,
   "idx": 2,
   "kind": "photo",
   "size": "WS",
@@ -2526,9 +2852,9 @@
   "desc": "Horns of consecration on the palace of Knossos"
  },
  {
-  "id": "06-09-0",
+  "id": "06-12-0",
   "chapter": "06_labyrinth",
-  "para": 9,
+  "para": 12,
   "idx": 0,
   "kind": "photo",
   "size": "MS",
@@ -2540,9 +2866,9 @@
   "desc": "Ancient Greek vase painting of Theseus and the Minotaur"
  },
  {
-  "id": "06-09-1",
+  "id": "06-12-1",
   "chapter": "06_labyrinth",
-  "para": 9,
+  "para": 12,
   "idx": 1,
   "kind": "map",
   "size": "MAP",
@@ -2932,6 +3258,39 @@
   "chapter": "07_mycenae",
   "para": 10,
   "idx": 0,
+  "kind": "vid",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "Pylos burned",
+  "clip_in": 1.4,
+  "src": "../lost_civilizations/build/motion/vidiq/v_roof_fire.mp4",
+  "desc": "Flames consuming the wooden roof beams of a stone house at night"
+ },
+ {
+  "id": "07-10-1",
+  "chapter": "07_mycenae",
+  "para": 10,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Homer",
+   "Roman copy of a Greek portrait"
+  ],
+  "at": "until Homer's poems",
+  "q": "Homer bust British Museum",
+  "desc": "Ancient bust of Homer"
+ },
+ {
+  "id": "07-11-0",
+  "chapter": "07_mycenae",
+  "para": 11,
+  "idx": 0,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -3044,6 +3403,42 @@
   "para": 2,
   "idx": 0,
   "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Alexander the Great",
+   "visited Troy in 334 BC"
+  ],
+  "at": "Alexander the Great stopped",
+  "q": "Alexander the Great bust Pella",
+  "desc": "Bust of Alexander the Great"
+ },
+ {
+  "id": "08-02-1",
+  "chapter": "08_troy",
+  "para": 2,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "Roman Ilium",
+   "Troy IX"
+  ],
+  "at": "The Romans, who believed",
+  "q": "Troy odeon Roman Ilion",
+  "desc": "The Roman odeon at Troy"
+ },
+ {
+  "id": "08-03-0",
+  "chapter": "08_troy",
+  "para": 3,
+  "idx": 0,
+  "kind": "photo",
   "size": "WS",
   "move": "drift",
   "grade": "warm",
@@ -3053,9 +3448,9 @@
   "desc": "The mound of Hisarlık, site of Troy"
  },
  {
-  "id": "08-02-1",
+  "id": "08-03-1",
   "chapter": "08_troy",
-  "para": 2,
+  "para": 3,
   "idx": 1,
   "kind": "photo",
   "size": "CU",
@@ -3067,9 +3462,9 @@
   "desc": "Portrait of Heinrich Schliemann"
  },
  {
-  "id": "08-03-0",
+  "id": "08-04-0",
   "chapter": "08_troy",
-  "para": 3,
+  "para": 4,
   "idx": 0,
   "kind": "vid",
   "size": "WS",
@@ -3082,9 +3477,9 @@
   "desc": "Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s"
  },
  {
-  "id": "08-03-1",
+  "id": "08-04-1",
   "chapter": "08_troy",
-  "para": 3,
+  "para": 4,
   "idx": 1,
   "kind": "diagram",
   "size": "DIAGRAM",
@@ -3096,9 +3491,9 @@
   "desc": "The layers of Troy, from Troy I, about 3000 BC, to Troy IX, Roman Ilion"
  },
  {
-  "id": "08-03-2",
+  "id": "08-04-2",
   "chapter": "08_troy",
-  "para": 3,
+  "para": 4,
   "idx": 2,
   "kind": "photo",
   "size": "MS",
@@ -3114,9 +3509,9 @@
   "desc": "Sophia Schliemann wearing the jewels of Priam's Treasure"
  },
  {
-  "id": "08-04-0",
+  "id": "08-05-0",
   "chapter": "08_troy",
-  "para": 4,
+  "para": 5,
   "idx": 0,
   "kind": "photo",
   "size": "MS",
@@ -3132,9 +3527,9 @@
   "desc": "Gold jewellery of Priam's Treasure in the Pushkin Museum, Moscow"
  },
  {
-  "id": "08-05-0",
+  "id": "08-06-0",
   "chapter": "08_troy",
-  "para": 5,
+  "para": 6,
   "idx": 0,
   "kind": "diagram",
   "size": "PILLS",
@@ -3146,9 +3541,9 @@
   "desc": "Priam's Treasure: Troy II, about 2400 BC. Homer's Troy: Troy VI and VIIa, about 1700 to 1180 BC"
  },
  {
-  "id": "08-05-1",
+  "id": "08-06-1",
   "chapter": "08_troy",
-  "para": 5,
+  "para": 6,
   "idx": 1,
   "kind": "photo",
   "size": "WS",
@@ -3164,9 +3559,9 @@
   "desc": "The walls of the Troy VI city"
  },
  {
-  "id": "08-05-2",
+  "id": "08-06-2",
   "chapter": "08_troy",
-  "para": 5,
+  "para": 6,
   "idx": 2,
   "kind": "vid",
   "size": "WS",
@@ -3179,9 +3574,9 @@
   "desc": "Flames consuming the wooden roof beams of a stone house at night"
  },
  {
-  "id": "08-05-3",
+  "id": "08-06-3",
   "chapter": "08_troy",
-  "para": 5,
+  "para": 6,
   "idx": 3,
   "kind": "vid",
   "size": "EWS",
@@ -3193,9 +3588,9 @@
   "desc": "A Late Bronze Age citadel with sloping stone walls and towers on a low hill above a plain, a lower town around it, around 1250 BC"
  },
  {
-  "id": "08-06-0",
+  "id": "08-07-0",
   "chapter": "08_troy",
-  "para": 6,
+  "para": 7,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -3207,9 +3602,9 @@
   "desc": "The Dardanelles strait near Çanakkale"
  },
  {
-  "id": "08-07-0",
+  "id": "08-08-0",
   "chapter": "08_troy",
-  "para": 7,
+  "para": 8,
   "idx": 0,
   "kind": "photo",
   "size": "CU",
@@ -3221,9 +3616,9 @@
   "desc": "Hittite cuneiform clay tablet from Hattusa in a museum"
  },
  {
-  "id": "08-07-1",
+  "id": "08-08-1",
   "chapter": "08_troy",
-  "para": 7,
+  "para": 8,
   "idx": 1,
   "kind": "diagram",
   "size": "PILLS",
@@ -3235,9 +3630,9 @@
   "desc": "Wilusa = (W)ilios, Troy. Alaksandu = Alexandros, Paris"
  },
  {
-  "id": "08-07-2",
+  "id": "08-08-2",
   "chapter": "08_troy",
-  "para": 7,
+  "para": 8,
   "idx": 2,
   "kind": "photo",
   "size": "MS",
@@ -3249,9 +3644,23 @@
   "desc": "Greek vase painting of Paris, Alexandros"
  },
  {
-  "id": "08-08-0",
+  "id": "08-09-0",
   "chapter": "08_troy",
-  "para": 8,
+  "para": 9,
+  "idx": 0,
+  "kind": "map",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "It stands at the mouth",
+  "src": "gfx/dardanelles",
+  "desc": "Troy at the entrance to the Dardanelles, between the Aegean and the Black Sea"
+ },
+ {
+  "id": "08-10-0",
+  "chapter": "08_troy",
+  "para": 10,
   "idx": 0,
   "kind": "map",
   "size": "MAP",
@@ -3263,9 +3672,9 @@
   "desc": "Ahhiyawa across the Aegean, Wilusa in the north-west of Anatolia, the Hittite Empire to the east"
  },
  {
-  "id": "08-08-1",
+  "id": "08-10-1",
   "chapter": "08_troy",
-  "para": 8,
+  "para": 10,
   "idx": 1,
   "kind": "photo",
   "size": "WS",
@@ -3277,9 +3686,41 @@
   "desc": "The east gate and tower of Troy VI"
  },
  {
-  "id": "08-09-0",
+  "id": "08-11-0",
   "chapter": "08_troy",
-  "para": 9,
+  "para": 11,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A boar's tusk helmet",
+   "Mycenaean, Athens"
+  ],
+  "at": "and a helmet covered in rows",
+  "q": "boar's tusk helmet Mycenaean",
+  "desc": "A Mycenaean boar's tusk helmet in the National Archaeological Museum, Athens"
+ },
+ {
+  "id": "08-11-1",
+  "chapter": "08_troy",
+  "para": 11,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The poems had carried",
+  "src": "build/photos/07-10-1.jpg",
+  "desc": "Ancient bust of Homer"
+ },
+ {
+  "id": "08-12-0",
+  "chapter": "08_troy",
+  "para": 12,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -3291,9 +3732,9 @@
   "desc": "Visitors among the ruins of Troy today"
  },
  {
-  "id": "08-09-1",
+  "id": "08-12-1",
   "chapter": "08_troy",
-  "para": 9,
+  "para": 12,
   "idx": 1,
   "kind": "photo",
   "size": "WS",
@@ -3309,9 +3750,9 @@
   "desc": "The modern wooden horse at Troy"
  },
  {
-  "id": "08-09-2",
+  "id": "08-12-2",
   "chapter": "08_troy",
-  "para": 9,
+  "para": 12,
   "idx": 2,
   "kind": "vid",
   "size": "EWS",
@@ -3496,5 +3937,20 @@
   "grade": "neutral",
   "refs": [],
   "desc": "END"
+ },
+ {
+  "id": "09-04-0",
+  "chapter": "09_finale",
+  "para": 4,
+  "idx": 0,
+  "kind": "vid",
+  "size": "WS",
+  "move": "crane",
+  "grade": "warm",
+  "refs": [],
+  "at": "Some of these discoveries",
+  "clip_in": 3.5,
+  "src": "../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
+  "desc": "Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s"
  }
 ]

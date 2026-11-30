@@ -113,10 +113,10 @@ def _tile(z, x, y):
     im = cv2.imread(f) if os.path.exists(f) else None
     return np.zeros((256, 256, 3), np.uint8) if im is None else cv2.cvtColor(im, cv2.COLOR_BGR2RGB)
 
-def satellite(lon, lat, ppd):
+def satellite(lon, lat, ppd, zmax=8):
     """RGB canvas sampled from web-mercator satellite tiles. lon: (W,) lat: (H,) in degrees; ppd: canvas pixels per degree."""
     from concurrent.futures import ThreadPoolExecutor
-    z = int(min(8, max(3, math.ceil(math.log2(max(1e-6, ppd) * 360 / 256)))))
+    z = int(min(zmax, max(3, math.ceil(math.log2(max(1e-6, ppd) * 360 / 256)))))
     n = 2 ** z * 256
     mx = (lon + 180) / 360 * n
     la = np.clip(lat, -85, 85) * math.pi / 180; my = (1 - np.log(np.tan(la) + 1 / np.cos(la)) / math.pi) / 2 * n
@@ -161,8 +161,19 @@ class MapPro:
             sea = deep * (0.92 + 0.12 * yy) * (1 - np.exp(-dist / 70)[..., None]) + shal * np.exp(-dist / 70)[..., None]
             img = sea * (1 - m[..., None]) + land * m[..., None]
             if spec.get('basemap') == 'satellite':          # the satellite look of mapcast: real imagery, a darker, cinematic grade
-                sat, zz = satellite(lon, lat, P.cos * P.s)
-                img = sat.astype(np.float32) * 0.92
+                sat, zz = satellite(lon, lat, P.cos * P.s, 8); sat = sat.astype(np.float32)
+                if spec.get('zmax', 8) > 8:              # close-up: land detail from Sentinel-2 (EOX), colour-matched to the NASA
+                    hi, zz = satellite(lon, lat, P.cos * P.s, spec['zmax']); hi = hi.astype(np.float32)   # imagery; the sea stays NASA
+                    eland = cv2.medianBlur(((hi[..., 0] - hi[..., 2] > 6) & (hi.mean(2) > 30)).astype(np.uint8) * 255, 9).astype(np.float32) / 255
+                    eland = cv2.morphologyEx(eland, cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))   # water is bluer than red; drop specks
+                    for poly in spec.get('landfix', []):                       # known land the coastline data calls water (drained lagoons)
+                        fx = np.zeros_like(eland); cv2.fillPoly(fx, [np.array([P(x, y) for x, y in poly], np.int32)], 1.0); eland = np.maximum(eland, fx)
+                    lm = cv2.GaussianBlur(np.maximum(m, eland), (0, 0), 2.5)[..., None]; w_ = m > 0.5
+                    if w_.sum() > 1000:
+                        mu_h, sd_h = hi[w_].mean(0), hi[w_].std(0) + 1; mu_l, sd_l = sat[w_].mean(0), sat[w_].std(0) + 1
+                        hi = (hi - mu_h) / sd_h * (0.6 * sd_h + 0.4 * sd_l) + mu_l
+                    sat = hi * lm + sat * (1 - lm); m = np.maximum(m, eland)     # the coastline stroke follows the corrected land
+                img = sat * 0.92
                 img = img * (1 - 0.0 * m[..., None])
             edge = cv2.morphologyEx((m > 0.5).astype(np.uint8), cv2.MORPH_GRADIENT, np.ones((5, 5), np.uint8)).astype(np.float32)
             ew = 0.22 if spec.get('basemap') == 'satellite' else 0.55   # only a faint coastline over real imagery
@@ -189,6 +200,11 @@ class MapPro:
             st = L.get('style', 'place')
             spr = D.pill(L['text'], 30, fg=(20, 20, 30), bg=ACC, pad=(13, 7), fpath=D.F_BOLD) if st == 'num' else D.pill(L['text'], 40 if st == 'major' else 32, sub=L.get('sub'))
             self.places.append((L, spr, self.proj(L['lon'], L['lat'])))
+        self.areas = []
+        for A in spec.get('areas', []):
+            spr = D.rgba_text(A['label'].upper(), D.F_BOLD, A.get('size', 34), (255, 255, 255, 240), track=0.28, shadow=7) if A.get('label') else None
+            self.areas.append((A, np.array([self.proj(*q) for q in A['pts']], np.float32), spr,
+                               self.proj(*A['lpos']) if A.get('lpos') else None))
         self.routes = []
         for R in spec.get('routes', []):
             ll = R['pts'] if len(R['pts']) > 2 or not R.get('bend') else arc(R['pts'][0], R['pts'][1], R['bend'])
@@ -230,6 +246,20 @@ class MapPro:
             x, y = scr(q)
             if not (spr.shape[1] / 2 + 20 < x < W - spr.shape[1] / 2 - 20 and 60 < y < H - 90): continue   # never a name cut by the frame edge
             a = D.paste(a, spr, x - spr.shape[1] / 2, y - spr.shape[0] / 2, 0.92 * k, 0.94 + 0.06 * k)
+        for A, pts, spr, lq in self.areas:          # an extent fades in: soft fill, a dashed amber edge, its name
+            k = sstep((t - tm(A, self.times, 0.5)) / 0.9)
+            if k <= 0: continue
+            sp = np.array([scr(q) for q in pts], np.float32); col = np.array(A.get('color', ACC), np.float32)
+            m = np.zeros((H, W), np.float32); cv2.fillPoly(m, [sp.astype(np.int32)], 1.0, cv2.LINE_AA)
+            m = cv2.GaussianBlur(m, (0, 0), 3); a = a * (1 - m[..., None] * 0.30 * k) + col * m[..., None] * 0.30 * k
+            ring = np.vstack([sp, sp[:1]]); cum = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(ring, axis=0).T))])
+            lay = np.zeros((H, W), np.uint8)
+            for i in range(len(ring) - 1):
+                if cum[i] <= cum[-1] * k: cv2.line(lay, tuple(map(int, ring[i])), tuple(map(int, ring[i + 1])), 255, 3, cv2.LINE_AA)
+            mm = lay.astype(np.float32)[..., None] / 255 * 0.9; a = a * (1 - mm) + col * mm
+            if spr is not None:
+                x, y = scr(lq) if lq is not None else sp.mean(0)
+                a = D.paste(a, spr, x - spr.shape[1] / 2, y - spr.shape[0] / 2, 0.95 * sstep((t - tm(A, self.times, 0.5) - 0.5) / 0.6))
         ov = np.zeros((H, W, 3), np.float32); al = np.zeros((H, W), np.float32)
         for R, pts in self.routes:                    # routes: drawn as they are named, a bright head travelling along
             t0 = tm(R, self.times, 0.5); L = R.get('len', 1.6); pr = sstep((t - t0) / L)
@@ -391,3 +421,288 @@ class Pills:
 
 KINDS = {'map': MapPro, 'timeline': Timeline, 'alphabet': Alphabet, 'pills': Pills}
 def build(spec, times, cache): return KINDS[spec['type']](spec, times, cache)
+
+class XSection:
+    """Cross-section of the Plutonium at Hierapolis (after D'Andria's plan): stepped seating on the left, the walled arena,
+    the temple on the rock with the grotto opening beneath it on the right; the CO2 layer lies on the arena floor.
+    spec: layer, flow, figures (timed), labels [{text, sub, x, y, at|t}], layer_px."""
+    def __init__(self, spec, times, cache=None):
+        self.spec, self.times = spec, times; self.hd = header(spec.get('kicker', ''), spec['title'])
+        self.labels = [(L, D.pill(L['text'], 38, sub=L.get('sub'))) for L in spec.get('labels', [])]
+        fl = self.floor = 800; yy = np.arange(H, dtype=np.float32)[:, None, None]
+        sky = np.array([22, 28, 64], np.float32) * (1 - yy / fl) + np.array([150, 96, 80], np.float32) * (yy / fl) ** 2.2
+        a = np.broadcast_to(sky, (H, W, 3)).copy()
+        stone, dark = (176, 160, 136), (98, 86, 72)
+        cv2.rectangle(a, (0, fl), (W, H), (84, 74, 62), -1)                                   # bedrock
+        for i in range(7):                                                                    # stepped seating, rising to the left
+            x1 = 520 - i * 62; y0 = fl - (i + 1) * 46
+            cv2.rectangle(a, (0, y0), (x1, y0 + 46), tuple(c * (0.92 + 0.02 * i) for c in stone), -1)
+            cv2.line(a, (0, y0), (x1, y0), (215, 200, 176), 2, cv2.LINE_AA)
+        cv2.rectangle(a, (520, fl - 10), (1460, fl), dark, -1)                               # arena floor
+        rock = np.array([[1440, fl], [1460, fl - 300], [1560, fl - 340], [W, fl - 340], [W, fl]], np.int32)
+        cv2.fillPoly(a, [rock], (112, 98, 82), cv2.LINE_AA)
+        cv2.rectangle(a, (1520, fl - 400), (1880, fl - 340), stone, -1)                       # temple
+        for x in range(1540, 1880, 64): cv2.rectangle(a, (x, fl - 560), (x + 26, fl - 400), stone, -1)
+        cv2.fillConvexPoly(a, np.array([[1500, fl - 560], [1900, fl - 560], [1700, fl - 650]], np.int32), stone, cv2.LINE_AA)
+        cv2.ellipse(a, (1580, fl), (120, 170), 0, 180, 360, (14, 12, 14), -1, cv2.LINE_AA)   # the grotto mouth
+        self.bg = a; self.lab_g = D.rgba_text('GROTTO', D.F_BOLD, 26, (235, 230, 220, 230), track=0.3, shadow=4)
+        self.lab_a = D.rgba_text('ARENA', D.F_BOLD, 26, (235, 230, 220, 230), track=0.3, shadow=4)
+        self.lab_s = D.rgba_text('SEATING', D.F_BOLD, 26, (235, 230, 220, 230), track=0.3, shadow=4)
+    def _priest(self, a, x):
+        y = self.floor - 10; c = (238, 228, 210)
+        cv2.fillConvexPoly(a, np.array([[x - 46, y], [x + 46, y], [x + 26, y - 230], [x - 26, y - 230]], np.int32), c, cv2.LINE_AA)
+        cv2.circle(a, (int(x), int(y - 262)), 30, c, -1, cv2.LINE_AA)
+    def _bull(self, a, x):
+        y = self.floor - 10; c = (238, 228, 210)
+        cv2.ellipse(a, (int(x), int(y - 105)), (150, 62), 0, 0, 360, c, -1, cv2.LINE_AA)
+        for dx in (-110, -70, 70, 110): cv2.rectangle(a, (int(x + dx - 12), int(y - 60)), (int(x + dx + 12), y), c, -1)
+        cv2.line(a, (int(x + 120), int(y - 120)), (int(x + 175), int(y - 70)), c, 34, cv2.LINE_AA)       # neck, head held low
+        cv2.ellipse(a, (int(x + 192), int(y - 58)), (42, 26), 35, 0, 360, c, -1, cv2.LINE_AA)
+        cv2.line(a, (int(x + 178), int(y - 82)), (int(x + 205), int(y - 112)), c, 7, cv2.LINE_AA)
+        cv2.line(a, (int(x - 150), int(y - 110)), (int(x - 175), int(y - 50)), c, 6, cv2.LINE_AA)        # tail
+    def frame(self, p, dur):
+        t = p * dur; a = self.bg.copy(); fl = self.floor - 10
+        if self.spec.get('figures'):
+            kf = sstep((t - tm(self.spec['figures'], self.times, 1.0)) / 0.6)
+            if kf > 0:
+                fig = a.copy(); self._bull(fig, 760); self._priest(fig, 1180); a = a * (1 - kf) + fig * kf
+        hgt = self.spec.get('layer_px', 150); kk = sstep((t - tm(self.spec.get('layer'), self.times, 0.4)) / 1.4)
+        if kk > 0:                                                    # the gas: densest on the floor, fading upward, slowly moving
+            yy = np.arange(H, dtype=np.float32)[:, None]; xx = np.arange(W, dtype=np.float32)[None, :]
+            top = fl - hgt * kk - 14 * np.sin(xx / 140 + t * 0.9) * kk
+            g = np.clip((yy - top) / (hgt * 0.9), 0, 1) ** 1.3 * (yy <= fl)
+            g = g * (xx >= 520 - 0) * (xx <= 1700)
+            gro = np.exp(-(((xx - 1580) / 120) ** 2 + ((yy - (fl - 70)) / 110) ** 2)) * (yy <= fl)   # the grotto is full
+            g = np.maximum(g, gro * 0.95) * kk
+            g = cv2.GaussianBlur(g.astype(np.float32), (0, 0), 6)
+            col = np.array([238, 118, 52], np.float32); a = a * (1 - g[..., None] * 0.62) + col * g[..., None] * 0.62
+        if self.spec.get('flow'):
+            kf = sstep((t - tm(self.spec['flow'], self.times, 1.0)) / 0.8)
+            for i in range(4):
+                x = 1440 - i * 230; y = fl - 36
+                if kf > 0: cv2.arrowedLine(a, (int(x), int(y)), (int(x - 150 * kf), int(y + 4)), (255, 225, 200), 5, cv2.LINE_AA, tipLength=0.28)
+        a = D.paste(a, self.lab_s, 130, self.floor + 40, 0.9); a = D.paste(a, self.lab_a, 940, self.floor + 40, 0.9)
+        a = D.paste(a, self.lab_g, 1520, self.floor + 40, 0.9)
+        for L, spr in self.labels:
+            k = sstep((t - tm(L, self.times, 1.0)) / 0.4)
+            if k > 0: a = D.paste(a, spr, L['x'] * W - spr.shape[1] / 2, L['y'] * H - spr.shape[0] / 2, k)
+        a = draw_header(a, self.hd, t, 0.15)
+        return src_line(a, self.spec, t)
+
+KINDS['xsection'] = XSection
+
+# ------------------------------------------------------------------ Ancient Legends: more explainer types
+F_LINB = os.path.join(D.FD, 'NotoSansLinearB-Regular.ttf')
+F_PHOE = os.path.join(D.FD, 'NotoSansPhoenician-Regular.ttf')
+
+def src_line(a, spec, t):
+    if spec.get('source'):
+        s_ = spec.setdefault('_src', D.rgba_text('SOURCE: ' + spec['source'], D.F_MED, 20, (170, 176, 200, 255)))
+        a = D.paste(a, s_, 88, H - 70, sstep((t - 1.0) / 0.6))
+    return a
+
+class Pills2:
+    """Pills that size themselves: 'cols' per row, font shrinks until the widest pill fits its column; 'hl' items in amber."""
+    def __init__(self, spec, times, cache=None):
+        self.spec, self.times = spec, times; self.bg = photo_bg(spec['bg']) if spec.get('bg') else navy_bg(9)
+        self.hd = header(spec.get('kicker', ''), spec['title'])
+        self.cols = spec.get('cols', 3); colw = (W - 240) / self.cols - 40; size = spec.get('size', 66)
+        while True:
+            self.items = [(it, D.pill(it['text'], size, fg=(20, 24, 40), bg=ACC if it.get('hl') else (255, 255, 255), pad=(34, 16),
+                                      fpath=D.F_BOLD, sub=it.get('sub'))) for it in spec['items']]
+            if max(s_.shape[1] for _, s_ in self.items) <= colw or size <= 26: break
+            size -= 2
+        self.colw = colw
+    def frame(self, p, dur):
+        t = p * dur; a = self.bg.copy(); n = len(self.items); cols = self.cols
+        rows = (n + cols - 1) // cols; hmax = max(s_.shape[0] for _, s_ in self.items); gy = hmax + 60
+        y0 = H / 2 + 40 - (rows - 1) * gy / 2
+        for i, (it, spr) in enumerate(self.items):
+            r, c = divmod(i, cols); inrow = min(cols, n - r * cols)
+            x = W / 2 + (c - (inrow - 1) / 2) * (self.colw + 40); y = y0 + r * gy
+            k = sstep((t - tm(it, self.times, 0.8 + 0.35 * i)) / 0.35)
+            if k > 0: a = D.paste(a, spr, x - spr.shape[1] / 2, y - spr.shape[0] / 2 + 20 * (1 - k), k, 0.9 + 0.1 * k)
+        a = draw_header(a, self.hd, t, 0.15)
+        return src_line(a, self.spec, t)
+
+class Inscription:
+    """An ancient word sign by sign: glyph tiles (Linear B or the Phoenician-style alphabet of Old Aramaic), each with its
+    transliteration; 'rtl' lays them out and reveals them right to left; then translation lines. glyphs: [[codepoint, 'tr'] | None (word gap)]."""
+    def __init__(self, spec, times, cache=None):
+        self.spec, self.times = spec, times; self.bg = photo_bg(spec['bg']) if spec.get('bg') else navy_bg(7)
+        self.hd = header(spec.get('kicker', ''), spec['title'])
+        f = ImageFont.truetype(F_LINB if spec.get('script') == 'linearb' else F_PHOE, spec.get('gsize', 150)); self.tiles = []
+        for g in spec['glyphs']:
+            if g is None: self.tiles.append(None); continue
+            im = Image.new('RGBA', (180, 190), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+            d.text((90, 96), chr(int(g[0], 16)), font=f, fill=(250, 236, 205, 255), anchor='mm')
+            self.tiles.append((np.asarray(im.filter(ImageFilter.GaussianBlur(0.4)), np.float32), D.rgba_text(g[1], D.F_SEMI, 44, ACC + (255,), shadow=3)))
+        self.box = D.panel(180, 250, 20, (255, 255, 255), 0.07)
+        self.lines = [(L, D.rgba_text(L['text'], D.F_BLACK if L.get('big') else D.F_SEMI, L.get('size', 54), (255, 255, 255, 255), shadow=6)) for L in spec.get('lines', [])]
+    def frame(self, p, dur):
+        t = p * dur; a = self.bg.copy(); z = 1.0 + 0.03 * p
+        gx = 192; xs_ = []; x_ = 0.0
+        for tl_ in self.tiles: xs_.append(x_); x_ += gx if tl_ is not None else gx * 0.4
+        sc = min(1.0, (W - 300) / (x_ - 12)); xs_ = [v * sc for v in xs_]; X0 = W / 2 - (x_ - 12) * sc / 2; Y0 = 270 + 125 * (1 - sc)
+        t0 = tm(self.spec.get('signs'), self.times, 0.6); step = self.spec.get('step', 0.25)
+        n = len(self.tiles); order = list(range(n))[::-1] if self.spec.get('rtl') else list(range(n))
+        rank = {i: r for r, i in enumerate([i for i in order if self.tiles[i] is not None])}
+        tl = tm(self.spec.get('translit'), self.times, 0) if self.spec.get('translit') else None
+        for i, tile in enumerate(self.tiles):
+            if tile is None: continue
+            spr, tr = tile; k = sstep((t - t0 - rank[i] * step) / 0.35)
+            if k <= 0: continue
+            x = X0 + xs_[i]; y = Y0; x = W / 2 + (x - W / 2) * z; y = H / 2 + (y - H / 2) * z
+            a = D.paste(a, self.box, x, y, k, sc * z); a = D.paste(a, spr, x, y + (8 + 14 * (1 - k)) * sc, k, sc * z)
+            kt = k if tl is None else sstep((t - tl - rank[i] * 0.06) / 0.3)
+            if kt > 0: a = D.paste(a, tr, x + (90 - tr.shape[1] / 2) * sc, y + 190 * sc, kt, sc)
+        y = 640 if len(self.lines) < 3 else 600
+        for L, spr in self.lines:
+            k = sstep((t - tm(L, self.times, 2.0)) / 0.45)
+            if k > 0: a = D.paste(a, spr, W / 2 - spr.shape[1] / 2, y + 16 * (1 - k), k)
+            y += spr.shape[0] + 26
+        a = draw_header(a, self.hd, t, 0.15)
+        return src_line(a, self.spec, t)
+
+class Stack:
+    """The layers of a tell (Troy I at the bottom to Troy IX at the top) building up one by one; 'hl' layers glow amber with a tag."""
+    def __init__(self, spec, times, cache=None):
+        self.spec, self.times = spec, times; self.bg = navy_bg(13)
+        self.hd = header(spec.get('kicker', ''), spec['title'])
+        self.layers = [(L, D.rgba_text(L['name'], D.F_BOLD, 40, (255, 255, 255, 255), shadow=4),
+                        D.rgba_text(L['date'], D.F_MED, 34, (205, 210, 230, 255), shadow=4),
+                        D.pill(L['tag'], 32, fg=(20, 24, 40), bg=ACC, pad=(16, 6), fpath=D.F_BOLD) if L.get('tag') else None) for L in spec['layers']]
+    def frame(self, p, dur):
+        t = p * dur; a = self.bg.copy(); n = len(self.layers); bh = 62; base = H - 120; top = base - n * bh
+        t0 = tm(self.spec.get('build'), self.times, 0.6); step = self.spec.get('step', 0.32)
+        for i, (L, nm, dt, tag) in enumerate(self.layers):
+            k = sstep((t - t0 - i * step) / 0.35)
+            if k <= 0: continue
+            y1 = base - i * bh; y0 = y1 - bh + 4; inset = 40 + i * 34                       # a mound: each layer a little narrower
+            x0, x1 = 300 + inset, 1180 - inset
+            khl = sstep((t - tm(L.get('hl'), self.times, 1e9)) / 0.5) if L.get('hl') else 0
+            shade = 0.55 + 0.45 * ((i % 2) * 0.25 + 0.6); col = np.array([150, 120, 86], np.float32) * shade
+            col = col * (1 - khl) + np.array(ACC, np.float32) * khl
+            pts = np.array([[x0, y1], [x1, y1], [x1 - 17, y0], [x0 + 17, y0]], np.int32)
+            ov = a.copy(); cv2.fillConvexPoly(ov, pts, tuple(map(float, col)), cv2.LINE_AA)
+            cv2.polylines(ov, [pts], True, (40, 30, 22), 2, cv2.LINE_AA); a = a * (1 - k) + ov * k
+            a = D.paste(a, nm, 1230, y0 + 4 + 10 * (1 - k), k); a = D.paste(a, dt, 1470, y0 + 10 + 10 * (1 - k), k)
+            if tag is not None and khl > 0: a = D.paste(a, tag, (x0 + x1) / 2 - tag.shape[1] / 2, y0 + (bh - tag.shape[0]) / 2 - 2, khl)
+        a = draw_header(a, self.hd, t, 0.15)
+        return src_line(a, self.spec, t)
+
+class Survey:
+    """Searching a murky bay: a boat crosses the surface towing a sensor; the sonar sweep reveals walls and blocks buried under sand."""
+    def __init__(self, spec, times, cache=None):
+        self.spec, self.times = spec, times; self.hd = header(spec.get('kicker', ''), spec['title'])
+        bg = navy_bg(15); yy = np.arange(H, dtype=np.float32)[:, None, None]; self.sea0, self.bed = 330, 790
+        water = np.array([22, 66, 84], np.float32) * (1 - (yy - self.sea0) / 900) + np.array([10, 30, 40], np.float32) * ((yy - self.sea0) / 900)
+        sand = np.array([120, 104, 78], np.float32) * (1 - (yy - self.bed) / 600)
+        self.bg = np.where(yy < self.sea0, bg, np.where(yy < self.bed, water, sand)).astype(np.float32)
+        rng = np.random.default_rng(4); self.objs = [(int(x), int(w), int(h)) for x, w, h in
+                                                     [(300, 160, 60), (560, 90, 110), (820, 240, 50), (1180, 120, 80), (1500, 200, 64)]]
+        self.labels = [(L, D.pill(L['text'], 38, sub=L.get('sub'))) for L in spec.get('labels', [])]
+    def frame(self, p, dur):
+        t = p * dur; a = self.bg.copy(); t0 = tm(self.spec.get('sweep'), self.times, 0.5); L = self.spec.get('len', 6.0)
+        bx = -150 + (W + 300) * sstep((t - t0) / L) if t > t0 else -150
+        for x, w, h in self.objs:                                       # buried structures, revealed once the sweep has passed
+            k = np.clip((bx - x) / 160, 0, 1); y = self.bed + 40
+            cv2.rectangle(a, (x, y), (x + w, y + h), (60, 52, 42), -1)
+            if k > 0:
+                ov = a.copy(); cv2.rectangle(ov, (x, y), (x + w, y + h), ACC, 3, cv2.LINE_AA); a = a * (1 - k) + ov * k
+        if -150 < bx < W + 150:                                         # the sonar cone
+            g = np.zeros((H, W), np.float32)
+            cv2.fillConvexPoly(g, np.array([[int(bx), self.sea0 + 10], [int(bx - 190), self.bed + 140], [int(bx + 190), self.bed + 140]], np.int32), 1.0, cv2.LINE_AA)
+            g = cv2.GaussianBlur(g, (0, 0), 14) * (0.30 + 0.08 * math.sin(t * 9)); a = a + g[..., None] * np.array([120, 220, 255], np.float32) * 0.6
+            hull = np.array([[bx - 110, self.sea0 - 34], [bx + 120, self.sea0 - 34], [bx + 90, self.sea0 + 6], [bx - 90, self.sea0 + 6]], np.int32)
+            cv2.fillConvexPoly(a, hull, (235, 235, 240), cv2.LINE_AA); cv2.rectangle(a, (int(bx - 40), self.sea0 - 80), (int(bx + 30), self.sea0 - 34), (235, 235, 240), -1)
+            cv2.line(a, (int(bx - 90), self.sea0), (int(bx - 260), self.sea0 + 120), (200, 200, 210), 2, cv2.LINE_AA)   # towed sensor
+            cv2.ellipse(a, (int(bx - 270), self.sea0 + 126), (26, 9), 0, 0, 360, ACC, -1, cv2.LINE_AA)
+        cv2.line(a, (0, self.sea0), (W, self.sea0), (150, 200, 220), 2, cv2.LINE_AA)
+        for L_, spr in self.labels:
+            k = sstep((t - tm(L_, self.times, 1.0)) / 0.4)
+            if k > 0: a = D.paste(a, spr, L_['x'] * W - spr.shape[1] / 2, L_['y'] * H - spr.shape[0] / 2, k)
+        a = draw_header(a, self.hd, t, 0.15)
+        return src_line(a, self.spec, t)
+
+class Boat:
+    """Herodotus' Nile cargo boat (Hdt. 2.96), as found in Heracleion: short thick planks laid like brick courses, then the
+    rudder passing down through a hole in the keel."""
+    def __init__(self, spec, times, cache=None):
+        self.spec, self.times = spec, times; self.bg = navy_bg(17); self.hd = header(spec.get('kicker', ''), spec['title'])
+        self.labels = [(L, D.pill(L['text'], 38, sub=L.get('sub'))) for L in spec.get('labels', [])]
+        xs = np.linspace(-1, 1, 400); self.cx, self.y0 = W / 2, 470; self.hw, self.hd_ = 640, 260
+        self.top = lambda u: self.y0 - 70 * u ** 4                       # sheer rises towards bow and stern
+        self.bot = lambda u: self.y0 + self.hd_ * (1 - u ** 2) ** 0.8
+    def frame(self, p, dur):
+        t = p * dur; a = self.bg.copy(); cx, hw = self.cx, self.hw
+        u = np.linspace(-0.995, 0.995, 300)
+        outline = np.array([[cx + hw * v, self.top(v)] for v in u] + [[cx + hw * v, self.bot(v)] for v in u[::-1]], np.int32)
+        mask = np.zeros((H, W), np.uint8); cv2.fillPoly(mask, [outline], 255)
+        tp = tm(self.spec.get('planks'), self.times, 0.6); rows = 7
+        ov = a.copy()
+        for r in range(rows):                                              # courses of short planks, staggered like bricks
+            k = sstep((t - tp - (rows - 1 - r) * 0.28) / 0.35)
+            if k <= 0: continue
+            y0 = int(self.y0 - 80 + r * 50); off = 0 if r % 2 == 0 else 60
+            for x in range(int(cx - hw - 120) + off, int(cx + hw + 120), 120):
+                cv2.rectangle(ov, (x + 3, y0 + 3), (x + 117, y0 + 47), (150 + 12 * (x // 120 % 3), 108, 66), -1)
+                cv2.rectangle(ov, (x + 3, y0 + 3), (x + 117, y0 + 47), (70, 48, 30), 2)
+            band = np.zeros((H, W), np.float32); band[y0:y0 + 50] = k
+            m = (mask.astype(np.float32) / 255) * band; a = a * (1 - m[..., None]) + ov * m[..., None]
+        cv2.polylines(a, [outline], True, (230, 220, 200), 3, cv2.LINE_AA)
+        tr = tm(self.spec.get('rudder'), self.times, 1e9)
+        if t > tr:                                                         # the rudder slides down through the keel
+            k = sstep((t - tr) / 0.8); x = cx + hw * 0.62; ytop = self.top(0.62) - 160; ybot = self.bot(0.62) + 30 + 150 * k
+            cv2.line(a, (int(x - 40), int(ytop)), (int(x), int(ybot - 120)), (205, 160, 100), 14, cv2.LINE_AA)
+            blade = np.array([[x - 10, ybot - 130], [x + 30, ybot - 120], [x + 20, ybot], [x - 20, ybot - 10]], np.int32)
+            cv2.fillConvexPoly(a, blade, (205, 160, 100), cv2.LINE_AA)
+            cv2.circle(a, (int(x - 6), int(self.bot(0.62) - 4)), 16, ACC, 3, cv2.LINE_AA)
+        for L, spr in self.labels:
+            k = sstep((t - tm(L, self.times, 1.0)) / 0.4)
+            if k > 0: a = D.paste(a, spr, L['x'] * W - spr.shape[1] / 2, L['y'] * H - spr.shape[0] / 2, k)
+        a = draw_header(a, self.hd, t, 0.15)
+        return src_line(a, self.spec, t)
+
+class Tent:
+    """The Pazyryk hemp kit (Rudenko, barrow 2): six poles over a bronze cauldron filled with stones, with charred hemp seeds."""
+    def __init__(self, spec, times, cache=None):
+        self.spec, self.times = spec, times; self.bg = navy_bg(19); self.hd = header(spec.get('kicker', ''), spec['title'])
+        self.labels = [(L, D.pill(L['text'], 38, sub=L.get('sub'))) for L in spec.get('labels', [])]
+    def frame(self, p, dur):
+        t = p * dur; a = self.bg.copy(); cx, fy = W * 0.42, 900; apex = (cx, 250)
+        cv2.line(a, (int(cx - 560), fy), (int(cx + 560), fy), (120, 110, 95), 3, cv2.LINE_AA)
+        tp = tm(self.spec.get('poles'), self.times, 0.5)
+        feet = [-420, -250, -90, 90, 250, 420]
+        for i, dx in enumerate(feet):                                      # six poles meeting at the top
+            k = sstep((t - tp - i * 0.18) / 0.4)
+            if k <= 0: continue
+            x0, y0 = cx + dx, fy; x1 = x0 + (apex[0] - x0) * k; y1 = y0 + (apex[1] - y0) * k
+            cv2.line(a, (int(x0), y0), (int(x1), int(y1)), (196, 160, 112), 9, cv2.LINE_AA)
+        tc = tm(self.spec.get('cover'), self.times, 1e9)
+        if t > tc:                                                         # the felt covering, as a faint outline
+            k = sstep((t - tc) / 0.6); ov = a.copy()
+            cv2.fillConvexPoly(ov, np.array([[cx - 440, fy], [cx + 440, fy], apex], np.int32), (120, 96, 70), cv2.LINE_AA); a = a * (1 - 0.25 * k) + ov * 0.25 * k
+        tk = tm(self.spec.get('cauldron'), self.times, 0.8); k = sstep((t - tk) / 0.5)
+        if k > 0:
+            ov = a.copy(); cv2.ellipse(ov, (int(cx), fy - 110), (120, 80), 0, 0, 180, (176, 126, 70), -1, cv2.LINE_AA)
+            cv2.rectangle(ov, (int(cx - 120), fy - 120), (int(cx + 120), fy - 108), (196, 146, 86), -1)
+            for dx in (-80, 0, 80): cv2.line(ov, (int(cx + dx), fy - 40), (int(cx + dx * 1.1), fy), (150, 106, 60), 10, cv2.LINE_AA)
+            rng = np.random.default_rng(5)
+            for _ in range(9): cv2.circle(ov, (int(cx + rng.uniform(-90, 90)), int(fy - 122 + rng.uniform(-14, 4))), int(rng.uniform(12, 20)), (110, 104, 98), -1, cv2.LINE_AA)
+            a = a * (1 - k) + ov * k
+        ts = tm(self.spec.get('seeds'), self.times, 1e9)
+        if t > ts:                                                         # charred seeds and a little smoke
+            k = sstep((t - ts) / 0.5); rng = np.random.default_rng(8)
+            for _ in range(14): cv2.circle(a, (int(cx + rng.uniform(-80, 80)), int(fy - 128 + rng.uniform(-10, 4))), 4, (40, 30, 26), -1, cv2.LINE_AA)
+            g = np.zeros((H, W), np.float32)
+            for i in range(5):
+                yy_ = fy - 160 - i * 70 - (t * 40) % 70; cv2.circle(g, (int(cx + 22 * math.sin(t * 1.3 + i)), int(yy_)), 34 + i * 8, 1.0, -1)
+            g = cv2.GaussianBlur(g, (0, 0), 22) * 0.35 * k; a = a * (1 - g[..., None]) + 220 * g[..., None]
+        for L, spr in self.labels:
+            k = sstep((t - tm(L, self.times, 1.0)) / 0.4)
+            if k > 0: a = D.paste(a, spr, L['x'] * W - spr.shape[1] / 2, L['y'] * H - spr.shape[0] / 2, k)
+        a = draw_header(a, self.hd, t, 0.15)
+        return src_line(a, self.spec, t)
+
+KINDS.update({'pills': Pills2, 'inscription': Inscription, 'stack': Stack, 'survey': Survey, 'boat': Boat, 'tent': Tent})

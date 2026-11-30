@@ -3,7 +3,7 @@
 In 1868, a retired businessman climbed a low hill in north-western Turkey with a copy of Homer in his hand. Most scholars of his day were certain that the Trojan War had never happened. Troy, they said, was a story, as imaginary as the Cyclops or the Sirens.
 > WS | crane | vid | warm | | Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s {src: ../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4} {in: 1.9}
 > CU | slow push | photo | neutral | | Portrait of Heinrich Schliemann {src: ../lost_civilizations/build/photos/10-01-0.jpg} {at: a retired businessman} {LT: Heinrich Schliemann | 1822–1890}
-> MS | slow push | photo | neutral | | Ancient Greek vase painting of a scene from the Trojan War {src: ../lost_civilizations/build/photos/10-00-0.jpg} {at: Most scholars}
+> MS | slow push | photo | neutral | | Ancient Greek vase painting of a scene from the Trojan War {src: ../lost_civilizations/build/photos/10-00-0.png} {at: Most scholars}
 > WS | drift | photo | neutral | | A Greek vase painting of Odysseus and the Sirens [q: Odysseus Sirens vase British Museum] {at: as imaginary as}
 
 Three years later, he began to dig. And what he found changed the way we read the ancient world.
@@ -17,7 +17,7 @@ Again and again, stories that educated people had dismissed as myth, legend or p
 > MS | slow push | photo | neutral | | Ancient Greek vase painting of Theseus killing the Minotaur {src: ../lost_civilizations/build/photos/07-00-0.jpg} {at: Again and again}
 > WS | drift | photo | warm | | The palace of Knossos with its reconstructed north entrance {src: ../lost_civilizations/build/photos/07-01-0.jpg} {at: A palace that matched}
 > WS | drift | photo | warm | | The Lion Gate at Hattusa {src: ../lost_civilizations/build/photos/09-02-0.jpg} {at: An empire known only}
-> WS | slow push | vid | sea | | A colossal granite statue lying on the seabed in murky green water, a diver's torch beam sweeping across it {src: build/motion/clip_statue_seabed.mp4} {at: A city that slid}
+> WS | slow push | vid | sea | | A diver swimming over a fallen carved column on the seabed in green water {src: build/motion/clip_diver.mp4} {in: 1.0} {at: A city that slid}
 > WS | slow push | vid | dawn | | White mist pooling over ancient stone steps in front of a dark cave mouth at dawn, a dead sparrow on the step {src: build/motion/clip_mist.mp4} {at: And a cave the Romans}
 
 This is not a film about aliens or lost super-civilisations. Every discovery here was made by archaeologists with spades, brushes and patience, and every claim comes from the excavation reports and from the ancient texts themselves. We will also be honest about the places where the legend and the evidence part ways.

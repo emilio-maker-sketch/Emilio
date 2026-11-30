@@ -1,1 +1,66 @@
-[]
+[
+ {
+  "chapter": "01_gate_to_hell",
+  "para": 12,
+  "at": "It was a real, deadly place",
+  "dur": 2.6,
+  "kind": "punch",
+  "text": "It was a real, deadly place."
+ },
+ {
+  "chapter": "02_thonis_heracleion",
+  "para": 9,
+  "at": "The place in Herodotus' story was real",
+  "dur": 2.6,
+  "kind": "punch",
+  "text": "The place in Herodotus' story was real."
+ },
+ {
+  "chapter": "03_scythian_kings",
+  "para": 14,
+  "at": "had been listening carefully",
+  "dur": 2.6,
+  "kind": "punch",
+  "text": "He had been listening carefully."
+ },
+ {
+  "chapter": "04_house_of_david",
+  "para": 12,
+  "at": "A dynasty named after him existed",
+  "dur": 2.6,
+  "kind": "punch",
+  "text": "A dynasty named after him existed."
+ },
+ {
+  "chapter": "05_hittites",
+  "para": 11,
+  "at": "It had simply been forgotten",
+  "dur": 2.6,
+  "kind": "punch",
+  "text": "It had simply been forgotten."
+ },
+ {
+  "chapter": "06_labyrinth",
+  "para": 11,
+  "at": "but its roots were in real stone",
+  "dur": 2.6,
+  "kind": "punch",
+  "text": "Its roots were in real stone."
+ },
+ {
+  "chapter": "07_mycenae",
+  "para": 4,
+  "at": "Mycenae really had been rich in gold",
+  "dur": 2.6,
+  "kind": "punch",
+  "text": "Mycenae really had been rich in gold."
+ },
+ {
+  "chapter": "08_troy",
+  "para": 13,
+  "at": "to have a real city at its heart",
+  "dur": 2.6,
+  "kind": "punch",
+  "text": "A real city at its heart."
+ }
+]

@@ -144,3 +144,14 @@ Every factual statement in the narration and on screen, with its source. "Debate
 
 ## Epilogue
 - Atlantis appears only in Plato's *Timaeus* and *Critias*; most scholars read it as a philosophical invention. Santorini is linked to it only speculatively; the caption says so.
+
+## Additions (30 Nov, for the one-hour cut)
+- Pfanz et al. (2019) report dead insects, birds and small mammals (beetles, birds, mice) at the Plutonium opening.
+- The Naukratis / Thonis-Heracleion stele (Nectanebo I, 380 BC) assigns a tenth of the duties on goods from the "Sea of the Greeks" at Thonis, and a tenth of the products of Naukratis, to the temple of Neith at Sais. Source: Goddio & Masson-Berghoff, *Sunken Cities* (2016); A. von Bomhard, *The Decree of Saïs* (2012).
+- Herodotus 2.113–115: Thonis, warden of the Canopic mouth, detained Paris and reported to Proteus.
+- Herodotus 4.83–142: Darius' Scythian campaign (about 513 BC); the Scythians retreat and burn the pasture; 4.127: Idanthyrsus' reply about the tombs of their fathers.
+- "The thousand gods of Hatti": a phrase of Hittite treaty god-lists. Yazılıkaya: processions of gods meeting at the main scene of the storm god Teshub and Hebat. Source: Seeher, *Gods Carved in Stone* (2011); Bryce, *Life and Society in the Hittite World* (2002).
+- Knossos silver coinage with labyrinth reverse (and Minotaur obverse on some issues), from the 5th century BC. Source: e.g. British Museum coin collection; Svoronos, *Numismatique de la Crète ancienne* (1890).
+- Grave Circle A: six shaft graves, 19 burials (men, women, children), about 1600–1500 BC; Schliemann excavated five in 1876; P. Stamatakis found the sixth in 1877 and recorded the finds. Source: Mylonas, *Mycenae Rich in Gold* (1983); Dickinson, *The Aegean Bronze Age* (1994).
+- Troy VIIa destruction: arrowheads, sling stones and unburied human remains reported (Blegen; Korfmann); war vs. earthquake/fire debated. Source: Blegen, *Troy and the Trojans* (1963); Korfmann, *Archaeology* 57 (2004); Rose (2014).
+- Alexander's tomb (the Soma) in Alexandria: Augustus viewed the body and laid a golden crown (Suetonius, *Augustus* 18); Caracalla visited in AD 215 (Herodian 4.8); its location is unknown.

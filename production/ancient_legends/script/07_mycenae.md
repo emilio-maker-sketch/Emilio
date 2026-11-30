@@ -25,6 +25,10 @@ They were full of gold. Gold cups, gold jewellery, swords inlaid with gold and s
 > CU | drift | photo | neutral | | An inlaid bronze dagger from Mycenae [q: Mycenae inlaid dagger lion hunt] {at: swords inlaid}
 > CU | slow push | photo | neutral | | The Mask of Agamemnon, close view [q: Funeral mask of Agamemnon colorcorr] {at: According to a famous story}
 
+There were six shaft graves in the circle, holding nineteen people: men, women and children, buried over about a century. Schliemann emptied five of them in a few weeks. The sixth was found the following year by Panagiotis Stamatakis, the Greek archaeologist sent to supervise him, who recorded the finds far more carefully.
+> WS | slow push | photo | warm | | The shaft graves of Grave Circle A at Mycenae [q: Mycenae Grave Circle A shaft graves]
+> CU | slow push | photo | neutral | | A gold diadem from the shaft graves of Mycenae [q: Mycenae gold diadem shaft grave] {at: men, women and children}
+
 Here the legend and the evidence part ways. The shaft graves date to around 1600 to 1500 BC, centuries before any likely date for a Trojan War. Whoever wore that mask, it was not Agamemnon. But Schliemann had shown that Homer's description of the city was right, and that a powerful, wealthy kingdom had existed in Greece in the Bronze Age.
 > PILLS | static | diagram | map | | The shaft graves: about 1600 to 1500 BC. A Trojan War, if it happened: about 1250 to 1180 BC {src: gfx/mask_dates} {at: The shaft graves date}
 

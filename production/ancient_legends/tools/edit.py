@@ -60,9 +60,15 @@ def src_of(sid):
 
 REVIEW = load(os.path.join(ROOT, 'review.json')) if os.path.exists(os.path.join(ROOT, 'review.json')) else {}
 SKIPPED = []
+def rkey(src):
+    """review.json key: the basename for this film's own assets; the relative path for assets reused from another production
+    (their shot ids would otherwise collide with ours)."""
+    rel = os.path.relpath(os.path.abspath(src), ROOT)
+    return os.path.splitext(rel)[0] if rel.startswith('..') else os.path.splitext(os.path.basename(src))[0]
+
 def review_of(src):
     """QC rule: only images inspected and marked VERIFIED in review.json may appear. Returns the entry or None."""
-    r = REVIEW.get(os.path.splitext(os.path.basename(src))[0])
+    r = REVIEW.get(rkey(src))
     return r if r and r.get('status') == 'VERIFIED' else None
 
 def word_time(para, phrase):
@@ -145,7 +151,7 @@ def plan(_=None):
                     s['src'] = os.path.join(ROOT, o['src']) if 'src' in o else os.path.join(ROOT, s['src']) if s.get('src') else src_of(s['id'])
                     if not s['src'] or not os.path.exists(s['src']): SKIPPED.append((s['id'], 'missing image')); continue
                     rv = review_of(s['src'])
-                    if not rv: SKIPPED.append((s['id'], 'not verified: ' + REVIEW.get(os.path.splitext(os.path.basename(s['src']))[0], {}).get('note', 'not reviewed'))); continue
+                    if not rv: SKIPPED.append((s['id'], 'not verified: ' + REVIEW.get(rkey(s['src']), {}).get('note', 'not reviewed'))); continue
                     s['crop'] = rv.get('crop', o.get('crop')); s['focus'] = rv.get('focus', [0.5, 0.45]); s['focus2'] = rv.get('focus2')
                     last_src = (s['src'], s['crop'], s['grade'], s['focus'])
                 elif s['kind'] in ('map', 'diagram') and s.get('src'):
@@ -833,7 +839,9 @@ def audio(_=None):
     mp = load(os.path.join(ROOT, 'music.json'))
     for cue in mp['cues']:
         a = read_mono(os.path.join(B, 'music', cue['file'])); s, e = int(cue['start'] * SR), int(min(cue['end'], D) * SR)
-        if s >= n or e <= s: continue
+        if cue.get('offset'): a = a[int(cue['offset'] * SR) % len(a):]                 # start part-way into the track
+        if s < 0: a = a[-s:]; s = 0                                                      # a cue placed to start before the film
+        if s >= n or e <= s or not len(a): continue
         seg = np.tile(a, int((e - s) / len(a)) + 1)[:e - s] * cue.get('gain', 1.0)
         f_in, f_out = min(int(cue.get('fade_in', 2) * SR), len(seg) // 2), min(int(cue.get('fade_out', 3) * SR), len(seg) // 2)
         seg[:f_in] *= np.linspace(0, 1, f_in); seg[len(seg) - f_out:] *= np.linspace(1, 0, f_out); music[s:s + len(seg)] += seg

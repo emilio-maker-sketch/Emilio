@@ -18,6 +18,10 @@ A year later, he wrote, the Scythians returned to the tomb, strangled fifty of t
 > PILLS | static | diagram | map | | What Herodotus described: a king embalmed, servants and horses buried with him, fifty horsemen around the mound, hemp smoked on hot stones {src: gfx/herodotus_claims} {at: A year later}
 > WS | slow push | vid | night | | Inside a small dark felt tent, smoke rising from hot stones glowing in a bronze cauldron, firelight on the felt walls {src: build/motion/clip_tent.mp4} {at: And when they wanted}
 
+The tombs mattered more to the Scythians than anything else they owned. When the Persian king Darius invaded their land, around 513 BC, they simply retreated before him, burning the grass as they went. Darius sent a message demanding that they stand and fight. According to Herodotus, the Scythian king Idanthyrsus replied that his people had no towns or farms to defend. But they did have the tombs of their fathers. Find those, he said, and try to destroy them, and you will see whether we fight.
+> MS | slow push | photo | neutral | | Relief of the Persian king Darius I at Persepolis [q: Darius I relief Persepolis] {LT: Darius I | king of Persia, 522–486 BC}
+> WS | slow push | photo | warm | | A Scythian royal burial mound on the Ukrainian steppe [q: Scythian kurgan mound Ukraine steppe] {at: the tombs of their fathers}
+
 For centuries, scholars could check almost none of it. Then archaeologists began to open the great burial mounds, the kurgans, that still dot the steppe from Ukraine to Siberia.
 > WS | slow push | photo | warm | | A kurgan burial mound on the steppe [q: kurgan burial mound steppe] {at: For centuries}
 > MAP | static | map | map | | Pazyryk and Arzhan in the Altai and Tuva, far east of the Black Sea {src: gfx/kurgans} {at: Then archaeologists began}
@@ -51,7 +55,7 @@ In Ukraine, the kurgans of the Scythian kings yielded horses, servants and gold 
 
 Herodotus told one more story that sounded like pure fantasy: that east of the Scythians lived a people whose women rode, hunted and fought alongside the men, descendants, he said, of the Amazons. Archaeologists working in the steppe have since excavated many graves of women buried with bows, arrows, spears and horse gear, some of them with battle wounds. Not mythical Amazons, but real women warriors.
 > MS | slow push | photo | neutral | | Ancient Greek vase painting of an Amazon in Scythian dress with a bow [q: Amazon Scythian dress vase painting] {at: descendants, he said, of the Amazons}
-> CU | slow push | vid | warm | | An archaeologist's hands brushing earth from a bronze arrowhead and a bow fitting beside a skeleton in a steppe grave {src: build/motion/clip_warrior_grave.mp4} {at: Archaeologists working in the steppe}
+> CU | slow push | still | warm | | An archaeologist's hands brushing earth from a bronze arrowhead and a bow fitting beside a skeleton in a steppe grave {src: build/gen/z_warrior_grave.png} {at: Archaeologists working in the steppe}
 
 Not every detail has been found. No one has yet dug up a ring of fifty stuffed horsemen. But the core of the story, the great mounds, the horses and servants buried with their king, the gold, and even the hemp smoke, turned out to be true. The man some called the father of lies had been listening carefully.
 > PILLS | static | diagram | map | | Confirmed: great mounds, horses and servants in royal graves, gold, the hemp tent. Not yet found: a ring of fifty stuffed horsemen {src: gfx/herodotus_check} {at: Not every detail}

@@ -27,7 +27,6 @@ Absence of evidence was not, in itself, very surprising. Royal inscriptions from
 Then, in the summer of 1993, at Tel Dan, an ancient city mound in the far north of Israel, a member of the archaeologist Avraham Biran's team noticed a piece of dark basalt built into the remains of a later wall. It had writing on it.
 > MAP | static | map | map | | Tel Dan in the far north of Israel, below Mount Hermon {src: gfx/teldan_loc}
 > WS | slow push | photo | warm | | The excavations of Tel Dan [q: Tel Dan archaeological site] {at: an ancient city mound} {LT: Tel Dan | northern Israel}
-> CU | slow push | vid | warm | | A hand brushing dust from a fragment of dark basalt with carved letters, set in an old stone wall, evening light {src: build/motion/clip_basalt.mp4} {at: a member of the archaeologist}
 
 The fragment, and two more found the following year, came from a victory monument, a stele, written in Aramaic in the ninth century BC. Most scholars think it was set up by Hazael, king of Aram-Damascus, the great enemy of Israel at the time. In it, the king boasts that he killed the king of Israel, and a king of the House of David.
 > MS | slow push | photo | neutral | | The Tel Dan stele in the Israel Museum [q: JRSLM 300116 Tel Dan Stele 01] {at: The fragment, and two more} {LT: The Tel Dan stele | Aramaic, 9th century BC · Israel Museum}

@@ -1,1 +1,2355 @@
-{}
+{
+ "legends8": {
+  "type": "map",
+  "basemap": "satellite",
+  "bounds": [
+   8,
+   52,
+   29,
+   49.5
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 30,
+    "lat": 39.0,
+    "z": 1.0
+   },
+   {
+    "t": 6,
+    "lon": 30,
+    "lat": 39.0,
+    "z": 1.04
+   }
+  ],
+  "places": [
+   {
+    "text": "8",
+    "lon": 29.126,
+    "lat": 37.926,
+    "style": "num",
+    "t": 0.25,
+    "off": [
+     40,
+     50
+    ]
+   },
+   {
+    "text": "7",
+    "lon": 30.104,
+    "lat": 31.324,
+    "style": "num",
+    "t": 0.45,
+    "off": [
+     0,
+     -46
+    ]
+   },
+   {
+    "text": "6",
+    "lon": 34.13,
+    "lat": 47.66,
+    "style": "num",
+    "t": 0.65,
+    "off": [
+     70,
+     30
+    ]
+   },
+   {
+    "text": "5",
+    "lon": 35.652,
+    "lat": 33.249,
+    "style": "num",
+    "t": 0.85,
+    "off": [
+     60,
+     10
+    ]
+   },
+   {
+    "text": "4",
+    "lon": 34.615,
+    "lat": 40.02,
+    "style": "num",
+    "t": 1.05,
+    "off": [
+     0,
+     -46
+    ]
+   },
+   {
+    "text": "3",
+    "lon": 25.163,
+    "lat": 35.298,
+    "style": "num",
+    "t": 1.25,
+    "off": [
+     0,
+     46
+    ]
+   },
+   {
+    "text": "2",
+    "lon": 22.756,
+    "lat": 37.731,
+    "style": "num",
+    "t": 1.45,
+    "off": [
+     -56,
+     20
+    ]
+   },
+   {
+    "text": "1",
+    "lon": 26.239,
+    "lat": 39.957,
+    "style": "num",
+    "t": 1.65,
+    "off": [
+     -50,
+     -46
+    ]
+   }
+  ],
+  "legend": [
+   "8  The Gate to Hell",
+   "7  The City Under the Sea",
+   "6  The Scythian Kings",
+   "5  The House of David",
+   "4  The Hittites",
+   "3  The Labyrinth",
+   "2  Mycenae",
+   "1  Troy"
+  ],
+  "legend_at": {
+   "t": 1.4
+  },
+  "legend_pos": "left"
+ },
+ "hierapolis_loc": {
+  "type": "map",
+  "basemap": "satellite",
+  "zmax": 9,
+  "bounds": [
+   23.5,
+   36.5,
+   35.0,
+   40.8
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 30.0,
+    "lat": 38.3,
+    "z": 1.0
+   },
+   {
+    "at": "a city called Hierapolis",
+    "lon": 29.3,
+    "lat": 38.0,
+    "z": 1.9
+   }
+  ],
+  "regions": [
+   {
+    "text": "Aegean Sea",
+    "lon": 25.2,
+    "lat": 38.7,
+    "size": 32,
+    "t": 0.5
+   },
+   {
+    "text": "Anatolia",
+    "lon": 32.6,
+    "lat": 39.2,
+    "t": 0.9
+   },
+   {
+    "text": "Mediterranean Sea",
+    "lon": 30.5,
+    "lat": 35.6,
+    "size": 32,
+    "t": 1.2
+   }
+  ],
+  "places": [
+   {
+    "text": "Hierapolis",
+    "sub": "Pamukkale, Turkey today",
+    "lon": 29.126,
+    "lat": 37.926,
+    "style": "major",
+    "at": "a city called Hierapolis",
+    "d": 0.3,
+    "off": [
+     50,
+     -84
+    ]
+   }
+  ],
+  "note": "Modern coastline"
+ },
+ "thonis_loc": {
+  "type": "map",
+  "basemap": "satellite",
+  "zmax": 10,
+  "rivers": [
+   "Nile"
+  ],
+  "bounds": [
+   28.4,
+   32.6,
+   30.45,
+   32.5
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 30.5,
+    "lat": 31.5,
+    "z": 1.0
+   },
+   {
+    "t": 4,
+    "lon": 30.2,
+    "lat": 31.4,
+    "z": 1.35
+   }
+  ],
+  "regions": [
+   {
+    "text": "Mediterranean Sea",
+    "lon": 30.5,
+    "lat": 32.15,
+    "size": 34,
+    "t": 0.3
+   },
+   {
+    "text": "Nile Delta",
+    "lon": 30.9,
+    "lat": 30.85,
+    "t": 0.8
+   }
+  ],
+  "places": [
+   {
+    "text": "Alexandria",
+    "sub": "founded 331 BC",
+    "lon": 29.92,
+    "lat": 31.2,
+    "t": 1.2,
+    "off": [
+     -60,
+     64
+    ]
+   },
+   {
+    "text": "Temple of Heracles",
+    "sub": "at the Canopic mouth of the Nile",
+    "lon": 30.104,
+    "lat": 31.324,
+    "style": "major",
+    "at": "a temple of Heracles",
+    "d": -0.2,
+    "off": [
+     50,
+     -84
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      29.0,
+      32.45
+     ],
+     [
+      29.6,
+      32.0
+     ],
+     [
+      30.0,
+      31.55
+     ],
+     [
+      30.09,
+      31.36
+     ]
+    ],
+    "style": "sea",
+    "t": 0.2,
+    "len": 1.4,
+    "label": "Paris' ships, in the story",
+    "lpos": 0.55
+   }
+  ],
+  "note": "Modern coastline; the Canopic branch of the Nile has since silted up"
+ },
+ "thonis_bay": {
+  "type": "map",
+  "basemap": "satellite",
+  "zmax": 12,
+  "bounds": [
+   29.8,
+   30.4,
+   31.16,
+   31.45
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 30.08,
+    "lat": 31.3,
+    "z": 1.0
+   },
+   {
+    "at": "about six and a half",
+    "lon": 30.1,
+    "lat": 31.32,
+    "z": 1.35
+   }
+  ],
+  "regions": [
+   {
+    "text": "Aboukir Bay",
+    "lon": 30.24,
+    "lat": 31.39,
+    "size": 36,
+    "at": "Heracleion lay in Aboukir Bay"
+   }
+  ],
+  "places": [
+   {
+    "text": "Abu Qir",
+    "sub": "the coast today",
+    "lon": 30.063,
+    "lat": 31.318,
+    "t": 0.4,
+    "off": [
+     -60,
+     70
+    ]
+   },
+   {
+    "text": "Heracleion",
+    "sub": "about 6.5 km offshore, under ~10 m of water",
+    "lon": 30.104,
+    "lat": 31.324,
+    "style": "major",
+    "at": "Heracleion lay",
+    "d": 0.2,
+    "off": [
+     50,
+     -84
+    ]
+   }
+  ],
+  "note": "Site position approximate",
+  "landfix": [
+   [
+    [
+     30.09,
+     31.14
+    ],
+    [
+     30.09,
+     31.265
+    ],
+    [
+     30.16,
+     31.255
+    ],
+    [
+     30.24,
+     31.265
+    ],
+    [
+     30.32,
+     31.295
+    ],
+    [
+     30.42,
+     31.335
+    ],
+    [
+     30.42,
+     31.14
+    ]
+   ]
+  ]
+ },
+ "steppe": {
+  "type": "map",
+  "basemap": "satellite",
+  "bounds": [
+   18,
+   100,
+   30,
+   62
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 58,
+    "lat": 47,
+    "z": 1.0
+   },
+   {
+    "t": 6,
+    "lon": 55,
+    "lat": 47,
+    "z": 1.06
+   }
+  ],
+  "regions": [
+   {
+    "text": "Black Sea",
+    "lon": 34.5,
+    "lat": 43.2,
+    "size": 30,
+    "t": 0.3
+   },
+   {
+    "text": "Caspian Sea",
+    "lon": 50.6,
+    "lat": 41.8,
+    "size": 28,
+    "t": 0.6
+   },
+   {
+    "text": "Altai Mountains",
+    "lon": 89,
+    "lat": 47.6,
+    "size": 26,
+    "t": 1.4
+   }
+  ],
+  "areas": [
+   {
+    "pts": [
+     [
+      22,
+      46.5
+     ],
+     [
+      30,
+      45.8
+     ],
+     [
+      38,
+      46.4
+     ],
+     [
+      45,
+      46.0
+     ],
+     [
+      52,
+      45.2
+     ],
+     [
+      60,
+      45.6
+     ],
+     [
+      70,
+      47.0
+     ],
+     [
+      80,
+      48.5
+     ],
+     [
+      88,
+      49.2
+     ],
+     [
+      96,
+      48.8
+     ],
+     [
+      96,
+      53.0
+     ],
+     [
+      88,
+      53.5
+     ],
+     [
+      80,
+      54.5
+     ],
+     [
+      70,
+      54.5
+     ],
+     [
+      60,
+      53.0
+     ],
+     [
+      52,
+      52.0
+     ],
+     [
+      45,
+      51.5
+     ],
+     [
+      38,
+      51.0
+     ],
+     [
+      30,
+      50.5
+     ],
+     [
+      22,
+      49.0
+     ]
+    ],
+    "label": "The Eurasian steppe",
+    "lpos": [
+     64,
+     50.3
+    ],
+    "at": "the great grasslands",
+    "d": -0.3
+   }
+  ],
+  "places": [
+   {
+    "text": "Scythians",
+    "sub": "as Herodotus described them",
+    "lon": 34.0,
+    "lat": 47.2,
+    "style": "major",
+    "at": "north of the Black Sea",
+    "off": [
+     60,
+     -80
+    ]
+   }
+  ],
+  "note": "Approximate extent of the steppe"
+ },
+ "kurgans": {
+  "type": "map",
+  "basemap": "satellite",
+  "bounds": [
+   18,
+   100,
+   30,
+   62
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 55,
+    "lat": 47,
+    "z": 1.0
+   },
+   {
+    "at": "to Siberia",
+    "lon": 70,
+    "lat": 49,
+    "z": 1.08
+   }
+  ],
+  "regions": [
+   {
+    "text": "Black Sea",
+    "lon": 34.5,
+    "lat": 43.2,
+    "size": 30,
+    "t": 0.2
+   },
+   {
+    "text": "Ukraine",
+    "lon": 31.5,
+    "lat": 49.3,
+    "size": 26,
+    "at": "from Ukraine"
+   },
+   {
+    "text": "Siberia",
+    "lon": 84,
+    "lat": 56.5,
+    "size": 30,
+    "at": "to Siberia"
+   }
+  ],
+  "areas": [
+   {
+    "pts": [
+     [
+      22,
+      46.5
+     ],
+     [
+      30,
+      45.8
+     ],
+     [
+      38,
+      46.4
+     ],
+     [
+      45,
+      46.0
+     ],
+     [
+      52,
+      45.2
+     ],
+     [
+      60,
+      45.6
+     ],
+     [
+      70,
+      47.0
+     ],
+     [
+      80,
+      48.5
+     ],
+     [
+      88,
+      49.2
+     ],
+     [
+      96,
+      48.8
+     ],
+     [
+      96,
+      53.0
+     ],
+     [
+      88,
+      53.5
+     ],
+     [
+      80,
+      54.5
+     ],
+     [
+      70,
+      54.5
+     ],
+     [
+      60,
+      53.0
+     ],
+     [
+      52,
+      52.0
+     ],
+     [
+      45,
+      51.5
+     ],
+     [
+      38,
+      51.0
+     ],
+     [
+      30,
+      50.5
+     ],
+     [
+      22,
+      49.0
+     ]
+    ],
+    "t": 0.1
+   }
+  ],
+  "places": [
+   {
+    "text": "Tovsta Mohyla",
+    "sub": "Ukraine",
+    "lon": 34.13,
+    "lat": 47.66,
+    "at": "from Ukraine",
+    "d": 0.3,
+    "off": [
+     40,
+     70
+    ]
+   },
+   {
+    "text": "Pazyryk",
+    "sub": "Altai",
+    "lon": 88.05,
+    "lat": 50.73,
+    "at": "to Siberia",
+    "d": 0.2,
+    "off": [
+     -60,
+     76
+    ]
+   },
+   {
+    "text": "Arzhan",
+    "sub": "Tuva",
+    "lon": 93.67,
+    "lat": 52.07,
+    "at": "to Siberia",
+    "d": 0.6,
+    "off": [
+     -40,
+     -80
+    ]
+   }
+  ],
+  "note": "Selected sites; modern place names"
+ },
+ "teldan_loc": {
+  "type": "map",
+  "basemap": "satellite",
+  "zmax": 10,
+  "bounds": [
+   33.2,
+   37.6,
+   31.7,
+   33.95
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 35.3,
+    "lat": 32.8,
+    "z": 1.0
+   },
+   {
+    "at": "in the far north of Israel",
+    "lon": 35.6,
+    "lat": 33.1,
+    "z": 1.5
+   }
+  ],
+  "regions": [
+   {
+    "text": "Mediterranean Sea",
+    "lon": 34.2,
+    "lat": 32.5,
+    "size": 30,
+    "t": 0.2
+   },
+   {
+    "text": "Galilee",
+    "lon": 35.35,
+    "lat": 32.9,
+    "size": 26,
+    "t": 0.6
+   }
+  ],
+  "places": [
+   {
+    "text": "Tel Dan",
+    "sub": "far north of Israel",
+    "lon": 35.652,
+    "lat": 33.249,
+    "style": "major",
+    "at": "at Tel Dan",
+    "d": 0.2,
+    "off": [
+     -50,
+     -84
+    ]
+   },
+   {
+    "text": "Mount Hermon",
+    "lon": 35.857,
+    "lat": 33.416,
+    "at": "in the far north",
+    "off": [
+     50,
+     -60
+    ]
+   }
+  ],
+  "note": "Modern coastline"
+ },
+ "aram": {
+  "type": "map",
+  "basemap": "satellite",
+  "zmax": 9,
+  "bounds": [
+   32.6,
+   38.6,
+   30.9,
+   34.3
+  ],
+  "header": {
+   "kicker": "The 9th century BC",
+   "title": "Enemy kingdoms",
+   "t": 0.2
+  },
+  "cam": [
+   {
+    "t": 0,
+    "lon": 35.6,
+    "lat": 32.6,
+    "z": 1.0
+   },
+   {
+    "t": 6,
+    "lon": 35.6,
+    "lat": 32.6,
+    "z": 1.08
+   }
+  ],
+  "regions": [
+   {
+    "text": "Aram",
+    "lon": 36.9,
+    "lat": 33.15,
+    "at": "king of Aram-Damascus"
+   },
+   {
+    "text": "Israel",
+    "lon": 35.75,
+    "lat": 32.5,
+    "at": "the great enemy of Israel"
+   },
+   {
+    "text": "Judah",
+    "lon": 34.75,
+    "lat": 31.45,
+    "at": "a king of the House of David"
+   }
+  ],
+  "places": [
+   {
+    "text": "Damascus",
+    "sub": "capital of Aram",
+    "lon": 36.306,
+    "lat": 33.513,
+    "style": "major",
+    "at": "king of Aram-Damascus",
+    "d": 0.2,
+    "off": [
+     50,
+     -80
+    ]
+   },
+   {
+    "text": "Tel Dan",
+    "lon": 35.652,
+    "lat": 33.249,
+    "t": 0.4,
+    "off": [
+     -50,
+     -60
+    ]
+   },
+   {
+    "text": "Samaria",
+    "sub": "capital of Israel",
+    "lon": 35.19,
+    "lat": 32.28,
+    "at": "the great enemy of Israel",
+    "off": [
+     -60,
+     -50
+    ]
+   },
+   {
+    "text": "Jerusalem",
+    "sub": "capital of Judah",
+    "lon": 35.23,
+    "lat": 31.78,
+    "at": "a king of the House of David",
+    "off": [
+     60,
+     50
+    ]
+   }
+  ],
+  "note": "Kingdom names placed approximately; no borders shown"
+ },
+ "hattusa_loc": {
+  "type": "map",
+  "basemap": "satellite",
+  "bounds": [
+   25,
+   45,
+   34.6,
+   43.4
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 34,
+    "lat": 39,
+    "z": 1.0
+   },
+   {
+    "at": "near the village of Boğazköy",
+    "lon": 34.6,
+    "lat": 39.9,
+    "z": 1.8
+   }
+  ],
+  "regions": [
+   {
+    "text": "Black Sea",
+    "lon": 34.5,
+    "lat": 42.7,
+    "size": 32,
+    "t": 0.3
+   },
+   {
+    "text": "Mediterranean Sea",
+    "lon": 31.0,
+    "lat": 35.4,
+    "size": 30,
+    "t": 0.6
+   },
+   {
+    "text": "Turkey today",
+    "lon": 31.5,
+    "lat": 39.0,
+    "size": 30,
+    "t": 1.0
+   }
+  ],
+  "places": [
+   {
+    "text": "Hattusa",
+    "sub": "near Boğazköy",
+    "lon": 34.615,
+    "lat": 40.02,
+    "style": "major",
+    "at": "near the village of Boğazköy",
+    "d": 0.3,
+    "off": [
+     50,
+     -84
+    ]
+   }
+  ],
+  "note": "Modern coastline"
+ },
+ "hittite_empire": {
+  "type": "map",
+  "basemap": "satellite",
+  "bounds": [
+   23.5,
+   44.5,
+   33.0,
+   42.6
+  ],
+  "header": {
+   "kicker": "About 1300 BC",
+   "title": "The Hittite Empire",
+   "t": 0.3
+  },
+  "cam": [
+   {
+    "t": 0,
+    "lon": 34,
+    "lat": 38,
+    "z": 1.0
+   },
+   {
+    "t": 7,
+    "lon": 34.5,
+    "lat": 38,
+    "z": 1.08
+   }
+  ],
+  "areas": [
+   {
+    "pts": [
+     [
+      26.8,
+      38.2
+     ],
+     [
+      27.3,
+      39.8
+     ],
+     [
+      29.5,
+      40.2
+     ],
+     [
+      31.5,
+      40.5
+     ],
+     [
+      33.5,
+      40.7
+     ],
+     [
+      35.5,
+      40.6
+     ],
+     [
+      37.5,
+      40.2
+     ],
+     [
+      39.0,
+      39.6
+     ],
+     [
+      40.3,
+      38.6
+     ],
+     [
+      40.4,
+      37.6
+     ],
+     [
+      39.6,
+      36.6
+     ],
+     [
+      38.9,
+      35.6
+     ],
+     [
+      37.6,
+      34.9
+     ],
+     [
+      36.6,
+      34.3
+     ],
+     [
+      35.9,
+      34.9
+     ],
+     [
+      35.8,
+      35.8
+     ],
+     [
+      36.1,
+      36.3
+     ],
+     [
+      35.2,
+      36.6
+     ],
+     [
+      33.9,
+      36.2
+     ],
+     [
+      32.6,
+      36.1
+     ],
+     [
+      30.6,
+      36.5
+     ],
+     [
+      28.8,
+      36.6
+     ],
+     [
+      27.4,
+      37.1
+     ]
+    ],
+    "label": "Hittite Empire",
+    "lpos": [
+     33.5,
+     38.6
+    ],
+    "at": "an empire that stretched"
+   }
+  ],
+  "places": [
+   {
+    "text": "Hattusa",
+    "sub": "the capital",
+    "lon": 34.615,
+    "lat": 40.02,
+    "style": "major",
+    "t": 0.4,
+    "off": [
+     50,
+     -80
+    ]
+   },
+   {
+    "text": "Carchemish",
+    "lon": 38.01,
+    "lat": 36.83,
+    "at": "into Syria",
+    "off": [
+     50,
+     -60
+    ]
+   }
+  ],
+  "regions": [
+   {
+    "text": "Syria",
+    "lon": 38.4,
+    "lat": 35.0,
+    "size": 28,
+    "at": "into Syria"
+   },
+   {
+    "text": "Mediterranean Sea",
+    "lon": 30.0,
+    "lat": 34.4,
+    "size": 28,
+    "t": 0.6
+   }
+  ],
+  "note": "Extent approximate, including vassal kingdoms"
+ },
+ "crete_loc": {
+  "type": "map",
+  "basemap": "satellite",
+  "bounds": [
+   19.5,
+   30.5,
+   34.2,
+   39.2
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 25,
+    "lat": 36.8,
+    "z": 1.0
+   },
+   {
+    "at": "ruled King Minos",
+    "lon": 25.0,
+    "lat": 35.6,
+    "z": 1.5
+   }
+  ],
+  "regions": [
+   {
+    "text": "Aegean Sea",
+    "lon": 25.3,
+    "lat": 37.4,
+    "size": 34,
+    "t": 0.4
+   },
+   {
+    "text": "Crete",
+    "lon": 24.2,
+    "lat": 35.0,
+    "size": 30,
+    "at": "On the island of Crete"
+   }
+  ],
+  "places": [
+   {
+    "text": "Knossos",
+    "sub": "north coast of Crete",
+    "lon": 25.163,
+    "lat": 35.298,
+    "style": "major",
+    "at": "ruled King Minos",
+    "d": 0.2,
+    "off": [
+     50,
+     -84
+    ]
+   }
+  ],
+  "note": "Modern coastline"
+ },
+ "crete_athens": {
+  "type": "map",
+  "basemap": "satellite",
+  "bounds": [
+   19.5,
+   30.5,
+   34.2,
+   39.2
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 24,
+    "lat": 36.6,
+    "z": 1.1
+   },
+   {
+    "t": 7,
+    "lon": 24,
+    "lat": 36.6,
+    "z": 1.16
+   }
+  ],
+  "regions": [
+   {
+    "text": "Aegean Sea",
+    "lon": 25.6,
+    "lat": 37.5,
+    "size": 32,
+    "t": 0.2
+   },
+   {
+    "text": "Mainland Greece",
+    "lon": 21.9,
+    "lat": 38.9,
+    "size": 28,
+    "at": "the mainland Greeks"
+   }
+  ],
+  "places": [
+   {
+    "text": "Knossos",
+    "sub": "the dominant power",
+    "lon": 25.163,
+    "lat": 35.298,
+    "style": "major",
+    "at": "Crete was the dominant power",
+    "off": [
+     50,
+     70
+    ]
+   },
+   {
+    "text": "Athens",
+    "lon": 23.727,
+    "lat": 37.984,
+    "t": 0.4,
+    "off": [
+     50,
+     -60
+    ]
+   },
+   {
+    "text": "Mycenae",
+    "lon": 22.756,
+    "lat": 37.731,
+    "at": "the mainland Greeks",
+    "off": [
+     -50,
+     60
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      22.9,
+      37.5
+     ],
+     [
+      23.6,
+      36.6
+     ],
+     [
+      24.6,
+      35.8
+     ],
+     [
+      25.1,
+      35.4
+     ]
+    ],
+    "style": "tribute",
+    "at": "until they took Knossos",
+    "len": 1.2,
+    "label": "about 1450 BC",
+    "lpos": 0.5
+   }
+  ],
+  "note": "Modern coastline"
+ },
+ "mycenae_loc": {
+  "type": "map",
+  "basemap": "satellite",
+  "zmax": 9,
+  "bounds": [
+   19.5,
+   28.5,
+   35.8,
+   40.4
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 24,
+    "lat": 38,
+    "z": 1.0
+   },
+   {
+    "t": 2.5,
+    "lon": 23.1,
+    "lat": 37.8,
+    "z": 1.7
+   }
+  ],
+  "regions": [
+   {
+    "text": "Aegean Sea",
+    "lon": 25.2,
+    "lat": 38.5,
+    "size": 32,
+    "t": 0.3
+   },
+   {
+    "text": "Peloponnese",
+    "lon": 21.9,
+    "lat": 37.3,
+    "size": 28,
+    "t": 0.6
+   }
+  ],
+  "places": [
+   {
+    "text": "Mycenae",
+    "sub": "the Argolid, Greece",
+    "lon": 22.756,
+    "lat": 37.731,
+    "style": "major",
+    "t": 0.2,
+    "off": [
+     50,
+     -84
+    ]
+   }
+  ],
+  "note": "Modern coastline"
+ },
+ "troad": {
+  "type": "map",
+  "basemap": "satellite",
+  "zmax": 9,
+  "bounds": [
+   22,
+   31,
+   38.2,
+   42.2
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 26.5,
+    "lat": 40.2,
+    "z": 1.0
+   },
+   {
+    "t": 4,
+    "lon": 26.6,
+    "lat": 40.0,
+    "z": 1.35
+   }
+  ],
+  "regions": [
+   {
+    "text": "Aegean Sea",
+    "lon": 24.9,
+    "lat": 39.2,
+    "size": 32,
+    "t": 0.2
+   },
+   {
+    "text": "Sea of Marmara",
+    "lon": 28.1,
+    "lat": 40.75,
+    "size": 26,
+    "t": 0.5
+   },
+   {
+    "text": "Dardanelles",
+    "lon": 26.62,
+    "lat": 40.47,
+    "size": 22,
+    "t": 0.8
+   }
+  ],
+  "areas": [
+   {
+    "pts": [
+     [
+      26.1,
+      40.08
+     ],
+     [
+      26.6,
+      40.36
+     ],
+     [
+      27.4,
+      40.3
+     ],
+     [
+      27.6,
+      39.9
+     ],
+     [
+      27.0,
+      39.45
+     ],
+     [
+      26.2,
+      39.45
+     ],
+     [
+      26.05,
+      39.75
+     ]
+    ],
+    "label": "The Troad",
+    "lpos": [
+     26.75,
+     39.85
+    ],
+    "t": 0.6
+   }
+  ],
+  "note": "Modern coastline"
+ },
+ "dardanelles": {
+  "type": "map",
+  "basemap": "satellite",
+  "zmax": 10,
+  "bounds": [
+   24.6,
+   29.4,
+   39.35,
+   41.35
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 26.6,
+    "lat": 40.2,
+    "z": 1.0
+   },
+   {
+    "t": 8,
+    "lon": 26.5,
+    "lat": 40.15,
+    "z": 1.12
+   }
+  ],
+  "regions": [
+   {
+    "text": "Aegean Sea",
+    "lon": 25.1,
+    "lat": 39.75,
+    "size": 32,
+    "t": 0.2
+   },
+   {
+    "text": "Sea of Marmara",
+    "lon": 28.3,
+    "lat": 40.75,
+    "size": 28,
+    "at": "between the Aegean and the Black Sea"
+   }
+  ],
+  "places": [
+   {
+    "text": "Troy",
+    "sub": "Hisarlık",
+    "lon": 26.239,
+    "lat": 39.957,
+    "style": "major",
+    "at": "It stands at the mouth",
+    "off": [
+     50,
+     70
+    ]
+   },
+   {
+    "text": "Beşika Bay",
+    "sub": "ships waited for the wind",
+    "lon": 26.16,
+    "lat": 39.84,
+    "at": "ships often had to wait",
+    "off": [
+     -50,
+     60
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      25.5,
+      39.97
+     ],
+     [
+      26.18,
+      40.04
+     ],
+     [
+      26.4,
+      40.15
+     ],
+     [
+      26.56,
+      40.29
+     ],
+     [
+      26.7,
+      40.42
+     ],
+     [
+      27.2,
+      40.6
+     ],
+     [
+      28.0,
+      40.8
+     ]
+    ],
+    "style": "sea",
+    "at": "the Dardanelles",
+    "len": 1.6,
+    "label": "to the Black Sea",
+    "lpos": 0.85
+   },
+   {
+    "pts": [
+     [
+      26.16,
+      40.0
+     ],
+     [
+      25.85,
+      39.93
+     ],
+     [
+      25.45,
+      39.86
+     ]
+    ],
+    "style": "letters",
+    "at": "strong winds and currents",
+    "len": 0.9,
+    "label": "wind & current",
+    "lpos": 0.6
+   }
+  ],
+  "note": "Modern coastline"
+ },
+ "ahhiyawa": {
+  "type": "map",
+  "basemap": "satellite",
+  "bounds": [
+   19.5,
+   45,
+   32.0,
+   43.2
+  ],
+  "header": {
+   "kicker": "The 13th century BC",
+   "title": "A quarrel over Wilusa",
+   "t": 0.3
+  },
+  "cam": [
+   {
+    "t": 0,
+    "lon": 31,
+    "lat": 38.5,
+    "z": 1.0
+   },
+   {
+    "t": 8,
+    "lon": 30,
+    "lat": 38.5,
+    "z": 1.07
+   }
+  ],
+  "regions": [
+   {
+    "text": "Ahhiyawa",
+    "lon": 22.6,
+    "lat": 38.9,
+    "size": 34,
+    "at": "king of the Ahhiyawa"
+   }
+  ],
+  "areas": [
+   {
+    "pts": [
+     [
+      26.8,
+      38.2
+     ],
+     [
+      27.3,
+      39.8
+     ],
+     [
+      29.5,
+      40.2
+     ],
+     [
+      31.5,
+      40.5
+     ],
+     [
+      33.5,
+      40.7
+     ],
+     [
+      35.5,
+      40.6
+     ],
+     [
+      37.5,
+      40.2
+     ],
+     [
+      39.0,
+      39.6
+     ],
+     [
+      40.3,
+      38.6
+     ],
+     [
+      40.4,
+      37.6
+     ],
+     [
+      39.6,
+      36.6
+     ],
+     [
+      38.9,
+      35.6
+     ],
+     [
+      37.6,
+      34.9
+     ],
+     [
+      36.6,
+      34.3
+     ],
+     [
+      35.9,
+      34.9
+     ],
+     [
+      35.8,
+      35.8
+     ],
+     [
+      36.1,
+      36.3
+     ],
+     [
+      35.2,
+      36.6
+     ],
+     [
+      33.9,
+      36.2
+     ],
+     [
+      32.6,
+      36.1
+     ],
+     [
+      30.6,
+      36.5
+     ],
+     [
+      28.8,
+      36.6
+     ],
+     [
+      27.4,
+      37.1
+     ]
+    ],
+    "label": "Hittites",
+    "lpos": [
+     34.0,
+     38.6
+    ],
+    "at": "between the Hittites"
+   }
+  ],
+  "places": [
+   {
+    "text": "Wilusa",
+    "sub": "most likely Troy",
+    "lon": 26.239,
+    "lat": 39.957,
+    "style": "major",
+    "at": "a quarrel over Wilusa",
+    "off": [
+     -40,
+     96
+    ]
+   },
+   {
+    "text": "Hattusa",
+    "lon": 34.615,
+    "lat": 40.02,
+    "at": "between the Hittites",
+    "d": 0.3,
+    "off": [
+     50,
+     -60
+    ]
+   }
+  ],
+  "note": "Locations as most scholars place them; extents approximate"
+ },
+ "co2_layer": {
+  "type": "xsection",
+  "kicker": "Hierapolis · the Plutonium",
+  "title": "A lake of gas",
+  "layer": {
+   "t": 0.4
+  },
+  "source": "H. Pfanz et al., Archaeological and Anthropological Sciences (2019)",
+  "labels": [
+   {
+    "text": "Grotto: up to 91% CO₂",
+    "x": 0.64,
+    "y": 0.4,
+    "at": "up to ninety-one per cent"
+   },
+   {
+    "text": "Arena at dawn: about 35% CO₂",
+    "sub": "in a layer close to the ground",
+    "x": 0.42,
+    "y": 0.5,
+    "at": "around thirty-five per cent"
+   },
+   {
+    "text": "Gas shown in orange; it is invisible",
+    "x": 0.8,
+    "y": 0.93,
+    "t": 1.5
+   }
+  ]
+ },
+ "co2_heavy": {
+  "type": "xsection",
+  "kicker": "Carbon dioxide",
+  "title": "Heavier than air",
+  "layer": {
+   "t": 0.2
+  },
+  "flow": {
+   "at": "It flows downhill"
+  },
+  "source": "H. Pfanz et al., Archaeological and Anthropological Sciences (2019)",
+  "labels": [
+   {
+    "text": "Heavier than air",
+    "sub": "it flows downhill and pools in hollows",
+    "x": 0.45,
+    "y": 0.45,
+    "at": "it is heavier than air"
+   },
+   {
+    "text": "Gas shown in orange; it is invisible",
+    "x": 0.8,
+    "y": 0.93,
+    "t": 1.0
+   }
+  ]
+ },
+ "co2_bull": {
+  "type": "xsection",
+  "kicker": "The Plutonium",
+  "title": "Why the priests survived",
+  "layer": {
+   "t": 0.0
+  },
+  "figures": {
+   "t": 0.2
+  },
+  "source": "H. Pfanz et al., Archaeological and Anthropological Sciences (2019)",
+  "labels": [
+   {
+    "text": "A bull's head: inside the gas",
+    "x": 0.4,
+    "y": 0.47,
+    "at": "A bull's head hangs low"
+   },
+   {
+    "text": "A standing priest's head: above it",
+    "x": 0.62,
+    "y": 0.36,
+    "at": "A tall priest"
+   }
+  ]
+ },
+ "thonis_survey": {
+  "type": "survey",
+  "kicker": "Thonis-Heracleion",
+  "title": "Searching the bay",
+  "sweep": {
+   "at": "first mapped the seabed"
+  },
+  "len": 7.0,
+  "source": "F. Goddio, Topography and Excavation of Heracleion-Thonis (2007)",
+  "labels": [
+   {
+    "text": "Magnetometer",
+    "sub": "metal and stone",
+    "x": 0.22,
+    "y": 0.5,
+    "at": "sensitive magnetometers"
+   },
+   {
+    "text": "Sonar",
+    "sub": "shapes of buried structures",
+    "x": 0.55,
+    "y": 0.5,
+    "at": "and sonar"
+   },
+   {
+    "text": "Buried under the sand",
+    "x": 0.8,
+    "y": 0.66,
+    "at": "the shapes of buried"
+   }
+  ]
+ },
+ "thonis_finds": {
+  "type": "pills",
+  "kicker": "Raised from the seabed",
+  "title": "Heracleion",
+  "cols": 3,
+  "source": "F. Goddio, Topography and Excavation of Heracleion-Thonis (2007)",
+  "items": [
+   {
+    "text": "Colossal statues",
+    "sub": "red granite, over 5 m",
+    "t": 0.1
+   },
+   {
+    "text": "Hapy",
+    "sub": "god of the Nile flood",
+    "t": 0.35
+   },
+   {
+    "text": "Temple of Amun",
+    "t": 0.6
+   },
+   {
+    "text": "Gold coins",
+    "t": 0.85
+   },
+   {
+    "text": "Dozens of ships",
+    "t": 1.1,
+    "hl": true
+   },
+   {
+    "text": "Hundreds of anchors",
+    "at": "hundreds of stone anchors"
+   }
+  ]
+ },
+ "thonis_name": {
+  "type": "pills",
+  "kicker": "The stele of Nectanebo I, 380 BC",
+  "title": "One city, two names",
+  "cols": 2,
+  "source": "F. Goddio, Topography and Excavation of Heracleion-Thonis (2007)",
+  "items": [
+   {
+    "text": "Thonis",
+    "sub": "the Egyptian name",
+    "at": "Thonis was the Egyptian name"
+   },
+   {
+    "text": "Heracleion",
+    "sub": "the Greek name",
+    "at": "Heracleion was the Greek name"
+   }
+  ]
+ },
+ "baris": {
+  "type": "boat",
+  "kicker": "Herodotus, Histories 2.96",
+  "title": "The Nile cargo boat",
+  "planks": {
+   "at": "built from short planks"
+  },
+  "rudder": {
+   "at": "steered by a rudder"
+  },
+  "source": "Herodotus 2.96; A. Belov, Ship 17: a baris from Thonis-Heracleion (2019)",
+  "labels": [
+   {
+    "text": "Short acacia planks",
+    "sub": "laid like courses of bricks",
+    "x": 0.33,
+    "y": 0.8,
+    "at": "laid like courses"
+   },
+   {
+    "text": "Rudder through the keel",
+    "x": 0.74,
+    "y": 0.88,
+    "at": "a rudder passed"
+   }
+  ]
+ },
+ "herodotus_claims": {
+  "type": "pills",
+  "kicker": "Herodotus, Histories 4.71–75",
+  "title": "What Herodotus described",
+  "cols": 2,
+  "items": [
+   {
+    "text": "50 servants, 50 horses",
+    "sub": "mounted around the mound",
+    "at": "strangled fifty"
+   },
+   {
+    "text": "A ring of dead horsemen",
+    "at": "a ring of dead horsemen"
+   },
+   {
+    "text": "A tent of felt",
+    "at": "a small tent of felt"
+   },
+   {
+    "text": "Hemp seeds on hot stones",
+    "at": "threw hemp seeds"
+   }
+  ]
+ },
+ "hemp_tent": {
+  "type": "tent",
+  "kicker": "Pazyryk, barrow 2",
+  "title": "The hemp tent, found",
+  "poles": {
+   "t": 0.2
+  },
+  "cover": {
+   "at": "which had once held a covering"
+  },
+  "cauldron": {
+   "at": "a bronze cauldron"
+  },
+  "seeds": {
+   "at": "charred hemp seeds"
+  },
+  "source": "S. Rudenko, Frozen Tombs of Siberia (1970); Herodotus 4.75",
+  "labels": [
+   {
+    "text": "Six poles",
+    "x": 0.8,
+    "y": 0.34,
+    "at": "six poles"
+   },
+   {
+    "text": "Bronze cauldron filled with stones",
+    "x": 0.78,
+    "y": 0.62,
+    "at": "a bronze cauldron"
+   },
+   {
+    "text": "Charred hemp seeds",
+    "x": 0.8,
+    "y": 0.75,
+    "at": "charred hemp seeds"
+   }
+  ]
+ },
+ "herodotus_check": {
+  "type": "pills",
+  "kicker": "Herodotus and the Scythians",
+  "title": "The verdict",
+  "cols": 3,
+  "items": [
+   {
+    "text": "Great mounds ✓",
+    "at": "the great mounds"
+   },
+   {
+    "text": "Horses & servants ✓",
+    "at": "the horses and servants"
+   },
+   {
+    "text": "Gold ✓",
+    "at": "the gold, and even"
+   },
+   {
+    "text": "The hemp smoke ✓",
+    "at": "even the hemp smoke",
+    "hl": true
+   },
+   {
+    "text": "50 stuffed horsemen",
+    "sub": "not yet found",
+    "at": "No one has yet"
+   }
+  ]
+ },
+ "bytdwd": {
+  "type": "inscription",
+  "script": "phoenician",
+  "rtl": true,
+  "kicker": "The Tel Dan stele, line 9",
+  "title": "Six letters",
+  "glyphs": [
+   [
+    "10903",
+    "d"
+   ],
+   [
+    "10905",
+    "w"
+   ],
+   [
+    "10903",
+    "d"
+   ],
+   [
+    "10915",
+    "t"
+   ],
+   [
+    "10909",
+    "y"
+   ],
+   [
+    "10901",
+    "b"
+   ]
+  ],
+  "signs": {
+   "at": "bet, yod"
+  },
+  "step": 0.42,
+  "lines": [
+   {
+    "text": "bytdwd · beit David",
+    "at": "Beit David",
+    "size": 48
+   },
+   {
+    "text": "“HOUSE OF DAVID”",
+    "big": true,
+    "size": 72,
+    "at": "House of David"
+   }
+  ],
+  "source": "A. Biran & J. Naveh, Israel Exploration Journal 43 (1993) and 45 (1995)"
+ },
+ "david_check": {
+  "type": "pills",
+  "kicker": "The Tel Dan stele",
+  "title": "What it shows",
+  "cols": 2,
+  "items": [
+   {
+    "text": "A dynasty called the House of David",
+    "sub": "by the 9th century BC",
+    "at": "A dynasty named after him",
+    "hl": true
+   },
+   {
+    "text": "Not the stories of his life",
+    "sub": "Goliath, the psalms, the court",
+    "at": "Not that David killed"
+   }
+  ]
+ },
+ "hittite_family": {
+  "type": "pills",
+  "kicker": "Bedřich Hrozný, 1915",
+  "title": "An Indo-European language",
+  "cols": 4,
+  "items": [
+   {
+    "text": "Hittite",
+    "hl": true,
+    "at": "it was Indo-European"
+   },
+   {
+    "text": "Greek",
+    "at": "related to Greek"
+   },
+   {
+    "text": "Latin",
+    "at": "Latin and English"
+   },
+   {
+    "text": "English",
+    "at": "and English"
+   }
+  ],
+  "source": "B. Hrozný, Die Sprache der Hethiter (1917)"
+ },
+ "hittite_oldest": {
+  "type": "pills",
+  "kicker": "The oldest written Indo-European language",
+  "title": "Hittite",
+  "cols": 3,
+  "items": [
+   {
+    "text": "Hittite",
+    "sub": "from about 1650 BC",
+    "hl": true,
+    "t": 0.4
+   },
+   {
+    "text": "Greek",
+    "sub": "Linear B, from about 1450 BC",
+    "at": "before the earliest Greek"
+   },
+   {
+    "text": "Sanskrit to English",
+    "sub": "the same language family",
+    "at": "from Sanskrit to English"
+   }
+  ]
+ },
+ "labyrinth_tablet": {
+  "type": "inscription",
+  "script": "linearb",
+  "kicker": "Knossos tablet Gg 702 · Linear B",
+  "title": "The Mistress of the Labyrinth",
+  "glyphs": [
+   [
+    "10005",
+    "da"
+   ],
+   [
+    "10046",
+    "pu₂"
+   ],
+   [
+    "1002a",
+    "ri"
+   ],
+   [
+    "10035",
+    "to"
+   ],
+   [
+    "1000d",
+    "jo"
+   ],
+   null,
+   [
+    "10021",
+    "po"
+   ],
+   [
+    "10034",
+    "ti"
+   ],
+   [
+    "1001b",
+    "ni"
+   ],
+   [
+    "1000a",
+    "ja"
+   ]
+  ],
+  "signs": {
+   "t": 0.3
+  },
+  "step": 0.18,
+  "lines": [
+   {
+    "text": "da-pu₂-ri-to-jo po-ti-ni-ja",
+    "at": "one records an offering",
+    "size": 46
+   },
+   {
+    "text": "“TO THE MISTRESS OF THE LABYRINTH”",
+    "big": true,
+    "size": 60,
+    "at": "Mistress of the Labyrinth"
+   }
+  ],
+  "source": "KN Gg 702; M. Ventris & J. Chadwick, Documents in Mycenaean Greek (1973)",
+  "gsize": 130
+ },
+ "knossos_sheep": {
+  "type": "pills",
+  "kicker": "The palace accounts of Knossos",
+  "title": "A wool economy",
+  "cols": 1,
+  "items": [
+   {
+    "text": "About 100,000 sheep",
+    "sub": "counted on clay tablets for the palace",
+    "hl": true,
+    "at": "around a hundred thousand"
+   }
+  ],
+  "source": "J. T. Killen, Annual of the British School at Athens 59 (1964)"
+ },
+ "mask_dates": {
+  "type": "pills",
+  "kicker": "The Mask of Agamemnon",
+  "title": "Too old for Troy",
+  "cols": 2,
+  "items": [
+   {
+    "text": "The shaft graves",
+    "sub": "about 1600–1500 BC",
+    "at": "The shaft graves date",
+    "hl": true
+   },
+   {
+    "text": "A Trojan War?",
+    "sub": "about 1250–1180 BC, if it happened",
+    "at": "centuries before any likely"
+   }
+  ]
+ },
+ "linearb_names": {
+  "type": "pills",
+  "kicker": "Names in the Linear B tablets",
+  "title": "Gods and heroes",
+  "cols": 3,
+  "items": [
+   {
+    "text": "Zeus",
+    "at": "the gods Zeus"
+   },
+   {
+    "text": "Hera",
+    "at": "Hera and Poseidon"
+   },
+   {
+    "text": "Poseidon",
+    "at": "and Poseidon"
+   },
+   {
+    "text": "Achilles",
+    "sub": "an ordinary man",
+    "at": "men called Achilles",
+    "hl": true
+   },
+   {
+    "text": "Hector",
+    "sub": "an ordinary man",
+    "at": "and Hector",
+    "hl": true
+   }
+  ],
+  "source": "M. Ventris & J. Chadwick, Documents in Mycenaean Greek (1973)"
+ },
+ "troy_layers": {
+  "type": "stack",
+  "kicker": "Hisarlık",
+  "title": "City upon city",
+  "build": {
+   "at": "He found city after city"
+  },
+  "step": 0.3,
+  "layers": [
+   {
+    "name": "Troy I",
+    "date": "c. 3000–2550 BC"
+   },
+   {
+    "name": "Troy II",
+    "date": "c. 2550–2250 BC",
+    "tag": "the gold hoard",
+    "hl": {
+     "at": "near the bottom"
+    }
+   },
+   {
+    "name": "Troy III",
+    "date": "c. 2250–2200 BC"
+   },
+   {
+    "name": "Troy IV",
+    "date": "c. 2200–1900 BC"
+   },
+   {
+    "name": "Troy V",
+    "date": "c. 1900–1750 BC"
+   },
+   {
+    "name": "Troy VI",
+    "date": "c. 1750–1300 BC"
+   },
+   {
+    "name": "Troy VII",
+    "date": "c. 1300–950 BC"
+   },
+   {
+    "name": "Troy VIII",
+    "date": "Greek Ilion"
+   },
+   {
+    "name": "Troy IX",
+    "date": "Roman Ilium"
+   }
+  ],
+  "source": "C. B. Rose, The Archaeology of Greek and Roman Troy (2014)"
+ },
+ "troy_dates": {
+  "type": "pills",
+  "kicker": "Troy",
+  "title": "The wrong city",
+  "cols": 2,
+  "items": [
+   {
+    "text": "Priam's Treasure",
+    "sub": "Troy II, about 2400 BC",
+    "at": "It came from the second city"
+   },
+   {
+    "text": "Homer's Troy?",
+    "sub": "Troy VI–VIIa, about 1750–1180 BC",
+    "at": "more than a thousand years",
+    "hl": true
+   }
+  ],
+  "source": "C. B. Rose, The Archaeology of Greek and Roman Troy (2014)"
+ },
+ "wilusa": {
+  "type": "pills",
+  "kicker": "Hittite tablets",
+  "title": "Names that match",
+  "cols": 2,
+  "items": [
+   {
+    "text": "Wilusa",
+    "sub": "Hittite name of the kingdom",
+    "at": "called Wilusa"
+   },
+   {
+    "text": "(W)ilios = Ilios",
+    "sub": "Homer's Troy",
+    "at": "the older form",
+    "hl": true
+   },
+   {
+    "text": "Alaksandu",
+    "sub": "a king of Wilusa, c. 1280 BC",
+    "at": "named Alaksandu"
+   },
+   {
+    "text": "Alexandros",
+    "sub": "Homer's Paris",
+    "at": "Homer's Paris had",
+    "hl": true
+   }
+  ],
+  "source": "Alaksandu treaty (CTH 76); J. Latacz, Troy and Homer (2004)"
+ }
+}
