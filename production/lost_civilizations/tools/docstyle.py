@@ -148,7 +148,7 @@ class ContextCard:
         self.spr = np.asarray(im, np.float32)
     def draw(self, a, t, dur):
         k = min(sstep(t / 0.45), sstep((dur - t) / 0.45))
-        return paste(a, self.spr, 90 - 60 * (1 - k), H - 120 - self.spr.shape[0], k)
+        return paste(a, self.spr, W - 90 - self.spr.shape[1] + 60 * (1 - k), H - 120 - self.spr.shape[0], k)   # lower right: the lower third owns the lower left
 
 class PunchTitle:
     def __init__(self, text):
