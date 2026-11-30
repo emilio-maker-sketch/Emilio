@@ -1,5 +1,5 @@
 {
- "duration": 3415.052999999997,
+ "duration": 3513.520999999997,
  "items": [
   {
    "type": "shot",
@@ -3010,8 +3010,48 @@
    "chapter": "04_house_of_david"
   },
   {
-   "type": "card",
+   "type": "shot",
+   "id": "04-14-x",
+   "sid": "04-14-x",
+   "chapter": "04_house_of_david",
+   "para": 14,
    "start": 1737.605,
+   "dur": 33.357,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1738.205,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/14.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "card",
+   "start": 1770.962,
    "dur": 5.0,
    "line1": "LEGEND FOUR",
    "line2": "THE FORGOTTEN EMPIRE OF THE BIBLE",
@@ -3021,7 +3061,7 @@
     "grade": "dusk",
     "desc": "A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills",
     "clip": null,
-    "clip_from": 1875.434,
+    "clip_from": 1908.791,
     "clip_dur": 5.865
    }
   },
@@ -3031,7 +3071,7 @@
    "sid": "05-00-x",
    "chapter": "05_hittites",
    "para": 0,
-   "start": 1742.205,
+   "start": 1775.562,
    "dur": 26.717,
    "kind": "footage",
    "size": "WS",
@@ -3061,7 +3101,7 @@
   },
   {
    "type": "voice",
-   "start": 1743.705,
+   "start": 1777.062,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/00.wav",
    "chapter": "05_hittites"
   },
@@ -3071,7 +3111,7 @@
    "sid": "05-01-x",
    "chapter": "05_hittites",
    "para": 1,
-   "start": 1768.922,
+   "start": 1802.279,
    "dur": 27.243,
    "kind": "footage",
    "size": "WS",
@@ -3101,7 +3141,7 @@
   },
   {
    "type": "voice",
-   "start": 1769.522,
+   "start": 1802.879,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/01.wav",
    "chapter": "05_hittites"
   },
@@ -3111,7 +3151,7 @@
    "sid": "05-02-0",
    "chapter": "05_hittites",
    "para": 2,
-   "start": 1796.165,
+   "start": 1829.522,
    "dur": 13.454,
    "kind": "photo",
    "size": "WS",
@@ -3138,7 +3178,7 @@
   },
   {
    "type": "voice",
-   "start": 1796.765,
+   "start": 1830.122,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/02.wav",
    "chapter": "05_hittites"
   },
@@ -3148,7 +3188,7 @@
    "sid": "05-02-1",
    "chapter": "05_hittites",
    "para": 2,
-   "start": 1809.619,
+   "start": 1842.976,
    "dur": 20.837,
    "kind": "photo",
    "size": "CU",
@@ -3175,7 +3215,7 @@
    "sid": "05-03-0",
    "chapter": "05_hittites",
    "para": 3,
-   "start": 1830.456,
+   "start": 1863.813,
    "dur": 16.516,
    "kind": "map",
    "size": "MAP",
@@ -3197,7 +3237,7 @@
   },
   {
    "type": "voice",
-   "start": 1831.056,
+   "start": 1864.413,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/03.wav",
    "chapter": "05_hittites"
   },
@@ -3207,7 +3247,7 @@
    "sid": "05-03-1",
    "chapter": "05_hittites",
    "para": 3,
-   "start": 1846.972,
+   "start": 1880.329,
    "dur": 2.709,
    "kind": "photo",
    "size": "WS",
@@ -3238,7 +3278,7 @@
    "sid": "05-03-2",
    "chapter": "05_hittites",
    "para": 3,
-   "start": 1849.681,
+   "start": 1883.038,
    "dur": 5.341,
    "kind": "footage",
    "size": "CU",
@@ -3266,7 +3306,7 @@
    "sid": "05-04-0",
    "chapter": "05_hittites",
    "para": 4,
-   "start": 1855.022,
+   "start": 1888.379,
    "dur": 12.755,
    "kind": "photo",
    "size": "MS",
@@ -3293,7 +3333,7 @@
   },
   {
    "type": "voice",
-   "start": 1855.622,
+   "start": 1888.979,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/04.wav",
    "chapter": "05_hittites"
   },
@@ -3303,7 +3343,7 @@
    "sid": "05-04-1",
    "chapter": "05_hittites",
    "para": 4,
-   "start": 1867.777,
+   "start": 1901.134,
    "dur": 7.657,
    "kind": "photo",
    "size": "WS",
@@ -3330,7 +3370,7 @@
    "sid": "05-04-2",
    "chapter": "05_hittites",
    "para": 4,
-   "start": 1875.434,
+   "start": 1908.791,
    "dur": 5.065,
    "kind": "vid",
    "size": "EWS",
@@ -3357,7 +3397,7 @@
    "sid": "05-05-x",
    "chapter": "05_hittites",
    "para": 5,
-   "start": 1880.499,
+   "start": 1913.856,
    "dur": 28.263,
    "kind": "still",
    "size": "WS",
@@ -3386,7 +3426,7 @@
   },
   {
    "type": "voice",
-   "start": 1881.099,
+   "start": 1914.456,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/05.wav",
    "chapter": "05_hittites"
   },
@@ -3396,7 +3436,7 @@
    "sid": "05-06-0",
    "chapter": "05_hittites",
    "para": 6,
-   "start": 1908.762,
+   "start": 1942.119,
    "dur": 8.61,
    "kind": "photo",
    "size": "CU",
@@ -3423,7 +3463,7 @@
   },
   {
    "type": "voice",
-   "start": 1909.362,
+   "start": 1942.719,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/06.wav",
    "chapter": "05_hittites"
   },
@@ -3433,7 +3473,7 @@
    "sid": "05-06-1",
    "chapter": "05_hittites",
    "para": 6,
-   "start": 1917.371,
+   "start": 1950.728,
    "dur": 3.252,
    "kind": "photo",
    "size": "CU",
@@ -3460,7 +3500,7 @@
    "sid": "05-06-2",
    "chapter": "05_hittites",
    "para": 6,
-   "start": 1920.623,
+   "start": 1953.98,
    "dur": 3.167,
    "kind": "diagram",
    "size": "PILLS",
@@ -3489,7 +3529,7 @@
    "sid": "05-06-3",
    "chapter": "05_hittites",
    "para": 6,
-   "start": 1923.79,
+   "start": 1957.147,
    "dur": 7.279,
    "kind": "still",
    "size": "MS",
@@ -3516,7 +3556,7 @@
    "sid": "05-07-0",
    "chapter": "05_hittites",
    "para": 7,
-   "start": 1931.069,
+   "start": 1964.426,
    "dur": 15.722,
    "kind": "diagram",
    "size": "PILLS",
@@ -3539,17 +3579,56 @@
   },
   {
    "type": "voice",
-   "start": 1931.669,
+   "start": 1965.026,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/07.wav",
    "chapter": "05_hittites"
   },
   {
    "type": "shot",
-   "id": "05-08-0",
-   "sid": "05-08-0",
+   "id": "05-08-x",
+   "sid": "05-08-x",
    "chapter": "05_hittites",
    "para": 8,
-   "start": 1946.791,
+   "start": 1980.148,
+   "dur": 34.548,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_09-04-3.png",
+   "crop": [
+    0.15000000000000002,
+    0.0,
+    0.9500000000000001,
+    0.8
+   ],
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "move": "explore",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1980.748,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/08.wav",
+   "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-09-0",
+   "sid": "05-09-0",
+   "chapter": "05_hittites",
+   "para": 9,
+   "start": 2014.696,
    "dur": 17.468,
    "kind": "map",
    "size": "MAP",
@@ -3572,17 +3651,17 @@
   },
   {
    "type": "voice",
-   "start": 1947.391,
-   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/08.wav",
+   "start": 2015.296,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/09.wav",
    "chapter": "05_hittites"
   },
   {
    "type": "shot",
-   "id": "05-08-1",
-   "sid": "05-08-1",
+   "id": "05-09-1",
+   "sid": "05-09-1",
    "chapter": "05_hittites",
-   "para": 8,
-   "start": 1964.259,
+   "para": 9,
+   "start": 2032.164,
    "dur": 6.526,
    "kind": "still",
    "size": "EWS",
@@ -3609,11 +3688,11 @@
   },
   {
    "type": "shot",
-   "id": "05-09-x",
-   "sid": "05-09-x",
+   "id": "05-10-x",
+   "sid": "05-10-x",
    "chapter": "05_hittites",
-   "para": 9,
-   "start": 1970.785,
+   "para": 10,
+   "start": 2038.69,
    "dur": 29.95,
    "kind": "still",
    "size": "WS",
@@ -3642,17 +3721,17 @@
   },
   {
    "type": "voice",
-   "start": 1971.385,
-   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/09.wav",
+   "start": 2039.29,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/10.wav",
    "chapter": "05_hittites"
   },
   {
    "type": "shot",
-   "id": "05-10-x",
-   "sid": "05-10-x",
+   "id": "05-11-x",
+   "sid": "05-11-x",
    "chapter": "05_hittites",
-   "para": 10,
-   "start": 2000.735,
+   "para": 11,
+   "start": 2068.64,
    "dur": 26.491,
    "kind": "still",
    "size": "WS",
@@ -3681,17 +3760,17 @@
   },
   {
    "type": "voice",
-   "start": 2001.335,
-   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/10.wav",
+   "start": 2069.24,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/11.wav",
    "chapter": "05_hittites"
   },
   {
    "type": "shot",
-   "id": "05-11-0",
-   "sid": "05-11-0",
+   "id": "05-12-0",
+   "sid": "05-12-0",
    "chapter": "05_hittites",
-   "para": 11,
-   "start": 2027.226,
+   "para": 12,
+   "start": 2095.131,
    "dur": 22.822,
    "kind": "photo",
    "size": "WS",
@@ -3714,17 +3793,17 @@
   },
   {
    "type": "voice",
-   "start": 2027.826,
-   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/11.wav",
+   "start": 2095.731,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/12.wav",
    "chapter": "05_hittites"
   },
   {
    "type": "shot",
-   "id": "05-11-2",
-   "sid": "05-11-2",
+   "id": "05-12-2",
+   "sid": "05-12-2",
    "chapter": "05_hittites",
-   "para": 11,
-   "start": 2050.048,
+   "para": 12,
+   "start": 2117.953,
    "dur": 3.34,
    "kind": "photo",
    "size": "WS",
@@ -3747,22 +3826,22 @@
   },
   {
    "chapter": "05_hittites",
-   "para": 11,
+   "para": 12,
    "at": "It had simply been forgotten",
    "dur": 2.6,
    "kind": "punch",
    "text": "It had simply been forgotten.",
    "type": "overlay",
-   "id": "ov-05-11-punch",
-   "start": 2050.068
+   "id": "ov-05-12-punch",
+   "start": 2117.973
   },
   {
    "type": "shot",
-   "id": "05-12-0",
-   "sid": "05-12-0",
+   "id": "05-13-0",
+   "sid": "05-13-0",
    "chapter": "05_hittites",
-   "para": 12,
-   "start": 2053.388,
+   "para": 13,
+   "start": 2121.293,
    "dur": 25.393,
    "kind": "footage",
    "size": "WS",
@@ -3787,17 +3866,17 @@
   },
   {
    "type": "voice",
-   "start": 2053.988,
-   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/12.wav",
+   "start": 2121.893,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/13.wav",
    "chapter": "05_hittites"
   },
   {
    "type": "shot",
-   "id": "05-13-x",
-   "sid": "05-13-x",
+   "id": "05-14-x",
+   "sid": "05-14-x",
    "chapter": "05_hittites",
-   "para": 13,
-   "start": 2078.781,
+   "para": 14,
+   "start": 2146.686,
    "dur": 28.147,
    "kind": "footage",
    "size": "WS",
@@ -3827,13 +3906,13 @@
   },
   {
    "type": "voice",
-   "start": 2079.381,
-   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/13.wav",
+   "start": 2147.286,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/14.wav",
    "chapter": "05_hittites"
   },
   {
    "type": "card",
-   "start": 2106.928,
+   "start": 2174.8329999999996,
    "dur": 5.0,
    "line1": "LEGEND THREE",
    "line2": "THE PALACE OF THE LABYRINTH",
@@ -3843,7 +3922,7 @@
     "grade": "sea",
     "desc": "Bronze Age Minoan merchant ships with oars and a single square sail sailing into a harbour on Crete",
     "clip": null,
-    "clip_from": 2141.717,
+    "clip_from": 2209.622,
     "clip_dur": 20.8
    }
   },
@@ -3853,7 +3932,7 @@
    "sid": "06-00-0",
    "chapter": "06_labyrinth",
    "para": 0,
-   "start": 2111.528,
+   "start": 2179.433,
    "dur": 30.189,
    "kind": "map",
    "size": "MAP",
@@ -3876,7 +3955,7 @@
   },
   {
    "type": "voice",
-   "start": 2113.028,
+   "start": 2180.933,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/00.wav",
    "chapter": "06_labyrinth"
   },
@@ -3886,7 +3965,7 @@
    "sid": "06-01-1",
    "chapter": "06_labyrinth",
    "para": 1,
-   "start": 2141.717,
+   "start": 2209.622,
    "dur": 19.6,
    "kind": "still",
    "size": "WS",
@@ -3909,7 +3988,7 @@
   },
   {
    "type": "voice",
-   "start": 2142.317,
+   "start": 2210.222,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/01.wav",
    "chapter": "06_labyrinth"
   },
@@ -3919,7 +3998,7 @@
    "sid": "06-02-0",
    "chapter": "06_labyrinth",
    "para": 2,
-   "start": 2161.317,
+   "start": 2229.222,
    "dur": 15.334,
    "kind": "photo",
    "size": "MS",
@@ -3942,7 +4021,7 @@
   },
   {
    "type": "voice",
-   "start": 2161.917,
+   "start": 2229.822,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/02.wav",
    "chapter": "06_labyrinth"
   },
@@ -3952,7 +4031,7 @@
    "sid": "06-02-1",
    "chapter": "06_labyrinth",
    "para": 2,
-   "start": 2176.651,
+   "start": 2244.556,
    "dur": 6.914,
    "kind": "photo",
    "size": "CU",
@@ -3979,7 +4058,7 @@
    "sid": "06-02-2",
    "chapter": "06_labyrinth",
    "para": 2,
-   "start": 2183.565,
+   "start": 2251.47,
    "dur": 9.31,
    "kind": "photo",
    "size": "CU",
@@ -4010,7 +4089,7 @@
    "sid": "06-03-x",
    "chapter": "06_labyrinth",
    "para": 3,
-   "start": 2192.875,
+   "start": 2260.78,
    "dur": 16.712,
    "kind": "still",
    "size": "WS",
@@ -4039,7 +4118,7 @@
   },
   {
    "type": "voice",
-   "start": 2193.475,
+   "start": 2261.38,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/03.wav",
    "chapter": "06_labyrinth"
   },
@@ -4049,7 +4128,7 @@
    "sid": "06-04-0",
    "chapter": "06_labyrinth",
    "para": 4,
-   "start": 2209.587,
+   "start": 2277.492,
    "dur": 17.18,
    "kind": "footage",
    "size": "EWS",
@@ -4077,7 +4156,7 @@
   },
   {
    "type": "voice",
-   "start": 2210.187,
+   "start": 2278.092,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/04.wav",
    "chapter": "06_labyrinth"
   },
@@ -4087,7 +4166,7 @@
    "sid": "06-04-2",
    "chapter": "06_labyrinth",
    "para": 4,
-   "start": 2226.767,
+   "start": 2294.672,
    "dur": 12.405,
    "kind": "photo",
    "size": "WS",
@@ -4114,7 +4193,7 @@
    "sid": "06-05-x",
    "chapter": "06_labyrinth",
    "para": 5,
-   "start": 2239.172,
+   "start": 2307.077,
    "dur": 28.491,
    "kind": "still",
    "size": "WS",
@@ -4143,7 +4222,7 @@
   },
   {
    "type": "voice",
-   "start": 2239.772,
+   "start": 2307.677,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/05.wav",
    "chapter": "06_labyrinth"
   },
@@ -4153,7 +4232,7 @@
    "sid": "06-06-0",
    "chapter": "06_labyrinth",
    "para": 6,
-   "start": 2267.663,
+   "start": 2335.568,
    "dur": 11.028,
    "kind": "photo",
    "size": "MS",
@@ -4180,7 +4259,7 @@
   },
   {
    "type": "voice",
-   "start": 2268.263,
+   "start": 2336.168,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/06.wav",
    "chapter": "06_labyrinth"
   },
@@ -4190,7 +4269,7 @@
    "sid": "06-06-2",
    "chapter": "06_labyrinth",
    "para": 6,
-   "start": 2278.691,
+   "start": 2346.596,
    "dur": 7.014,
    "kind": "still",
    "size": "WS",
@@ -4217,7 +4296,7 @@
    "sid": "06-06-3",
    "chapter": "06_labyrinth",
    "para": 6,
-   "start": 2285.705,
+   "start": 2353.61,
    "dur": 8.002,
    "kind": "photo",
    "size": "MS",
@@ -4244,7 +4323,7 @@
    "sid": "06-07-1",
    "chapter": "06_labyrinth",
    "para": 7,
-   "start": 2293.707,
+   "start": 2361.612,
    "dur": 36.6,
    "kind": "photo",
    "size": "CU",
@@ -4267,7 +4346,7 @@
   },
   {
    "type": "voice",
-   "start": 2294.307,
+   "start": 2362.212,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/07.wav",
    "chapter": "06_labyrinth"
   },
@@ -4277,7 +4356,7 @@
    "sid": "06-08-0",
    "chapter": "06_labyrinth",
    "para": 8,
-   "start": 2330.307,
+   "start": 2398.212,
    "dur": 15.678,
    "kind": "still",
    "size": "WS",
@@ -4304,7 +4383,7 @@
   },
   {
    "type": "voice",
-   "start": 2330.907,
+   "start": 2398.812,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/08.wav",
    "chapter": "06_labyrinth"
   },
@@ -4314,7 +4393,7 @@
    "sid": "06-08-1",
    "chapter": "06_labyrinth",
    "para": 8,
-   "start": 2345.985,
+   "start": 2413.89,
    "dur": 13.827,
    "kind": "photo",
    "size": "WS",
@@ -4341,7 +4420,7 @@
    "sid": "06-09-1",
    "chapter": "06_labyrinth",
    "para": 9,
-   "start": 2359.812,
+   "start": 2427.717,
    "dur": 25.802,
    "kind": "photo",
    "size": "CU",
@@ -4368,7 +4447,7 @@
   },
   {
    "type": "voice",
-   "start": 2360.412,
+   "start": 2428.317,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/09.wav",
    "chapter": "06_labyrinth"
   },
@@ -4378,7 +4457,7 @@
    "sid": "06-09-2",
    "chapter": "06_labyrinth",
    "para": 9,
-   "start": 2385.613,
+   "start": 2453.518,
    "dur": 6.7,
    "kind": "diagram",
    "size": "DIAGRAM",
@@ -4405,7 +4484,7 @@
    "sid": "06-10-0",
    "chapter": "06_labyrinth",
    "para": 10,
-   "start": 2392.313,
+   "start": 2460.218,
    "dur": 21.704,
    "kind": "diagram",
    "size": "PILLS",
@@ -4427,7 +4506,7 @@
   },
   {
    "type": "voice",
-   "start": 2392.913,
+   "start": 2460.818,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/10.wav",
    "chapter": "06_labyrinth"
   },
@@ -4437,7 +4516,7 @@
    "sid": "06-11-0",
    "chapter": "06_labyrinth",
    "para": 11,
-   "start": 2414.017,
+   "start": 2481.922,
    "dur": 10.313,
    "kind": "photo",
    "size": "WS",
@@ -4464,7 +4543,7 @@
   },
   {
    "type": "voice",
-   "start": 2414.617,
+   "start": 2482.522,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/11.wav",
    "chapter": "06_labyrinth"
   },
@@ -4474,7 +4553,7 @@
    "sid": "06-11-1",
    "chapter": "06_labyrinth",
    "para": 11,
-   "start": 2424.33,
+   "start": 2492.235,
    "dur": 19.117,
    "kind": "photo",
    "size": "CU",
@@ -4504,7 +4583,7 @@
    "text": "Its roots were in real stone.",
    "type": "overlay",
    "id": "ov-06-11-punch",
-   "start": 2439.777
+   "start": 2507.682
   },
   {
    "type": "shot",
@@ -4512,7 +4591,7 @@
    "sid": "06-12-x",
    "chapter": "06_labyrinth",
    "para": 12,
-   "start": 2443.447,
+   "start": 2511.352,
    "dur": 23.092,
    "kind": "still",
    "size": "WS",
@@ -4541,7 +4620,7 @@
   },
   {
    "type": "voice",
-   "start": 2444.047,
+   "start": 2511.952,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/12.wav",
    "chapter": "06_labyrinth"
   },
@@ -4551,7 +4630,7 @@
    "sid": "06-13-0",
    "chapter": "06_labyrinth",
    "para": 13,
-   "start": 2466.539,
+   "start": 2534.444,
    "dur": 9.882,
    "kind": "photo",
    "size": "MS",
@@ -4574,7 +4653,7 @@
   },
   {
    "type": "voice",
-   "start": 2467.139,
+   "start": 2535.044,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/06_labyrinth/13.wav",
    "chapter": "06_labyrinth"
   },
@@ -4584,7 +4663,7 @@
    "sid": "06-13-1",
    "chapter": "06_labyrinth",
    "para": 13,
-   "start": 2476.421,
+   "start": 2544.326,
    "dur": 16.049,
    "kind": "map",
    "size": "MAP",
@@ -4608,7 +4687,7 @@
   },
   {
    "type": "card",
-   "start": 2492.47,
+   "start": 2560.3749999999995,
    "dur": 5.0,
    "line1": "LEGEND TWO",
    "line2": "MYCENAE, RICH IN GOLD",
@@ -4618,7 +4697,7 @@
     "grade": "warm",
     "desc": "The Lion Gate of Mycenae",
     "clip": null,
-    "clip_from": 2537.35,
+    "clip_from": 2605.255,
     "clip_dur": 26.396
    }
   },
@@ -4628,7 +4707,7 @@
    "sid": "07-00-1",
    "chapter": "07_mycenae",
    "para": 0,
-   "start": 2497.07,
+   "start": 2564.975,
    "dur": 16.296,
    "kind": "map",
    "size": "MAP",
@@ -4648,7 +4727,7 @@
   },
   {
    "type": "voice",
-   "start": 2498.57,
+   "start": 2566.475,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/00.wav",
    "chapter": "07_mycenae"
   },
@@ -4658,7 +4737,7 @@
    "sid": "07-01-x",
    "chapter": "07_mycenae",
    "para": 1,
-   "start": 2513.366,
+   "start": 2581.271,
    "dur": 23.984,
    "kind": "still",
    "size": "WS",
@@ -4687,7 +4766,7 @@
   },
   {
    "type": "voice",
-   "start": 2513.966,
+   "start": 2581.871,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/01.wav",
    "chapter": "07_mycenae"
   },
@@ -4697,7 +4776,7 @@
    "sid": "07-02-0",
    "chapter": "07_mycenae",
    "para": 2,
-   "start": 2537.35,
+   "start": 2605.255,
    "dur": 25.296,
    "kind": "photo",
    "size": "WS",
@@ -4724,7 +4803,7 @@
   },
   {
    "type": "voice",
-   "start": 2537.95,
+   "start": 2605.855,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/02.wav",
    "chapter": "07_mycenae"
   },
@@ -4734,7 +4813,7 @@
    "sid": "07-03-2",
    "chapter": "07_mycenae",
    "para": 3,
-   "start": 2562.646,
+   "start": 2630.551,
    "dur": 26.08,
    "kind": "footage",
    "size": "CU",
@@ -4758,7 +4837,7 @@
   },
   {
    "type": "voice",
-   "start": 2563.246,
+   "start": 2631.151,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/03.wav",
    "chapter": "07_mycenae"
   },
@@ -4768,7 +4847,7 @@
    "sid": "07-04-x",
    "chapter": "07_mycenae",
    "para": 4,
-   "start": 2588.726,
+   "start": 2656.631,
    "dur": 29.558,
    "kind": "footage",
    "size": "WS",
@@ -4798,7 +4877,7 @@
   },
   {
    "type": "voice",
-   "start": 2589.326,
+   "start": 2657.231,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/04.wav",
    "chapter": "07_mycenae"
   },
@@ -4811,7 +4890,7 @@
    "text": "Mycenae really had been rich in gold.",
    "type": "overlay",
    "id": "ov-07-4-punch",
-   "start": 2600.093
+   "start": 2667.998
   },
   {
    "type": "shot",
@@ -4819,7 +4898,7 @@
    "sid": "07-05-x",
    "chapter": "07_mycenae",
    "para": 5,
-   "start": 2618.284,
+   "start": 2686.189,
    "dur": 24.645,
    "kind": "footage",
    "size": "WS",
@@ -4849,7 +4928,7 @@
   },
   {
    "type": "voice",
-   "start": 2618.884,
+   "start": 2686.789,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/05.wav",
    "chapter": "07_mycenae"
   },
@@ -4859,7 +4938,7 @@
    "sid": "07-06-0",
    "chapter": "07_mycenae",
    "para": 6,
-   "start": 2642.929,
+   "start": 2710.834,
    "dur": 27.171,
    "kind": "diagram",
    "size": "PILLS",
@@ -4882,7 +4961,7 @@
   },
   {
    "type": "voice",
-   "start": 2643.529,
+   "start": 2711.434,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/06.wav",
    "chapter": "07_mycenae"
   },
@@ -4892,7 +4971,7 @@
    "sid": "07-07-x",
    "chapter": "07_mycenae",
    "para": 7,
-   "start": 2670.1,
+   "start": 2738.005,
    "dur": 33.125,
    "kind": "footage",
    "size": "WS",
@@ -4922,7 +5001,7 @@
   },
   {
    "type": "voice",
-   "start": 2670.7,
+   "start": 2738.605,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/07.wav",
    "chapter": "07_mycenae"
   },
@@ -4932,7 +5011,7 @@
    "sid": "07-08-2",
    "chapter": "07_mycenae",
    "para": 8,
-   "start": 2703.225,
+   "start": 2771.13,
    "dur": 29.113,
    "kind": "footage",
    "size": "CU",
@@ -4957,7 +5036,7 @@
   },
   {
    "type": "voice",
-   "start": 2703.825,
+   "start": 2771.73,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/08.wav",
    "chapter": "07_mycenae"
   },
@@ -4967,7 +5046,7 @@
    "sid": "07-09-0",
    "chapter": "07_mycenae",
    "para": 9,
-   "start": 2732.338,
+   "start": 2800.243,
    "dur": 18.359,
    "kind": "photo",
    "size": "MS",
@@ -4990,7 +5069,7 @@
   },
   {
    "type": "voice",
-   "start": 2732.938,
+   "start": 2800.843,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/09.wav",
    "chapter": "07_mycenae"
   },
@@ -5000,7 +5079,7 @@
    "sid": "07-10-0",
    "chapter": "07_mycenae",
    "para": 10,
-   "start": 2750.697,
+   "start": 2818.602,
    "dur": 33.412,
    "kind": "diagram",
    "size": "PILLS",
@@ -5019,14 +5098,14 @@
    "times": {
     "the gods Zeus": 8.479,
     "Hera and Poseidon": 9.48,
-    "and Poseidon": 9.813,
+    "and Poseidon": 9.814,
     "men called Achilles": 14.011,
     "and Hector": 15.293
    }
   },
   {
    "type": "voice",
-   "start": 2751.297,
+   "start": 2819.202,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/10.wav",
    "chapter": "07_mycenae"
   },
@@ -5036,7 +5115,7 @@
    "sid": "07-11-0",
    "chapter": "07_mycenae",
    "para": 11,
-   "start": 2784.109,
+   "start": 2852.014,
    "dur": 33.92,
    "kind": "footage",
    "size": "WS",
@@ -5061,7 +5140,7 @@
   },
   {
    "type": "voice",
-   "start": 2784.709,
+   "start": 2852.614,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/11.wav",
    "chapter": "07_mycenae"
   },
@@ -5071,7 +5150,7 @@
    "sid": "07-12-x",
    "chapter": "07_mycenae",
    "para": 12,
-   "start": 2818.029,
+   "start": 2885.934,
    "dur": 27.746,
    "kind": "footage",
    "size": "WS",
@@ -5101,13 +5180,13 @@
   },
   {
    "type": "voice",
-   "start": 2818.629,
+   "start": 2886.534,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/07_mycenae/12.wav",
    "chapter": "07_mycenae"
   },
   {
    "type": "card",
-   "start": 2845.7749999999987,
+   "start": 2913.6799999999985,
    "dur": 5.0,
    "line1": "LEGEND ONE",
    "line2": "TROY",
@@ -5117,7 +5196,7 @@
     "grade": "night",
     "desc": "",
     "clip": null,
-    "clip_from": 2892.822,
+    "clip_from": 2960.727,
     "clip_dur": 33.199
    }
   },
@@ -5127,7 +5206,7 @@
    "sid": "08-00-0",
    "chapter": "08_troy",
    "para": 0,
-   "start": 2850.375,
+   "start": 2918.28,
    "dur": 12.836,
    "kind": "photo",
    "size": "MS",
@@ -5154,7 +5233,7 @@
   },
   {
    "type": "voice",
-   "start": 2851.875,
+   "start": 2919.78,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/00.wav",
    "chapter": "08_troy"
   },
@@ -5164,7 +5243,7 @@
    "sid": "08-00-1",
    "chapter": "08_troy",
    "para": 0,
-   "start": 2863.211,
+   "start": 2931.116,
    "dur": 9.214,
    "kind": "footage",
    "size": "WS",
@@ -5193,7 +5272,7 @@
    "sid": "08-00-3",
    "chapter": "08_troy",
    "para": 0,
-   "start": 2872.425,
+   "start": 2940.33,
    "dur": 2.482,
    "kind": "still",
    "size": "WS",
@@ -5220,7 +5299,7 @@
    "sid": "08-01-1",
    "chapter": "08_troy",
    "para": 1,
-   "start": 2874.907,
+   "start": 2942.812,
    "dur": 17.915,
    "kind": "map",
    "size": "MAP",
@@ -5240,7 +5319,7 @@
   },
   {
    "type": "voice",
-   "start": 2875.507,
+   "start": 2943.412,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/01.wav",
    "chapter": "08_troy"
   },
@@ -5250,7 +5329,7 @@
    "sid": "08-02-x",
    "chapter": "08_troy",
    "para": 2,
-   "start": 2892.822,
+   "start": 2960.727,
    "dur": 31.999,
    "kind": "still",
    "size": "WS",
@@ -5279,7 +5358,7 @@
   },
   {
    "type": "voice",
-   "start": 2893.422,
+   "start": 2961.327,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/02.wav",
    "chapter": "08_troy"
   },
@@ -5289,7 +5368,7 @@
    "sid": "08-03-1",
    "chapter": "08_troy",
    "para": 3,
-   "start": 2924.821,
+   "start": 2992.726,
    "dur": 26.251,
    "kind": "photo",
    "size": "CU",
@@ -5312,7 +5391,7 @@
   },
   {
    "type": "voice",
-   "start": 2925.421,
+   "start": 2993.326,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/03.wav",
    "chapter": "08_troy"
   },
@@ -5322,7 +5401,7 @@
    "sid": "08-04-0",
    "chapter": "08_troy",
    "para": 4,
-   "start": 2951.072,
+   "start": 3018.977,
    "dur": 8.066,
    "kind": "footage",
    "size": "WS",
@@ -5347,7 +5426,7 @@
   },
   {
    "type": "voice",
-   "start": 2951.672,
+   "start": 3019.577,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/04.wav",
    "chapter": "08_troy"
   },
@@ -5357,7 +5436,7 @@
    "sid": "08-04-1",
    "chapter": "08_troy",
    "para": 4,
-   "start": 2959.138,
+   "start": 3027.043,
    "dur": 13.915,
    "kind": "diagram",
    "size": "DIAGRAM",
@@ -5384,7 +5463,7 @@
    "sid": "08-04-2",
    "chapter": "08_troy",
    "para": 4,
-   "start": 2973.053,
+   "start": 3040.958,
    "dur": 6.971,
    "kind": "photo",
    "size": "MS",
@@ -5415,7 +5494,7 @@
    "sid": "08-05-x",
    "chapter": "08_troy",
    "para": 5,
-   "start": 2980.024,
+   "start": 3047.929,
    "dur": 35.428,
    "kind": "still",
    "size": "WS",
@@ -5444,7 +5523,7 @@
   },
   {
    "type": "voice",
-   "start": 2980.624,
+   "start": 3048.529,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/05.wav",
    "chapter": "08_troy"
   },
@@ -5454,7 +5533,7 @@
    "sid": "08-06-0",
    "chapter": "08_troy",
    "para": 6,
-   "start": 3015.452,
+   "start": 3083.357,
    "dur": 18.256,
    "kind": "diagram",
    "size": "PILLS",
@@ -5477,7 +5556,7 @@
   },
   {
    "type": "voice",
-   "start": 3016.052,
+   "start": 3083.957,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/06.wav",
    "chapter": "08_troy"
   },
@@ -5487,7 +5566,7 @@
    "sid": "08-06-1",
    "chapter": "08_troy",
    "para": 6,
-   "start": 3033.708,
+   "start": 3101.613,
    "dur": 6.029,
    "kind": "photo",
    "size": "WS",
@@ -5518,7 +5597,7 @@
    "sid": "08-06-2",
    "chapter": "08_troy",
    "para": 6,
-   "start": 3039.737,
+   "start": 3107.642,
    "dur": 6.751,
    "kind": "footage",
    "size": "WS",
@@ -5547,7 +5626,7 @@
    "sid": "08-06-3",
    "chapter": "08_troy",
    "para": 6,
-   "start": 3046.488,
+   "start": 3114.393,
    "dur": 13.693,
    "kind": "footage",
    "size": "EWS",
@@ -5575,7 +5654,7 @@
    "sid": "08-07-x",
    "chapter": "08_troy",
    "para": 7,
-   "start": 3060.181,
+   "start": 3128.086,
    "dur": 17.84,
    "kind": "footage",
    "size": "WS",
@@ -5605,7 +5684,7 @@
   },
   {
    "type": "voice",
-   "start": 3060.781,
+   "start": 3128.686,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/07.wav",
    "chapter": "08_troy"
   },
@@ -5615,7 +5694,7 @@
    "sid": "08-08-1",
    "chapter": "08_troy",
    "para": 8,
-   "start": 3078.021,
+   "start": 3145.926,
    "dur": 26.995,
    "kind": "still",
    "size": "WS",
@@ -5638,7 +5717,7 @@
   },
   {
    "type": "voice",
-   "start": 3078.621,
+   "start": 3146.526,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/08.wav",
    "chapter": "08_troy"
   },
@@ -5648,7 +5727,7 @@
    "sid": "08-09-0",
    "chapter": "08_troy",
    "para": 9,
-   "start": 3105.016,
+   "start": 3172.921,
    "dur": 11.169,
    "kind": "photo",
    "size": "CU",
@@ -5671,7 +5750,7 @@
   },
   {
    "type": "voice",
-   "start": 3105.616,
+   "start": 3173.521,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/09.wav",
    "chapter": "08_troy"
   },
@@ -5681,7 +5760,7 @@
    "sid": "08-09-1",
    "chapter": "08_troy",
    "para": 9,
-   "start": 3116.185,
+   "start": 3184.09,
    "dur": 21.165,
    "kind": "diagram",
    "size": "PILLS",
@@ -5710,7 +5789,7 @@
    "sid": "08-10-0",
    "chapter": "08_troy",
    "para": 10,
-   "start": 3137.35,
+   "start": 3205.255,
    "dur": 27.497,
    "kind": "map",
    "size": "MAP",
@@ -5736,7 +5815,7 @@
   },
   {
    "type": "voice",
-   "start": 3137.95,
+   "start": 3205.855,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/10.wav",
    "chapter": "08_troy"
   },
@@ -5746,7 +5825,7 @@
    "sid": "08-11-0",
    "chapter": "08_troy",
    "para": 11,
-   "start": 3164.847,
+   "start": 3232.752,
    "dur": 15.063,
    "kind": "map",
    "size": "MAP",
@@ -5770,7 +5849,7 @@
   },
   {
    "type": "voice",
-   "start": 3165.447,
+   "start": 3233.352,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/11.wav",
    "chapter": "08_troy"
   },
@@ -5780,7 +5859,7 @@
    "sid": "08-11-1",
    "chapter": "08_troy",
    "para": 11,
-   "start": 3179.91,
+   "start": 3247.815,
    "dur": 15.677,
    "kind": "photo",
    "size": "WS",
@@ -5807,7 +5886,7 @@
    "sid": "08-12-x",
    "chapter": "08_troy",
    "para": 12,
-   "start": 3195.587,
+   "start": 3263.492,
    "dur": 39.624,
    "kind": "still",
    "size": "WS",
@@ -5836,17 +5915,56 @@
   },
   {
    "type": "voice",
-   "start": 3196.187,
+   "start": 3264.092,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/12.wav",
    "chapter": "08_troy"
   },
   {
    "type": "shot",
-   "id": "08-13-0",
-   "sid": "08-13-0",
+   "id": "08-13-x",
+   "sid": "08-13-x",
    "chapter": "08_troy",
    "para": 13,
-   "start": 3235.211,
+   "start": 3303.116,
+   "dur": 30.563,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-03-1.jpg",
+   "crop": [
+    0.09999999999999998,
+    0.09999999999999998,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 3303.716,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/13.wav",
+   "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-14-0",
+   "sid": "08-14-0",
+   "chapter": "08_troy",
+   "para": 14,
+   "start": 3333.679,
    "dur": 5.527,
    "kind": "photo",
    "size": "WS",
@@ -5869,17 +5987,17 @@
   },
   {
    "type": "voice",
-   "start": 3235.811,
-   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/13.wav",
+   "start": 3334.279,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/14.wav",
    "chapter": "08_troy"
   },
   {
    "type": "shot",
-   "id": "08-13-1",
-   "sid": "08-13-1",
+   "id": "08-14-1",
+   "sid": "08-14-1",
    "chapter": "08_troy",
-   "para": 13,
-   "start": 3240.738,
+   "para": 14,
+   "start": 3339.206,
    "dur": 3.714,
    "kind": "photo",
    "size": "WS",
@@ -5906,11 +6024,11 @@
   },
   {
    "type": "shot",
-   "id": "08-13-2",
-   "sid": "08-13-2",
+   "id": "08-14-2",
+   "sid": "08-14-2",
    "chapter": "08_troy",
-   "para": 13,
-   "start": 3244.452,
+   "para": 14,
+   "start": 3342.92,
    "dur": 20.218,
    "kind": "footage",
    "size": "EWS",
@@ -5935,18 +6053,18 @@
   },
   {
    "chapter": "08_troy",
-   "para": 13,
+   "para": 14,
    "at": "to have a real city at its heart",
    "dur": 2.6,
    "kind": "punch",
    "text": "A real city at its heart.",
    "type": "overlay",
-   "id": "ov-08-13-punch",
-   "start": 3261.008
+   "id": "ov-08-14-punch",
+   "start": 3359.476
   },
   {
    "type": "card",
-   "start": 3264.669999999998,
+   "start": 3363.1379999999976,
    "dur": 5.0,
    "line1": "EPILOGUE",
    "line2": "THE LEGENDS STILL WAITING",
@@ -5956,7 +6074,7 @@
     "grade": "warm",
     "desc": "",
     "clip": null,
-    "clip_from": 3322.644,
+    "clip_from": 3421.112,
     "clip_dur": 32.571
    }
   },
@@ -5966,7 +6084,7 @@
    "sid": "09-00-1",
    "chapter": "09_finale",
    "para": 0,
-   "start": 3269.27,
+   "start": 3367.738,
    "dur": 26.984,
    "kind": "photo",
    "size": "EWS",
@@ -5993,7 +6111,7 @@
   },
   {
    "type": "voice",
-   "start": 3270.77,
+   "start": 3369.238,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/00.wav",
    "chapter": "09_finale"
   },
@@ -6003,7 +6121,7 @@
    "sid": "09-01-0",
    "chapter": "09_finale",
    "para": 1,
-   "start": 3296.254,
+   "start": 3394.722,
    "dur": 26.39,
    "kind": "photo",
    "size": "WS",
@@ -6026,7 +6144,7 @@
   },
   {
    "type": "voice",
-   "start": 3296.854,
+   "start": 3395.322,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/01.wav",
    "chapter": "09_finale"
   },
@@ -6036,7 +6154,7 @@
    "sid": "09-02-x",
    "chapter": "09_finale",
    "para": 2,
-   "start": 3322.644,
+   "start": 3421.112,
    "dur": 31.471,
    "kind": "still",
    "size": "WS",
@@ -6065,7 +6183,7 @@
   },
   {
    "type": "voice",
-   "start": 3323.244,
+   "start": 3421.712,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/02.wav",
    "chapter": "09_finale"
   },
@@ -6075,7 +6193,7 @@
    "sid": "09-03-x",
    "chapter": "09_finale",
    "para": 3,
-   "start": 3354.115,
+   "start": 3452.583,
    "dur": 25.883,
    "kind": "still",
    "size": "WS",
@@ -6104,7 +6222,7 @@
   },
   {
    "type": "voice",
-   "start": 3354.715,
+   "start": 3453.183,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/03.wav",
    "chapter": "09_finale"
   },
@@ -6114,7 +6232,7 @@
    "sid": "09-04-0",
    "chapter": "09_finale",
    "para": 4,
-   "start": 3379.998,
+   "start": 3478.466,
    "dur": 6.255,
    "kind": "footage",
    "size": "CU",
@@ -6139,7 +6257,7 @@
   },
   {
    "type": "voice",
-   "start": 3380.598,
+   "start": 3479.066,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/04.wav",
    "chapter": "09_finale"
   },
@@ -6149,7 +6267,7 @@
    "sid": "09-04-1",
    "chapter": "09_finale",
    "para": 4,
-   "start": 3386.253,
+   "start": 3484.721,
    "dur": 6.354,
    "kind": "footage",
    "size": "EWS",
@@ -6177,7 +6295,7 @@
    "sid": "09-04-2",
    "chapter": "09_finale",
    "para": 4,
-   "start": 3392.607,
+   "start": 3491.075,
    "dur": 6.0,
    "kind": "card",
    "size": "CARD",
@@ -6199,7 +6317,7 @@
    "sid": "09-05-0",
    "chapter": "09_finale",
    "para": 5,
-   "start": 3398.607,
+   "start": 3497.075,
    "dur": 16.446,
    "kind": "footage",
    "size": "WS",
@@ -6224,7 +6342,7 @@
   },
   {
    "type": "voice",
-   "start": 3399.207,
+   "start": 3497.675,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/09_finale/05.wav",
    "chapter": "09_finale"
   }
