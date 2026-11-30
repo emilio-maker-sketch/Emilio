@@ -23,11 +23,12 @@
     "A farmer's plough, 1928",
     "an AI reconstruction"
    ],
-   "move": "track",
+   "move": "footage",
    "tr": [
     "layered",
     1.0
    ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-01-0.mp4",
    "tone": "discovery",
    "anchored": false,
    "lb": 1
@@ -60,11 +61,12 @@
     "Minet el-Beida, 1928",
     "an AI reconstruction"
    ],
-   "move": "dolly_in",
+   "move": "footage",
    "tr": [
     "depth",
     1.0
    ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-00-0.mp4",
    "tone": "discovery",
    "anchored": true,
    "lb": 1
@@ -341,11 +343,12 @@
     "A forgotten city",
     "an AI image"
    ],
-   "move": "dolly_out",
+   "move": "footage",
    "tr": [
     "layered",
     1.4
    ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-00-0.mp4",
    "tone": "discovery",
    "anchored": true,
    "lb": 1
@@ -358,7 +361,10 @@
    "bg": {
     "id": "00-03-3",
     "grade": "dusk",
-    "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk"
+    "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk",
+    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-00-0.mp4",
+    "clip_from": 74.955,
+    "clip_dur": 9.051
    }
   },
   {
@@ -400,7 +406,10 @@
    "bg": {
     "id": "01-02-0",
     "grade": "sea",
-    "desc": "A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC"
+    "desc": "A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC",
+    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-0.mp4",
+    "clip_from": 138.032,
+    "clip_dur": 10.878
    }
   },
   {
@@ -510,7 +519,7 @@
     0.5,
     0.5
    ],
-   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/01-02-0.mp4",
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-0.mp4",
    "lt": [
     "Ugarit's harbour",
     "an AI reconstruction"
@@ -548,11 +557,12 @@
     0.5,
     0.45
    ],
-   "move": "dolly_in",
+   "move": "footage",
    "tr": [
     "match",
     0.8
    ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-2.mp4",
    "tone": "wonder",
    "anchored": true,
    "lb": 1
@@ -575,7 +585,7 @@
     0.5,
     0.5
    ],
-   "move": "arc",
+   "move": "dolly_in",
    "tr": [
     "match",
     0.8
@@ -602,11 +612,12 @@
     0.5,
     0.5
    ],
-   "move": "rack",
+   "move": "footage",
    "tr": [
     "match",
     0.8
    ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-3.mp4",
    "tone": "wonder",
    "anchored": true,
    "lb": 1
@@ -745,11 +756,12 @@
     "The end of Ugarit",
     "an AI reconstruction"
    ],
-   "move": "explore",
+   "move": "footage",
    "tr": [
     "layered",
     1.1
    ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-05-1.mp4",
    "tone": "tension",
    "anchored": true,
    "lb": 1
@@ -843,7 +855,10 @@
    "bg": {
     "id": "02-03-2",
     "grade": "green",
-    "desc": "Ancient Mesoamerican sculptors with stone hammers and abrasives shaping a giant basalt head with a helmet-like headdress, palm-thatched shelter, tropical forest, around 1100 BC"
+    "desc": "Ancient Mesoamerican sculptors with stone hammers and abrasives shaping a giant basalt head with a helmet-like headdress, palm-thatched shelter, tropical forest, around 1100 BC",
+    "clip": null,
+    "clip_from": 337.61,
+    "clip_dur": 9.073
    }
   },
   {
@@ -1268,7 +1283,10 @@
    "bg": {
     "id": "03-01-2",
     "grade": "gold",
-    "desc": "A 19th-century European explorer in a pith helmet standing on rocks above huge ruined dry-stone walls in the African savanna, local guides beside him"
+    "desc": "A 19th-century European explorer in a pith helmet standing on rocks above huge ruined dry-stone walls in the African savanna, local guides beside him",
+    "clip": null,
+    "clip_from": 464.059,
+    "clip_dur": 11.095
    }
   },
   {
@@ -1718,7 +1736,10 @@
    "bg": {
     "id": "04-01-2",
     "grade": "desert",
-    "desc": "An ancient Nubian army with archers, chariots and boats moving north along the Nile past palm groves and Egyptian temples, around 728 BC"
+    "desc": "An ancient Nubian army with archers, chariots and boats moving north along the Nile past palm groves and Egyptian temples, around 728 BC",
+    "clip": null,
+    "clip_from": 629.055,
+    "clip_dur": 9.26
    }
   },
   {
@@ -2248,7 +2269,10 @@
    "bg": {
     "id": "05-02-0",
     "grade": "gold",
-    "desc": "A long camel caravan loaded with sacks of incense entering a city of rock-cut tomb facades in red sandstone cliffs, merchants in robes, around 50 AD"
+    "desc": "A long camel caravan loaded with sacks of incense entering a city of rock-cut tomb facades in red sandstone cliffs, merchants in robes, around 50 AD",
+    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/05-02-0.mp4",
+    "clip_from": 825.625,
+    "clip_dur": 14.104
    }
   },
   {
@@ -2725,7 +2749,10 @@
    "bg": {
     "id": "06-01-2",
     "grade": "gold",
-    "desc": "A Mesopotamian scribe with a shaved head sitting cross-legged, pressing a reed stylus into a soft clay tablet, more tablets drying in the sun, around 2400 BC"
+    "desc": "A Mesopotamian scribe with a shaved head sitting cross-legged, pressing a reed stylus into a soft clay tablet, more tablets drying in the sun, around 2400 BC",
+    "clip": null,
+    "clip_from": 976.356,
+    "clip_dur": 14.59
    }
   },
   {
@@ -3218,7 +3245,10 @@
    "bg": {
     "id": "07-02-1",
     "grade": "sea",
-    "desc": "Bronze Age Minoan merchant ships with oars and a single square sail decorated with painted designs sailing into a harbour on Crete, around 1600 BC"
+    "desc": "Bronze Age Minoan merchant ships with oars and a single square sail decorated with painted designs sailing into a harbour on Crete, around 1600 BC",
+    "clip": null,
+    "clip_from": 1167.247,
+    "clip_dur": 18.13699999999996
    }
   },
   {
@@ -3788,7 +3818,10 @@
    "bg": {
     "id": "08-03-0",
     "grade": "gold",
-    "desc": "A planned Bronze Age city of baked brick houses on a grid of straight streets with covered drains, a great brick bath and citadel, the Indus river beyond, around 2300 BC"
+    "desc": "A planned Bronze Age city of baked brick houses on a grid of straight streets with covered drains, a great brick bath and citadel, the Indus river beyond, around 2300 BC",
+    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/08-03-0.mp4",
+    "clip_from": 1394.787,
+    "clip_dur": 9.625
    }
   },
   {
@@ -4287,7 +4320,10 @@
    "bg": {
     "id": "09-01-1",
     "grade": "desert",
-    "desc": "Hundreds of Bronze Age Hittite war chariots, each with three men, charging across a dusty plain beside a river towards an Egyptian army camp, 1274 BC"
+    "desc": "Hundreds of Bronze Age Hittite war chariots, each with three men, charging across a dusty plain beside a river towards an Egyptian army camp, 1274 BC",
+    "clip": null,
+    "clip_from": 1521.418,
+    "clip_dur": 10.552000000000001
    }
   },
   {
@@ -4769,7 +4805,10 @@
    "bg": {
     "id": "10-01-2",
     "grade": "dusk",
-    "desc": "Dozens of 1870s Ottoman workmen with picks and baskets digging a deep trench into a large earth mound, a European man in a suit and hat directing them"
+    "desc": "Dozens of 1870s Ottoman workmen with picks and baskets digging a deep trench into a large earth mound, a European man in a suit and hat directing them",
+    "clip": null,
+    "clip_from": 1714.109,
+    "clip_dur": 12.966000000000168
    }
   },
   {
@@ -5237,7 +5276,10 @@
    "bg": {
     "id": "11-02-2",
     "grade": "dawn",
-    "desc": "An unexcavated ancient mound covered in grass in a misty plain at dawn, a single archaeologist with a surveying pole on top"
+    "desc": "An unexcavated ancient mound covered in grass in a misty plain at dawn, a single archaeologist with a surveying pole on top",
+    "clip": null,
+    "clip_from": 1915.348,
+    "clip_dur": 6.986000000000001
    }
   },
   {

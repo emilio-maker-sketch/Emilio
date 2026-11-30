@@ -50,6 +50,9 @@ def direct(data):
     shots = [x for x in items if x['type'] == 'shot']
     for x in shots:
         if str(x.get('src', '')).endswith(('.webm', '.mp4')): x['kind'] = 'footage'; x['clip'] = x['src']
+        elif x['kind'] in ('still', 'vid') and x.get('src'):   # a generated moving clip made from this reconstruction plays instead of the still
+            mv = os.path.join(E.B, 'motion', os.path.splitext(os.path.basename(x['src']))[0] + '.mp4')
+            if os.path.exists(mv): x['clip'] = mv
         x['tone'] = tone.get((x['chapter'], x['para']), 'explain'); x['anchored'] = bool(shots_meta.get(x['sid'], {}).get('at'))
     # 1. statistics over the live picture: merge a statistic into the neighbouring shot that shows the same picture
     drop = set(); overlays = []
@@ -110,7 +113,7 @@ def direct(data):
             cands = [y for y in shots if y['chapter'] == c['chapter'] and y['kind'] in ('still', 'vid', 'photo')]
             bg = next((y for y in cands if y['kind'] in ('still', 'vid') and y['start'] > c['start'] + 30), None) or next((y for y in cands if y['start'] > c['start'] + 30), None) or (cands[0] if cands else None)
         else: bg = next((y for y in reversed(shots) if y['start'] < c['start'] and y['kind'] in ('still', 'photo', 'vid')), None)
-        if bg: c['bg'] = {'id': bg['id'], 'grade': bg['grade'], 'desc': bg.get('desc', '')}
+        if bg: c['bg'] = {'id': bg['id'], 'grade': bg['grade'], 'desc': bg.get('desc', ''), 'clip': bg.get('clip'), 'clip_from': bg['start'], 'clip_dur': bg['dur'] + bg['tr'][1]}
     data['items'] = sorted(out, key=lambda x: (x['start'], x['type'] != 'card'))
     data['engine'] = 2
     return data
@@ -239,10 +242,21 @@ class Title2:
             self.plate = C.Plate(z['img'], z['depth'].astype(np.float32), z['target'], bg['grade'], bg['desc'], 7, sky_ok=bool(re.search(EXTERIOR, bg['desc'].lower())))
             self.atm = C.Atmos(self.plate, bg['grade'], bg['desc'], 'photo', 7)
             self.living = C.Living(self.plate.bg, self.plate.dn, bg['desc'], bg['grade'], self.plate.sky)
+        self.clip = None
+        if bg and bg.get('clip'):                    # continue the moving clip under the title, no jump back to a still
+            raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', bg['clip'], '-vf', f'fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}',
+                                  '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
+            self.clip = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
+            self.speed = min(1.0, len(self.clip) / max(1, (bg['clip_dur'] + it['dur']) * FPS)); self.off = max(0.0, (it['start'] - bg['clip_from']) * FPS * self.speed)   # an opener before its shot starts the clip from the beginning
         if it['type'] == 'title': self.tt = C.TitleText(E.TITLE[1].upper(), E.TITLE[0], (F_CAP, F_SER), big=True)
         else: self.tt = C.TitleText('   '.join(it['line1'].split()), E.nice_title(it['line2']), (F_CAP, F_SER))
     def frame(self, t_abs):
         it = self.it; ts = t_abs - it['start']; p = ts / it['dur']
+        if self.clip is not None:
+            q = min(max(0.0, self.off + ts * FPS * self.speed), len(self.clip) - 1.001); i = int(q); f = q - i
+            fr = self.clip[i].astype(np.float32) * (1 - f) + self.clip[i + 1].astype(np.float32) * f
+            if p < 0.6: fr = cv2.GaussianBlur(fr, (0, 0), 0.3 + 3.0 * (1 - C.sstep(p / 0.6)) * C.sstep(ts / 0.8))
+            return self.tt.draw(fr, ts, it['dur'])
         if self.plate is not None:
             cam = C.camera2('dolly_in', p, it['dur'], self.plate.tgt, 7, flat=self.plate.flat)
             fr = self.plate.render(cam, sky_t=ts / 10, blur=3.5 * (1 - C.sstep((p - 0.55) / 0.45)), living=self.living, t=ts)
