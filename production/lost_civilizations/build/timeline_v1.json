@@ -1,0 +1,8115 @@
+{
+ "duration": 1926.9340000000004,
+ "items": [
+  {
+   "type": "shot",
+   "id": "00-00-0",
+   "sid": "00-00-0",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 0.0,
+   "dur": 6.826,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_00-01-0.png",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "lt": [
+    "A farmer's plough, 1928",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-00-1",
+   "sid": "00-00-1",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 6.826,
+   "dur": 1.828,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "A farmer kneeling beside his plough, looking down at a cut stone slab in the furrow",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-00-0.png",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "lt": [
+    "Minet el-Beida, 1928",
+    "an AI reconstruction"
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-00-2",
+   "sid": "00-00-2",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 8.654,
+   "dur": 4.789,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A corbelled stone tomb at Ras Shamra, Ugarit",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "A stone tomb at Ugarit",
+    "today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-00-2#1",
+   "sid": "00-00-2",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 13.443,
+   "dur": 4.789,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A corbelled stone tomb at Ras Shamra, Ugarit",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 0.6,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/00_cold_open/00.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-01-0",
+   "sid": "00-01-0",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 18.232,
+   "dur": 7.057,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The excavated ruins of Ugarit at Ras Shamra, Syria",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-ugarit-site.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Ras Shamra, Syria",
+    "today"
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-01-1",
+   "sid": "00-01-1",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 25.289,
+   "dur": 5.146,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The royal palace of Ugarit, its stone walls and courtyards",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-ugarit-palace.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "lt": [
+    "The royal palace of Ugarit",
+    "today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-01-1#1",
+   "sid": "00-01-1",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 30.435,
+   "dur": 5.146,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The royal palace of Ugarit, its stone walls and courtyards",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-ugarit-palace.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "crop": [
+    0.22000000000000003,
+    0.12,
+    0.8800000000000001,
+    0.78
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 18.832,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/00_cold_open/01.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-02-0",
+   "sid": "00-02-0",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 35.582,
+   "dur": 4.826,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The Treasury at Petra seen from the narrow gorge of the Siq",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-02-0#1",
+   "sid": "00-02-0",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 40.408,
+   "dur": 4.826,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The Treasury at Petra seen from the narrow gorge of the Siq",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "crane-up",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-02-1",
+   "sid": "00-02-1",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 45.234,
+   "dur": 5.751,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The ruins of Mohenjo-daro with the stupa mound behind",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Mohenjo-daro",
+    "Pakistan, today"
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-02-2",
+   "sid": "00-02-2",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 50.985,
+   "dur": 7.943,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The excavated walls of the ancient city of Troy at Hisarlik",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-01-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 36.182,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/00_cold_open/02.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-03-0",
+   "sid": "00-03-0",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 58.928,
+   "dur": 5.574,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Clay tablets with cuneiform writing in a museum case",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-00-2.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-03-0#1",
+   "sid": "00-03-0",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 64.502,
+   "dur": 5.574,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Clay tablets with cuneiform writing in a museum case",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-00-2.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.010000000000000009,
+    0.89,
+    0.79
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-03-2",
+   "sid": "00-03-2",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 70.076,
+   "dur": 4.879,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The conical tower inside the Great Enclosure, Great Zimbabwe",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-zim-tower.jpg",
+   "focus": [
+    0.45,
+    0.62
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-03-3",
+   "sid": "00-03-3",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 74.955,
+   "dur": 7.651,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_00-00-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "A forgotten city",
+    "an AI image"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 59.528,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/00_cold_open/03.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "title",
+   "start": 82.606,
+   "dur": 7.5,
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-04-1",
+   "sid": "00-04-1",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 90.106,
+   "dur": 9.881,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The ten civilisations in this film on a map of the Old World and Mesoamerica",
+   "beat": 0,
+   "gfx": "00-02-1",
+   "move": "gfx",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 90.706,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/00_cold_open/04.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "card",
+   "start": 99.987,
+   "dur": 6.0,
+   "line1": "NUMBER TEN",
+   "line2": "UGARIT",
+   "chapter": "01_ugarit"
+  },
+  {
+   "type": "shot",
+   "id": "01-00-0",
+   "sid": "01-00-0",
+   "chapter": "01_ugarit",
+   "para": 0,
+   "start": 105.587,
+   "dur": 10.928,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Ugarit on the Syrian coast, opposite Cyprus",
+   "beat": 0,
+   "gfx": "01-00-2",
+   "move": "gfx",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-00-1",
+   "sid": "01-00-1",
+   "chapter": "01_ugarit",
+   "para": 0,
+   "start": 116.515,
+   "dur": 7.226,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The excavated ruins of Ugarit at Ras Shamra",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 109.587,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/00.wav",
+   "chapter": "01_ugarit"
+  },
+  {
+   "type": "shot",
+   "id": "01-01-0",
+   "sid": "01-01-0",
+   "chapter": "01_ugarit",
+   "para": 1,
+   "start": 123.741,
+   "dur": 7.146,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "The corbelled postern gate of Ugarit",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-01-0#1",
+   "sid": "01-01-0",
+   "chapter": "01_ugarit",
+   "para": 1,
+   "start": 130.886,
+   "dur": 7.146,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "The corbelled postern gate of Ugarit",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 124.341,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/01.wav",
+   "chapter": "01_ugarit"
+  },
+  {
+   "type": "shot",
+   "id": "01-02-0",
+   "sid": "01-02-0",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 138.032,
+   "dur": 5.6,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "sea",
+   "desc": "A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-02-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/01-02-0.mp4",
+   "lt": [
+    "Ugarit's harbour",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-02-0#1",
+   "sid": "01-02-0",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 143.632,
+   "dur": 3.078,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "sea",
+   "desc": "A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-02-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-02-1",
+   "sid": "01-02-1",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 146.71,
+   "dur": 4.509,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "A Bronze Age royal courtyard with a paved floor, a stone well and a colonnade, merchants in long fringed robes bringing jars and bolts of purple cloth to officials, around 1300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-02-2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-02-1#1",
+   "sid": "01-02-1",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 151.219,
+   "dur": 4.509,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "A Bronze Age royal courtyard with a paved floor, a stone well and a colonnade, merchants in long fringed robes bringing jars and bolts of purple cloth to officials, around 1300 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-02-2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.06,
+    0.89,
+    0.8400000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-02-2",
+   "sid": "01-02-2",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 155.728,
+   "dur": 5.625,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The entrance to the royal palace of Ugarit",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-02-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-02-3",
+   "sid": "01-02-3",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 161.353,
+   "dur": 2.892,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "Scribes in a Bronze Age palace archive room pressing a reed stylus into soft clay tablets, shelves of tablets behind them, around 1300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-02-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 138.632,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/02.wav",
+   "chapter": "01_ugarit"
+  },
+  {
+   "type": "shot",
+   "id": "01-03-0",
+   "sid": "01-03-0",
+   "chapter": "01_ugarit",
+   "para": 3,
+   "start": 164.245,
+   "dur": 8.536,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A clay tablet from Ugarit in the Louvre",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-03-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-03-0#1",
+   "sid": "01-03-0",
+   "chapter": "01_ugarit",
+   "para": 3,
+   "start": 172.781,
+   "dur": 8.536,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A clay tablet from Ugarit in the Louvre",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-03-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-03-1",
+   "sid": "01-03-1",
+   "chapter": "01_ugarit",
+   "para": 3,
+   "start": 181.316,
+   "dur": 9.556,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "30 :: letters in the Ugaritic cuneiform alphabet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-03-2.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 164.845,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/03.wav",
+   "chapter": "01_ugarit"
+  },
+  {
+   "type": "shot",
+   "id": "01-04-0",
+   "sid": "01-04-0",
+   "chapter": "01_ugarit",
+   "para": 4,
+   "start": 190.872,
+   "dur": 6.541,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A clay tablet from Ugarit with musical scales, National Museum of Damascus",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-music-tablet.jpg",
+   "crop": [
+    0.25,
+    0.12,
+    0.95,
+    0.62
+   ],
+   "focus": [
+    0.58,
+    0.37
+   ],
+   "lt": [
+    "Musical tablet from Ugarit",
+    "National Museum, Damascus"
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-04-0#1",
+   "sid": "01-04-0",
+   "chapter": "01_ugarit",
+   "para": 4,
+   "start": 197.413,
+   "dur": 6.541,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A clay tablet from Ugarit with musical scales, National Museum of Damascus",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-music-tablet.jpg",
+   "crop": [
+    0.307,
+    0.175,
+    0.853,
+    0.565
+   ],
+   "focus": [
+    0.58,
+    0.37
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-04-1",
+   "sid": "01-04-1",
+   "chapter": "01_ugarit",
+   "para": 4,
+   "start": 203.954,
+   "dur": 10.363,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Bronze statuette of the god Baal from Ugarit",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-04-1.jpg",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 191.472,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/04.wav",
+   "chapter": "01_ugarit"
+  },
+  {
+   "type": "shot",
+   "id": "01-05-0",
+   "sid": "01-05-0",
+   "chapter": "01_ugarit",
+   "para": 5,
+   "start": 214.317,
+   "dur": 6.802,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "around 1185 BC :: Ugarit is destroyed",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-05-1.png",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-05-1",
+   "sid": "01-05-1",
+   "chapter": "01_ugarit",
+   "para": 5,
+   "start": 221.119,
+   "dur": 7.546,
+   "kind": "still",
+   "size": "WS",
+   "grade": "ash",
+   "desc": "A Bronze Age coastal city burning at night, smoke over flat roofs, ships with square sails on the dark sea beyond",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-05-1.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The end of Ugarit",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "smoke",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-05-2",
+   "sid": "01-05-2",
+   "chapter": "01_ugarit",
+   "para": 5,
+   "start": 228.665,
+   "dur": 5.005,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Drawing of the naval battle against the Sea Peoples, relief of Ramesses III at Medinet Habu",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-seapeoples.jpg",
+   "crop": [
+    0,
+    0.1,
+    0.85,
+    0.9
+   ],
+   "focus": [
+    0.32,
+    0.45
+   ],
+   "lt": [
+    "Sea battle, Medinet Habu",
+    "drawing of an Egyptian relief, about 1175 BC"
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-05-2#1",
+   "sid": "01-05-2",
+   "chapter": "01_ugarit",
+   "para": 5,
+   "start": 233.67,
+   "dur": 5.005,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Drawing of the naval battle against the Sea Peoples, relief of Ramesses III at Medinet Habu",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-seapeoples.jpg",
+   "crop": [
+    0.03949999999999998,
+    0.186,
+    0.6005,
+    0.714
+   ],
+   "focus": [
+    0.32,
+    0.45
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-05-3",
+   "sid": "01-05-3",
+   "chapter": "01_ugarit",
+   "para": 5,
+   "start": 238.675,
+   "dur": 7.239,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Stone walls and a doorway in the ruins of Ugarit today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-05-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 214.917,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/05.wav",
+   "chapter": "01_ugarit"
+  },
+  {
+   "type": "card",
+   "start": 245.914,
+   "dur": 6.0,
+   "line1": "NUMBER NINE",
+   "line2": "THE OLMECS",
+   "chapter": "02_olmecs"
+  },
+  {
+   "type": "shot",
+   "id": "02-00-0",
+   "sid": "02-00-0",
+   "chapter": "02_olmecs",
+   "para": 0,
+   "start": 251.514,
+   "dur": 7.956,
+   "kind": "still",
+   "size": "WS",
+   "grade": "green",
+   "desc": "A 19th-century labourer with a machete in a humid tropical forest clearing in Veracruz, staring at the rounded top of a huge grey stone carving emerging from the earth",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_02-00-0.png",
+   "focus": [
+    0.55,
+    0.7
+   ],
+   "lt": [
+    "Veracruz, 1862",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-00-1",
+   "sid": "02-00-1",
+   "chapter": "02_olmecs",
+   "para": 0,
+   "start": 259.47,
+   "dur": 4.358,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Olmec colossal head of Tres Zapotes",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-00-1#1",
+   "sid": "02-00-1",
+   "chapter": "02_olmecs",
+   "para": 0,
+   "start": 263.829,
+   "dur": 4.358,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Olmec colossal head of Tres Zapotes",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-00-2",
+   "sid": "02-00-2",
+   "chapter": "02_olmecs",
+   "para": 0,
+   "start": 268.187,
+   "dur": 9.981,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The Olmec heartland on the Gulf coast of Mexico",
+   "beat": 0,
+   "move": "gfx",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 255.514,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/00.wav",
+   "chapter": "02_olmecs"
+  },
+  {
+   "type": "shot",
+   "id": "02-01-0",
+   "sid": "02-01-0",
+   "chapter": "02_olmecs",
+   "para": 1,
+   "start": 278.168,
+   "dur": 6.304,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1869 :: the first colossal head is published",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-01-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-01-1",
+   "sid": "02-01-1",
+   "chapter": "02_olmecs",
+   "para": 1,
+   "start": 284.472,
+   "dur": 9.251,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Olmec colossal head in the La Venta park museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-01-1#1",
+   "sid": "02-01-1",
+   "chapter": "02_olmecs",
+   "para": 1,
+   "start": 293.723,
+   "dur": 9.251,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Olmec colossal head in the La Venta park museum",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 278.768,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/01.wav",
+   "chapter": "02_olmecs"
+  },
+  {
+   "type": "shot",
+   "id": "02-02-1",
+   "sid": "02-02-1",
+   "chapter": "02_olmecs",
+   "para": 2,
+   "start": 302.974,
+   "dur": 10.06,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A carved Olmec jade mask",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-02-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-02-1#1",
+   "sid": "02-02-1",
+   "chapter": "02_olmecs",
+   "para": 2,
+   "start": 313.034,
+   "dur": 10.06,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A carved Olmec jade mask",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-02-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 303.574,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/02.wav",
+   "chapter": "02_olmecs"
+  },
+  {
+   "type": "shot",
+   "id": "02-03-0",
+   "sid": "02-03-0",
+   "chapter": "02_olmecs",
+   "para": 3,
+   "start": 323.095,
+   "dur": 4.521,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "An Olmec colossal head in the La Venta park, Villahermosa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-03-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "An Olmec colossal head",
+    "La Venta park, Villahermosa, today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-03-0#1",
+   "sid": "02-03-0",
+   "chapter": "02_olmecs",
+   "para": 3,
+   "start": 327.616,
+   "dur": 4.521,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "An Olmec colossal head in the La Venta park, Villahermosa",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-03-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-03-1",
+   "sid": "02-03-1",
+   "chapter": "02_olmecs",
+   "para": 3,
+   "start": 332.136,
+   "dur": 5.474,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "17 :: colossal heads known today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-03-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-03-2",
+   "sid": "02-03-2",
+   "chapter": "02_olmecs",
+   "para": 3,
+   "start": 337.61,
+   "dur": 4.137,
+   "kind": "still",
+   "size": "MS",
+   "grade": "green",
+   "desc": "Ancient Mesoamerican sculptors with stone hammers and abrasives shaping a giant basalt head with a helmet-like headdress, palm-thatched shelter, tropical forest, around 1100 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_02-03-2.png",
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "lt": [
+    "Carving a head",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-03-2#1",
+   "sid": "02-03-2",
+   "chapter": "02_olmecs",
+   "para": 3,
+   "start": 341.746,
+   "dur": 4.137,
+   "kind": "still",
+   "size": "MS",
+   "grade": "green",
+   "desc": "Ancient Mesoamerican sculptors with stone hammers and abrasives shaping a giant basalt head with a helmet-like headdress, palm-thatched shelter, tropical forest, around 1100 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_02-03-2.png",
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "crop": [
+    0.21999999999999997,
+    0.06,
+    1.0,
+    0.8400000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-03-3",
+   "sid": "02-03-3",
+   "chapter": "02_olmecs",
+   "para": 3,
+   "start": 345.883,
+   "dur": 5.6,
+   "kind": "vid",
+   "size": "WS",
+   "grade": "green",
+   "desc": "Hundreds of workers hauling a giant basalt boulder on a log sledge with ropes along a river bank in a tropical forest, around 1100 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_02-03-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/02-03-3.mp4",
+   "lt": [
+    "Moving the stone",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-03-3#1",
+   "sid": "02-03-3",
+   "chapter": "02_olmecs",
+   "para": 3,
+   "start": 351.483,
+   "dur": 3.256,
+   "kind": "vid",
+   "size": "WS",
+   "grade": "green",
+   "desc": "Hundreds of workers hauling a giant basalt boulder on a log sledge with ropes along a river bank in a tropical forest, around 1100 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_02-03-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 323.695,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/03.wav",
+   "chapter": "02_olmecs"
+  },
+  {
+   "type": "shot",
+   "id": "02-04-0",
+   "sid": "02-04-0",
+   "chapter": "02_olmecs",
+   "para": 4,
+   "start": 354.739,
+   "dur": 3.891,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "around 1200 BC :: San Lorenzo flourishes",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-04-1.jpg",
+   "bg_grade": "green",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-04-1",
+   "sid": "02-04-1",
+   "chapter": "02_olmecs",
+   "para": 4,
+   "start": 358.63,
+   "dur": 5.923,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The earthen pyramid at La Venta",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-04-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-04-1#1",
+   "sid": "02-04-1",
+   "chapter": "02_olmecs",
+   "para": 4,
+   "start": 364.553,
+   "dur": 5.923,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The earthen pyramid at La Venta",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-04-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-04-2",
+   "sid": "02-04-2",
+   "chapter": "02_olmecs",
+   "para": 4,
+   "start": 370.475,
+   "dur": 5.245,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "An ancient Olmec ceremonial centre on a low island among swamps and rivers, a large earthen mound pyramid and plazas, thatched houses, around 600 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_02-04-2.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "La Venta",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-04-2#1",
+   "sid": "02-04-2",
+   "chapter": "02_olmecs",
+   "para": 4,
+   "start": 375.721,
+   "dur": 5.245,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "An ancient Olmec ceremonial centre on a low island among swamps and rivers, a large earthen mound pyramid and plazas, thatched houses, around 600 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_02-04-2.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 355.339,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/04.wav",
+   "chapter": "02_olmecs"
+  },
+  {
+   "type": "shot",
+   "id": "02-05-0",
+   "sid": "02-05-0",
+   "chapter": "02_olmecs",
+   "para": 5,
+   "start": 380.966,
+   "dur": 7.483,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Olmec stone altar from La Venta with a seated figure",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-05-0#1",
+   "sid": "02-05-0",
+   "chapter": "02_olmecs",
+   "para": 5,
+   "start": 388.449,
+   "dur": 7.483,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Olmec stone altar from La Venta with a seated figure",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-05-1",
+   "sid": "02-05-1",
+   "chapter": "02_olmecs",
+   "para": 5,
+   "start": 395.932,
+   "dur": 4.563,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Olmec seated figure sculpture in a museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-05-1#1",
+   "sid": "02-05-1",
+   "chapter": "02_olmecs",
+   "para": 5,
+   "start": 400.494,
+   "dur": 4.563,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Olmec seated figure sculpture in a museum",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-05-2",
+   "sid": "02-05-2",
+   "chapter": "02_olmecs",
+   "para": 5,
+   "start": 405.057,
+   "dur": 8.448,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "around 400 BC :: La Venta is abandoned",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-05-1.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 381.566,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/02_olmecs/05.wav",
+   "chapter": "02_olmecs"
+  },
+  {
+   "type": "card",
+   "start": 413.50499999999994,
+   "dur": 6.0,
+   "line1": "NUMBER EIGHT",
+   "line2": "GREAT ZIMBABWE",
+   "chapter": "03_great_zimbabwe"
+  },
+  {
+   "type": "shot",
+   "id": "03-00-0",
+   "sid": "03-00-0",
+   "chapter": "03_great_zimbabwe",
+   "para": 0,
+   "start": 419.105,
+   "dur": 4.405,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The Great Enclosure at Great Zimbabwe seen from the hill",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-00-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "pull",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-00-0#1",
+   "sid": "03-00-0",
+   "chapter": "03_great_zimbabwe",
+   "para": 0,
+   "start": 423.51,
+   "dur": 4.405,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The Great Enclosure at Great Zimbabwe seen from the hill",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-00-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pan",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-00-1",
+   "sid": "03-00-1",
+   "chapter": "03_great_zimbabwe",
+   "para": 0,
+   "start": 427.915,
+   "dur": 4.405,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The high curved stone wall of the Great Enclosure",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-00-1#1",
+   "sid": "03-00-1",
+   "chapter": "03_great_zimbabwe",
+   "para": 0,
+   "start": 432.319,
+   "dur": 4.405,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The high curved stone wall of the Great Enclosure",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-00-2",
+   "sid": "03-00-2",
+   "chapter": "03_great_zimbabwe",
+   "para": 0,
+   "start": 436.724,
+   "dur": 11.893,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Great Zimbabwe in southern Africa, between the Zambezi and Limpopo rivers",
+   "beat": 0,
+   "move": "gfx",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 423.105,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/00.wav",
+   "chapter": "03_great_zimbabwe"
+  },
+  {
+   "type": "shot",
+   "id": "03-01-0",
+   "sid": "03-01-0",
+   "chapter": "03_great_zimbabwe",
+   "para": 1,
+   "start": 448.617,
+   "dur": 5.588,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The conical tower inside the Great Enclosure at Great Zimbabwe",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-01-0#1",
+   "sid": "03-01-0",
+   "chapter": "03_great_zimbabwe",
+   "para": 1,
+   "start": 454.205,
+   "dur": 5.588,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The conical tower inside the Great Enclosure at Great Zimbabwe",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-01-1",
+   "sid": "03-01-1",
+   "chapter": "03_great_zimbabwe",
+   "para": 1,
+   "start": 459.794,
+   "dur": 4.265,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1871 :: Karl Mauch reaches the ruins",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-01-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-01-2",
+   "sid": "03-01-2",
+   "chapter": "03_great_zimbabwe",
+   "para": 1,
+   "start": 464.059,
+   "dur": 5.147,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "A 19th-century European explorer in a pith helmet standing on rocks above huge ruined dry-stone walls in the African savanna, local guides beside him",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_03-01-2.png",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "lt": [
+    "The ruins in 1871",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-01-2#1",
+   "sid": "03-01-2",
+   "chapter": "03_great_zimbabwe",
+   "para": 1,
+   "start": 469.207,
+   "dur": 5.147,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "A 19th-century European explorer in a pith helmet standing on rocks above huge ruined dry-stone walls in the African savanna, local guides beside him",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_03-01-2.png",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "crop": [
+    0.26999999999999996,
+    0.16999999999999998,
+    0.9299999999999999,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 449.217,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/01.wav",
+   "chapter": "03_great_zimbabwe"
+  },
+  {
+   "type": "shot",
+   "id": "03-02-0",
+   "sid": "03-02-0",
+   "chapter": "03_great_zimbabwe",
+   "para": 2,
+   "start": 474.354,
+   "dur": 6.449,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "The conical tower of Great Zimbabwe seen from below",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-02-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-02-0#1",
+   "sid": "03-02-0",
+   "chapter": "03_great_zimbabwe",
+   "para": 2,
+   "start": 480.803,
+   "dur": 6.449,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "The conical tower of Great Zimbabwe seen from below",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-02-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-02-1",
+   "sid": "03-02-1",
+   "chapter": "03_great_zimbabwe",
+   "para": 2,
+   "start": 487.253,
+   "dur": 6.449,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1929 :: Caton-Thompson confirms an African origin",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-02-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-02-2",
+   "sid": "03-02-2",
+   "chapter": "03_great_zimbabwe",
+   "para": 2,
+   "start": 493.702,
+   "dur": 6.449,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Stone walls and passages on the Hill Complex at Great Zimbabwe",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-02-2#1",
+   "sid": "03-02-2",
+   "chapter": "03_great_zimbabwe",
+   "para": 2,
+   "start": 500.152,
+   "dur": 6.449,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Stone walls and passages on the Hill Complex at Great Zimbabwe",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 474.954,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/02.wav",
+   "chapter": "03_great_zimbabwe"
+  },
+  {
+   "type": "shot",
+   "id": "03-03-0",
+   "sid": "03-03-0",
+   "chapter": "03_great_zimbabwe",
+   "para": 3,
+   "start": 506.601,
+   "dur": 5.6,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "A great African stone-walled capital on a granite hill above round thatched houses in the savanna, cattle and smoke from cooking fires, around 1350 AD",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_03-03-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/03-03-0.mp4",
+   "lt": [
+    "Great Zimbabwe",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-03-0#1",
+   "sid": "03-03-0",
+   "chapter": "03_great_zimbabwe",
+   "para": 3,
+   "start": 512.201,
+   "dur": 6.54,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "A great African stone-walled capital on a granite hill above round thatched houses in the savanna, cattle and smoke from cooking fires, around 1350 AD",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_03-03-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-03-2",
+   "sid": "03-03-2",
+   "chapter": "03_great_zimbabwe",
+   "para": 3,
+   "start": 518.741,
+   "dur": 6.332,
+   "kind": "still",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "Swahili traders unloading cloth, glass beads and blue and white porcelain from wooden dhows with lateen sails onto a beach of an East African coral-stone port town, around 1350 AD",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_03-03-2.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The Indian Ocean trade",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-03-2#1",
+   "sid": "03-03-2",
+   "chapter": "03_great_zimbabwe",
+   "para": 3,
+   "start": 525.074,
+   "dur": 6.332,
+   "kind": "still",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "Swahili traders unloading cloth, glass beads and blue and white porcelain from wooden dhows with lateen sails onto a beach of an East African coral-stone port town, around 1350 AD",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_03-03-2.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-03-3",
+   "sid": "03-03-3",
+   "chapter": "03_great_zimbabwe",
+   "para": 3,
+   "start": 531.406,
+   "dur": 5.546,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "about 11th to 15th centuries AD :: Great Zimbabwe is built and occupied",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_03-03-2.png",
+   "bg_grade": "sea",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 507.201,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/03.wav",
+   "chapter": "03_great_zimbabwe"
+  },
+  {
+   "type": "shot",
+   "id": "03-04-0",
+   "sid": "03-04-0",
+   "chapter": "03_great_zimbabwe",
+   "para": 4,
+   "start": 536.952,
+   "dur": 6.688,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A carved soapstone bird from Great Zimbabwe",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-04-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-04-1",
+   "sid": "03-04-1",
+   "chapter": "03_great_zimbabwe",
+   "para": 4,
+   "start": 543.64,
+   "dur": 5.458,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "A southern African craftsman carving a tall bird figure from grey-green soapstone on a stone platform, stone walls behind, around 1300 AD",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_03-04-1.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.86
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-04-2",
+   "sid": "03-04-2",
+   "chapter": "03_great_zimbabwe",
+   "para": 4,
+   "start": 549.098,
+   "dur": 6.073,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "The Zimbabwe bird on the national flag",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 537.552,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/04.wav",
+   "chapter": "03_great_zimbabwe"
+  },
+  {
+   "type": "shot",
+   "id": "03-05-0",
+   "sid": "03-05-0",
+   "chapter": "03_great_zimbabwe",
+   "para": 5,
+   "start": 555.171,
+   "dur": 6.274,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1980 :: the country takes the name Zimbabwe",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-05-1.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-05-1",
+   "sid": "03-05-1",
+   "chapter": "03_great_zimbabwe",
+   "para": 5,
+   "start": 561.445,
+   "dur": 10.819,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Visitors walking along the walls of Great Zimbabwe today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "03-05-1#1",
+   "sid": "03-05-1",
+   "chapter": "03_great_zimbabwe",
+   "para": 5,
+   "start": 572.264,
+   "dur": 10.819,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Visitors walking along the walls of Great Zimbabwe today",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 555.771,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/03_great_zimbabwe/05.wav",
+   "chapter": "03_great_zimbabwe"
+  },
+  {
+   "type": "card",
+   "start": 583.0820000000001,
+   "dur": 6.0,
+   "line1": "NUMBER SEVEN",
+   "line2": "THE KINGDOM OF KUSH",
+   "chapter": "04_kush"
+  },
+  {
+   "type": "shot",
+   "id": "04-00-0",
+   "sid": "04-00-0",
+   "chapter": "04_kush",
+   "para": 0,
+   "start": 588.682,
+   "dur": 7.872,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "desert",
+   "desc": "The pyramids of Mero\u00eb in the desert of Sudan",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-00-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The pyramids of Mero\u00eb",
+    "an engraving, 1821"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-00-0#1",
+   "sid": "04-00-0",
+   "chapter": "04_kush",
+   "para": 0,
+   "start": 596.554,
+   "dur": 7.872,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "desert",
+   "desc": "The pyramids of Mero\u00eb in the desert of Sudan",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-00-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "crane-up",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-00-1",
+   "sid": "04-00-1",
+   "chapter": "04_kush",
+   "para": 0,
+   "start": 604.426,
+   "dur": 1.83,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "desert",
+   "desc": "The three pyramids of Giza",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-giza.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "lt": [
+    "The pyramids of Giza",
+    "Egypt, for comparison"
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-00-2",
+   "sid": "04-00-2",
+   "chapter": "04_kush",
+   "para": 0,
+   "start": 606.255,
+   "dur": 3.091,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "desert",
+   "desc": "A row of steep pyramids at Mero\u00eb with broken tops",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-00-3",
+   "sid": "04-00-3",
+   "chapter": "04_kush",
+   "para": 0,
+   "start": 609.346,
+   "dur": 10.445,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The Kingdom of Kush on the Nile south of Egypt, with Napata and Mero\u00eb",
+   "beat": 0,
+   "gfx": "04-00-2",
+   "move": "gfx",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 592.682,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/00.wav",
+   "chapter": "04_kush"
+  },
+  {
+   "type": "shot",
+   "id": "04-01-0",
+   "sid": "04-01-0",
+   "chapter": "04_kush",
+   "para": 1,
+   "start": 619.791,
+   "dur": 5.46,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Statues of the Kushite pharaohs from Dukki Gel at Kerma",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-01-1",
+   "sid": "04-01-1",
+   "chapter": "04_kush",
+   "para": 1,
+   "start": 625.251,
+   "dur": 3.804,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "about 744 to 656 BC :: Kushite kings rule Egypt",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-01-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-01-2",
+   "sid": "04-01-2",
+   "chapter": "04_kush",
+   "para": 1,
+   "start": 629.055,
+   "dur": 7.06,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "desert",
+   "desc": "An ancient Nubian army with archers, chariots and boats moving north along the Nile past palm groves and Egyptian temples, around 728 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_04-01-2.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Kush conquers Egypt",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-01-3",
+   "sid": "04-01-3",
+   "chapter": "04_kush",
+   "para": 1,
+   "start": 636.115,
+   "dur": 6.53,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Sphinx of the Kushite pharaoh Taharqa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-01-3.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 620.391,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/01.wav",
+   "chapter": "04_kush"
+  },
+  {
+   "type": "shot",
+   "id": "04-02-0",
+   "sid": "04-02-0",
+   "chapter": "04_kush",
+   "para": 2,
+   "start": 642.645,
+   "dur": 5.6,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "An ancient African royal city on the Nile with sandstone temples, palaces and smoking iron furnaces, steep pyramids on a ridge in the distance, around 100 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_04-02-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/04-02-0.mp4",
+   "lt": [
+    "Mero\u00eb",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-02-0#1",
+   "sid": "04-02-0",
+   "chapter": "04_kush",
+   "para": 2,
+   "start": 648.245,
+   "dur": 4.538,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "An ancient African royal city on the Nile with sandstone temples, palaces and smoking iron furnaces, steep pyramids on a ridge in the distance, around 100 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_04-02-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-02-1",
+   "sid": "04-02-1",
+   "chapter": "04_kush",
+   "para": 2,
+   "start": 652.783,
+   "dur": 2.925,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "desert",
+   "desc": "The ruins of the royal city of Mero\u00eb",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-02-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-02-2",
+   "sid": "04-02-2",
+   "chapter": "04_kush",
+   "para": 2,
+   "start": 655.708,
+   "dur": 5.093,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "Ancient Nubian ironworkers working clay bellows at a row of furnaces, glowing iron bloom, piles of dark slag, near the Nile, around 200 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_04-02-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-02-2#1",
+   "sid": "04-02-2",
+   "chapter": "04_kush",
+   "para": 2,
+   "start": 660.801,
+   "dur": 5.093,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "Ancient Nubian ironworkers working clay bellows at a row of furnaces, glowing iron bloom, piles of dark slag, near the Nile, around 200 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_04-02-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-02-3",
+   "sid": "04-02-3",
+   "chapter": "04_kush",
+   "para": 2,
+   "start": 665.895,
+   "dur": 6.252,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Relief of a Meroitic queen in a pyramid chapel",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 643.245,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/02.wav",
+   "chapter": "04_kush"
+  },
+  {
+   "type": "shot",
+   "id": "04-03-0",
+   "sid": "04-03-0",
+   "chapter": "04_kush",
+   "para": 3,
+   "start": 672.147,
+   "dur": 7.264,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A stone inscription in Meroitic script",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-03-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-03-0#1",
+   "sid": "04-03-0",
+   "chapter": "04_kush",
+   "para": 3,
+   "start": 679.411,
+   "dur": 7.264,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A stone inscription in Meroitic script",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-03-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-03-1",
+   "sid": "04-03-1",
+   "chapter": "04_kush",
+   "para": 3,
+   "start": 686.675,
+   "dur": 7.264,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1909 :: Griffith deciphers the sounds of Meroitic",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-03-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-03-2",
+   "sid": "04-03-2",
+   "chapter": "04_kush",
+   "para": 3,
+   "start": 693.94,
+   "dur": 7.264,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A Meroitic stele with script in a museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-03-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-03-2#1",
+   "sid": "04-03-2",
+   "chapter": "04_kush",
+   "para": 3,
+   "start": 701.204,
+   "dur": 7.264,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A Meroitic stele with script in a museum",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-03-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 672.747,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/03.wav",
+   "chapter": "04_kush"
+  },
+  {
+   "type": "shot",
+   "id": "04-04-0",
+   "sid": "04-04-0",
+   "chapter": "04_kush",
+   "para": 4,
+   "start": 708.468,
+   "dur": 5.857,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Gold jewellery of Queen Amanishakheto in the Munich museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-04-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-04-0#1",
+   "sid": "04-04-0",
+   "chapter": "04_kush",
+   "para": 4,
+   "start": 714.325,
+   "dur": 5.857,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Gold jewellery of Queen Amanishakheto in the Munich museum",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-04-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-04-1",
+   "sid": "04-04-1",
+   "chapter": "04_kush",
+   "para": 4,
+   "start": 720.182,
+   "dur": 4.122,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1834 :: Ferlini breaks into the pyramids",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-04-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-04-2",
+   "sid": "04-04-2",
+   "chapter": "04_kush",
+   "para": 4,
+   "start": 724.304,
+   "dur": 5.279,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "desert",
+   "desc": "Pyramids of Mero\u00eb with their tops destroyed",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-04-2#1",
+   "sid": "04-04-2",
+   "chapter": "04_kush",
+   "para": 4,
+   "start": 729.582,
+   "dur": 5.279,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "desert",
+   "desc": "Pyramids of Mero\u00eb with their tops destroyed",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 709.068,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/04.wav",
+   "chapter": "04_kush"
+  },
+  {
+   "type": "shot",
+   "id": "04-05-0",
+   "sid": "04-05-0",
+   "chapter": "04_kush",
+   "para": 5,
+   "start": 734.861,
+   "dur": 10.88,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "4th century AD :: Mero\u00eb declines",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-05-1.jpg",
+   "bg_grade": "desert",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-05-2",
+   "sid": "04-05-2",
+   "chapter": "04_kush",
+   "para": 5,
+   "start": 745.741,
+   "dur": 7.583,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "desert",
+   "desc": "The pyramids of Mero\u00eb at sunset",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "04-05-2#1",
+   "sid": "04-05-2",
+   "chapter": "04_kush",
+   "para": 5,
+   "start": 753.324,
+   "dur": 7.583,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "desert",
+   "desc": "The pyramids of Mero\u00eb at sunset",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "crane-up",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 735.461,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/04_kush/05.wav",
+   "chapter": "04_kush"
+  },
+  {
+   "type": "card",
+   "start": 760.9070000000003,
+   "dur": 6.0,
+   "line1": "NUMBER SIX",
+   "line2": "THE NABATAEANS OF PETRA",
+   "chapter": "05_petra"
+  },
+  {
+   "type": "shot",
+   "id": "05-00-0",
+   "sid": "05-00-0",
+   "chapter": "05_petra",
+   "para": 0,
+   "start": 766.507,
+   "dur": 4.792,
+   "kind": "still",
+   "size": "WS",
+   "grade": "desert",
+   "desc": "A traveller in early 19th-century Arab dress with a turban and a local guide leading a goat into a narrow red sandstone canyon, morning light",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_05-00-0.png",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "lt": [
+    "Burckhardt, 1812",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-00-0#1",
+   "sid": "05-00-0",
+   "chapter": "05_petra",
+   "para": 0,
+   "start": 771.299,
+   "dur": 4.792,
+   "kind": "still",
+   "size": "WS",
+   "grade": "desert",
+   "desc": "A traveller in early 19th-century Arab dress with a turban and a local guide leading a goat into a narrow red sandstone canyon, morning light",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_05-00-0.png",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "crop": [
+    0.22000000000000003,
+    0.26999999999999996,
+    0.8800000000000001,
+    0.9299999999999999
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-00-1",
+   "sid": "05-00-1",
+   "chapter": "05_petra",
+   "para": 0,
+   "start": 776.091,
+   "dur": 7.604,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Portrait of Johann Ludwig Burckhardt",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-00-1.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-00-2",
+   "sid": "05-00-2",
+   "chapter": "05_petra",
+   "para": 0,
+   "start": 783.695,
+   "dur": 14.92,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Petra in southern Jordan, between the Red Sea and the Dead Sea",
+   "beat": 0,
+   "move": "gfx",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 770.507,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/00.wav",
+   "chapter": "05_petra"
+  },
+  {
+   "type": "shot",
+   "id": "05-01-0",
+   "sid": "05-01-0",
+   "chapter": "05_petra",
+   "para": 1,
+   "start": 798.615,
+   "dur": 5.402,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The narrow gorge of the Siq at Petra",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-01-0#1",
+   "sid": "05-01-0",
+   "chapter": "05_petra",
+   "para": 1,
+   "start": 804.017,
+   "dur": 5.402,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The narrow gorge of the Siq at Petra",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-01-1",
+   "sid": "05-01-1",
+   "chapter": "05_petra",
+   "para": 1,
+   "start": 809.419,
+   "dur": 4.514,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The Treasury, Al-Khazneh, at Petra",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-01-1#1",
+   "sid": "05-01-1",
+   "chapter": "05_petra",
+   "para": 1,
+   "start": 813.933,
+   "dur": 4.514,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The Treasury, Al-Khazneh, at Petra",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "crane-up",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-01-2",
+   "sid": "05-01-2",
+   "chapter": "05_petra",
+   "para": 1,
+   "start": 818.447,
+   "dur": 7.178,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1812 :: Burckhardt reaches Petra",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-01-1.jpg",
+   "bg_grade": "warm",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 799.215,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/01.wav",
+   "chapter": "05_petra"
+  },
+  {
+   "type": "shot",
+   "id": "05-02-0",
+   "sid": "05-02-0",
+   "chapter": "05_petra",
+   "para": 2,
+   "start": 825.625,
+   "dur": 5.6,
+   "kind": "vid",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "A long camel caravan loaded with sacks of incense entering a city of rock-cut tomb facades in red sandstone cliffs, merchants in robes, around 50 AD",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_05-02-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/05-02-0.mp4",
+   "lt": [
+    "Petra's caravans",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-02-0#1",
+   "sid": "05-02-0",
+   "chapter": "05_petra",
+   "para": 2,
+   "start": 831.225,
+   "dur": 7.404,
+   "kind": "vid",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "A long camel caravan loaded with sacks of incense entering a city of rock-cut tomb facades in red sandstone cliffs, merchants in robes, around 50 AD",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_05-02-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-02-1",
+   "sid": "05-02-1",
+   "chapter": "05_petra",
+   "para": 2,
+   "start": 838.629,
+   "dur": 6.502,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "warm",
+   "desc": "The Royal Tombs carved into the cliff at Petra",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-02-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-02-1#1",
+   "sid": "05-02-1",
+   "chapter": "05_petra",
+   "para": 2,
+   "start": 845.131,
+   "dur": 6.502,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "warm",
+   "desc": "The Royal Tombs carved into the cliff at Petra",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-02-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 826.225,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/02.wav",
+   "chapter": "05_petra"
+  },
+  {
+   "type": "shot",
+   "id": "05-03-0",
+   "sid": "05-03-0",
+   "chapter": "05_petra",
+   "para": 3,
+   "start": 851.633,
+   "dur": 5.862,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "A water channel cut into the rock of the Siq at Petra",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-03-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-03-1",
+   "sid": "05-03-1",
+   "chapter": "05_petra",
+   "para": 3,
+   "start": 857.495,
+   "dur": 3.452,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "Nabataean stonemasons with iron chisels cutting a water channel into a red sandstone cliff, clay pipe sections stacked beside them, around 50 AD",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_05-03-1.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-03-2",
+   "sid": "05-03-2",
+   "chapter": "05_petra",
+   "para": 3,
+   "start": 860.947,
+   "dur": 2.6,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "perhaps 20,000 :: people living at Petra at its height",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_05-03-1.png",
+   "bg_grade": "gold",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-03-3",
+   "sid": "05-03-3",
+   "chapter": "05_petra",
+   "para": 3,
+   "start": 863.547,
+   "dur": 4.385,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The Monastery, Ad Deir, at Petra",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-03-3.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-03-4",
+   "sid": "05-03-4",
+   "chapter": "05_petra",
+   "para": 3,
+   "start": 867.932,
+   "dur": 4.657,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "Workers on wooden scaffolding carving a huge classical temple facade into a rose-red sandstone cliff from the top down, around 1 AD",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_05-03-4.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Carving Petra",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 852.233,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/03.wav",
+   "chapter": "05_petra"
+  },
+  {
+   "type": "shot",
+   "id": "05-04-0",
+   "sid": "05-04-0",
+   "chapter": "05_petra",
+   "para": 4,
+   "start": 872.589,
+   "dur": 5.443,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "106 AD :: Rome annexes the Nabataean kingdom",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-04-1.jpg",
+   "crop": [
+    0.08,
+    0.18,
+    0.72,
+    0.75
+   ],
+   "bg_grade": "gold",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-04-1",
+   "sid": "05-04-1",
+   "chapter": "05_petra",
+   "para": 4,
+   "start": 878.032,
+   "dur": 5.75,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A Nabataean inscription carved in stone",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-04-1.jpg",
+   "crop": [
+    0.08,
+    0.18,
+    0.72,
+    0.75
+   ],
+   "focus": [
+    0.4,
+    0.47
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-04-1#1",
+   "sid": "05-04-1",
+   "chapter": "05_petra",
+   "para": 4,
+   "start": 883.782,
+   "dur": 5.75,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A Nabataean inscription carved in stone",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-04-1.jpg",
+   "crop": [
+    0.1504,
+    0.24769999999999995,
+    0.6496000000000001,
+    0.6923
+   ],
+   "focus": [
+    0.4,
+    0.47
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-04-2",
+   "sid": "05-04-2",
+   "chapter": "05_petra",
+   "para": 4,
+   "start": 889.532,
+   "dur": 5.551,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Petra's Colonnaded Street and ruins",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-04-2#1",
+   "sid": "05-04-2",
+   "chapter": "05_petra",
+   "para": 4,
+   "start": 895.083,
+   "dur": 5.551,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Petra's Colonnaded Street and ruins",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 873.189,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/04.wav",
+   "chapter": "05_petra"
+  },
+  {
+   "type": "shot",
+   "id": "05-05-0",
+   "sid": "05-05-0",
+   "chapter": "05_petra",
+   "para": 5,
+   "start": 900.634,
+   "dur": 6.223,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "2016 :: a huge buried platform is found by satellite",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-05-1.jpg",
+   "bg_grade": "warm",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-05-1",
+   "sid": "05-05-1",
+   "chapter": "05_petra",
+   "para": 5,
+   "start": 906.857,
+   "dur": 7.449,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The valley of Petra seen from above",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "05-05-1#1",
+   "sid": "05-05-1",
+   "chapter": "05_petra",
+   "para": 5,
+   "start": 914.306,
+   "dur": 7.449,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The valley of Petra seen from above",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "crane-up",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 901.234,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/05_petra/05.wav",
+   "chapter": "05_petra"
+  },
+  {
+   "type": "card",
+   "start": 921.7540000000002,
+   "dur": 6.0,
+   "line1": "NUMBER FIVE",
+   "line2": "THE SUMERIANS",
+   "chapter": "06_sumerians"
+  },
+  {
+   "type": "shot",
+   "id": "06-00-0",
+   "sid": "06-00-0",
+   "chapter": "06_sumerians",
+   "para": 0,
+   "start": 927.354,
+   "dur": 7.242,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "An early Mesopotamian city of mudbrick temples and houses beside a river and irrigation canals, reed boats, palm trees, a stepped temple platform at its centre, around 2500 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_06-00-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/06-00-0.mp4",
+   "lt": [
+    "A Sumerian city",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-00-1",
+   "sid": "06-00-1",
+   "chapter": "06_sumerians",
+   "para": 0,
+   "start": 934.596,
+   "dur": 4.765,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "An early proto-cuneiform clay tablet from Uruk",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-00-1#1",
+   "sid": "06-00-1",
+   "chapter": "06_sumerians",
+   "para": 0,
+   "start": 939.362,
+   "dur": 4.765,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "An early proto-cuneiform clay tablet from Uruk",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-00-2",
+   "sid": "06-00-2",
+   "chapter": "06_sumerians",
+   "para": 0,
+   "start": 944.127,
+   "dur": 13.645,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Sumer in southern Mesopotamia, with Ur, Uruk and Lagash",
+   "beat": 0,
+   "move": "gfx",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 931.354,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/00.wav",
+   "chapter": "06_sumerians"
+  },
+  {
+   "type": "shot",
+   "id": "06-01-0",
+   "sid": "06-01-0",
+   "chapter": "06_sumerians",
+   "para": 1,
+   "start": 957.772,
+   "dur": 5.39,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A Sumerian clay tablet with cuneiform writing in a museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-01-0#1",
+   "sid": "06-01-0",
+   "chapter": "06_sumerians",
+   "para": 1,
+   "start": 963.162,
+   "dur": 5.39,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A Sumerian clay tablet with cuneiform writing in a museum",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-01-1",
+   "sid": "06-01-1",
+   "chapter": "06_sumerians",
+   "para": 1,
+   "start": 968.552,
+   "dur": 7.804,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "about 2000 BC :: Sumerian is no longer spoken",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-01-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-01-2",
+   "sid": "06-01-2",
+   "chapter": "06_sumerians",
+   "para": 1,
+   "start": 976.356,
+   "dur": 6.195,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "A Mesopotamian scribe with a shaved head sitting cross-legged, pressing a reed stylus into a soft clay tablet, more tablets drying in the sun, around 2400 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_06-01-2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Sumerian scribe",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-01-2#1",
+   "sid": "06-01-2",
+   "chapter": "06_sumerians",
+   "para": 1,
+   "start": 982.551,
+   "dur": 6.195,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "A Mesopotamian scribe with a shaved head sitting cross-legged, pressing a reed stylus into a soft clay tablet, more tablets drying in the sun, around 2400 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_06-01-2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.06,
+    0.89,
+    0.8400000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 958.372,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/01.wav",
+   "chapter": "06_sumerians"
+  },
+  {
+   "type": "shot",
+   "id": "06-02-0",
+   "sid": "06-02-0",
+   "chapter": "06_sumerians",
+   "para": 2,
+   "start": 988.746,
+   "dur": 5.588,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A bilingual Sumerian and Akkadian cuneiform tablet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-02-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-02-0#1",
+   "sid": "06-02-0",
+   "chapter": "06_sumerians",
+   "para": 2,
+   "start": 994.335,
+   "dur": 5.588,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A bilingual Sumerian and Akkadian cuneiform tablet",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-02-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-02-1",
+   "sid": "06-02-1",
+   "chapter": "06_sumerians",
+   "para": 2,
+   "start": 999.923,
+   "dur": 20.745,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1869 :: Oppert names the Sumerian language",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-02-1.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 989.346,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/02.wav",
+   "chapter": "06_sumerians"
+  },
+  {
+   "type": "shot",
+   "id": "06-03-0",
+   "sid": "06-03-0",
+   "chapter": "06_sumerians",
+   "para": 3,
+   "start": 1020.668,
+   "dur": 5.838,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "A gaming board from the Royal Cemetery at Ur, British Museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-03-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-03-0#1",
+   "sid": "06-03-0",
+   "chapter": "06_sumerians",
+   "para": 3,
+   "start": 1026.507,
+   "dur": 5.838,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "A gaming board from the Royal Cemetery at Ur, British Museum",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-03-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-03-1",
+   "sid": "06-03-1",
+   "chapter": "06_sumerians",
+   "para": 3,
+   "start": 1032.345,
+   "dur": 7.725,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The gold headdress of Queen Puabi from Ur",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-03-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-03-2",
+   "sid": "06-03-2",
+   "chapter": "06_sumerians",
+   "para": 3,
+   "start": 1040.07,
+   "dur": 4.838,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "about 1,800 :: graves in the Royal Cemetery at Ur",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-03-1.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-03-3",
+   "sid": "06-03-3",
+   "chapter": "06_sumerians",
+   "para": 3,
+   "start": 1044.908,
+   "dur": 4.848,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "A torchlit funeral procession of Sumerian courtiers in gold headdresses and lapis beads descending a ramp into a deep burial pit, musicians with lyres, around 2500 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_06-03-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "A royal burial at Ur",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "smoke",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-03-3#1",
+   "sid": "06-03-3",
+   "chapter": "06_sumerians",
+   "para": 3,
+   "start": 1049.756,
+   "dur": 4.848,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "A torchlit funeral procession of Sumerian courtiers in gold headdresses and lapis beads descending a ramp into a deep burial pit, musicians with lyres, around 2500 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_06-03-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1021.268,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/03.wav",
+   "chapter": "06_sumerians"
+  },
+  {
+   "type": "shot",
+   "id": "06-04-0",
+   "sid": "06-04-0",
+   "chapter": "06_sumerians",
+   "para": 4,
+   "start": 1054.604,
+   "dur": 7.371,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Standard of Ur, war side, in the British Museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-04-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-04-1",
+   "sid": "06-04-1",
+   "chapter": "06_sumerians",
+   "para": 4,
+   "start": 1061.975,
+   "dur": 6.479,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "The Standard of Ur, peace side, detail of the banquet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-04-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-04-2",
+   "sid": "06-04-2",
+   "chapter": "06_sumerians",
+   "para": 4,
+   "start": 1068.454,
+   "dur": 8.264,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Bull-headed lyre from Ur",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1055.204,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/04.wav",
+   "chapter": "06_sumerians"
+  },
+  {
+   "type": "shot",
+   "id": "06-05-0",
+   "sid": "06-05-0",
+   "chapter": "06_sumerians",
+   "para": 5,
+   "start": 1076.718,
+   "dur": 4.258,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "desert",
+   "desc": "The partly restored Ziggurat of Ur",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-05-0#1",
+   "sid": "06-05-0",
+   "chapter": "06_sumerians",
+   "para": 5,
+   "start": 1080.976,
+   "dur": 4.258,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "desert",
+   "desc": "The partly restored Ziggurat of Ur",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "crane-up",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-05-1",
+   "sid": "06-05-1",
+   "chapter": "06_sumerians",
+   "para": 5,
+   "start": 1085.234,
+   "dur": 5.397,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dusk",
+   "desc": "The great stepped brick ziggurat of Ur at dusk with a procession of priests in woollen skirts climbing its stairway, around 2100 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_06-05-1.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The Ziggurat of Ur",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-05-1#1",
+   "sid": "06-05-1",
+   "chapter": "06_sumerians",
+   "para": 5,
+   "start": 1090.631,
+   "dur": 5.397,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dusk",
+   "desc": "The great stepped brick ziggurat of Ur at dusk with a procession of priests in woollen skirts climbing its stairway, around 2100 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_06-05-1.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "06-05-2",
+   "sid": "06-05-2",
+   "chapter": "06_sumerians",
+   "para": 5,
+   "start": 1096.027,
+   "dur": 7.582,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "The Weld-Blundell Prism with the Sumerian King List",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-05-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1077.318,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/06_sumerians/05.wav",
+   "chapter": "06_sumerians"
+  },
+  {
+   "type": "card",
+   "start": 1103.6090000000004,
+   "dur": 6.0,
+   "line1": "NUMBER FOUR",
+   "line2": "THE MINOANS",
+   "chapter": "07_minoans"
+  },
+  {
+   "type": "shot",
+   "id": "07-00-0",
+   "sid": "07-00-0",
+   "chapter": "07_minoans",
+   "para": 0,
+   "start": 1109.209,
+   "dur": 4.666,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Ancient Greek vase painting of Theseus killing the Minotaur",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-00-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "pan",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-00-0#1",
+   "sid": "07-00-0",
+   "chapter": "07_minoans",
+   "para": 0,
+   "start": 1113.875,
+   "dur": 4.666,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Ancient Greek vase painting of Theseus killing the Minotaur",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-00-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-00-1",
+   "sid": "07-00-1",
+   "chapter": "07_minoans",
+   "para": 0,
+   "start": 1118.541,
+   "dur": 12.599,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Crete in the Aegean Sea, with Knossos and the island of Thera",
+   "beat": 0,
+   "move": "gfx",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-00-2",
+   "sid": "07-00-2",
+   "chapter": "07_minoans",
+   "para": 0,
+   "start": 1131.14,
+   "dur": 4.666,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "Knossos :: in Greek myth, the palace of King Minos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-00-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1113.209,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/00.wav",
+   "chapter": "07_minoans"
+  },
+  {
+   "type": "shot",
+   "id": "07-01-0",
+   "sid": "07-01-0",
+   "chapter": "07_minoans",
+   "para": 1,
+   "start": 1135.806,
+   "dur": 5.24,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The palace of Knossos with its reconstructed north entrance",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-01-0#1",
+   "sid": "07-01-0",
+   "chapter": "07_minoans",
+   "para": 1,
+   "start": 1141.046,
+   "dur": 5.24,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The palace of Knossos with its reconstructed north entrance",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-01-1",
+   "sid": "07-01-1",
+   "chapter": "07_minoans",
+   "para": 1,
+   "start": 1146.286,
+   "dur": 5.24,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Bust of Arthur Evans at Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Arthur Evans",
+    "his bust at Knossos today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-01-1#1",
+   "sid": "07-01-1",
+   "chapter": "07_minoans",
+   "para": 1,
+   "start": 1151.527,
+   "dur": 5.24,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Bust of Arthur Evans at Knossos",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-01-2",
+   "sid": "07-01-2",
+   "chapter": "07_minoans",
+   "para": 1,
+   "start": 1156.767,
+   "dur": 5.24,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "warm",
+   "desc": "Giant storage jars, pithoi, at Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-01-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-01-2#1",
+   "sid": "07-01-2",
+   "chapter": "07_minoans",
+   "para": 1,
+   "start": 1162.007,
+   "dur": 5.24,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "warm",
+   "desc": "Giant storage jars, pithoi, at Knossos",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-01-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1136.406,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/01.wav",
+   "chapter": "07_minoans"
+  },
+  {
+   "type": "shot",
+   "id": "07-02-0",
+   "sid": "07-02-0",
+   "chapter": "07_minoans",
+   "para": 2,
+   "start": 1167.247,
+   "dur": 4.069,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "about 2000 BC :: the first Minoan palaces are built",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_07-02-1.png",
+   "bg_grade": "warm",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-02-1",
+   "sid": "07-02-1",
+   "chapter": "07_minoans",
+   "para": 2,
+   "start": 1171.316,
+   "dur": 5.934,
+   "kind": "still",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "Bronze Age Minoan merchant ships with oars and a single square sail decorated with painted designs sailing into a harbour on Crete, around 1600 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_07-02-1.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-02-1#1",
+   "sid": "07-02-1",
+   "chapter": "07_minoans",
+   "para": 2,
+   "start": 1177.25,
+   "dur": 5.934,
+   "kind": "still",
+   "size": "WS",
+   "grade": "sea",
+   "desc": "Bronze Age Minoan merchant ships with oars and a single square sail decorated with painted designs sailing into a harbour on Crete, around 1600 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_07-02-1.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-02-2",
+   "sid": "07-02-2",
+   "chapter": "07_minoans",
+   "para": 2,
+   "start": 1183.184,
+   "dur": 5.6,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "sea",
+   "desc": "A great Bronze Age palace complex of several storeys with red columns and light wells on a green hill on Crete, olive groves, mountains behind, around 1600 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_07-02-2.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/07-02-2.mp4",
+   "lt": [
+    "Knossos",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-02-2#1",
+   "sid": "07-02-2",
+   "chapter": "07_minoans",
+   "para": 2,
+   "start": 1188.784,
+   "dur": 5.024,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "sea",
+   "desc": "A great Bronze Age palace complex of several storeys with red columns and light wells on a green hill on Crete, olive groves, mountains behind, around 1600 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_07-02-2.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "crane-up",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1167.847,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/02.wav",
+   "chapter": "07_minoans"
+  },
+  {
+   "type": "shot",
+   "id": "07-03-0",
+   "sid": "07-03-0",
+   "chapter": "07_minoans",
+   "para": 3,
+   "start": 1193.808,
+   "dur": 6.87,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Bull-Leaping Fresco from Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-03-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-03-1",
+   "sid": "07-03-1",
+   "chapter": "07_minoans",
+   "para": 3,
+   "start": 1200.678,
+   "dur": 5.12,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "A young athlete somersaulting over the back of a charging bull in a paved palace courtyard, spectators on balconies, Bronze Age Crete, around 1500 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_07-03-1.png",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "lt": [
+    "Bull-leaping",
+    "an AI reconstruction"
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-03-2",
+   "sid": "07-03-2",
+   "chapter": "07_minoans",
+   "para": 3,
+   "start": 1205.798,
+   "dur": 8.011,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "The Dolphin Fresco at Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-03-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-03-3",
+   "sid": "07-03-3",
+   "chapter": "07_minoans",
+   "para": 3,
+   "start": 1213.809,
+   "dur": 7.479,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Prince of the Lilies fresco from Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-03-3.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1194.408,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/03.wav",
+   "chapter": "07_minoans"
+  },
+  {
+   "type": "shot",
+   "id": "07-04-0",
+   "sid": "07-04-0",
+   "chapter": "07_minoans",
+   "para": 4,
+   "start": 1221.288,
+   "dur": 5.346,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A Linear A clay tablet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-04-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-04-0#1",
+   "sid": "07-04-0",
+   "chapter": "07_minoans",
+   "para": 4,
+   "start": 1226.635,
+   "dur": 5.346,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A Linear A clay tablet",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-04-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-04-1",
+   "sid": "07-04-1",
+   "chapter": "07_minoans",
+   "para": 4,
+   "start": 1231.981,
+   "dur": 7.38,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1952 :: Linear B is deciphered; Linear A still is not",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-04-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-04-2",
+   "sid": "07-04-2",
+   "chapter": "07_minoans",
+   "para": 4,
+   "start": 1239.361,
+   "dur": 5.423,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A Linear B tablet from Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-04-2#1",
+   "sid": "07-04-2",
+   "chapter": "07_minoans",
+   "para": 4,
+   "start": 1244.784,
+   "dur": 5.423,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A Linear B tablet from Knossos",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1221.888,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/04.wav",
+   "chapter": "07_minoans"
+  },
+  {
+   "type": "shot",
+   "id": "07-05-0",
+   "sid": "07-05-0",
+   "chapter": "07_minoans",
+   "para": 5,
+   "start": 1250.207,
+   "dur": 4.795,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "sea",
+   "desc": "The flooded caldera of Santorini",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Santorini",
+    "the caldera left by the eruption, today"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-05-0#1",
+   "sid": "07-05-0",
+   "chapter": "07_minoans",
+   "para": 5,
+   "start": 1255.002,
+   "dur": 4.795,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "sea",
+   "desc": "The flooded caldera of Santorini",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-05-1",
+   "sid": "07-05-1",
+   "chapter": "07_minoans",
+   "para": 5,
+   "start": 1259.796,
+   "dur": 6.071,
+   "kind": "still",
+   "size": "WS",
+   "grade": "ash",
+   "desc": "A huge volcanic eruption column rising from an island in the Aegean Sea, ash cloud over dark water, small Bronze Age ships fleeing in the foreground",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_07-05-2.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The eruption of Thera",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "smoke",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-05-2",
+   "sid": "07-05-2",
+   "chapter": "07_minoans",
+   "para": 5,
+   "start": 1265.867,
+   "dur": 4.104,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Excavated houses at Akrotiri under the protective roof",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/07-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-05-3",
+   "sid": "07-05-3",
+   "chapter": "07_minoans",
+   "para": 5,
+   "start": 1269.971,
+   "dur": 7.218,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The ruins of the Minoan palace at Knossos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-knossos.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "lt": [
+    "Knossos, Crete",
+    "today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "07-05-3#1",
+   "sid": "07-05-3",
+   "chapter": "07_minoans",
+   "para": 5,
+   "start": 1277.189,
+   "dur": 7.218,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The ruins of the Minoan palace at Knossos",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-knossos.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "crop": [
+    0.26999999999999996,
+    0.12,
+    0.9299999999999999,
+    0.78
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1250.807,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/07_minoans/05.wav",
+   "chapter": "07_minoans"
+  },
+  {
+   "type": "card",
+   "start": 1284.4070000000004,
+   "dur": 6.0,
+   "line1": "NUMBER THREE",
+   "line2": "THE INDUS VALLEY CIVILISATION",
+   "chapter": "08_indus_valley"
+  },
+  {
+   "type": "shot",
+   "id": "08-00-0",
+   "sid": "08-00-0",
+   "chapter": "08_indus_valley",
+   "para": 0,
+   "start": 1290.007,
+   "dur": 4.481,
+   "kind": "still",
+   "size": "WS",
+   "grade": "desert",
+   "desc": "1850s railway labourers in turbans carrying baskets of old red bricks from a large ancient mound to a half-built railway embankment, British engineers watching",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_08-00-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Harappa, 1850s",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-00-0#1",
+   "sid": "08-00-0",
+   "chapter": "08_indus_valley",
+   "para": 0,
+   "start": 1294.488,
+   "dur": 4.481,
+   "kind": "still",
+   "size": "WS",
+   "grade": "desert",
+   "desc": "1850s railway labourers in turbans carrying baskets of old red bricks from a large ancient mound to a half-built railway embankment, British engineers watching",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_08-00-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-00-1",
+   "sid": "08-00-1",
+   "chapter": "08_indus_valley",
+   "para": 0,
+   "start": 1298.97,
+   "dur": 5.409,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The excavated brick ruins at Harappa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-00-1#1",
+   "sid": "08-00-1",
+   "chapter": "08_indus_valley",
+   "para": 0,
+   "start": 1304.379,
+   "dur": 5.409,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The excavated brick ruins at Harappa",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-00-2",
+   "sid": "08-00-2",
+   "chapter": "08_indus_valley",
+   "para": 0,
+   "start": 1309.788,
+   "dur": 10.244,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The Indus Valley Civilisation, with Harappa, Mohenjo-daro and Lothal",
+   "beat": 0,
+   "move": "gfx",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1294.007,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/00.wav",
+   "chapter": "08_indus_valley"
+  },
+  {
+   "type": "shot",
+   "id": "08-01-2",
+   "sid": "08-01-2",
+   "chapter": "08_indus_valley",
+   "para": 1,
+   "start": 1320.032,
+   "dur": 17.784,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "An Indus Valley stamp seal with a unicorn and script",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-01-2#1",
+   "sid": "08-01-2",
+   "chapter": "08_indus_valley",
+   "para": 1,
+   "start": 1337.816,
+   "dur": 17.784,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "An Indus Valley stamp seal with a unicorn and script",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-01-4",
+   "sid": "08-01-4",
+   "chapter": "08_indus_valley",
+   "para": 1,
+   "start": 1355.599,
+   "dur": 3.912,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1924 :: John Marshall announces a new civilisation",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-01-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1320.632,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/01.wav",
+   "chapter": "08_indus_valley"
+  },
+  {
+   "type": "shot",
+   "id": "08-02-0",
+   "sid": "08-02-0",
+   "chapter": "08_indus_valley",
+   "para": 2,
+   "start": 1359.511,
+   "dur": 14.406,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Portrait of Sir John Marshall in the Taxila Museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-02-0.jpg",
+   "crop": [
+    0.28,
+    0,
+    0.78,
+    0.62
+   ],
+   "focus": [
+    0.53,
+    0.25
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-02-1",
+   "sid": "08-02-1",
+   "chapter": "08_indus_valley",
+   "para": 2,
+   "start": 1373.917,
+   "dur": 5.141,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "about 2600 to 1900 BC :: the mature Indus civilisation",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-02-0.jpg",
+   "crop": [
+    0.28,
+    0,
+    0.78,
+    0.62
+   ],
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-02-2",
+   "sid": "08-02-2",
+   "chapter": "08_indus_valley",
+   "para": 2,
+   "start": 1379.058,
+   "dur": 7.864,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "Mohenjo-daro with the stupa mound",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-02-2#1",
+   "sid": "08-02-2",
+   "chapter": "08_indus_valley",
+   "para": 2,
+   "start": 1386.923,
+   "dur": 7.864,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "Mohenjo-daro with the stupa mound",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1360.111,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/02.wav",
+   "chapter": "08_indus_valley"
+  },
+  {
+   "type": "shot",
+   "id": "08-03-0",
+   "sid": "08-03-0",
+   "chapter": "08_indus_valley",
+   "para": 3,
+   "start": 1394.787,
+   "dur": 7.425,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "A planned Bronze Age city of baked brick houses on a grid of straight streets with covered drains, a great brick bath and citadel, the Indus river beyond, around 2300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_08-03-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/08-03-0.mp4",
+   "lt": [
+    "Mohenjo-daro",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-03-1",
+   "sid": "08-03-1",
+   "chapter": "08_indus_valley",
+   "para": 3,
+   "start": 1402.212,
+   "dur": 7.738,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The Great Bath of Mohenjo-daro",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-03-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-03-2",
+   "sid": "08-03-2",
+   "chapter": "08_indus_valley",
+   "para": 3,
+   "start": 1409.95,
+   "dur": 6.892,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "warm",
+   "desc": "The water channel of the Great Bath at Mohenjo-daro",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-03-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-03-3",
+   "sid": "08-03-3",
+   "chapter": "08_indus_valley",
+   "para": 3,
+   "start": 1416.842,
+   "dur": 4.778,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "A busy street market in a Bronze Age Indus city, traders weighing goods with cube-shaped stone weights on balance scales, clay pots, beads and cotton cloth, around 2300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_08-03-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "A market",
+    "an AI reconstruction"
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1395.387,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/03.wav",
+   "chapter": "08_indus_valley"
+  },
+  {
+   "type": "shot",
+   "id": "08-04-0",
+   "sid": "08-04-0",
+   "chapter": "08_indus_valley",
+   "para": 4,
+   "start": 1421.62,
+   "dur": 4.425,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The bronze Dancing Girl from Mohenjo-daro",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-04-0.jpg",
+   "focus": [
+    0.52,
+    0.19
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-04-0#1",
+   "sid": "08-04-0",
+   "chapter": "08_indus_valley",
+   "para": 4,
+   "start": 1426.045,
+   "dur": 4.425,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The bronze Dancing Girl from Mohenjo-daro",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-04-0.jpg",
+   "focus": [
+    0.52,
+    0.19
+   ],
+   "crop": [
+    0.19,
+    0,
+    0.8500000000000001,
+    0.66
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-04-1",
+   "sid": "08-04-1",
+   "chapter": "08_indus_valley",
+   "para": 4,
+   "start": 1430.469,
+   "dur": 4.425,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Priest-King bust from Mohenjo-daro",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-04-1.jpg",
+   "focus": [
+    0.5,
+    0.36
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-04-1#1",
+   "sid": "08-04-1",
+   "chapter": "08_indus_valley",
+   "para": 4,
+   "start": 1434.894,
+   "dur": 4.425,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Priest-King bust from Mohenjo-daro",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-04-1.jpg",
+   "focus": [
+    0.5,
+    0.36
+   ],
+   "crop": [
+    0.10999999999999999,
+    0,
+    0.89,
+    0.78
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-04-2",
+   "sid": "08-04-2",
+   "chapter": "08_indus_valley",
+   "para": 4,
+   "start": 1439.319,
+   "dur": 4.425,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "An Indus Valley craftsman drilling long red carnelian beads with a fine stone drill, a bow drill and finished beads on a mat, around 2300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_08-04-2.png",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-04-2#1",
+   "sid": "08-04-2",
+   "chapter": "08_indus_valley",
+   "para": 4,
+   "start": 1443.743,
+   "dur": 4.425,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "An Indus Valley craftsman drilling long red carnelian beads with a fine stone drill, a bow drill and finished beads on a mat, around 2300 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_08-04-2.png",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.16000000000000003,
+    0.89,
+    0.9400000000000001
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1422.22,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/04.wav",
+   "chapter": "08_indus_valley"
+  },
+  {
+   "type": "shot",
+   "id": "08-05-0",
+   "sid": "08-05-0",
+   "chapter": "08_indus_valley",
+   "para": 5,
+   "start": 1448.168,
+   "dur": 6.158,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A group of Indus Valley seals with script",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-05-0#1",
+   "sid": "08-05-0",
+   "chapter": "08_indus_valley",
+   "para": 5,
+   "start": 1454.327,
+   "dur": 6.158,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A group of Indus Valley seals with script",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "push",
+   "tr": [
+    "zoom",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-05-1",
+   "sid": "08-05-1",
+   "chapter": "08_indus_valley",
+   "para": 5,
+   "start": 1460.485,
+   "dur": 5.436,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "0 :: Indus inscriptions that can be read today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-05-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-05-2",
+   "sid": "08-05-2",
+   "chapter": "08_indus_valley",
+   "para": 5,
+   "start": 1465.921,
+   "dur": 5.918,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Mohenjo-daro in an early excavation photograph",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-05-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Mohenjo-daro",
+    "an early excavation photograph"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "08-05-2#1",
+   "sid": "08-05-2",
+   "chapter": "08_indus_valley",
+   "para": 5,
+   "start": 1471.839,
+   "dur": 5.918,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Mohenjo-daro in an early excavation photograph",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-05-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1448.768,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/05.wav",
+   "chapter": "08_indus_valley"
+  },
+  {
+   "type": "card",
+   "start": 1477.7570000000005,
+   "dur": 6.0,
+   "line1": "NUMBER TWO",
+   "line2": "THE HITTITES",
+   "chapter": "09_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "09-00-0",
+   "sid": "09-00-0",
+   "chapter": "09_hittites",
+   "para": 0,
+   "start": 1483.357,
+   "dur": 9.933,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A medieval manuscript illumination of David and Bathsheba",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-00-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "scan",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-00-1",
+   "sid": "09-00-1",
+   "chapter": "09_hittites",
+   "para": 0,
+   "start": 1493.29,
+   "dur": 13.41,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The Hittite Empire in Anatolia around 1300 BC, with its capital Hattusa and the battle site of Kadesh",
+   "beat": 0,
+   "move": "gfx",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-00-2",
+   "sid": "09-00-2",
+   "chapter": "09_hittites",
+   "para": 0,
+   "start": 1506.7,
+   "dur": 4.966,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "about 1650 to 1180 BC :: the Hittite kingdom",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-00-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1487.357,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/00.wav",
+   "chapter": "09_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "09-01-0",
+   "sid": "09-01-0",
+   "chapter": "09_hittites",
+   "para": 1,
+   "start": 1511.666,
+   "dur": 4.876,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Relief of the Battle of Kadesh at Abu Simbel",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-01-0#1",
+   "sid": "09-01-0",
+   "chapter": "09_hittites",
+   "para": 1,
+   "start": 1516.542,
+   "dur": 4.876,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Relief of the Battle of Kadesh at Abu Simbel",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-01-1",
+   "sid": "09-01-1",
+   "chapter": "09_hittites",
+   "para": 1,
+   "start": 1521.418,
+   "dur": 4.876,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "desert",
+   "desc": "Hundreds of Bronze Age Hittite war chariots, each with three men, charging across a dusty plain beside a river towards an Egyptian army camp, 1274 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_09-01-1.png",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "lt": [
+    "Kadesh, 1274 BC",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-01-1#1",
+   "sid": "09-01-1",
+   "chapter": "09_hittites",
+   "para": 1,
+   "start": 1526.295,
+   "dur": 4.876,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "desert",
+   "desc": "Hundreds of Bronze Age Hittite war chariots, each with three men, charging across a dusty plain beside a river towards an Egyptian army camp, 1274 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_09-01-1.png",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "crop": [
+    0.010000000000000009,
+    0.20999999999999996,
+    0.79,
+    0.99
+   ],
+   "move": "crane-up",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-01-2",
+   "sid": "09-01-2",
+   "chapter": "09_hittites",
+   "para": 1,
+   "start": 1531.171,
+   "dur": 4.876,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A stone inscription in Anatolian hieroglyphs",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-01-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-01-2#1",
+   "sid": "09-01-2",
+   "chapter": "09_hittites",
+   "para": 1,
+   "start": 1536.047,
+   "dur": 4.876,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A stone inscription in Anatolian hieroglyphs",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-01-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1512.266,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/01.wav",
+   "chapter": "09_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "09-02-0",
+   "sid": "09-02-0",
+   "chapter": "09_hittites",
+   "para": 2,
+   "start": 1540.923,
+   "dur": 9.363,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The Lion Gate at Hattusa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-02-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-02-0#1",
+   "sid": "09-02-0",
+   "chapter": "09_hittites",
+   "para": 2,
+   "start": 1550.286,
+   "dur": 9.363,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The Lion Gate at Hattusa",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-02-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-02-2",
+   "sid": "09-02-2",
+   "chapter": "09_hittites",
+   "para": 2,
+   "start": 1559.648,
+   "dur": 11.303,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1906 :: the archive of Hattusa is found",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-02-0.jpg",
+   "bg_grade": "warm",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-02-3",
+   "sid": "09-02-3",
+   "chapter": "09_hittites",
+   "para": 2,
+   "start": 1570.951,
+   "dur": 6.007,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Egyptian-Hittite peace treaty tablet in the Istanbul Archaeology Museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-02-3#1",
+   "sid": "09-02-3",
+   "chapter": "09_hittites",
+   "para": 2,
+   "start": 1576.958,
+   "dur": 6.007,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Egyptian-Hittite peace treaty tablet in the Istanbul Archaeology Museum",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1541.523,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/02.wav",
+   "chapter": "09_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "09-03-0",
+   "sid": "09-03-0",
+   "chapter": "09_hittites",
+   "para": 3,
+   "start": 1582.965,
+   "dur": 7.735,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "about 1259 BC :: the Egyptian-Hittite peace treaty",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-03-1.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-03-1",
+   "sid": "09-03-1",
+   "chapter": "09_hittites",
+   "para": 3,
+   "start": 1590.7,
+   "dur": 8.271,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Ramesses II in battle, relief at Abu Simbel",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-03-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-03-1#1",
+   "sid": "09-03-1",
+   "chapter": "09_hittites",
+   "para": 3,
+   "start": 1598.972,
+   "dur": 8.271,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Ramesses II in battle, relief at Abu Simbel",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-03-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1583.565,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/03.wav",
+   "chapter": "09_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "09-04-0",
+   "sid": "09-04-0",
+   "chapter": "09_hittites",
+   "para": 4,
+   "start": 1607.243,
+   "dur": 7.453,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Bed\u0159ich Hrozn\u00fd, Czech orientalist",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-04-0.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-04-1",
+   "sid": "09-04-1",
+   "chapter": "09_hittites",
+   "para": 4,
+   "start": 1614.696,
+   "dur": 3.726,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1915 :: Hrozn\u00fd deciphers Hittite",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-04-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-04-2",
+   "sid": "09-04-2",
+   "chapter": "09_hittites",
+   "para": 4,
+   "start": 1618.422,
+   "dur": 4.612,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Hittite cuneiform clay tablet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-04-2#1",
+   "sid": "09-04-2",
+   "chapter": "09_hittites",
+   "para": 4,
+   "start": 1623.033,
+   "dur": 4.612,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Hittite cuneiform clay tablet",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-04-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-04-3",
+   "sid": "09-04-3",
+   "chapter": "09_hittites",
+   "para": 4,
+   "start": 1627.645,
+   "dur": 5.682,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "Hittite scribes in long robes in a stone storeroom lined with wooden shelves of clay tablets, one scribe reading a tablet by lamplight, around 1300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_09-04-3.png",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1607.843,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/04.wav",
+   "chapter": "09_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "09-05-0",
+   "sid": "09-05-0",
+   "chapter": "09_hittites",
+   "para": 5,
+   "start": 1633.327,
+   "dur": 5.6,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills in central Anatolia, a lion gate in the foreground, around 1300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_09-05-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/09-05-0.mp4",
+   "lt": [
+    "Hattusa",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-05-0#1",
+   "sid": "09-05-0",
+   "chapter": "09_hittites",
+   "para": 5,
+   "start": 1638.927,
+   "dur": 5.646,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills in central Anatolia, a lion gate in the foreground, around 1300 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_09-05-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-05-1",
+   "sid": "09-05-1",
+   "chapter": "09_hittites",
+   "para": 5,
+   "start": 1644.573,
+   "dur": 4.691,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The reconstructed section of the walls of Hattusa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-05-1#1",
+   "sid": "09-05-1",
+   "chapter": "09_hittites",
+   "para": 5,
+   "start": 1649.264,
+   "dur": 4.691,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The reconstructed section of the walls of Hattusa",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-05-2",
+   "sid": "09-05-2",
+   "chapter": "09_hittites",
+   "para": 5,
+   "start": 1653.954,
+   "dur": 6.555,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The ruins of the Great Temple at Hattusa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-05-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "pan",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "09-05-2#1",
+   "sid": "09-05-2",
+   "chapter": "09_hittites",
+   "para": 5,
+   "start": 1660.51,
+   "dur": 6.555,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The ruins of the Great Temple at Hattusa",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-05-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1633.927,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/09_hittites/05.wav",
+   "chapter": "09_hittites"
+  },
+  {
+   "type": "card",
+   "start": 1667.0650000000005,
+   "dur": 6.0,
+   "line1": "NUMBER ONE",
+   "line2": "TROY",
+   "chapter": "10_troy"
+  },
+  {
+   "type": "shot",
+   "id": "10-00-0",
+   "sid": "10-00-0",
+   "chapter": "10_troy",
+   "para": 0,
+   "start": 1672.665,
+   "dur": 4.425,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Ancient Greek vase painting of a scene from the Trojan War",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-00-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-00-0#1",
+   "sid": "10-00-0",
+   "chapter": "10_troy",
+   "para": 0,
+   "start": 1677.09,
+   "dur": 4.425,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Ancient Greek vase painting of a scene from the Trojan War",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-00-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-00-1",
+   "sid": "10-00-1",
+   "chapter": "10_troy",
+   "para": 0,
+   "start": 1681.515,
+   "dur": 11.948,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Troy at Hisarl\u0131k, near the Dardanelles in north-western Turkey",
+   "beat": 0,
+   "move": "gfx",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-00-2",
+   "sid": "10-00-2",
+   "chapter": "10_troy",
+   "para": 0,
+   "start": 1693.463,
+   "dur": 4.425,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "about 750 BC :: the Iliad is composed, by common estimate",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-00-0.png",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1676.665,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/00.wav",
+   "chapter": "10_troy"
+  },
+  {
+   "type": "shot",
+   "id": "10-01-0",
+   "sid": "10-01-0",
+   "chapter": "10_troy",
+   "para": 1,
+   "start": 1697.888,
+   "dur": 8.111,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Portrait of Heinrich Schliemann",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-01-0.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-01-1",
+   "sid": "10-01-1",
+   "chapter": "10_troy",
+   "para": 1,
+   "start": 1705.999,
+   "dur": 8.111,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Schliemann's great trench through the mound at Troy",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-01-2",
+   "sid": "10-01-2",
+   "chapter": "10_troy",
+   "para": 1,
+   "start": 1714.109,
+   "dur": 8.111,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dusk",
+   "desc": "Dozens of 1870s Ottoman workmen with picks and baskets digging a deep trench into a large earth mound, a European man in a suit and hat directing them",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_10-01-2.png",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "lt": [
+    "Hisarl\u0131k, 1870s",
+    "an AI reconstruction"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-01-3",
+   "sid": "10-01-3",
+   "chapter": "10_troy",
+   "para": 1,
+   "start": 1722.22,
+   "dur": 4.055,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1871 :: Schliemann starts digging at Hisarl\u0131k",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_10-01-2.png",
+   "bg_grade": "dusk",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1698.488,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/01.wav",
+   "chapter": "10_troy"
+  },
+  {
+   "type": "shot",
+   "id": "10-02-0",
+   "sid": "10-02-0",
+   "chapter": "10_troy",
+   "para": 2,
+   "start": 1726.275,
+   "dur": 11.674,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Sophia Schliemann wearing the jewels of Priam's Treasure",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-02-0.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-02-1",
+   "sid": "10-02-1",
+   "chapter": "10_troy",
+   "para": 2,
+   "start": 1737.949,
+   "dur": 8.358,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "at least 9 :: main layers of settlement at Troy",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-02-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-02-2",
+   "sid": "10-02-2",
+   "chapter": "10_troy",
+   "para": 2,
+   "start": 1746.307,
+   "dur": 6.677,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The walls of the Troy VI city",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-02-2#1",
+   "sid": "10-02-2",
+   "chapter": "10_troy",
+   "para": 2,
+   "start": 1752.984,
+   "dur": 6.677,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The walls of the Troy VI city",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-02-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1726.875,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/02.wav",
+   "chapter": "10_troy"
+  },
+  {
+   "type": "shot",
+   "id": "10-03-0",
+   "sid": "10-03-0",
+   "chapter": "10_troy",
+   "para": 3,
+   "start": 1759.661,
+   "dur": 5.6,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "A Late Bronze Age citadel with sloping stone walls and towers on a low hill above a plain and a wide bay, a lower town of houses around it, around 1250 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_10-03-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/10-03-0.mp4",
+   "lt": [
+    "Troy",
+    "an AI reconstruction"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-03-0#1",
+   "sid": "10-03-0",
+   "chapter": "10_troy",
+   "para": 3,
+   "start": 1765.261,
+   "dur": 2.72,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "A Late Bronze Age citadel with sloping stone walls and towers on a low hill above a plain and a wide bay, a lower town of houses around it, around 1250 BC",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_10-03-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "crane-up",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-03-1",
+   "sid": "10-03-1",
+   "chapter": "10_troy",
+   "para": 3,
+   "start": 1767.981,
+   "dur": 6.293,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The east gate and tower of Troy VI",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-03-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-03-2",
+   "sid": "10-03-2",
+   "chapter": "10_troy",
+   "para": 3,
+   "start": 1774.274,
+   "dur": 8.008,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "about 1300 BC :: Troy VI, a strong walled city",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-03-1.jpg",
+   "bg_grade": "warm",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-03-3",
+   "sid": "10-03-3",
+   "chapter": "10_troy",
+   "para": 3,
+   "start": 1782.282,
+   "dur": 6.5,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "A Late Bronze Age walled citadel on fire at night, flames above sloping stone walls and towers, smoke over the plain, around 1180 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_10-03-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Troy burns",
+    "an AI reconstruction"
+   ],
+   "move": "pull",
+   "tr": [
+    "smoke",
+    1.2
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1760.261,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/03.wav",
+   "chapter": "10_troy"
+  },
+  {
+   "type": "shot",
+   "id": "10-04-0",
+   "sid": "10-04-0",
+   "chapter": "10_troy",
+   "para": 4,
+   "start": 1788.782,
+   "dur": 7.663,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Hittite cuneiform clay tablet from Hattusa in a museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-04-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-04-1",
+   "sid": "10-04-1",
+   "chapter": "10_troy",
+   "para": 4,
+   "start": 1796.445,
+   "dur": 12.5,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "Wilusa :: a kingdom in Hittite texts, possibly Troy",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-04-0.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "focus",
+    0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-04-1#r",
+   "sid": "10-04-1",
+   "chapter": "10_troy",
+   "para": 4,
+   "start": 1808.945,
+   "dur": 7.579,
+   "kind": "still",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-04-0.jpg",
+   "crop": [
+    0.15000000000000002,
+    0.15000000000000002,
+    0.85,
+    0.85
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1789.382,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/04.wav",
+   "chapter": "10_troy"
+  },
+  {
+   "type": "shot",
+   "id": "10-05-0",
+   "sid": "10-05-0",
+   "chapter": "10_troy",
+   "para": 5,
+   "start": 1816.524,
+   "dur": 6.562,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Visitors among the ruins of Troy today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-05-0#1",
+   "sid": "10-05-0",
+   "chapter": "10_troy",
+   "para": 5,
+   "start": 1823.086,
+   "dur": 6.562,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Visitors among the ruins of Troy today",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-05-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.10999999999999999,
+    0.10999999999999999,
+    0.89,
+    0.89
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-05-1",
+   "sid": "10-05-1",
+   "chapter": "10_troy",
+   "para": 5,
+   "start": 1829.648,
+   "dur": 6.562,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The modern wooden horse at Troy",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-05-1#1",
+   "sid": "10-05-1",
+   "chapter": "10_troy",
+   "para": 5,
+   "start": 1836.209,
+   "dur": 6.562,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The modern wooden horse at Troy",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-05-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1817.124,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/10_troy/05.wav",
+   "chapter": "10_troy"
+  },
+  {
+   "type": "card",
+   "start": 1842.7710000000004,
+   "dur": 6.0,
+   "line1": "EPILOGUE",
+   "line2": "FORGOTTEN AND FOUND",
+   "chapter": "11_forgotten_and_found"
+  },
+  {
+   "type": "shot",
+   "id": "11-00-0",
+   "sid": "11-00-0",
+   "chapter": "11_forgotten_and_found",
+   "para": 0,
+   "start": 1848.371,
+   "dur": 8.253,
+   "kind": "timeline",
+   "size": "TL",
+   "grade": "map",
+   "desc": "c. 3000 BC: Sumerian writing ; c. 2600 BC: Indus cities ; c. 2000 BC: Minoan palaces ; c. 1650 BC: the Hittite kingdom ; c. 1300 BC: Ugarit and Troy ; c. 1200 BC: San Lorenzo, Olmec ; c. 744 BC: Kush rules Egypt ; c. 50 AD: Nabataean Petra ; c. 1300 AD: Great Zimbabwe*",
+   "beat": 0,
+   "move": "drift",
+   "tr": [
+    "dip",
+    1.2
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-00-1",
+   "sid": "11-00-1",
+   "chapter": "11_forgotten_and_found",
+   "para": 0,
+   "start": 1856.624,
+   "dur": 5.93,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The stone rampart and stairway of Yerkap\u0131 at Hattusa",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-yerkapi.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Yerkap\u0131, Hattusa",
+    "today"
+   ],
+   "move": "push",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-00-2",
+   "sid": "11-00-2",
+   "chapter": "11_forgotten_and_found",
+   "para": 0,
+   "start": 1862.554,
+   "dur": 4.959,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A Sumerian cuneiform tablet, about 2041 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-sumer-tablet.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "scan",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-00-3",
+   "sid": "11-00-3",
+   "chapter": "11_forgotten_and_found",
+   "para": 0,
+   "start": 1867.513,
+   "dur": 8.316,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "An Indus seal with an elephant and a line of Indus script",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-indus-elephant.jpg",
+   "crop": [
+    0.5,
+    0.12,
+    1.0,
+    0.95
+   ],
+   "focus": [
+    0.78,
+    0.4
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1852.371,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/11_forgotten_and_found/00.wav",
+   "chapter": "11_forgotten_and_found"
+  },
+  {
+   "type": "shot",
+   "id": "11-01-0",
+   "sid": "11-01-0",
+   "chapter": "11_forgotten_and_found",
+   "para": 1,
+   "start": 1875.829,
+   "dur": 5.404,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "warm",
+   "desc": "Bedouin at Petra near the Treasury",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/11-01-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-01-1",
+   "sid": "11-01-1",
+   "chapter": "11_forgotten_and_found",
+   "para": 1,
+   "start": 1881.233,
+   "dur": 2.728,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The walls of Great Zimbabwe in evening light",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/11-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-01-2",
+   "sid": "11-01-2",
+   "chapter": "11_forgotten_and_found",
+   "para": 1,
+   "start": 1883.961,
+   "dur": 6.848,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The King's Gate at Hattusa, near the village of Bo\u011fazk\u00f6y",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-hattusa-kingsgate.jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "lt": [
+    "The King's Gate, Hattusa",
+    "today"
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-01-2#1",
+   "sid": "11-01-2",
+   "chapter": "11_forgotten_and_found",
+   "para": 1,
+   "start": 1890.809,
+   "dur": 6.848,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The King's Gate at Hattusa, near the village of Bo\u011fazk\u00f6y",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-hattusa-kingsgate.jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "crop": [
+    0.12,
+    0.22000000000000003,
+    0.78,
+    0.8800000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1876.429,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/11_forgotten_and_found/01.wav",
+   "chapter": "11_forgotten_and_found"
+  },
+  {
+   "type": "shot",
+   "id": "11-02-0",
+   "sid": "11-02-0",
+   "chapter": "11_forgotten_and_found",
+   "para": 2,
+   "start": 1897.656,
+   "dur": 5.643,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Excavation trenches cut through the mound of Troy",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/11-00-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Troy",
+    "excavation trenches, today"
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-02-1",
+   "sid": "11-02-1",
+   "chapter": "11_forgotten_and_found",
+   "para": 2,
+   "start": 1903.299,
+   "dur": 6.025,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "An archaeologist brushing soil from an ancient find",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/11-02-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "push",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-02-1#1",
+   "sid": "11-02-1",
+   "chapter": "11_forgotten_and_found",
+   "para": 2,
+   "start": 1909.323,
+   "dur": 6.025,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "An archaeologist brushing soil from an ancient find",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/11-02-0.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0.16999999999999998,
+    0.16999999999999998,
+    0.8300000000000001,
+    0.8300000000000001
+   ],
+   "move": "pull",
+   "tr": [
+    "dissolve",
+    0.9
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-02-2",
+   "sid": "11-02-2",
+   "chapter": "11_forgotten_and_found",
+   "para": 2,
+   "start": 1915.348,
+   "dur": 5.586,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "dawn",
+   "desc": "An unexcavated ancient mound covered in grass in a misty plain at dawn, a single archaeologist with a surveying pole on top",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_11-02-1.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "An unexcavated mound",
+    "an AI image"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "11-02-3",
+   "sid": "11-02-3",
+   "chapter": "11_forgotten_and_found",
+   "para": 2,
+   "start": 1920.934,
+   "dur": 6.0,
+   "kind": "card",
+   "size": "CARD",
+   "grade": "neutral",
+   "desc": "End card",
+   "beat": 0,
+   "move": "drift",
+   "tr": [
+    "focus",
+    1.0
+   ]
+  },
+  {
+   "type": "voice",
+   "start": 1898.256,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/11_forgotten_and_found/02.wav",
+   "chapter": "11_forgotten_and_found"
+  }
+ ]
+}
