@@ -7,6 +7,7 @@ In the spring of 1928, a farmer was ploughing a field on the coast of Syria when
 
 Nobody alive knew who had built it. Close by, under a low mound, lay an entire city. It had once been rich and powerful. Then it had burned. And for more than three thousand years, the world had forgotten where it was.
 > WS | drift | photo | warm | | The excavated ruins of Ugarit at Ras Shamra, Syria {src: build/photos/x-ugarit-site.jpg} {at: Close by, under} {LT: Ras Shamra, Syria | today}
+> WS | slow push | photo | warm | | The royal palace of Ugarit, its stone walls and courtyards {src: build/photos/x-ugarit-palace.jpg} {at: It had once been rich} {LT: The royal palace of Ugarit | today}
 
 It was not the only one. A Swiss traveller in disguise walked into a hidden valley in Jordan, and found a city carved into the rock. In the Indus valley, ruins of brick turned out to be more than four thousand years old. And in Turkey, a businessman who believed every word of Homer dug into a hill, looking for Troy.
 > EWS | slow push | photo | warm | | The Treasury at Petra seen from the narrow gorge of the Siq {src: build/photos/00-01-1.jpg} {at: A Swiss traveller}

@@ -28,4 +28,5 @@ Its most famous objects are eight birds carved from soapstone, standing on tall 
 
 Even after the archaeology was settled, the myth was kept alive for political reasons. In the 1970s, the white-minority government of Rhodesia pressured archaeologists and guides not to say plainly that Africans had built it. When the country became independent in 1980, it took its new name from the ruins: Zimbabwe. And the soapstone bird is on its flag.
 > STAT | static | stat | neutral | | 1980 :: the country takes the name Zimbabwe
-> WS | drift | photo | warm | | Visitors walking along the walls of Great Zimbabwe today [q: Great Zimbabwe ruins visitors]
+> WS | drift | photo | warm | | Visitors walking along the walls of Great Zimbabwe today {src: build/photos/03-05-1.jpg} {at: In the 1970s}
+> MS | slow push | photo | neutral | | Robert Mugabe, prime minister of newly independent Zimbabwe, 1980 {src: build/photos/x-mugabe.jpg} {at: When the country became} {LT: Robert Mugabe, prime minister | 1980}

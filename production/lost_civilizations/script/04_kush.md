@@ -30,4 +30,5 @@ The pyramids also suffered. In 1834 an Italian treasure hunter, Giuseppe Ferlini
 
 Meroë declined in the fourth century AD, when the rising kingdom of Aksum, in what is now Ethiopia, became the great power of the region. Its pyramids were left to the desert. Only in the last hundred years has archaeology begun to give Kush back its place: not as a shadow of Egypt, but as one of the great kingdoms of ancient Africa.
 > STAT | static | stat | neutral | | 4th century AD :: Meroë declines
-> EWS | slow push | photo | desert | | The pyramids of Meroë at sunset [q: Meroe pyramids sunset]
+> WS | slow push | photo | warm | | The stelae of Aksum in Ethiopia {src: build/photos/x-aksum.jpg} {at: when the rising kingdom} {LT: Aksum, Ethiopia | today}
+> EWS | slow push | photo | desert | | The pyramids of Meroë at sunset {src: build/photos/04-05-1.jpg} {at: Its pyramids were left}

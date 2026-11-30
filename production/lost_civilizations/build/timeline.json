@@ -1,5 +1,5 @@
 {
- "duration": 1922.1340000000005,
+ "duration": 1926.9340000000004,
  "items": [
   {
    "type": "shot",
@@ -128,22 +128,22 @@
    "chapter": "00_cold_open",
    "para": 1,
    "start": 18.232,
-   "dur": 5.783,
-   "kind": "still",
-   "size": "EWS",
-   "grade": "dusk",
-   "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk",
+   "dur": 7.057,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The excavated ruins of Ugarit at Ras Shamra, Syria",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_00-00-0.png",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-ugarit-site.jpg",
    "focus": [
     0.5,
-    0.5
+    0.45
    ],
    "lt": [
-    "A forgotten city",
-    "an AI image"
+    "Ras Shamra, Syria",
+    "today"
    ],
-   "move": "aerial",
+   "move": "drift",
    "tr": [
     "dissolve",
     1.0
@@ -151,61 +151,59 @@
   },
   {
    "type": "shot",
-   "id": "00-01-0#1",
-   "sid": "00-01-0",
+   "id": "00-01-1",
+   "sid": "00-01-1",
    "chapter": "00_cold_open",
    "para": 1,
-   "start": 24.015,
-   "dur": 5.783,
-   "kind": "still",
-   "size": "EWS",
-   "grade": "dusk",
-   "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_00-00-0.png",
+   "start": 25.289,
+   "dur": 5.146,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The royal palace of Ugarit, its stone walls and courtyards",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-ugarit-palace.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.55,
+    0.45
    ],
-   "crop": [
-    0.16999999999999998,
-    0.16999999999999998,
-    0.8300000000000001,
-    0.8300000000000001
+   "lt": [
+    "The royal palace of Ugarit",
+    "today"
    ],
-   "move": "drift",
+   "move": "push",
    "tr": [
     "dissolve",
-    0.9
+    0.7
    ]
   },
   {
    "type": "shot",
-   "id": "00-01-0#2",
-   "sid": "00-01-0",
+   "id": "00-01-1#1",
+   "sid": "00-01-1",
    "chapter": "00_cold_open",
    "para": 1,
-   "start": 29.799,
-   "dur": 5.783,
-   "kind": "still",
-   "size": "EWS",
-   "grade": "dusk",
-   "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_00-00-0.png",
+   "start": 30.435,
+   "dur": 5.146,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The royal palace of Ugarit, its stone walls and courtyards",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-ugarit-palace.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.55,
+    0.45
    ],
    "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
+    0.22000000000000003,
+    0.12,
+    0.8800000000000001,
+    0.78
    ],
    "move": "pull",
    "tr": [
-    "focus",
+    "dissolve",
     0.9
    ]
   },
@@ -334,7 +332,7 @@
    "chapter": "00_cold_open",
    "para": 3,
    "start": 58.928,
-   "dur": 5.92,
+   "dur": 7.833,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -353,92 +351,82 @@
   },
   {
    "type": "shot",
-   "id": "00-03-0#1",
-   "sid": "00-03-0",
+   "id": "00-03-1",
+   "sid": "00-03-1",
    "chapter": "00_cold_open",
    "para": 3,
-   "start": 64.847,
-   "dur": 5.92,
+   "start": 66.761,
+   "dur": 3.315,
    "kind": "photo",
-   "size": "MS",
+   "size": "CU",
    "grade": "neutral",
-   "desc": "Clay tablets with cuneiform writing in a museum case",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-00-2.jpg",
+   "desc": "A Minoan clay tablet in Linear A, a script still undeciphered",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-lineara.jpg",
    "focus": [
     0.5,
-    0.4
+    0.45
    ],
-   "crop": [
-    0.10999999999999999,
-    0.010000000000000009,
-    0.89,
-    0.79
+   "lt": [
+    "Linear A, Crete",
+    "still undeciphered"
    ],
    "move": "push",
    "tr": [
-    "zoom",
-    0.8
+    "dissolve",
+    0.7
    ]
   },
   {
    "type": "shot",
-   "id": "00-03-0#2",
-   "sid": "00-03-0",
+   "id": "00-03-2",
+   "sid": "00-03-2",
    "chapter": "00_cold_open",
    "para": 3,
-   "start": 70.767,
-   "dur": 5.92,
+   "start": 70.076,
+   "dur": 4.879,
    "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "Clay tablets with cuneiform writing in a museum case",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-00-2.jpg",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The conical tower inside the Great Enclosure, Great Zimbabwe",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-zim-tower.jpg",
    "focus": [
-    0.5,
-    0.4
+    0.45,
+    0.62
    ],
-   "crop": [
-    0.07,
-    0,
-    0.9299999999999999,
-    0.86
-   ],
-   "move": "scan",
-   "tr": [
-    "focus",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "00-03-0#3",
-   "sid": "00-03-0",
-   "chapter": "00_cold_open",
-   "para": 3,
-   "start": 76.686,
-   "dur": 5.92,
-   "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "Clay tablets with cuneiform writing in a museum case",
-   "beat": 3,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-00-2.jpg",
-   "focus": [
-    0.5,
-    0.4
-   ],
-   "crop": [
-    0.09999999999999998,
-    0.0,
-    0.9,
-    0.8
-   ],
-   "move": "drift",
+   "move": "pull",
    "tr": [
     "dissolve",
-    0.9
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "00-03-3",
+   "sid": "00-03-3",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 74.955,
+   "dur": 7.651,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_00-00-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "A forgotten city",
+    "an AI image"
+   ],
+   "move": "aerial",
+   "tr": [
+    "dissolve",
+    0.7
    ]
   },
   {
@@ -448,23 +436,10 @@
    "chapter": "00_cold_open"
   },
   {
-   "type": "shot",
-   "id": "00-04-0",
-   "sid": "00-04-0",
-   "chapter": "00_cold_open",
-   "para": 4,
+   "type": "title",
    "start": 82.606,
-   "dur": 1.784,
-   "kind": "card",
-   "size": "CARD",
-   "grade": "neutral",
-   "desc": "10 LOST CIVILIZATIONS \u00b7 forgotten, then found again",
-   "beat": 0,
-   "move": "drift",
-   "tr": [
-    "focus",
-    1.0
-   ]
+   "dur": 7.5,
+   "chapter": "00_cold_open"
   },
   {
    "type": "shot",
@@ -472,8 +447,8 @@
    "sid": "00-04-1",
    "chapter": "00_cold_open",
    "para": 4,
-   "start": 84.39,
-   "dur": 8.097,
+   "start": 90.106,
+   "dur": 9.881,
    "kind": "map",
    "size": "MAP",
    "grade": "map",
@@ -482,20 +457,14 @@
    "gfx": "00-02-1",
    "move": "gfx",
    "tr": [
-    "wipe",
-    1.0
+    "dip",
+    1.2
    ]
   },
   {
    "type": "voice",
-   "start": 83.206,
+   "start": 90.706,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/00_cold_open/04.wav",
-   "chapter": "00_cold_open"
-  },
-  {
-   "type": "title",
-   "start": 92.487,
-   "dur": 7.5,
    "chapter": "00_cold_open"
   },
   {
@@ -806,33 +775,12 @@
   },
   {
    "type": "shot",
-   "id": "01-03-1",
-   "sid": "01-03-1",
+   "id": "01-03-0",
+   "sid": "01-03-0",
    "chapter": "01_ugarit",
    "para": 3,
    "start": 164.245,
-   "dur": 8.876,
-   "kind": "stat",
-   "size": "STAT",
-   "grade": "neutral",
-   "desc": "30 :: letters in the Ugaritic cuneiform alphabet",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-02-3.png",
-   "bg_grade": "gold",
-   "move": "drift",
-   "tr": [
-    "focus",
-    0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "01-03-2",
-   "sid": "01-03-2",
-   "chapter": "01_ugarit",
-   "para": 3,
-   "start": 173.121,
-   "dur": 5.917,
+   "dur": 8.536,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -843,20 +791,20 @@
     0.5,
     0.5
    ],
-   "move": "push",
+   "move": "drift",
    "tr": [
     "dissolve",
-    0.7
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "01-03-2#1",
-   "sid": "01-03-2",
+   "id": "01-03-0#1",
+   "sid": "01-03-0",
    "chapter": "01_ugarit",
    "para": 3,
-   "start": 179.038,
-   "dur": 5.917,
+   "start": 172.781,
+   "dur": 8.536,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -881,32 +829,23 @@
   },
   {
    "type": "shot",
-   "id": "01-03-2#2",
-   "sid": "01-03-2",
+   "id": "01-03-1",
+   "sid": "01-03-1",
    "chapter": "01_ugarit",
    "para": 3,
-   "start": 184.955,
-   "dur": 5.917,
-   "kind": "photo",
-   "size": "MS",
+   "start": 181.316,
+   "dur": 9.556,
+   "kind": "stat",
+   "size": "STAT",
    "grade": "neutral",
-   "desc": "A clay tablet from Ugarit in the Louvre",
-   "beat": 2,
+   "desc": "30 :: letters in the Ugaritic cuneiform alphabet",
+   "beat": 0,
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-03-2.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "scan",
+   "bg_grade": "neutral",
+   "move": "drift",
    "tr": [
     "focus",
-    0.9
+    0.8
    ]
   },
   {
@@ -922,18 +861,28 @@
    "chapter": "01_ugarit",
    "para": 4,
    "start": 190.872,
-   "dur": 6.471,
+   "dur": 6.541,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
-   "desc": "An ivory duck-shaped cosmetic box from Ugarit, Louvre",
+   "desc": "A clay tablet from Ugarit with musical scales, National Museum of Damascus",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-04-0.jpg",
-   "focus": [
-    0.5,
-    0.5
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-music-tablet.jpg",
+   "crop": [
+    0.25,
+    0.12,
+    0.95,
+    0.62
    ],
-   "move": "push",
+   "focus": [
+    0.58,
+    0.37
+   ],
+   "lt": [
+    "Musical tablet from Ugarit",
+    "National Museum, Damascus"
+   ],
+   "move": "scan",
    "tr": [
     "dissolve",
     1.0
@@ -945,28 +894,28 @@
    "sid": "01-04-0",
    "chapter": "01_ugarit",
    "para": 4,
-   "start": 197.343,
-   "dur": 6.471,
+   "start": 197.413,
+   "dur": 6.541,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
-   "desc": "An ivory duck-shaped cosmetic box from Ugarit, Louvre",
+   "desc": "A clay tablet from Ugarit with musical scales, National Museum of Damascus",
    "beat": 1,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-04-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-music-tablet.jpg",
    "crop": [
-    0.16999999999999998,
-    0.16999999999999998,
-    0.8300000000000001,
-    0.8300000000000001
+    0.307,
+    0.175,
+    0.853,
+    0.565
    ],
-   "move": "pull",
+   "focus": [
+    0.58,
+    0.37
+   ],
+   "move": "push",
    "tr": [
-    "dissolve",
-    0.9
+    "zoom",
+    0.8
    ]
   },
   {
@@ -975,8 +924,8 @@
    "sid": "01-04-1",
    "chapter": "01_ugarit",
    "para": 4,
-   "start": 203.814,
-   "dur": 10.503,
+   "start": 203.954,
+   "dur": 10.363,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -987,7 +936,7 @@
     0.5,
     0.2
    ],
-   "move": "push",
+   "move": "pull",
    "tr": [
     "dissolve",
     0.7
@@ -1006,7 +955,7 @@
    "chapter": "01_ugarit",
    "para": 5,
    "start": 214.317,
-   "dur": 6.662,
+   "dur": 6.802,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -1026,8 +975,8 @@
    "sid": "01-05-1",
    "chapter": "01_ugarit",
    "para": 5,
-   "start": 220.979,
-   "dur": 6.148,
+   "start": 221.119,
+   "dur": 7.546,
    "kind": "still",
    "size": "WS",
    "grade": "ash",
@@ -1050,29 +999,63 @@
   },
   {
    "type": "shot",
-   "id": "01-05-1#1",
-   "sid": "01-05-1",
+   "id": "01-05-2",
+   "sid": "01-05-2",
    "chapter": "01_ugarit",
    "para": 5,
-   "start": 227.127,
-   "dur": 6.148,
-   "kind": "still",
+   "start": 228.665,
+   "dur": 5.005,
+   "kind": "photo",
    "size": "WS",
-   "grade": "ash",
-   "desc": "A Bronze Age coastal city burning at night, smoke over flat roofs, ships with square sails on the dark sea beyond",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-05-1.png",
-   "focus": [
-    0.5,
-    0.5
-   ],
+   "grade": "neutral",
+   "desc": "Drawing of the naval battle against the Sea Peoples, relief of Ramesses III at Medinet Habu",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-seapeoples.jpg",
    "crop": [
-    0.10999999999999999,
-    0.10999999999999999,
-    0.89,
-    0.89
+    0,
+    0.1,
+    0.85,
+    0.9
    ],
-   "move": "pull",
+   "focus": [
+    0.32,
+    0.45
+   ],
+   "lt": [
+    "Sea battle, Medinet Habu",
+    "drawing of an Egyptian relief, about 1175 BC"
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.7
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "01-05-2#1",
+   "sid": "01-05-2",
+   "chapter": "01_ugarit",
+   "para": 5,
+   "start": 233.67,
+   "dur": 5.005,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Drawing of the naval battle against the Sea Peoples, relief of Ramesses III at Medinet Habu",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-seapeoples.jpg",
+   "crop": [
+    0.03949999999999998,
+    0.186,
+    0.6005,
+    0.714
+   ],
+   "focus": [
+    0.32,
+    0.45
+   ],
+   "move": "scan",
    "tr": [
     "dissolve",
     0.9
@@ -1080,12 +1063,12 @@
   },
   {
    "type": "shot",
-   "id": "01-05-2",
-   "sid": "01-05-2",
+   "id": "01-05-3",
+   "sid": "01-05-3",
    "chapter": "01_ugarit",
    "para": 5,
-   "start": 233.275,
-   "dur": 12.639,
+   "start": 238.675,
+   "dur": 7.239,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -1230,7 +1213,28 @@
    "chapter": "02_olmecs",
    "para": 1,
    "start": 278.168,
-   "dur": 5.512,
+   "dur": 6.304,
+   "kind": "stat",
+   "size": "STAT",
+   "grade": "neutral",
+   "desc": "1869 :: the first colossal head is published",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-00-1.jpg",
+   "bg_grade": "neutral",
+   "move": "drift",
+   "tr": [
+    "wipe",
+    1.0
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "02-01-1",
+   "sid": "02-01-1",
+   "chapter": "02_olmecs",
+   "para": 1,
+   "start": 284.472,
+   "dur": 9.251,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -1241,20 +1245,20 @@
     0.5,
     0.5
    ],
-   "move": "drift",
+   "move": "push",
    "tr": [
-    "wipe",
-    1.0
+    "dissolve",
+    0.7
    ]
   },
   {
    "type": "shot",
-   "id": "02-01-0#1",
-   "sid": "02-01-0",
+   "id": "02-01-1#1",
+   "sid": "02-01-1",
    "chapter": "02_olmecs",
    "para": 1,
-   "start": 283.68,
-   "dur": 5.512,
+   "start": 293.723,
+   "dur": 9.251,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -1275,57 +1279,6 @@
    "tr": [
     "dissolve",
     0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "02-01-0#2",
-   "sid": "02-01-0",
-   "chapter": "02_olmecs",
-   "para": 1,
-   "start": 289.193,
-   "dur": 5.512,
-   "kind": "photo",
-   "size": "WS",
-   "grade": "neutral",
-   "desc": "Olmec colossal head in the La Venta park museum",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-01-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "push",
-   "tr": [
-    "focus",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "02-01-1",
-   "sid": "02-01-1",
-   "chapter": "02_olmecs",
-   "para": 1,
-   "start": 294.705,
-   "dur": 8.269,
-   "kind": "stat",
-   "size": "STAT",
-   "grade": "neutral",
-   "desc": "1869 :: the first colossal head is published",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-01-0.jpg",
-   "bg_grade": "neutral",
-   "move": "drift",
-   "tr": [
-    "focus",
-    0.8
    ]
   },
   {
@@ -1336,12 +1289,12 @@
   },
   {
    "type": "shot",
-   "id": "02-02-0",
-   "sid": "02-02-0",
+   "id": "02-02-1",
+   "sid": "02-02-1",
    "chapter": "02_olmecs",
    "para": 2,
    "start": 302.974,
-   "dur": 6.707,
+   "dur": 10.06,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -1360,12 +1313,12 @@
   },
   {
    "type": "shot",
-   "id": "02-02-0#1",
-   "sid": "02-02-0",
+   "id": "02-02-1#1",
+   "sid": "02-02-1",
    "chapter": "02_olmecs",
    "para": 2,
-   "start": 309.681,
-   "dur": 6.707,
+   "start": 313.034,
+   "dur": 10.06,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -1382,39 +1335,9 @@
     0.8300000000000001,
     0.8300000000000001
    ],
-   "move": "pull",
+   "move": "drift",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "02-02-0#2",
-   "sid": "02-02-0",
-   "chapter": "02_olmecs",
-   "para": 2,
-   "start": 316.388,
-   "dur": 6.707,
-   "kind": "photo",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "A carved Olmec jade mask",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-02-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "push",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -1446,7 +1369,7 @@
     "An Olmec colossal head",
     "La Venta park, Villahermosa, today"
    ],
-   "move": "drift",
+   "move": "push",
    "tr": [
     "dissolve",
     1.0
@@ -1476,10 +1399,10 @@
     0.8300000000000001,
     0.8300000000000001
    ],
-   "move": "push",
+   "move": "pull",
    "tr": [
-    "zoom",
-    0.8
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -1772,7 +1695,7 @@
    "chapter": "02_olmecs",
    "para": 5,
    "start": 380.966,
-   "dur": 4.989,
+   "dur": 7.483,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -1795,8 +1718,8 @@
    "sid": "02-05-0",
    "chapter": "02_olmecs",
    "para": 5,
-   "start": 385.955,
-   "dur": 4.989,
+   "start": 388.449,
+   "dur": 7.483,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -1816,36 +1739,6 @@
    "move": "pull",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "02-05-0#2",
-   "sid": "02-05-0",
-   "chapter": "02_olmecs",
-   "para": 5,
-   "start": 390.943,
-   "dur": 4.989,
-   "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "Olmec stone altar from La Venta with a seated figure",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/02-05-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.07,
-    0.07,
-    0.9299999999999999,
-    0.9299999999999999
-   ],
-   "move": "push",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -2580,7 +2473,7 @@
    "chapter": "03_great_zimbabwe",
    "para": 5,
    "start": 555.171,
-   "dur": 9.304,
+   "dur": 6.274,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -2600,8 +2493,8 @@
    "sid": "03-05-1",
    "chapter": "03_great_zimbabwe",
    "para": 5,
-   "start": 564.475,
-   "dur": 6.202,
+   "start": 561.445,
+   "dur": 10.819,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -2624,8 +2517,8 @@
    "sid": "03-05-1",
    "chapter": "03_great_zimbabwe",
    "para": 5,
-   "start": 570.677,
-   "dur": 6.202,
+   "start": 572.264,
+   "dur": 10.819,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -2645,36 +2538,6 @@
    "move": "drift",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "03-05-1#2",
-   "sid": "03-05-1",
-   "chapter": "03_great_zimbabwe",
-   "para": 5,
-   "start": 576.88,
-   "dur": 6.202,
-   "kind": "photo",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "Visitors walking along the walls of Great Zimbabwe today",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/03-05-1.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "pull",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -2699,7 +2562,7 @@
    "chapter": "04_kush",
    "para": 0,
    "start": 588.682,
-   "dur": 5.248,
+   "dur": 7.872,
    "kind": "photo",
    "size": "EWS",
    "grade": "desert",
@@ -2726,8 +2589,8 @@
    "sid": "04-00-0",
    "chapter": "04_kush",
    "para": 0,
-   "start": 593.93,
-   "dur": 5.248,
+   "start": 596.554,
+   "dur": 7.872,
    "kind": "photo",
    "size": "EWS",
    "grade": "desert",
@@ -2747,36 +2610,6 @@
    "move": "crane-up",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "04-00-0#2",
-   "sid": "04-00-0",
-   "chapter": "04_kush",
-   "para": 0,
-   "start": 599.178,
-   "dur": 5.248,
-   "kind": "photo",
-   "size": "EWS",
-   "grade": "desert",
-   "desc": "The pyramids of Mero\u00eb in the desert of Sudan",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-00-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "drift",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -2802,7 +2635,7 @@
     "The pyramids of Giza",
     "Egypt, for comparison"
    ],
-   "move": "push",
+   "move": "drift",
    "tr": [
     "dissolve",
     0.7
@@ -2826,7 +2659,7 @@
     0.5,
     0.5
    ],
-   "move": "drift",
+   "move": "push",
    "tr": [
     "dissolve",
     0.7
@@ -3135,7 +2968,7 @@
    "chapter": "04_kush",
    "para": 3,
    "start": 672.147,
-   "dur": 4.843,
+   "dur": 7.264,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -3158,8 +2991,8 @@
    "sid": "04-03-0",
    "chapter": "04_kush",
    "para": 3,
-   "start": 676.99,
-   "dur": 4.843,
+   "start": 679.411,
+   "dur": 7.264,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -3179,36 +3012,6 @@
    "move": "drift",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "04-03-0#2",
-   "sid": "04-03-0",
-   "chapter": "04_kush",
-   "para": 3,
-   "start": 681.833,
-   "dur": 4.843,
-   "kind": "photo",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "A stone inscription in Meroitic script",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-03-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "pull",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -3240,7 +3043,7 @@
    "chapter": "04_kush",
    "para": 3,
    "start": 693.94,
-   "dur": 4.843,
+   "dur": 7.264,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -3263,8 +3066,8 @@
    "sid": "04-03-2",
    "chapter": "04_kush",
    "para": 3,
-   "start": 698.782,
-   "dur": 4.843,
+   "start": 701.204,
+   "dur": 7.264,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -3284,36 +3087,6 @@
    "move": "drift",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "04-03-2#2",
-   "sid": "04-03-2",
-   "chapter": "04_kush",
-   "para": 3,
-   "start": 703.625,
-   "dur": 4.843,
-   "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "A Meroitic stele with script in a museum",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-03-2.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "pull",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -3465,7 +3238,7 @@
    "chapter": "04_kush",
    "para": 5,
    "start": 734.861,
-   "dur": 10.74,
+   "dur": 10.88,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -3481,12 +3254,12 @@
   },
   {
    "type": "shot",
-   "id": "04-05-1",
-   "sid": "04-05-1",
+   "id": "04-05-2",
+   "sid": "04-05-2",
    "chapter": "04_kush",
    "para": 5,
-   "start": 745.601,
-   "dur": 5.102,
+   "start": 745.741,
+   "dur": 7.583,
    "kind": "photo",
    "size": "EWS",
    "grade": "desert",
@@ -3505,12 +3278,12 @@
   },
   {
    "type": "shot",
-   "id": "04-05-1#1",
-   "sid": "04-05-1",
+   "id": "04-05-2#1",
+   "sid": "04-05-2",
    "chapter": "04_kush",
    "para": 5,
-   "start": 750.703,
-   "dur": 5.102,
+   "start": 753.324,
+   "dur": 7.583,
    "kind": "photo",
    "size": "EWS",
    "grade": "desert",
@@ -3527,39 +3300,9 @@
     0.8300000000000001,
     0.8300000000000001
    ],
-   "move": "drift",
+   "move": "crane-up",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "04-05-1#2",
-   "sid": "04-05-1",
-   "chapter": "04_kush",
-   "para": 5,
-   "start": 755.805,
-   "dur": 5.102,
-   "kind": "photo",
-   "size": "EWS",
-   "grade": "desert",
-   "desc": "The pyramids of Mero\u00eb at sunset",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/04-05-1.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "pull",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -4234,7 +3977,7 @@
    "chapter": "05_petra",
    "para": 5,
    "start": 906.857,
-   "dur": 4.966,
+   "dur": 7.449,
    "kind": "photo",
    "size": "EWS",
    "grade": "warm",
@@ -4257,8 +4000,8 @@
    "sid": "05-05-1",
    "chapter": "05_petra",
    "para": 5,
-   "start": 911.823,
-   "dur": 4.966,
+   "start": 914.306,
+   "dur": 7.449,
    "kind": "photo",
    "size": "EWS",
    "grade": "warm",
@@ -4278,36 +4021,6 @@
    "move": "crane-up",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "05-05-1#2",
-   "sid": "05-05-1",
-   "chapter": "05_petra",
-   "para": 5,
-   "start": 916.788,
-   "dur": 4.966,
-   "kind": "photo",
-   "size": "EWS",
-   "grade": "warm",
-   "desc": "The valley of Petra seen from above",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/05-05-1.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "drift",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -4579,28 +4292,7 @@
    "chapter": "06_sumerians",
    "para": 2,
    "start": 988.746,
-   "dur": 11.037,
-   "kind": "stat",
-   "size": "STAT",
-   "grade": "neutral",
-   "desc": "1869 :: Oppert names the Sumerian language",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_06-01-2.png",
-   "bg_grade": "gold",
-   "move": "drift",
-   "tr": [
-    "focus",
-    0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "06-02-1",
-   "sid": "06-02-1",
-   "chapter": "06_sumerians",
-   "para": 2,
-   "start": 999.783,
-   "dur": 6.962,
+   "dur": 5.588,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -4611,20 +4303,20 @@
     0.5,
     0.5
    ],
-   "move": "scan",
+   "move": "drift",
    "tr": [
     "dissolve",
-    0.7
+    1.0
    ]
   },
   {
    "type": "shot",
-   "id": "06-02-1#1",
-   "sid": "06-02-1",
+   "id": "06-02-0#1",
+   "sid": "06-02-0",
    "chapter": "06_sumerians",
    "para": 2,
-   "start": 1006.745,
-   "dur": 6.962,
+   "start": 994.335,
+   "dur": 5.588,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -4649,32 +4341,23 @@
   },
   {
    "type": "shot",
-   "id": "06-02-1#2",
+   "id": "06-02-1",
    "sid": "06-02-1",
    "chapter": "06_sumerians",
    "para": 2,
-   "start": 1013.706,
-   "dur": 6.962,
-   "kind": "photo",
-   "size": "CU",
+   "start": 999.923,
+   "dur": 20.745,
+   "kind": "stat",
+   "size": "STAT",
    "grade": "neutral",
-   "desc": "A bilingual Sumerian and Akkadian cuneiform tablet",
-   "beat": 2,
+   "desc": "1869 :: Oppert names the Sumerian language",
+   "beat": 0,
    "src": "/home/user/Emilio/production/lost_civilizations/build/photos/06-02-1.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.07,
-    0.07,
-    0.9299999999999999,
-    0.9299999999999999
-   ],
-   "move": "scan",
+   "bg_grade": "neutral",
+   "move": "drift",
    "tr": [
     "focus",
-    0.9
+    0.8
    ]
   },
   {
@@ -4701,7 +4384,7 @@
     0.5,
     0.5
    ],
-   "move": "drift",
+   "move": "push",
    "tr": [
     "dissolve",
     1.0
@@ -5844,7 +5527,7 @@
    "chapter": "07_minoans",
    "para": 5,
    "start": 1269.971,
-   "dur": 4.812,
+   "dur": 7.218,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -5871,8 +5554,8 @@
    "sid": "07-05-3",
    "chapter": "07_minoans",
    "para": 5,
-   "start": 1274.783,
-   "dur": 4.812,
+   "start": 1277.189,
+   "dur": 7.218,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -5892,36 +5575,6 @@
    "move": "pull",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "07-05-3#2",
-   "sid": "07-05-3",
-   "chapter": "07_minoans",
-   "para": 5,
-   "start": 1279.595,
-   "dur": 4.812,
-   "kind": "photo",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "The ruins of the Minoan palace at Knossos",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-knossos.jpg",
-   "focus": [
-    0.6,
-    0.45
-   ],
-   "crop": [
-    0.22999999999999998,
-    0.08000000000000002,
-    0.97,
-    0.8200000000000001
-   ],
-   "move": "pan",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -6078,12 +5731,12 @@
   },
   {
    "type": "shot",
-   "id": "08-01-0",
-   "sid": "08-01-0",
+   "id": "08-01-2",
+   "sid": "08-01-2",
    "chapter": "08_indus_valley",
    "para": 1,
    "start": 1320.032,
-   "dur": 6.967,
+   "dur": 17.784,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -6102,12 +5755,12 @@
   },
   {
    "type": "shot",
-   "id": "08-01-0#1",
-   "sid": "08-01-0",
+   "id": "08-01-2#1",
+   "sid": "08-01-2",
    "chapter": "08_indus_valley",
    "para": 1,
-   "start": 1326.999,
-   "dur": 6.967,
+   "start": 1337.816,
+   "dur": 17.784,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -6132,72 +5785,12 @@
   },
   {
    "type": "shot",
-   "id": "08-01-0#2",
-   "sid": "08-01-0",
+   "id": "08-01-4",
+   "sid": "08-01-4",
    "chapter": "08_indus_valley",
    "para": 1,
-   "start": 1333.967,
-   "dur": 6.967,
-   "kind": "photo",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "An Indus Valley stamp seal with a unicorn and script",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-01-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "drift",
-   "tr": [
-    "focus",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "08-01-0#3",
-   "sid": "08-01-0",
-   "chapter": "08_indus_valley",
-   "para": 1,
-   "start": 1340.934,
-   "dur": 6.967,
-   "kind": "photo",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "An Indus Valley stamp seal with a unicorn and script",
-   "beat": 3,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-01-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
-   ],
-   "move": "pull",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "08-01-1",
-   "sid": "08-01-1",
-   "chapter": "08_indus_valley",
-   "para": 1,
-   "start": 1347.901,
-   "dur": 11.61,
+   "start": 1355.599,
+   "dur": 3.912,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -6281,7 +5874,7 @@
    "chapter": "08_indus_valley",
    "para": 2,
    "start": 1379.058,
-   "dur": 5.243,
+   "dur": 7.864,
    "kind": "photo",
    "size": "EWS",
    "grade": "warm",
@@ -6304,8 +5897,8 @@
    "sid": "08-02-2",
    "chapter": "08_indus_valley",
    "para": 2,
-   "start": 1384.301,
-   "dur": 5.243,
+   "start": 1386.923,
+   "dur": 7.864,
    "kind": "photo",
    "size": "EWS",
    "grade": "warm",
@@ -6325,36 +5918,6 @@
    "move": "drift",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "08-02-2#2",
-   "sid": "08-02-2",
-   "chapter": "08_indus_valley",
-   "para": 2,
-   "start": 1389.544,
-   "dur": 5.243,
-   "kind": "photo",
-   "size": "EWS",
-   "grade": "warm",
-   "desc": "Mohenjo-daro with the stupa mound",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/08-02-2.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "pull",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -7039,7 +6602,7 @@
    "chapter": "09_hittites",
    "para": 2,
    "start": 1540.923,
-   "dur": 5.606,
+   "dur": 9.363,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -7062,8 +6625,8 @@
    "sid": "09-02-0",
    "chapter": "09_hittites",
    "para": 2,
-   "start": 1546.529,
-   "dur": 5.606,
+   "start": 1550.286,
+   "dur": 9.363,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -7088,42 +6651,12 @@
   },
   {
    "type": "shot",
-   "id": "09-02-0#2",
-   "sid": "09-02-0",
+   "id": "09-02-2",
+   "sid": "09-02-2",
    "chapter": "09_hittites",
    "para": 2,
-   "start": 1552.134,
-   "dur": 5.606,
-   "kind": "photo",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "The Lion Gate at Hattusa",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-02-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "drift",
-   "tr": [
-    "focus",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "09-02-1",
-   "sid": "09-02-1",
-   "chapter": "09_hittites",
-   "para": 2,
-   "start": 1557.74,
-   "dur": 6.291,
+   "start": 1559.648,
+   "dur": 11.303,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -7139,12 +6672,12 @@
   },
   {
    "type": "shot",
-   "id": "09-02-2",
-   "sid": "09-02-2",
+   "id": "09-02-3",
+   "sid": "09-02-3",
    "chapter": "09_hittites",
    "para": 2,
-   "start": 1564.031,
-   "dur": 6.311,
+   "start": 1570.951,
+   "dur": 6.007,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -7163,12 +6696,12 @@
   },
   {
    "type": "shot",
-   "id": "09-02-2#1",
-   "sid": "09-02-2",
+   "id": "09-02-3#1",
+   "sid": "09-02-3",
    "chapter": "09_hittites",
    "para": 2,
-   "start": 1570.342,
-   "dur": 6.311,
+   "start": 1576.958,
+   "dur": 6.007,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -7185,39 +6718,9 @@
     0.8300000000000001,
     0.8300000000000001
    ],
-   "move": "push",
+   "move": "pull",
    "tr": [
-    "zoom",
-    0.8
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "09-02-2#2",
-   "sid": "09-02-2",
-   "chapter": "09_hittites",
-   "para": 2,
-   "start": 1576.654,
-   "dur": 6.311,
-   "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "The Egyptian-Hittite peace treaty tablet in the Istanbul Archaeology Museum",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-02-2.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "drift",
-   "tr": [
-    "focus",
+    "dissolve",
     0.9
    ]
   },
@@ -7255,7 +6758,7 @@
    "chapter": "09_hittites",
    "para": 3,
    "start": 1590.7,
-   "dur": 5.514,
+   "dur": 8.271,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -7278,8 +6781,8 @@
    "sid": "09-03-1",
    "chapter": "09_hittites",
    "para": 3,
-   "start": 1596.214,
-   "dur": 5.514,
+   "start": 1598.972,
+   "dur": 8.271,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -7299,36 +6802,6 @@
    "move": "drift",
    "tr": [
     "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "09-03-1#2",
-   "sid": "09-03-1",
-   "chapter": "09_hittites",
-   "para": 3,
-   "start": 1601.729,
-   "dur": 5.514,
-   "kind": "photo",
-   "size": "WS",
-   "grade": "neutral",
-   "desc": "Ramesses II in battle, relief at Abu Simbel",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/09-03-1.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "pull",
-   "tr": [
-    "focus",
     0.9
    ]
   },
@@ -8101,7 +7574,7 @@
    "chapter": "10_troy",
    "para": 4,
    "start": 1788.782,
-   "dur": 5.646,
+   "dur": 7.663,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -8120,72 +7593,12 @@
   },
   {
    "type": "shot",
-   "id": "10-04-0#1",
-   "sid": "10-04-0",
-   "chapter": "10_troy",
-   "para": 4,
-   "start": 1794.428,
-   "dur": 5.646,
-   "kind": "photo",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "Hittite cuneiform clay tablet from Hattusa in a museum",
-   "beat": 1,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-04-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.16999999999999998,
-    0.16999999999999998,
-    0.8300000000000001,
-    0.8300000000000001
-   ],
-   "move": "pull",
-   "tr": [
-    "dissolve",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
-   "id": "10-04-0#2",
-   "sid": "10-04-0",
-   "chapter": "10_troy",
-   "para": 4,
-   "start": 1800.075,
-   "dur": 5.646,
-   "kind": "photo",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "Hittite cuneiform clay tablet from Hattusa in a museum",
-   "beat": 2,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-04-0.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "crop": [
-    0.13,
-    0.13,
-    0.87,
-    0.87
-   ],
-   "move": "scan",
-   "tr": [
-    "focus",
-    0.9
-   ]
-  },
-  {
-   "type": "shot",
    "id": "10-04-1",
    "sid": "10-04-1",
    "chapter": "10_troy",
    "para": 4,
-   "start": 1805.721,
-   "dur": 10.803,
+   "start": 1796.445,
+   "dur": 12.5,
    "kind": "stat",
    "size": "STAT",
    "grade": "neutral",
@@ -8197,6 +7610,36 @@
    "tr": [
     "focus",
     0.8
+   ]
+  },
+  {
+   "type": "shot",
+   "id": "10-04-1#r",
+   "sid": "10-04-1",
+   "chapter": "10_troy",
+   "para": 4,
+   "start": 1808.945,
+   "dur": 7.579,
+   "kind": "still",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 1,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/10-04-0.jpg",
+   "crop": [
+    0.15000000000000002,
+    0.15000000000000002,
+    0.85,
+    0.85
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "drift",
+   "tr": [
+    "dissolve",
+    0.9
    ]
   },
   {
@@ -8635,7 +8078,7 @@
    "chapter": "11_forgotten_and_found",
    "para": 2,
    "start": 1915.348,
-   "dur": 1.6,
+   "dur": 5.586,
    "kind": "still",
    "size": "EWS",
    "grade": "dawn",
@@ -8662,8 +8105,8 @@
    "sid": "11-02-3",
    "chapter": "11_forgotten_and_found",
    "para": 2,
-   "start": 1916.948,
-   "dur": 5.186,
+   "start": 1920.934,
+   "dur": 6.0,
    "kind": "card",
    "size": "CARD",
    "grade": "neutral",

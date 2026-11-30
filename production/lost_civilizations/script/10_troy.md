@@ -24,7 +24,9 @@ Later archaeologists were more careful. Wilhelm Dörpfeld and then Carl Blegen s
 
 The Hittite tablets add another layer. They mention a kingdom called Wilusa in western Anatolia, and a king of Wilusa named Alaksandu, a name that sounds remarkably like Alexandros, the other name Homer gives to Paris. They also mention a powerful people to the west called the Ahhiyawa, which many scholars connect with the Achaeans, Homer's name for the Greeks.
 > CU | slow push | photo | neutral | | Hittite cuneiform clay tablet from Hattusa in a museum [q: Hattusa tablet museum]
-> STAT | static | stat | neutral | | Wilusa :: a kingdom in Hittite texts, possibly Troy
+> STAT | static | stat | neutral | | Wilusa :: a kingdom in Hittite texts, possibly Troy {at: and a king of Wilusa}
+> MS | slow push | photo | neutral | | Greek vase painting of the Judgement of Paris {src: build/photos/x-paris.jpg} {at: the other name Homer} {LT: The Judgement of Paris | Greek vase, Louvre}
+> WS | slow push | photo | warm | | The Lion Gate of Mycenae {src: build/photos/x-mycenae.jpg} {at: They also mention} {LT: The Lion Gate, Mycenae | Greece, today}
 
 So was there a Trojan War? Troy was real, and it was destroyed more than once in the late Bronze Age. Whether a Greek army fought for ten years to take it is a question archaeology cannot yet answer with certainty. That is the story of our next film. Troy is now a UNESCO World Heritage Site, and the city that was "only a myth" can be walked through.
 > WS | drift | photo | warm | | Visitors among the ruins of Troy today [q: Troy archaeological site Turkey]

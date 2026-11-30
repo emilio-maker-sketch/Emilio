@@ -6,8 +6,11 @@ In the 1850s, engineers building a railway line between Lahore and Multan, in wh
 > MAP | static | map | map | | The Indus Valley Civilisation, with Harappa, Mohenjo-daro and Lothal
 
 The ruins had been noticed before. A British traveller, Charles Masson, described Harappa in the 1820s. The archaeologist Alexander Cunningham found a strange carved seal there later in the century. But no one understood what they were. Then, in 1921 and 1922, Indian archaeologists Daya Ram Sahni at Harappa and R. D. Banerji at Mohenjo-daro, some six hundred kilometres away, began to excavate. The finds at both sites were the same.
-> CU | slow push | photo | neutral | | An Indus Valley stamp seal with a unicorn and script [q: Indus seal unicorn]
-> STAT | static | stat | neutral | | 1924 :: John Marshall announces a new civilisation
+> WS | drift | photo | warm | | The excavated brick ruins of Harappa {src: build/photos/x-harappa.jpg} {LT: Harappa | Pakistan, today}
+> MS | slow push | photo | neutral | | Portrait photograph of Sir Alexander Cunningham {src: build/photos/x-cunningham.jpg} {at: The archaeologist Alexander} {LT: Alexander Cunningham | 1814–1893}
+> CU | slow push | photo | neutral | | An Indus Valley stamp seal with a unicorn and script {src: build/photos/08-01-0.jpg} {at: a strange carved seal}
+> WS | drift | photo | neutral | | Excavations at Mohenjo-daro in 1924 {src: build/photos/x-mohenjo1924.jpg} {at: Then, in 1921} {LT: Mohenjo-daro | excavations, 1924}
+> STAT | static | stat | neutral | | 1924 :: John Marshall announces a new civilisation {at: The finds at both}
 
 In September 1924, John Marshall, the head of the Archaeological Survey of India, announced the discovery in the Illustrated London News: an unknown civilisation, as old as Sumer. Today it is called the Indus Valley, or Harappan, civilisation. At its peak, between about 2600 and 1900 BC, it stretched across more than a thousand known settlements, from the borders of Afghanistan to near modern Delhi and down to Gujarat.
 > CU | drift | photo | neutral | | Portrait of Sir John Marshall in the Taxila Museum [q: John Marshall archaeologist]

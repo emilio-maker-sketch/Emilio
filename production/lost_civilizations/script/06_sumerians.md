@@ -11,8 +11,9 @@ How do you forget the inventors of writing? Their language died. By around 2000 
 > MS | slow push | still | gold | | A Mesopotamian scribe with a shaved head sitting cross-legged, pressing a reed stylus into a soft clay tablet, more tablets drying in the sun, around 2400 BC {LT: A Sumerian scribe | an AI reconstruction}
 
 In the nineteenth century, scholars deciphering Babylonian and Assyrian cuneiform noticed that some texts were in another language, unrelated to any they knew. In 1869 the French scholar Jules Oppert proposed calling it "Sumerian", after the title "king of Sumer and Akkad". Others disagreed, and one, Joseph Halévy, argued for decades that it was not a real language at all, but a secret code used by priests.
-> STAT | static | stat | neutral | | 1869 :: Oppert names the Sumerian language
-> CU | slow push | photo | neutral | | A bilingual Sumerian and Akkadian cuneiform tablet [q: bilingual Sumerian Akkadian tablet]
+> CU | drift | photo | neutral | | A bilingual Sumerian and Akkadian cuneiform tablet {src: build/photos/06-02-1.jpg}
+> STAT | static | stat | neutral | | 1869 :: Oppert names the Sumerian language {at: In 1869}
+> MS | slow push | photo | neutral | | Portrait photograph of the scholar Joseph Halévy {src: build/photos/x-halevy.jpg} {at: Others disagreed} {LT: Joseph Halévy | 1827–1917}
 
 Archaeology settled it. French excavations at Telloh, ancient Girsu, from 1877, uncovered Sumerian statues and inscriptions. Then, in the 1920s, the British archaeologist Leonard Woolley excavated the city of Ur. He found a cemetery with about eighteen hundred graves, and among them sixteen tombs he called royal, full of gold, lapis lazuli and the remains of servants and guards buried with their rulers.
 > WS | drift | photo | neutral | | A gaming board from the Royal Cemetery at Ur, British Museum [q: Ur excavation Woolley]

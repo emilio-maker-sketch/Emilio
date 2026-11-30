@@ -57,17 +57,36 @@
   "chapter": "00_cold_open",
   "para": 1,
   "idx": 0,
-  "kind": "still",
-  "size": "EWS",
-  "move": "slow push",
-  "grade": "dusk",
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
   "refs": [],
   "lt": [
-   "A forgotten city",
-   "an AI image"
+   "Ras Shamra, Syria",
+   "today"
   ],
-  "src": "build/gen/z_00-00-0.png",
-  "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk"
+  "at": "Close by, under",
+  "src": "build/photos/x-ugarit-site.jpg",
+  "desc": "The excavated ruins of Ugarit at Ras Shamra, Syria"
+ },
+ {
+  "id": "00-01-1",
+  "chapter": "00_cold_open",
+  "para": 1,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "The royal palace of Ugarit",
+   "today"
+  ],
+  "at": "It had once been rich",
+  "src": "build/photos/x-ugarit-palace.jpg",
+  "desc": "The royal palace of Ugarit, its stone walls and courtyards"
  },
  {
   "id": "00-02-0",
@@ -129,6 +148,56 @@
   "desc": "Clay tablets with cuneiform writing in a museum case"
  },
  {
+  "id": "00-03-1",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 1,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Linear A, Crete",
+   "still undeciphered"
+  ],
+  "at": "and some of their writing",
+  "src": "build/photos/x-lineara.jpg",
+  "desc": "A Minoan clay tablet in Linear A, a script still undeciphered"
+ },
+ {
+  "id": "00-03-2",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 2,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "One of them was buried",
+  "src": "build/photos/x-zim-tower.jpg",
+  "desc": "The conical tower inside the Great Enclosure, Great Zimbabwe"
+ },
+ {
+  "id": "00-03-3",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 3,
+  "kind": "still",
+  "size": "EWS",
+  "move": "slow push",
+  "grade": "dusk",
+  "refs": [],
+  "lt": [
+   "A forgotten city",
+   "an AI image"
+  ],
+  "at": "So how does",
+  "src": "build/gen/z_00-00-0.png",
+  "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk"
+ },
+ {
   "id": "00-04-0",
   "chapter": "00_cold_open",
   "para": 4,
@@ -138,7 +207,7 @@
   "move": "static",
   "grade": "neutral",
   "refs": [],
-  "desc": "10 LOST CIVILIZATIONS · forgotten, then found again"
+  "desc": "TITLE"
  },
  {
   "id": "00-04-1",
@@ -150,7 +219,6 @@
   "move": "static",
   "grade": "map",
   "refs": [],
-  "at": "counting down",
   "src": "gfx/00-02-1",
   "desc": "The ten civilisations in this film on a map of the Old World and Mesoamerica"
  },
@@ -265,12 +333,12 @@
   "para": 3,
   "idx": 0,
   "kind": "photo",
-  "size": "CU",
-  "move": "slow push",
+  "size": "MS",
+  "move": "drift",
   "grade": "neutral",
   "refs": [],
-  "q": "Ugaritic alphabet tablet",
-  "desc": "The Ugaritic alphabet tablet, a list of the 30 cuneiform letters"
+  "src": "build/photos/01-03-2.jpg",
+  "desc": "A clay tablet from Ugarit in the Louvre"
  },
  {
   "id": "01-03-1",
@@ -282,20 +350,8 @@
   "move": "static",
   "grade": "neutral",
   "refs": [],
+  "at": "but only about thirty",
   "desc": "30 :: letters in the Ugaritic cuneiform alphabet"
- },
- {
-  "id": "01-03-2",
-  "chapter": "01_ugarit",
-  "para": 3,
-  "idx": 2,
-  "kind": "photo",
-  "size": "MS",
-  "move": "drift",
-  "grade": "neutral",
-  "refs": [],
-  "q": "Ugarit tablet Louvre",
-  "desc": "A clay tablet from Ugarit in the Louvre"
  },
  {
   "id": "01-04-0",
@@ -307,8 +363,12 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "q": "Hurrian hymn tablet Ugarit",
-  "desc": "An ivory duck-shaped cosmetic box from Ugarit, Louvre"
+  "lt": [
+   "Musical tablet from Ugarit",
+   "National Museum, Damascus"
+  ],
+  "src": "build/photos/x-music-tablet.jpg",
+  "desc": "A clay tablet from Ugarit with musical scales, National Museum of Damascus"
  },
  {
   "id": "01-04-1",
@@ -320,7 +380,8 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "q": "Baal Ugarit statuette Louvre",
+  "at": "The poems also",
+  "src": "build/photos/01-04-1.jpg",
   "desc": "Bronze statuette of the god Baal from Ugarit"
  },
  {
@@ -349,6 +410,8 @@
    "The end of Ugarit",
    "an AI reconstruction"
   ],
+  "at": "Letters from its last",
+  "src": "build/gen/z_01-05-1.png",
   "desc": "A Bronze Age coastal city burning at night, smoke over flat roofs, ships with square sails on the dark sea beyond"
  },
  {
@@ -359,9 +422,28 @@
   "kind": "photo",
   "size": "WS",
   "move": "drift",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Sea battle, Medinet Habu",
+   "drawing of an Egyptian relief, about 1175 BC"
+  ],
+  "at": "It is one of the clearest",
+  "src": "build/photos/x-seapeoples.jpg",
+  "desc": "Drawing of the naval battle against the Sea Peoples, relief of Ramesses III at Medinet Habu"
+ },
+ {
+  "id": "01-05-3",
+  "chapter": "01_ugarit",
+  "para": 5,
+  "idx": 3,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
   "grade": "warm",
   "refs": [],
-  "q": "Ugarit Ras Shamra site",
+  "at": "The sand covered",
+  "src": "build/photos/01-05-2.jpg",
   "desc": "Stone walls and a doorway in the ruins of Ugarit today"
  },
  {
@@ -410,19 +492,6 @@
   "chapter": "02_olmecs",
   "para": 1,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
-  "move": "drift",
-  "grade": "neutral",
-  "refs": [],
-  "q": "Olmec colossal head La Venta park",
-  "desc": "Olmec colossal head in the La Venta park museum"
- },
- {
-  "id": "02-01-1",
-  "chapter": "02_olmecs",
-  "para": 1,
-  "idx": 1,
   "kind": "stat",
   "size": "STAT",
   "move": "static",
@@ -431,17 +500,36 @@
   "desc": "1869 :: the first colossal head is published"
  },
  {
+  "id": "02-01-1",
+  "chapter": "02_olmecs",
+  "para": 1,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "neutral",
+  "refs": [],
+  "at": "But no one knew",
+  "src": "build/photos/02-01-0.jpg",
+  "desc": "Olmec colossal head in the La Venta park museum"
+ },
+ {
   "id": "02-02-0",
   "chapter": "02_olmecs",
   "para": 2,
   "idx": 0,
   "kind": "photo",
-  "size": "CU",
+  "size": "MS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "q": "Olmec jade mask",
-  "desc": "A carved Olmec jade mask"
+  "lt": [
+   "Codex Mendoza",
+   "Aztec manuscript, about 1541"
+  ],
+  "at": "was what the Aztecs",
+  "src": "build/photos/x-codex.jpg",
+  "desc": "A page of the Codex Mendoza, an Aztec manuscript"
  },
  {
   "id": "02-02-1",
@@ -449,12 +537,13 @@
   "para": 2,
   "idx": 1,
   "kind": "photo",
-  "size": "MS",
+  "size": "CU",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "q": "Olmec rubber ball El Manati",
-  "desc": "Ancient Mesoamerican rubber ball"
+  "at": "What the original",
+  "src": "build/photos/02-02-0.jpg",
+  "desc": "A carved Olmec jade mask"
  },
  {
   "id": "02-03-0",
@@ -830,8 +919,27 @@
   "move": "drift",
   "grade": "warm",
   "refs": [],
-  "q": "Great Zimbabwe ruins visitors",
+  "at": "In the 1970s",
+  "src": "build/photos/03-05-1.jpg",
   "desc": "Visitors walking along the walls of Great Zimbabwe today"
+ },
+ {
+  "id": "03-05-2",
+  "chapter": "03_great_zimbabwe",
+  "para": 5,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Robert Mugabe, prime minister",
+   "1980"
+  ],
+  "at": "When the country became",
+  "src": "build/photos/x-mugabe.jpg",
+  "desc": "Robert Mugabe, prime minister of newly independent Zimbabwe, 1980"
  },
  {
   "id": "04-00-0",
@@ -1102,11 +1210,30 @@
   "para": 5,
   "idx": 1,
   "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "Aksum, Ethiopia",
+   "today"
+  ],
+  "at": "when the rising kingdom",
+  "src": "build/photos/x-aksum.jpg",
+  "desc": "The stelae of Aksum in Ethiopia"
+ },
+ {
+  "id": "04-05-2",
+  "chapter": "04_kush",
+  "para": 5,
+  "idx": 2,
+  "kind": "photo",
   "size": "EWS",
   "move": "slow push",
   "grade": "desert",
   "refs": [],
-  "q": "Meroe pyramids sunset",
+  "at": "Its pyramids were left",
+  "src": "build/photos/04-05-1.jpg",
   "desc": "The pyramids of Meroë at sunset"
  },
  {
@@ -1433,25 +1560,44 @@
   "chapter": "06_sumerians",
   "para": 2,
   "idx": 0,
-  "kind": "stat",
-  "size": "STAT",
-  "move": "static",
+  "kind": "photo",
+  "size": "CU",
+  "move": "drift",
   "grade": "neutral",
   "refs": [],
-  "desc": "1869 :: Oppert names the Sumerian language"
+  "src": "build/photos/06-02-1.jpg",
+  "desc": "A bilingual Sumerian and Akkadian cuneiform tablet"
  },
  {
   "id": "06-02-1",
   "chapter": "06_sumerians",
   "para": 2,
   "idx": 1,
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
+  "grade": "neutral",
+  "refs": [],
+  "at": "In 1869",
+  "desc": "1869 :: Oppert names the Sumerian language"
+ },
+ {
+  "id": "06-02-2",
+  "chapter": "06_sumerians",
+  "para": 2,
+  "idx": 2,
   "kind": "photo",
-  "size": "CU",
+  "size": "MS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "q": "bilingual Sumerian Akkadian tablet",
-  "desc": "A bilingual Sumerian and Akkadian cuneiform tablet"
+  "lt": [
+   "Joseph Halévy",
+   "1827–1917"
+  ],
+  "at": "Others disagreed",
+  "src": "build/photos/x-halevy.jpg",
+  "desc": "Portrait photograph of the scholar Joseph Halévy"
  },
  {
   "id": "06-03-0",
@@ -1928,23 +2074,78 @@
   "para": 1,
   "idx": 0,
   "kind": "photo",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
   "refs": [],
-  "q": "Indus seal unicorn",
-  "desc": "An Indus Valley stamp seal with a unicorn and script"
+  "lt": [
+   "Harappa",
+   "Pakistan, today"
+  ],
+  "src": "build/photos/x-harappa.jpg",
+  "desc": "The excavated brick ruins of Harappa"
  },
  {
   "id": "08-01-1",
   "chapter": "08_indus_valley",
   "para": 1,
   "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Alexander Cunningham",
+   "1814–1893"
+  ],
+  "at": "The archaeologist Alexander",
+  "src": "build/photos/x-cunningham.jpg",
+  "desc": "Portrait photograph of Sir Alexander Cunningham"
+ },
+ {
+  "id": "08-01-2",
+  "chapter": "08_indus_valley",
+  "para": 1,
+  "idx": 2,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "a strange carved seal",
+  "src": "build/photos/08-01-0.jpg",
+  "desc": "An Indus Valley stamp seal with a unicorn and script"
+ },
+ {
+  "id": "08-01-3",
+  "chapter": "08_indus_valley",
+  "para": 1,
+  "idx": 3,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Mohenjo-daro",
+   "excavations, 1924"
+  ],
+  "at": "Then, in 1921",
+  "src": "build/photos/x-mohenjo1924.jpg",
+  "desc": "Excavations at Mohenjo-daro in 1924"
+ },
+ {
+  "id": "08-01-4",
+  "chapter": "08_indus_valley",
+  "para": 1,
+  "idx": 4,
   "kind": "stat",
   "size": "STAT",
   "move": "static",
   "grade": "neutral",
   "refs": [],
+  "at": "The finds at both",
   "desc": "1924 :: John Marshall announces a new civilisation"
  },
  {
@@ -2220,24 +2421,44 @@
   "chapter": "09_hittites",
   "para": 2,
   "idx": 1,
-  "kind": "stat",
-  "size": "STAT",
-  "move": "static",
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "desc": "1906 :: the archive of Hattusa is found"
+  "lt": [
+   "Hugo Winckler",
+   "1863–1913"
+  ],
+  "at": "In 1906",
+  "src": "build/photos/x-winckler.jpg",
+  "desc": "Portrait photograph of Hugo Winckler"
  },
  {
   "id": "09-02-2",
   "chapter": "09_hittites",
   "para": 2,
   "idx": 2,
+  "kind": "stat",
+  "size": "STAT",
+  "move": "static",
+  "grade": "neutral",
+  "refs": [],
+  "at": "and found a royal",
+  "desc": "1906 :: the archive of Hattusa is found"
+ },
+ {
+  "id": "09-02-3",
+  "chapter": "09_hittites",
+  "para": 2,
+  "idx": 3,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "q": "Treaty of Kadesh tablet Istanbul",
+  "at": "It was a version",
+  "src": "build/photos/09-02-2.jpg",
   "desc": "The Egyptian-Hittite peace treaty tablet in the Istanbul Archaeology Museum"
  },
  {
@@ -2566,7 +2787,44 @@
   "move": "static",
   "grade": "neutral",
   "refs": [],
+  "at": "and a king of Wilusa",
   "desc": "Wilusa :: a kingdom in Hittite texts, possibly Troy"
+ },
+ {
+  "id": "10-04-2",
+  "chapter": "10_troy",
+  "para": 4,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Judgement of Paris",
+   "Greek vase, Louvre"
+  ],
+  "at": "the other name Homer",
+  "src": "build/photos/x-paris.jpg",
+  "desc": "Greek vase painting of the Judgement of Paris"
+ },
+ {
+  "id": "10-04-3",
+  "chapter": "10_troy",
+  "para": 4,
+  "idx": 3,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "The Lion Gate, Mycenae",
+   "Greece, today"
+  ],
+  "at": "They also mention",
+  "src": "build/photos/x-mycenae.jpg",
+  "desc": "The Lion Gate of Mycenae"
  },
  {
   "id": "10-05-0",

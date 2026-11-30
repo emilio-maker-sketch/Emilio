@@ -997,5 +997,41 @@
   "artist": "Feldstein",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Syrien%2C_historische_Stadt_Ugarit.1.JPG/1920px-Syrien%2C_historische_Stadt_Ugarit.1.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Syrien,_historische_Stadt_Ugarit.1.JPG"
+ },
+ "x-music-tablet": {
+  "title": "File:Damascus National Museum musical scales of Ugarit 7796.jpg",
+  "w": 4256,
+  "h": 2832,
+  "license": "CC BY-SA 4.0",
+  "artist": "Dosseman",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Damascus_National_Museum_musical_scales_of_Ugarit_7796.jpg/1920px-Damascus_National_Museum_musical_scales_of_Ugarit_7796.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Damascus_National_Museum_musical_scales_of_Ugarit_7796.jpg"
+ },
+ "x-ugarit-palace": {
+  "title": "File:Ugarit Royal Palace 3914.jpg",
+  "w": 4256,
+  "h": 2832,
+  "license": "CC BY-SA 4.0",
+  "artist": "Dosseman",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ugarit_Royal_Palace_3914.jpg/1920px-Ugarit_Royal_Palace_3914.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ugarit_Royal_Palace_3914.jpg"
+ },
+ "x-seapeoples": {
+  "title": "File:Medinet Habu Ramses III. Tempel Nordostwand Abzeichnung 01.jpg",
+  "w": 6352,
+  "h": 3149,
+  "license": "Public domain",
+  "artist": "Unknown artistUnknown artist in pay of Ramesses III",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Medinet_Habu_Ramses_III._Tempel_Nordostwand_Abzeichnung_01.jpg/1920px-Medinet_Habu_Ramses_III._Tempel_Nordostwand_Abzeichnung_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_Abzeichnung_01.jpg"
+ },
+ "x-aksum": {
+  "title": "File:Stelae, Aksum, Ethiopia (7158408756).jpg",
+  "w": 3428,
+  "h": 2648,
+  "license": "CC BY-SA 2.0",
+  "artist": "Rod Waddington from Kergunyah, Australia",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Stelae%2C_Aksum%2C_Ethiopia_%287158408756%29.jpg/1920px-Stelae%2C_Aksum%2C_Ethiopia_%287158408756%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stelae,_Aksum,_Ethiopia_(7158408756).jpg"
  }
 }

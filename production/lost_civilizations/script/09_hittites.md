@@ -12,8 +12,9 @@ The clues came from elsewhere. Egyptian temple walls described a great battle at
 
 The proof was at a village in central Anatolia then called Boğazköy. Huge ruined walls and gates carved with lions surrounded it. In 1906 the German scholar Hugo Winckler and the Ottoman archaeologist Theodor Makridi began digging there and found a royal archive: thousands of clay tablets. Some were in Akkadian, the diplomatic language of the time, and Winckler could read one of them at once. It was a version of a treaty between Ramesses II and the Hittite king Hattusili the Third. Boğazköy was Hattusa, the Hittite capital.
 > WS | drift | photo | warm | | The Lion Gate at Hattusa [q: Lion Gate Hattusa]
-> STAT | static | stat | neutral | | 1906 :: the archive of Hattusa is found
-> MS | slow push | photo | neutral | | The Egyptian-Hittite peace treaty tablet in the Istanbul Archaeology Museum [q: Treaty of Kadesh tablet Istanbul]
+> MS | slow push | photo | neutral | | Portrait photograph of Hugo Winckler {src: build/photos/x-winckler.jpg} {at: In 1906} {LT: Hugo Winckler | 1863–1913}
+> STAT | static | stat | neutral | | 1906 :: the archive of Hattusa is found {at: and found a royal}
+> MS | slow push | photo | neutral | | The Egyptian-Hittite peace treaty tablet in the Istanbul Archaeology Museum {src: build/photos/09-02-2.jpg} {at: It was a version}
 
 That treaty, made around 1259 BC, is one of the earliest surviving peace treaties in the world. Versions survive on both sides: in cuneiform on clay at Hattusa and in hieroglyphs on temple walls in Egypt. A copy of the Hittite tablet hangs today at the headquarters of the United Nations in New York.
 > STAT | static | stat | neutral | | about 1259 BC :: the Egyptian-Hittite peace treaty
