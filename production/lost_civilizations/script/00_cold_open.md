@@ -29,7 +29,7 @@ Ten civilisations, forgotten and then found again. Whole languages had to be dec
 > CU | slow push | photo | neutral | | An Indus seal with an elephant and a line of Indus script {src: build/photos/x-indus-elephant.jpg} {at: and some of their writing} {LT: An Indus seal | its script is still undeciphered}
 > WS | slow push | photo | warm | | The conical tower inside the Great Enclosure, Great Zimbabwe {src: build/photos/x-zim-tower.jpg} {at: One of them was buried} {LT: Great Zimbabwe | today}
 > EWS | slow push | still | dusk | | A vast ruined Bronze Age city half buried under grass and earth at dusk {src: build/gen/z_00-00-0.png} {in: 5.0} {at: So how does}
-> CU | slow push | vid | warm | | An archaeologist's brush sweeping earth from a buried carved stone face {src: build/motion/vidiq/v_brush.mp4} {at: And how do we}
+> CU | slow push | vid | warm | | A scholar studying a cuneiform tablet with a magnifying glass by lamplight, about 1930 {src: build/motion/vidiq/v_scholar.mp4} {at: And how do we}
 
 This is their story, counting down from number ten. And it begins where that farmer's plough stopped: on the coast of Syria.
 > CARD | static | card | neutral | | TITLE

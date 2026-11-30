@@ -12,5 +12,7 @@
  ],
  "engine": 2,
  "style": "doc",
- "card_dur": 9.0
+ "card_dur": 5.0,
+ "chapter_lead": 1.5,
+ "title_bg": "v_city_aerial"
 }

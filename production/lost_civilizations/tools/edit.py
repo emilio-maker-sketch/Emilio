@@ -33,7 +33,7 @@ FONTS = os.path.join(ROOT, '..', 'assets', 'fonts')
 FPS, W, H = 30, 1920, 1080
 SW, SH = 2304, 1296
 LEAD, GAP = 0.6, 1.4
-CH_LEAD, CARD = 4.0, json.load(open(os.path.join(ROOT, 'film.json'))).get('card_dur', 6.0)   # a longer opener leaves a music-only breath between chapters
+_F = json.load(open(os.path.join(ROOT, 'film.json'))); CH_LEAD, CARD = _F.get('chapter_lead', 4.0), _F.get('card_dur', 6.0)   # a longer opener leaves a music-only breath between chapters
 MAX_HOLD = 8.2
 ENGINE = json.load(open(os.path.join(ROOT, 'film.json'))).get('engine', 1)   # 2 = cinematic engine (tools/engine2.py, tools/cine.py)
 TITLE = tuple(json.load(open(os.path.join(ROOT, 'film.json')))['title'])   # the film's own title card (after the cold open)
