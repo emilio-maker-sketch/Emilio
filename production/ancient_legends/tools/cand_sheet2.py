@@ -25,7 +25,7 @@ rows = []
 for sid, v in cands.items():
     if sid not in shots or sid in picks or not v['cands']: continue
     tiles = []
-    for i, c in enumerate(v['cands'][:6]):
+    for i, c in enumerate(v['cands'][:3]):
         p = os.path.join(TD, f'{sid}_{i}.jpg')
         im = Image.new('RGB', (330, 290), (20, 20, 24))
         if thumb(c, p):
@@ -34,15 +34,15 @@ for sid, v in cands.items():
         d = ImageDraw.Draw(im); d.text((4, 232), f"{i}  {c['w']}x{c['h']}  {c['license'][:18]}", font=f2, fill=(255, 220, 90))
         d.text((4, 250), c['title'][5:60], font=f2, fill='white'); d.text((4, 268), c['title'][60:115], font=f2, fill='white')
         tiles.append(im)
-    row = Image.new('RGB', (330 * 6, 320), (0, 0, 0)); dd = ImageDraw.Draw(row)
+    row = Image.new('RGB', (330 * 3, 320), (0, 0, 0)); dd = ImageDraw.Draw(row)
     dd.text((6, 4), f"{sid}: {shots[sid]['desc'][:150]}", font=f1, fill=(120, 230, 255))
     for i, t in enumerate(tiles): row.paste(t, (330 * i, 28))
     rows.append((sid, row)); print(sid, flush=True)
 by = {}
 for sid, r in rows: by.setdefault(sid[:2], []).append(r)
 for ch, rs in by.items():
-    for k in range(0, len(rs), 6):
-        g = Image.new('RGB', (1980, 320 * len(rs[k:k + 6])), 'black')
-        for j, r in enumerate(rs[k:k + 6]): g.paste(r, (0, 320 * j))
-        g.save(os.path.join(SD, f'{ch}_{k // 6}.jpg'), quality=82)
+    for k in range(0, len(rs), 12):
+        g = Image.new('RGB', (1980, 320 * ((len(rs[k:k + 12]) + 1) // 2)), 'black')
+        for j, r in enumerate(rs[k:k + 12]): g.paste(r, (990 * (j % 2), 320 * (j // 2)))
+        g.save(os.path.join(SD, f'{ch}_{k // 12}.jpg'), quality=82)
 print('SHEETS', len(rows))
