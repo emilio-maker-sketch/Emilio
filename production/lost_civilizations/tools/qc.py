@@ -117,7 +117,9 @@ def main():
             if m: fails[m.group(1)].append('SYNC ' + m.group(2))
     # TECH
     for a, b_ in zip(sh, sh[1:]):
-        if a['chapter'] == b_['chapter'] and b_['start'] - (a['start'] + a['dur']) > 0.05: fails[a['id']].append('TECH gap after shot')
+        gap0, gap1 = a['start'] + a['dur'], b_['start']
+        filled = any(x['type'] in ('title', 'card') and x['start'] <= gap0 + 0.05 and x['start'] + x['dur'] >= gap1 - 0.05 for x in tl['items'])
+        if a['chapter'] == b_['chapter'] and gap1 - gap0 > 0.05 and not filled: fails[a['id']].append('TECH gap after shot')
     # report
     def ts(t): m, s = divmod(int(t), 60); return f'{m:02d}:{s:02d}'
     def said(t):

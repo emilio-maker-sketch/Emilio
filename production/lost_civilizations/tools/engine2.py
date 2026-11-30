@@ -276,7 +276,8 @@ def render_segment(task):
             if o_in <= t < o['start'] + o['dur']:
                 so = stat_ov.setdefault(o['id'], C.StatOverlay(o['desc'].split('::')[0].strip(), (o['desc'].split('::') + [''])[1].strip(), (F_CAP, F_ITA)))
                 pp = (t - o_in) / max(1.0, o['start'] + o['dur'] - o_in); fade = C.sstep((o['start'] + o['dur'] - t) / 0.6)
-                acc = acc * (1 - fade) + so.draw(acc.copy(), pp, counted(so.text, pp)) * fade
+                side = 'right' if (host and host.get('lt') and t - host['start'] < 7.4) else 'left'   # keep clear of the lower third
+                acc = acc * (1 - fade) + so.draw(acc.copy(), pp, counted(so.text, pp), side) * fade
         gfx_on = any(x['type'] == 'shot' and x['kind'] in GFX and x['start'] <= t for x in act[-1:])
         lb = 0.0 if gfx_on else lb_at(t, shots)
         fin = C.finish2(acc, t, lb)

@@ -327,7 +327,7 @@ def sprite(text, fpath, size, fill, track=0, stroke=0):
     asc, desc = f.getmetrics(); im = Image.new('RGBA', (tw, asc + desc + 30), (0, 0, 0, 0)); dd = ImageDraw.Draw(im)
     x = 20
     for c, wc in zip(text, widths):
-        dd.text((x, 15), c, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0, 160) if stroke else None); x += wc + track
+        dd.text((x, 15), c, font=f, fill=fill, stroke_width=stroke, stroke_fill=(10, 8, 6, 215) if stroke else None); x += wc + track
     return np.asarray(im, np.float32)
 
 def paste(a, spr, x, y, alpha=1.0, reveal=1.0):
@@ -371,19 +371,21 @@ class StatOverlay:
     """A date or number over the live picture: left-hand dark band, a gold rule that draws, the figure, the label."""
     def __init__(self, text, label, fonts):
         self.text, self.label, self.fonts = text, label, fonts
-        self.lab = sprite(label, fonts[1], 56, (236, 224, 198, 255))
+        self.lab = sprite(label, fonts[1], 58, (244, 236, 214, 255), stroke=4)
         self.cache = {}
     def figure(self, s):
         if s not in self.cache:
             size = 172 if len(s) < 12 else 120 if len(s) < 22 else 84
-            self.cache[s] = sprite(s, self.fonts[0], size, (246, 222, 166, 255), track=4)
+            self.cache[s] = sprite(s, self.fonts[0], size, (246, 222, 166, 255), track=4, stroke=2)
         return self.cache[s]
-    def draw(self, a, p, shown):
-        a = gradient_band(a, 'left', 0.72 * sstep(p / 0.12), 0.72)
-        x = 150; fig = self.figure(shown); y = H / 2 - fig.shape[0] + 26
+    def draw(self, a, p, shown, side='left'):
+        """side='right' when a lower third already holds the left of the frame."""
+        a = gradient_band(a, side, 0.86 * sstep(p / 0.12), 0.74)
+        fig = self.figure(shown); wmax = max(fig.shape[1], self.lab.shape[1], 260)
+        x = 150 if side == 'left' else W - 150 - wmax; y = H / 2 - fig.shape[0] + 26
         a = paste(a, fig, x, y + 18 * (1 - sstep(p / 0.18)), sstep(p / 0.14))
         L = int(220 * sstep((p - 0.12) / 0.2))
-        if L > 2: cv2.line(a, (x + 20, int(H / 2 + 40)), (x + 20 + L, int(H / 2 + 40)), (200, 156, 64), 4, cv2.LINE_AA)
+        if L > 2: cv2.line(a, (int(x + 20), int(H / 2 + 40)), (int(x + 20 + L), int(H / 2 + 40)), (200, 156, 64), 4, cv2.LINE_AA)
         a = paste(a, self.lab, x, H / 2 + 58 + 10 * (1 - sstep((p - 0.2) / 0.2)), sstep((p - 0.2) / 0.2))
         return a
 
