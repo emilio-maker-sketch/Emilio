@@ -2035,6 +2035,38 @@
   "desc": "The clay seal impression of King Hezekiah"
  },
  {
+  "id": "04-14-0",
+  "chapter": "04_house_of_david",
+  "para": 14,
+  "idx": 0,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Siloam inscription",
+   "Istanbul Archaeology Museums"
+  ],
+  "at": "In 1880",
+  "q": "Siloam inscription Istanbul",
+  "desc": "The Siloam inscription in the Istanbul Archaeology Museums"
+ },
+ {
+  "id": "04-14-1",
+  "chapter": "04_house_of_david",
+  "para": 14,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "The tunnel is still there",
+  "q": "Hezekiah's Tunnel Jerusalem",
+  "desc": "Inside Hezekiah's Tunnel under Jerusalem"
+ },
+ {
   "id": "05-00-0",
   "chapter": "05_hittites",
   "para": 0,
@@ -2343,6 +2375,38 @@
   "chapter": "05_hittites",
   "para": 8,
   "idx": 0,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "Kültepe",
+   "ancient Kanesh, Turkey"
+  ],
+  "at": "At Kültepe",
+  "q": "Kültepe Kanesh excavation",
+  "desc": "The excavated mound of Kültepe, ancient Kanesh"
+ },
+ {
+  "id": "05-08-1",
+  "chapter": "05_hittites",
+  "para": 8,
+  "idx": 1,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "more than twenty thousand",
+  "q": "Kültepe tablet envelope Old Assyrian",
+  "desc": "An Old Assyrian merchant's clay tablet and envelope from Kanesh"
+ },
+ {
+  "id": "05-09-0",
+  "chapter": "05_hittites",
+  "para": 9,
+  "idx": 0,
   "kind": "map",
   "size": "MAP",
   "move": "static",
@@ -2353,9 +2417,9 @@
   "desc": "The Hittite Empire at its height, about 1300 BC, from Anatolia into Syria"
  },
  {
-  "id": "05-08-1",
+  "id": "05-09-1",
   "chapter": "05_hittites",
-  "para": 8,
+  "para": 9,
   "idx": 1,
   "kind": "still",
   "size": "EWS",
@@ -2371,9 +2435,9 @@
   "desc": "Hundreds of Bronze Age Hittite war chariots, each with three men, charging across a dusty plain towards an Egyptian army camp, 1274 BC"
  },
  {
-  "id": "05-09-0",
+  "id": "05-10-0",
   "chapter": "05_hittites",
-  "para": 9,
+  "para": 10,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -2385,9 +2449,9 @@
   "desc": "Relief of Ramesses II in his chariot at the Battle of Kadesh"
  },
  {
-  "id": "05-10-0",
+  "id": "05-11-0",
   "chapter": "05_hittites",
-  "para": 10,
+  "para": 11,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -2403,9 +2467,9 @@
   "desc": "The rock sanctuary of Yazılıkaya near Hattusa, with carved gods"
  },
  {
-  "id": "05-10-1",
+  "id": "05-11-1",
   "chapter": "05_hittites",
-  "para": 10,
+  "para": 11,
   "idx": 1,
   "kind": "photo",
   "size": "MS",
@@ -2417,9 +2481,9 @@
   "desc": "Relief of a procession of Hittite gods at Yazılıkaya"
  },
  {
-  "id": "05-11-0",
+  "id": "05-12-0",
   "chapter": "05_hittites",
-  "para": 11,
+  "para": 12,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -2431,9 +2495,9 @@
   "desc": "The reconstructed section of the walls of Hattusa"
  },
  {
-  "id": "05-11-1",
+  "id": "05-12-1",
   "chapter": "05_hittites",
-  "para": 11,
+  "para": 12,
   "idx": 1,
   "kind": "photo",
   "size": "WS",
@@ -2449,9 +2513,9 @@
   "desc": "A Syro-Hittite relief from Carchemish"
  },
  {
-  "id": "05-11-2",
+  "id": "05-12-2",
   "chapter": "05_hittites",
-  "para": 11,
+  "para": 12,
   "idx": 2,
   "kind": "photo",
   "size": "WS",
@@ -2463,9 +2527,9 @@
   "desc": "The ruins of the Great Temple at Hattusa"
  },
  {
-  "id": "05-12-0",
+  "id": "05-13-0",
   "chapter": "05_hittites",
-  "para": 12,
+  "para": 13,
   "idx": 0,
   "kind": "vid",
   "size": "WS",
@@ -2478,9 +2542,9 @@
   "desc": "A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills"
  },
  {
-  "id": "05-13-0",
+  "id": "05-14-0",
   "chapter": "05_hittites",
-  "para": 13,
+  "para": 14,
   "idx": 0,
   "kind": "photo",
   "size": "WS",
@@ -2492,9 +2556,9 @@
   "desc": "Excavations at Carchemish, early 20th century"
  },
  {
-  "id": "05-13-1",
+  "id": "05-14-1",
   "chapter": "05_hittites",
-  "para": 13,
+  "para": 14,
   "idx": 1,
   "kind": "photo",
   "size": "MS",
@@ -3887,6 +3951,41 @@
   "para": 13,
   "idx": 0,
   "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Iliad",
+   "Venetus A manuscript, 10th century AD"
+  ],
+  "q": "Venetus A Iliad manuscript",
+  "desc": "A page of the Venetus A manuscript of the Iliad"
+ },
+ {
+  "id": "08-13-1",
+  "chapter": "08_troy",
+  "para": 13,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "Tiryns",
+   "named in the Catalogue of Ships"
+  ],
+  "at": "were important in the Bronze Age",
+  "q": "Tiryns cyclopean walls",
+  "desc": "The Cyclopean walls of the Mycenaean citadel of Tiryns"
+ },
+ {
+  "id": "08-14-0",
+  "chapter": "08_troy",
+  "para": 14,
+  "idx": 0,
+  "kind": "photo",
   "size": "WS",
   "move": "drift",
   "grade": "warm",
@@ -3896,9 +3995,9 @@
   "desc": "Visitors among the ruins of Troy today"
  },
  {
-  "id": "08-13-1",
+  "id": "08-14-1",
   "chapter": "08_troy",
-  "para": 13,
+  "para": 14,
   "idx": 1,
   "kind": "photo",
   "size": "WS",
@@ -3914,9 +4013,9 @@
   "desc": "The modern wooden horse at Troy"
  },
  {
-  "id": "08-13-2",
+  "id": "08-14-2",
   "chapter": "08_troy",
-  "para": 13,
+  "para": 14,
   "idx": 2,
   "kind": "vid",
   "size": "EWS",
