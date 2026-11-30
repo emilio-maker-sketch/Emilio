@@ -1,0 +1,25 @@
+# EPILOGUE: THE LEGENDS STILL WAITING
+
+Not every legend survives contact with a spade. Plato's Atlantis, a mighty island that sank in a single day and night, appears in no older source, and most scholars think Plato invented it as a story to make a philosophical point. No one has found the Minotaur, the wooden horse, or the ring of fifty stuffed horsemen. Some stories are only stories.
+> MS | slow push | photo | neutral | | Roman bust of Plato [q: Plato bust Capitoline] {LT: Plato | about 428 to 348 BC}
+> EWS | slow push | photo | sea | | The flooded caldera of Santorini {src: ../lost_civilizations/build/photos/07-05-0.jpg} {at: a mighty island that sank} {LT: Santorini | often linked to Atlantis, without evidence}
+> MS | slow push | photo | neutral | | Roman mosaic of Theseus and the Minotaur in the labyrinth {src: build/photos/06-00-2.jpg} {at: No one has found}
+
+But again and again, the stories people told about the ancient world have turned out to be anchored in something real: a city, a palace, a king, a ritual, a deadly cave. Over centuries of retelling, the facts were bent and exaggerated, gods and monsters were added, and the details drifted. The core, though, was often remembered for a very long time.
+> WS | slow push | photo | warm | | The ruins of the Minoan palace at Knossos {src: ../lost_civilizations/build/photos/x-knossos.jpg} {at: a city, a palace}
+> MS | slow push | photo | neutral | | The Mask of Agamemnon {src: build/photos/07-04-0.jpg} {at: a king}
+> WS | slow push | photo | warm | | The excavated Plutonium of Hierapolis {src: build/photos/01-07-0.jpg} {at: a deadly cave}
+> WS | slow push | photo | neutral | | The Scythian gold pectoral from Tovsta Mohyla {src: build/photos/03-09-0.jpg} {at: Over centuries of retelling}
+
+There is a lesson in that for how we read the past. The people who wrote these stories down were not always careless, credulous or lying. Strabo and Herodotus were reporting what they saw and what they were told. Homer's poems carried genuine memories of a vanished world. The Bible preserved the names of real kings and real empires. When their claims could finally be checked, they were often more accurate than their critics had assumed.
+> MS | slow push | photo | neutral | | Bust of Herodotus {src: build/photos/02-00-0.jpg} {at: Strabo and Herodotus}
+> CU | drift | photo | neutral | | The Tel Dan stele inscription, close view {src: build/photos/04-06-2.jpg} {at: The Bible preserved}
+
+That is why archaeologists still read the old texts carefully, and why they still dig. Somewhere, under a field, a hill, or the sea, the next legend is waiting to be proved true.
+> CU | slow push | vid | warm | | An archaeologist's hands lifting a baked clay tablet with cuneiform signs out of burnt earth {src: ../lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4} {in: 2.0} {at: That is why archaeologists}
+> EWS | slow push | vid | dawn | | Aerial push toward a low grassy mound near the coast at dawn {src: ../lost_civilizations/build/motion/vidiq/v_mound.mp4} {at: Somewhere, under a field}
+> CARD | static | card | neutral | | END
+
+
+Some of these discoveries came from luck, some from stubbornness, and some from ancient authors who were simply better witnesses than their critics. All of them began with someone who took the old stories seriously enough to go and look.
+> WS | crane | vid | warm | | Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s {src: ../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4} {in: 3.5} {at: Some of these discoveries}

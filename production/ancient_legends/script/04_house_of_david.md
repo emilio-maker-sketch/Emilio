@@ -1,0 +1,58 @@
+# LEGEND FIVE: THE HOUSE OF DAVID
+
+According to the Bible, around three thousand years ago a shepherd boy from Bethlehem became king of Israel, captured Jerusalem and founded a dynasty that ruled from it for four centuries. His name was David, and he is one of the most famous figures in human history.
+> MS | slow push | photo | neutral | | A medieval manuscript illumination of David and Bathsheba {src: ../lost_civilizations/build/photos/09-00-0.jpg} {LT: King David | medieval manuscript}
+> EWS | slow push | photo | warm | | The old city of Jerusalem seen from the Mount of Olives [q: Jerusalem old city view Mount of Olives] {at: captured Jerusalem}
+> MS | slow push | photo | neutral | | Medieval illumination of King David playing the harp [q: King David harp illuminated manuscript] {at: His name was David}
+
+The stories about him are some of the best known in the Bible. The young David kills the giant Goliath with a sling. He becomes a hero, then a fugitive from the jealous King Saul. He takes the city of Jerusalem and makes it his capital. And as an old king, he faces scandal over Bathsheba, and a rebellion led by his own son, Absalom. His descendants, the Bible says, ruled the kingdom of Judah until the Babylonians destroyed Jerusalem in 586 BC.
+> MS | slow push | photo | neutral | | Painting of David and Goliath [q: David Goliath painting Caravaggio] {at: The young David kills}
+> MS | slow push | photo | neutral | | Medieval manuscript illumination of the death of Absalom [q: Absalom manuscript illumination] {at: a rebellion led by his own son}
+
+But by the end of the twentieth century, a number of scholars had begun to argue that David was not a historical person at all. There was no inscription, no royal archive, no letter from a foreign king that mentioned him. Perhaps, they suggested, he was a legendary founder, invented centuries later by the writers of the Bible, like King Arthur in Britain.
+> CU | slow push | photo | neutral | | Page of an early Hebrew Bible manuscript [q: Aleppo Codex page] {at: But by the end} {LT: The Aleppo Codex | Hebrew Bible, 10th century AD}
+> WS | drift | photo | neutral | | Ruins of an Iron Age city gate in Israel [q: Tel Dan city gate Iron Age] {at: There was no inscription}
+> MS | slow push | photo | neutral | | A medieval illustration of King Arthur [q: King Arthur medieval manuscript illustration] {at: like King Arthur}
+
+In the 1990s this became one of the fiercest arguments in biblical studies. On one side were scholars, often called minimalists, who treated the biblical books as late compositions with little reliable history about the early kings. On the other were those who thought the texts preserved genuine memories. Neither side could point to a single ancient inscription that named David.
+> WS | slow push | photo | neutral | | Shelves of old books in a university library [q: old library bookshelves university] {at: In the 1990s}
+
+The argument was not unreasonable. David's kingdom, if it existed, would have been small, and the Bible was written down long after his time. Without outside evidence, historians had only the story itself.
+> CU | slow push | vid | warm | | A scholar studying a cuneiform tablet with a magnifying glass by lamplight {src: ../lost_civilizations/build/motion/vidiq/v_scholar.mp4} {in: 2.5} {at: The argument was not}
+> WS | slow push | photo | warm | | The Judaean hills [q: Judaean Mountains landscape] {at: David's kingdom}
+
+Absence of evidence was not, in itself, very surprising. Royal inscriptions from Israel and Judah are extremely rare. Their scribes wrote on papyrus and leather, which rots in the damp soil of the hills, and the great royal archives of Jerusalem were destroyed when the city fell. If a king of David's time had left an inscription, the chances of finding it were always slim.
+> CU | slow push | photo | neutral | | A fragment of an ancient papyrus with Hebrew or Aramaic writing [q: Elephantine papyrus Aramaic] {at: Their scribes wrote on papyrus}
+
+Then, in the summer of 1993, at Tel Dan, an ancient city mound in the far north of Israel, a member of the archaeologist Avraham Biran's team noticed a piece of dark basalt built into the remains of a later wall. It had writing on it.
+> MAP | static | map | map | | Tel Dan in the far north of Israel, below Mount Hermon {src: gfx/teldan_loc}
+> WS | slow push | photo | warm | | The excavations of Tel Dan [q: Tel Dan archaeological site] {at: an ancient city mound} {LT: Tel Dan | northern Israel}
+> CU | slow push | vid | warm | | A hand brushing dust from a fragment of dark basalt with carved letters, set in an old stone wall, evening light {src: build/motion/clip_basalt.mp4} {at: a member of the archaeologist}
+
+The fragment, and two more found the following year, came from a victory monument, a stele, written in Aramaic in the ninth century BC. Most scholars think it was set up by Hazael, king of Aram-Damascus, the great enemy of Israel at the time. In it, the king boasts that he killed the king of Israel, and a king of the House of David.
+> MS | slow push | photo | neutral | | The Tel Dan stele in the Israel Museum [q: JRSLM 300116 Tel Dan Stele 01] {at: The fragment, and two more} {LT: The Tel Dan stele | Aramaic, 9th century BC · Israel Museum}
+> MAP | static | map | map | | Aram-Damascus, Israel and Judah in the ninth century BC {src: gfx/aram} {at: Most scholars think}
+> CU | drift | photo | neutral | | The Tel Dan stele inscription, close view [q: Tel dan inscription JPG] {at: In it, the king boasts}
+
+The stone tells the story from the other side. In the Bible, the second book of Kings says that the kings of Israel and Judah, Joram and Ahaziah, were killed in a coup by an Israelite commander, Jehu. The Tel Dan stele claims the credit for Hazael instead. Historians still argue about who was right, but both sources agree on something remarkable: they are describing the same kings, in the same years, and Hazael himself also appears in the records of the Assyrian king Shalmaneser the Third.
+> MS | slow push | photo | neutral | | The Black Obelisk of Shalmaneser III in the British Museum [q: Black Obelisk Shalmaneser III] {at: Hazael himself also appears} {LT: The Black Obelisk | Shalmaneser III, British Museum}
+
+In the original, it is just a few letters: bet, yod, tav, dalet, vav, dalet. Beit David. House of David. It was the first time the name had been found outside the Bible, in an inscription written by an enemy, about a hundred and fifty years after David is supposed to have lived.
+> DIAGRAM | static | diagram | map | | The six letters, beit David, House of David {src: gfx/bytdwd} {at: In the original}
+> MS | slow push | photo | neutral | | The Tel Dan stele from a second angle, Israel Museum [q: JRSLM 300116 Tel Dan Stele 02] {at: It was the first time}
+
+A few scholars have proposed other readings of those letters, but most specialists accept them as House of David, the name of the royal dynasty of Judah. Some also see the same phrase on another stone, the Mesha Stele, set up by a king of Moab and found in 1868, though there the text is damaged and the reading is still debated.
+> WS | slow push | photo | neutral | | The Mesha Stele in the Louvre [q: Mesha stele Louvre AO 5066] {at: Some also see the same} {LT: The Mesha Stele | Moab, 9th century BC · Louvre}
+
+In Jerusalem itself, the search continues. Excavators in the oldest part of the city, the area known as the City of David, have uncovered massive stone structures that some believe belonged to David's time, and others date later. A fortified town of the tenth century BC, at Khirbet Qeiyafa, has fuelled the debate about how powerful the kingdom of Judah was in those years. None of these finds names David. The Tel Dan stele remains the clearest evidence that he was remembered as a real king.
+> WS | drift | photo | warm | | Excavations in the City of David, Jerusalem [q: City of David excavations Jerusalem stepped stone structure] {at: In Jerusalem itself} {LT: The City of David | Jerusalem}
+> WS | slow push | photo | warm | | The fortified site of Khirbet Qeiyafa [q: Khirbet Qeiyafa] {at: A fortified town of the tenth century}
+
+What does it prove? Not that David killed Goliath, or that every story about him is true. But it shows that, little more than a century after his time, the kings of Judah were known to their enemies as the House of David. A dynasty named after him existed. The founder that some had called a legend was, almost certainly, a real man.
+> PILLS | static | diagram | map | | What the stele shows: a dynasty called the House of David, by the 9th century BC. What it does not show: the stories of David's life {src: gfx/david_check} {at: What does it prove}
+> MS | slow push | photo | neutral | | Medieval illumination of King David playing the harp {src: build/photos/04-00-2.jpg} {at: The founder that some}
+
+
+Later kings of the House of David left clearer traces. Assyrian records describe King Hezekiah of Judah shut up in Jerusalem like a bird in a cage by the army of Sennacherib in 701 BC. And in 2015, archaeologists in Jerusalem found a tiny clay seal impression, a bulla, stamped with the name of Hezekiah, son of Ahaz, king of Judah. The dynasty that began with David is now part of the historical record.
+> MS | slow push | photo | neutral | | The Taylor Prism of Sennacherib [q: Taylor Prism Sennacherib] {at: Assyrian records describe} {LT: Sennacherib's prism | Assyrian, about 690 BC}
+> CU | slow push | photo | neutral | | The clay seal impression of King Hezekiah [q: Hezekiah bulla seal impression] {at: And in 2015}
