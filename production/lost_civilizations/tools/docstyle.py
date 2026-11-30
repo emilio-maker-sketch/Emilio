@@ -182,6 +182,11 @@ class LowerThird2:
     def draw(self, a, t):
         if t < 0 or t > 6.0: return a
         k = min(sstep(t / 0.45), sstep((6.0 - t) / 0.5)); x = 96 - 40 * (1 - k); y = H - 230
+        reg = a[int(y) - 20:int(y) + 130, 60:760]
+        if reg.size and reg.mean() > 140:            # a bright picture (a drawing, a pale wall): a soft dark backing keeps the caption readable
+            yy, xx = np.mgrid[0:H - int(y) + 60, 0:900].astype(np.float32)
+            m = np.clip(1 - xx / 900, 0, 1) ** 1.2 * np.clip(yy / 80, 0, 1) * 0.62 * k
+            a[int(y) - 60:, :900] *= (1 - m[..., None])
         cv2.rectangle(a, (int(x), int(y + 14)), (int(x + 6), int(y + 104)), ACCENT, -1) if k > 0.5 else None
         a = paste(a, self.n, x + 14, y, k); a = paste(a, self.r, x + 22, y + 62, k)
         return a
