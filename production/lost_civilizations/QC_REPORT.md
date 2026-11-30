@@ -1,6 +1,6 @@
 # Scene-by-scene QC report
 
-Runtime 31.9 min · 298 shots · 132/193 cuts on a sentence boundary · 1 shots failing
+Runtime 31.9 min · 299 shots · 132/193 cuts on a sentence boundary · 0 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
@@ -141,7 +141,8 @@ Runtime 31.9 min · 298 shots · 132/193 cuts on a sentence boundary · 1 shots 
 | 14:15–14:19 | 05-03-3 | The Nabataeans cut channels into the cliffs, built dams and cisterns,  | photo: The Monastery, Ad Deir, at Petra | pass | pass | pass | pass | Approved |
 | 14:19–14:24 | 05-03-4 | The Nabataeans cut channels into the cliffs, built dams and cisterns,  | still: Workers on wooden scaffolding carving a huge classical templ | pass | pass | pass | pass | Approved |
 | 14:24–14:29 | 05-04-0 | Rome annexed the Nabataean kingdom in 106 AD. | stat: 106 AD :: Rome annexes the Nabataean kingdom | pass | pass | pass | pass | Approved |
-| 14:29–14:41 | 05-04-1 | Trade routes moved, and in 363 a great earthquake damaged the city. | photo: A Nabataean inscription carved in stone | pass | pass | pass | pass | Approved |
+| 14:29–14:35 | 05-04-1 | Trade routes moved, and in 363 a great earthquake damaged the city. | photo: A Nabataean inscription carved in stone | pass | pass | pass | pass | Approved |
+| 14:35–14:41 | 05-04-1#1 | Trade routes moved, and in 363 a great earthquake damaged the city. | photo: A Nabataean inscription carved in stone | pass | pass | pass | pass | Approved |
 | 14:41–14:47 | 05-04-2 | Their script, a form of Aramaic, developed over the centuries into the | photo: Petra's Colonnaded Street and ruins | pass | pass | pass | pass | Approved |
 | 14:47–14:52 | 05-04-2#1 | Their script, a form of Aramaic, developed over the centuries into the | photo: Petra's Colonnaded Street and ruins | pass | pass | pass | pass | Approved |
 | 14:52–14:58 | 05-05-0 | Archaeologists now think that only a small part of Petra has been exca | stat: 2016 :: a huge buried platform is found by satellite | pass | pass | pass | pass | Approved |
@@ -215,7 +216,7 @@ Runtime 31.9 min · 298 shots · 132/193 cuts on a sentence boundary · 1 shots 
 | 22:05–22:12 | 08-01-0#2 | The archaeologist Alexander Cunningham found a strange carved seal the | photo: An Indus Valley stamp seal with a unicorn and script | pass | pass | pass | pass | Approved |
 | 22:12–22:19 | 08-01-0#3 | Then, in 1921 and 1922, Indian archaeologists Daya Ram Sahni at Harapp | photo: An Indus Valley stamp seal with a unicorn and script | pass | pass | pass | pass | Approved |
 | 22:19–22:31 | 08-01-1 | D. | stat: 1924 :: John Marshall announces a new civilisation | pass | pass | pass | pass | Approved |
-| 22:31–22:45 | 08-02-0 | In September 1924, John Marshall, the head of the Archaeological Surve | photo: Portrait of Sir John Marshall in the Taxila Museum | pass | FAIL | pass | pass | FIX: ZOOM low source resolution (768 px across) |
+| 22:31–22:45 | 08-02-0 | In September 1924, John Marshall, the head of the Archaeological Surve | photo: Portrait of Sir John Marshall in the Taxila Museum | pass | pass | pass | pass | Approved |
 | 22:45–22:50 | 08-02-1 | Today it is called the Indus Valley, or Harappan, civilisation. | stat: about 2600 to 1900 BC :: the mature Indus civilisation | pass | pass | pass | pass | Approved |
 | 22:50–22:56 | 08-02-2 | At its peak, between about 2600 and 1900 BC, it stretched across more  | photo: Mohenjo-daro with the stupa mound | pass | pass | pass | pass | Approved |
 | 22:56–23:01 | 08-02-2#1 | At its peak, between about 2600 and 1900 BC, it stretched across more  | photo: Mohenjo-daro with the stupa mound | pass | pass | pass | pass | Approved |
