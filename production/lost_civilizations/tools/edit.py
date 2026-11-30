@@ -869,5 +869,6 @@ if __name__ == '__main__':
     elif cmd == 'video': (__import__('engine2').video if ENGINE == 2 else video)(args)
     elif cmd == 'audio': (__import__('engine2').audio if ENGINE == 2 else audio)()
     elif cmd == 'sound': __import__('engine2').sound_design()
+    elif cmd == 'visualplan': __import__('engine2').write_plan(args)
     elif cmd == 'mux': mux(args[0], args[1:])
     elif cmd == 'frames': (__import__('engine2').frames if ENGINE == 2 else render_chapter)(args[0], [float(x) for x in args[1:]])

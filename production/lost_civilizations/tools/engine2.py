@@ -38,7 +38,7 @@ def place_of(text, G):
         if any(re.search(r'(?<![a-z])' + re.escape(n.lower()) + r'(?![a-z])', t) for n in names): return g
     return None
 
-def is_ai(x): return x['kind'] in ('still', 'vid') or (x.get('lt') and 'AI' in x['lt'][1])
+def is_ai(x): return bool(x['kind'] in ('still', 'vid') or (x.get('lt') and 'AI' in x['lt'][1]))
 
 def direct(data):
     items = sorted(data['items'], key=lambda x: x['start']); G = places()
@@ -95,7 +95,7 @@ def direct(data):
         elif pk == 'timeline': x['tr'] = ['layered', 1.0]
         elif ck == 'card': x['tr'] = ['dip', 1.4]
         elif ck in PIC and pk in PIC and is_ai(x) != is_ai(prev) and place_of(x.get('desc', ''), G) and place_of(x.get('desc', ''), G) == place_of(prev.get('desc', ''), G):
-            x['tr'] = ['match', 1.6]                 # then and now: reconstruction <-> the place today
+            x['tr'] = ['thennow', 2.2]               # then and now: reconstruction <-> the place today, joined by a sweeping seam
         elif last_in_ch.get(x['chapter']) == x['id']: x['tr'] = ['layered', 1.4]
         elif prev['para'] != x['para']: x['tr'] = ['layered', 1.1]
         elif t == 'tension': x['tr'] = ['flash', 0.5] if re.search(r'burn|fire|destroy', x.get('desc', ''), re.I) else ['cut', 0.0]
@@ -143,6 +143,27 @@ def screen_xy(cam, fx, fy, k=0.5):
     s = (W / E.SW) * cam['z'] * (1 + cam['dolly'] * k)
     return W / 2 + (fx * E.SW - (cam['cx'] + cam['px'] * k)) * s, H / 2 + (fy * E.SH - (cam['cy'] + cam['py'] * k)) * s
 
+def gfx_canvas(spec, p):
+    """The map at progress p on its full canvas, before any camera; plus the screen-fixed layers (titles) to put on top."""
+    out = spec['base'].astype(np.float32).copy()
+    for L in spec['layers']:
+        if L['t'] == 'img':
+            a = E.ease((p - L['a'][0]) / max(1e-6, L['a'][1] - L['a'][0]))
+            if a <= 0 or L.get('fix') or L.get('bb') is None: continue
+            y0, y1, x0, x1 = L['bb']; sb = L['sub']; al = sb[..., 3:4] / 255 * a
+            out[y0:y1, x0:x1] = out[y0:y1, x0:x1] * (1 - al) + sb[..., :3] * al
+    o8 = out.clip(0, 255).astype(np.uint8)
+    for L in spec['layers']:
+        if L['t'] == 'route':
+            pr = E.ease((p - L['a'][0]) / max(1e-6, L['a'][1] - L['a'][0]))
+            if pr > 0: E.draw_polyline(o8, L['pts'], L['col'], pr, int(L.get('w', 9) * E.SW / 3840 * 1.6), L.get('dash'))
+        elif L['t'] == 'pulse' and L['a'][0] <= p:
+            x, y = L['xy'][0] * E.SW, L['xy'][1] * E.SH; ph = ((p - L['a'][0]) * 3) % 1
+            ov = o8.copy(); cv2.circle(ov, (int(x), int(y)), int(10 + 60 * ph), tuple(int(c) for c in L['col']), 5, cv2.LINE_AA)
+            o8 = cv2.addWeighted(ov, 1 - ph, o8, ph, 0); cv2.circle(o8, (int(x), int(y)), 11, tuple(int(c) for c in L['col']), -1, cv2.LINE_AA)
+    fixed = [(L['full'], E.ease((p - L['a'][0]) / max(1e-6, L['a'][1] - L['a'][0]))) for L in spec['layers'] if L['t'] == 'img' and L.get('fix')]
+    return o8, [(f, a) for f, a in fixed if a > 0]
+
 class Shot2:
     def __init__(self, it, prev=None):
         self.it = it; k = it['kind']; self.seed = zlib.crc32(it['id'].encode()); self.plate = self.atm = self.lt = None
@@ -151,6 +172,7 @@ class Shot2:
             z = np.load(os.path.join(E.PREP, it['id'].replace('#', '_') + '.npz'))
             d = it.get('desc', '').lower(); ext = bool(re.search(EXTERIOR, d))
             self.plate = C.Plate(z['img'], z['depth'].astype(np.float32), z['target'], it['grade'], d, self.seed, sky_ok=ext)
+            self.living = C.Living(self.plate.bg, self.plate.dn, d, it['grade'], self.plate.sky)
             self.atm = C.Atmos(self.plate, it['grade'], d, k, self.seed)
             if it['tr'][0] == 'match' and prev is not None and prev.get('kind') in PIC and prev.get('kind') != 'footage':
                 pa = C.camera2(prev['move'], 1.0, prev['dur'], _target(prev['id']), zlib.crc32(prev['id'].encode()))
@@ -162,7 +184,14 @@ class Shot2:
         if it.get('clip'):
             self.clip = self._decode(it['clip'], it.get('clip_in', 0.0), it['dur'] + 1.5)
             self.speed = min(1.0, len(self.clip) / max(1, (it['dur'] + it['tr'][1]) * FPS))   # an AI clip shorter than its shot is slowed, frames blended
-        if k in ('map', 'diagram'): self.gfx = E.prime_layers(E.load_gfx(it.get('gfx') or it['sid']))
+        self.flight = None
+        if k in ('map', 'diagram'):
+            self.gfx = E.prime_layers(E.load_gfx(it.get('gfx') or it['sid']))
+            if k == 'map':                           # a 3D flight over the map, toward the place it marks
+                pts = C.find_marker(gfx_canvas(self.gfx, 1.0)[0].astype(np.uint8))
+                if len(pts) == 1: self.flight = (pts[0], False)
+                elif len(pts) > 1: self.flight = ((float(np.mean([q[0] for q in pts])), float(np.mean([q[1] for q in pts]))), True)
+                else: self.flight = ((0.5, 0.5), True)
         if k == 'timeline': self.gfx = E.prime_layers(E.timeline_spec(it['desc']))
         if k == 'card': self.cards = E.text_card(it['desc'], it['id'])
         if it.get('lt'): self.lt = C.LowerThird(*it['lt'], (F_CAP, F_ITA))
@@ -179,7 +208,7 @@ class Shot2:
             mv = it['move'] if k != 'stat' else 'dolly_in'
             cam = C.camera2(mv, lt, it['dur'], self.plate.tgt, self.seed, flat=self.plate.flat, align=self.align, pois=self.plate.pois,
                             shake=0.6 if (it.get('tone') == 'tension' and mv == 'explore') else 0.0)
-            fr = self.plate.render(cam, sky_t=ts / 10.0, blur=cam.get('blur', 0))
+            fr = self.plate.render(cam, sky_t=ts / 10.0, blur=cam.get('blur', 0), living=self.living, t=ts)
             fr = self.atm.apply(fr, self.plate, cam, ts, lt)
             if self.stat is not None: fr = self.stat.draw(fr, lt, counted(self.stat.text, lt))
         elif self.clip is not None:                 # real footage: its own motion, plus a slow push
@@ -188,7 +217,12 @@ class Shot2:
             ch_, cw_ = c.shape[:2]; z = 1.0 + 0.06 * lt
             w_, h_ = int(cw_ / z), int(ch_ / z); x0, y0 = (cw_ - w_) // 2, (ch_ - h_) // 2
             fr = cv2.resize(c[y0:y0 + h_, x0:x0 + w_], (W, H), interpolation=cv2.INTER_AREA).astype(np.float32)
-        elif self.gfx is not None: fr = E.gfx_frame(self.gfx, lt).astype(np.float32)
+        elif self.gfx is not None:
+            if k in ('map', 'diagram') and self.flight is not None:
+                can, fixed = gfx_canvas(self.gfx, lt)
+                fr = C.map_flight(can, lt, self.flight[0], self.flight[1])
+                for L_, a_ in fixed: fr = E.over(fr, L_, a_)
+            else: fr = E.gfx_frame(self.gfx, lt).astype(np.float32)
         elif k == 'card':
             fr = np.zeros((H, W, 3), np.float32) + 8
             for i, L in enumerate(self.cards): fr = E.over(fr, L, E.ease((lt - 0.08 - 0.12 * i) / 0.12))
@@ -204,13 +238,14 @@ class Title2:
             z = np.load(os.path.join(E.PREP, bg['id'].replace('#', '_') + '.npz'))
             self.plate = C.Plate(z['img'], z['depth'].astype(np.float32), z['target'], bg['grade'], bg['desc'], 7, sky_ok=bool(re.search(EXTERIOR, bg['desc'].lower())))
             self.atm = C.Atmos(self.plate, bg['grade'], bg['desc'], 'photo', 7)
+            self.living = C.Living(self.plate.bg, self.plate.dn, bg['desc'], bg['grade'], self.plate.sky)
         if it['type'] == 'title': self.tt = C.TitleText(E.TITLE[1].upper(), E.TITLE[0], (F_CAP, F_SER), big=True)
         else: self.tt = C.TitleText('   '.join(it['line1'].split()), E.nice_title(it['line2']), (F_CAP, F_SER))
     def frame(self, t_abs):
         it = self.it; ts = t_abs - it['start']; p = ts / it['dur']
         if self.plate is not None:
             cam = C.camera2('dolly_in', p, it['dur'], self.plate.tgt, 7, flat=self.plate.flat)
-            fr = self.plate.render(cam, sky_t=ts / 10, blur=3.5 * (1 - C.sstep((p - 0.55) / 0.45)))
+            fr = self.plate.render(cam, sky_t=ts / 10, blur=3.5 * (1 - C.sstep((p - 0.55) / 0.45)), living=self.living, t=ts)
             fr = self.atm.apply(fr, self.plate, cam, ts, p)
         else: fr = np.zeros((H, W, 3), np.float32) + 8
         return self.tt.draw(fr, ts, it['dur'])
@@ -316,6 +351,10 @@ def video(chs):
 
 # ------------------------------------------------------------------ sound design (stereo)
 import cues as _cues
+MOODS = {'tension': ['Dark Times', 'Ossuary 2 - Turn', 'Anguish'], 'mystery': ['Lightless Dawn', 'Long Note Two', 'Long Note Four', 'Ossuary 1 - A Beginning'],
+         'wonder': ['Echoes of Time v2', 'Eternal Hope', 'Dreams Become Real', 'Lost Frontier'], 'discovery': ['Unwritten Return', 'Long Note One', 'Bittersweet'],
+         'explain': ['Long Note Three', 'Ossuary 6 - Air', 'Ossuary 5 - Rest']}
+MOOD_OF = {'tension': 'tension', 'mystery': 'mystery', 'wonder': 'wonder', 'discovery': 'discovery', 'explain': 'explain'}
 BEDS2 = [('waves.wav', r'\b(sea|harbour|coast|ships?|bay|shore)\b', 0.22), ('wind.wav', r'\b(field|plough|ruins?|site|desert|plain|hill|mound|valley|gorge|today|enclosure|pyramids?|stelae|walls?)\b', 0.16),
          ('fire.wav', r'\b(burning|fire|flames)\b', 0.30), ('rumble.wav', r'\b(burning|fire|eruption|destroy\w*)\b', 0.22),
          ('crowd.wav', r'\b(courtyard|merchants|market|crowd|traders|workers)\b', 0.13), ('room.wav', r'\b(archive|scribes|museum|tablet|statuette|case|seal|portrait|relief|mask|vase)\b', 0.10),
@@ -327,13 +366,31 @@ def sound_design():
     data = E.load(os.path.join(E.B, 'timeline.json')); items = data['items']; D = data['duration']
     shots = [x for x in items if x['type'] == 'shot']; voices = [x for x in items if x['type'] == 'voice']
     chs = sorted({x['chapter'] for x in items if 'chapter' in x})
+    paras_of = {}
+    for x in shots: paras_of.setdefault((x['chapter'], x['para']), []).append(x)
+    used = {}
     cues = []
     for c in chs:
         its = [x for x in items if x.get('chapter') == c and 'dur' in x]; a = min(x['start'] for x in its); b = max(x['start'] + x['dur'] for x in its)
-        tr = _cues.TRACKS.get(c, ['Long Note One']); starts = [v['start'] for v in voices if v['chapter'] == c]
-        bounds = [a] + [min(starts, key=lambda s: abs(s - (a + (b - a) * i / len(tr)))) - 1.0 for i in range(1, len(tr))] + [b]
-        for i, t in enumerate(tr):
-            cues.append({'file': t + '.mp3', 'start': round(bounds[i] - (2.5 if i else 0), 2), 'end': round(bounds[i + 1] + 2.5, 2), 'gain': 0.8, 'fade_in': 3, 'fade_out': 4})
+        # music follows the story: a new cue only where the mood of the narration changes, chosen from that mood's tracks
+        runs = []
+        for (cc, pi), xs in sorted(paras_of.items(), key=lambda kv: kv[1][0]['start']):
+            if cc != c: continue
+            mood = MOOD_OF.get(xs[0]['tone'], 'explain'); s0 = xs[0]['start']
+            if runs and runs[-1][0] == mood: continue
+            runs.append([mood, s0])
+        if not runs: runs = [['explain', a]]
+        runs[0][1] = a
+        merged = []                                  # a mood that lasts under ~40 s stays inside the music already playing
+        for i, (mood, s0) in enumerate(runs):
+            e0 = runs[i + 1][1] if i + 1 < len(runs) else b
+            if merged and (e0 - s0 < 40 or merged[-1][0] == mood): continue
+            merged.append([mood, s0])
+        runs = merged
+        for i, (mood, s0) in enumerate(runs):
+            e0 = runs[i + 1][1] if i + 1 < len(runs) else b
+            lib = MOODS[mood]; pick = lib[used.get(mood, 0) % len(lib)]; used[mood] = used.get(mood, 0) + 1
+            cues.append({'file': pick + '.mp3', 'start': round(s0 - (2.0 if i else 0), 2), 'end': round(e0 + 2.0, 2), 'gain': 0.8, 'fade_in': 2.5 if i else 3, 'fade_out': 3})
     title = [x for x in items if x['type'] == 'title']
     if title: cues.append({'file': 'Despair and Triumph.mp3', 'start': title[0]['start'] - 1.5, 'end': title[0]['start'] + 15, 'gain': 0.95, 'fade_in': 1.0, 'fade_out': 5})
     beds, hits, ducks = [], [], []
@@ -430,3 +487,48 @@ def audio():
     os.makedirs(os.path.join(E.B, 'audio'), exist_ok=True); raw = os.path.join(E.B, 'audio', 'raw.wav'); sf.write(raw, mix, SR)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', str(SR), '-ac', '2', os.path.join(E.B, 'audio', 'mix.wav')], check=True)
     print('audio done (stereo)', f'{D/60:.1f} min')
+
+# ------------------------------------------------------------------ the visual plan, written before the render
+MOVE_WORDS = {'dolly_in': 'dolly in toward the subject (2.5D, perspective)', 'dolly_out': 'dolly out, releasing the scene', 'track': 'lateral tracking shot with parallax',
+              'crane': 'crane move, rising over the scene', 'reveal': 'close on the subject, pulling back to reveal its setting', 'arc': 'diagonal arc toward the subject',
+              'handheld': 'handheld, nervous operator', 'rack': 'rack focus onto the object, slow push', 'scan': 'reading scan across the surface',
+              'explore': 'continuous exploring path: wide, subject, details', 'footage': 'moving footage (its own motion) with a slow push', 'gfx': '3D map flight toward the place'}
+TR_WORDS = {'layered': 'layered dissolve (both pictures keep moving)', 'match': 'subject-matched dissolve', 'depth': 'depth reveal (the distance resolves first)',
+            'whip': 'whip pan', 'mapzoom': 'dive from the map marker into the place', 'thennow': 'then-and-now seam wipe', 'flash': 'flash cut', 'cut': 'hard cut',
+            'dip': 'dip to black', 'dissolve': 'dissolve'}
+def write_plan(chs):
+    data = E.load(os.path.join(E.B, 'timeline.json')); caps = E.load(os.path.join(E.B, 'captions.json')); mp = E.load(os.path.join(E.ROOT, 'music.json'))
+    rv = E.REVIEW
+    def said(a, b): return ' '.join(c[2] for c in caps if c[1] > a + 0.2 and c[0] < b - 0.2)
+    def ts(t): m, s_ = divmod(int(t), 60); return f'{m:02d}:{s_:02d}'
+    rows = ['# Visual plan — shot by shot', '', 'Generated by the engine from the narration (the source of truth) before rendering. The narration is never changed.', '',
+            '| Time | Narration while on screen | Subject | Shot | Asset | Camera | Living picture | Into this shot | Sound | Verification |', '|---|---|---|---|---|---|---|---|---|---|']
+    for x in data['items']:
+        if x.get('chapter') not in chs or x['type'] == 'voice': continue
+        a, b = x['start'], x['start'] + x.get('dur', 0)
+        snd = sorted({c['file'][:-4] for c in mp['sfx'] if (c.get('end') and c['start'] < b and c['end'] > a) or (not c.get('end') and a - 0.5 <= c['start'] < b)})
+        mus = sorted({c['file'][:-4] for c in mp['cues'] if c['start'] < b and c['end'] > a})
+        sound = ', '.join(snd) + ('; music: ' + ', '.join(mus) if mus else '')
+        if x['type'] == 'shot':
+            src = os.path.basename(x.get('src') or x.get('gfx') or x.get('clip') or '') or ('map ' + (x.get('gfx') or x['sid']) if x['kind'] in GFX else '')
+            key = os.path.splitext(os.path.basename(x.get('src', '')))[0]
+            ver = (rv.get(key, {}).get('status', '') + ' — ' + rv.get(key, {}).get('note', '')[:90]) if key in rv else ('map: Natural Earth, labels in text register' if x['kind'] in GFX else '')
+            lab = (' · caption: ' + ' / '.join(x['lt'])) if x.get('lt') else ''
+            liv = ''
+            if x['kind'] in ('still', 'photo', 'vid') and not x.get('clip'):
+                try:                                 # what the engine actually found in this picture
+                    z = np.load(os.path.join(E.PREP, x['id'].replace('#', '_') + '.npz')); d = x.get('desc', '').lower()
+                    P = C.Plate(z['img'], z['depth'].astype(np.float32), z['target'], x['grade'], d, 1, sky_ok=bool(re.search(EXTERIOR, d)))
+                    L = C.Living(P.bg, P.dn, d, x['grade'], P.sky); A = C.Atmos(P, x['grade'], d, x['kind'], 1)
+                    bits = [n for n, v in (('water ripples', L.water), ('flames', L.fire), ('rolling smoke', L.smoke), ('swaying vegetation', L.veg), ('drifting sky', P.sky)) if v is not None]
+                    bits += [n for n, v in (('depth haze', A.haze > 0), ('light shafts', A.rays), ('embers', A.fire), ('dust in the air', A.dust)) if v]
+                    if P.fg is not None: bits.append('foreground layer separated')
+                    liv = ', '.join(bits)
+                except FileNotFoundError: liv = ''
+            if x.get('clip'): liv = 'real motion (clip)'
+            rows.append(f"| {ts(a)}–{ts(b)} | {said(a, b)[:160].replace('|', '/')} | {x.get('desc', '')[:90].replace('|', '/')}{lab} | {x['kind']}, {x.get('size', '')}{', wide-screen (AI reconstruction)' if x.get('lb') else ''} | {src} | {MOVE_WORDS.get(x['move'], x['move'])} | {liv} | {TR_WORDS.get(x['tr'][0], x['tr'][0])} | {sound} | {ver} |")
+        elif x['type'] in ('card', 'title'):
+            rows.append(f"| {ts(a)}–{ts(b)} | (music) | {'Film title' if x['type'] == 'title' else 'Chapter opener: ' + x.get('line1', '') + ' ' + x.get('line2', '')} over {x.get('bg', {}).get('desc', 'black')[:60]} | title | {x.get('bg', {}).get('id', '')} | slow dolly, focus pull | | crossfade | sting / boom | text from film.json and the script |")
+        elif x['type'] == 'overlay':
+            rows.append(f"| {ts(a)}–{ts(b)} | {said(a, b)[:120]} | Statistic over the live picture: {x['desc']} | overlay | | | | appears after the picture arrives | tick | text register |")
+    out = os.path.join(E.ROOT, 'VISUAL_PLAN.md'); open(out, 'w').write('\n'.join(rows) + '\n'); print('wrote', out, len(rows) - 6, 'rows')

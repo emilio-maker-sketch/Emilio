@@ -2,188 +2,148 @@
  "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0",
  "cues": [
   {
-   "file": "Ossuary 1 - A Beginning.mp3",
+   "file": "Unwritten Return.mp3",
    "start": 0.0,
-   "end": 102.49,
+   "end": 101.99,
    "gain": 0.8,
    "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Echoes of Time v2.mp3",
-   "start": 99.99,
-   "end": 166.34,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
+   "fade_out": 3
   },
   {
    "file": "Long Note One.mp3",
-   "start": 161.34,
-   "end": 248.41,
+   "start": 99.99,
+   "end": 125.74,
    "gain": 0.8,
    "fade_in": 3,
-   "fade_out": 4
+   "fade_out": 3
   },
   {
-   "file": "Lost Frontier.mp3",
+   "file": "Echoes of Time v2.mp3",
+   "start": 121.74,
+   "end": 247.91,
+   "gain": 0.8,
+   "fade_in": 2.5,
+   "fade_out": 3
+  },
+  {
+   "file": "Bittersweet.mp3",
    "start": 245.91,
-   "end": 325.19,
+   "end": 415.5,
    "gain": 0.8,
    "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Long Note Two.mp3",
-   "start": 320.19,
-   "end": 416.0,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
+   "fade_out": 3
   },
   {
    "file": "Eternal Hope.mp3",
    "start": 413.5,
-   "end": 508.7,
+   "end": 476.35,
    "gain": 0.8,
    "fade_in": 3,
-   "fade_out": 4
+   "fade_out": 3
   },
   {
    "file": "Unwritten Return.mp3",
-   "start": 503.7,
-   "end": 585.58,
+   "start": 472.35,
+   "end": 585.08,
    "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
+   "fade_in": 2.5,
+   "fade_out": 3
   },
   {
    "file": "Long Note Three.mp3",
    "start": 583.08,
-   "end": 674.25,
+   "end": 762.91,
    "gain": 0.8,
    "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Dreams Become Real.mp3",
-   "start": 669.25,
-   "end": 763.41,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Lightless Dawn.mp3",
-   "start": 760.91,
-   "end": 853.73,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Echoes of Time v2.mp3",
-   "start": 848.73,
-   "end": 924.25,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
+   "fade_out": 3
   },
   {
    "file": "Ossuary 6 - Air.mp3",
-   "start": 921.75,
-   "end": 1022.77,
+   "start": 760.91,
+   "end": 800.62,
    "gain": 0.8,
    "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Long Note Four.mp3",
-   "start": 1017.77,
-   "end": 1106.11,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Bittersweet.mp3",
-   "start": 1103.61,
-   "end": 1195.91,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Long Note One.mp3",
-   "start": 1190.91,
-   "end": 1286.91,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
+   "fade_out": 3
   },
   {
    "file": "Dreams Become Real.mp3",
+   "start": 796.62,
+   "end": 923.75,
+   "gain": 0.8,
+   "fade_in": 2.5,
+   "fade_out": 3
+  },
+  {
+   "file": "Lost Frontier.mp3",
+   "start": 921.75,
+   "end": 990.75,
+   "gain": 0.8,
+   "fade_in": 3,
+   "fade_out": 3
+  },
+  {
+   "file": "Long Note One.mp3",
+   "start": 986.75,
+   "end": 1105.61,
+   "gain": 0.8,
+   "fade_in": 2.5,
+   "fade_out": 3
+  },
+  {
+   "file": "Echoes of Time v2.mp3",
+   "start": 1103.61,
+   "end": 1286.41,
+   "gain": 0.8,
+   "fade_in": 3,
+   "fade_out": 3
+  },
+  {
+   "file": "Bittersweet.mp3",
    "start": 1284.41,
-   "end": 1396.89,
+   "end": 1479.76,
    "gain": 0.8,
    "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Long Note Two.mp3",
-   "start": 1391.89,
-   "end": 1480.26,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Dark Times.mp3",
-   "start": 1477.76,
-   "end": 1585.07,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Ossuary 2 - Turn.mp3",
-   "start": 1580.07,
-   "end": 1669.57,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Despair and Triumph.mp3",
-   "start": 1667.07,
-   "end": 1761.76,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
-  },
-  {
-   "file": "Long Note Three.mp3",
-   "start": 1756.76,
-   "end": 1845.27,
-   "gain": 0.8,
-   "fade_in": 3,
-   "fade_out": 4
+   "fade_out": 3
   },
   {
    "file": "Eternal Hope.mp3",
-   "start": 1842.77,
-   "end": 1877.93,
+   "start": 1477.76,
+   "end": 1542.92,
    "gain": 0.8,
    "fade_in": 3,
-   "fade_out": 4
+   "fade_out": 3
   },
   {
-   "file": "Ossuary 5 - Rest.mp3",
-   "start": 1872.93,
-   "end": 1929.43,
+   "file": "Unwritten Return.mp3",
+   "start": 1538.92,
+   "end": 1669.07,
+   "gain": 0.8,
+   "fade_in": 2.5,
+   "fade_out": 3
+  },
+  {
+   "file": "Dark Times.mp3",
+   "start": 1667.07,
+   "end": 1699.89,
    "gain": 0.8,
    "fade_in": 3,
-   "fade_out": 4
+   "fade_out": 3
+  },
+  {
+   "file": "Long Note One.mp3",
+   "start": 1695.89,
+   "end": 1844.77,
+   "gain": 0.8,
+   "fade_in": 2.5,
+   "fade_out": 3
+  },
+  {
+   "file": "Ossuary 2 - Turn.mp3",
+   "start": 1842.77,
+   "end": 1928.93,
+   "gain": 0.8,
+   "fade_in": 3,
+   "fade_out": 3
   },
   {
    "file": "Despair and Triumph.mp3",

@@ -15,7 +15,7 @@ What it adds over the v1 flat zoom-and-pan:
     over a moving picture, wide-screen bars on AI reconstructions so they are never mistaken for photographs.
   * Film finish: highlight bloom and halation, soft tone curve, vignette and grain.
 """
-import math, zlib
+import math, zlib, re
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -60,6 +60,7 @@ class Plate:
         lo, hi = float(np.percentile(d, 2)), float(np.percentile(d, 98)); spread = max(hi - lo, 1e-3)
         self.flat = (hi - lo) < 0.22                  # a tablet, a painting, a document: one plane, no fake parallax
         dn = np.clip((d - lo) / spread, 0, 1)         # 0 = far, 1 = near
+        self.dn = dn
         self.fg = None; bg = img; bgd = dn
         if not self.flat:
             m = (dn > 0.62).astype(np.uint8)
@@ -123,13 +124,14 @@ class Plate:
             x = cam['cx'] + cam['px'] * dd + (u - W / 2) / s; y = cam['cy'] + cam['py'] * dd + (v - H / 2) / s
         return x.astype(np.float32), y.astype(np.float32)
 
-    def render(self, cam, sky_t=0.0, blur=0.0):
+    def render(self, cam, sky_t=0.0, blur=0.0, living=None, t=0.0):
         """cam: cx, cy (view centre, canvas px), z (zoom), dolly (perspective), px, py (parallax pan, canvas px for the nearest plane)."""
         src = self.bg
         if self.sky is not None:                    # the sky drifts slowly behind everything
             tex, sm = self.sky; shift = sky_t * SW * 0.02
             moved = cv2.warpAffine(tex, np.array([[1, 0, -shift], [0, 1, 0]], np.float32), (SW, SH), borderMode=cv2.BORDER_REFLECT)
             a = (sm.astype(np.float32) / 255)[..., None]; src = (src * (1 - a) + moved * a).astype(np.uint8)
+        if living is not None: src = living.apply(src, t)
         x4, y4 = self._maps(cam)
         mx = cv2.resize(x4, (W, H), interpolation=cv2.INTER_LINEAR); my = cv2.resize(y4, (W, H), interpolation=cv2.INTER_LINEAR)
         out = cv2.remap(src, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
@@ -292,6 +294,11 @@ def transition2(A, B, p, kind, seed, Bdep=None, info=None):
         if e < 0.7: Bw = cv2.GaussianBlur(Bw, (0, 0), 0.3 + 8 * (1 - e / 0.7))
         k = sstep((p - 0.35) / 0.4)
         return Aw * (1 - k) + Bw * k
+    if kind == 'thennow':                           # a lit seam sweeps across: the past on one side, the place today on the other
+        xl = W * (1.08 - 1.16 * e); m = np.clip((_U - xl) / 30, 0, 1)[..., None]
+        out = A * m + B * (1 - m)
+        glow = np.exp(-((_U - xl) / 18) ** 2) * math.sin(math.pi * p)
+        return out + glow[..., None] * np.array([255, 214, 150], np.float32) * 0.9
     if kind == 'flash':
         mix = A * (1 - e) + B * e; k = math.sin(math.pi * p) ** 2
         return mix + k * 190 * np.array([1.0, 0.9, 0.75], np.float32)
@@ -408,3 +415,98 @@ class TitleText:
             band = np.exp(-((_U - (cx - self.n.shape[1] / 2 + sw * self.n.shape[1])) / 90) ** 2) * np.exp(-((_V - (y + self.n.shape[0] / 2 - 22)) / 70) ** 2)
             a = a + (band * 60 * fin)[..., None] * np.array([1.0, 0.92, 0.75], np.float32)
         return a
+
+# ------------------------------------------------------------------ living pictures (region simulation)
+class Living:
+    """Makes the parts of a picture that move in life move: water ripples and glints, flames flicker and climb,
+    smoke rolls, vegetation sways. Regions are found from colour, depth and the shot description, and only animated
+    when the description says they are there (a blue wall is not the sea)."""
+    def __init__(self, img, dn, desc, grade, sky=None):
+        d = (desc or '').lower(); f = img.astype(np.float32) / 255; r, g, b = f[..., 0], f[..., 1], f[..., 2]
+        hsv = cv2.cvtColor(img, cv2.COLOR_RGB2HSV).astype(np.float32); S, V = hsv[..., 1] / 255, hsv[..., 2] / 255
+        skym = (sky[1].astype(np.float32) / 255) if sky is not None else 0
+        def keep(m, min_area):
+            m = cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+            n, lab, st, _ = cv2.connectedComponentsWithStats(m); out = np.zeros(m.shape, np.float32)
+            for i in range(1, n):
+                if st[i, cv2.CC_STAT_AREA] > min_area * m.size: out[lab == i] = 1
+            return out
+        self.water = self.fire = self.smoke = self.veg = None
+        if re.search(r'\b(sea|harbour|bay|river|nile|coast|lake|lagoon|shore|ships?)\b', d) or grade == 'sea':
+            m = keep((b > r + 0.06) & (b >= g - 0.06) & (S > 0.22) & (V > 0.18), 0.01)
+            m = m * (1 - skym) if np.ndim(skym) else m
+            if m.mean() > 0.02: self.water = cv2.GaussianBlur(m, (0, 0), 3)
+        if re.search(r'\b(burning|fire|flames|blaze)\b', d) or grade == 'fire':
+            m = ((r > 0.72) & (r - g > 0.10) & (g > b + 0.02) & (V > 0.7)).astype(np.float32)
+            if m.mean() > 0.003: self.fire = cv2.GaussianBlur(cv2.dilate(m, np.ones((9, 9), np.uint8)), (0, 0), 4)
+            gg = cv2.cvtColor(img, cv2.COLOR_RGB2GRAY).astype(np.float32) / 255
+            tex = cv2.GaussianBlur(np.abs(cv2.Laplacian(gg, cv2.CV_32F)), (0, 0), 5)
+            sm = (S < 0.35) & (V > 0.08) & (V < 0.6) & (tex < 0.02) & (dn < 0.45) & (np.arange(img.shape[0])[:, None] < img.shape[0] * 0.5)
+            sm = keep(sm, 0.01)
+            if sm.mean() > 0.03: self.smoke = cv2.GaussianBlur(sm, (0, 0), 12)
+        if re.search(r'\b(field|grass|garden|forest|trees?|reeds|palms?|savanna|meadow|ruins|site)\b', d):
+            m = keep((g > r + 0.02) & (g > b + 0.04) & (S > 0.2) & (dn > 0.25), 0.004)
+            if m.mean() > 0.01: self.veg = cv2.GaussianBlur(m, (0, 0), 4) * np.clip(dn, 0, 1)
+        self.any = any(x is not None for x in (self.water, self.fire, self.smoke, self.veg))
+        if self.any:
+            q = lambda m: cv2.resize(m, (img.shape[1] // 4, img.shape[0] // 4)) if m is not None else None
+            self.q = {k: q(getattr(self, k)) for k in ('water', 'fire', 'smoke', 'veg')}
+            h4, w4 = img.shape[0] // 4, img.shape[1] // 4
+            self.yy, self.xx = np.mgrid[0:h4, 0:w4].astype(np.float32)
+            self.dn4 = cv2.resize(dn.astype(np.float32), (w4, h4))
+        self.shape = img.shape
+
+    def apply(self, src, t):
+        if not self.any: return src
+        x, y = self.xx, self.yy; dx = np.zeros_like(x); dy = np.zeros_like(x); q = self.q
+        if q['water'] is not None:                   # swell and ripples, larger close to the camera
+            amp = (0.6 + 1.4 * self.dn4) * q['water']
+            dx += amp * (0.6 * np.sin(0.21 * x + 1.3 * t + 0.8 * np.sin(0.11 * y + 0.7 * t)) + 0.4 * np.sin(0.37 * x - 2.1 * t))
+            dy += amp * (0.8 * np.sin(0.43 * y - 1.7 * t + 0.5 * np.sin(0.09 * x + t)) + 0.3 * np.sin(0.61 * y + 2.9 * t))
+        if q['fire'] is not None:                    # flames lick upward and flicker sideways
+            dy += q['fire'] * (1.6 + 1.2 * np.sin(0.5 * y + 7.3 * t + np.sin(0.3 * x))) * -1.0
+            dx += q['fire'] * 1.4 * np.sin(0.4 * y - 6.1 * t + 0.2 * x)
+        if q['smoke'] is not None:                   # smoke rolls slowly upward and drifts
+            dx += q['smoke'] * (3.0 * np.sin(0.05 * y - 0.35 * t + np.sin(0.04 * x + 0.2 * t)) + 1.6 * t)
+            dy += q['smoke'] * (2.5 * np.sin(0.06 * x + 0.3 * t) + 1.2 * t)
+        if q['veg'] is not None:                     # wind through grass and leaves
+            dx += q['veg'] * 0.9 * np.sin(1.6 * t + 0.05 * x + 0.03 * y) * (0.5 + 0.5 * np.sin(0.4 * t + 0.01 * x))
+        H_, W_ = self.shape[:2]
+        mx = cv2.resize(x * 4 + 2 + dx * 4, (W_, H_)); my = cv2.resize(y * 4 + 2 + dy * 4, (W_, H_))
+        out = cv2.remap(src, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+        if q['fire'] is not None:
+            fl = cv2.resize(q['fire'], (W_, H_)) * (0.14 * np.sin(9.1 * t) + 0.09 * np.sin(13.7 * t + 1) + 0.06)
+            out *= (1 + fl)[..., None]; out *= 1 + 0.025 * math.sin(7.7 * t) * math.sin(3.1 * t + 2)
+        if q['water'] is not None:                   # moving sparkles where the light hits the water
+            sp = np.clip((np.sin(0.9 * x + 3.1 * t) * np.sin(0.7 * y - 2.3 * t + 0.4 * x) - 0.86) * 7, 0, 1) * q['water'] * (0.3 + self.dn4)
+            out += cv2.resize(sp, (W_, H_))[..., None] * np.array([90, 88, 80], np.float32)
+        return np.clip(out, 0, 255).astype(np.uint8)
+
+# ------------------------------------------------------------------ 3D map flight
+def find_marker(canvas):
+    """The gold location dot(s) the map generator draws."""
+    c = canvas.astype(np.int16); m = (np.abs(c[..., 0] - 176) < 34) & (np.abs(c[..., 1] - 132) < 30) & (np.abs(c[..., 2] - 52) < 30)
+    n, lab, st, cen = cv2.connectedComponentsWithStats(m.astype(np.uint8))
+    pts = [(cen[i][0] / canvas.shape[1], cen[i][1] / canvas.shape[0]) for i in range(1, n) if 30 < st[i, cv2.CC_STAT_AREA] < 4000
+           and 0.6 < st[i, cv2.CC_STAT_WIDTH] / max(1, st[i, cv2.CC_STAT_HEIGHT]) < 1.6]
+    return pts
+
+def map_flight(canvas, p, target, many=False):
+    """Fly over the map: begin tilted toward the horizon, high and wide, then descend and level out over the place."""
+    Hc, Wc = canvas.shape[:2]; e = glide(p); tilt = 1 - sstep((p - 0.25) / 0.6)
+    tx, ty = target[0] * Wc, target[1] * Hc
+    if many: half_w = lerp_(0.62, 0.42, e) * Wc
+    else: half_w = lerp_(0.62, 0.20, e) * Wc
+    half_h = half_w * H / W
+    cx = lerp_(Wc / 2, tx, e * (0.6 if many else 1.0)); cy = lerp_(Hc / 2 + Hc * 0.08, ty, e * (0.6 if many else 1.0))
+    far = 1 + 0.65 * tilt                        # the far (top) edge of the view covers more ground
+    up = half_h * (1 + 0.5 * tilt)
+    src = np.float32([[cx - half_w * far, cy - up], [cx + half_w * far, cy - up], [cx + half_w, cy + half_h], [cx - half_w, cy + half_h]])
+    dst = np.float32([[0, 0], [W, 0], [W, H], [0, H]])
+    M = cv2.getPerspectiveTransform(src, dst)
+    out = cv2.warpPerspective(canvas, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+    if tilt > 0.02:                              # haze toward the horizon
+        hz = np.clip(1 - _V / (H * 0.45), 0, 1) ** 1.6 * 0.55 * tilt
+        out = out * (1 - hz[..., None]) + np.array([214, 204, 182], np.float32) * hz[..., None]
+    return out
+def lerp_(a, b, t): return a + (b - a) * t

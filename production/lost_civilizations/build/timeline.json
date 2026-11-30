@@ -517,8 +517,8 @@
    ],
    "move": "footage",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "wonder",
    "anchored": false,
@@ -683,8 +683,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    1.6
+    "layered",
+    1.1
    ],
    "tone": "explain",
    "anchored": false,
@@ -717,7 +717,7 @@
    "move": "dolly_in",
    "tr": [
     "match",
-    1.6
+    0.8
    ],
    "tone": "explain",
    "anchored": true,
@@ -903,8 +903,8 @@
    ],
    "move": "reveal",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "discovery",
    "anchored": false,
@@ -1031,8 +1031,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    1.6
+    "layered",
+    1.1
    ],
    "tone": "discovery",
    "anchored": false,
@@ -1182,8 +1182,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "wonder",
    "anchored": false,
@@ -1209,8 +1209,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "discovery",
    "anchored": false,
@@ -1905,8 +1905,8 @@
    ],
    "move": "track",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "explain",
    "anchored": false,
@@ -1932,8 +1932,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "explain",
    "anchored": false,
@@ -1964,8 +1964,8 @@
    ],
    "move": "footage",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "wonder",
    "anchored": false,
@@ -2524,8 +2524,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "explain",
    "anchored": false,
@@ -2560,8 +2560,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "explain",
    "anchored": false,
@@ -2786,8 +2786,8 @@
    ],
    "move": "scan",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "wonder",
    "anchored": false,
@@ -2881,8 +2881,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "mystery",
    "anchored": false,
@@ -2908,8 +2908,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3023,8 +3023,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3050,8 +3050,8 @@
    ],
    "move": "track",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "explain",
    "anchored": false,
@@ -3174,8 +3174,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "wonder",
    "anchored": false,
@@ -3201,8 +3201,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "wonder",
    "anchored": false,
@@ -3358,7 +3358,7 @@
    "move": "reveal",
    "tr": [
     "match",
-    1.6
+    0.8
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3385,7 +3385,7 @@
    "move": "dolly_in",
    "tr": [
     "match",
-    1.6
+    0.8
    ],
    "tone": "discovery",
    "anchored": false,
@@ -3411,8 +3411,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "mystery",
    "anchored": false,
@@ -3485,8 +3485,8 @@
    ],
    "move": "rack",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "explain",
    "anchored": false,
@@ -3522,8 +3522,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "explain",
    "anchored": false,
@@ -3549,8 +3549,8 @@
    ],
    "move": "rack",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "explain",
    "anchored": false,
@@ -4019,8 +4019,8 @@
    ],
    "move": "footage",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4052,8 +4052,8 @@
    ],
    "move": "arc",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4110,8 +4110,8 @@
    ],
    "move": "dolly_in",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4137,8 +4137,8 @@
    ],
    "move": "reveal",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "discovery",
    "anchored": false,
@@ -4197,8 +4197,8 @@
    ],
    "move": "reveal",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "discovery",
    "anchored": false,
@@ -4224,8 +4224,8 @@
    ],
    "move": "explore",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4270,8 +4270,8 @@
    ],
    "move": "dolly_out",
    "tr": [
-    "match",
-    1.6
+    "layered",
+    1.4
    ],
    "tone": "wonder",
    "anchored": false,
@@ -4660,8 +4660,8 @@
    ],
    "move": "rack",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "mystery",
    "anchored": false,
@@ -4725,8 +4725,8 @@
    ],
    "move": "handheld",
    "tr": [
-    "match",
-    1.6
+    "thennow",
+    2.2
    ],
    "tone": "tension",
    "anchored": false,
