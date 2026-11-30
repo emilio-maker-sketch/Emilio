@@ -12,16 +12,12 @@
    "kind": "still",
    "size": "WS",
    "grade": "dawn",
-   "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn",
+   "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn, 1928",
    "beat": 0,
    "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_00-01-0.png",
    "focus": [
     0.6,
     0.5
-   ],
-   "lt": [
-    "A farmer's plough, 1928",
-    "an AI reconstruction"
    ],
    "move": "footage",
    "tr": [
@@ -57,10 +53,6 @@
     0.5,
     0.7
    ],
-   "lt": [
-    "Minet el-Beida, 1928",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -78,26 +70,23 @@
    "chapter": "00_cold_open",
    "para": 0,
    "start": 8.654,
-   "dur": 9.578,
-   "kind": "photo",
+   "dur": 3.812,
+   "kind": "footage",
    "size": "MS",
-   "grade": "neutral",
-   "desc": "A corbelled stone tomb at Ras Shamra, Ugarit",
+   "grade": "warm",
+   "desc": "Labourers levering up a cut-stone slab to reveal steps down into a stone-built tomb, 1928",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-00-1.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_tomb_slab.mp4",
    "focus": [
     0.5,
     0.5
    ],
-   "lt": [
-    "A stone tomb at Ugarit",
-    "today"
-   ],
-   "move": "reveal",
+   "move": "footage",
    "tr": [
     "cut",
     0.0
    ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_tomb_slab.mp4",
    "tone": "discovery",
    "anchored": true,
    "lb": 0
@@ -116,33 +105,61 @@
   },
   {
    "type": "shot",
+   "id": "00-00-3",
+   "sid": "00-00-3",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 12.466,
+   "dur": 5.766,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "Pottery and bronze objects in the dust of a stone tomb chamber, lit by a beam of daylight",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_tomb_pottery.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_tomb_pottery.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
    "id": "00-01-0",
    "sid": "00-01-0",
    "chapter": "00_cold_open",
    "para": 1,
    "start": 18.232,
-   "dur": 7.057,
+   "dur": 3.233,
    "kind": "photo",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "The excavated ruins of Ugarit at Ras Shamra, Syria",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A corbelled stone tomb at Ras Shamra, Ugarit",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-ugarit-site.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-00-1.jpg",
    "focus": [
     0.5,
-    0.45
+    0.5
    ],
    "lt": [
-    "Ras Shamra, Syria",
+    "A tomb at Ugarit",
     "today"
    ],
-   "move": "crane",
+   "move": "track",
    "tr": [
     "cut",
     0.0
    ],
    "tone": "mystery",
-   "anchored": true,
+   "anchored": false,
    "lb": 0
   },
   {
@@ -157,20 +174,48 @@
    "sid": "00-01-1",
    "chapter": "00_cold_open",
    "para": 1,
-   "start": 25.289,
-   "dur": 10.293,
+   "start": 21.465,
+   "dur": 2.081,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "dawn",
+   "desc": "Aerial push toward a low grassy mound near the Syrian coast at dawn",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_mound.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_mound.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-01-2",
+   "sid": "00-01-2",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 23.546,
+   "dur": 1.743,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
-   "desc": "The royal palace of Ugarit, its stone walls and courtyards",
+   "desc": "The excavated ruins of Ugarit at Ras Shamra, Syria",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-ugarit-palace.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-ugarit-site.jpg",
    "focus": [
-    0.55,
+    0.5,
     0.45
    ],
    "lt": [
-    "The royal palace of Ugarit",
+    "Ras Shamra, Syria",
     "today"
    ],
    "move": "dolly_in",
@@ -178,6 +223,63 @@
     "cut",
     0.0
    ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-01-3",
+   "sid": "00-01-3",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 25.289,
+   "dur": 2.582,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "Aerial view of a wealthy Late Bronze Age Levantine city with its royal palace, about 1300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_city_aerial.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_city_aerial.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-01-4",
+   "sid": "00-01-4",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 27.871,
+   "dur": 1.647,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "ash",
+   "desc": "Flames consuming the wooden roof beams of a stone house at night",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_roof_fire.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 1.4,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_roof_fire.mp4",
    "tone": "mystery",
    "anchored": true,
    "lb": 0
@@ -195,21 +297,49 @@
   },
   {
    "type": "shot",
+   "id": "00-01-5",
+   "sid": "00-01-5",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 29.518,
+   "dur": 6.064,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_00-00-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-00-0.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
    "id": "00-02-0",
    "sid": "00-02-0",
    "chapter": "00_cold_open",
    "para": 2,
    "start": 35.582,
-   "dur": 9.652,
+   "dur": 2.271,
    "kind": "photo",
-   "size": "EWS",
+   "size": "WS",
    "grade": "warm",
-   "desc": "The Treasury at Petra seen from the narrow gorge of the Siq",
+   "desc": "The King's Gate at Hattusa, capital of the Hittites",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-01-1.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-hattusa-kingsgate.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.45,
+    0.55
    ],
    "move": "track",
    "tr": [
@@ -217,7 +347,7 @@
     0.0
    ],
    "tone": "discovery",
-   "anchored": true,
+   "anchored": false,
    "lb": 0
   },
   {
@@ -232,8 +362,98 @@
    "sid": "00-02-1",
    "chapter": "00_cold_open",
    "para": 2,
+   "start": 37.853,
+   "dur": 4.515,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "A traveller in Arab dress walking with a guide through the narrow sandstone gorge of the Siq, 1812",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_siq_1812.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_siq_1812.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-2",
+   "sid": "00-02-2",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 42.368,
+   "dur": 2.866,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "The Treasury at Petra seen from the narrow gorge of the Siq",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-01-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Petra",
+    "Jordan, today"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-3",
+   "sid": "00-02-3",
+   "chapter": "00_cold_open",
+   "para": 2,
    "start": 45.234,
-   "dur": 5.751,
+   "dur": 2.222,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Brick walls of Mohenjo-daro during the excavations of 1924",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-mohenjo1924.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Mohenjo-daro",
+    "excavation photograph, 1924"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-4",
+   "sid": "00-02-4",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 47.456,
+   "dur": 3.529,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -259,12 +479,41 @@
   },
   {
    "type": "shot",
-   "id": "00-02-2",
-   "sid": "00-02-2",
+   "id": "00-02-5",
+   "sid": "00-02-5",
    "chapter": "00_cold_open",
    "para": 2,
    "start": 50.985,
-   "dur": 7.943,
+   "dur": 5.286,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 1.9,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-6",
+   "sid": "00-02-6",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 56.271,
+   "dur": 2.657,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -274,6 +523,10 @@
    "focus": [
     0.5,
     0.5
+   ],
+   "lt": [
+    "Troy",
+    "Hisarlik, Turkey, today"
    ],
    "move": "reveal",
    "tr": [
@@ -291,18 +544,18 @@
    "chapter": "00_cold_open",
    "para": 3,
    "start": 58.928,
-   "dur": 11.148,
+   "dur": 4.648,
    "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "Clay tablets with cuneiform writing in a museum case",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Excavated walls of the Minoan palace at Knossos, Crete",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/00-00-2.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-knossos.jpg",
    "focus": [
-    0.5,
-    0.4
+    0.6,
+    0.45
    ],
-   "move": "scan",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -319,21 +572,58 @@
   },
   {
    "type": "shot",
+   "id": "00-03-1",
+   "sid": "00-03-1",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 63.576,
+   "dur": 3.185,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A Sumerian clay tablet written in cuneiform",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-sumer-tablet.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
    "id": "00-03-2",
    "sid": "00-03-2",
    "chapter": "00_cold_open",
    "para": 3,
-   "start": 70.076,
-   "dur": 4.879,
+   "start": 66.761,
+   "dur": 3.315,
    "kind": "photo",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "The conical tower inside the Great Enclosure, Great Zimbabwe",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "An Indus seal with an elephant and a line of Indus script",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-zim-tower.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-indus-elephant.jpg",
+   "crop": [
+    0.5,
+    0.12,
+    1.0,
+    0.95
+   ],
    "focus": [
-    0.45,
-    0.62
+    0.78,
+    0.4
+   ],
+   "lt": [
+    "An Indus seal",
+    "its script is still undeciphered"
    ],
    "move": "dolly_in",
    "tr": [
@@ -350,8 +640,39 @@
    "sid": "00-03-3",
    "chapter": "00_cold_open",
    "para": 3,
+   "start": 70.076,
+   "dur": 4.879,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The conical tower inside the Great Enclosure, Great Zimbabwe",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-zim-tower.jpg",
+   "focus": [
+    0.45,
+    0.62
+   ],
+   "lt": [
+    "Great Zimbabwe",
+    "today"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-4",
+   "sid": "00-03-4",
+   "chapter": "00_cold_open",
+   "para": 3,
    "start": 74.955,
-   "dur": 7.651,
+   "dur": 4.584,
    "kind": "still",
    "size": "EWS",
    "grade": "dusk",
@@ -362,16 +683,40 @@
     0.5,
     0.5
    ],
-   "lt": [
-    "A forgotten city",
-    "an AI image"
-   ],
+   "clip_in": 5.0,
    "move": "footage",
    "tr": [
-    "dissolve",
-    0.9
+    "cut",
+    0.0
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-00-0.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-5",
+   "sid": "00-03-5",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 79.539,
+   "dur": 3.067,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Brick walls of Mohenjo-daro during the excavations of 1924",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-mohenjo1924.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
    "tone": "discovery",
    "anchored": true,
    "lb": 0
@@ -382,12 +727,12 @@
    "dur": 7.5,
    "chapter": "00_cold_open",
    "bg": {
-    "id": "00-03-3",
-    "grade": "dusk",
-    "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk",
-    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-00-0.mp4",
-    "clip_from": 74.955,
-    "clip_dur": 9.051
+    "id": "00-03-5",
+    "grade": "neutral",
+    "desc": "Brick walls of Mohenjo-daro during the excavations of 1924",
+    "clip": null,
+    "clip_from": 79.539,
+    "clip_dur": 4.067
    }
   },
   {
@@ -397,7 +742,7 @@
    "chapter": "00_cold_open",
    "para": 4,
    "start": 90.106,
-   "dur": 9.881,
+   "dur": 4.027,
    "kind": "map",
    "size": "MAP",
    "grade": "map",
@@ -420,6 +765,35 @@
    "chapter": "00_cold_open"
   },
   {
+   "type": "shot",
+   "id": "00-04-2",
+   "sid": "00-04-2",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 94.133,
+   "dur": 5.854,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn, 1928",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_00-01-0.png",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "clip_in": 2.5,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-01-0.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
    "type": "card",
    "start": 99.987,
    "dur": 9.0,
@@ -427,12 +801,12 @@
    "line2": "UGARIT",
    "chapter": "01_ugarit",
    "bg": {
-    "id": "01-02-0",
+    "id": "01-01-1",
     "grade": "sea",
     "desc": "A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC",
     "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-0.mp4",
-    "clip_from": 141.032,
-    "clip_dur": 10.878
+    "clip_from": 130.233,
+    "clip_dur": 3.9210000000000003
    }
   },
   {
@@ -442,13 +816,13 @@
    "chapter": "01_ugarit",
    "para": 0,
    "start": 108.587,
-   "dur": 10.928,
+   "dur": 7.754,
    "kind": "map",
    "size": "MAP",
    "grade": "map",
    "desc": "Ugarit on the Syrian coast, opposite Cyprus",
    "beat": 0,
-   "gfx": "01-00-2",
+   "gfx": "ug_loc",
    "move": "gfx",
    "tr": [
     "dissolve",
@@ -456,7 +830,11 @@
    ],
    "tone": "discovery",
    "anchored": false,
-   "lb": 0
+   "lb": 0,
+   "times": {
+    "French archaeologists": 5.651,
+    "The farmer's find": 4.0
+   }
   },
   {
    "type": "voice",
@@ -470,8 +848,37 @@
    "sid": "01-00-1",
    "chapter": "01_ugarit",
    "para": 0,
+   "start": 116.341,
+   "dur": 3.174,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Archaeologists in sun helmets directing workers on an excavation by the Syrian coast, 1929",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_dig_1929.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 2.6,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_dig_1929.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-00-2",
+   "sid": "01-00-2",
+   "chapter": "01_ugarit",
+   "para": 0,
    "start": 119.515,
-   "dur": 7.226,
+   "dur": 4.452,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -482,11 +889,43 @@
     0.5,
     0.5
    ],
-   "move": "track",
+   "lt": [
+    "Ras Shamra",
+    "Syria, today"
+   ],
+   "move": "dolly_in",
    "tr": [
-    "dissolve",
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-00-3",
+   "sid": "01-00-3",
+   "chapter": "01_ugarit",
+   "para": 0,
+   "start": 123.967,
+   "dur": 2.774,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "Wild fennel in flower swaying on a hillside above the Mediterranean",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_fennel.mp4",
+   "focus": [
+    0.5,
     0.5
    ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_fennel.mp4",
    "tone": "discovery",
    "anchored": true,
    "lb": 0
@@ -498,7 +937,7 @@
    "chapter": "01_ugarit",
    "para": 1,
    "start": 126.741,
-   "dur": 14.291,
+   "dur": 3.492,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -509,7 +948,11 @@
     0.5,
     0.5
    ],
-   "move": "explore",
+   "lt": [
+    "Ugarit",
+    "Ras Shamra, today"
+   ],
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -525,25 +968,13 @@
    "chapter": "01_ugarit"
   },
   {
+   "type": "shot",
+   "id": "01-01-1",
+   "sid": "01-01-1",
    "chapter": "01_ugarit",
    "para": 1,
-   "at": "It had been a wealthy port",
-   "dur": 8.0,
-   "kind": "context",
-   "text": "The Egyptian letters are the Amarna letters, royal correspondence of the 14th century BC; some were written by the king of Ugarit.",
-   "source": "W. Moran, The Amarna Letters (1992); M. Yon (2006)",
-   "type": "overlay",
-   "id": "ov-01-1-context",
-   "start": 130.253
-  },
-  {
-   "type": "shot",
-   "id": "01-02-0",
-   "sid": "01-02-0",
-   "chapter": "01_ugarit",
-   "para": 2,
-   "start": 141.032,
-   "dur": 8.678,
+   "start": 130.233,
+   "dur": 1.721,
    "kind": "vid",
    "size": "EWS",
    "grade": "sea",
@@ -554,19 +985,114 @@
     0.5,
     0.5
    ],
-   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-0.mp4",
-   "lt": [
-    "Ugarit's harbour",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "cut",
     0.0
    ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-0.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-01-2",
+   "sid": "01-01-2",
+   "chapter": "01_ugarit",
+   "para": 1,
+   "start": 131.954,
+   "dur": 3.195,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "An Amarna letter: a clay tablet in Akkadian cuneiform sent to the king of Egypt",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-amarna.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "An Amarna letter",
+    "Egypt, 14th century BC"
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "chapter": "01_ugarit",
+   "para": 1,
+   "at": "and its name was known",
+   "dur": 4.4,
+   "kind": "context",
+   "text": "The Egyptian letters are the Amarna letters, royal correspondence of the 14th century BC; some were written by the king of Ugarit.",
+   "source": "W. Moran, The Amarna Letters (1992); M. Yon (2006)",
+   "type": "overlay",
+   "id": "ov-01-1-context",
+   "start": 131.974
+  },
+  {
+   "type": "shot",
+   "id": "01-01-3",
+   "sid": "01-01-3",
+   "chapter": "01_ugarit",
+   "para": 1,
+   "start": 135.149,
+   "dur": 5.883,
+   "kind": "diagram",
+   "size": "TL",
+   "grade": "map",
+   "desc": "Timeline: Ugarit destroyed about 1185 BC, rediscovered 1928",
+   "beat": 0,
+   "gfx": "ug_forgotten",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "three thousand years": 3.193,
+    "forgotten for more": 1.718
+   }
+  },
+  {
+   "type": "shot",
+   "id": "01-02-0",
+   "sid": "01-02-0",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 141.032,
+   "dur": 7.512,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Ugarit between the Hittite empire, Egypt and Mesopotamia, with sea links to Cyprus, Crete and Egypt",
+   "beat": 0,
+   "gfx": "ug_trade1",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
    "tone": "wonder",
    "anchored": false,
-   "lb": 0
+   "lb": 0,
+   "times": {
+    "Egypt came": 6.584,
+    "between empires": 3.164,
+    "Ships from Cyprus": 4.684,
+    "Crete": 5.929
+   }
   },
   {
    "type": "voice",
@@ -580,8 +1106,125 @@
    "sid": "01-02-1",
    "chapter": "01_ugarit",
    "para": 2,
-   "start": 149.71,
-   "dur": 9.018,
+   "start": 148.544,
+   "dur": 1.6,
+   "kind": "vid",
+   "size": "EWS",
+   "grade": "sea",
+   "desc": "A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-02-0.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 4.5,
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-0.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-02-2",
+   "sid": "01-02-2",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 150.144,
+   "dur": 2.74,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "A donkey caravan with jars and bundles approaching a walled city gate, about 1300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_caravan.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_caravan.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-02-3",
+   "sid": "01-02-3",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 152.884,
+   "dur": 5.844,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Ugarit's tribute to the Hittite king and its letters to Egypt, Cyprus and Mesopotamia",
+   "beat": 0,
+   "gfx": "ug_trade2",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "wrote to everyone": 4.413,
+    "Hittite king": 2.071,
+    "sent tribute": 0.77,
+    "traded with Egypt": 2.982
+   }
+  },
+  {
+   "type": "shot",
+   "id": "01-02-4",
+   "sid": "01-02-4",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 158.728,
+   "dur": 4.87,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The entrance to the royal palace of Ugarit",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-02-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "The royal palace",
+    "Ugarit, today"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-02-5",
+   "sid": "01-02-5",
+   "chapter": "01_ugarit",
+   "para": 2,
+   "start": 163.598,
+   "dur": 1.6,
    "kind": "still",
    "size": "MS",
    "grade": "gold",
@@ -604,39 +1247,12 @@
   },
   {
    "type": "shot",
-   "id": "01-02-2",
-   "sid": "01-02-2",
+   "id": "01-02-6",
+   "sid": "01-02-6",
    "chapter": "01_ugarit",
    "para": 2,
-   "start": 158.728,
-   "dur": 5.625,
-   "kind": "photo",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "The entrance to the royal palace of Ugarit",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-02-1.jpg",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "move": "dolly_in",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "wonder",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
-   "id": "01-02-3",
-   "sid": "01-02-3",
-   "chapter": "01_ugarit",
-   "para": 2,
-   "start": 164.353,
-   "dur": 2.892,
+   "start": 165.198,
+   "dur": 2.047,
    "kind": "still",
    "size": "MS",
    "grade": "gold",
@@ -664,18 +1280,22 @@
    "chapter": "01_ugarit",
    "para": 3,
    "start": 167.245,
-   "dur": 26.62700000000001,
+   "dur": 5.418,
    "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "A clay tablet from Ugarit in the Louvre",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The royal palace of Ugarit, its stone walls and courtyards",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-03-2.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-ugarit-palace.jpg",
    "focus": [
-    0.5,
-    0.5
+    0.55,
+    0.45
    ],
-   "move": "explore",
+   "lt": [
+    "The palace archives",
+    "Ugarit, today"
+   ],
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -691,13 +1311,134 @@
    "chapter": "01_ugarit"
   },
   {
-   "type": "overlay",
-   "kind": "stat",
+   "type": "shot",
    "id": "01-03-1",
+   "sid": "01-03-1",
    "chapter": "01_ugarit",
-   "start": 184.316,
-   "dur": 9.556,
-   "desc": "30 :: letters in the Ugaritic cuneiform alphabet"
+   "para": 3,
+   "start": 172.663,
+   "dur": 3.241,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "An archaeologist's hands lifting a baked clay tablet with cuneiform signs out of burnt earth",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-03-2",
+   "sid": "01-03-2",
+   "chapter": "01_ugarit",
+   "para": 3,
+   "start": 175.904,
+   "dur": 3.225,
+   "kind": "diagram",
+   "size": "GFX",
+   "grade": "map",
+   "desc": "Languages found in the tablets of Ugarit",
+   "beat": 0,
+   "gfx": "ug_langs",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {}
+  },
+  {
+   "type": "shot",
+   "id": "01-03-3",
+   "sid": "01-03-3",
+   "chapter": "01_ugarit",
+   "para": 3,
+   "start": 179.129,
+   "dur": 7.615,
+   "kind": "diagram",
+   "size": "GFX",
+   "grade": "map",
+   "desc": "The thirty signs of the Ugaritic alphabet",
+   "beat": 0,
+   "gfx": "ug_alpha1",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "wedge-shaped": 3.26
+   }
+  },
+  {
+   "type": "shot",
+   "id": "01-03-4",
+   "sid": "01-03-4",
+   "chapter": "01_ugarit",
+   "para": 3,
+   "start": 186.744,
+   "dur": 4.21,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "A scholar studying a cuneiform tablet with a magnifying glass by lamplight, about 1930",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_scholar.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-03-5",
+   "sid": "01-03-5",
+   "chapter": "01_ugarit",
+   "para": 3,
+   "start": 190.954,
+   "dur": 2.918,
+   "kind": "diagram",
+   "size": "GFX",
+   "grade": "map",
+   "desc": "The Ugaritic alphabet with the Latin values of its signs",
+   "beat": 0,
+   "gfx": "ug_alpha2",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0,
+   "times": {}
   },
   {
    "type": "shot",
@@ -706,7 +1447,75 @@
    "chapter": "01_ugarit",
    "para": 4,
    "start": 193.872,
-   "dur": 13.082,
+   "dur": 2.835,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A clay tablet from Ugarit in the Louvre",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-03-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "A tablet from Ugarit",
+    "Louvre, Paris"
+   ],
+   "move": "rack",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 194.472,
+   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/04.wav",
+   "chapter": "01_ugarit"
+  },
+  {
+   "type": "shot",
+   "id": "01-04-1",
+   "sid": "01-04-1",
+   "chapter": "01_ugarit",
+   "para": 4,
+   "start": 196.707,
+   "dur": 1.846,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Bronze statuette of the god Baal from Ugarit",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-04-1.jpg",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "lt": [
+    "Baal",
+    "bronze figure from Ugarit"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-04-2",
+   "sid": "01-04-2",
+   "chapter": "01_ugarit",
+   "para": 4,
+   "start": 198.553,
+   "dur": 2.737,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -727,38 +1536,38 @@
     "Musical tablet from Ugarit",
     "National Museum, Damascus"
    ],
-   "move": "explore",
+   "move": "rack",
    "tr": [
     "cut",
     0.0
    ],
    "tone": "explain",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
-   "type": "voice",
-   "start": 194.472,
-   "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/01_ugarit/04.wav",
-   "chapter": "01_ugarit"
-  },
-  {
    "type": "shot",
-   "id": "01-04-1",
-   "sid": "01-04-1",
+   "id": "01-04-3",
+   "sid": "01-04-3",
    "chapter": "01_ugarit",
    "para": 4,
-   "start": 206.954,
-   "dur": 10.363,
-   "kind": "photo",
-   "size": "WS",
+   "start": 201.291,
+   "dur": 5.663,
+   "kind": "detail",
+   "size": "ECU",
    "grade": "neutral",
-   "desc": "Bronze statuette of the god Baal from Ugarit",
+   "desc": "The lines of cuneiform on the musical tablet",
    "beat": 0,
-   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/01-04-1.jpg",
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-music-tablet.jpg",
+   "crop": [
+    0.39,
+    0.27,
+    0.8099999999999999,
+    0.525
+   ],
    "focus": [
-    0.5,
-    0.2
+    0.6,
+    0.3975
    ],
    "move": "dolly_in",
    "tr": [
@@ -771,12 +1580,74 @@
   },
   {
    "type": "shot",
-   "id": "01-05-1",
-   "sid": "01-05-1",
+   "id": "01-04-4",
+   "sid": "01-04-4",
+   "chapter": "01_ugarit",
+   "para": 4,
+   "start": 206.954,
+   "dur": 7.461,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The stele of Baal with the thunderbolt, from Ugarit, in the Louvre",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-baal-stele.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "lt": [
+    "Baal with the thunderbolt",
+    "stele from Ugarit, Louvre"
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-04-5",
+   "sid": "01-04-5",
+   "chapter": "01_ugarit",
+   "para": 4,
+   "start": 214.415,
+   "dur": 2.902,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "The Great Isaiah Scroll, one of the Dead Sea Scrolls",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-isaiah.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Great Isaiah Scroll",
+    "Dead Sea Scrolls, 2nd century BC"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-05-0",
+   "sid": "01-05-0",
    "chapter": "01_ugarit",
    "para": 5,
    "start": 217.317,
-   "dur": 14.347999999999992,
+   "dur": 6.802,
    "kind": "still",
    "size": "WS",
    "grade": "ash",
@@ -788,8 +1659,8 @@
     0.5
    ],
    "lt": [
-    "The end of Ugarit",
-    "an AI reconstruction"
+    "Ugarit",
+    "c. 1185 BC"
    ],
    "move": "footage",
    "tr": [
@@ -798,17 +1669,8 @@
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-05-1.mp4",
    "tone": "tension",
-   "anchored": true,
+   "anchored": false,
    "lb": 0
-  },
-  {
-   "type": "overlay",
-   "kind": "stat",
-   "id": "01-05-0",
-   "chapter": "01_ugarit",
-   "start": 217.317,
-   "dur": 6.802,
-   "desc": "around 1185 BC :: Ugarit is destroyed"
   },
   {
    "type": "voice",
@@ -817,13 +1679,81 @@
    "chapter": "01_ugarit"
   },
   {
+   "chapter": "01_ugarit",
+   "para": 5,
+   "at": "and never rebuilt",
+   "dur": 2.3,
+   "kind": "punch",
+   "text": "Never rebuilt.",
+   "type": "overlay",
+   "id": "ov-01-5-punch",
+   "start": 222.034
+  },
+  {
+   "type": "shot",
+   "id": "01-05-1",
+   "sid": "01-05-1",
+   "chapter": "01_ugarit",
+   "para": 5,
+   "start": 224.119,
+   "dur": 1.73,
+   "kind": "still",
+   "size": "MS",
+   "grade": "gold",
+   "desc": "Scribes in a Bronze Age palace archive room pressing a reed stylus into soft clay tablets, shelves of tablets behind them, around 1300 BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_01-02-3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "clip_in": 2.5,
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_01-02-3.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
    "type": "shot",
    "id": "01-05-2",
    "sid": "01-05-2",
    "chapter": "01_ugarit",
    "para": 5,
+   "start": 225.849,
+   "dur": 5.816,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "ash",
+   "desc": "Late Bronze Age warships with square sails approaching the coast at dusk under storm clouds",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/vidiq/v_ships.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-05-3",
+   "sid": "01-05-3",
+   "chapter": "01_ugarit",
+   "para": 5,
    "start": 231.665,
-   "dur": 10.01,
+   "dur": 4.721,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -844,7 +1774,7 @@
     "Sea battle, Medinet Habu",
     "drawing of an Egyptian relief, about 1175 BC"
    ],
-   "move": "scan",
+   "move": "rack",
    "tr": [
     "cut",
     0.0
@@ -855,12 +1785,40 @@
   },
   {
    "type": "shot",
-   "id": "01-05-3",
-   "sid": "01-05-3",
+   "id": "01-05-4",
+   "sid": "01-05-4",
+   "chapter": "01_ugarit",
+   "para": 5,
+   "start": 236.386,
+   "dur": 5.289,
+   "kind": "map",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Great cities destroyed around the eastern Mediterranean, about 1200 to 1180 BC",
+   "beat": 0,
+   "gfx": "collapse",
+   "move": "gfx",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0,
+   "times": {
+    "when one great city": 0.12,
+    "after another": 1.378,
+    "eastern Mediterranean": 2.952
+   }
+  },
+  {
+   "type": "shot",
+   "id": "01-05-5",
+   "sid": "01-05-5",
    "chapter": "01_ugarit",
    "para": 5,
    "start": 241.675,
-   "dur": 7.239,
+   "dur": 3.627,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -871,11 +1829,43 @@
     0.5,
     0.5
    ],
-   "move": "dolly_out",
+   "lt": [
+    "Ugarit",
+    "today"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "dissolve",
+    0.5
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-05-6",
+   "sid": "01-05-6",
+   "chapter": "01_ugarit",
+   "para": 5,
+   "start": 245.302,
+   "dur": 3.612,
+   "kind": "still",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn, 1928",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/gen/z_00-01-0.png",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "move": "footage",
    "tr": [
     "dissolve",
     0.9
    ],
+   "clip": "/home/user/Emilio/production/lost_civilizations/build/motion/z_00-01-0.mp4",
    "tone": "tension",
    "anchored": true,
    "lb": 0
@@ -913,10 +1903,6 @@
    "focus": [
     0.55,
     0.7
-   ],
-   "lt": [
-    "Veracruz, 1862",
-    "an AI reconstruction"
    ],
    "move": "track",
    "tr": [
@@ -1121,10 +2107,6 @@
     0.65,
     0.45
    ],
-   "lt": [
-    "Carving a head",
-    "an AI reconstruction"
-   ],
    "move": "reveal",
    "tr": [
     "cut",
@@ -1153,10 +2135,6 @@
     0.5
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/02-03-3.mp4",
-   "lt": [
-    "Moving the stone",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -1225,10 +2203,6 @@
    "focus": [
     0.5,
     0.5
-   ],
-   "lt": [
-    "La Venta",
-    "an AI reconstruction"
    ],
    "move": "arc",
    "tr": [
@@ -1466,10 +2440,6 @@
     0.6,
     0.5
    ],
-   "lt": [
-    "The ruins in 1871",
-    "an AI reconstruction"
-   ],
    "move": "arc",
    "tr": [
     "cut",
@@ -1567,10 +2537,6 @@
     0.5
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/03-03-0.mp4",
-   "lt": [
-    "Great Zimbabwe",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -1603,10 +2569,6 @@
    "focus": [
     0.5,
     0.5
-   ],
-   "lt": [
-    "The Indian Ocean trade",
-    "an AI reconstruction"
    ],
    "move": "explore",
    "tr": [
@@ -1955,10 +2917,6 @@
     0.5,
     0.5
    ],
-   "lt": [
-    "Kush conquers Egypt",
-    "an AI reconstruction"
-   ],
    "move": "track",
    "tr": [
     "cut",
@@ -2014,10 +2972,6 @@
     0.5
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/04-02-0.mp4",
-   "lt": [
-    "Mero\u00eb",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -2328,10 +3282,6 @@
     0.55,
     0.6
    ],
-   "lt": [
-    "Burckhardt, 1812",
-    "an AI reconstruction"
-   ],
    "move": "track",
    "tr": [
     "dissolve",
@@ -2484,10 +3434,6 @@
     0.5
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/05-02-0.mp4",
-   "lt": [
-    "Petra's caravans",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -2643,10 +3589,6 @@
    "focus": [
     0.5,
     0.5
-   ],
-   "lt": [
-    "Carving Petra",
-    "an AI reconstruction"
    ],
    "move": "dolly_in",
    "tr": [
@@ -2809,10 +3751,6 @@
     0.5
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/06-00-0.mp4",
-   "lt": [
-    "A Sumerian city",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "dissolve",
@@ -2936,10 +3874,6 @@
    "focus": [
     0.5,
     0.45
-   ],
-   "lt": [
-    "A Sumerian scribe",
-    "an AI reconstruction"
    ],
    "move": "explore",
    "tr": [
@@ -3078,10 +4012,6 @@
    "focus": [
     0.5,
     0.5
-   ],
-   "lt": [
-    "A royal burial at Ur",
-    "an AI reconstruction"
    ],
    "move": "arc",
    "tr": [
@@ -3229,10 +4159,6 @@
    "focus": [
     0.5,
     0.5
-   ],
-   "lt": [
-    "The Ziggurat of Ur",
-    "an AI reconstruction"
    ],
    "move": "arc",
    "tr": [
@@ -3517,10 +4443,6 @@
     0.5
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/07-02-2.mp4",
-   "lt": [
-    "Knossos",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -3580,10 +4502,6 @@
    "focus": [
     0.6,
     0.4
-   ],
-   "lt": [
-    "Bull-leaping",
-    "an AI reconstruction"
    ],
    "move": "arc",
    "tr": [
@@ -3772,10 +4690,6 @@
     0.5,
     0.5
    ],
-   "lt": [
-    "The eruption of Thera",
-    "an AI reconstruction"
-   ],
    "move": "arc",
    "tr": [
     "cut",
@@ -3877,10 +4791,6 @@
     0.5,
     0.5
    ],
-   "lt": [
-    "Harappa, 1850s",
-    "an AI reconstruction"
-   ],
    "move": "track",
    "tr": [
     "dissolve",
@@ -3952,7 +4862,7 @@
    "chapter": "08_indus_valley",
    "para": 1,
    "start": 1344.032,
-   "dur": 39.47900000000004,
+   "dur": 19.685,
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
@@ -3977,6 +4887,37 @@
    "start": 1344.632,
    "wav": "/home/user/Emilio/production/lost_civilizations/build/narration/08_indus_valley/01.wav",
    "chapter": "08_indus_valley"
+  },
+  {
+   "type": "shot",
+   "id": "08-01-3",
+   "sid": "08-01-3",
+   "chapter": "08_indus_valley",
+   "para": 1,
+   "start": 1363.717,
+   "dur": 19.79399999999987,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Excavations at Mohenjo-daro in 1924",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/lost_civilizations/build/photos/x-mohenjo1924.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Mohenjo-daro",
+    "excavations, 1924"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "overlay",
@@ -4081,10 +5022,6 @@
     0.5
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/08-03-0.mp4",
-   "lt": [
-    "Mohenjo-daro",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -4171,10 +5108,6 @@
    "focus": [
     0.5,
     0.5
-   ],
-   "lt": [
-    "A market",
-    "an AI reconstruction"
    ],
    "move": "dolly_in",
    "tr": [
@@ -4491,10 +5424,6 @@
     0.4,
     0.6
    ],
-   "lt": [
-    "Kadesh, 1274 BC",
-    "an AI reconstruction"
-   ],
    "move": "arc",
    "tr": [
     "cut",
@@ -4757,10 +5686,6 @@
     0.5
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/09-05-0.mp4",
-   "lt": [
-    "Hattusa",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -5003,10 +5928,6 @@
     0.45,
     0.5
    ],
-   "lt": [
-    "Hisarl\u0131k, 1870s",
-    "an AI reconstruction"
-   ],
    "move": "explore",
    "tr": [
     "cut",
@@ -5113,10 +6034,6 @@
     0.5
    ],
    "clip": "/home/user/Emilio/production/lost_civilizations/build/clips/10-03-0.mp4",
-   "lt": [
-    "Troy",
-    "an AI reconstruction"
-   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -5185,10 +6102,6 @@
    "focus": [
     0.5,
     0.5
-   ],
-   "lt": [
-    "Troy burns",
-    "an AI reconstruction"
    ],
    "move": "arc",
    "tr": [
@@ -5608,10 +6521,6 @@
    "focus": [
     0.5,
     0.5
-   ],
-   "lt": [
-    "An unexcavated mound",
-    "an AI image"
    ],
    "move": "dolly_out",
    "tr": [
