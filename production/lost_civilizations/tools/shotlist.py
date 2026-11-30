@@ -11,6 +11,8 @@ from script_parse import chapters, load_bible, ROOT
 LT_RE = re.compile(r'\{LT:\s*([^|}]+)\|\s*([^}]+)\}')
 Q_RE = re.compile(r'\[q:\s*([^\]]+)\]')
 Z_RE = re.compile(r'\{z:\s*([^}]+)\}')
+AT_RE = re.compile(r'\{at:\s*([^}]+)\}')   # the shot starts on these spoken words
+SRC_RE = re.compile(r'\{src:\s*([^}]+)\}')   # reuse an already verified asset under a new shot id, e.g. {src: build/photos/01-00-1.jpg} or {src: gfx/01-00-2}
 SAFE = []
 SIZE = {'EWS': 'Extreme wide establishing shot', 'WS': 'Wide shot', 'MS': 'Medium shot', 'CU': 'Close-up', 'ECU': 'Extreme close-up'}
 
@@ -35,8 +37,12 @@ def main():
                 d = s['desc']; x = {'id': sid, 'chapter': ch['id'], 'para': pi, 'idx': si, **{k: s[k] for k in ('kind', 'size', 'move', 'grade', 'refs')}}
                 m = LT_RE.search(d)
                 if m: x['lt'] = [m.group(1).strip(), m.group(2).strip()]; d = LT_RE.sub('', d).strip()
+                m = AT_RE.search(d)
+                if m: x['at'] = m.group(1).strip(); d = AT_RE.sub('', d).strip()
+                m = SRC_RE.search(d)
+                if m: x['src'] = m.group(1).strip(); d = SRC_RE.sub('', d).strip()
                 if s['kind'] == 'photo':
-                    x['q'] = Q_RE.search(d).group(1).strip(); d = Q_RE.sub('', d).strip()
+                    if Q_RE.search(d): x['q'] = Q_RE.search(d).group(1).strip(); d = Q_RE.sub('', d).strip()
                 if s['kind'] == 'detail':
                     c, _, txt = d.partition('·'); x['crop'] = [float(v) for v in c.split('=')[1].split(',')]; d = txt.strip()
                     if not last_img: raise SystemExit(f'{sid}: detail without a parent image')
@@ -55,7 +61,7 @@ def main():
                 if s['kind'] == 'quote':
                     q, _, a = d.partition('~'); x['quote'] = q.strip().strip('"'); x['attrib'] = a.strip()
                 x['desc'] = d
-                if s['kind'] in ('still', 'vid'):
+                if s['kind'] in ('still', 'vid') and 'src' not in x:
                     zreq.append({'id': sid, 'prompt': zprompt(d, s['size'], s['refs'], s['grade'], B)})
                 if s['kind'] in ('still', 'vid', 'photo'): last_img = sid
                 shots.append(x)

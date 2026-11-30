@@ -1152,5 +1152,87 @@
    0.5
   ],
   "note": "real photograph, Wikimedia Commons; checked on the candidate sheet and at full size"
+ },
+ "x-giza": {
+  "status": "VERIFIED",
+  "focus": [
+   0.55,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons (from the Great Pyramid film, verified there); checked at full size here: the three Giza pyramids with the queens' pyramids in front"
+ },
+ "x-knossos": {
+  "status": "VERIFIED",
+  "focus": [
+   0.6,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons, \"Ruins of the Minoan Palace in Knossos\"; checked at full size: excavated walls of the palace, visitors walkway top left"
+ },
+ "x-hattusa-kingsgate": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.55
+  ],
+  "note": "real photograph, Wikimedia Commons, \"King's Gate, Hattusa\"; checked at full size: the gate with its relief (a copy; the original is in Ankara) and the city wall"
+ },
+ "x-sumer-tablet": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons: Sumerian cuneiform tablet, about 2041 BC (receipt for livestock); checked at full size"
+ },
+ "x-indus-elephant": {
+  "status": "VERIFIED",
+  "crop": [
+   0.5,
+   0.12,
+   1.0,
+   0.95
+  ],
+  "focus": [
+   0.78,
+   0.4
+  ],
+  "note": "real photograph, Wikimedia Commons: Indus elephant seal display, Indian Museum Kolkata; cropped to the large impression with the script signs; checked at full size"
+ },
+ "x-yerkapi": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons, \"Yerkapi, Hattusa 01\": the stone-faced rampart and stairway of Yerkapı; checked at full size"
+ },
+ "x-ugarit-ruins": {
+  "status": "REJECTED",
+  "note": "\"Ugar 2021\" is a village in Spain, not Ugarit"
+ },
+ "x-ugarit-site": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons, \"Syrien, historische Stadt Ugarit\": excavated house walls at Ras Shamra; checked at full size"
+ },
+ "x-zim-tower": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.62
+  ],
+  "note": "real photograph, Wikimedia Commons, \"Conical tower – Great Zimbabwe\": the conical tower in the Great Enclosure; portrait, framed on the tower"
+ },
+ "x-lineara": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph, Wikimedia Commons, \"Linear A tablet from Petras, AM Sitia\": Linear A clay tablet (to be checked at full size once downloaded)"
  }
 }

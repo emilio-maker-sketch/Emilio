@@ -619,5 +619,29 @@
  },
  "Troy | excavation trenches, today": {
   "source": "Wikimedia Commons file page \"Troy Schliemann trench\"; research.md: Troy"
+ },
+ "The pyramids of Giza | Egypt, for comparison": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md (Kush)"
+ },
+ "Knossos, Crete | today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md (Minoans)"
+ },
+ "The King's Gate, Hattusa | today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md (Hittites)"
+ },
+ "A stone tomb at Ugarit | today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md (Ugarit)"
+ },
+ "Yerkapı, Hattusa | today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md (Hittites)"
+ },
+ "Ras Shamra, Syria | today": {
+  "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); research.md (Ugarit)"
+ },
+ "Linear A, Crete | still undeciphered": {
+  "source": "research.md (Minoans): Linear A remains undeciphered; photo from the Wikimedia Commons file page"
+ },
+ "Musical tablet from Ugarit | National Museum, Damascus": {
+  "source": "photo identification from the Wikimedia Commons file page \"Damascus National Museum musical scales of Ugarit\" (build/photos/credits.json); research.md (Ugarit)"
  }
 }

@@ -34,7 +34,7 @@ def screen_texts(sh):
         if k == 'split': out += [(x['id'], 'split label', sd['label']) for sd in x['sides']]
         if x.get('lt'): out += [(x['id'], 'lower third', ' | '.join(x['lt']))]
         if k in ('map', 'diagram') and not x.get('beat'):
-            spec = os.path.join(B, 'gfx', x['sid'], 'spec.json')
+            spec = os.path.join(B, 'gfx', x.get('gfx') or x['sid'], 'spec.json')
             if os.path.exists(spec): out += [(x['id'], 'map text', t) for t in json.load(open(spec)).get('texts', [])]
             else: out.append((x['id'], 'map text', 'MISSING GRAPHIC'))
     return out
@@ -109,6 +109,12 @@ def main():
             if b in base and base[b] != sid: fails[sid].append(f'REUSE same archive photo as {base[b]} (other file format)')
             else: base.setdefault(b, sid)
     except FileNotFoundError: pass
+    # SYNC: the picture shows the place being named (tools/placecheck.py)
+    if os.path.exists(os.path.join(ROOT, 'places.json')):
+        subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'placecheck.py')], capture_output=True)
+        for ln in open(os.path.join(B, 'placecheck.txt')):
+            m = re.match(r'\d\d:\d\d (\S+): (shows .*)', ln)
+            if m: fails[m.group(1)].append('SYNC ' + m.group(2))
     # TECH
     for a, b_ in zip(sh, sh[1:]):
         if a['chapter'] == b_['chapter'] and b_['start'] - (a['start'] + a['dur']) > 0.05: fails[a['id']].append('TECH gap after shot')

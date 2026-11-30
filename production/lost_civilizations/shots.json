@@ -5,32 +5,34 @@
   "para": 0,
   "idx": 0,
   "kind": "still",
-  "size": "EWS",
+  "size": "WS",
   "move": "slow push",
-  "grade": "dusk",
+  "grade": "dawn",
   "refs": [],
   "lt": [
-   "A forgotten city",
-   "an AI image"
+   "A farmer's plough, 1928",
+   "an AI reconstruction"
   ],
-  "desc": "A vast ruined Bronze Age city of mudbrick and stone on a hill, half buried under grass and earth, at dusk, seen from far away, birds circling"
+  "src": "build/gen/z_00-01-0.png",
+  "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn"
  },
  {
   "id": "00-00-1",
   "chapter": "00_cold_open",
   "para": 0,
   "idx": 1,
-  "kind": "photo",
+  "kind": "still",
   "size": "WS",
-  "move": "drift",
-  "grade": "warm",
+  "move": "slow push",
+  "grade": "dawn",
   "refs": [],
   "lt": [
-   "Mohenjo-daro",
-   "Pakistan, today"
+   "Minet el-Beida, 1928",
+   "an AI reconstruction"
   ],
-  "q": "Mohenjo-daro ruins",
-  "desc": "The ruins of Mohenjo-daro with the stupa mound behind"
+  "at": "struck a large stone",
+  "src": "build/gen/z_01-00-0.png",
+  "desc": "A farmer kneeling beside his plough, looking down at a cut stone slab in the furrow"
  },
  {
   "id": "00-00-2",
@@ -42,8 +44,13 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "q": "Hittite cuneiform tablet Bogazkoy",
-  "desc": "Clay tablets with cuneiform writing in a museum case"
+  "lt": [
+   "A stone tomb at Ugarit",
+   "today"
+  ],
+  "at": "Underneath it",
+  "src": "build/photos/01-00-1.jpg",
+  "desc": "A corbelled stone tomb at Ras Shamra, Ugarit"
  },
  {
   "id": "00-01-0",
@@ -51,46 +58,80 @@
   "para": 1,
   "idx": 0,
   "kind": "still",
-  "size": "WS",
+  "size": "EWS",
   "move": "slow push",
-  "grade": "dawn",
+  "grade": "dusk",
   "refs": [],
   "lt": [
-   "A farmer's plough, 1928",
-   "an AI reconstruction"
+   "A forgotten city",
+   "an AI image"
   ],
-  "desc": "A farmer with an ox-drawn wooden plough in a field near the sea at dawn, the plough breaking into the stone roof of a buried chamber, 1920s Syria"
+  "src": "build/gen/z_00-00-0.png",
+  "desc": "A vast ruined Bronze Age city half buried under grass and earth at dusk"
  },
  {
-  "id": "00-01-1",
+  "id": "00-02-0",
   "chapter": "00_cold_open",
-  "para": 1,
-  "idx": 1,
+  "para": 2,
+  "idx": 0,
   "kind": "photo",
   "size": "EWS",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "q": "Al Khazneh Petra from Siq",
+  "at": "A Swiss traveller",
+  "src": "build/photos/00-01-1.jpg",
   "desc": "The Treasury at Petra seen from the narrow gorge of the Siq"
  },
  {
-  "id": "00-01-2",
+  "id": "00-02-1",
   "chapter": "00_cold_open",
-  "para": 1,
+  "para": 2,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "Mohenjo-daro",
+   "Pakistan, today"
+  ],
+  "at": "In the Indus valley",
+  "src": "build/photos/00-00-1.jpg",
+  "desc": "The ruins of Mohenjo-daro with the stupa mound behind"
+ },
+ {
+  "id": "00-02-2",
+  "chapter": "00_cold_open",
+  "para": 2,
   "idx": 2,
   "kind": "photo",
   "size": "MS",
   "move": "drift",
   "grade": "neutral",
   "refs": [],
-  "q": "Troy walls Hisarlik",
+  "at": "And in Turkey",
+  "src": "build/photos/00-01-2.jpg",
   "desc": "The excavated walls of the ancient city of Troy at Hisarlik"
  },
  {
-  "id": "00-02-0",
+  "id": "00-03-0",
   "chapter": "00_cold_open",
-  "para": 2,
+  "para": 3,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/photos/00-00-2.jpg",
+  "desc": "Clay tablets with cuneiform writing in a museum case"
+ },
+ {
+  "id": "00-04-0",
+  "chapter": "00_cold_open",
+  "para": 4,
   "idx": 0,
   "kind": "card",
   "size": "CARD",
@@ -100,15 +141,17 @@
   "desc": "10 LOST CIVILIZATIONS · forgotten, then found again"
  },
  {
-  "id": "00-02-1",
+  "id": "00-04-1",
   "chapter": "00_cold_open",
-  "para": 2,
+  "para": 4,
   "idx": 1,
   "kind": "map",
   "size": "MAP",
   "move": "static",
   "grade": "map",
   "refs": [],
+  "at": "counting down",
+  "src": "gfx/00-02-1",
   "desc": "The ten civilisations in this film on a map of the Old World and Mesoamerica"
  },
  {
@@ -116,16 +159,13 @@
   "chapter": "01_ugarit",
   "para": 0,
   "idx": 0,
-  "kind": "still",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "dawn",
+  "kind": "map",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
   "refs": [],
-  "lt": [
-   "Minet el-Beida, 1928",
-   "an AI reconstruction"
-  ],
-  "desc": "A farmer in 1920s Syrian dress kneeling beside an ox-drawn wooden plough in a field near the sea, looking down at a large cut stone slab exposed in the furrow"
+  "src": "gfx/01-00-2",
+  "desc": "Ugarit on the Syrian coast, opposite Cyprus"
  },
  {
   "id": "01-00-1",
@@ -133,24 +173,13 @@
   "para": 0,
   "idx": 1,
   "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
   "refs": [],
-  "q": "Ugarit tomb Ras Shamra",
-  "desc": "A corbelled stone tomb at Ras Shamra Ugarit"
- },
- {
-  "id": "01-00-2",
-  "chapter": "01_ugarit",
-  "para": 0,
-  "idx": 2,
-  "kind": "map",
-  "size": "MAP",
-  "move": "static",
-  "grade": "map",
-  "refs": [],
-  "desc": "Ugarit on the Syrian coast, opposite Cyprus"
+  "at": "Close by",
+  "src": "build/photos/01-01-0.jpg",
+  "desc": "The excavated ruins of Ugarit at Ras Shamra"
  },
  {
   "id": "01-01-0",
@@ -158,31 +187,18 @@
   "para": 1,
   "idx": 0,
   "kind": "photo",
-  "size": "WS",
-  "move": "drift",
-  "grade": "warm",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
   "refs": [],
-  "q": "Ugarit ruins Ras Shamra",
-  "desc": "The excavated ruins of Ugarit at Ras Shamra"
+  "src": "build/photos/01-01-1.jpg",
+  "desc": "The corbelled postern gate of Ugarit"
  },
  {
   "id": "01-01-1",
   "chapter": "01_ugarit",
   "para": 1,
   "idx": 1,
-  "kind": "photo",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "q": "Claude Schaeffer archaeologist",
-  "desc": "The corbelled postern gate of Ugarit"
- },
- {
-  "id": "01-01-2",
-  "chapter": "01_ugarit",
-  "para": 1,
-  "idx": 2,
   "kind": "stat",
   "size": "STAT",
   "move": "static",
@@ -844,19 +860,40 @@
   "move": "drift",
   "grade": "desert",
   "refs": [],
-  "q": "Meroe pyramids north cemetery",
-  "desc": "A row of steep pyramids at Meroë with broken tops"
+  "lt": [
+   "The pyramids of Giza",
+   "Egypt, for comparison"
+  ],
+  "at": "than the pyramids of Giza",
+  "src": "build/photos/x-giza.jpg",
+  "desc": "The three pyramids of Giza"
  },
  {
   "id": "04-00-2",
   "chapter": "04_kush",
   "para": 0,
   "idx": 2,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "desert",
+  "refs": [],
+  "at": "many of them with their tops",
+  "src": "build/photos/04-00-1.jpg",
+  "desc": "A row of steep pyramids at Meroë with broken tops"
+ },
+ {
+  "id": "04-00-3",
+  "chapter": "04_kush",
+  "para": 0,
+  "idx": 3,
   "kind": "map",
   "size": "MAP",
   "move": "static",
   "grade": "map",
   "refs": [],
+  "at": "They were built by",
+  "src": "gfx/04-00-2",
   "desc": "The Kingdom of Kush on the Nile south of Egypt, with Napata and Meroë"
  },
  {
@@ -939,7 +976,8 @@
   "move": "drift",
   "grade": "desert",
   "refs": [],
-  "q": "Meroe royal city ruins",
+  "at": "It became a city",
+  "src": "build/photos/04-02-1.jpg",
   "desc": "The ruins of the royal city of Meroë"
  },
  {
@@ -947,25 +985,28 @@
   "chapter": "04_kush",
   "para": 2,
   "idx": 2,
-  "kind": "photo",
+  "kind": "still",
   "size": "MS",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "gold",
   "refs": [],
-  "q": "Meroe pyramid chapel relief queen",
-  "desc": "Relief of a Meroitic queen in a pyramid chapel"
+  "at": "and a centre of iron",
+  "src": "build/gen/z_04-02-3.png",
+  "desc": "Ancient Nubian ironworkers working clay bellows at a row of furnaces, glowing iron bloom, piles of dark slag, near the Nile, around 200 BC"
  },
  {
   "id": "04-02-3",
   "chapter": "04_kush",
   "para": 2,
   "idx": 3,
-  "kind": "still",
+  "kind": "photo",
   "size": "MS",
   "move": "slow push",
-  "grade": "gold",
+  "grade": "neutral",
   "refs": [],
-  "desc": "Ancient Nubian ironworkers working clay bellows at a row of furnaces, glowing iron bloom, piles of dark slag, near the Nile, around 200 BC"
+  "at": "and its queens",
+  "src": "build/photos/04-02-2.jpg",
+  "desc": "Relief of a Meroitic queen in a pyramid chapel"
  },
  {
   "id": "04-03-0",
@@ -1795,19 +1836,6 @@
   "chapter": "07_minoans",
   "para": 5,
   "idx": 1,
-  "kind": "photo",
-  "size": "WS",
-  "move": "drift",
-  "grade": "neutral",
-  "refs": [],
-  "q": "Akrotiri excavation Santorini",
-  "desc": "Excavated houses at Akrotiri under the protective roof"
- },
- {
-  "id": "07-05-2",
-  "chapter": "07_minoans",
-  "para": 5,
-  "idx": 2,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
@@ -1817,7 +1845,41 @@
    "The eruption of Thera",
    "an AI reconstruction"
   ],
+  "at": "blew apart",
+  "src": "build/gen/z_07-05-2.png",
   "desc": "A huge volcanic eruption column rising from an island in the Aegean Sea, ash cloud over dark water, small Bronze Age ships fleeing in the foreground"
+ },
+ {
+  "id": "07-05-2",
+  "chapter": "07_minoans",
+  "para": 5,
+  "idx": 2,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "neutral",
+  "refs": [],
+  "at": "burying the Minoan town",
+  "src": "build/photos/07-05-1.jpg",
+  "desc": "Excavated houses at Akrotiri under the protective roof"
+ },
+ {
+  "id": "07-05-3",
+  "chapter": "07_minoans",
+  "para": 5,
+  "idx": 3,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "Knossos, Crete",
+   "today"
+  ],
+  "at": "Around 1450 BC",
+  "src": "build/photos/x-knossos.jpg",
+  "desc": "The ruins of the Minoan palace at Knossos"
  },
  {
   "id": "08-00-0",
@@ -2551,15 +2613,44 @@
   "idx": 1,
   "kind": "photo",
   "size": "WS",
-  "move": "drift",
+  "move": "slow push",
   "grade": "warm",
   "refs": [],
   "lt": [
-   "Troy",
-   "excavation trenches, today"
+   "Yerkapı, Hattusa",
+   "today"
   ],
-  "q": "archaeological excavation trench",
-  "desc": "Excavation trenches cut through the mound of Troy"
+  "at": "Some, like Ugarit",
+  "src": "build/photos/x-yerkapi.jpg",
+  "desc": "The stone rampart and stairway of Yerkapı at Hattusa"
+ },
+ {
+  "id": "11-00-2",
+  "chapter": "11_forgotten_and_found",
+  "para": 0,
+  "idx": 2,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Some, like the Sumerians",
+  "src": "build/photos/x-sumer-tablet.jpg",
+  "desc": "A Sumerian cuneiform tablet, about 2041 BC"
+ },
+ {
+  "id": "11-00-3",
+  "chapter": "11_forgotten_and_found",
+  "para": 0,
+  "idx": 3,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Some, like the Olmecs",
+  "src": "build/photos/x-indus-elephant.jpg",
+  "desc": "An Indus seal with an elephant and a line of Indus script"
  },
  {
   "id": "11-01-0",
@@ -2571,7 +2662,8 @@
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "q": "Bedouin Petra",
+  "at": "The Bedouin",
+  "src": "build/photos/11-01-0.jpg",
   "desc": "Bedouin at Petra near the Treasury"
  },
  {
@@ -2584,8 +2676,27 @@
   "move": "drift",
   "grade": "warm",
   "refs": [],
-  "q": "Great Zimbabwe evening",
+  "at": "The Shona",
+  "src": "build/photos/11-01-1.jpg",
   "desc": "The walls of Great Zimbabwe in evening light"
+ },
+ {
+  "id": "11-01-2",
+  "chapter": "11_forgotten_and_found",
+  "para": 1,
+  "idx": 2,
+  "kind": "photo",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "The King's Gate, Hattusa",
+   "today"
+  ],
+  "at": "The villagers at",
+  "src": "build/photos/x-hattusa-kingsgate.jpg",
+  "desc": "The King's Gate at Hattusa, near the village of Boğazköy"
  },
  {
   "id": "11-02-0",
@@ -2593,18 +2704,36 @@
   "para": 2,
   "idx": 0,
   "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
+  "size": "WS",
+  "move": "drift",
+  "grade": "warm",
   "refs": [],
-  "q": "archaeologist brushing find",
-  "desc": "An archaeologist brushing soil from an ancient find"
+  "lt": [
+   "Troy",
+   "excavation trenches, today"
+  ],
+  "src": "build/photos/11-00-1.jpg",
+  "desc": "Excavation trenches cut through the mound of Troy"
  },
  {
   "id": "11-02-1",
   "chapter": "11_forgotten_and_found",
   "para": 2,
   "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "reading tablets",
+  "src": "build/photos/11-02-0.jpg",
+  "desc": "An archaeologist brushing soil from an ancient find"
+ },
+ {
+  "id": "11-02-2",
+  "chapter": "11_forgotten_and_found",
+  "para": 2,
+  "idx": 2,
   "kind": "still",
   "size": "EWS",
   "move": "slow push",
@@ -2614,13 +2743,15 @@
    "An unexcavated mound",
    "an AI image"
   ],
+  "at": "Somewhere, under",
+  "src": "build/gen/z_11-02-1.png",
   "desc": "An unexcavated ancient mound covered in grass in a misty plain at dawn, a single archaeologist with a surveying pole on top"
  },
  {
-  "id": "11-02-2",
+  "id": "11-02-3",
   "chapter": "11_forgotten_and_found",
   "para": 2,
-  "idx": 2,
+  "idx": 3,
   "kind": "card",
   "size": "CARD",
   "move": "static",

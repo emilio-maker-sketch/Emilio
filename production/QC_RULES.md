@@ -22,6 +22,15 @@ Each rule exists because a mistake happened. The tools enforce the rules; the ey
    - Run blackdetect and loudness (`qc.py --render`).
 8. **Review the whole film again** before export. Fix in place; do not redesign scenes that pass.
 
+## Picture-to-words rules
+- **The picture shows what the narration is naming, when it names it.** If a sentence says "Petra", "the pyramids of Giza" or "the Colosseum", that place is on screen while those words are spoken, not a different site, a generic ruin or the previous picture.
+- A sentence that lists several places gets one picture per place, each pinned to its words with `{at: first words}` on the shot line. The cut lands on those words.
+- Comparisons show both sides ("steeper than the pyramids of Giza" cuts to Giza, then back).
+- Never write a line about a place for which there is no verified picture. Change the line, or find the picture.
+- Run `tools/placecheck.py` after `edit.py plan`. It lists every picture on screen while a different place is named. Fix each one, or record in `placecheck_ok.json` why it is right (for example "Ugarit's harbour, where ships from Crete and Egypt came").
+- No picture is shown in more than two framings in a row. If a paragraph is longer than its pictures, find more pictures; do not stretch one.
+- Reuse a verified asset under a new shot id with `{src: build/photos/<file>}` (or `{src: gfx/<id>}` for a map), so that edits never re-attach images to the wrong lines.
+
 ## Image rules
 - The image must show the subject being spoken about, in the right place and period.
   - Africa is not Athens. A Punic city is not a Greek acropolis or a whitewashed Aegean island.

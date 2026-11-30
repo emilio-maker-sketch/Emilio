@@ -4,79 +4,126 @@
  "paras": [
   {
    "wav": "build/narration/00_cold_open/00.wav",
-   "dur": 18.308,
+   "dur": 16.232,
    "sentences": [
     {
-     "text": "Some civilisations were never forgotten.",
+     "text": "In the spring of 1928, a farmer was ploughing a field on the coast of Syria when his plough struck a large stone.",
      "start": 0.0,
-     "end": 2.905
+     "end": 7.794
     },
     {
-     "text": "Egypt had its pyramids, Rome had its roads, and China kept its own history.",
-     "start": 3.285,
-     "end": 8.681
+     "text": "Underneath it was a tomb, built of cut stone blocks.",
+     "start": 8.174,
+     "end": 11.606
     },
     {
-     "text": "But others vanished so completely that their cities, their languages and even their names disappeared from human memory for thousands of years.",
-     "start": 9.061,
-     "end": 18.308
+     "text": "Inside lay pottery and objects more than three thousand years old.",
+     "start": 11.986,
+     "end": 16.232
     }
    ]
   },
   {
    "wav": "build/narration/00_cold_open/01.wav",
-   "dur": 22.332,
+   "dur": 15.35,
    "sentences": [
     {
-     "text": "Then, one by one, they were found again.",
+     "text": "Nobody alive knew who had built it.",
      "start": 0.0,
-     "end": 2.641
+     "end": 2.373
     },
     {
-     "text": "A farmer's plough broke into a tomb in Syria.",
-     "start": 3.021,
-     "end": 6.019
+     "text": "Close by, under a low mound, lay an entire city.",
+     "start": 2.753,
+     "end": 6.197
     },
     {
-     "text": "A Swiss traveller in disguise walked into a hidden valley in Jordan.",
-     "start": 6.399,
-     "end": 10.852
+     "text": "It had once been rich and powerful.",
+     "start": 6.577,
+     "end": 8.779
     },
     {
-     "text": "Railway builders in British India dug up bricks that were more than four thousand years old.",
-     "start": 11.232,
-     "end": 16.829
+     "text": "Then it had burned.",
+     "start": 9.159,
+     "end": 10.425
     },
     {
-     "text": "A German businessman with a copy of Homer started digging into a hill in Turkey.",
-     "start": 17.209,
-     "end": 22.332
+     "text": "And for more than three thousand years, the world had forgotten where it was.",
+     "start": 10.806,
+     "end": 15.35
     }
    ]
   },
   {
    "wav": "build/narration/00_cold_open/02.wav",
-   "dur": 20.112,
+   "dur": 21.346,
    "sentences": [
     {
-     "text": "This film is about ten of those civilisations: who they were, how they were forgotten, and how archaeology brought them back.",
+     "text": "It was not the only one.",
      "start": 0.0,
-     "end": 7.888
+     "end": 1.411
     },
     {
-     "text": "Some of their writing still cannot be read.",
-     "start": 8.268,
-     "end": 11.016
+     "text": "A Swiss traveller in disguise walked into a hidden valley in Jordan, and found a city carved into the rock.",
+     "start": 1.791,
+     "end": 8.792
     },
     {
-     "text": "Some of the stories told about them were lies.",
-     "start": 11.396,
-     "end": 14.31
+     "text": "In the Indus valley, ruins of brick turned out to be more than four thousand years old.",
+     "start": 9.172,
+     "end": 14.543
     },
     {
-     "text": "And in many cases the people living nearby had known the ruins were there all along.",
-     "start": 14.69,
-     "end": 20.112
+     "text": "And in Turkey, a businessman who believed every word of Homer dug into a hill, looking for Troy.",
+     "start": 14.923,
+     "end": 21.346
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/03.wav",
+   "dur": 21.678,
+   "sentences": [
+    {
+     "text": "Ten civilisations, forgotten and then found again.",
+     "start": 0.0,
+     "end": 3.788
+    },
+    {
+     "text": "Whole languages had to be deciphered from scratch, and some of their writing still cannot be read.",
+     "start": 4.168,
+     "end": 10.288
+    },
+    {
+     "text": "One of them was buried under a lie, kept alive for political reasons.",
+     "start": 10.668,
+     "end": 15.167
+    },
+    {
+     "text": "So how does an entire civilisation vanish from human memory?",
+     "start": 15.547,
+     "end": 19.752
+    },
+    {
+     "text": "And how do we get it back?",
+     "start": 20.131,
+     "end": 21.678
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/04.wav",
+   "dur": 7.881,
+   "sentences": [
+    {
+     "text": "This is their story, counting down from number ten.",
+     "start": 0.0,
+     "end": 3.167
+    },
+    {
+     "text": "And it begins where that farmer's plough stopped: on the coast of Syria.",
+     "start": 3.547,
+     "end": 7.881
     }
    ]
   }

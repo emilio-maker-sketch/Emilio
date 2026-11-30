@@ -64,6 +64,13 @@ def review_of(src):
     r = REVIEW.get(os.path.splitext(os.path.basename(src))[0])
     return r if r and r.get('status') == 'VERIFIED' else None
 
+def word_time(para, phrase):
+    """Seconds from the start of the paragraph audio to the first spoken word of `phrase` (position within its sentence by characters)."""
+    for st in para['sentences']:
+        i = st['text'].lower().find(phrase.lower())
+        if i >= 0: return st['start'] + (st['end'] - st['start']) * i / max(1, len(st['text']))
+    return None
+
 def window(crop, focus, frac):
     """A tighter framing (frac of the current crop) centred on the marked subject, in full-image coordinates."""
     c = crop or [0, 0, 1, 1]; w, h = (c[2] - c[0]) * frac, (c[3] - c[1]) * frac
@@ -116,7 +123,7 @@ def plan(_=None):
     shots = load(os.path.join(ROOT, 'shots.json')); ed = edits()
     narr = {os.path.basename(f)[:-5]: load(f) for f in glob.glob(os.path.join(B, 'narration', '*.json'))}
     order = sorted({s['chapter'] for s in shots})
-    tl, caps, t = [], [], 0.0; last_src = None; prev = None; prev_move = None; prev_img = None
+    tl, caps, t = [], [], 0.0; title_done = False; last_src = None; prev = None; prev_move = None; prev_img = None
     for ch in order:
         n = narr[ch]; title = n['title']; ch_start = True
         if not ch.startswith('00'):
@@ -126,16 +133,22 @@ def plan(_=None):
             lead = CH_LEAD if pi == 0 and not ch.startswith('00') else LEAD
             seg = lead + para['dur'] + GAP
             ps = [dict(s) for s in shots if s['chapter'] == ch and s['para'] == pi and not ed.get(s['id'], {}).get('skip')]
+            if any(s['kind'] == 'card' and s['desc'].strip() == 'TITLE' for s in ps):   # the film's title lands here, between paragraphs, in silence
+                ps = [s for s in ps if not (s['kind'] == 'card' and s['desc'].strip() == 'TITLE')]
+                tl.append({'type': 'title', 'start': t, 'dur': 7.5, 'chapter': ch}); t += 7.5; prev = None; title_done = True
             keep = []
+            if ps and ps[-1]['kind'] == 'card' and len(ps) > 1: seg = max(seg, lead + para['dur'] + 6.2)   # room for the end card after the words
             for s in ps:
                 o = ed.get(s['id'], {})
                 if s['kind'] in ('still', 'vid', 'photo'):
-                    s['src'] = os.path.join(ROOT, o['src']) if 'src' in o else src_of(s['id'])
+                    s['src'] = os.path.join(ROOT, o['src']) if 'src' in o else os.path.join(ROOT, s['src']) if s.get('src') else src_of(s['id'])
                     if not s['src']: SKIPPED.append((s['id'], 'missing image')); continue
                     rv = review_of(s['src'])
                     if not rv: SKIPPED.append((s['id'], 'not verified: ' + REVIEW.get(os.path.splitext(os.path.basename(s['src']))[0], {}).get('note', 'not reviewed'))); continue
                     s['crop'] = rv.get('crop', o.get('crop')); s['focus'] = rv.get('focus', [0.5, 0.45]); s['focus2'] = rv.get('focus2')
                     last_src = (s['src'], s['crop'], s['grade'], s['focus'])
+                elif s['kind'] in ('map', 'diagram') and s.get('src'):
+                    s['gfx'] = os.path.basename(s.pop('src'))
                 elif s['kind'] == 'detail':
                     par = next((x for x in keep if x['id'] == s['parent']), None)
                     if not par: continue
@@ -169,6 +182,14 @@ def plan(_=None):
             cuts = [c for c in cuts if c < seg - 2.4] if cuts else []
             if len(cuts) < len(keep) - 1:   # too many shots for a short paragraph: fall back to even spacing
                 cuts = [seg * (i + 1) / len(keep) for i in range(len(keep) - 1)]
+            for k_, s_ in enumerate(keep):   # a shot pinned to spoken words cuts in on those words, not at an even share of the paragraph
+                if k_ and s_.get('at') and len(cuts) == len(keep) - 1:
+                    ta = word_time(para, s_['at'])
+                    if ta is None: raise SystemExit(f"{s_['id']}: anchor {s_['at']!r} is not in the narration")
+                    cuts[k_ - 1] = lead + ta - 0.12
+            if len(keep) > 1 and keep[-1]['kind'] == 'card' and len(cuts) == len(keep) - 1:
+                cuts[-1] = max(cuts[-1], lead + para['dur'] + 0.2)   # an end card comes up after the last word, not over it
+            for k_ in range(1, len(cuts)): cuts[k_] = max(cuts[k_], cuts[k_ - 1] + 1.6)
             edges = [0.0] + cuts + [seg]
             for k, s in enumerate(keep):
                 st, du = t + edges[k], edges[k + 1] - edges[k]
@@ -184,7 +205,7 @@ def plan(_=None):
                     if os.path.exists(clip) and s['kind'] == 'vid':
                         first = min(du - 2.6, 5.6); beats = [first] + [(du - first) / max(1, math.ceil((du - first) / MAX_HOLD))] * max(1, math.ceil((du - first) / MAX_HOLD))
                     else:
-                        nb = min(4, math.ceil(du / 7.0)); beats = [du / nb] * nb
+                        nb = min(3 if s.get('focus2') else 2, math.ceil(du / 7.5)); beats = [du / nb] * nb   # never more than two framings of one picture (three with a second marked subject)
                 elif s['kind'] in GRAPHIC and du > 15.5 and prev_img and prev_img[4] == (ch, pi) and detail_px(prev_img[0], prev_img[1], 0.7) >= 900:   # reprise only a picture from this same paragraph
                     nr = math.ceil((du - 12.5) / MAX_HOLD); beats = [12.5] + [(du - 12.5) / nr] * nr   # graphic, then detail reprises of the last picture, none longer than MAX_HOLD
                 else: beats = [du]
@@ -197,7 +218,7 @@ def plan(_=None):
                         it['tr'] = list(choose_trans(prev, it, False, False)); tl.append(it); prev = it; prev_move = it['move']; bt += bd; continue
                     it = {'type': 'shot', 'id': s['id'] + (f'#{bi}' if bi else ''), 'sid': s['id'], 'chapter': ch, 'para': pi, 'start': round(bt, 3), 'dur': round(bd, 3),
                           'kind': s['kind'], 'size': s['size'], 'grade': s['grade'], 'desc': s['desc'], 'beat': bi}
-                    for key in ('src', 'crop', 'quote', 'attrib', 'sides', 'bg_grade', 'focus'):
+                    for key in ('src', 'crop', 'quote', 'attrib', 'sides', 'bg_grade', 'focus', 'gfx'):
                         if s.get(key) is not None: it[key] = s[key]
                     if bi and s.get('focus'):
                         f = s['focus2'] if (bi == 2 and s.get('focus2')) else s['focus']
@@ -214,7 +235,7 @@ def plan(_=None):
             tl.append({'type': 'voice', 'start': round(t + lead, 3), 'wav': os.path.join(ROOT, para['wav']), 'chapter': ch})
             for sent in para['sentences']: caps.append((t + lead + sent['start'], t + lead + sent['end'], sent['text']))
             t += seg
-        if ch.startswith('00'):
+        if ch.startswith('00') and not title_done:
             tl.append({'type': 'title', 'start': t, 'dur': 7.5, 'chapter': ch}); t += 7.5; prev = None
     json.dump({'duration': t, 'items': tl}, open(os.path.join(B, 'timeline.json'), 'w'), indent=1)
     with open(os.path.join(B, 'captions.srt'), 'w') as f:
@@ -685,7 +706,7 @@ class Shot:
             self.img = z['img']; self.dep = z['depth'].astype(np.float32) if k not in ('quote', 'stat') else None; self.tgt = list(z['target'])
             self.blur = cv2.GaussianBlur(self.img, (0, 0), 7) if it['move'] == 'focus' else None
         if it.get('clip'): self.clip = load_clip(it['clip'], it['grade'])
-        if k in ('map', 'diagram'): self.gfx = prime_layers(load_gfx(it['sid']))
+        if k in ('map', 'diagram'): self.gfx = prime_layers(load_gfx(it.get('gfx') or it['sid']))
         if k == 'timeline': self.gfx = prime_layers(timeline_spec(it['desc']))
         if k == 'quote': self.ql = quote_layer(it['quote'], it['attrib'])
         if k == 'stat': self.stat = [x.strip() for x in it['desc'].split('::')]

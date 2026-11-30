@@ -1,17 +1,5 @@
 [
  {
-  "id": "00-00-0",
-  "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Extreme wide establishing shot: A vast ruined Bronze Age city of mudbrick and stone on a hill, half buried under grass and earth, at dusk, seen from far away, birds circling. golden-hour dusk light, long shadows, warm sky. historically accurate, realistic, no text, no lettering."
- },
- {
-  "id": "00-01-0",
-  "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Wide shot: A farmer with an ox-drawn wooden plough in a field near the sea at dawn, the plough breaking into the stone roof of a buried chamber, 1920s Syria. cool early-morning light, mist, soft pastel sky. historically accurate, realistic, no text, no lettering."
- },
- {
-  "id": "01-00-0",
-  "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Wide shot: A farmer in 1920s Syrian dress kneeling beside an ox-drawn wooden plough in a field near the sea, looking down at a large cut stone slab exposed in the furrow. cool early-morning light, mist, soft pastel sky. historically accurate, realistic, no text, no lettering."
- },
- {
   "id": "01-02-0",
   "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Extreme wide establishing shot: A Bronze Age harbour town of flat-roofed stone houses on the Syrian coast, merchant sailing ships with square sails moored in a bay, around 1300 BC. bright Mediterranean light, deep blue sea, white highlights. historically accurate, realistic, no text, no lettering."
  },
@@ -68,10 +56,6 @@
   "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Extreme wide establishing shot: An ancient African royal city on the Nile with sandstone temples, palaces and smoking iron furnaces, steep pyramids on a ridge in the distance, around 100 BC. golden-hour dusk light, long shadows, warm sky. historically accurate, realistic, no text, no lettering."
  },
  {
-  "id": "04-02-3",
-  "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Medium shot: Ancient Nubian ironworkers working clay bellows at a row of furnaces, glowing iron bloom, piles of dark slag, near the Nile, around 200 BC. warm late-afternoon sunlight, honey and ochre tones, soft haze. historically accurate, realistic, no text, no lettering."
- },
- {
   "id": "05-00-0",
   "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Wide shot: A traveller in early 19th-century Arab dress with a turban and a local guide leading a goat into a narrow red sandstone canyon, morning light. bright desert sun, pale sand and rock, heat haze. historically accurate, realistic, no text, no lettering."
  },
@@ -116,10 +100,6 @@
   "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Wide shot: A young athlete somersaulting over the back of a charging bull in a paved palace courtyard, spectators on balconies, Bronze Age Crete, around 1500 BC. warm late-afternoon sunlight, honey and ochre tones, soft haze. historically accurate, realistic, no text, no lettering."
  },
  {
-  "id": "07-05-2",
-  "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Wide shot: A huge volcanic eruption column rising from an island in the Aegean Sea, ash cloud over dark water, small Bronze Age ships fleeing in the foreground. muted grey light, smoke and dust, quiet aftermath. historically accurate, realistic, no text, no lettering."
- },
- {
   "id": "08-00-0",
   "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Wide shot: 1850s railway labourers in turbans carrying baskets of old red bricks from a large ancient mound to a half-built railway embankment, British engineers watching. bright desert sun, pale sand and rock, heat haze. historically accurate, realistic, no text, no lettering."
  },
@@ -158,9 +138,5 @@
  {
   "id": "10-03-3",
   "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Wide shot: A Late Bronze Age walled citadel on fire at night, flames above sloping stone walls and towers, smoke over the plain, around 1180 BC. night, moonlight blue with orange torchlight. historically accurate, realistic, no text, no lettering."
- },
- {
-  "id": "11-02-1",
-  "prompt": "Photorealistic cinematic historical film still, anamorphic, film grain. Extreme wide establishing shot: An unexcavated ancient mound covered in grass in a misty plain at dawn, a single archaeologist with a surveying pole on top. cool early-morning light, mist, soft pastel sky. historically accurate, realistic, no text, no lettering."
  }
 ]

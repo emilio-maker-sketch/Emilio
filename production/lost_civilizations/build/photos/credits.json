@@ -907,5 +907,95 @@
   "artist": "Dosseman",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Troy_Schliemann_trench_2658.jpg/1920px-Troy_Schliemann_trench_2658.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Troy_Schliemann_trench_2658.jpg"
+ },
+ "u-music-tablet": {
+  "title": "File:Damascus National Museum musical scales of Ugarit 7796.jpg",
+  "w": 4256,
+  "h": 2832,
+  "license": "CC BY-SA 4.0",
+  "artist": "Dosseman",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Damascus_National_Museum_musical_scales_of_Ugarit_7796.jpg/1920px-Damascus_National_Museum_musical_scales_of_Ugarit_7796.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Damascus_National_Museum_musical_scales_of_Ugarit_7796.jpg"
+ },
+ "u-corbel": {
+  "title": "File:Ugarit Corbel.jpg",
+  "w": 2560,
+  "h": 1920,
+  "license": "CC BY 3.0",
+  "artist": "Disdero (talk · contribs)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ugarit_Corbel.jpg/1920px-Ugarit_Corbel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ugarit_Corbel.jpg"
+ },
+ "x-knossos": {
+  "title": "File:Ruins of the Minoan Palace in Knossos.jpg",
+  "w": 4512,
+  "h": 3000,
+  "license": "CC BY-SA 4.0",
+  "artist": "Annatsach",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ruins_of_the_Minoan_Palace_in_Knossos.jpg/1920px-Ruins_of_the_Minoan_Palace_in_Knossos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_Minoan_Palace_in_Knossos.jpg"
+ },
+ "x-giza": {
+  "title": "File:All Gizah Pyramids.jpg",
+  "w": 4372,
+  "h": 2906,
+  "license": "CC BY-SA 2.0",
+  "artist": "Ricardo Liberato",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1920px-All_Gizah_Pyramids.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+ },
+ "x-hattusa-kingsgate": {
+  "title": "File:King's Gate, Hattusa.jpg",
+  "w": 5184,
+  "h": 3456,
+  "license": "CC BY-SA 3.0",
+  "artist": "Bernard Gagnon",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/King%27s_Gate%2C_Hattusa.jpg/1920px-King%27s_Gate%2C_Hattusa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:King%27s_Gate,_Hattusa.jpg"
+ },
+ "x-sumer-tablet": {
+  "title": "File:Sumerian cuneiform tablet dating approximately 2041 B.C. Is a receipt for the donation of livestock to the feast for a Sumerian king.jpg",
+  "w": 2040,
+  "h": 1531,
+  "license": "CC BY-SA 2.0",
+  "artist": "Oregon State University",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sumerian_cuneiform_tablet_dating_approximately_2041_B.C._Is_a_receipt_for_the_donation_of_livestock_to_the_feast_for_a_Sumerian_king.jpg/1920px-Sumerian_cuneiform_tablet_dating_approximately_2041_B.C._Is_a_receipt_for_the_donation_of_livestock_to_the_feast_for_a_Sumerian_king.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sumerian_cuneiform_tablet_dating_approximately_2041_B.C._Is_a_receipt_for_the_donation_of_livestock_to_the_feast_for_a_Sumerian_king.jpg"
+ },
+ "x-indus-elephant": {
+  "title": "File:Elephant seal of Indus Valley, Indian Museum, Kolkata.jpg",
+  "w": 3920,
+  "h": 2204,
+  "license": "CC BY-SA 4.0",
+  "artist": "Royroydeb",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Elephant_seal_of_Indus_Valley%2C_Indian_Museum%2C_Kolkata.jpg/1920px-Elephant_seal_of_Indus_Valley%2C_Indian_Museum%2C_Kolkata.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elephant_seal_of_Indus_Valley,_Indian_Museum,_Kolkata.jpg"
+ },
+ "x-yerkapi": {
+  "title": "File:Yerkapi, Hattusa 01.jpg",
+  "w": 4965,
+  "h": 3310,
+  "license": "CC BY-SA 3.0",
+  "artist": "Bernard Gagnon",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Yerkapi%2C_Hattusa_01.jpg/1920px-Yerkapi%2C_Hattusa_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yerkapi,_Hattusa_01.jpg"
+ },
+ "x-zim-tower": {
+  "title": "File:Conical tower – Great Zimbabwe.jpg",
+  "w": 4000,
+  "h": 6000,
+  "license": "CC BY 3.0",
+  "artist": "Fanny Schertzer",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Conical_tower_%E2%80%93_Great_Zimbabwe.jpg/1920px-Conical_tower_%E2%80%93_Great_Zimbabwe.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Conical_tower_%E2%80%93_Great_Zimbabwe.jpg"
+ },
+ "x-ugarit-site": {
+  "title": "File:Syrien, historische Stadt Ugarit.1.JPG",
+  "w": 2816,
+  "h": 2112,
+  "license": "CC BY-SA 4.0",
+  "artist": "Feldstein",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Syrien%2C_historische_Stadt_Ugarit.1.JPG/1920px-Syrien%2C_historische_Stadt_Ugarit.1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Syrien,_historische_Stadt_Ugarit.1.JPG"
  }
 }

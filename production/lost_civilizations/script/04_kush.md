@@ -2,8 +2,9 @@
 
 There are more pyramids in Sudan than in Egypt. Near the Nile, at a place called Meroë, around two hundred of them stand in rows on low desert ridges: smaller and steeper than the pyramids of Giza, many of them with their tops broken off. They were built by the kings and queens of Kush, a kingdom that lasted for well over a thousand years and was almost written out of history.
 > EWS | slow push | photo | desert | | The pyramids of Meroë in the desert of Sudan {LT: The pyramids of Meroë | an engraving, 1821} [q: Meroe pyramids]
-> WS | drift | photo | desert | | A row of steep pyramids at Meroë with broken tops [q: Meroe pyramids north cemetery]
-> MAP | static | map | map | | The Kingdom of Kush on the Nile south of Egypt, with Napata and Meroë
+> WS | drift | photo | desert | | The three pyramids of Giza {src: build/photos/x-giza.jpg} {at: than the pyramids of Giza} {LT: The pyramids of Giza | Egypt, for comparison}
+> WS | drift | photo | desert | | A row of steep pyramids at Meroë with broken tops {src: build/photos/04-00-1.jpg} {at: many of them with their tops}
+> MAP | static | map | map | | The Kingdom of Kush on the Nile south of Egypt, with Napata and Meroë {src: gfx/04-00-2} {at: They were built by}
 
 For the Egyptians, Kush was a neighbour, a rival, and at times a colony. Then, in the eighth century BC, the tables turned. A Kushite king named Piye marched north and conquered Egypt. For almost a century the kings of Kush ruled as pharaohs, the dynasty Egyptologists call the Twenty-Fifth.
 > MS | slow push | photo | neutral | | Statues of the Kushite pharaohs from Dukki Gel at Kerma [q: Kerma Museum statues Kushite kings]
@@ -13,9 +14,9 @@ For the Egyptians, Kush was a neighbour, a rival, and at times a colony. Then, i
 
 After the Assyrians drove them out of Egypt, the Kushites kept their own kingdom in the south. Their capital eventually moved to Meroë. It became a city of temples and palaces, and a centre of iron working: huge mounds of iron slag still lie around the ruins. Meroë traded with Egypt and later with the Roman world, and its queens, called kandake, sometimes ruled in their own right.
 > EWS | slow push | vid | dusk | | An ancient African royal city on the Nile with sandstone temples, palaces and smoking iron furnaces, steep pyramids on a ridge in the distance, around 100 BC {LT: Meroë | an AI reconstruction}
-> WS | drift | photo | desert | | The ruins of the royal city of Meroë [q: Meroe royal city ruins]
-> MS | slow push | photo | neutral | | Relief of a Meroitic queen in a pyramid chapel [q: Meroe pyramid chapel relief queen]
-> MS | slow push | still | gold | | Ancient Nubian ironworkers working clay bellows at a row of furnaces, glowing iron bloom, piles of dark slag, near the Nile, around 200 BC
+> WS | drift | photo | desert | | The ruins of the royal city of Meroë {src: build/photos/04-02-1.jpg} {at: It became a city}
+> MS | slow push | still | gold | | Ancient Nubian ironworkers working clay bellows at a row of furnaces, glowing iron bloom, piles of dark slag, near the Nile, around 200 BC {src: build/gen/z_04-02-3.png} {at: and a centre of iron}
+> MS | slow push | photo | neutral | | Relief of a Meroitic queen in a pyramid chapel {src: build/photos/04-02-2.jpg} {at: and its queens}
 
 So why was Kush forgotten? Partly because Europeans assumed that anything impressive along the Nile must be Egyptian. And partly because of its writing. From around the second century BC, the Kushites wrote their own language in their own script, called Meroitic. In 1909 the British scholar Francis Llewellyn Griffith worked out how to pronounce its signs. But the language itself has still not been fully understood. We can read Meroitic aloud, and still not know what most of it means.
 > CU | slow push | photo | neutral | | A stone inscription in Meroitic script [q: Meroitic inscription]

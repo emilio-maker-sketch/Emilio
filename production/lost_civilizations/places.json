@@ -1,0 +1,19 @@
+{
+ "ugarit": ["Ugarit", "Ugaritic", "Ras Shamra", "Minet el-Beida", "Syria", "Syrian"],
+ "cyprus": ["Cyprus", "Alashiya"],
+ "crete": ["Crete", "Cretan", "Knossos", "Minoan", "Minoans", "Phaistos", "Malia", "Zakros", "Heraklion"],
+ "thera": ["Thera", "Santorini", "Akrotiri"],
+ "egypt": ["Egypt", "Egyptian", "Egyptians", "Giza", "Nile", "pharaoh", "pharaohs", "Thebes", "Karnak", "Amarna"],
+ "mesopotamia": ["Mesopotamia", "Mesopotamian", "Sumer", "Sumerian", "Sumerians", "Ur", "Uruk", "Girsu", "Telloh", "Babylon", "Babylonian", "Iraq", "Lagash", "Akkad", "Akkadian"],
+ "petra": ["Petra", "Nabataean", "Nabataeans", "Jordan", "Wadi Musa", "Siq", "Treasury"],
+ "troy": ["Troy", "Trojan", "Hisarlik", "Hisarlık", "Ilios", "Wilusa"],
+ "hittites": ["Hittite", "Hittites", "Hattusa", "Boğazköy", "Bogazkoy", "Anatolia", "Hatti", "Yazılıkaya"],
+ "indus": ["Indus", "Harappa", "Harappan", "Mohenjo-daro", "Lothal", "Pakistan"],
+ "kush": ["Kush", "Kushite", "Meroë", "Meroe", "Meroitic", "Sudan", "Nubia", "Nubian", "Napata", "Jebel Barkal"],
+ "zimbabwe": ["Great Zimbabwe", "Zimbabwe", "Shona", "Rhodesia"],
+ "olmec": ["Olmec", "Olmecs", "La Venta", "San Lorenzo", "Tres Zapotes", "Veracruz", "Tabasco", "Villahermosa", "Mexico", "Mexican"],
+ "rome": ["Rome", "Roman", "Romans", "Colosseum"],
+ "greece": ["Greece", "Athens", "Mycenae", "Mycenaean"],
+ "china": ["China", "Chinese"],
+ "india": ["India", "Indian"]
+}

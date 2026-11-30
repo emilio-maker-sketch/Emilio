@@ -29,5 +29,6 @@ They also wrote, and we cannot read it. Their script, called Linear A, appears o
 
 What brought the Minoans down is still debated. Around 1600 BC, the volcano on the island of Thera, now Santorini, blew apart in one of the largest eruptions of the last ten thousand years, burying the Minoan town of Akrotiri under ash. Around 1450 BC, many sites on Crete were destroyed by fire. The palaces were abandoned, the Minoans disappeared into legend, and only the story of the labyrinth survived.
 > EWS | slow push | photo | sea | | The flooded caldera of Santorini {LT: Santorini | the caldera left by the eruption, today} [q: Santorini caldera]
-> WS | drift | photo | neutral | | Excavated houses at Akrotiri under the protective roof [q: Akrotiri excavation Santorini]
-> WS | slow push | still | ash | | A huge volcanic eruption column rising from an island in the Aegean Sea, ash cloud over dark water, small Bronze Age ships fleeing in the foreground {LT: The eruption of Thera | an AI reconstruction}
+> WS | slow push | still | ash | | A huge volcanic eruption column rising from an island in the Aegean Sea, ash cloud over dark water, small Bronze Age ships fleeing in the foreground {src: build/gen/z_07-05-2.png} {at: blew apart} {LT: The eruption of Thera | an AI reconstruction}
+> WS | drift | photo | neutral | | Excavated houses at Akrotiri under the protective roof {src: build/photos/07-05-1.jpg} {at: burying the Minoan town}
+> WS | drift | photo | warm | | The ruins of the Minoan palace at Knossos {src: build/photos/x-knossos.jpg} {at: Around 1450 BC} {LT: Knossos, Crete | today}
