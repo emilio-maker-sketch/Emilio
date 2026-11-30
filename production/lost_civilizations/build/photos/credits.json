@@ -1033,5 +1033,41 @@
   "artist": "Rod Waddington from Kergunyah, Australia",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Stelae%2C_Aksum%2C_Ethiopia_%287158408756%29.jpg/1920px-Stelae%2C_Aksum%2C_Ethiopia_%287158408756%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Stelae,_Aksum,_Ethiopia_(7158408756).jpg"
+ },
+ "x-mycenae": {
+  "title": "File:Lion Gate, Mycenae, 201510.jpg",
+  "w": 5794,
+  "h": 3855,
+  "license": "CC BY-SA 4.0",
+  "artist": "Zde",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Lion_Gate%2C_Mycenae%2C_201510.jpg/1920px-Lion_Gate%2C_Mycenae%2C_201510.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lion_Gate,_Mycenae,_201510.jpg"
+ },
+ "x-paris": {
+  "title": "File:Judgement of Paris Louvre F287.jpg",
+  "w": 3008,
+  "h": 2000,
+  "license": "Public domain",
+  "artist": "Unknown artistUnknown artist",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Judgement_of_Paris_Louvre_F287.jpg/1920px-Judgement_of_Paris_Louvre_F287.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Judgement_of_Paris_Louvre_F287.jpg"
+ },
+ "x-mugabe": {
+  "title": "File:Robert Mugabe, Zimbabwe Prime Minister 1980 (13746613095).jpg",
+  "w": 2473,
+  "h": 1755,
+  "license": "CC BY-SA 2.0",
+  "artist": "Archives New Zealand from New Zealand",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Robert_Mugabe%2C_Zimbabwe_Prime_Minister_1980_%2813746613095%29.jpg/1920px-Robert_Mugabe%2C_Zimbabwe_Prime_Minister_1980_%2813746613095%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_Mugabe,_Zimbabwe_Prime_Minister_1980_(13746613095).jpg"
+ },
+ "x-mohenjo1924": {
+  "title": "File:Mohenja-daro excavations 1924.jpg",
+  "w": 3729,
+  "h": 2426,
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Mohenja-daro_excavations_1924.jpg/1920px-Mohenja-daro_excavations_1924.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mohenja-daro_excavations_1924.jpg"
  }
 }

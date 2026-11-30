@@ -203,8 +203,8 @@
   },
   {
    "file": "wind.wav",
-   "start": 149.74,
-   "end": 164.25,
+   "start": 146.71,
+   "end": 155.73,
    "gain": 0.06
   },
   {
@@ -445,12 +445,6 @@
    "file": "paper.wav",
    "start": 105.89,
    "gain": 0.25,
-   "hit": true
-  },
-  {
-   "file": "thud.wav",
-   "start": 133.57,
-   "gain": 0.3,
    "hit": true
   },
   {
