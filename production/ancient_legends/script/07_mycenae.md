@@ -47,7 +47,8 @@ Mycenae was even richer than Schliemann knew. Outside the walls stand great beeh
 > MS | slow push | photo | neutral | | The Warrior Vase from Mycenae [q: Warrior Vase Mycenae] {at: The Bronze Age Greeks Homer}
 
 The biggest surprise came in 1952. Clay tablets inscribed in a script called Linear B had been found at Knossos and at Pylos, in the palace where Homer placed the old king Nestor. A young English architect, Michael Ventris, who had been fascinated by the script since he was a schoolboy, finally deciphered it. It was Greek, the earliest Greek ever written, centuries older than Homer.
-> WS | drift | photo | warm | | The ruins of the Palace of Nestor at Pylos [q: Palace of Nestor ruins Pylos] {at: in the palace where Homer} {LT: The Palace of Nestor | Pylos}
+> MS | slow push | photo | neutral | | Linear B tablets from Knossos in the Heraklion museum [q: Linear B tablets Heraklion museum]
+> WS | drift | photo | warm | | The ruins of the Palace of Nestor at Pylos [q: Palace of Nestor ruins Pylos] {at: and at Pylos, in the palace} {LT: The Palace of Nestor | Pylos}
 > CU | drift | photo | neutral | | A Linear B tablet [q: Linear B tablet Pylos National Archaeological Museum] {at: A young English architect}
 > CU | slow push | photo | neutral | | A Linear B tablet listing chariots, from Knossos [q: Linear B tablet chariot ideogram Knossos] {at: finally deciphered it}
 

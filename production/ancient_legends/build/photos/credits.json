@@ -89,7 +89,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ostia_Antica_-_museo_-_Archigallus_che_sacrifica_a_Cibele_1050469.JPG",
   "via": "Archigallus relief"
  },
- "01-03-3": {
+ "01-03-2": {
   "title": "File:Pluto Serapis Archmus Heraklion.jpg",
   "w": 2705,
   "h": 4592,
@@ -249,7 +249,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Marble_relief_showing_transport_amphorae_MET_LC-25_78_63.jpg",
   "via": "Greek transport amphorae museum"
  },
- "02-03-2": {
+ "02-03-3": {
   "title": "File:Nile River Delta (MODIS 2020-06-19).jpg",
   "w": 2677,
   "h": 2241,
@@ -259,7 +259,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Nile_River_Delta_(MODIS_2020-06-19).jpg",
   "via": "Nile Delta landscape"
  },
- "02-03-4": {
+ "02-03-5": {
   "title": "File:Votive statue of the god Osiris in bronze and gold 700-80 BCE (Saite to Ptolemaic Periods) Penn Museum 02.jpg",
   "w": 3000,
   "h": 4000,
@@ -299,7 +299,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:The_Destruction_of_%27L%27Orient%27_at_the_Battle_of_the_Nile,_1_August_1798_RMG_BHC0509.tiff",
   "via": "Battle of the Nile L'Orient explosion painting"
  },
- "02-10-1": {
+ "02-10-2": {
   "title": "File:Neith statuette, bronze - Museo Egizio, Turin C 315 p02.jpg",
   "w": 4500,
   "h": 6208,
@@ -339,7 +339,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Red-figure_kylix_Scythian_archer_(Boston_MFA_01.8074).jpg",
   "via": "Scythian archer Greek vase"
  },
- "03-01-2": {
+ "03-01-4": {
   "title": "File:Olbia - 400-380 BC - bronze coin - gorgoneion - eagle with dolphin - Berlin MK BM 18202520.jpg",
   "w": 4428,
   "h": 3648,
@@ -469,7 +469,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Siberian_Ice_Maiden_(reconstruction).jpg",
   "via": "Siberian Ice Maiden"
  },
- "03-11-1": {
+ "03-11-2": {
   "title": "File:Arzhan 2 belt elements.jpg",
   "w": 3920,
   "h": 1597,
@@ -478,16 +478,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Arzhan_2_belt_elements.jpg/1920px-Arzhan_2_belt_elements.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Arzhan_2_belt_elements.jpg",
   "via": "Arzhan gold"
- },
- "03-12-0": {
-  "title": "File:Pektoral111.JPG",
-  "w": 1233,
-  "h": 1176,
-  "license": "Public domain",
-  "artist": "Terminator",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Pektoral111.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Pektoral111.JPG",
-  "via": "Scythian gold pectoral Tovsta Mohyla"
  },
  "03-13-2": {
   "title": "File:Ambrosios Painter - ARV 174 30 - amazon - Vaticano MV-MGE - 01.jpg",
@@ -649,7 +639,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:JRSLM_300116_Tel_Dan_Stele_02.jpg",
   "via": "JRSLM 300116 Tel Dan Stele 02"
  },
- "04-10-0": {
+ "04-10-1": {
   "title": "File:Mesha Stele Louvre.JPG",
   "w": 1952,
   "h": 2608,
@@ -739,16 +729,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:3._Part_of_the_clay_tablet_of_Kadesh_Treaty,_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y,_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient,_Istanbul,_Turkey.jpg",
   "via": "Kadesh treaty"
  },
- "05-10-0": {
-  "title": "File:Templo de Ramsés II, Abu Simbel, Egipto, 2022-04-02, DD 74-76 HDR.jpg",
-  "w": 8234,
-  "h": 4787,
-  "license": "CC BY-SA 4.0",
-  "artist": "Diego Delso",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg/1920px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_74-76_HDR.jpg",
-  "via": "Ramesses II chariot Kadesh"
- },
  "06-00-3": {
   "title": "File:Mosaic depicting Theseus fighting the Minotaur from Room 42 the House of the Labyrinth Pompeii VI 11,9.jpg",
   "w": 3345,
@@ -779,7 +759,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Throne_of_Minos_at_Knossos_Palace.jpg",
   "via": "Knossos palace view"
  },
- "06-04-1": {
+ "06-04-2": {
   "title": "File:Grand Staircase in Knossos, Crete 001.JPG",
   "w": 2848,
   "h": 4288,
@@ -829,7 +809,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Small_golden_double_head_minoan_axe_archmus_Heraklion.jpg",
   "via": "Minoan double axe labrys Heraklion"
  },
- "06-11-5": {
+ "06-11-4": {
   "title": "File:Evans' horns Knossos Palace.jpg",
   "w": 4022,
   "h": 2966,
@@ -999,7 +979,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:07Mykene_Atreus03.jpg",
   "via": "Treasury of Atreus interior dome"
  },
- "07-08-0": {
+ "07-08-1": {
   "title": "File:Pylos 5.jpg",
   "w": 4080,
   "h": 3072,
@@ -1009,7 +989,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Pylos_5.jpg",
   "via": "Palace of Nestor ruins Pylos"
  },
- "07-08-1": {
+ "07-08-2": {
   "title": "File:Linear B tablet Clay from Pylos end of 13th century BCE NAM Athens 01.jpg",
   "w": 3000,
   "h": 4000,
@@ -1049,7 +1029,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mykonos_vase_7th_cent_bce_early_depiction_of_Trojan_Horse_photographed_by_Travellingrunes_Flickr_2949254926_4c9dc0882d_o.png",
   "via": "Mykonos vase Trojan horse"
  },
- "08-02-1": {
+ "08-02-2": {
   "title": "File:Bust of Alexander the Great.jpg",
   "w": 4928,
   "h": 7389,
@@ -1059,7 +1039,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Alexander_the_Great.jpg",
   "via": "Alexander Great bust"
  },
- "08-02-2": {
+ "08-02-3": {
   "title": "File:Hadrianic Odeon in Troy IX (Ilion).Turkey (3).jpg",
   "w": 4288,
   "h": 3216,
@@ -1068,16 +1048,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hadrianic_Odeon_in_Troy_IX_%28Ilion%29.Turkey_%283%29.jpg/1920px-Hadrianic_Odeon_in_Troy_IX_%28Ilion%29.Turkey_%283%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Hadrianic_Odeon_in_Troy_IX_(Ilion).Turkey_(3).jpg",
   "via": "Troy odeon Roman Ilion"
- },
- "08-03-1": {
-  "title": "File:Troy view of mound (1991).jpg",
-  "w": 4535,
-  "h": 2872,
-  "license": "CC BY 4.0",
-  "artist": "Mark Landon",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Troy_view_of_mound_%281991%29.jpg/1920px-Troy_view_of_mound_%281991%29.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Troy_view_of_mound_(1991).jpg",
-  "via": "Hisarlik Troy mound"
  },
  "08-05-4": {
   "title": "File:Tesoro di priamo, bracciale lamellare con decorazione a spirale, dal tesoro F, oro, cat. 123 (02).jpg",
@@ -1089,7 +1059,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Tesoro_di_priamo,_bracciale_lamellare_con_decorazione_a_spirale,_dal_tesoro_F,_oro,_cat._123_(02).jpg",
   "via": "Priam's Treasure Pushkin Museum gold"
  },
- "08-07-0": {
+ "08-07-1": {
   "title": "File:Container Ship South of 1915 Çanakkale Bridge, Dardanelles Strait, 2024.jpg",
   "w": 5714,
   "h": 2708,
@@ -1109,7 +1079,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Chigi_Painter_-_CVPAP_32_A_3_-_battle_of_phalanxes_-_chariots_and_riders_-_judgement_of_Paris_-_hunting_scenes_-_Roma_MNEVG_22679_-_20.jpg",
   "via": "Paris Alexandros vase painting"
  },
- "08-12-2": {
+ "08-12-3": {
   "title": "File:Boars's tusk helmet NAMA6568 Athens Greece1.jpg",
   "w": 2981,
   "h": 4084,
@@ -1309,26 +1279,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Egyptian_Museum_9.JPG",
   "via": "Thonis-Heracleion stele Nectanebo"
  },
- "02-04-2": {
-  "title": "File:Aristotelis omnem logicam - Upper cover (c19b11-16).jpg",
-  "w": 2152,
-  "h": 3005,
-  "license": "CC0",
-  "artist": "Unspecified",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Aristotelis_omnem_logicam_-_Upper_cover_%28c19b11-16%29.jpg/1920px-Aristotelis_omnem_logicam_-_Upper_cover_%28c19b11-16%29.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Aristotelis_omnem_logicam_-_Upper_cover_(c19b11-16).jpg",
-  "via": "Herodotus Histories Aldine"
- },
- "05-11-2": {
-  "title": "File:Ramses III (Ramesses II) lanciato col suo carro, e seguito da tre figli ugualmente sul carro, assale una fortezza piantata sopra una rupe, saettandone gli atterriti difensori (NYPL b14291206-425635).jpg",
-  "w": 6582,
-  "h": 4560,
-  "license": "Public domain",
-  "artist": "Scan by NYPL",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ramses_III_%28Ramesses_II%29_lanciato_col_suo_carro%2C_e_seguito_da_tre_figli_ugualmente_sul_carro%2C_assale_una_fortezza_piantata_sopra_una_rupe%2C_saettandone_gli_atterriti_difensori_%28NYPL_b14291206-425635%29.jpg/1920px-thumbnail.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ramses_III_(Ramesses_II)_lanciato_col_suo_carro,_e_seguito_da_tre_figli_ugualmente_sul_carro,_assale_una_fortezza_piantata_sopra_una_rupe,_saettandone_gli_atterriti_difensori_(NYPL_b14291206-425635).jpg",
-  "via": "Ramesses II chariot Kadesh"
- },
  "07-11-1": {
   "title": "File:Greece-0400 (2215125395).jpg",
   "w": 2448,
@@ -1339,7 +1289,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Greece-0400_(2215125395).jpg",
   "via": "Mycenae palace megaron ruins summit"
  },
- "05-10-1": {
+ "05-10-2": {
   "title": "File:Sirkeli entferntes Relief1.jpg",
   "w": 3456,
   "h": 5184,
@@ -1349,7 +1299,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Sirkeli_entferntes_Relief1.jpg",
   "via": "Sirkeli Höyük relief"
  },
- "05-13-1": {
+ "05-13-2": {
   "title": "File:Hattusa Royal citadel from south.JPG",
   "w": 2816,
   "h": 1880,
@@ -1358,16 +1308,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hattusa_Royal_citadel_from_south.JPG/1920px-Hattusa_Royal_citadel_from_south.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Hattusa_Royal_citadel_from_south.JPG",
   "via": "Büyükkale Hattusa citadel"
- },
- "02-09-3": {
-  "title": "File:US Navy 100804-N-9671T-032 Underwater archeologists George Schwarz, left, and Alexis Catsambis position a lift bag to readjust shoring during the excavation of the U.S. sloop-of-war Scorpion.jpg",
-  "w": 4288,
-  "h": 2848,
-  "license": "Public domain",
-  "artist": "U.S. Navy photo by Mass Communication Specialist 2nd Class Kenneth G. Takada",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/US_Navy_100804-N-9671T-032_Underwater_archeologists_George_Schwarz%2C_left%2C_and_Alexis_Catsambis_position_a_lift_bag_to_readjust_shoring_during_the_excavation_of_the_U.S._sloop-of-war_Scorpion.jpg/1920px-thumbnail.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_100804-N-9671T-032_Underwater_archeologists_George_Schwarz,_left,_and_Alexis_Catsambis_position_a_lift_bag_to_readjust_shoring_during_the_excavation_of_the_U.S._sloop-of-war_Scorpion.jpg",
-  "via": "underwater archaeology lifting bag"
  },
  "00-03-1": {
   "title": "File:Histoire ancienne jusqu'à César, second redaction (folio 67r).png",
@@ -1448,16 +1388,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Enthroned_Cybele_%2849344792688%29.jpg/1920px-Enthroned_Cybele_%2849344792688%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Enthroned_Cybele_(49344792688).jpg",
   "via": "Cybele enthroned statue"
- },
- "01-03-2": {
-  "title": "File:The Plutonium (Pluto's Gate), a sacred cave believed to be an entrance to the underworld and the oldest local sanctuary, Hierapolis, Phrygia, Turkey (31528582034).jpg",
-  "w": 4928,
-  "h": 3264,
-  "license": "CC BY-SA 2.0",
-  "artist": "Carole Raddato from FRANKFURT, Germany",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_Plutonium_%28Pluto%27s_Gate%29%2C_a_sacred_cave_believed_to_be_an_entrance_to_the_underworld_and_the_oldest_local_sanctuary%2C_Hierapolis%2C_Phrygia%2C_Turkey_%2831528582034%29.jpg/1920px-thumbnail.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Plutonium_(Pluto%27s_Gate),_a_sacred_cave_believed_to_be_an_entrance_to_the_underworld_and_the_oldest_local_sanctuary,_Hierapolis,_Phrygia,_Turkey_(31528582034).jpg",
-  "via": "Plutonium Hierapolis"
  },
  "01-04-0": {
   "title": "File:Vatican, Apostolic Library MS Vatican Greek 1288 fol 2v Cassius Dio Roman History 78.8.6-78.11.1.jpg",
@@ -1569,16 +1499,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Hierapolis_Tomb_of_Saint_Philip_before_complete_excavation_4958.jpg",
   "via": "Francesco D'Andria"
  },
- "01-07-4": {
-  "title": "File:Plutonium (Pluto's Gate) in Hierapolis 01.jpg",
-  "w": 3264,
-  "h": 4928,
-  "license": "CC BY-SA 2.0",
-  "artist": "Carole Raddato from FRANKFURT, Germany",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Plutonium_%28Pluto%27s_Gate%29_in_Hierapolis_01.jpg/1920px-Plutonium_%28Pluto%27s_Gate%29_in_Hierapolis_01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Plutonium_(Pluto%27s_Gate)_in_Hierapolis_01.jpg",
-  "via": "Plutonium Hierapolis"
- },
  "01-08-1": {
   "title": "File:The Temple of Apollo built in the 3rd century AD using stone blocks from the older temple, Hierapolis, Phrygia, Turkey (32332234786).jpg",
   "w": 4866,
@@ -1588,26 +1508,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Temple_of_Apollo_built_in_the_3rd_century_AD_using_stone_blocks_from_the_older_temple%2C_Hierapolis%2C_Phrygia%2C_Turkey_%2832332234786%29.jpg/1920px-The_Temple_of_Apollo_built_in_the_3rd_century_AD_using_stone_blocks_from_the_older_temple%2C_Hierapolis%2C_Phrygia%2C_Turkey_%2832332234786%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Apollo_built_in_the_3rd_century_AD_using_stone_blocks_from_the_older_temple,_Hierapolis,_Phrygia,_Turkey_(32332234786).jpg",
   "via": "Hierapolis Apollo temple"
- },
- "01-08-2": {
-  "title": "File:Plutonion in Hierapolis 7.jpg",
-  "w": 5184,
-  "h": 3456,
-  "license": "CC BY-SA 4.0",
-  "artist": "Interfase",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Plutonion_in_Hierapolis_7.jpg/1920px-Plutonion_in_Hierapolis_7.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Plutonion_in_Hierapolis_7.jpg",
-  "via": "Ploutonion Hierapolis"
- },
- "01-08-3": {
-  "title": "File:Plutonion in Hierapolis 5.jpg",
-  "w": 5184,
-  "h": 3456,
-  "license": "CC BY-SA 4.0",
-  "artist": "Interfase",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Plutonion_in_Hierapolis_5.jpg/1920px-Plutonion_in_Hierapolis_5.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Plutonion_in_Hierapolis_5.jpg",
-  "via": "Ploutonion Hierapolis"
  },
  "01-08-4": {
   "title": "File:Plutonion in Hierapolis 2.jpg",
@@ -1729,16 +1629,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Kerstiaen_de_Keuninck_-_Aeneas_fleeing_from_burning_Troy.jpg",
   "via": "burning of Troy painting Kerstiaen de Keuninck"
  },
- "02-01-5": {
-  "title": "File:Herodotus, Histories, with marginalia by Lorenzo Valla, Vat. gr. 122, fol. 41r und 122r.jpg",
-  "w": 2309,
-  "h": 1503,
-  "license": "Public domain",
-  "artist": "Herodotus",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Herodotus%2C_Histories%2C_with_marginalia_by_Lorenzo_Valla%2C_Vat._gr._122%2C_fol._41r_und_122r.jpg/1920px-Herodotus%2C_Histories%2C_with_marginalia_by_Lorenzo_Valla%2C_Vat._gr._122%2C_fol._41r_und_122r.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Herodotus,_Histories,_with_marginalia_by_Lorenzo_Valla,_Vat._gr._122,_fol._41r_und_122r.jpg",
-  "via": "Herodotus Histories manuscript"
- },
  "02-01-6": {
   "title": "File:(Recto) The 'Ville de Paris', French flag ship, Besika Bay, 22 July 1853- (verso) The French fleet joining the English in Besika Bay, 14 June 1853 RMG PZ0881-001.tiff",
   "w": 4800,
@@ -1769,7 +1659,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:ISS075-E-341_-_View_of_Egypt_-_Nile_Delta_-_Rosetta_Branch_-_Ashmoun_-_Samadon_-_Shamma_-_Al-Khatatba_(cropped).jpg",
   "via": "Nile Rosetta branch river"
  },
- "02-03-0": {
+ "02-03-1": {
   "title": "File:Nectanebo I-E 25492-P7181070-gradient.jpg",
   "w": 5000,
   "h": 5000,
@@ -1779,7 +1669,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Nectanebo_I-E_25492-P7181070-gradient.jpg",
   "via": "Nectanebo I statue"
  },
- "02-03-1": {
+ "02-03-2": {
   "title": "File:Jean-Francois Champollion - Plan Des Ruines De Sais.png",
   "w": 1749,
   "h": 2481,
@@ -1789,7 +1679,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Jean-Francois_Champollion_-_Plan_Des_Ruines_De_Sais.png",
   "via": "Sais Egypt ruins Sa el-Hagar"
  },
- "02-03-3": {
+ "02-03-4": {
   "title": "File:Imitation of Athenian silver tetradrachm - 350-300 BC - head of Athena - owl - Berlin MK AM.jpg",
   "w": 2367,
   "h": 2367,
@@ -1799,7 +1689,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Imitation_of_Athenian_silver_tetradrachm_-_350-300_BC_-_head_of_Athena_-_owl_-_Berlin_MK_AM.jpg",
   "via": "Athenian tetradrachm owl coin"
  },
- "02-03-5": {
+ "02-03-6": {
   "title": "File:Boat Model, Rosicrucian Egyptian Museum.jpg",
   "w": 4815,
   "h": 2708,
@@ -1808,16 +1698,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Boat_Model%2C_Rosicrucian_Egyptian_Museum.jpg/1920px-Boat_Model%2C_Rosicrucian_Egyptian_Museum.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Boat_Model,_Rosicrucian_Egyptian_Museum.jpg",
   "via": "Egyptian model boat museum"
- },
- "02-04-1": {
-  "title": "File:Aboukir.jpg",
-  "w": 1042,
-  "h": 1100,
-  "license": "Public domain",
-  "artist": "George Arnald (1766–1841)",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Aboukir.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Aboukir.jpg",
-  "via": "Aboukir 19th century"
  },
  "02-05-1": {
   "title": "File:2 1993 JPD&Franck Goddio fouilles San Diego.jpg",
@@ -1889,7 +1769,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Egypt%E2%80%99s_Mediterranean_Coast_(154431).jpg",
   "via": "Mediterranean Nile delta coast sea"
  },
- "02-10-2": {
+ "02-10-3": {
   "title": "File:Xlandi Bay 5th century amphoras GMA.jpg",
   "w": 2747,
   "h": 4135,
@@ -1899,7 +1779,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Xlandi_Bay_5th_century_amphoras_GMA.jpg",
   "via": "ancient shipwreck amphorae"
  },
- "02-10-3": {
+ "02-10-4": {
   "title": "File:Head of an anonymous Egyptian official broken from a block statue 01.jpg",
   "w": 3648,
   "h": 4412,
@@ -1918,16 +1798,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Herodotus_-_Metropolitan_Museum_of_Art.jpg/1920px-Herodotus_-_Metropolitan_Museum_of_Art.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Herodotus_-_Metropolitan_Museum_of_Art.jpg",
   "via": "Herodotus bust Metropolitan"
- },
- "02-12-1": {
-  "title": "File:Coastal ecosystems in northern Egypt (Copernicus 2025-11-06).png",
-  "w": 4961,
-  "h": 3508,
-  "license": "Attribution",
-  "artist": "European Union, Copernicus Sentinel-2 imagery",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Coastal_ecosystems_in_northern_Egypt_%28Copernicus_2025-11-06%29.png/1920px-Coastal_ecosystems_in_northern_Egypt_%28Copernicus_2025-11-06%29.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Coastal_ecosystems_in_northern_Egypt_(Copernicus_2025-11-06).png",
-  "via": "Nile delta wetland"
  },
  "02-12-2": {
   "title": "File:Fallen column from the four-columned temple of Isis Lochia, Sanctuary of Isis, Ancient Dion (6934143736).jpg",
@@ -2009,7 +1879,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Pt18-330.jpg",
   "via": "sand ripples seabed"
  },
- "03-01-1": {
+ "03-01-2": {
   "title": "File:Vas d'or amb representació d'escites, kurgan de Kul-Oba, segona meitat del segle IV aC.JPG",
   "w": 1798,
   "h": 2001,
@@ -2079,16 +1949,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Excavation_in_Chodlik.JPG",
   "via": "kurgan excavation"
  },
- "03-06-2": {
-  "title": "File:Scythian Gold Torque from Crimea, 4th Cent. BC, on Loan from Hermitage. Displayed at Athens Acropolis Museum (27826472713).jpg",
-  "w": 5184,
-  "h": 3456,
-  "license": "CC0",
-  "artist": "Gary Todd from Xinzheng, China",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Scythian_Gold_Torque_from_Crimea%2C_4th_Cent._BC%2C_on_Loan_from_Hermitage._Displayed_at_Athens_Acropolis_Museum_%2827826472713%29.jpg/1920px-Scythian_Gold_Torque_from_Crimea%2C_4th_Cent._BC%2C_on_Loan_from_Hermitage._Displayed_at_Athens_Acropolis_Museum_%2827826472713%29.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Scythian_Gold_Torque_from_Crimea,_4th_Cent._BC,_on_Loan_from_Hermitage._Displayed_at_Athens_Acropolis_Museum_(27826472713).jpg",
-  "via": "Scythian gold Hermitage"
- },
  "03-07-0": {
   "title": "File:Valley of the river Akkol in the Altai Mountains, Russia.jpg",
   "w": 5365,
@@ -2098,16 +1958,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Valley_of_the_river_Akkol_in_the_Altai_Mountains%2C_Russia.jpg/1920px-Valley_of_the_river_Akkol_in_the_Altai_Mountains%2C_Russia.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Valley_of_the_river_Akkol_in_the_Altai_Mountains,_Russia.jpg",
   "via": "Altai Mountains valley"
- },
- "03-07-1": {
-  "title": "File:Pazyryk Culture Up in the Altai.jpg",
-  "w": 2654,
-  "h": 819,
-  "license": "CC BY-SA 4.0",
-  "artist": "Annak100",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Pazyryk_Culture_Up_in_the_Altai.jpg/1920px-Pazyryk_Culture_Up_in_the_Altai.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Pazyryk_Culture_Up_in_the_Altai.jpg",
-  "via": "Pazyryk kurgans"
  },
  "03-07-2": {
   "title": "File:Pazyryk burial from Baga Turgen Gol site, Bayan-Ölgiy province, Western Mongolia.jpg",
@@ -2159,7 +2009,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%B0%D1%82%D0%BE_%D0%A3%D0%BA%D0%BE%D0%BA,_%D0%B2_%D0%B4%D0%B0%D0%BB%D0%B5%D0%BA%D0%B5_%D0%B2%D0%B8%D0%B4%D0%BD%D0%B5%D0%B5%D1%82%D1%81%D1%8F_%D0%A2%D0%B0%D0%B1%D1%8B%D0%BD_%D0%91%D0%BE%D0%B3%D0%B4%D0%BE_%D0%9E%D0%BB%D0%B0.jpg",
   "via": "Ukok plateau"
  },
- "03-10-1": {
+ "03-10-2": {
   "title": "File:Herodotus, Muzen II (vert. v. Deventer 1893) (page 1 crop).jpg",
   "w": 1396,
   "h": 2152,
@@ -2169,7 +2019,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Herodotus,_Muzen_II_(vert._v._Deventer_1893)_(page_1_crop).jpg",
   "via": "Herodotus Histories"
  },
- "03-11-0": {
+ "03-11-1": {
   "title": "File:Аржаан - 2.JPG",
   "w": 2272,
   "h": 1704,
@@ -2179,7 +2029,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D0%B6%D0%B0%D0%B0%D0%BD_-_2.JPG",
   "via": "Arzhan kurgan Tuva"
  },
- "03-11-2": {
+ "03-11-3": {
   "title": "File:Arzhaan-2 gold torque with decorations.jpg",
   "w": 2048,
   "h": 928,
@@ -2189,7 +2039,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Arzhaan-2_gold_torque_with_decorations.jpg",
   "via": "Arzhan 2 gold"
  },
- "03-12-1": {
+ "03-12-2": {
   "title": "File:Fresco depicting a griffin attacking an Aramaspi, a man from a one-eyed Scythian tribe.jpg",
   "w": 4320,
   "h": 2790,
@@ -2459,7 +2309,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Limestone_relief;_stele._This_unusual_stele_depicts_an_unidentified_Aramaean_king_holding_a_tulip_in_one_hand_while_grasping_a_staff_or_a_spear_in_the_other_hand._From_Tell_e-esSalihiyeh,_Damascus.jpg",
   "via": "Aramaean king relief"
  },
- "04-10-1": {
+ "04-10-2": {
   "title": "File:Dhiban, Jordan.jpg",
   "w": 2500,
   "h": 1667,
@@ -2469,7 +2319,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Dhiban,_Jordan.jpg",
   "via": "Dhiban Jordan"
  },
- "04-10-2": {
+ "04-10-3": {
   "title": "File:Mesha Stele drawing.png",
   "w": 1977,
   "h": 3003,
@@ -2729,7 +2579,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Letter_of_friendship_from_Naptera_to_Puduhepa.jpg",
   "via": "Hittite letter tablet"
  },
- "05-10-2": {
+ "05-10-3": {
   "title": "File:Thebes, Luxor, Egypt, Ramesseum, Memorial Temple of Pharaoh Ramesses II.jpg",
   "w": 3072,
   "h": 2048,
@@ -2769,7 +2619,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Basalt_Statues_of_Hadad_and_Ishtar_from_Ain_Dara_Aleppo_Museum.jpg",
   "via": "Syro-Hittite statue"
  },
- "05-13-2": {
+ "05-13-3": {
   "title": "File:Storerooms along the northwest side of the Great Temple, Hattusa, Boğazkale, Turkey (28821200740).jpg",
   "w": 4928,
   "h": 3264,
@@ -2779,7 +2629,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Storerooms_along_the_northwest_side_of_the_Great_Temple,_Hattusa,_Bo%C4%9Fazkale,_Turkey_(28821200740).jpg",
   "via": "Hattusa great temple storerooms"
  },
- "05-13-3": {
+ "05-13-4": {
   "title": "File:Panorama of Hattusas (Hittite capital) - panoramio.jpg",
   "w": 2608,
   "h": 1952,
@@ -2839,16 +2689,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Neolithic_Yangshao_Culture_Stone_Tools_02.jpg",
   "via": "Neolithic stone tools"
  },
- "06-04-3": {
-  "title": "File:Wall painting of cult procession from Knossos (Corridor of Procession) - Heraklion AM - 02.jpg",
-  "w": 5471,
-  "h": 3587,
-  "license": "CC BY-SA 4.0",
-  "artist": "ArchaiOptix",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wall_painting_of_cult_procession_from_Knossos_%28Corridor_of_Procession%29_-_Heraklion_AM_-_02.jpg/1920px-Wall_painting_of_cult_procession_from_Knossos_%28Corridor_of_Procession%29_-_Heraklion_AM_-_02.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Wall_painting_of_cult_procession_from_Knossos_(Corridor_of_Procession)_-_Heraklion_AM_-_02.jpg",
-  "via": "Knossos corridor walls"
- },
  "06-05-1": {
   "title": "File:The 'Ladies in Blue' fresco, from Knossos, 1600-1450 BC, Heraklion Archaeological Museum.jpg",
   "w": 4928,
@@ -2859,7 +2699,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:The_%27Ladies_in_Blue%27_fresco,_from_Knossos,_1600-1450_BC,_Heraklion_Archaeological_Museum.jpg",
   "via": "Ladies in Blue fresco Knossos"
  },
- "06-05-2": {
+ "06-05-3": {
   "title": "File:Knossos R03.jpg",
   "w": 3768,
   "h": 2590,
@@ -2959,17 +2799,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Double_axe,_bronze,_Arkalochori_Cave,_1700-1450_BC,_AMH,_258365.jpg",
   "via": "Minoan bronze double axes Heraklion museum"
  },
- "06-11-1": {
-  "title": "File:Bull leaping fresco, Knossos, 1600-1450 BC, AMH, 258362.jpg",
-  "w": 6048,
-  "h": 4024,
-  "license": "CC BY-SA 4.0",
-  "artist": "Zde",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bull_leaping_fresco%2C_Knossos%2C_1600-1450_BC%2C_AMH%2C_258362.jpg/1920px-Bull_leaping_fresco%2C_Knossos%2C_1600-1450_BC%2C_AMH%2C_258362.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bull_leaping_fresco,_Knossos,_1600-1450_BC,_AMH,_258362.jpg",
-  "via": "Bull-leaping fresco Knossos"
- },
- "06-11-3": {
+ "06-11-2": {
   "title": "File:Knossos in Crete west court.jpg",
   "w": 7360,
   "h": 4912,
@@ -2978,16 +2808,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Knossos_in_Crete_west_court.jpg/1920px-Knossos_in_Crete_west_court.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Knossos_in_Crete_west_court.jpg",
   "via": "Knossos west court"
- },
- "06-11-4": {
-  "title": "File:Theseus Minotaur BM Vase E84.jpg",
-  "w": 1800,
-  "h": 1800,
-  "license": "CC BY 2.5",
-  "artist": "Unknown artistUnknown artist",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Theseus_Minotaur_BM_Vase_E84.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Theseus_Minotaur_BM_Vase_E84.jpg",
-  "via": "Theseus Minotaur kylix"
  },
  "06-12-1": {
   "title": "File:Coin.Minotaur.Knossos.P1057165.jpg",
@@ -3038,5 +2858,1135 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mycenae_ruins_dsc06390.jpg/1920px-Mycenae_ruins_dsc06390.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Mycenae_ruins_dsc06390.jpg",
   "via": "Mycenae ruins"
+ },
+ "07-03-1": {
+  "title": "File:Heinrich Schliemann Kohn BNF Gallica.jpg",
+  "w": 1996,
+  "h": 2755,
+  "license": "Public domain",
+  "artist": "S.Kohn, Hofphotograph, Karlsbad. Upload, stitch and restoration by Jebulon",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Heinrich_Schliemann_Kohn_BNF_Gallica.jpg/1920px-Heinrich_Schliemann_Kohn_BNF_Gallica.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann_Kohn_BNF_Gallica.jpg",
+  "via": "Heinrich Schliemann"
+ },
+ "07-04-4": {
+  "title": "File:Painting from the Tablinum, Minerva Preventing Achilles from Killing Agamemnon, Pompejanum, idealized replica of a Roman villa, Aschaffenburg, Germany (14370585272).jpg",
+  "w": 4885,
+  "h": 3235,
+  "license": "CC BY-SA 2.0",
+  "artist": "Carole Raddato from FRANKFURT, Germany",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Painting_from_the_Tablinum%2C_Minerva_Preventing_Achilles_from_Killing_Agamemnon%2C_Pompejanum%2C_idealized_replica_of_a_Roman_villa%2C_Aschaffenburg%2C_Germany_%2814370585272%29.jpg/1920px-thumbnail.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Painting_from_the_Tablinum,_Minerva_Preventing_Achilles_from_Killing_Agamemnon,_Pompejanum,_idealized_replica_of_a_Roman_villa,_Aschaffenburg,_Germany_(14370585272).jpg",
+  "via": "Agamemnon painting"
+ },
+ "07-05-2": {
+  "title": "File:Stamatakis Daybook 1876.jpg",
+  "w": 2526,
+  "h": 1752,
+  "license": "Public domain",
+  "artist": "Panagiotis Stamatakis",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Stamatakis_Daybook_1876.jpg/1920px-Stamatakis_Daybook_1876.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stamatakis_Daybook_1876.jpg",
+  "via": "Panagiotis Stamatakis archaeologist"
+ },
+ "07-05-3": {
+  "title": "File:Mycenae - eagle necklace (5705121664).jpg",
+  "w": 2554,
+  "h": 1703,
+  "license": "CC BY 2.0",
+  "artist": "Xuan Che from New York City",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mycenae_-_eagle_necklace_%285705121664%29.jpg/1920px-Mycenae_-_eagle_necklace_%285705121664%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mycenae_-_eagle_necklace_(5705121664).jpg",
+  "via": "Mycenae shaft grave gold jewellery Athens"
+ },
+ "07-06-1": {
+  "title": "File:Lion Gate from the inside. Mycenae, 201514.jpg",
+  "w": 5943,
+  "h": 3954,
+  "license": "CC BY-SA 4.0",
+  "artist": "Zde",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lion_Gate_from_the_inside._Mycenae%2C_201514.jpg/1920px-Lion_Gate_from_the_inside._Mycenae%2C_201514.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lion_Gate_from_the_inside._Mycenae,_201514.jpg",
+  "via": "Lion Gate Mycenae inside"
+ },
+ "07-07-2": {
+  "title": "File:Duck-shaped cosmetic vessel, made of single piece of rock-crystal. Mycenae, Grave Circle B, Grave O, 16th Cent. BC..jpg",
+  "w": 5184,
+  "h": 3456,
+  "license": "CC0",
+  "artist": "Gary Todd from Xinzheng, China",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Duck-shaped_cosmetic_vessel%2C_made_of_single_piece_of_rock-crystal._Mycenae%2C_Grave_Circle_B%2C_Grave_O%2C_16th_Cent._BC..jpg/1920px-Duck-shaped_cosmetic_vessel%2C_made_of_single_piece_of_rock-crystal._Mycenae%2C_Grave_Circle_B%2C_Grave_O%2C_16th_Cent._BC..jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Duck-shaped_cosmetic_vessel,_made_of_single_piece_of_rock-crystal._Mycenae,_Grave_Circle_B,_Grave_O,_16th_Cent._BC..jpg",
+  "via": "Grave Circle B Mycenae"
+ },
+ "07-07-3": {
+  "title": "File:Warrior Vase.jpg",
+  "w": 3648,
+  "h": 2432,
+  "license": "CC BY 2.0",
+  "artist": "Sharon Mollerus",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Warrior_Vase.jpg/1920px-Warrior_Vase.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Warrior_Vase.jpg",
+  "via": "Warrior Vase Mycenae"
+ },
+ "07-08-3": {
+  "title": "File:Linear B tablet, AM of Mycenae, 201730.jpg",
+  "w": 4269,
+  "h": 2841,
+  "license": "CC BY-SA 4.0",
+  "artist": "Zde",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Linear_B_tablet%2C_AM_of_Mycenae%2C_201730.jpg/1920px-Linear_B_tablet%2C_AM_of_Mycenae%2C_201730.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Linear_B_tablet,_AM_of_Mycenae,_201730.jpg",
+  "via": "Linear B tablet"
+ },
+ "07-09-1": {
+  "title": "File:Linear B Tablets from Palace at Pylos, 13th Cent. BC (28178236870).jpg",
+  "w": 5184,
+  "h": 3456,
+  "license": "CC0",
+  "artist": "Gary Todd from Xinzheng, China",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Linear_B_Tablets_from_Palace_at_Pylos%2C_13th_Cent._BC_%2828178236870%29.jpg/1920px-Linear_B_Tablets_from_Palace_at_Pylos%2C_13th_Cent._BC_%2828178236870%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Linear_B_Tablets_from_Palace_at_Pylos,_13th_Cent._BC_(28178236870).jpg",
+  "via": "Pylos Linear B tablets"
+ },
+ "07-11-0": {
+  "title": "File:Linear B tablet, Pylos, 13th century BC, NAMA, 191139.jpg",
+  "w": 5313,
+  "h": 3542,
+  "license": "CC BY-SA 4.0",
+  "artist": "Zde",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Linear_B_tablet%2C_Pylos%2C_13th_century_BC%2C_NAMA%2C_191139.jpg/1920px-Linear_B_tablet%2C_Pylos%2C_13th_century_BC%2C_NAMA%2C_191139.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Linear_B_tablet,_Pylos,_13th_century_BC,_NAMA,_191139.jpg",
+  "via": "Pylos tablet Ta"
+ },
+ "07-11-3": {
+  "title": "File:Attic Late Geometric ceramic amphora; from Athens; attributed to the Dipylon Painter, 760-750 BC.jpg",
+  "w": 3456,
+  "h": 5184,
+  "license": "CC0",
+  "artist": "Gary Todd from Xinzheng, China",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Attic_Late_Geometric_ceramic_amphora%3B_from_Athens%3B_attributed_to_the_Dipylon_Painter%2C_760-750_BC.jpg/1920px-Attic_Late_Geometric_ceramic_amphora%3B_from_Athens%3B_attributed_to_the_Dipylon_Painter%2C_760-750_BC.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Attic_Late_Geometric_ceramic_amphora;_from_Athens;_attributed_to_the_Dipylon_Painter,_760-750_BC.jpg",
+  "via": "Dipylon amphora Geometric"
+ },
+ "07-11-4": {
+  "title": "File:Terracotta amphora (jar) MET DT272.jpg",
+  "w": 2978,
+  "h": 3722,
+  "license": "CC0",
+  "artist": "Berlin Painter",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Terracotta_amphora_%28jar%29_MET_DT272.jpg/1920px-Terracotta_amphora_%28jar%29_MET_DT272.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Terracotta_amphora_(jar)_MET_DT272.jpg",
+  "via": "Greek vase kithara singer"
+ },
+ "07-11-5": {
+  "title": "File:Portrait Bust of Homer - British Museum - Joy of Museums.jpg",
+  "w": 3462,
+  "h": 4722,
+  "license": "CC BY-SA 4.0",
+  "artist": "Joyofmuseums",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portrait_Bust_of_Homer_-_British_Museum_-_Joy_of_Museums.jpg/1920px-Portrait_Bust_of_Homer_-_British_Museum_-_Joy_of_Museums.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_Bust_of_Homer_-_British_Museum_-_Joy_of_Museums.jpg",
+  "via": "Homer bust British Museum"
+ },
+ "07-12-0": {
+  "title": "File:Navarino Bay (Palace of Nestor view) (2).jpg",
+  "w": 4928,
+  "h": 3264,
+  "license": "CC BY-SA 4.0",
+  "artist": "Peulle",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Navarino_Bay_%28Palace_of_Nestor_view%29_%282%29.jpg/1920px-Navarino_Bay_%28Palace_of_Nestor_view%29_%282%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Navarino_Bay_(Palace_of_Nestor_view)_(2).jpg",
+  "via": "Pylos Navarino bay view"
+ },
+ "07-12-1": {
+  "title": "File:Mycenaean Necklace and jewelry, Kanellopoulos Museum, 225050.jpg",
+  "w": 3886,
+  "h": 5841,
+  "license": "CC BY-SA 4.0",
+  "artist": "Zde",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Mycenaean_Necklace_and_jewelry%2C_Kanellopoulos_Museum%2C_225050.jpg/1920px-Mycenaean_Necklace_and_jewelry%2C_Kanellopoulos_Museum%2C_225050.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mycenaean_Necklace_and_jewelry,_Kanellopoulos_Museum,_225050.jpg",
+  "via": "Mycenaean gold beads necklace"
+ },
+ "07-12-2": {
+  "title": "File:Mycenaean Gold signet ring with elaborate religious scene. National Archaeological Museum, Athens.jpg",
+  "w": 1776,
+  "h": 2440,
+  "license": "CC0",
+  "artist": "Groselopez",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Mycenaean_Gold_signet_ring_with_elaborate_religious_scene._National_Archaeological_Museum%2C_Athens.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mycenaean_Gold_signet_ring_with_elaborate_religious_scene._National_Archaeological_Museum,_Athens.jpg",
+  "via": "Mycenaean gold signet ring National Archaeological Museum"
+ },
+ "08-00-1": {
+  "title": "File:Helen of Troy.jpg",
+  "w": 6053,
+  "h": 12406,
+  "license": "Public domain",
+  "artist": "Evelyn De Morgan",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Helen_of_Troy.jpg/1920px-Helen_of_Troy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Helen_of_Troy.jpg",
+  "via": "Evelyn De Morgan Helen of Troy"
+ },
+ "08-01-0": {
+  "title": "File:Panathenaic amphora BM B130.jpg",
+  "w": 1900,
+  "h": 2880,
+  "license": "Public domain",
+  "artist": "Burgon Group",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Panathenaic_amphora_BM_B130.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Panathenaic_amphora_BM_B130.jpg",
+  "via": "Athena Promachos vase"
+ },
+ "08-02-1": {
+  "title": "File:Groep mannen poserend bij de Poort van alle Naties (Poort van Xerxes) in Persepolis Persepolis (titel op object), RP-F-F01048-AI.jpg",
+  "w": 4778,
+  "h": 3816,
+  "license": "CC0",
+  "artist": "Rijksmuseum",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Groep_mannen_poserend_bij_de_Poort_van_alle_Naties_%28Poort_van_Xerxes%29_in_Persepolis_Persepolis_%28titel_op_object%29%2C_RP-F-F01048-AI.jpg/1920px-Groep_mannen_poserend_bij_de_Poort_van_alle_Naties_%28Poort_van_Xerxes%29_in_Persepolis_Persepolis_%28titel_op_object%29%2C_RP-F-F01048-AI.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Groep_mannen_poserend_bij_de_Poort_van_alle_Naties_(Poort_van_Xerxes)_in_Persepolis_Persepolis_(titel_op_object),_RP-F-F01048-AI.jpg",
+  "via": "Xerxes relief Persepolis"
+ },
+ "08-02-4": {
+  "title": "File:Sculptuur van Aeneas en Anchises P.e 1.a N.o 6809. ROMA - Museo della Villa Borghese. Enea ed Anchise. (Bernini) (titel op object), RP-F-00-1647.jpg",
+  "w": 4582,
+  "h": 6374,
+  "license": "CC0",
+  "artist": "Rijksmuseum",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sculptuur_van_Aeneas_en_Anchises_P.e_1.a_N.o_6809._ROMA_-_Museo_della_Villa_Borghese._Enea_ed_Anchise._%28Bernini%29_%28titel_op_object%29%2C_RP-F-00-1647.jpg/1920px-Sculptuur_van_Aeneas_en_Anchises_P.e_1.a_N.o_6809._ROMA_-_Museo_della_Villa_Borghese._Enea_ed_Anchise._%28Bernini%29_%28titel_op_object%29%2C_RP-F-00-1647.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sculptuur_van_Aeneas_en_Anchises_P.e_1.a_N.o_6809._ROMA_-_Museo_della_Villa_Borghese._Enea_ed_Anchise._(Bernini)_(titel_op_object),_RP-F-00-1647.jpg",
+  "via": "Aeneas Anchises statue Bernini"
+ },
+ "08-03-0": {
+  "title": "File:Family portrait with Frank Calvert.jpg",
+  "w": 1854,
+  "h": 1219,
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Family_portrait_with_Frank_Calvert.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Family_portrait_with_Frank_Calvert.jpg",
+  "via": "Family portrait with Frank Calvert"
+ },
+ "08-04-0": {
+  "title": "File:Troy Schliemann trench 2658.jpg",
+  "w": 4288,
+  "h": 2848,
+  "license": "CC BY-SA 4.0",
+  "artist": "Dosseman",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Troy_Schliemann_trench_2658.jpg/1920px-Troy_Schliemann_trench_2658.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troy_Schliemann_trench_2658.jpg",
+  "via": "Schliemann trench Troy"
+ },
+ "08-05-0": {
+  "title": "File:Portrait of Sophia.png",
+  "w": 1449,
+  "h": 1706,
+  "license": "Public domain",
+  "artist": "Théodore Ralli",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Portrait_of_Sophia.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sophia.png",
+  "via": "Sophia Schliemann portrait photograph"
+ },
+ "08-05-1": {
+  "title": "File:Bonfils, Félix (1831-1885) - Athens - Acropolis about 1868-1875.jpg",
+  "w": 3584,
+  "h": 2916,
+  "license": "Public domain",
+  "artist": "",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bonfils%2C_F%C3%A9lix_%281831-1885%29_-_Athens_-_Acropolis_about_1868-1875.jpg/1920px-Bonfils%2C_F%C3%A9lix_%281831-1885%29_-_Athens_-_Acropolis_about_1868-1875.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bonfils,_F%C3%A9lix_(1831-1885)_-_Athens_-_Acropolis_about_1868-1875.jpg",
+  "via": "Athens Acropolis 1870s photograph"
+ },
+ "08-05-2": {
+  "title": "File:Window with Corinthian columns of the Neues Museum in Berlin.jpg",
+  "w": 5305,
+  "h": 3582,
+  "license": "CC0",
+  "artist": "Neoclassicism Enthusiast",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Window_with_Corinthian_columns_of_the_Neues_Museum_in_Berlin.jpg/1920px-Window_with_Corinthian_columns_of_the_Neues_Museum_in_Berlin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Window_with_Corinthian_columns_of_the_Neues_Museum_in_Berlin.jpg",
+  "via": "Neues Museum Berlin exterior"
+ },
+ "08-05-3": {
+  "title": "File:Maj 1945 schron Berlin ZOO.JPG",
+  "w": 2280,
+  "h": 1893,
+  "license": "Public domain",
+  "artist": "nn",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Maj_1945_schron_Berlin_ZOO.JPG/1920px-Maj_1945_schron_Berlin_ZOO.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Maj_1945_schron_Berlin_ZOO.JPG",
+  "via": "Zoo flak tower Berlin"
+ },
+ "08-05-5": {
+  "title": "File:Moscow - 2025 - Pushkin State Museum of Fine Arts.jpg",
+  "w": 8256,
+  "h": 5504,
+  "license": "CC BY 4.0",
+  "artist": "Юрий Д.К.",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Moscow_-_2025_-_Pushkin_State_Museum_of_Fine_Arts.jpg/1920px-Moscow_-_2025_-_Pushkin_State_Museum_of_Fine_Arts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Moscow_-_2025_-_Pushkin_State_Museum_of_Fine_Arts.jpg",
+  "via": "Pushkin Museum Moscow building"
+ },
+ "08-06-3": {
+  "title": "File:Carl Blegen 1955.jpg",
+  "w": 2611,
+  "h": 2401,
+  "license": "Public domain",
+  "artist": "Cincinnati Enquirer",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Carl_Blegen_1955.jpg/1920px-Carl_Blegen_1955.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Blegen_1955.jpg",
+  "via": "Carl Blegen archaeologist"
+ },
+ "08-06-5": {
+  "title": "File:Troy sanctuary 2737.jpg",
+  "w": 4288,
+  "h": 2848,
+  "license": "CC BY-SA 4.0",
+  "artist": "Dosseman",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Troy_sanctuary_2737.jpg/1920px-Troy_sanctuary_2737.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troy_sanctuary_2737.jpg",
+  "via": "Troy lower town"
+ },
+ "08-08-0": {
+  "title": "File:Troy Palatial Residence (VI M) 2688.jpg",
+  "w": 4288,
+  "h": 2848,
+  "license": "CC BY-SA 4.0",
+  "artist": "Dosseman",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Troy_Palatial_Residence_%28VI_M%29_2688.jpg/1920px-Troy_Palatial_Residence_%28VI_M%29_2688.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troy_Palatial_Residence_(VI_M)_2688.jpg",
+  "via": "Troy VIIa houses"
+ },
+ "08-08-1": {
+  "title": "File:Dagger and arrowheads, Late Bronze Age, City of Prague Museum, 200385.jpg",
+  "w": 5063,
+  "h": 3368,
+  "license": "CC BY-SA 4.0",
+  "artist": "Zde",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Dagger_and_arrowheads%2C_Late_Bronze_Age%2C_City_of_Prague_Museum%2C_200385.jpg/1920px-Dagger_and_arrowheads%2C_Late_Bronze_Age%2C_City_of_Prague_Museum%2C_200385.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dagger_and_arrowheads,_Late_Bronze_Age,_City_of_Prague_Museum,_200385.jpg",
+  "via": "Bronze Age bronze arrowheads museum"
+ },
+ "08-08-3": {
+  "title": "File:At the archaeological site of the Castle of Aigosthena on 27 August 2020.jpg",
+  "w": 6000,
+  "h": 4000,
+  "license": "CC BY-SA 4.0",
+  "artist": "George E. Koronaios",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/At_the_archaeological_site_of_the_Castle_of_Aigosthena_on_27_August_2020.jpg/1920px-At_the_archaeological_site_of_the_Castle_of_Aigosthena_on_27_August_2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:At_the_archaeological_site_of_the_Castle_of_Aigosthena_on_27_August_2020.jpg",
+  "via": "earthquake damaged ancient wall archaeological site"
+ },
+ "08-08-4": {
+  "title": "File:Troy ramp 2665.jpg",
+  "w": 4288,
+  "h": 2848,
+  "license": "CC BY-SA 4.0",
+  "artist": "Dosseman",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Troy_ramp_2665.jpg/1920px-Troy_ramp_2665.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troy_ramp_2665.jpg",
+  "via": "Troy walls ramp Troy"
+ },
+ "08-10-1": {
+  "title": "File:(Recto) The English fleet off the entrance to the Dardanelles; (verso) the French and English fleets in Besika Bay, October 1853 RMG PZ0882-002.tiff",
+  "w": 4800,
+  "h": 3247,
+  "license": "Public domain",
+  "artist": "Captain George Pechell Mends",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%28Recto%29_The_English_fleet_off_the_entrance_to_the_Dardanelles%3B_%28verso%29_the_French_and_English_fleets_in_Besika_Bay%2C_October_1853_RMG_PZ0882-002.tiff/lossy-page1-1920px-%28Recto%29_The_English_fleet_off_the_entrance_to_the_Dardanelles%3B_%28verso%29_the_French_and_English_fleets_in_Besika_Bay%2C_October_1853_RMG_PZ0882-002.tiff.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:(Recto)_The_English_fleet_off_the_entrance_to_the_Dardanelles;_(verso)_the_French_and_English_fleets_in_Besika_Bay,_October_1853_RMG_PZ0882-002.tiff",
+  "via": "Beşika Bay Troy coast"
+ },
+ "08-11-2": {
+  "title": "File:Detail from the Chigi-vase.jpg",
+  "w": 2265,
+  "h": 1383,
+  "license": "Public domain",
+  "artist": "Chigi Painter",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Detail_from_the_Chigi-vase.jpg/1920px-Detail_from_the_Chigi-vase.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Detail_from_the_Chigi-vase.jpg",
+  "via": "Greek hoplites vase painting battle"
+ },
+ "08-11-3": {
+  "title": "File:Homer, Iliad, Papyrus Hawara 24-28.jpg",
+  "w": 2653,
+  "h": 1641,
+  "license": "Public domain",
+  "artist": "Homer",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Homer%2C_Iliad%2C_Papyrus_Hawara_24-28.jpg/1920px-Homer%2C_Iliad%2C_Papyrus_Hawara_24-28.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Homer,_Iliad,_Papyrus_Hawara_24-28.jpg",
+  "via": "Iliad papyrus"
+ },
+ "08-12-1": {
+  "title": "File:Townley Homer.jpg",
+  "w": 1171,
+  "h": 1500,
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Townley_Homer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Townley_Homer.jpg",
+  "via": "Townley Homer Iliad manuscript"
+ },
+ "08-12-2": {
+  "title": "File:Mycenaean knives, swords, and spearhead at the National Archaeological Museum of Athens on October 6, 2021.jpg",
+  "w": 6000,
+  "h": 4000,
+  "license": "CC BY-SA 4.0",
+  "artist": "George E. Koronaios",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Mycenaean_knives%2C_swords%2C_and_spearhead_at_the_National_Archaeological_Museum_of_Athens_on_October_6%2C_2021.jpg/1920px-Mycenaean_knives%2C_swords%2C_and_spearhead_at_the_National_Archaeological_Museum_of_Athens_on_October_6%2C_2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mycenaean_knives,_swords,_and_spearhead_at_the_National_Archaeological_Museum_of_Athens_on_October_6,_2021.jpg",
+  "via": "Mycenaean bronze swords Athens museum"
+ },
+ "08-12-4": {
+  "title": "File:Mycenaean boar tusks helmet.jpg",
+  "w": 3000,
+  "h": 3327,
+  "license": "CC BY-SA 4.0",
+  "artist": "historia",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Mycenaean_boar_tusks_helmet.jpg/1920px-Mycenaean_boar_tusks_helmet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mycenaean_boar_tusks_helmet.jpg",
+  "via": "boar tusk helmet"
+ },
+ "08-13-1": {
+  "title": "File:Homeric Greece el.jpg",
+  "w": 1500,
+  "h": 1250,
+  "license": "CC BY-SA 3.0",
+  "artist": "commons:User:Pinpin, modified by: Alexikoua",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Homeric_Greece_el.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Homeric_Greece_el.jpg",
+  "via": "Homeric Greece map"
+ },
+ "08-13-3": {
+  "title": "File:Mycenaean pottery, Midea and Tiryns, AM of Nafplio, 202165.jpg",
+  "w": 5518,
+  "h": 3672,
+  "license": "CC BY-SA 4.0",
+  "artist": "Zde",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Mycenaean_pottery%2C_Midea_and_Tiryns%2C_AM_of_Nafplio%2C_202165.jpg/1920px-Mycenaean_pottery%2C_Midea_and_Tiryns%2C_AM_of_Nafplio%2C_202165.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mycenaean_pottery,_Midea_and_Tiryns,_AM_of_Nafplio,_202165.jpg",
+  "via": "Midea Mycenaean"
+ },
+ "08-14-2": {
+  "title": "File:Troy archaeological site - Turkey (3).jpg",
+  "w": 1840,
+  "h": 855,
+  "license": "CC BY 3.0 pl",
+  "artist": "Radosław Botev",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Troy_archaeological_site_-_Turkey_%283%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troy_archaeological_site_-_Turkey_(3).jpg",
+  "via": "Troy archaeological site"
+ },
+ "08-14-3": {
+  "title": "File:Troy walls VII and IX.jpg",
+  "w": 2560,
+  "h": 1920,
+  "license": "CC BY-SA 2.0",
+  "artist": "QuartierLatin1968",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Troy_walls_VII_and_IX.jpg/1920px-Troy_walls_VII_and_IX.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troy_walls_VII_and_IX.jpg",
+  "via": "Troy VII"
+ },
+ "08-14-4": {
+  "title": "File:Ruins in Troy - wall of buildings.jpg",
+  "w": 4928,
+  "h": 3264,
+  "license": "CC BY-SA 4.0",
+  "artist": "Laaaguita",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ruins_in_Troy_-_wall_of_buildings.jpg/1920px-Ruins_in_Troy_-_wall_of_buildings.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruins_in_Troy_-_wall_of_buildings.jpg",
+  "via": "Troy ruins"
+ },
+ "09-01-4": {
+  "title": "File:Greece from the Coming of the Hellenes to AD. 14, page 39, Vase painting.jpg",
+  "w": 3000,
+  "h": 1720,
+  "license": "CC0",
+  "artist": "Unknown authorUnknown author",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Greece_from_the_Coming_of_the_Hellenes_to_AD._14%2C_page_39%2C_Vase_painting.jpg/1920px-Greece_from_the_Coming_of_the_Hellenes_to_AD._14%2C_page_39%2C_Vase_painting.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Greece_from_the_Coming_of_the_Hellenes_to_AD._14,_page_39,_Vase_painting.jpg",
+  "via": "Minotaur vase painting"
+ },
+ "09-02-2": {
+  "title": "File:Papyrus Oxyrhynchus 1389 - Bridwell Papyrus 5 - Homer, Iliad - recto.jpg",
+  "w": 1728,
+  "h": 710,
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Papyrus_Oxyrhynchus_1389_-_Bridwell_Papyrus_5_-_Homer%2C_Iliad_-_recto.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Papyrus_Oxyrhynchus_1389_-_Bridwell_Papyrus_5_-_Homer,_Iliad_-_recto.jpg",
+  "via": "Homer papyrus Oxyrhynchus"
+ },
+ "09-02-4": {
+  "title": "File:Part of a sequence of pictures recording the micro-excavation of the soil block 2 (FindID 787746).jpg",
+  "w": 4336,
+  "h": 3160,
+  "license": "CC BY 2.0",
+  "artist": "The British Museum, Pippa Pearce, 2016-10-25 16:50:28",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Part_of_a_sequence_of_pictures_recording_the_micro-excavation_of_the_soil_block_2_%28FindID_787746%29.jpg/1920px-Part_of_a_sequence_of_pictures_recording_the_micro-excavation_of_the_soil_block_2_%28FindID_787746%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Part_of_a_sequence_of_pictures_recording_the_micro-excavation_of_the_soil_block_2_(FindID_787746).jpg",
+  "via": "archaeologists recording excavation"
+ },
+ "09-03-0": {
+  "title": "File:Detail of Alexander from the Alexander Mosaic - 42316191564.jpg",
+  "w": 3036,
+  "h": 4048,
+  "license": "CC BY 2.0",
+  "artist": "TyB",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Detail_of_Alexander_from_the_Alexander_Mosaic_-_42316191564.jpg/1920px-Detail_of_Alexander_from_the_Alexander_Mosaic_-_42316191564.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Detail_of_Alexander_from_the_Alexander_Mosaic_-_42316191564.jpg",
+  "via": "Alexander Mosaic Pompeii Alexander detail"
+ },
+ "09-03-2": {
+  "title": "File:Bust of emperor Caracalla-IMG 9815.JPG",
+  "w": 3432,
+  "h": 3432,
+  "license": "CC BY-SA 2.0 fr",
+  "artist": "Rama",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bust_of_emperor_Caracalla-IMG_9815.JPG/1920px-Bust_of_emperor_Caracalla-IMG_9815.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Bust_of_emperor_Caracalla-IMG_9815.JPG",
+  "via": "Caracalla bust"
+ },
+ "09-04-0": {
+  "title": "File:Archaeological field work.jpg",
+  "w": 5184,
+  "h": 3456,
+  "license": "CC BY 4.0",
+  "artist": "MariyaShubina",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Archaeological_field_work.jpg/1920px-Archaeological_field_work.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Archaeological_field_work.jpg",
+  "via": "archaeologist brush"
+ },
+ "09-05-0": {
+  "title": "File:Theban region, Valley of the Queens, Moments of excavation in the Valley, 1903-1906, photo 19 of 26 - Archivio fotografico Museo Egizio, Turin B00631.jpg",
+  "w": 7200,
+  "h": 4887,
+  "license": "CC0",
+  "artist": "",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Theban_region%2C_Valley_of_the_Queens%2C_Moments_of_excavation_in_the_Valley%2C_1903-1906%2C_photo_19_of_26_-_Archivio_fotografico_Museo_Egizio%2C_Turin_B00631.jpg/1920px-Theban_region%2C_Valley_of_the_Queens%2C_Moments_of_excavation_in_the_Valley%2C_1903-1906%2C_photo_19_of_26_-_Archivio_fotografico_Museo_Egizio%2C_Turin_B00631.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Theban_region,_Valley_of_the_Queens,_Moments_of_excavation_in_the_Valley,_1903-1906,_photo_19_of_26_-_Archivio_fotografico_Museo_Egizio,_Turin_B00631.jpg",
+  "via": "archaeological excavation 1900s workers photograph"
+ },
+ "09-05-1": {
+  "title": "File:Portrait of Arthur Evans, William Richmond 1907, AshmoleanM, WA 1907.2, 142469.jpg",
+  "w": 4739,
+  "h": 3159,
+  "license": "CC BY-SA 4.0",
+  "artist": "Zde",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Portrait_of_Arthur_Evans%2C_William_Richmond_1907%2C_AshmoleanM%2C_WA_1907.2%2C_142469.jpg/1920px-Portrait_of_Arthur_Evans%2C_William_Richmond_1907%2C_AshmoleanM%2C_WA_1907.2%2C_142469.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Arthur_Evans,_William_Richmond_1907,_AshmoleanM,_WA_1907.2,_142469.jpg",
+  "via": "Arthur Evans Knossos photograph"
+ },
+ "05-04-3": {
+  "title": "File:Karnak Ägyptisch-Hethitischer Friedensvertrag 06.jpg",
+  "w": 3507,
+  "h": 4676,
+  "license": "CC BY 3.0",
+  "artist": "Olaf Tausch",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Karnak_%C3%84gyptisch-Hethitischer_Friedensvertrag_06.jpg/1920px-Karnak_%C3%84gyptisch-Hethitischer_Friedensvertrag_06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Karnak_%C3%84gyptisch-Hethitischer_Friedensvertrag_06.jpg",
+  "via": "Karnak peace treaty Hattusili"
+ },
+ "05-08-3": {
+  "title": "File:Dolch Anitta 02.jpg",
+  "w": 5048,
+  "h": 2372,
+  "license": "CC BY-SA 3.0",
+  "artist": "Ingeborg Simon",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dolch_Anitta_02.jpg/1920px-Dolch_Anitta_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dolch_Anitta_02.jpg",
+  "via": "Anitta dagger"
+ },
+ "01-09-0": {
+  "title": "File:The travertines of Pamukkale 2.jpg",
+  "w": 2048,
+  "h": 1536,
+  "license": "CC BY-SA 4.0",
+  "artist": "Slyronit",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_travertines_of_Pamukkale_2.jpg/1920px-The_travertines_of_Pamukkale_2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_travertines_of_Pamukkale_2.jpg",
+  "via": "Pamukkale travertine"
+ },
+ "03-01-1": {
+  "title": "File:Horse Altai 03.jpg",
+  "w": 5616,
+  "h": 3200,
+  "license": "CC BY-SA 4.0",
+  "artist": "Alexandr frolov",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Horse_Altai_03.jpg/1920px-Horse_Altai_03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Horse_Altai_03.jpg",
+  "via": "horse herd steppe"
+ },
+ "03-04-4": {
+  "title": "File:Scythian stone sculpture - 5-4c BC - State Historical Museum of the Southern Urals.jpg",
+  "w": 3859,
+  "h": 5420,
+  "license": "CC0",
+  "artist": "Лапоть",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Scythian_stone_sculpture_-_5-4c_BC_-_State_Historical_Museum_of_the_Southern_Urals.jpg/1920px-Scythian_stone_sculpture_-_5-4c_BC_-_State_Historical_Museum_of_the_Southern_Urals.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Scythian_stone_sculpture_-_5-4c_BC_-_State_Historical_Museum_of_the_Southern_Urals.jpg",
+  "via": "Scythian stone stele"
+ },
+ "07-04-1": {
+  "title": "File:Dagger inlaid Mycenaean 16 c BC, NAMA 394 1080834 cropped white bg.png",
+  "w": 3180,
+  "h": 1104,
+  "license": "CC BY-SA 3.0",
+  "artist": "Unknown authorUnknown author",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Dagger_inlaid_Mycenaean_16_c_BC%2C_NAMA_394_1080834_cropped_white_bg.png/1920px-Dagger_inlaid_Mycenaean_16_c_BC%2C_NAMA_394_1080834_cropped_white_bg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Dagger_inlaid_Mycenaean_16_c_BC,_NAMA_394_1080834_cropped_white_bg.png",
+  "via": "Mycenae inlaid dagger lion"
+ },
+ "02-08-1": {
+  "title": "File:Statue of the Nile-god Hapy, British Museum.jpg",
+  "w": 1944,
+  "h": 2592,
+  "license": "CC BY 2.0",
+  "artist": "ewige",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Statue_of_the_Nile-god_Hapy%2C_British_Museum.jpg/1920px-Statue_of_the_Nile-god_Hapy%2C_British_Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_the_Nile-god_Hapy,_British_Museum.jpg",
+  "via": "Hapy statue Egyptian god Nile"
+ },
+ "02-08-2": {
+  "title": "File:Octadrachm (Coin) Portraying King Ptolemy III.jpg",
+  "w": 3000,
+  "h": 1511,
+  "license": "CC0",
+  "artist": "Ptolemaic Period (221–205 BCE), issued by King Ptolemy IV, reign of Ptolemy III Euergetes (247–222 BCE)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Octadrachm_%28Coin%29_Portraying_King_Ptolemy_III.jpg/1920px-Octadrachm_%28Coin%29_Portraying_King_Ptolemy_III.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Octadrachm_(Coin)_Portraying_King_Ptolemy_III.jpg",
+  "via": "Ptolemaic gold octadrachm coin"
+ },
+ "02-08-3": {
+  "title": "File:7663 - Piraeus Arch. Museum, Athens - Outdoor deposit - Anchors - Photo by Giovanni Dall'Orto, Nov 14 20.jpg",
+  "w": 2816,
+  "h": 1880,
+  "license": "Attribution",
+  "artist": "Giovanni Dall'Orto.",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/7663_-_Piraeus_Arch._Museum%2C_Athens_-_Outdoor_deposit_-_Anchors_-_Photo_by_Giovanni_Dall%27Orto%2C_Nov_14_20.jpg/1920px-7663_-_Piraeus_Arch._Museum%2C_Athens_-_Outdoor_deposit_-_Anchors_-_Photo_by_Giovanni_Dall%27Orto%2C_Nov_14_20.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:7663_-_Piraeus_Arch._Museum,_Athens_-_Outdoor_deposit_-_Anchors_-_Photo_by_Giovanni_Dall%27Orto,_Nov_14_20.jpg",
+  "via": "ancient stone anchors museum"
+ },
+ "02-04-1": {
+  "title": "File:Survey of the country between Aboukir & Alexandria in Egypt - Clarke Edward Daniel - 1824.jpg",
+  "w": 1129,
+  "h": 1500,
+  "license": "Public domain",
+  "artist": "Edward Daniel Clarke",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Survey_of_the_country_between_Aboukir_%26_Alexandria_in_Egypt_-_Clarke_Edward_Daniel_-_1824.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Survey_of_the_country_between_Aboukir_%26_Alexandria_in_Egypt_-_Clarke_Edward_Daniel_-_1824.jpg",
+  "via": "Aboukir 19th century"
+ },
+ "02-12-1": {
+  "title": "File:Nile River Delta (MODIS 2024-07-23).jpg",
+  "w": 1920,
+  "h": 1543,
+  "license": "Public domain",
+  "artist": "MODIS Land Rapid Response Team, NASA GSFC",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Nile_River_Delta_%28MODIS_2024-07-23%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nile_River_Delta_(MODIS_2024-07-23).jpg",
+  "via": "Nile delta wetland"
+ },
+ "03-06-2": {
+  "title": "File:Placca pantera, da regione di krasnodar, kurgan chertomlyk, oro a sbalzo e cesellato, fine VII sec ac.jpg",
+  "w": 1555,
+  "h": 744,
+  "license": "CC BY-SA 3.0",
+  "artist": "sailko",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Placca_pantera%2C_da_regione_di_krasnodar%2C_kurgan_chertomlyk%2C_oro_a_sbalzo_e_cesellato%2C_fine_VII_sec_ac.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Placca_pantera,_da_regione_di_krasnodar,_kurgan_chertomlyk,_oro_a_sbalzo_e_cesellato,_fine_VII_sec_ac.jpg",
+  "via": "Scythian gold Hermitage plaque panther"
+ },
+ "ref_00-00-0": {
+  "title": "File:Troy view of mound (1991).jpg",
+  "w": 4535,
+  "h": 2872,
+  "license": "CC BY 4.0",
+  "artist": "Mark Landon",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Troy_view_of_mound_%281991%29.jpg/1920px-Troy_view_of_mound_%281991%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troy_view_of_mound_(1991).jpg",
+  "via": "Hisarlık Troy mound"
+ },
+ "ref_00-02-0": {
+  "title": "File:Ehemaliges Pfarrhaus Ankerhagen, heute Heinrich-Schliemann-Museum.jpg",
+  "w": 3000,
+  "h": 2000,
+  "license": "CC BY-SA 4.0",
+  "artist": "Tastenlöwe",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ehemaliges_Pfarrhaus_Ankerhagen%2C_heute_Heinrich-Schliemann-Museum.jpg/1920px-Ehemaliges_Pfarrhaus_Ankerhagen%2C_heute_Heinrich-Schliemann-Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ehemaliges_Pfarrhaus_Ankerhagen,_heute_Heinrich-Schliemann-Museum.jpg",
+  "via": "Schliemann Ankershagen"
+ },
+ "ref_00-02-1": {
+  "title": "File:California gold miners with long tom.jpg",
+  "w": 1000,
+  "h": 772,
+  "license": "Public domain",
+  "artist": "George H. Johnson",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/California_gold_miners_with_long_tom.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:California_gold_miners_with_long_tom.jpg",
+  "via": "California gold rush miners 1850"
+ },
+ "ref_00-02-2": {
+  "title": "File:The Burning of Troy with the Flight of Aeneas and Anchises (François Nomé) - Nationalmuseum - 23878.tif",
+  "w": 3544,
+  "h": 2273,
+  "license": "Public domain",
+  "artist": "François de Nomé",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Burning_of_Troy_with_the_Flight_of_Aeneas_and_Anchises_%28Fran%C3%A7ois_Nom%C3%A9%29_-_Nationalmuseum_-_23878.tif/lossy-page1-1920px-The_Burning_of_Troy_with_the_Flight_of_Aeneas_and_Anchises_%28Fran%C3%A7ois_Nom%C3%A9%29_-_Nationalmuseum_-_23878.tif.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Burning_of_Troy_with_the_Flight_of_Aeneas_and_Anchises_(Fran%C3%A7ois_Nom%C3%A9)_-_Nationalmuseum_-_23878.tif",
+  "via": "Aeneas Anchises burning Troy"
+ },
+ "ref_00-02-3": {
+  "title": "File:Letter from Heinrich Schliemann, Athens, to Charles Parsons, December 3, 1874.jpg",
+  "w": 3282,
+  "h": 5269,
+  "license": "Public domain",
+  "artist": "Schliemann, Heinrich",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Letter_from_Heinrich_Schliemann%2C_Athens%2C_to_Charles_Parsons%2C_December_3%2C_1874.jpg/1920px-Letter_from_Heinrich_Schliemann%2C_Athens%2C_to_Charles_Parsons%2C_December_3%2C_1874.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Letter_from_Heinrich_Schliemann,_Athens,_to_Charles_Parsons,_December_3,_1874.jpg",
+  "via": "Heinrich Schliemann letter"
+ },
+ "ref_00-02-4": {
+  "title": "File:Walls of Troy (2).jpg",
+  "w": 1556,
+  "h": 1167,
+  "license": "CC BY-SA 3.0",
+  "artist": "CherryX",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Walls_of_Troy_%282%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walls_of_Troy_(2).jpg",
+  "via": "Troy wall Hisarlik"
+ },
+ "ref_04-00-2": {
+  "title": "File:King David playing harp, by artist Pseudo-Jacquemart , circa1386, Psalter of Jean de Berry France Bourges, BNF (Francais 13091), folio 85r.jpg",
+  "w": 1470,
+  "h": 2015,
+  "license": "Public domain",
+  "artist": "Pseudo-Jacquemart (name assigned to otherwise unnamed painter), see description on https://gallica.bnf.fr/view3if/ga/ark",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/King_David_playing_harp%2C_by_artist_Pseudo-Jacquemart_%2C_circa1386%2C_Psalter_of_Jean_de_Berry_France_Bourges%2C_BNF_%28Francais_13091%29%2C_folio_85r.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:King_David_playing_harp,_by_artist_Pseudo-Jacquemart_,_circa1386,_Psalter_of_Jean_de_Berry_France_Bourges,_BNF_(Francais_13091),_folio_85r.jpg",
+  "via": "King David harp illuminated manuscript"
+ },
+ "ref_07-11-5": {
+  "title": "File:Portrait Bust of Homer - British Museum - Joy of Museums.jpg",
+  "w": 3462,
+  "h": 4722,
+  "license": "CC BY-SA 4.0",
+  "artist": "Joyofmuseums",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portrait_Bust_of_Homer_-_British_Museum_-_Joy_of_Museums.jpg/1920px-Portrait_Bust_of_Homer_-_British_Museum_-_Joy_of_Museums.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_Bust_of_Homer_-_British_Museum_-_Joy_of_Museums.jpg",
+  "via": "Homer bust British Museum"
+ },
+ "ref_06-00-3": {
+  "title": "File:Mosaic depicting Theseus fighting the Minotaur from Room 42 the House of the Labyrinth Pompeii VI 11,9.jpg",
+  "w": 3345,
+  "h": 3322,
+  "license": "Public domain",
+  "artist": "19th century artists working in Pompeii",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mosaic_depicting_Theseus_fighting_the_Minotaur_from_Room_42_the_House_of_the_Labyrinth_Pompeii_VI_11%2C9.jpg/1920px-Mosaic_depicting_Theseus_fighting_the_Minotaur_from_Room_42_the_House_of_the_Labyrinth_Pompeii_VI_11%2C9.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mosaic_depicting_Theseus_fighting_the_Minotaur_from_Room_42_the_House_of_the_Labyrinth_Pompeii_VI_11,9.jpg",
+  "via": "Theseus Minotaur labyrinth mosaic"
+ },
+ "ref_07-04-2": {
+  "title": "File:Agamemnon mask NAMA Athens Greece.jpg",
+  "w": 3000,
+  "h": 3000,
+  "license": "CC0",
+  "artist": "Jebulon",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Agamemnon_mask_NAMA_Athens_Greece.jpg/1920px-Agamemnon_mask_NAMA_Athens_Greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Agamemnon_mask_NAMA_Athens_Greece.jpg",
+  "via": "Agamemnon mask NAMA Athens"
+ },
+ "ref_01-07-0": {
+  "title": "File:Plutonion in Hierapolis 3.jpg",
+  "w": 5184,
+  "h": 3456,
+  "license": "CC BY-SA 4.0",
+  "artist": "Interfase",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Plutonion_in_Hierapolis_3.jpg/1920px-Plutonion_in_Hierapolis_3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plutonion_in_Hierapolis_3.jpg",
+  "via": "Ploutonion Hierapolis"
+ },
+ "ref_03-12-0": {
+  "title": "File:Pektoral111.JPG",
+  "w": 1233,
+  "h": 1176,
+  "license": "Public domain",
+  "artist": "Terminator",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Pektoral111.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Pektoral111.JPG",
+  "via": "Scythian gold pectoral Tovsta Mohyla"
+ },
+ "ref_02-00-0": {
+  "title": "File:Bust of Herodotus in Palazzo Massimo (Rome).JPG",
+  "w": 4000,
+  "h": 6016,
+  "license": "CC BY-SA 4.0",
+  "artist": "Livioandronico2013",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bust_of_Herodotus_in_Palazzo_Massimo_%28Rome%29.JPG/1920px-Bust_of_Herodotus_in_Palazzo_Massimo_%28Rome%29.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Herodotus_in_Palazzo_Massimo_(Rome).JPG",
+  "via": "Bust of Herodotus Palazzo Massimo"
+ },
+ "02-04-2": {
+  "title": "File:Title page of Herodotus' history of the Greek and Persian Wars 1502.jpg",
+  "w": 1107,
+  "h": 1536,
+  "license": "Public domain",
+  "artist": "Venice; Nicolinis, Johannes Antonius de, de Sabio, printer; Sessa, Melchiorre, fl. 1506-1549; Boiardo, Matteo Maria, 144",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Title_page_of_Herodotus%27_history_of_the_Greek_and_Persian_Wars_1502.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Title_page_of_Herodotus%27_history_of_the_Greek_and_Persian_Wars_1502.jpg",
+  "via": "Herodotus manuscript"
+ },
+ "05-11-2": {
+  "title": "File:Chamber A, Yazilikaya 01.jpg",
+  "w": 4858,
+  "h": 3238,
+  "license": "CC BY-SA 3.0",
+  "artist": "Bernard Gagnon",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Chamber_A%2C_Yazilikaya_01.jpg/1920px-Chamber_A%2C_Yazilikaya_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chamber_A,_Yazilikaya_01.jpg",
+  "via": "Yazılıkaya reliefs"
+ },
+ "06-11-3": {
+  "title": "File:Kylix Theseus Minotauros Louvre F83.jpg",
+  "w": 1449,
+  "h": 1257,
+  "license": "Public domain",
+  "artist": "",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kylix_Theseus_Minotauros_Louvre_F83.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kylix_Theseus_Minotauros_Louvre_F83.jpg",
+  "via": "Theseus Minotaur kylix"
+ },
+ "06-00-2": {
+  "title": "File:Theseus Minotaur BM Vase E84.jpg",
+  "w": 1800,
+  "h": 1800,
+  "license": "CC BY 2.5",
+  "artist": "Unknown artistUnknown artist",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Theseus_Minotaur_BM_Vase_E84.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Theseus_Minotaur_BM_Vase_E84.jpg",
+  "via": "Theseus Minotaur kylix British Museum"
+ },
+ "08-03-1": {
+  "title": "File:Hisarlık (Troy).jpg",
+  "w": 4096,
+  "h": 3072,
+  "license": "CC BY-SA 4.0",
+  "artist": "Barrowbob",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hisarl%C4%B1k_%28Troy%29.jpg/1920px-Hisarl%C4%B1k_%28Troy%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hisarl%C4%B1k_(Troy).jpg",
+  "via": "Hisarlik Troy"
+ },
+ "02-09-3": {
+  "title": "File:Egyptian Museum 9.JPG",
+  "w": 2417,
+  "h": 1766,
+  "license": "CC BY-SA 3.0",
+  "artist": "Kristoferb",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Egyptian_Museum_9.JPG/1920px-Egyptian_Museum_9.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Egyptian_Museum_9.JPG",
+  "via": "Thonis-Heracleion stele Nectanebo"
+ },
+ "08-06-1": {
+  "title": "File:Troy National Park 1.jpg",
+  "w": 6000,
+  "h": 4000,
+  "license": "CC BY-SA 4.0",
+  "artist": "Ebru Sargın L.",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Troy_National_Park_1.jpg/1920px-Troy_National_Park_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troy_National_Park_1.jpg",
+  "via": "Troy excavation"
+ },
+ "05-10-1": {
+  "title": "File:Ramses III (Ramesses II) lanciato col suo carro, e seguito da tre figli ugualmente sul carro, assale una fortezza piantata sopra una rupe, saettandone gli atterriti difensori (NYPL b14291206-425635).tiff",
+  "w": 7230,
+  "h": 5428,
+  "license": "Public domain",
+  "artist": "Scan by NYPL",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ramses_III_%28Ramesses_II%29_lanciato_col_suo_carro%2C_e_seguito_da_tre_figli_ugualmente_sul_carro%2C_assale_una_fortezza_piantata_sopra_una_rupe%2C_saettandone_gli_atterriti_difensori_%28NYPL_b14291206-425635%29.tiff/lossy-page1-1920px-thumbnail.tiff.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ramses_III_(Ramesses_II)_lanciato_col_suo_carro,_e_seguito_da_tre_figli_ugualmente_sul_carro,_assale_una_fortezza_piantata_sopra_una_rupe,_saettandone_gli_atterriti_difensori_(NYPL_b14291206-425635).tiff",
+  "via": "Ramesses II chariot Kadesh"
+ },
+ "01-08-2": {
+  "title": "File:Plutonion in Hierapolis 5.jpg",
+  "w": 5184,
+  "h": 3456,
+  "license": "CC BY-SA 4.0",
+  "artist": "Interfase",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Plutonion_in_Hierapolis_5.jpg/1920px-Plutonion_in_Hierapolis_5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plutonion_in_Hierapolis_5.jpg",
+  "via": "Ploutonion Hierapolis"
+ },
+ "02-01-5": {
+  "title": "File:Plut 70 3 Cassiterides.jpg",
+  "w": 1641,
+  "h": 1031,
+  "license": "CC BY-SA 4.0",
+  "artist": "Mellangoose",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Plut_70_3_Cassiterides.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plut_70_3_Cassiterides.jpg",
+  "via": "Herodotus Histories manuscript Laurentianus"
+ },
+ "03-12-1": {
+  "title": "File:Pektoral111.JPG",
+  "w": 1233,
+  "h": 1176,
+  "license": "Public domain",
+  "artist": "Terminator",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Pektoral111.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Pektoral111.JPG",
+  "via": "Scythian gold pectoral Tovsta Mohyla"
+ },
+ "09-02-3": {
+  "title": "File:JRSLM 300116 Tel Dan Stele 01.jpg",
+  "w": 1455,
+  "h": 1408,
+  "license": "CC BY-SA 4.0",
+  "artist": "Oren Rozen",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/JRSLM_300116_Tel_Dan_Stele_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JRSLM_300116_Tel_Dan_Stele_01.jpg",
+  "via": "Tel Dan stele Israel Museum"
+ },
+ "01-09-3": {
+  "title": "File:House Sparrow – wróbel zwyczajny – Passer domesticus.jpg",
+  "w": 5478,
+  "h": 3651,
+  "license": "CC BY-SA 4.0",
+  "artist": "Krigore",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/House_Sparrow_%E2%80%93_wr%C3%B3bel_zwyczajny_%E2%80%93_Passer_domesticus.jpg/1920px-House_Sparrow_%E2%80%93_wr%C3%B3bel_zwyczajny_%E2%80%93_Passer_domesticus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:House_Sparrow_%E2%80%93_wr%C3%B3bel_zwyczajny_%E2%80%93_Passer_domesticus.jpg",
+  "via": "house sparrow Passer domesticus"
+ },
+ "02-03-0": {
+  "title": "File:Pendant, about 700 BC, Late Period, Dynasty 25, amethyst and gold, view 1 - Cleveland Museum of Art - DSC08787.JPG",
+  "w": 2528,
+  "h": 2980,
+  "license": "CC0",
+  "artist": "Daderot",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Pendant%2C_about_700_BC%2C_Late_Period%2C_Dynasty_25%2C_amethyst_and_gold%2C_view_1_-_Cleveland_Museum_of_Art_-_DSC08787.JPG/1920px-Pendant%2C_about_700_BC%2C_Late_Period%2C_Dynasty_25%2C_amethyst_and_gold%2C_view_1_-_Cleveland_Museum_of_Art_-_DSC08787.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Pendant,_about_700_BC,_Late_Period,_Dynasty_25,_amethyst_and_gold,_view_1_-_Cleveland_Museum_of_Art_-_DSC08787.JPG",
+  "via": "Egyptian gold jewellery Late Period museum"
+ },
+ "03-01-0": {
+  "title": "File:Обитатели Азово-Сивашского заповедника на Бирючем острове.jpg",
+  "w": 4000,
+  "h": 3000,
+  "license": "CC BY-SA 4.0",
+  "artist": "YegorGeologist",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/%D0%9E%D0%B1%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D0%B8_%D0%90%D0%B7%D0%BE%D0%B2%D0%BE-%D0%A1%D0%B8%D0%B2%D0%B0%D1%88%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%91%D0%B8%D1%80%D1%8E%D1%87%D0%B5%D0%BC_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5.jpg/1920px-%D0%9E%D0%B1%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D0%B8_%D0%90%D0%B7%D0%BE%D0%B2%D0%BE-%D0%A1%D0%B8%D0%B2%D0%B0%D1%88%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%91%D0%B8%D1%80%D1%8E%D1%87%D0%B5%D0%BC_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D0%B8_%D0%90%D0%B7%D0%BE%D0%B2%D0%BE-%D0%A1%D0%B8%D0%B2%D0%B0%D1%88%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%91%D0%B8%D1%80%D1%8E%D1%87%D0%B5%D0%BC_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5.jpg",
+  "via": "Pontic steppe grassland"
+ },
+ "03-01-3": {
+  "title": "File:Chersonesos ruins.jpg",
+  "w": 3000,
+  "h": 1700,
+  "license": "CC BY-SA 3.0",
+  "artist": "Dmitry A. Mottl",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chersonesos_ruins.jpg/1920px-Chersonesos_ruins.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chersonesos_ruins.jpg",
+  "via": "Chersonesos ruins Crimea"
+ },
+ "03-11-0": {
+  "title": "File:Tuva, Russia 5.jpg",
+  "w": 2048,
+  "h": 1360,
+  "license": "CC BY 2.0",
+  "artist": "stepa",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Tuva%2C_Russia_5.jpg/1920px-Tuva%2C_Russia_5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tuva,_Russia_5.jpg",
+  "via": "Tuva steppe"
+ },
+ "03-12-0": {
+  "title": "File:Museum of Historical Treasures of Ukraine. Kovnir's building (Building 12). - 9 Lavrska Street, Kiev Pechersk Lavra.jpg",
+  "w": 4752,
+  "h": 3168,
+  "license": "CC BY-SA 3.0",
+  "artist": "Wadco2",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Museum_of_Historical_Treasures_of_Ukraine._Kovnir%27s_building_%28Building_12%29._-_9_Lavrska_Street%2C_Kiev_Pechersk_Lavra.jpg/1920px-Museum_of_Historical_Treasures_of_Ukraine._Kovnir%27s_building_%28Building_12%29._-_9_Lavrska_Street%2C_Kiev_Pechersk_Lavra.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Historical_Treasures_of_Ukraine._Kovnir%27s_building_(Building_12)._-_9_Lavrska_Street,_Kiev_Pechersk_Lavra.jpg",
+  "via": "Museum Historical Treasures Ukraine"
+ },
+ "04-10-0": {
+  "title": "File:Tel dan inscription.JPG",
+  "w": 2126,
+  "h": 1872,
+  "license": "Attribution",
+  "artist": "בית השלום\n\nOriginal uploader was בית השלום at he.wikipedia",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tel_dan_inscription.JPG/1920px-Tel_dan_inscription.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Tel_dan_inscription.JPG",
+  "via": "Tel Dan stele"
+ },
+ "05-04-0": {
+  "title": "File:Amarna letter. A letter from Shipti Ba'al (ruler of Lachish), who reassures the Egyptian pharaoh (Amenhotep III or his son Akhenaten) of his loyalty. Akkadian cuneiform text. 14th century BCE. From Tell el-Amarna, Egypt. British Museum.jpg",
+  "w": 2301,
+  "h": 2496,
+  "license": "CC BY-SA 4.0",
+  "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Amarna_letter._A_letter_from_Shipti_Ba%27al_%28ruler_of_Lachish%29%2C_who_reassures_the_Egyptian_pharaoh_%28Amenhotep_III_or_his_son_Akhenaten%29_of_his_loyalty._Akkadian_cuneiform_text._14th_century_BCE._From_Tell_el-Amarna%2C_Egypt._British_Museum.jpg/1920px-thumbnail.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Amarna_letter._A_letter_from_Shipti_Ba%27al_(ruler_of_Lachish),_who_reassures_the_Egyptian_pharaoh_(Amenhotep_III_or_his_son_Akhenaten)_of_his_loyalty._Akkadian_cuneiform_text._14th_century_BCE._From_Tell_el-Amarna,_Egypt._British_Museum.jpg",
+  "via": "Amarna letter tablet British Museum"
+ },
+ "05-10-0": {
+  "title": "File:Upper part of a stela of Seti I from Tell Nebi Mend.png",
+  "w": 1334,
+  "h": 750,
+  "license": "CC BY-SA 4.0",
+  "artist": "Maurice Pézard",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Upper_part_of_a_stela_of_Seti_I_from_Tell_Nebi_Mend.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Upper_part_of_a_stela_of_Seti_I_from_Tell_Nebi_Mend.png",
+  "via": "Tell Nebi Mend"
+ },
+ "06-05-2": {
+  "title": "File:Columns in Knossos, Crete.jpg",
+  "w": 4500,
+  "h": 3021,
+  "license": "CC0",
+  "artist": "Jebulon",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Columns_in_Knossos%2C_Crete.jpg/1920px-Columns_in_Knossos%2C_Crete.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Columns_in_Knossos,_Crete.jpg",
+  "via": "Knossos reconstruction"
+ },
+ "07-08-0": {
+  "title": "File:Linear B Phaistos archmus Heraklion.jpg",
+  "w": 3056,
+  "h": 4592,
+  "license": "CC0",
+  "artist": "Jebulon",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Linear_B_Phaistos_archmus_Heraklion.jpg/1920px-Linear_B_Phaistos_archmus_Heraklion.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Linear_B_Phaistos_archmus_Heraklion.jpg",
+  "via": "Linear B tablets Heraklion museum"
+ },
+ "08-01-1": {
+  "title": "File:The Gods descending to battle.jpg",
+  "w": 2835,
+  "h": 1445,
+  "license": "Public domain",
+  "artist": "Author: Alfred John Church\n\nIllustrator: John Flaxman",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/The_Gods_descending_to_battle.jpg/1920px-The_Gods_descending_to_battle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Gods_descending_to_battle.jpg",
+  "via": "Flaxman Iliad gods battle"
+ },
+ "08-02-0": {
+  "title": "File:Tabula iliaca capitolina, da marino, I sec..JPG",
+  "w": 2556,
+  "h": 1924,
+  "license": "CC BY 3.0",
+  "artist": "Sailko",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Tabula_iliaca_capitolina%2C_da_marino%2C_I_sec..JPG/1920px-Tabula_iliaca_capitolina%2C_da_marino%2C_I_sec..JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Tabula_iliaca_capitolina,_da_marino,_I_sec..JPG",
+  "via": "Tabula Iliaca Capitolina"
+ },
+ "08-07-0": {
+  "title": "File:View of surrounding plains - Troy (8708440361).jpg",
+  "w": 4288,
+  "h": 2848,
+  "license": "CC BY 2.0",
+  "artist": "Jorge Láscar from Australia",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/View_of_surrounding_plains_-_Troy_%288708440361%29.jpg/1920px-View_of_surrounding_plains_-_Troy_%288708440361%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_surrounding_plains_-_Troy_(8708440361).jpg",
+  "via": "Frank Calvert map"
+ },
+ "08-12-0": {
+  "title": "File:Archelaos of Priene, Apotheosis of Homer, 225-205 BC, Plaster cast, Hostinné, 188397.jpg",
+  "w": 3513,
+  "h": 5270,
+  "license": "CC BY-SA 4.0",
+  "artist": "Zde",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Archelaos_of_Priene%2C_Apotheosis_of_Homer%2C_225-205_BC%2C_Plaster_cast%2C_Hostinn%C3%A9%2C_188397.jpg/1920px-Archelaos_of_Priene%2C_Apotheosis_of_Homer%2C_225-205_BC%2C_Plaster_cast%2C_Hostinn%C3%A9%2C_188397.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Archelaos_of_Priene,_Apotheosis_of_Homer,_225-205_BC,_Plaster_cast,_Hostinn%C3%A9,_188397.jpg",
+  "via": "Apotheosis Homer"
+ },
+ "09-02-0": {
+  "title": "File:Ephesus Celsus Library Façade.jpg",
+  "w": 9163,
+  "h": 7100,
+  "license": "CC BY-SA 3.0",
+  "artist": "Benh LIEU SONG",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/1920px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+  "via": "Library of Celsus Ephesus"
+ },
+ "02-10-0": {
+  "title": "File:The seated scribe-E 3023-IMG 4267-gradient-contrast.jpg",
+  "w": 5000,
+  "h": 5000,
+  "license": "CC BY-SA 3.0 fr",
+  "artist": "Rama",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/The_seated_scribe-E_3023-IMG_4267-gradient-contrast.jpg/1920px-The_seated_scribe-E_3023-IMG_4267-gradient-contrast.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_seated_scribe-E_3023-IMG_4267-gradient-contrast.jpg",
+  "via": "Egyptian seated scribe statue"
+ },
+ "03-07-1": {
+  "title": "File:Улаганский перевал - panoramio - Tanya Dedyukhina (1).jpg",
+  "w": 4608,
+  "h": 3456,
+  "license": "CC BY 3.0",
+  "artist": "Tanya Dedyukhina",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%D0%A3%D0%BB%D0%B0%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B0%D0%BB_-_panoramio_-_Tanya_Dedyukhina_%281%29.jpg/1920px-%D0%A3%D0%BB%D0%B0%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B0%D0%BB_-_panoramio_-_Tanya_Dedyukhina_%281%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BB%D0%B0%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B0%D0%BB_-_panoramio_-_Tanya_Dedyukhina_(1).jpg",
+  "via": "Altai mountains Ulagan"
+ },
+ "05-13-1": {
+  "title": "File:Yerkapı Tunnel in Hattusa.jpg",
+  "w": 4032,
+  "h": 3024,
+  "license": "CC BY-SA 4.0",
+  "artist": "Raicem",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Yerkap%C4%B1_Tunnel_in_Hattusa.jpg/1920px-Yerkap%C4%B1_Tunnel_in_Hattusa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yerkap%C4%B1_Tunnel_in_Hattusa.jpg",
+  "via": "Yerkapı Hattusa tunnel"
+ },
+ "02-06-3": {
+  "title": "File:Antoine-Jean Gros - Bonaparte au pont d'Arcole(1796).jpg",
+  "w": 3200,
+  "h": 3861,
+  "license": "Public domain",
+  "artist": "Antoine-Jean Gros",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Antoine-Jean_Gros_-_Bonaparte_au_pont_d%27Arcole%281796%29.jpg/1920px-Antoine-Jean_Gros_-_Bonaparte_au_pont_d%27Arcole%281796%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antoine-Jean_Gros_-_Bonaparte_au_pont_d%27Arcole(1796).jpg",
+  "via": "Bonaparte at the Pont d'Arcole Gros"
+ },
+ "01-08-3": {
+  "title": "File:Plutonion in Hierapolis 4.jpg",
+  "w": 5184,
+  "h": 3456,
+  "license": "CC BY-SA 4.0",
+  "artist": "Interfase",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Plutonion_in_Hierapolis_4.jpg/1920px-Plutonion_in_Hierapolis_4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plutonion_in_Hierapolis_4.jpg",
+  "via": "Ploutonion Hierapolis"
+ },
+ "08-10-2": {
+  "title": "File:Troy archeological site (8708438455).jpg",
+  "w": 4288,
+  "h": 2848,
+  "license": "CC BY 2.0",
+  "artist": "Jorge Láscar from Australia",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Troy_archeological_site_%288708438455%29.jpg/1920px-Troy_archeological_site_%288708438455%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troy_archeological_site_(8708438455).jpg",
+  "via": "Troy view plain Scamander"
+ },
+ "03-10-1": {
+  "title": "File:Hemp seeds protein.jpg",
+  "w": 4608,
+  "h": 2592,
+  "license": "CC BY-SA 4.0",
+  "artist": "MPart4",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Hemp_seeds_protein.jpg/1920px-Hemp_seeds_protein.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hemp_seeds_protein.jpg",
+  "via": "hemp seeds"
+ },
+ "06-04-1": {
+  "title": "File:Old Palace at Knossos - July 2019.jpg",
+  "w": 4608,
+  "h": 3456,
+  "license": "CC BY-SA 4.0",
+  "artist": "Stridersword",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Old_Palace_at_Knossos_-_July_2019.jpg/1920px-Old_Palace_at_Knossos_-_July_2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Palace_at_Knossos_-_July_2019.jpg",
+  "via": "Knossos palace ruins"
  }
 }

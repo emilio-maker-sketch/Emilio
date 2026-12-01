@@ -3,16 +3,17 @@
 Not every legend survives contact with a spade. Plato's Atlantis, a mighty island that sank in a single day and night, appears in no older source, and most scholars think Plato invented it as a story to make a philosophical point. No one has found the Minotaur, the wooden horse, or the ring of fifty stuffed horsemen. Some stories are only stories.
 > MS | slow push | photo | neutral | | Roman bust of Plato [q: Plato bust Capitoline] {LT: Plato | about 428 to 348 BC}
 > EWS | slow push | photo | sea | | The flooded caldera of Santorini {src: ../lost_civilizations/build/photos/07-05-0.jpg} {at: a mighty island that sank} {LT: Santorini | often linked to Atlantis, without evidence}
-> MS | slow push | photo | neutral | | Roman mosaic of Theseus and the Minotaur in the labyrinth {src: build/photos/06-00-3.jpg} {at: No one has found}
+> MS | slow push | photo | neutral | | Roman mosaic of Theseus and the Minotaur in the labyrinth {src: build/photos/ref_06-00-3.jpg} {at: No one has found}
 
 But again and again, the stories people told about the ancient world have turned out to be anchored in something real: a city, a palace, a king, a ritual, a deadly cave. Over centuries of retelling, the facts were bent and exaggerated, gods and monsters were added, and the details drifted. The core, though, was often remembered for a very long time.
 > WS | slow push | photo | warm | | The ruins of the Minoan palace at Knossos {src: ../lost_civilizations/build/photos/x-knossos.jpg} {at: a city, a palace}
-> MS | slow push | photo | neutral | | The Mask of Agamemnon {src: build/photos/07-04-2.jpg} {at: a king}
-> WS | slow push | photo | warm | | The excavated Plutonium of Hierapolis {src: build/photos/01-07-0.jpg} {at: a deadly cave}
-> WS | slow push | photo | neutral | | The Scythian gold pectoral from Tovsta Mohyla {src: build/photos/03-09-0.jpg} {at: Over centuries of retelling}
+> MS | slow push | photo | neutral | | The Mask of Agamemnon {src: build/photos/ref_07-04-2.jpg} {at: a king}
+> WS | slow push | photo | warm | | The excavated Plutonium of Hierapolis {src: build/photos/ref_01-07-0.jpg} {at: a deadly cave}
+> WS | slow push | photo | neutral | | The Scythian gold pectoral from Tovsta Mohyla {src: build/photos/ref_03-12-0.jpg} {at: Over centuries of retelling}
 
 There is a lesson in that for how we read the past. The people who wrote these stories down were not always careless, credulous or lying. Strabo and Herodotus were reporting what they saw and what they were told. Homer's poems carried genuine memories of a vanished world. The Bible preserved the names of real kings and real empires. When their claims could finally be checked, they were often more accurate than their critics had assumed.
-> MS | slow push | photo | neutral | | Bust of Herodotus {src: build/photos/02-00-0.jpg} {at: Strabo and Herodotus}
+> WS | slow push | photo | warm | | The Library of Celsus at Ephesus [q: Library of Celsus Ephesus]
+> MS | slow push | photo | neutral | | Bust of Herodotus {src: build/photos/ref_02-00-0.jpg} {at: Strabo and Herodotus}
 > CU | slow push | photo | neutral | | A papyrus fragment of Homer [q: Homer papyrus Oxyrhynchus] {at: Homer's poems carried}
 > MS | slow push | photo | neutral | | The Tel Dan stele in the Israel Museum [q: Tel Dan stele Israel Museum] {at: The Bible preserved}
 > WS | slow push | photo | warm | | A find lifted in a block of soil for study [q: archaeologists recording excavation trench drawing] {at: When their claims}

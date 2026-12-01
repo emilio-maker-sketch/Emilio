@@ -1153,5 +1153,13 @@
  "Letter by Schliemann | Athens, 1874": {
   "source": "photo identification from the Wikimedia Commons file page (build/photos/credits.json); checked against research.md",
   "checked": "2026-12-01"
+ },
+ "Pylos | the Griffin Warrior's grave was found here in 2015": {
+  "source": "Davis & Stocker 2016 (Griffin Warrior grave found at Pylos, 2015); research.md",
+  "checked": "2026-12-01"
+ },
+ "Troy VIIa | destroyed about 1180 BC": {
+  "source": "research.md (Troy VIIa destruction about 1180 BC; Blegen)",
+  "checked": "2026-12-01"
  }
 }

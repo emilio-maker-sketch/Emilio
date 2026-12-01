@@ -9,9 +9,11 @@ For more than two thousand years, the story of Troy was the most famous story in
 
 By the nineteenth century, most scholars treated it as pure poetry. The gods walk through the Iliad and take sides in battle. How could anyone believe the war behind it had really happened? And even if there had once been a Troy, where was it?
 > MS | slow push | photo | neutral | | Athena in battle on a Panathenaic amphora [q: Athena Promachos vase painting] {at: The gods walk through}
+> MS | slow push | photo | neutral | | John Flaxman's illustration of the gods in battle in the Iliad [q: Flaxman Iliad gods battle] {at: How could anyone believe}
 > MAP | static | map | map | | The Troad, at the entrance to the Dardanelles, north-western Turkey {src: gfx/troad} {at: And even if there had once}
 
 It had not always been so. The ancient Greeks and Romans never doubted that Troy had existed. The Persian king Xerxes visited the site in 480 BC and sacrificed a thousand oxen there. Alexander the Great stopped at Troy on his way to conquer Asia. The Romans, who believed they were descended from the Trojan prince Aeneas, rebuilt it as a city called Ilium. Only in modern times did the doubt set in.
+> MS | slow push | photo | neutral | | The Tabula Iliaca, a Roman relief of the Trojan War [q: Tabula Iliaca Capitolina]
 > MS | slow push | photo | neutral | | The Gate of All Nations built by Xerxes at Persepolis [q: Xerxes relief Persepolis] {at: The Persian king Xerxes}
 > MS | slow push | photo | neutral | | Bust of Alexander the Great [q: Alexander the Great bust Pella] {at: Alexander the Great stopped} {LT: Alexander the Great | visited Troy in 334 BC}
 > WS | drift | photo | warm | | The Roman odeon at Troy [q: Troy odeon Roman Ilion] {at: The Romans, who believed} {LT: Roman Ilium | Troy IX}
@@ -37,13 +39,14 @@ Schliemann was a brilliant showman and an unreliable witness. He later claimed t
 
 He was wrong about the treasure. It came from the second city, about 2400 BC, more than a thousand years before any Trojan War. His great trench had also cut straight through the layers that mattered most. Later excavators found them. Wilhelm Dörpfeld uncovered the sixth city, with powerful sloping walls and towers. Carl Blegen found that the next city had been destroyed by fire, around 1180 BC. And from 1988, Manfred Korfmann showed that the citadel was only the top of a much larger city, with a lower town and defensive ditches, home to several thousand people.
 > PILLS | static | diagram | map | | Priam's Treasure: Troy II, about 2400 BC. Homer's Troy: Troy VI and VIIa, about 1700 to 1180 BC {src: gfx/troy_dates} {at: He was wrong about}
-> WS | slow push | photo | warm | | The layered ruins of Troy cut through by the old trenches [q: Troy excavation layers trench section] {at: His great trench had also cut}
+> WS | slow push | photo | warm | | Ruins of the sixth city of Troy [q: Troy excavation layers trench section] {at: His great trench had also cut}
 > WS | drift | photo | warm | | The walls of the Troy VI city {src: ../lost_civilizations/build/photos/10-02-2.jpg} {at: Wilhelm Dörpfeld uncovered} {LT: Troy VI | walls, about 1300 BC}
 > MS | slow push | photo | neutral | | The archaeologist Carl Blegen [q: Carl Blegen archaeologist] {at: Carl Blegen found}
 > EWS | slow push | vid | gold | | A Late Bronze Age citadel with sloping stone walls and towers on a low hill above a plain, a lower town around it, around 1250 BC {src: ../lost_civilizations/build/clips/10-03-0.mp4} {at: And from 1988}
-> WS | drift | photo | warm | | Excavated remains at Troy [q: Troy lower town excavation Korfmann] {at: with a lower town}
+> WS | drift | photo | warm | | Excavated remains at Troy [q: Troy lower town excavation Korfmann] {at: was only the top of a much larger}
 
 Frank Calvert, the man who had pointed Schliemann to the hill, was written out of the story. Schliemann rarely gave him credit. Only in recent decades have historians restored Calvert to his place as one of the true discoverers of Troy.
+> MS | slow push | photo | neutral | | The plain below Troy [q: Frank Calvert map Troad]
 > WS | drift | photo | warm | | The Dardanelles strait near Çanakkale [q: Dardanelles Çanakkale strait] {at: Only in recent decades}
 
 How did that burned city end? In its ruins, excavators have found arrowheads and sling stones, and human remains that were never given a proper burial. To many archaeologists, that looks like a city that fell in fighting. Others think an earthquake, or a fire that spread on its own, could explain the destruction. The evidence fits a war. It cannot prove one.
@@ -70,11 +73,12 @@ Other Hittite letters complain about a powerful king of the Ahhiyawa, a name man
 > CU | slow push | photo | neutral | | A papyrus fragment of the Iliad [q: Iliad papyrus fragment] {at: That is very close}
 
 Homer's poems themselves contain clues that they are older than Homer. The Iliad was composed around the eighth century BC, five hundred years after the fall of Troy. Yet it describes things that had vanished long before: tall body shields, bronze weapons, and a helmet covered in rows of boar's tusks. For a long time that helmet seemed like poetic fancy. Then archaeologists found real boar's tusk helmets in Mycenaean graves. The poems had carried a memory of Bronze Age objects across five centuries without writing.
+> MS | slow push | photo | neutral | | The Apotheosis of Homer, a Hellenistic relief [q: Apotheosis of Homer Archelaos relief British Museum]
 > CU | slow push | photo | neutral | | The Townley Homer, a medieval manuscript of the Iliad [q: Townley Homer Iliad manuscript] {at: The Iliad was composed}
 > MS | slow push | photo | neutral | | Mycenaean bronze swords in the National Archaeological Museum, Athens [q: Mycenaean bronze swords Athens museum] {at: tall body shields}
 > MS | slow push | photo | neutral | | A Mycenaean boar's tusk helmet in the National Archaeological Museum, Athens [q: boar's tusk helmet Mycenaean] {at: and a helmet covered in rows} {LT: A boar's tusk helmet | Mycenaean, Athens}
 > CU | slow push | photo | neutral | | Boar's tusk plates from a Mycenaean helmet [q: boar tusk helmet plates Mycenaean grave] {at: Then archaeologists found real}
-> MS | slow push | photo | neutral | | Ancient bust of Homer {src: build/photos/07-10-1.jpg} {at: The poems had carried}
+> MS | slow push | photo | neutral | | Ancient bust of Homer {src: build/photos/ref_07-11-5.jpg} {at: The poems had carried}
 
 There is another clue in the second book of the Iliad, the long list of the Greek forces known as the Catalogue of Ships. It names well over a hundred places in Greece. Many of them, archaeologists have found, were important in the Bronze Age, and some had been abandoned, or shrunk to villages, long before Homer's time. Many scholars think the list preserves a picture of the Mycenaean world, not of the Greece Homer himself knew.
 > MS | slow push | photo | neutral | | A page of the Venetus A manuscript of the Iliad [q: Venetus A Iliad manuscript] {LT: The Iliad | Venetus A manuscript, 10th century AD}

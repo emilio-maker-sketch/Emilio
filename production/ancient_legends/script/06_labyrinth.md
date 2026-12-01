@@ -23,12 +23,14 @@ The hill itself turned out to be one of the oldest inhabited places in Europe. B
 
 Within weeks, his workmen were uncovering a building unlike anything known in Greece. It covered about two hectares. It rose several storeys high, with grand staircases, light wells, workshops, shrines and magazines full of storage jars, all joined by a bewildering tangle of corridors and rooms. To the men digging through it, it was easy to see how anyone lost inside might have called it a labyrinth.
 > EWS | slow push | vid | gold | | A great Bronze Age palace complex of several storeys with red columns and light wells on a green hill on Crete {src: ../lost_civilizations/build/clips/07-02-2.mp4} {at: Within weeks} {LT: Knossos | as it may have looked, about 1600 BC}
+> EWS | slow push | photo | warm | | The ruins of the palace of Knossos, overview [q: Knossos palace ruins overview panorama] {at: a building unlike anything}
 > WS | drift | photo | warm | | The grand staircase of the palace of Knossos [q: Knossos grand staircase] {at: It rose several storeys}
 > WS | slow push | photo | warm | | The palace of Knossos with its reconstructed north entrance {src: ../lost_civilizations/build/photos/07-01-0.jpg} {at: all joined by a bewildering}
 
 Evans went further than any excavator before him. Convinced he understood the building, he rebuilt parts of it in reinforced concrete, re-erected columns, painted them red, and had artists restore the frescoes from fragments. Visitors today walk through his interpretation as much as through the ruin, and archaeologists still argue about how much of it is right. But the scale of the building was real.
 > WS | drift | photo | warm | | Evans' reconstructed red columns at the palace of Knossos [q: Knossos red columns reconstruction] {at: he rebuilt parts of it}
 > MS | slow push | photo | neutral | | The restored Ladies in Blue fresco from Knossos [q: Ladies in Blue fresco Knossos] {at: and had artists restore}
+> WS | slow push | photo | warm | | Evans' concrete reconstruction at Knossos [q: Knossos reconstruction concrete Evans columns] {at: Visitors today walk}
 > EWS | slow push | photo | warm | | The ruins of the palace of Knossos [q: Knossos palace aerial view] {at: But the scale of the building}
 
 And everywhere, there were bulls. Bulls painted on the walls. Stone horns set along the rooftops. A ritual vessel shaped like a bull's head. And a fresco of young athletes grasping the horns of a charging bull and somersaulting over its back. Evans named the people who built this place after the legendary king. He called them the Minoans.
@@ -64,7 +66,6 @@ The tablets also show how rich the palace was. Its scribes kept count of sheep i
 
 There was no Minotaur, of course. But there was a vast, maze-like palace on Crete, ruled by a powerful people who worshipped and performed with bulls, who controlled the sea, and whose own records mention a labyrinth. After the palace fell, around 1400 BC, Greeks who saw its ruins and heard its stories may have woven them into a myth. The legend had grown wild, but its roots were in real stone.
 > WS | slow push | photo | warm | | The ruins of the Minoan palace at Knossos {src: ../lost_civilizations/build/photos/x-knossos.jpg} {at: There was no Minotaur} {LT: Knossos | Crete, today}
-> MS | slow push | photo | neutral | | The bull-leaping fresco from Knossos [q: Bull-leaping fresco Knossos] {at: who worshipped and performed}
 > CU | drift | photo | neutral | | The Dolphin Fresco at Knossos {src: ../lost_civilizations/build/photos/07-03-2.jpg} {at: who controlled the sea}
 > WS | drift | photo | warm | | The west court of the palace of Knossos [q: Knossos west court ruins] {at: After the palace fell}
 > MS | slow push | photo | neutral | | Ancient Greek vase painting of Theseus fighting the Minotaur [q: Theseus Minotaur kylix] {at: may have woven them}

@@ -29,7 +29,8 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'script', '*.md'))):
         starts = []
         for k, sh in enumerate(p['shots']):
             m = re.search(r'\{at: ([^}]*)\}', sh)
-            starts.append(t_of(p['text'].find(m.group(1))) if m and p['text'].find(m.group(1)) >= 0 else (0.0 if k == 0 else None))
+            if k == 0: starts.append(0.0); continue          # the planner always starts a paragraph's first shot at its first word
+            starts.append(t_of(p['text'].find(m.group(1))) if m and p['text'].find(m.group(1)) >= 0 else None)
         # unanchored shots share the gap evenly
         k = 0
         while k < len(starts):

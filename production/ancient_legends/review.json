@@ -547,7 +547,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "08-02-2": {
+ "08-02-3": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -579,7 +579,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "02-03-4": {
+ "02-03-5": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -619,7 +619,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "03-01-2": {
+ "03-01-4": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -707,7 +707,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "07-08-1": {
+ "07-08-2": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -779,7 +779,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "01-03-3": {
+ "01-03-2": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -859,7 +859,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "04-10-0": {
+ "04-10-1": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -939,14 +939,6 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "03-12-0": {
-  "status": "VERIFIED",
-  "focus": [
-   0.5,
-   0.45
-  ],
-  "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
- },
  "03-00-2": {
   "status": "VERIFIED",
   "focus": [
@@ -995,7 +987,7 @@
   ],
   "note": "Weltchronik (Fulda Aa 88) detail: the death of Uriah"
  },
- "08-07-0": {
+ "08-07-1": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1011,7 +1003,7 @@
   ],
   "note": "the second fragment of the Akkadian Kadesh treaty tablet, Istanbul"
  },
- "05-13-1": {
+ "05-13-2": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1145,7 +1137,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "02-03-2": {
+ "02-03-3": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1207,7 +1199,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "06-04-1": {
+ "06-04-2": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1239,7 +1231,7 @@
   ],
   "note": "Former parsonage at Ankershagen, now Heinrich Schliemann Museum (Commons)"
  },
- "03-11-1": {
+ "03-11-2": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1254,8 +1246,12 @@
   ]
  },
  "04-09-1": {
-  "status": "REJECTED",
-  "note": "same photo as 04-07-0 a few seconds earlier"
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
  },
  "01-05-2": {
   "status": "VERIFIED",
@@ -1297,7 +1293,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "08-02-1": {
+ "08-02-2": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1305,7 +1301,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "08-12-2": {
+ "08-12-3": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1337,7 +1333,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "07-08-0": {
+ "07-08-1": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1353,7 +1349,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "05-10-0": {
+ "05-10-1": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1425,7 +1421,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "02-10-1": {
+ "02-10-2": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1433,7 +1429,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "06-11-5": {
+ "06-11-4": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1449,7 +1445,7 @@
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
- "05-10-1": {
+ "05-10-2": {
   "status": "VERIFIED",
   "focus": [
    0.5,
@@ -1616,5 +1612,2725 @@
    0.42
   ],
   "note": "Troy view of mound (1991): the Hisarlik hill from the plain (Commons)"
+ },
+ "00-00-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-03-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-03-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-03-5": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-04-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "00-04-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-00-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-01-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-01-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-01-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-04-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-04-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-04-5": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-05-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-06-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-06-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-06-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-07-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-07-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-08-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-08-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-08-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-08-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-09-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-09-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-10-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-11-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-11-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "01-12-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-00-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-00-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-01-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-01-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-01-5": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-03-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-03-6": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-06-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-06-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-07-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-08-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-08-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-08-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-09-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-09-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-09-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-10-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-10-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-10-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-11-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-11-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-12-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-12-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-12-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-12-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-12-5": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-12-6": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-13-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-14-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-14-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-14-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-01-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-04-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-04-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-04-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-06-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-06-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-07-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-07-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-08-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-08-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-08-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-09-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-10-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-11-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-11-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-12-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-13-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-13-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-13-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-13-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-14-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-14-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-01-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-01-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-01-5": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-01-6": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-03-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-03-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-04-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-05-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-05-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-06-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-06-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-08-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-08-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-08-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-08-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-09-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-10-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-10-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-11-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-11-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-11-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-12-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-12-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-12-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-13-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-13-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-13-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-14-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-14-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-14-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-14-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-00-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-01-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-02-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-03-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-04-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-04-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-05-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-06-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-06-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-06-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-08-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-08-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-09-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-09-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-10-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-11-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-12-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-12-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-12-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-12-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-13-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-13-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-13-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-14-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-00-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-02-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-04-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-05-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-06-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-06-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-06-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-07-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-07-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-07-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-07-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-07-5": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-08-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-08-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-08-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-08-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-09-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-09-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-09-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-09-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-11-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-11-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-11-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-11-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-12-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-12-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-13-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-01-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-02-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-03-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-03-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-04-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-05-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-05-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-06-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-07-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-07-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-08-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-09-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-09-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-11-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-11-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-11-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-11-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-11-5": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-12-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-12-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-12-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-00-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-00-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-02-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-04-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-05-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-05-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-05-5": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-06-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-06-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-06-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-06-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-06-5": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-08-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-08-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-08-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-08-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-08-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-09-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-10-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-10-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-11-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-11-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-11-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-12-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-12-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-12-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-13-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-13-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-14-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-14-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-14-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-14-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-14-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-00-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-01-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-01-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-02-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-03-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-05-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-05-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "naukratis_text": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "crop of the Naukratis stele photo (02-09-x), hieroglyphic decree"
+ },
+ "ref_00-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "note": "Schliemann portrait"
+ },
+ "ref_00-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.55
+  ],
+  "note": "Former parsonage at Ankershagen, now Heinrich Schliemann Museum (Commons)"
+ },
+ "ref_00-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "Daguerreotype, California gold miners with a long tom, 1850s (PD)"
+ },
+ "ref_00-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "note": "François de Nomé, Burning of Troy with the Flight of Aeneas and Anchises, Nationalmuseum (PD); Wooden Horse visible"
+ },
+ "ref_00-02-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "note": "Letter from Schliemann, Athens, 3 Dec 1874 (PD)"
+ },
+ "ref_00-02-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "Walls of Troy, Hisarlik (CC BY-SA 3.0)"
+ },
+ "ref_04-00-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
+ },
+ "ref_07-11-5": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "ref_06-00-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
+ },
+ "ref_07-04-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
+ },
+ "ref_01-07-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
+ },
+ "ref_03-12-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
+ },
+ "ref_02-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
+ },
+ "03-12-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
+ },
+ "01-09-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-03-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-10-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-01-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-01-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-10-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-11-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "03-12-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "04-10-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-04-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "05-10-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "06-05-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "07-08-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-01-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-02-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-07-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "08-12-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "09-02-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye on contact sheet against the narration"
+ },
+ "02-06-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye against the narration"
+ },
+ "03-07-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye against the narration"
+ },
+ "05-13-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye against the narration"
+ },
+ "06-04-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "1 Dec pace pass: checked by eye against the narration"
  }
 }

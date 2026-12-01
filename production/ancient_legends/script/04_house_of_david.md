@@ -62,6 +62,7 @@ In the original, it is just a few letters: bet, yod, tav, dalet, vav, dalet. Bei
 > WS | slow push | photo | neutral | | Aramaean king relief, ninth century BC [q: Aramaean king relief Hadad] {at: in an inscription written by an enemy}
 
 A few scholars have proposed other readings of those letters, but most specialists accept them as House of David, the name of the royal dynasty of Judah. Some also see the same phrase on another stone, the Mesha Stele, set up by a king of Moab and found in 1868, though there the text is damaged and the reading is still debated.
+> CU | slow push | photo | neutral | | A fragment of the Tel Dan stele [q: Tel Dan stele drawing inscription]
 > WS | slow push | photo | neutral | | The Mesha Stele in the Louvre [q: Mesha stele Louvre AO 5066] {at: Some also see the same} {LT: The Mesha Stele | Moab, 9th century BC · Louvre}
 > EWS | slow push | photo | warm | | The land of Moab, east of the Dead Sea [q: Dhiban Jordan landscape Moab] {at: set up by a king of Moab}
 > CU | slow push | photo | neutral | | A drawing of the inscription on the Mesha Stele [q: Mesha stele squeeze Clermont-Ganneau] {at: though there the text}
@@ -77,7 +78,7 @@ What does it prove? Not that David killed Goliath, or that every story about him
 > PILLS | static | diagram | map | | What the stele shows: a dynasty called the House of David, by the 9th century BC. What it does not show: the stories of David's life {src: gfx/david_check} {at: What does it prove}
 > MS | slow push | photo | neutral | | Painting of King David playing the harp [q: King David harp painting] {at: Not that David killed}
 > CU | slow push | photo | neutral | | The words House of David on the Tel Dan stele [q: Tel Dan stele BYTDWD House of David] {at: the kings of Judah were known}
-> MS | slow push | photo | neutral | | Medieval illumination of King David playing the harp {src: build/photos/04-00-2.jpg} {at: The founder that some}
+> MS | slow push | photo | neutral | | Medieval illumination of King David playing the harp {src: build/photos/ref_04-00-2.jpg} {at: The founder that some}
 
 
 Later kings of the House of David left clearer traces. Assyrian records describe King Hezekiah of Judah shut up in Jerusalem like a bird in a cage by the army of Sennacherib in 701 BC. And in 2015, archaeologists in Jerusalem found a tiny clay seal impression, a bulla, stamped with the name of Hezekiah, son of Ahaz, king of Judah. The dynasty that began with David is now part of the historical record.

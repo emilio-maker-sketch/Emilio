@@ -22,6 +22,7 @@ The warden of that river mouth, a man named Thonis, reported the strangers to th
 > MS | slow push | photo | neutral | | Greek transport amphoras of the classical period in a museum [q: Greek transport amphorae museum] {at: For centuries}
 
 It was a rich place. A decree of the pharaoh Nectanebo the First, from 380 BC, ordered that a tenth of the duties paid on everything arriving from the Greek sea at Thonis should go to the temple of the goddess Neith at Sais. Grain, wine, oil, silver, timber and luxury goods poured in and out. Every year, a great procession of boats carried the image of the god Osiris along the canals from Heracleion to the neighbouring town of Canopus.
+> CU | slow push | photo | neutral | | Egyptian gold jewellery of the Late Period [q: Egyptian gold jewellery Late Period museum]
 > MS | slow push | photo | neutral | | Statue of the pharaoh Nectanebo I [q: Nectanebo I statue] {at: A decree of the pharaoh}
 > WS | slow push | photo | neutral | | Champollion's plan of the ruins of Sais [q: Sais Egypt ruins Sa el-Hagar] {at: should go to the temple}
 > EWS | slow push | photo | warm | | Palm groves and canals of the Nile delta [q: Nile Delta landscape palm trees canal] {at: Grain, wine, oil}
@@ -31,7 +32,7 @@ It was a rich place. A decree of the pharaoh Nectanebo the First, from 380 BC, o
 
 But by the time scholars went looking for it, Heracleion had vanished. No ruins stood on the coast. Some thought it had never been very important. Others suspected that Thonis and Heracleion were two different places, or that the whole story was one of the tall tales Herodotus was so often accused of repeating. Some critics went further and called him the father of lies.
 > EWS | slow push | photo | sea | | The empty shoreline of Aboukir Bay in Egypt today [q: Aboukir Bay coast Egypt] {at: But by the time}
-> WS | slow push | photo | neutral | | Nineteenth-century travellers' engraving of the Egyptian coast [q: Aboukir 19th century engraving] {at: No ruins stood}
+> WS | slow push | photo | neutral | | A survey map of the coast between Aboukir and Alexandria, 1801 [q: Aboukir 19th century engraving] {at: No ruins stood}
 > CU | slow push | photo | neutral | | An early printed edition of Herodotus' Histories [q: Herodotus Histories Aldine 1502] {at: Others suspected}
 > CU | slow push | photo | neutral | | A medieval Greek manuscript of Herodotus [q: Herodotus manuscript Laurentianus] {at: Some critics went further}
 
@@ -44,15 +45,17 @@ The bay had kept other secrets. On the first of August 1798, Napoleon's fleet wa
 > WS | slow push | photo | neutral | | Painting of the destruction of L'Orient at the Battle of the Nile, 1798 [q: Battle of the Nile L'Orient explosion painting] {at: On the first of August 1798} {LT: The Battle of the Nile | 1 August 1798}
 > MS | slow push | photo | neutral | | Portrait of Horatio Nelson [q: Horatio Nelson portrait Lemuel Abbott] {at: by the British navy}
 > WS | slow push | photo | neutral | | Painting of the Battle of the Nile [q: Battle of the Nile painting Whitcombe] {at: in the Battle of the Nile}
+> MS | slow push | photo | neutral | | Portrait of Napoleon Bonaparte, 1796 [q: Bonaparte at the Pont d'Arcole Gros] {at: Napoleon's flagship}
 
 Finding it was a feat in itself. The bay is murky, with almost no visibility, and the ruins were buried in sediment. Goddio's team first mapped the seabed with sensitive magnetometers and sonar, which picked up the shapes of buried structures and the anomalies of metal and stone. Only then did the divers go down, square by square, to dig by hand under the water.
 > DIAGRAM | static | diagram | map | | Searching the bay: magnetometer and sonar surveys before any diving {src: gfx/thonis_survey} {at: Goddio's team first mapped}
 > WS | slow push | photo | sea | | An underwater archaeologist surveying ruins on the seabed [q: underwater archaeology diver excavation seabed] {at: Only then did the divers}
 
 What came out of the seabed was spectacular. Colossal red granite statues of a king and a queen, more than five metres tall. A statue of Hapy, the god of the Nile flood. The great temple of the god Amun. Gold coins, bronze ritual vessels, and the remains of dozens of ancient ships, along with hundreds of stone anchors.
-> MS | slow push | photo | neutral | | The colossal statue of Hapy raised from Thonis-Heracleion, on display [q: Hapy colossal statue Heracleion exhibition] {at: A statue of Hapy} {LT: Hapy, god of the Nile flood | red granite, Thonis-Heracleion}
-> CU | slow push | photo | neutral | | Objects recovered from Thonis-Heracleion on display [q: Sunken Cities exhibition Thonis Heracleion] {at: Gold coins}
-> PILLS | static | diagram | map | | Finds from Heracleion: colossal statues, a temple of Amun, gold coins, dozens of shipwrecks, hundreds of anchors {src: gfx/thonis_finds} {at: and the remains of dozens}
+> PILLS | static | diagram | map | | Finds from Heracleion: colossal statues, a temple of Amun, gold coins, dozens of shipwrecks, hundreds of anchors {src: gfx/thonis_finds} {at: What came out of the seabed}
+> MS | slow push | photo | neutral | | An Egyptian statue of Hapy, god of the Nile flood [q: Hapy statue Egyptian god Nile] {at: A statue of Hapy}
+> CU | slow push | photo | neutral | | Gold coins of the Ptolemaic kings [q: Ptolemaic gold octadrachm coin] {at: Gold coins}
+> MS | slow push | photo | neutral | | Ancient stone anchors [q: ancient stone anchors museum] {at: hundreds of stone anchors}
 
 And then came the piece of proof. Divers raised a black granite stele, an inscribed slab, set up by the pharaoh Nectanebo the First in 380 BC. Its text said it stood in Thonis, at the mouth of the Sea of the Greeks. An almost identical twin had been found long before at Naukratis, inland. Together they settled the question: Thonis was the Egyptian name, Heracleion was the Greek name, and they were one and the same city. The place in Herodotus' story was real.
 > WS | slow push | photo | sea | | Divers working over ancient remains on the seabed [q: underwater archaeology lifting bag raising] {at: And then came the piece}
@@ -62,6 +65,7 @@ And then came the piece of proof. Divers raised a black granite stele, an inscri
 > PILLS | static | diagram | map | | Thonis = Heracleion: the Egyptian and the Greek name of one city {src: gfx/thonis_name} {at: Together they settled}
 
 The stele also explains why the city mattered so much. In it, Nectanebo ordered that a tenth of the duties on goods arriving from the Sea of the Greeks, and a tenth of everything made in the Greek trading town of Naukratis, should go to the temple of the goddess Neith at Sais. Thonis was Egypt's customs gate to the Greek world. Every ship from the Aegean passed its officials, just as, in Herodotus' story, the warden of the river mouth detained the Trojan prince.
+> MS | slow push | photo | neutral | | Statue of an Egyptian scribe [q: Egyptian seated scribe statue]
 > CU | scan | photo | neutral | | The hieroglyphic decree on the Naukratis stele, close view {src: build/photos/naukratis_text.jpg} {at: In it, Nectanebo ordered}
 > MS | slow push | photo | neutral | | A bronze statuette of the goddess Neith [q: Neith bronze statuette] {at: temple of the goddess Neith} {LT: Neith | goddess of Sais}
 > WS | slow push | photo | sea | | Greek transport amphoras [q: ancient shipwreck amphorae seabed] {at: Every ship from the Aegean}

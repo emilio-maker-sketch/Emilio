@@ -25,6 +25,7 @@ Many of his colleagues were not convinced. Then, in 1906, the German scholar Hug
 > CU | slow push | vid | warm | | An archaeologist's hands lifting a baked clay tablet with cuneiform signs out of burnt earth {src: ../lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4} {at: and inside it, an archive}
 
 Some of them were written in Akkadian, the diplomatic language of the age, and those Winckler could read. One of them stunned him. It was a treaty between the king of this city and Ramesses the Second of Egypt, the same treaty whose Egyptian version was carved on temple walls at Karnak. The city was Hattusa, capital of the Hittites.
+> CU | slow push | photo | neutral | | An Akkadian letter on a clay tablet, from the Amarna archive [q: Amarna letter tablet British Museum]
 > MS | slow push | photo | neutral | | The Egyptian-Hittite peace treaty tablet in the Istanbul Archaeology Museum {src: ../lost_civilizations/build/photos/09-02-2.jpg} {at: One of them stunned him} {LT: The treaty between Hatti and Egypt | about 1259 BC · Istanbul}
 > WS | drift | photo | neutral | | Ramesses II in battle, relief at Abu Simbel {src: ../lost_civilizations/build/photos/09-03-1.jpg} {at: Ramesses the Second}
 > WS | slow push | photo | warm | | The Egyptian text of the peace treaty carved on a wall at Karnak [q: Karnak peace treaty Hattusili] {at: whose Egyptian version}
@@ -57,6 +58,7 @@ The Hittites were not a small tribe. From about 1650 to 1180 BC, they ruled one 
 > EWS | slow push | still | desert | | Hundreds of Bronze Age Hittite war chariots, each with three men, charging across a dusty plain towards an Egyptian army camp, 1274 BC {src: ../lost_civilizations/build/gen/z_09-01-1.png} {at: and fought them to a standstill} {LT: Kadesh | 1274 BC}
 
 Kadesh shows how the Hittites could vanish from memory. Ramesses carved his version of the battle on temple after temple in Egypt, a glorious victory won single-handed by the pharaoh. In reality, the Hittite king Muwatalli had ambushed the Egyptian army and very nearly destroyed it, and the battle ended in a stalemate. For three thousand years, only the Egyptian side of the story could be read.
+> EWS | slow push | photo | warm | | A stele of the pharaoh Seti I found at Kadesh [q: Tell Nebi Mend Kadesh]
 > WS | drift | photo | warm | | Relief of Ramesses II in his chariot at the Battle of Kadesh [q: Ramesses II chariot Kadesh relief Ramesseum] {at: Ramesses carved his version}
 > MS | slow push | photo | warm | | Rock relief of the Hittite king Muwatalli II at Sirkeli [q: Sirkeli Höyük relief Muwatalli] {at: In reality, the Hittite king}
 > WS | slow push | photo | warm | | The Ramesseum, Ramesses II's temple at Thebes [q: Ramesseum temple Thebes] {at: For three thousand years}
@@ -74,7 +76,8 @@ The empire collapsed around 1180 BC, in the same wave of destruction that swept 
 > WS | slow push | photo | warm | | The ruins of the Great Temple at Hattusa {src: ../lost_civilizations/build/photos/09-05-2.jpg} {at: It had simply been}
 
 At Hattusa itself, the excavators found something unexpected. The city had not been sacked by an invading army in a single day. The royal court seems to have left first, taking its valuables and much of its archive with it. Only later were the empty palaces and temples burned. The capital of an empire had simply been abandoned.
-> WS | slow push | vid | dusk | | A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills {src: ../lost_civilizations/build/clips/09-05-0.mp4} {in: 2.0} {at: At Hattusa itself}
+> WS | slow push | vid | dusk | | A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills {src: ../lost_civilizations/build/clips/09-05-0.mp4} {in: 0} {at: At Hattusa itself}
+> WS | slow push | photo | warm | | The Yerkapı tunnel under the walls of Hattusa [q: Yerkapı Hattusa tunnel] {at: The city had not been sacked}
 > WS | slow push | photo | warm | | The royal citadel of Büyükkale at Hattusa [q: Büyükkale Hattusa citadel] {at: The royal court seems}
 > WS | drift | photo | warm | | The storerooms around the Great Temple at Hattusa [q: Hattusa great temple storerooms] {at: Only later were the empty}
 > EWS | slow push | photo | warm | | The ruins of Hattusa spread across the hills [q: Hattusa panorama ruins hills] {at: The capital of an empire}

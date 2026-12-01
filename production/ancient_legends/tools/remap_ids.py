@@ -12,17 +12,21 @@ review entry and skip record follow it to the new id. Renames go through tempora
 import json, os, sys, glob, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); B = os.path.join(ROOT, 'build')
 old = json.load(open(sys.argv[1])); new = json.load(open(os.path.join(ROOT, 'idmap.json')))
-cnt = collections.Counter(old.values())
+# identity = (chapter, description): a finale flashback may repeat a description used in an earlier chapter
+ident = lambda k, v: (k[:2], v)
+cnt = collections.Counter(ident(k, v) for k, v in old.items())
 by_desc_new = collections.defaultdict(list)
-for k, v in new.items(): by_desc_new[v].append(k)
+for k, v in new.items(): by_desc_new[ident(k, v)].append(k)
 m = {}
 for k, v in old.items():
-    if cnt[v] != 1 or len(by_desc_new.get(v, [])) != 1: continue
-    nk = by_desc_new[v][0]
+    if cnt[ident(k, v)] != 1 or len(by_desc_new.get(ident(k, v), [])) != 1:
+        if k in new and new[k] != v: print('  WARNING: cannot follow', k, v[:50])
+        continue
+    nk = by_desc_new[ident(k, v)][0]
     if nk != k: m[k] = nk
-lost = [k for k, v in old.items() if v not in by_desc_new]
+lost = [k for k, v in old.items() if ident(k, v) not in by_desc_new]
 print('moved:', len(m), ' removed from script:', lost)
-stale_ids = {k for k in lost if k in new and k not in m.values()}   # a removed shot's id now names a different new shot
+stale_ids = {k for k in lost if k not in m.values()}   # a removed shot's entries must go, or a later shot that takes its id inherits them
 for k, v in sorted(m.items()): print(f'  {k} -> {v}')
 
 def rekey(path):

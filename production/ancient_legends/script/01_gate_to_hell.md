@@ -24,7 +24,6 @@ The space in front of it was fenced off and filled with a thick, misty vapour, s
 And yet the priests of the goddess Cybele, eunuchs known as the Galli, could walk right up to the opening, and even go in, without coming to harm. To the people of Hierapolis, this was a Plutonium, a sanctuary of Pluto, god of the underworld. It was, quite literally, a gate to hell.
 > MS | slow push | photo | neutral | | Roman statue of the goddess Cybele enthroned with a lion [q: Cybele enthroned statue lion Roman] {at: And yet the priests}
 > MS | slow push | photo | neutral | | A Roman relief of a priest of Cybele, an archigallus [q: Archigallus relief Capitoline] {at: eunuchs known as the Galli} {LT: A priest of Cybele | Roman relief, Capitoline Museums}
-> CU | slow push | photo | warm | | The dark opening of the grotto of the Plutonium [q: Plutonium Hierapolis grotto dark entrance] {at: could walk right up}
 > WS | slow push | photo | neutral | | Ancient statue of Pluto with Cerberus [q: Pluto Cerberus statue Heraklion] {at: this was a Plutonium} {LT: Pluto and Cerberus | Roman statue}
 
 A century later, the Roman historian Cassius Dio said he had seen it with his own eyes, and that only the eunuch priests could approach it unharmed. For the people who came to Hierapolis, this was the point of the visit. They sat on stone steps above the sacred enclosure and watched as animals were led in as sacrifices to the god of the dead, and fell, while the priests walked among them unharmed. It must have looked like divine power made visible.
@@ -52,7 +51,6 @@ Then, in 2013, an Italian team led by the archaeologist Francesco D'Andria annou
 > WS | slow push | photo | warm | | The Italian excavations at Hierapolis [q: Francesco D'Andria archaeologist] {at: led by the archaeologist}
 > WS | drift | photo | warm | | The arena and the grotto of the Plutonium at Hierapolis [q: Plutonium Hierapolis 2013 excavation] {at: Following the course}
 > CU | slow push | photo | neutral | | Inscription dedicated to Pluto and Kore at the Hierapolis Plutonium [q: Hierapolis Plutonion inscription] {at: with an inscription}
-> WS | drift | photo | warm | | The walled arena in front of the Plutonium [q: Plutonium Hierapolis arena walls excavated] {at: In front of it lay}
 > WS | slow push | still | dawn | | A small dead bird lying on pale stone at the edge of an ancient arena, wisps of mist drifting {src: build/gen/z_bird.png} {at: And around the entrance}
 
 The match with Strabo's account was close. The grotto lay below the hillside, beside the sanctuary of Apollo, as the ancient sources said. Its entrance was just large enough for a person. The arena in front of it was walled off from the public, with seats for spectators around it. And the gas was still there, two thousand years later, doing exactly what Strabo said it did.
@@ -66,6 +64,7 @@ The gas is carbon dioxide, seeping up from a fault in the rock. In 2018, a team 
 > CU | slow push | photo | warm | | The travertine of Pamukkale, laid down by the hot springs [q: Pamukkale travertine crack fissure] {at: The gas is carbon dioxide}
 > CU | slow push | photo | neutral | | A gas detector measuring carbon dioxide [q: carbon dioxide meter gas detector] {at: In 2018, a team led}
 > DIAGRAM | static | diagram | map | | Carbon dioxide at the Plutonium: up to 91 per cent in the grotto, a lethal layer near the floor at dawn {src: gfx/co2_layer} {at: Inside the grotto, the air}
+> CU | slow push | photo | neutral | | A house sparrow [q: house sparrow Passer domesticus] {at: That is enough to kill}
 
 The scientists saw the gas still at work. Around the opening they found dead beetles, birds and mice, killed by the same invisible gas as the sacrificial animals two thousand years before.
 > WS | slow push | photo | warm | | The grotto entrance of the Plutonium at Hierapolis [q: Hierapolis Plutonium grotto entrance]
