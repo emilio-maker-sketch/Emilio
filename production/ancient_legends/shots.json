@@ -669,7 +669,7 @@
   "refs": [],
   "at": "and watched as animals",
   "q": "Roman altar bucranium garland",
-  "desc": "A Roman altar carved with bulls' heads and garlands"
+  "desc": "Roman silver coin showing a man sacrificing a bull at an altar"
  },
  {
   "id": "01-04-4",
@@ -839,13 +839,13 @@
   "para": 7,
   "idx": 1,
   "kind": "photo",
-  "size": "MS",
+  "size": "WS",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "warm",
   "refs": [],
   "at": "led by the archaeologist",
   "q": "Francesco D'Andria archaeologist",
-  "desc": "The archaeologist Francesco D'Andria"
+  "desc": "The Italian excavations at Hierapolis"
  },
  {
   "id": "01-07-2",
@@ -971,21 +971,21 @@
   "refs": [],
   "at": "And the gas was still there",
   "q": "Hierapolis thermal spring vapour steam",
-  "desc": "Gas vapour over the hot springs at Hierapolis"
+  "desc": "The grotto of the Plutonium, where the gas still rises"
  },
  {
   "id": "01-09-0",
   "chapter": "01_gate_to_hell",
   "para": 9,
   "idx": 0,
-  "kind": "diagram",
-  "size": "DIAGRAM",
-  "move": "static",
-  "grade": "map",
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
   "refs": [],
   "at": "The gas is carbon dioxide",
-  "src": "gfx/co2_layer",
-  "desc": "Carbon dioxide at the Plutonium: up to 91 per cent in the grotto, a lethal layer near the floor at dawn"
+  "q": "Pamukkale travertine crack fissure",
+  "desc": "The travertine of Pamukkale, laid down by the hot springs"
  },
  {
   "id": "01-09-1",
@@ -997,7 +997,7 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "That is enough to kill",
+  "at": "In 2018, a team led",
   "q": "carbon dioxide meter gas detector",
   "desc": "A gas detector measuring carbon dioxide"
  },
@@ -1006,14 +1006,14 @@
   "chapter": "01_gate_to_hell",
   "para": 9,
   "idx": 2,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "warm",
+  "kind": "diagram",
+  "size": "DIAGRAM",
+  "move": "static",
+  "grade": "map",
   "refs": [],
-  "at": "As the sun warmed",
-  "q": "Hierapolis sunrise ruins",
-  "desc": "Morning sun over the ruins of Hierapolis"
+  "at": "Inside the grotto, the air",
+  "src": "gfx/co2_layer",
+  "desc": "Carbon dioxide at the Plutonium: up to 91 per cent in the grotto, a lethal layer near the floor at dawn"
  },
  {
   "id": "01-10-0",
@@ -1298,20 +1298,6 @@
   "desc": "A page of a medieval manuscript of Herodotus' Histories"
  },
  {
-  "id": "02-01-6",
-  "chapter": "02_thonis_heracleion",
-  "para": 1,
-  "idx": 6,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "no city would have endured",
-  "q": "Greek fleet sailing Troy painting",
-  "desc": "Painting of the Greek fleet sailing for Troy"
- },
- {
   "id": "02-02-0",
   "chapter": "02_thonis_heracleion",
   "para": 2,
@@ -1351,7 +1337,7 @@
   "refs": [],
   "at": "near the mouth of the Nile",
   "q": "Nile Rosetta branch river mouth",
-  "desc": "The Canopic branch of the Nile near the sea"
+  "desc": "The western mouth of the Nile at Rosetta, seen from space"
  },
  {
   "id": "02-02-3",
@@ -1393,7 +1379,7 @@
   "refs": [],
   "at": "should go to the temple",
   "q": "Sais Egypt ruins Sa el-Hagar",
-  "desc": "The ruins of Sais in the Nile delta"
+  "desc": "Champollion's plan of the ruins of Sais"
  },
  {
   "id": "02-03-2",
@@ -1596,20 +1582,6 @@
   "desc": "Painting of the Battle of the Nile"
  },
  {
-  "id": "02-06-3",
-  "chapter": "02_thonis_heracleion",
-  "para": 6,
-  "idx": 3,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "Goddio's team also found",
-  "q": "L'Orient wreck Aboukir cannon",
-  "desc": "Cannon recovered from a wreck in Aboukir Bay"
- },
- {
   "id": "02-07-0",
   "chapter": "02_thonis_heracleion",
   "para": 7,
@@ -1635,27 +1607,13 @@
   "refs": [],
   "at": "Only then did the divers",
   "q": "underwater archaeology diver excavation seabed",
-  "desc": "An underwater archaeologist excavating the seabed by hand"
+  "desc": "An underwater archaeologist surveying ruins on the seabed"
  },
  {
   "id": "02-08-0",
   "chapter": "02_thonis_heracleion",
   "para": 8,
   "idx": 0,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "Colossal red granite statues",
-  "q": "Heracleion colossal statue king red granite",
-  "desc": "Colossal red granite statue of a Ptolemaic king raised from Thonis-Heracleion, on display"
- },
- {
-  "id": "02-08-1",
-  "chapter": "02_thonis_heracleion",
-  "para": 8,
-  "idx": 1,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -1670,10 +1628,10 @@
   "desc": "The colossal statue of Hapy raised from Thonis-Heracleion, on display"
  },
  {
-  "id": "02-08-2",
+  "id": "02-08-1",
   "chapter": "02_thonis_heracleion",
   "para": 8,
-  "idx": 2,
+  "idx": 1,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -1684,10 +1642,10 @@
   "desc": "Objects recovered from Thonis-Heracleion on display"
  },
  {
-  "id": "02-08-3",
+  "id": "02-08-2",
   "chapter": "02_thonis_heracleion",
   "para": 8,
-  "idx": 3,
+  "idx": 2,
   "kind": "diagram",
   "size": "PILLS",
   "move": "static",
@@ -1709,7 +1667,7 @@
   "refs": [],
   "at": "And then came the piece",
   "q": "underwater archaeology lifting bag raising",
-  "desc": "Divers raising an ancient stone block from the seabed with lifting bags"
+  "desc": "Divers working over ancient remains on the seabed"
  },
  {
   "id": "02-09-1",
@@ -1791,20 +1749,6 @@
   "para": 10,
   "idx": 1,
   "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "in the Greek trading town",
-  "q": "Naukratis site Kom Gieif",
-  "desc": "The site of Naukratis in the Nile delta"
- },
- {
-  "id": "02-10-2",
-  "chapter": "02_thonis_heracleion",
-  "para": 10,
-  "idx": 2,
-  "kind": "photo",
   "size": "MS",
   "move": "slow push",
   "grade": "neutral",
@@ -1818,10 +1762,10 @@
   "desc": "A bronze statuette of the goddess Neith"
  },
  {
-  "id": "02-10-3",
+  "id": "02-10-2",
   "chapter": "02_thonis_heracleion",
   "para": 10,
-  "idx": 3,
+  "idx": 2,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -1829,13 +1773,13 @@
   "refs": [],
   "at": "Every ship from the Aegean",
   "q": "ancient shipwreck amphorae seabed",
-  "desc": "Amphoras from an ancient Greek shipwreck on the seabed"
+  "desc": "Greek transport amphoras"
  },
  {
-  "id": "02-10-4",
+  "id": "02-10-3",
   "chapter": "02_thonis_heracleion",
   "para": 10,
-  "idx": 4,
+  "idx": 3,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -1913,7 +1857,7 @@
   "refs": [],
   "at": "Heracleion was built on soft",
   "q": "Nile delta wetland marsh lake Manzala",
-  "desc": "Wetlands and soft waterlogged ground of the Nile delta"
+  "desc": "Lagoons and wetlands of the Nile delta coast, seen from space"
  },
  {
   "id": "02-12-2",
@@ -1941,7 +1885,7 @@
   "refs": [],
   "at": "The sea level rose",
   "q": "Nile delta coast waves erosion",
-  "desc": "Waves breaking on the low coast of the Nile delta"
+  "desc": "Lagoons on the Nile delta coast from the air, 1930s"
  },
  {
   "id": "02-12-4",
@@ -2043,27 +1987,13 @@
   "refs": [],
   "at": "only a small part",
   "q": "diver underwater statue archaeology",
-  "desc": "A diver examining a fallen statue on the seabed"
+  "desc": "Underwater archaeologists at work"
  },
  {
   "id": "02-14-2",
   "chapter": "02_thonis_heracleion",
   "para": 14,
   "idx": 2,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "Canopus, its neighbour",
-  "q": "Canopus Egypt ruins Abu Qir",
-  "desc": "Canopus, Abu Qir, Egypt"
- },
- {
-  "id": "02-14-3",
-  "chapter": "02_thonis_heracleion",
-  "para": 14,
-  "idx": 3,
   "kind": "photo",
   "size": "WS",
   "move": "drift",
@@ -2120,13 +2050,13 @@
   "para": 1,
   "idx": 0,
   "kind": "photo",
-  "size": "MS",
+  "size": "WS",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "warm",
   "refs": [],
-  "at": "They lived in wagons",
-  "q": "Scythian wagon clay model Kerch",
-  "desc": "Clay model of a Scythian covered wagon"
+  "at": "followed their herds",
+  "q": "horse herd steppe Mongolia grazing",
+  "desc": "Horses grazing in the Altai"
  },
  {
   "id": "03-01-1",
@@ -2147,20 +2077,6 @@
   "chapter": "03_scythian_kings",
   "para": 1,
   "idx": 2,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "Greek colonies on the Black Sea",
-  "q": "amphorae Black Sea Greek colony museum Chersonesos",
-  "desc": "Greek transport amphoras from a Black Sea colony"
- },
- {
-  "id": "03-01-3",
-  "chapter": "03_scythian_kings",
-  "para": 1,
-  "idx": 3,
   "kind": "photo",
   "size": "WS",
   "move": "drift",
@@ -2197,20 +2113,6 @@
   "chapter": "03_scythian_kings",
   "para": 2,
   "idx": 1,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "while his people mourned",
-  "q": "Scythian gold plaque Hermitage figures",
-  "desc": "Scythian mourners on a gold plaque"
- },
- {
-  "id": "03-02-2",
-  "chapter": "03_scythian_kings",
-  "para": 2,
-  "idx": 2,
   "kind": "vid",
   "size": "EWS",
   "move": "slow push",
@@ -2221,10 +2123,10 @@
   "desc": "An enormous grass-covered burial mound rising from the flat steppe at dawn, mist around its base, a rider on a horse in the distance"
  },
  {
-  "id": "03-02-3",
+  "id": "03-02-2",
   "chapter": "03_scythian_kings",
   "para": 2,
-  "idx": 3,
+  "idx": 2,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -2232,13 +2134,13 @@
   "refs": [],
   "at": "With him, they strangled",
   "q": "Scythian burial kurgan excavation skeletons",
-  "desc": "Skeletons in an excavated Scythian royal grave"
+  "desc": "Royal burial mounds in the Uyuk valley, Tuva, from the air"
  },
  {
-  "id": "03-02-4",
+  "id": "03-02-3",
   "chapter": "03_scythian_kings",
   "para": 2,
-  "idx": 4,
+  "idx": 3,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -2267,20 +2169,6 @@
   "chapter": "03_scythian_kings",
   "para": 3,
   "idx": 1,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "and set them up around the mound",
-  "q": "horse burial skeletons kurgan excavation",
-  "desc": "Horse skeletons excavated in a steppe royal burial"
- },
- {
-  "id": "03-03-2",
-  "chapter": "03_scythian_kings",
-  "para": 3,
-  "idx": 2,
   "kind": "vid",
   "size": "WS",
   "move": "slow push",
@@ -2291,10 +2179,10 @@
   "desc": "Inside a small dark felt tent, smoke rising from hot stones glowing in a bronze cauldron, firelight on the felt walls"
  },
  {
-  "id": "03-03-3",
+  "id": "03-03-2",
   "chapter": "03_scythian_kings",
   "para": 3,
-  "idx": 3,
+  "idx": 2,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -2375,8 +2263,8 @@
   "grade": "neutral",
   "refs": [],
   "at": "the Scythian king Idanthyrsus",
-  "q": "Kul-Oba Scythian king gold plaque",
-  "desc": "A Scythian king on a gold plaque from Kul-Oba"
+  "q": "Scythian stone stele warrior kurgan statue",
+  "desc": "A Scythian stone stele of a warrior"
  },
  {
   "id": "03-04-5",
@@ -2488,7 +2376,7 @@
   "refs": [],
   "at": "Their builders were not",
   "q": "Pazyryk kurgans Ulagan",
-  "desc": "Excavated Pazyryk burial mounds in the Ulagan valley"
+  "desc": "The Altai highlands of the Pazyryk culture"
  },
  {
   "id": "03-07-2",
@@ -2510,20 +2398,6 @@
   "para": 7,
   "idx": 3,
   "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "When the Soviet archaeologist",
-  "q": "Sergei Rudenko archaeologist",
-  "desc": "The Soviet archaeologist Sergei Rudenko"
- },
- {
-  "id": "03-07-4",
-  "chapter": "03_scythian_kings",
-  "para": 7,
-  "idx": 4,
-  "kind": "photo",
   "size": "WS",
   "move": "slow push",
   "grade": "neutral",
@@ -2537,10 +2411,10 @@
   "desc": "The Pazyryk felt hanging of a horseman, Hermitage Museum"
  },
  {
-  "id": "03-07-5",
+  "id": "03-07-4",
   "chapter": "03_scythian_kings",
   "para": 7,
-  "idx": 5,
+  "idx": 4,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -2555,10 +2429,10 @@
   "desc": "The Pazyryk carpet, the oldest known pile carpet"
  },
  {
-  "id": "03-07-6",
+  "id": "03-07-5",
   "chapter": "03_scythian_kings",
   "para": 7,
-  "idx": 6,
+  "idx": 5,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -2652,9 +2526,9 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "Inside a larch-wood coffin",
-  "q": "Ukok princess coffin larch",
-  "desc": "The larch coffin of the Ukok Ice Maiden"
+  "at": "her arms covered in tattoos",
+  "q": "Siberian Ice Maiden tattoo",
+  "desc": "Reconstruction of the tattoos of the Pazyryk Ice Maiden"
  },
  {
   "id": "03-09-2",
@@ -2662,27 +2536,13 @@
   "para": 9,
   "idx": 2,
   "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "her arms covered in tattoos",
-  "q": "Siberian Ice Maiden tattoo",
-  "desc": "Reconstruction of the tattoos of the Pazyryk Ice Maiden"
- },
- {
-  "id": "03-09-3",
-  "chapter": "03_scythian_kings",
-  "para": 9,
-  "idx": 3,
-  "kind": "photo",
   "size": "WS",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
   "at": "Her grave was another",
   "q": "Ukok plateau kurgan stones",
-  "desc": "Stone burial mounds on the Ukok plateau"
+  "desc": "The Ukok plateau, wide view"
  },
  {
   "id": "03-10-0",
@@ -2708,23 +2568,9 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "Herodotus had described three",
-  "q": "Pazyryk cauldron hemp Hermitage",
-  "desc": "The bronze cauldron with stones from Pazyryk tomb 2"
- },
- {
-  "id": "03-10-2",
-  "chapter": "03_scythian_kings",
-  "para": 10,
-  "idx": 2,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
   "at": "but otherwise it was",
   "q": "Herodotus Histories 1502 Aldine edition",
-  "desc": "Page of a Renaissance edition of Herodotus"
+  "desc": "A nineteenth-century edition of Herodotus"
  },
  {
   "id": "03-11-0",
@@ -2738,27 +2584,13 @@
   "refs": [],
   "at": "In Tuva, at a site",
   "q": "Arzhan kurgan Tuva",
-  "desc": "The great royal mound of Arzhan in Tuva"
+  "desc": "The royal burial site of Arzhan, Tuva"
  },
  {
   "id": "03-11-1",
   "chapter": "03_scythian_kings",
   "para": 11,
   "idx": 1,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "surrounded by retainers",
-  "q": "Arzhan horse burial Tuva",
-  "desc": "Horse skeletons in the burial chambers of Arzhan"
- },
- {
-  "id": "03-11-2",
-  "chapter": "03_scythian_kings",
-  "para": 11,
-  "idx": 2,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -2773,10 +2605,10 @@
   "desc": "Gold animal-style objects from the Arzhan 2 royal burial"
  },
  {
-  "id": "03-11-3",
+  "id": "03-11-2",
   "chapter": "03_scythian_kings",
   "para": 11,
-  "idx": 3,
+  "idx": 2,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -2809,20 +2641,6 @@
   "chapter": "03_scythian_kings",
   "para": 12,
   "idx": 1,
-  "kind": "photo",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "foals and calves",
-  "q": "Scythian gold plaque Hermitage animals",
-  "desc": "Scythian gold plaque of a man and animals from daily life"
- },
- {
-  "id": "03-12-2",
-  "chapter": "03_scythian_kings",
-  "para": 12,
-  "idx": 2,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -3071,7 +2889,7 @@
   "refs": [],
   "at": "His descendants, the Bible says",
   "q": "destruction of Jerusalem Nebuchadnezzar engraving",
-  "desc": "Engraving of the destruction of Jerusalem by the Babylonians"
+  "desc": "Medieval illustration of the Babylonian siege of Jerusalem"
  },
  {
   "id": "04-01-6",
@@ -3131,7 +2949,7 @@
   "refs": [],
   "at": "Perhaps, they suggested",
   "q": "medieval scribe writing illumination",
-  "desc": "Medieval illumination of a scribe writing at his desk"
+  "desc": "Medieval illumination of two scribes writing"
  },
  {
   "id": "04-02-3",
@@ -3187,7 +3005,7 @@
   "refs": [],
   "at": "with little reliable history",
   "q": "Hebrew manuscript Samuel medieval",
-  "desc": "Medieval Hebrew manuscript of the Books of Samuel"
+  "desc": "A page of the Lisbon Bible, a medieval Hebrew Bible"
  },
  {
   "id": "04-03-3",
@@ -3433,7 +3251,7 @@
   "refs": [],
   "at": "In the Bible, the second book",
   "q": "Books of Kings Hebrew manuscript",
-  "desc": "A page of the Books of Kings in a medieval Hebrew manuscript"
+  "desc": "A page of the Books of Kings in a medieval manuscript"
  },
  {
   "id": "04-08-1",
@@ -3581,7 +3399,7 @@
   "refs": [],
   "at": "though there the text",
   "q": "Mesha stele squeeze Clermont-Ganneau",
-  "desc": "The paper squeeze of the Mesha Stele taken before it was broken"
+  "desc": "A drawing of the inscription on the Mesha Stele"
  },
  {
   "id": "04-11-0",
@@ -3613,7 +3431,7 @@
   "refs": [],
   "at": "have uncovered massive",
   "q": "Stepped Stone Structure City of David",
-  "desc": "The Stepped Stone Structure in the City of David"
+  "desc": "The hillside of the City of David, Jerusalem"
  },
  {
   "id": "04-11-2",
@@ -3757,27 +3575,13 @@
   "refs": [],
   "at": "And in 2015",
   "q": "Ophel excavations Jerusalem",
-  "desc": "The Ophel excavations below the Temple Mount in Jerusalem"
+  "desc": "Early excavations on the Ophel in Jerusalem"
  },
  {
   "id": "04-13-3",
   "chapter": "04_house_of_david",
   "para": 13,
   "idx": 3,
-  "kind": "photo",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "a tiny clay seal impression",
-  "q": "bulla clay seal impression Jerusalem Iron Age",
-  "desc": "Ancient clay seal impressions from Jerusalem"
- },
- {
-  "id": "04-13-4",
-  "chapter": "04_house_of_david",
-  "para": 13,
-  "idx": 4,
   "kind": "photo",
   "size": "EWS",
   "move": "slow push",
@@ -3813,7 +3617,7 @@
   "refs": [],
   "at": "The Bible says that he brought",
   "q": "Hebrew Bible Kings manuscript Aleppo",
-  "desc": "Page of a Hebrew Bible, Second Book of Kings"
+  "desc": "A page of the Maciejowski Bible, with scenes of the kings of Israel"
  },
  {
   "id": "04-14-2",
@@ -3916,20 +3720,6 @@
   "at": "And in one passage",
   "q": "Ramesseum Kadesh relief Hittite chariots",
   "desc": "Egyptian relief of Hittite chariots at the Battle of Kadesh, Ramesseum"
- },
- {
-  "id": "05-00-3",
-  "chapter": "05_hittites",
-  "para": 0,
-  "idx": 3,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "an entire army flees",
-  "q": "Syrians flee camp Samaria Bible illustration",
-  "desc": "Bible illustration of an army fleeing its camp"
  },
  {
   "id": "05-01-0",
@@ -4100,20 +3890,6 @@
   "idx": 2,
   "kind": "photo",
   "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "began digging at the ruins",
-  "q": "Boğazköy village photograph 1900s",
-  "desc": "The village of Boğazköy in the early twentieth century"
- },
- {
-  "id": "05-03-3",
-  "chapter": "05_hittites",
-  "para": 3,
-  "idx": 3,
-  "kind": "photo",
-  "size": "WS",
   "move": "drift",
   "grade": "warm",
   "refs": [],
@@ -4126,10 +3902,10 @@
   "desc": "The Lion Gate at Hattusa"
  },
  {
-  "id": "05-03-4",
+  "id": "05-03-3",
   "chapter": "05_hittites",
   "para": 3,
-  "idx": 4,
+  "idx": 3,
   "kind": "vid",
   "size": "CU",
   "move": "slow push",
@@ -4182,7 +3958,7 @@
   "grade": "warm",
   "refs": [],
   "at": "whose Egyptian version",
-  "q": "Karnak Hittite treaty inscription wall",
+  "q": "Karnak peace treaty Hattusili",
   "desc": "The Egyptian text of the peace treaty carved on a wall at Karnak"
  },
  {
@@ -4390,8 +4166,8 @@
   "grade": "neutral",
   "refs": [],
   "at": "They called it Nesite",
-  "q": "Anitta spearhead Kültepe",
-  "desc": "The bronze spearhead inscribed with the name of Anitta, king of Kanesh"
+  "q": "Anitta dagger",
+  "desc": "The bronze blade from Kültepe inscribed with the name of King Anitta"
  },
  {
   "id": "05-09-0",
@@ -4472,20 +4248,6 @@
   "chapter": "05_hittites",
   "para": 10,
   "idx": 2,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "and the battle ended",
-  "q": "Kadesh camp relief Abu Simbel Egyptian camp",
-  "desc": "Egyptian relief of the camp at Kadesh under attack"
- },
- {
-  "id": "05-10-3",
-  "chapter": "05_hittites",
-  "para": 10,
-  "idx": 3,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -4741,29 +4503,15 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "On the island of Crete ruled",
-  "q": "Minos vase painting king",
-  "desc": "Ancient Greek vase painting of King Minos"
+  "at": "Beneath his palace, the craftsman",
+  "q": "Daedalus relief Villa Albani",
+  "desc": "Roman relief of Daedalus presenting his wooden cow to Pasiphae"
  },
  {
   "id": "06-00-2",
   "chapter": "06_labyrinth",
   "para": 0,
   "idx": 2,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "Beneath his palace, the craftsman",
-  "q": "Daedalus relief Villa Albani",
-  "desc": "Ancient relief of Daedalus at work"
- },
- {
-  "id": "06-00-3",
-  "chapter": "06_labyrinth",
-  "para": 0,
-  "idx": 3,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -4778,10 +4526,10 @@
   "desc": "Ancient Greek vase painting of Theseus killing the Minotaur"
  },
  {
-  "id": "06-00-4",
+  "id": "06-00-3",
   "chapter": "06_labyrinth",
   "para": 0,
-  "idx": 4,
+  "idx": 3,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -4829,33 +4577,19 @@
   "para": 2,
   "idx": 0,
   "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "In 1878, a Cretan merchant",
-  "q": "Minos Kalokairinos",
-  "desc": "Minos Kalokairinos, the Cretan merchant who first dug at Knossos"
- },
- {
-  "id": "06-02-1",
-  "chapter": "06_labyrinth",
-  "para": 2,
-  "idx": 1,
-  "kind": "photo",
   "size": "WS",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
   "at": "dug a few trenches on a hill",
   "q": "Knossos hill Kephala landscape",
-  "desc": "The hill of Kephala near Heraklion, site of Knossos"
+  "desc": "The hills above Knossos"
  },
  {
-  "id": "06-02-2",
+  "id": "06-02-1",
   "chapter": "06_labyrinth",
   "para": 2,
-  "idx": 2,
+  "idx": 1,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -4866,10 +4600,10 @@
   "desc": "Giant storage jars, pithoi, at Knossos"
  },
  {
-  "id": "06-02-3",
+  "id": "06-02-2",
   "chapter": "06_labyrinth",
   "para": 2,
-  "idx": 3,
+  "idx": 2,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -4880,10 +4614,10 @@
   "desc": "Portrait of Heinrich Schliemann"
  },
  {
-  "id": "06-02-4",
+  "id": "06-02-3",
   "chapter": "06_labyrinth",
   "para": 2,
-  "idx": 4,
+  "idx": 3,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -4986,20 +4720,6 @@
   "desc": "The palace of Knossos with its reconstructed north entrance"
  },
  {
-  "id": "06-04-3",
-  "chapter": "06_labyrinth",
-  "para": 4,
-  "idx": 3,
-  "kind": "photo",
-  "size": "WS",
-  "move": "drift",
-  "grade": "warm",
-  "refs": [],
-  "at": "To the men digging",
-  "q": "Knossos corridor walls ruins",
-  "desc": "A corridor between the ruined walls of Knossos"
- },
- {
   "id": "06-05-0",
   "chapter": "06_labyrinth",
   "para": 5,
@@ -5033,27 +4753,13 @@
   "para": 5,
   "idx": 2,
   "kind": "photo",
-  "size": "WS",
-  "move": "drift",
-  "grade": "warm",
-  "refs": [],
-  "at": "Visitors today walk",
-  "q": "Knossos visitors tourists palace",
-  "desc": "Visitors walking through the palace of Knossos"
- },
- {
-  "id": "06-05-3",
-  "chapter": "06_labyrinth",
-  "para": 5,
-  "idx": 3,
-  "kind": "photo",
   "size": "EWS",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
   "at": "But the scale of the building",
   "q": "Knossos palace aerial view",
-  "desc": "The palace of Knossos seen from above"
+  "desc": "The ruins of the palace of Knossos"
  },
  {
   "id": "06-06-0",
@@ -5127,7 +4833,7 @@
   "refs": [],
   "at": "Their ships traded",
   "q": "Akrotiri flotilla fresco ships",
-  "desc": "The flotilla fresco from Akrotiri, Minoan ships at sea"
+  "desc": "Detail of the flotilla fresco from Akrotiri, a Minoan harbour town"
  },
  {
   "id": "06-07-1",
@@ -5201,7 +4907,7 @@
   "refs": [],
   "at": "Greeks from the mainland",
   "q": "Mycenaean fresco warrior Pylos",
-  "desc": "Mycenaean Greek warrior on a fresco"
+  "desc": "A Mycenaean fresco from Mycenae, about 1250 BC"
  },
  {
   "id": "06-08-0",
@@ -5275,7 +4981,7 @@
   "refs": [],
   "at": "Carved again and again",
   "q": "Knossos double axe mason's mark",
-  "desc": "A double-axe mason's mark carved on a block at Knossos"
+  "desc": "The Shrine of the Double Axes at Knossos"
  },
  {
   "id": "06-09-1",
@@ -5676,7 +5382,7 @@
   "refs": [],
   "at": "and was told that Agamemnon",
   "q": "Agamemnon statue",
-  "desc": "Statue of Agamemnon or a Greek king"
+  "desc": "Statue of Agamemnon, Sanssouci"
  },
  {
   "id": "07-03-0",
@@ -5704,7 +5410,7 @@
   "refs": [],
   "at": "Heinrich Schliemann, as usual",
   "q": "Heinrich Schliemann 1870s photograph",
-  "desc": "Photograph of Heinrich Schliemann in the 1870s"
+  "desc": "Portrait of Heinrich Schliemann"
  },
  {
   "id": "07-03-2",
@@ -5824,7 +5530,7 @@
   "refs": [],
   "at": "Whether he really said it",
   "q": "Agamemnon painting",
-  "desc": "Painting of Agamemnon"
+  "desc": "Pompeian wall painting of Athena stopping Achilles from killing Agamemnon"
  },
  {
   "id": "07-05-0",
@@ -5865,7 +5571,7 @@
   "refs": [],
   "at": "The sixth was found",
   "q": "Panagiotis Stamatakis archaeologist",
-  "desc": "The Greek archaeologist Panagiotis Stamatakis"
+  "desc": "The 1876 excavation daybook of Panagiotis Stamatakis"
  },
  {
   "id": "07-05-3",
@@ -5953,7 +5659,7 @@
   "refs": [],
   "at": "In 1951, Greek archaeologists",
   "q": "Grave Circle B Mycenae",
-  "desc": "Grave Circle B at Mycenae"
+  "desc": "The rock-crystal duck bowl from Grave Circle B, Mycenae"
  },
  {
   "id": "07-07-3",
@@ -6311,7 +6017,7 @@
   "refs": [],
   "at": "The gods walk through",
   "q": "Athena Promachos vase painting",
-  "desc": "Greek vase painting of the goddess Athena in battle"
+  "desc": "Athena in battle on a Panathenaic amphora"
  },
  {
   "id": "08-01-1",
@@ -6339,7 +6045,7 @@
   "refs": [],
   "at": "The Persian king Xerxes",
   "q": "Xerxes relief Persepolis",
-  "desc": "Relief of the Persian king Xerxes at Persepolis"
+  "desc": "The Gate of All Nations built by Xerxes at Persepolis"
  },
  {
   "id": "08-02-1",
@@ -6489,9 +6195,9 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "Schliemann was a brilliant",
-  "q": "Schliemann Atlas Trojanischer Alterthümer plate",
-  "desc": "Plate from Schliemann's atlas of the Trojan finds, 1874"
+  "at": "He later claimed",
+  "q": "Sophia Schliemann portrait photograph",
+  "desc": "Portrait photograph of Sophia Schliemann"
  },
  {
   "id": "08-05-1",
@@ -6499,13 +6205,13 @@
   "para": 5,
   "idx": 1,
   "kind": "photo",
-  "size": "MS",
+  "size": "WS",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "warm",
   "refs": [],
-  "at": "He later claimed",
-  "q": "Sophia Schliemann portrait photograph",
-  "desc": "Portrait photograph of Sophia Schliemann"
+  "at": "his own diary suggests",
+  "q": "Athens Acropolis 1870s photograph",
+  "desc": "Athens and the Acropolis in the 1870s"
  },
  {
   "id": "08-05-2",
@@ -6515,11 +6221,11 @@
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
-  "grade": "warm",
+  "grade": "neutral",
   "refs": [],
-  "at": "his own diary suggests",
-  "q": "Athens Acropolis 1870s photograph",
-  "desc": "Athens and the Acropolis in the 1870s"
+  "at": "and it ended up in Berlin",
+  "q": "Neues Museum Berlin exterior",
+  "desc": "The Neues Museum in Berlin"
  },
  {
   "id": "08-05-3",
@@ -6531,29 +6237,15 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "and it ended up in Berlin",
-  "q": "Neues Museum Berlin exterior",
-  "desc": "The Neues Museum in Berlin"
+  "at": "At the end of the Second World War",
+  "q": "Zoo flak tower Berlin",
+  "desc": "The Zoo flak tower in Berlin, 1945"
  },
  {
   "id": "08-05-4",
   "chapter": "08_troy",
   "para": 5,
   "idx": 4,
-  "kind": "photo",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "At the end of the Second World War",
-  "q": "Zoo flak tower Berlin",
-  "desc": "The Zoo flak tower in Berlin, 1945"
- },
- {
-  "id": "08-05-5",
-  "chapter": "08_troy",
-  "para": 5,
-  "idx": 5,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -6568,10 +6260,10 @@
   "desc": "A gold bracelet from Priam's Treasure"
  },
  {
-  "id": "08-05-6",
+  "id": "08-05-5",
   "chapter": "08_troy",
   "para": 5,
-  "idx": 6,
+  "idx": 5,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -6667,27 +6359,13 @@
   "refs": [],
   "at": "with a lower town",
   "q": "Troy lower town excavation Korfmann",
-  "desc": "The excavated lower town of Troy"
+  "desc": "Excavated remains at Troy"
  },
  {
   "id": "08-07-0",
   "chapter": "08_troy",
   "para": 7,
   "idx": 0,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "Frank Calvert, the man who",
-  "q": "Frank Calvert portrait",
-  "desc": "Portrait of Frank Calvert"
- },
- {
-  "id": "08-07-1",
-  "chapter": "08_troy",
-  "para": 7,
-  "idx": 1,
   "kind": "photo",
   "size": "WS",
   "move": "drift",
@@ -6755,7 +6433,7 @@
   "refs": [],
   "at": "Others think an earthquake",
   "q": "earthquake damaged ancient wall archaeological site",
-  "desc": "An ancient wall tilted and cracked by an earthquake"
+  "desc": "Collapsed stone walls at Troy"
  },
  {
   "id": "08-08-4",
@@ -6839,7 +6517,7 @@
   "refs": [],
   "at": "For much of the year",
   "q": "Beşika Bay Troy coast",
-  "desc": "Ships waiting in the bay of Beşika near Troy"
+  "desc": "Sketch of warships waiting in Beşika Bay near Troy, 1853"
  },
  {
   "id": "08-10-2",
@@ -7046,7 +6724,7 @@
   "refs": [],
   "at": "Many scholars think the list",
   "q": "Midea Mycenaean acropolis",
-  "desc": "The Mycenaean acropolis of Midea"
+  "desc": "Mycenaean pottery in a museum"
  },
  {
   "id": "08-14-0",
@@ -7106,7 +6784,7 @@
   "refs": [],
   "at": "and in the end destroyed",
   "q": "Troy VII destruction layer",
-  "desc": "Burnt layer and ruined houses of Troy VIIa"
+  "desc": "The walls of Troy VI"
  },
  {
   "id": "08-14-4",
@@ -7168,7 +6846,7 @@
   "grade": "neutral",
   "refs": [],
   "at": "No one has found",
-  "src": "build/photos/06-00-4.jpg",
+  "src": "build/photos/06-00-3.jpg",
   "desc": "Roman mosaic of Theseus and the Minotaur in the labyrinth"
  },
  {
@@ -7228,20 +6906,6 @@
   "desc": "The Scythian gold pectoral from Tovsta Mohyla"
  },
  {
-  "id": "09-01-4",
-  "chapter": "09_finale",
-  "para": 1,
-  "idx": 4,
-  "kind": "photo",
-  "size": "MS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "gods and monsters were added",
-  "q": "Minotaur vase painting black-figure",
-  "desc": "A Greek vase painting of a monster from myth"
- },
- {
   "id": "09-02-0",
   "chapter": "09_finale",
   "para": 2,
@@ -7295,7 +6959,7 @@
   "refs": [],
   "at": "When their claims",
   "q": "archaeologists recording excavation trench drawing",
-  "desc": "Archaeologists measuring and recording an excavation trench"
+  "desc": "A find lifted in a block of soil for study"
  },
  {
   "id": "09-03-0",
@@ -7369,7 +7033,7 @@
   "refs": [],
   "at": "That is why archaeologists",
   "q": "archaeologist brush excavation find soil",
-  "desc": "An archaeologist's brush uncovering a find in the soil"
+  "desc": "Archaeologists at work in the field"
  },
  {
   "id": "09-04-1",
@@ -7423,6 +7087,6 @@
   "refs": [],
   "at": "All of them began",
   "q": "Arthur Evans Knossos photograph excavation",
-  "desc": "Arthur Evans at Knossos"
+  "desc": "Portrait of Arthur Evans at Knossos, 1907"
  }
 ]

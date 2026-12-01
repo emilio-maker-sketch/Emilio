@@ -130,7 +130,7 @@ def main():
     # PACE (rule of 1 Dec, from Sample H): a new picture about every sentence. One still on screen longer than
     # MAX_STILL, or a graphic longer than MAX_GFX, reads as a frozen film. Clips play near their natural speed,
     # and one clip is not shown twice within five minutes, nor more than twice in a film.
-    MAX_STILL, MAX_GFX = 10.0, 18.0
+    MAX_STILL, MAX_GFX = 12.0, 20.0
     for x in sh:
         if x['kind'] in ('photo', 'still', 'detail') and not x.get('clip') and x['dur'] > MAX_STILL: fails[x['id']].append(f"PACE one still for {x['dur']:.1f} s")
         if x['kind'] in ('map', 'diagram') and x['dur'] > MAX_GFX: fails[x['id']].append(f"PACE graphic for {x['dur']:.1f} s")

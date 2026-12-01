@@ -31,7 +31,7 @@ A century later, the Roman historian Cassius Dio said he had seen it with his ow
 > MS | slow push | photo | neutral | | A page of a medieval manuscript of Cassius Dio's Roman History [q: Cassius Dio manuscript Historia Romana] {at: A century later}
 > WS | slow push | photo | warm | | Pilgrims' view over the ruins of Hierapolis [q: Hierapolis ruins panorama view] {at: For the people who came}
 > WS | drift | photo | warm | | The stone seating steps above the sacred enclosure of the Plutonium at Hierapolis [q: Ploutonion Hierapolis steps seating] {at: They sat on stone steps}
-> CU | slow push | photo | neutral | | A Roman altar carved with bulls' heads and garlands [q: Roman altar bucranium garland] {at: and watched as animals}
+> CU | slow push | photo | neutral | | Roman silver coin showing a man sacrificing a bull at an altar [q: Roman altar bucranium garland] {at: and watched as animals}
 > MS | slow push | photo | neutral | | Roman relief of a priest at a sacrifice [q: Roman relief priest sacrifice altar] {at: while the priests walked}
 > MS | slow push | photo | neutral | | Roman relief of Pluto and Persephone, rulers of the underworld [q: Hades Persephone relief Roman sarcophagus] {at: It must have looked}
 
@@ -49,7 +49,7 @@ When the empire became Christian, the old gods lost their sanctuaries. The gate 
 
 Then, in 2013, an Italian team led by the archaeologist Francesco D'Andria announced that they had found it. Following the course of a thermal spring, they uncovered a grotto beneath the ruins of a small temple, with an inscription dedicated to Pluto and his wife Kore. In front of it lay a walled arena with stepped seats for spectators. And around the entrance, the excavators kept finding dead birds, killed by the gas still rising from the ground.
 > WS | slow push | photo | warm | | The excavated Plutonium of Hierapolis, the gate to hell [q: Ploutonion Hierapolis] {at: Then, in 2013} {LT: The Plutonium of Hierapolis | excavated 2013}
-> MS | slow push | photo | neutral | | The archaeologist Francesco D'Andria [q: Francesco D'Andria archaeologist] {at: led by the archaeologist}
+> WS | slow push | photo | warm | | The Italian excavations at Hierapolis [q: Francesco D'Andria archaeologist] {at: led by the archaeologist}
 > WS | drift | photo | warm | | The arena and the grotto of the Plutonium at Hierapolis [q: Plutonium Hierapolis 2013 excavation] {at: Following the course}
 > CU | slow push | photo | neutral | | Inscription dedicated to Pluto and Kore at the Hierapolis Plutonium [q: Hierapolis Plutonion inscription] {at: with an inscription}
 > WS | drift | photo | warm | | The walled arena in front of the Plutonium [q: Plutonium Hierapolis arena walls excavated] {at: In front of it lay}
@@ -60,12 +60,12 @@ The match with Strabo's account was close. The grotto lay below the hillside, be
 > WS | slow push | photo | warm | | The temple of Apollo at Hierapolis, beside the Plutonium [q: Hierapolis Apollo temple Plutonium] {at: beside the sanctuary of Apollo}
 > CU | slow push | photo | warm | | The low entrance of the grotto of the Plutonium [q: Ploutonion Hierapolis cave opening] {at: Its entrance was just}
 > WS | drift | photo | warm | | The stepped seats around the arena of the Plutonium [q: Ploutonion Hierapolis seating] {at: The arena in front}
-> WS | slow push | photo | warm | | Gas vapour over the hot springs at Hierapolis [q: Hierapolis thermal spring vapour steam] {at: And the gas was still there}
+> WS | slow push | photo | warm | | The grotto of the Plutonium, where the gas still rises [q: Hierapolis thermal spring vapour steam] {at: And the gas was still there}
 
 The gas is carbon dioxide, seeping up from a fault in the rock. In 2018, a team led by the biologist Hardy Pfanz measured it. Inside the grotto, the air held up to ninety-one per cent carbon dioxide. Outside, in the arena, the gas collected in a layer close to the ground, thickest at night and at dawn, when it could reach around thirty-five per cent at the bottom. That is enough to kill an animal within minutes. As the sun warmed the arena during the day, the layer thinned out.
-> DIAGRAM | static | diagram | map | | Carbon dioxide at the Plutonium: up to 91 per cent in the grotto, a lethal layer near the floor at dawn {src: gfx/co2_layer} {at: The gas is carbon dioxide}
-> CU | slow push | photo | neutral | | A gas detector measuring carbon dioxide [q: carbon dioxide meter gas detector] {at: That is enough to kill}
-> WS | slow push | photo | warm | | Morning sun over the ruins of Hierapolis [q: Hierapolis sunrise ruins] {at: As the sun warmed}
+> CU | slow push | photo | warm | | The travertine of Pamukkale, laid down by the hot springs [q: Pamukkale travertine crack fissure] {at: The gas is carbon dioxide}
+> CU | slow push | photo | neutral | | A gas detector measuring carbon dioxide [q: carbon dioxide meter gas detector] {at: In 2018, a team led}
+> DIAGRAM | static | diagram | map | | Carbon dioxide at the Plutonium: up to 91 per cent in the grotto, a lethal layer near the floor at dawn {src: gfx/co2_layer} {at: Inside the grotto, the air}
 
 The scientists saw the gas still at work. Around the opening they found dead beetles, birds and mice, killed by the same invisible gas as the sacrificial animals two thousand years before.
 > WS | slow push | photo | warm | | The grotto entrance of the Plutonium at Hierapolis [q: Hierapolis Plutonium grotto entrance]

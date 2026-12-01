@@ -44,3 +44,23 @@ def check_order(ch):
         elif pos < last: bad.append((i + 1, 'out of order', m.group(1)))
         last = max(last, pos)
     return bad
+
+def delete(ch, key):
+    p, L = _load(ch); i = _find(L, key); L.pop(i); open(p, 'w').write('\n'.join(L))
+
+def redesc(ch, key, new):
+    """Replace the description text of a shot (between the 5th '|' and the first tag), keeping its tags."""
+    p, L = _load(ch); i = _find(L, key); l = L[i]
+    head, _, rest = l.rpartition('| | ') if '| | ' in l else (None, None, None)
+    m = re.match(r'^(>[^|]*\|[^|]*\|[^|]*\|[^|]*\|[^|]*\|\s*)([^{\[]*?)(\s*[{\[].*)?$', l)
+    assert m, l
+    old = m.group(2).strip(); L[i] = m.group(1) + new + (m.group(3) or ''); open(p, 'w').write('\n'.join(L))
+    _rename_identity(old, new)
+
+def _rename_identity(old, new):
+    """Keep build/idmap_old.json in step, so tools/remap_ids.py treats a redescribed shot as the same shot."""
+    ip = os.path.join(ROOT, 'build', 'idmap_old.json')
+    if not os.path.exists(ip): return
+    import json
+    d = json.load(open(ip)); ks = [k for k, v in d.items() if v == old]
+    if len(ks) == 1: d[ks[0]] = new; json.dump(d, open(ip, 'w'), indent=1, ensure_ascii=False)

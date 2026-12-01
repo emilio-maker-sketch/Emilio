@@ -31,7 +31,8 @@ def variants(q):
     w = [x for x in q.split() if x.lower() not in STOP]
     vs = [q, ' '.join(w[:4]), ' '.join(w[:3]), ' '.join(w[:2])]
     return list(dict.fromkeys(v for v in vs if v))
-todo = [(s['id'], s['q']) for s in shots if s['kind'] == 'photo' and s.get('q')]
+picks_ = json.load(open(os.path.join(ROOT, 'build', 'picks.json')))   # never re-search a shot that already has a pick: its index points into the stored list
+todo = [(s['id'], s['q']) for s in shots if s['kind'] == 'photo' and s.get('q') and s['id'] not in picks_]
 byq = {v['q']: v for v in out.values() if len(v['cands']) >= 3}
 for sid, q in todo:
     if sid in out and out[sid]['q'] == q and len(out[sid]['cands']) >= 3: continue

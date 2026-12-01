@@ -4,7 +4,6 @@ The Bible mentions a people called the Hittites dozens of times. Abraham buys a 
 > MS | slow push | photo | neutral | | Abraham buying the cave of Machpelah, by James Tissot [q: Tissot Abraham Machpelah] {at: Abraham buys a burial}
 > MS | slow push | photo | neutral | | Medieval manuscript illustration of Uriah the Hittite [q: Uriah the Hittite manuscript] {at: King David's soldier Uriah}
 > EWS | slow push | photo | warm | | Egyptian relief of Hittite chariots at the Battle of Kadesh, Ramesseum [q: Ramesseum Kadesh relief Hittite chariots] {at: And in one passage}
-> MS | slow push | photo | neutral | | Bible illustration of an army fleeing its camp [q: Syrians flee camp Samaria Bible illustration] {at: an entire army flees}
 
 But in the nineteenth century, nobody outside the Bible seemed to have heard of them. Greek and Roman historians said nothing. There were no Hittite ruins, no Hittite books, no Hittite kings in the lists of ancient rulers. Some scholars concluded that the Hittites, if they were real at all, must have been a small Canaanite tribe whose importance the biblical writers had exaggerated.
 > WS | drift | photo | neutral | | Nineteenth-century scholars in a library, engraving [q: nineteenth century library reading room engraving] {at: But in the nineteenth century}
@@ -22,14 +21,13 @@ The clues were there, though, scattered across the Middle East. Egyptian temple 
 Many of his colleagues were not convinced. Then, in 1906, the German scholar Hugo Winckler and the Ottoman archaeologist Theodor Makridi began digging at the ruins near the village of Boğazköy, in central Turkey. They found an enormous fortified city, and inside it, an archive of thousands of clay tablets.
 > MAP | static | map | map | | Hattusa, near the village of Boğazköy in central Turkey {src: gfx/hattusa_loc} {at: Many of his colleagues}
 > MS | slow push | photo | neutral | | Hugo Winckler, the German scholar who dug at Hattusa [q: Hugo Winckler Assyriologist] {at: the German scholar Hugo Winckler}
-> WS | slow push | photo | neutral | | The village of Boğazköy in the early twentieth century [q: Boğazköy village photograph 1900s] {at: began digging at the ruins}
 > WS | drift | photo | warm | | The Lion Gate at Hattusa {src: ../lost_civilizations/build/photos/09-02-0.jpg} {at: They found an enormous} {LT: The Lion Gate | Hattusa, Turkey}
 > CU | slow push | vid | warm | | An archaeologist's hands lifting a baked clay tablet with cuneiform signs out of burnt earth {src: ../lost_civilizations/build/motion/vidiq/v_tablet_lift.mp4} {at: and inside it, an archive}
 
 Some of them were written in Akkadian, the diplomatic language of the age, and those Winckler could read. One of them stunned him. It was a treaty between the king of this city and Ramesses the Second of Egypt, the same treaty whose Egyptian version was carved on temple walls at Karnak. The city was Hattusa, capital of the Hittites.
 > MS | slow push | photo | neutral | | The Egyptian-Hittite peace treaty tablet in the Istanbul Archaeology Museum {src: ../lost_civilizations/build/photos/09-02-2.jpg} {at: One of them stunned him} {LT: The treaty between Hatti and Egypt | about 1259 BC · Istanbul}
 > WS | drift | photo | neutral | | Ramesses II in battle, relief at Abu Simbel {src: ../lost_civilizations/build/photos/09-03-1.jpg} {at: Ramesses the Second}
-> WS | slow push | photo | warm | | The Egyptian text of the peace treaty carved on a wall at Karnak [q: Karnak Hittite treaty inscription wall] {at: whose Egyptian version}
+> WS | slow push | photo | warm | | The Egyptian text of the peace treaty carved on a wall at Karnak [q: Karnak peace treaty Hattusili] {at: whose Egyptian version}
 > EWS | slow push | vid | dusk | | A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills {src: ../lost_civilizations/build/gen/z_09-05-0.png} {at: The city was Hattusa}
 
 The archive brought the Hittite kings back to life. There were royal annals, laws, prayers and letters. There was even correspondence between the Hittite queen Puduhepa and the court of Ramesses, arranging for a Hittite princess to marry the pharaoh. A replica of the treaty tablet now hangs at the headquarters of the United Nations in New York, as one of the oldest known peace treaties in the world.
@@ -51,7 +49,7 @@ Even older traces have turned up since. At Kültepe, ancient Kanesh, in central 
 > WS | drift | photo | warm | | The excavated mound of Kültepe, ancient Kanesh [q: Kültepe Kanesh excavation] {at: At Kültepe} {LT: Kültepe | ancient Kanesh, Turkey}
 > CU | slow push | photo | neutral | | An Old Assyrian merchant's clay tablet and envelope from Kanesh [q: Kültepe tablet envelope Old Assyrian] {at: more than twenty thousand}
 > CU | slow push | photo | neutral | | Old Assyrian letters from Kültepe in the Museum of Anatolian Civilizations [q: Kültepe tablets Museum of Anatolian Civilizations] {at: Among the names}
-> CU | slow push | photo | neutral | | The bronze spearhead inscribed with the name of Anitta, king of Kanesh [q: Anitta spearhead Kültepe] {at: They called it Nesite}
+> CU | slow push | photo | neutral | | The bronze blade from Kültepe inscribed with the name of King Anitta [q: Anitta dagger] {at: They called it Nesite}
 
 The Hittites were not a small tribe. From about 1650 to 1180 BC, they ruled one of the great powers of the ancient world, an empire that stretched across Anatolia into Syria. Their kings wrote to the pharaohs as equals, and fought them to a standstill at the Battle of Kadesh, in 1274 BC.
 > MAP | static | map | map | | The Hittite Empire at its height, about 1300 BC, from Anatolia into Syria {src: gfx/hittite_empire} {at: The Hittites were not}
@@ -61,7 +59,6 @@ The Hittites were not a small tribe. From about 1650 to 1180 BC, they ruled one 
 Kadesh shows how the Hittites could vanish from memory. Ramesses carved his version of the battle on temple after temple in Egypt, a glorious victory won single-handed by the pharaoh. In reality, the Hittite king Muwatalli had ambushed the Egyptian army and very nearly destroyed it, and the battle ended in a stalemate. For three thousand years, only the Egyptian side of the story could be read.
 > WS | drift | photo | warm | | Relief of Ramesses II in his chariot at the Battle of Kadesh [q: Ramesses II chariot Kadesh relief Ramesseum] {at: Ramesses carved his version}
 > MS | slow push | photo | warm | | Rock relief of the Hittite king Muwatalli II at Sirkeli [q: Sirkeli Höyük relief Muwatalli] {at: In reality, the Hittite king}
-> MS | slow push | photo | neutral | | Egyptian relief of the camp at Kadesh under attack [q: Kadesh camp relief Abu Simbel Egyptian camp] {at: and the battle ended}
 > WS | slow push | photo | warm | | The Ramesseum, Ramesses II's temple at Thebes [q: Ramesseum temple Thebes] {at: For three thousand years}
 
 The archives also opened up the Hittites' own world. Their scribes spoke of the thousand gods of Hatti, because the kings adopted the gods of the peoples they ruled. At Yazılıkaya, a rock sanctuary a short walk from the capital, a procession of those gods is still carved into the stone, marching towards the great storm god and his consort, the goddess Hebat.

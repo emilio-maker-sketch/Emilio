@@ -14,11 +14,11 @@ Unlike Troy, Mycenae had never been lost. Its massive walls still stood on a hil
 > WS | drift | photo | warm | | The massive Cyclopean walls of Mycenae [q: Mycenae cyclopean walls] {at: Its massive walls}
 > WS | slow push | photo | warm | | The Lion Gate of Mycenae {src: ../lost_civilizations/build/photos/x-mycenae.jpg} {at: and its great entrance} {LT: The Lion Gate | Mycenae, about 1250 BC}
 > MS | slow push | photo | neutral | | An early printed edition of Pausanias' Description of Greece [q: Pausanias Description of Greece manuscript] {at: In the second century AD}
-> MS | slow push | photo | neutral | | Statue of Agamemnon or a Greek king [q: Agamemnon statue] {at: and was told that Agamemnon}
+> MS | slow push | photo | neutral | | Statue of Agamemnon, Sanssouci [q: Agamemnon statue] {at: and was told that Agamemnon}
 
 Most scholars assumed the tombs, if they had ever existed, had been robbed long ago. Heinrich Schliemann, as usual, believed the ancient text. In 1876, he dug inside the walls, just beyond the Lion Gate, and found a circle of upright stone slabs. Beneath it lay deep shaft graves, untouched for more than three thousand years.
 > WS | slow push | photo | warm | | The ruins of Mycenae on their hill [q: Mycenae ruins hill view Argolid] {at: Most scholars assumed}
-> MS | slow push | photo | neutral | | Photograph of Heinrich Schliemann in the 1870s [q: Heinrich Schliemann 1870s photograph] {at: Heinrich Schliemann, as usual}
+> MS | slow push | photo | neutral | | Portrait of Heinrich Schliemann [q: Heinrich Schliemann 1870s photograph] {at: Heinrich Schliemann, as usual}
 > WS | slow push | photo | neutral | | Schliemann and his team at the Lion Gate of Mycenae, historical photograph [q: Schliemann Dörpfeld Lion Gate Mycenae photograph] {at: In 1876, he dug}
 > WS | slow push | photo | warm | | Grave Circle A at Mycenae [q: Grave Circle A Mycenae] {at: and found a circle} {LT: Grave Circle A | Mycenae}
 > CU | slow push | vid | warm | | Hands brushing earth away from gold ornaments and a gold mask in a deep stone-lined shaft grave, 1870s excavation, warm light {src: build/motion/clip_mask.mp4} {at: Beneath it lay deep}
@@ -28,12 +28,12 @@ They were full of gold. Gold cups, gold jewellery, swords inlaid with gold and s
 > CU | drift | photo | neutral | | An inlaid bronze dagger from Mycenae [q: Mycenae inlaid dagger lion hunt] {at: swords inlaid}
 > MS | slow push | photo | neutral | | The Mask of Agamemnon in the National Archaeological Museum, Athens [q: Agamemnon mask NAMA Athens] {at: and over the faces} {LT: The Mask of Agamemnon | gold, about 1550 BC · Athens}
 > CU | slow push | photo | neutral | | The Mask of Agamemnon, close view [q: Funeral mask of Agamemnon colorcorr] {at: According to a famous story}
-> MS | slow push | photo | neutral | | Painting of Agamemnon [q: Agamemnon painting] {at: Whether he really said it}
+> MS | slow push | photo | neutral | | Pompeian wall painting of Athena stopping Achilles from killing Agamemnon [q: Agamemnon painting] {at: Whether he really said it}
 
 There were six shaft graves in the circle, holding nineteen people: men, women and children, buried over about a century. Schliemann emptied five of them in a few weeks. The sixth was found the following year by Panagiotis Stamatakis, the Greek archaeologist sent to supervise him, who recorded the finds far more carefully.
 > WS | slow push | photo | warm | | The shaft graves of Grave Circle A at Mycenae [q: Mycenae Grave Circle A shaft graves]
 > CU | slow push | photo | neutral | | A gold diadem from the shaft graves of Mycenae [q: Mycenae gold diadem shaft grave] {at: men, women and children}
-> MS | slow push | photo | neutral | | The Greek archaeologist Panagiotis Stamatakis [q: Panagiotis Stamatakis archaeologist] {at: The sixth was found}
+> MS | slow push | photo | neutral | | The 1876 excavation daybook of Panagiotis Stamatakis [q: Panagiotis Stamatakis archaeologist] {at: The sixth was found}
 > CU | slow push | photo | neutral | | Gold jewellery from the shaft graves of Mycenae [q: Mycenae shaft grave gold jewellery Athens] {at: who recorded the finds}
 
 Here the legend and the evidence part ways. The shaft graves date to around 1600 to 1500 BC, centuries before any likely date for a Trojan War. Whoever wore that mask, it was not Agamemnon. But Schliemann had shown that Homer's description of the city was right, and that a powerful, wealthy kingdom had existed in Greece in the Bronze Age.
@@ -43,7 +43,7 @@ Here the legend and the evidence part ways. The shaft graves date to around 1600
 Mycenae was even richer than Schliemann knew. Outside the walls stand great beehive tombs, the largest of which, the so-called Treasury of Atreus, was built around 1250 BC with a stone dome that remained the widest in the world for more than a thousand years. In 1951, Greek archaeologists found a second, older circle of shaft graves. The Bronze Age Greeks Homer sang about had been real, powerful, and very rich.
 > WS | slow push | photo | warm | | The Treasury of Atreus, a beehive tomb at Mycenae [q: Treasury of Atreus Mycenae] {at: the so-called Treasury of Atreus} {LT: The Treasury of Atreus | Mycenae, about 1250 BC}
 > WS | drift | photo | warm | | The corbelled dome inside the Treasury of Atreus [q: Treasury of Atreus interior dome] {at: with a stone dome}
-> WS | drift | photo | warm | | Grave Circle B at Mycenae [q: Grave Circle B Mycenae] {at: In 1951, Greek archaeologists}
+> WS | drift | photo | warm | | The rock-crystal duck bowl from Grave Circle B, Mycenae [q: Grave Circle B Mycenae] {at: In 1951, Greek archaeologists}
 > MS | slow push | photo | neutral | | The Warrior Vase from Mycenae [q: Warrior Vase Mycenae] {at: The Bronze Age Greeks Homer}
 
 The biggest surprise came in 1952. Clay tablets inscribed in a script called Linear B had been found at Knossos and at Pylos, in the palace where Homer placed the old king Nestor. A young English architect, Michael Ventris, who had been fascinated by the script since he was a schoolboy, finally deciphered it. It was Greek, the earliest Greek ever written, centuries older than Homer.
