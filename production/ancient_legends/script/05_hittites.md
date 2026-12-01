@@ -62,4 +62,4 @@ At Hattusa itself, the excavators found something unexpected. The city had not b
 
 One of those later Hittite cities, Carchemish on the Euphrates, was excavated just before the First World War by the British Museum. Among the young archaeologists digging there was Thomas Edward Lawrence, who would soon become famous as Lawrence of Arabia. The reliefs they uncovered, of gods, soldiers and royal families, carried the name of the Hittites into the twentieth century.
 > WS | slow push | photo | neutral | | Excavations at Carchemish, early 20th century [q: Carchemish excavation 1911 Lawrence Woolley] {at: excavated just before the First World War}
-> MS | slow push | photo | neutral | | T. E. Lawrence as a young man [q: T. E. Lawrence 1910s photograph] {at: Among the young archaeologists} {LT: T. E. Lawrence | at Carchemish, 1911 to 1914}
+> MS | slow push | photo | neutral | | T. E. Lawrence as a young man [q: T. E. Lawrence 1910s photograph] {at: Among the young archaeologists} {LT: T. E. Lawrence | portrait by William Orpen, 1919}

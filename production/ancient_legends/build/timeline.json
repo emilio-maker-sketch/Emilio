@@ -3259,12 +3259,12 @@
    "line2": "THE HOUSE OF DAVID",
    "chapter": "04_house_of_david",
    "bg": {
-    "id": "04-14-x",
+    "id": "04-01-1",
     "grade": "neutral",
-    "desc": "",
+    "desc": "Medieval manuscript illumination of the death of Absalom",
     "clip": null,
-    "clip_from": 1737.605,
-    "clip_dur": 34.757
+    "clip_from": 1398.34,
+    "clip_dur": 14.365
    }
   },
   {
@@ -4082,24 +4082,55 @@
   },
   {
    "type": "shot",
-   "id": "04-14-x",
-   "sid": "04-14-x",
+   "id": "04-14-0",
+   "sid": "04-14-0",
    "chapter": "04_house_of_david",
    "para": 14,
    "start": 1737.605,
-   "dur": 33.357,
-   "kind": "still",
-   "size": "WS",
+   "dur": 28.155,
+   "kind": "photo",
+   "size": "CU",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The Siloam inscription in the Istanbul Archaeology Museums",
    "beat": 0,
-   "src": "/home/user/Emilio/production/ancient_legends/build/photos/04-13-0.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/04-14-0.jpg",
+   "focus": [
+    0.5,
+    0.45
    ],
+   "lt": [
+    "The Siloam inscription",
+    "Istanbul Archaeology Museums"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1738.205,
+   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/14.wav",
+   "chapter": "04_house_of_david"
+  },
+  {
+   "type": "shot",
+   "id": "04-14-1",
+   "sid": "04-14-1",
+   "chapter": "04_house_of_david",
+   "para": 14,
+   "start": 1765.76,
+   "dur": 5.202,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Inside Hezekiah's Tunnel under Jerusalem",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/04-14-1.jpg",
    "focus": [
     0.5,
     0.45
@@ -4110,14 +4141,8 @@
     0.9
    ],
    "tone": "explain",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
-  },
-  {
-   "type": "voice",
-   "start": 1738.205,
-   "wav": "/home/user/Emilio/production/ancient_legends/build/narration/04_house_of_david/14.wav",
-   "chapter": "04_house_of_david"
   },
   {
    "type": "card",
@@ -4145,10 +4170,10 @@
    "dur": 26.717,
    "kind": "still",
    "size": "WS",
-   "grade": "neutral",
+   "grade": "warm",
    "desc": "",
    "beat": 0,
-   "src": "/home/user/Emilio/production/ancient_legends/build/photos/04-13-0.jpg",
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/04-14-1.jpg",
    "crop": [
     0.09999999999999998,
     0.04999999999999999,
@@ -4703,35 +4728,33 @@
   },
   {
    "type": "shot",
-   "id": "05-08-x",
-   "sid": "05-08-x",
+   "id": "05-08-0",
+   "sid": "05-08-0",
    "chapter": "05_hittites",
    "para": 8,
    "start": 1980.148,
-   "dur": 34.548,
-   "kind": "still",
+   "dur": 9.186,
+   "kind": "photo",
    "size": "WS",
-   "grade": "gold",
-   "desc": "",
+   "grade": "warm",
+   "desc": "The excavated mound of K\u00fcltepe, ancient Kanesh",
    "beat": 0,
-   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/gen/z_09-04-3.png",
-   "crop": [
-    0.15000000000000002,
-    0.0,
-    0.9500000000000001,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/05-08-0.jpg",
    "focus": [
-    0.55,
-    0.4
+    0.5,
+    0.45
    ],
-   "move": "explore",
+   "lt": [
+    "K\u00fcltepe",
+    "ancient Kanesh, Turkey"
+   ],
+   "move": "track",
    "tr": [
     "dissolve",
     0.5
    ],
    "tone": "discovery",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -4739,6 +4762,33 @@
    "start": 1980.748,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/08.wav",
    "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-08-1",
+   "sid": "05-08-1",
+   "chapter": "05_hittites",
+   "para": 8,
+   "start": 1989.334,
+   "dur": 25.362,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "An Old Assyrian merchant's clay tablet and envelope from Kanesh",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/05-08-1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -4839,21 +4889,25 @@
   },
   {
    "type": "shot",
-   "id": "05-11-1",
-   "sid": "05-11-1",
+   "id": "05-11-0",
+   "sid": "05-11-0",
    "chapter": "05_hittites",
    "para": 11,
    "start": 2068.64,
-   "dur": 26.491,
+   "dur": 16.257,
    "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "Relief of a procession of Hittite gods at Yaz\u0131l\u0131kaya",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The rock sanctuary of Yaz\u0131l\u0131kaya near Hattusa, with carved gods",
    "beat": 0,
-   "src": "/home/user/Emilio/production/ancient_legends/build/photos/05-11-1.jpg",
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/05-11-0.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Yaz\u0131l\u0131kaya",
+    "Hittite rock sanctuary"
    ],
    "move": "explore",
    "tr": [
@@ -4872,12 +4926,39 @@
   },
   {
    "type": "shot",
+   "id": "05-11-1",
+   "sid": "05-11-1",
+   "chapter": "05_hittites",
+   "para": 11,
+   "start": 2084.897,
+   "dur": 10.234,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Relief of a procession of Hittite gods at Yaz\u0131l\u0131kaya",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/05-11-1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "scan",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
    "id": "05-12-0",
    "sid": "05-12-0",
    "chapter": "05_hittites",
    "para": 12,
    "start": 2095.131,
-   "dur": 22.822,
+   "dur": 10.271,
    "kind": "photo",
    "size": "WS",
    "grade": "warm",
@@ -4888,7 +4969,7 @@
     0.5,
     0.5
    ],
-   "move": "explore",
+   "move": "crane",
    "tr": [
     "cut",
     0.0
@@ -4902,6 +4983,37 @@
    "start": 2095.731,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/12.wav",
    "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-12-1",
+   "sid": "05-12-1",
+   "chapter": "05_hittites",
+   "para": 12,
+   "start": 2105.402,
+   "dur": 12.551,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "A Syro-Hittite relief from Carchemish",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/05-12-1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Carchemish",
+    "a later Hittite kingdom in Syria"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -4978,36 +5090,29 @@
   },
   {
    "type": "shot",
-   "id": "05-14-x",
-   "sid": "05-14-x",
+   "id": "05-14-0",
+   "sid": "05-14-0",
    "chapter": "05_hittites",
    "para": 14,
    "start": 2146.686,
-   "dur": 28.147,
-   "kind": "footage",
+   "dur": 9.971,
+   "kind": "photo",
    "size": "WS",
-   "grade": "dusk",
-   "desc": "",
+   "grade": "neutral",
+   "desc": "Excavations at Carchemish, early 20th century",
    "beat": 0,
-   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/09-05-0.mp4",
-   "crop": [
-    0.09999999999999998,
-    0.09999999999999998,
-    0.9,
-    0.9
-   ],
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/05-14-0.jpg",
    "focus": [
     0.5,
-    0.5
+    0.45
    ],
-   "move": "footage",
+   "move": "track",
    "tr": [
-    "dissolve",
-    0.9
+    "cut",
+    0.0
    ],
-   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/clips/09-05-0.mp4",
    "tone": "discovery",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -5015,6 +5120,37 @@
    "start": 2147.286,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/05_hittites/14.wav",
    "chapter": "05_hittites"
+  },
+  {
+   "type": "shot",
+   "id": "05-14-1",
+   "sid": "05-14-1",
+   "chapter": "05_hittites",
+   "para": 14,
+   "start": 2156.657,
+   "dur": 18.176,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "T. E. Lawrence as a young man",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/05-14-1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "T. E. Lawrence",
+    "portrait by William Orpen, 1919"
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "card",
@@ -7836,27 +7972,25 @@
   },
   {
    "type": "shot",
-   "id": "08-13-x",
-   "sid": "08-13-x",
+   "id": "08-13-0",
+   "sid": "08-13-0",
    "chapter": "08_troy",
    "para": 13,
    "start": 3303.116,
-   "dur": 30.563,
-   "kind": "still",
-   "size": "WS",
+   "dur": 14.437,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "A page of the Venetus A manuscript of the Iliad",
    "beat": 0,
-   "src": "/home/user/Emilio/production/ancient_legends/build/photos/07-10-1.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/08-13-0.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "The Iliad",
+    "Venetus A manuscript, 10th century AD"
    ],
    "move": "explore",
    "tr": [
@@ -7872,6 +8006,37 @@
    "start": 3303.716,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/08_troy/13.wav",
    "chapter": "08_troy"
+  },
+  {
+   "type": "shot",
+   "id": "08-13-1",
+   "sid": "08-13-1",
+   "chapter": "08_troy",
+   "para": 13,
+   "start": 3317.553,
+   "dur": 16.126,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The Cyclopean walls of the Mycenaean citadel of Tiryns",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/08-13-1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Tiryns",
+    "named in the Catalogue of Ships"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",

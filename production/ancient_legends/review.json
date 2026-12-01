@@ -1508,5 +1508,85 @@
    0.45
   ],
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
+ },
+ "05-08-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "checked on candidate sheet; matches shot and caption"
+ },
+ "05-08-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "checked on candidate sheet; matches shot and caption"
+ },
+ "05-11-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "checked on candidate sheet; matches shot and caption"
+ },
+ "05-12-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "checked on candidate sheet; matches shot and caption"
+ },
+ "05-14-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "checked on candidate sheet; matches shot and caption"
+ },
+ "05-14-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "checked on candidate sheet; matches shot and caption"
+ },
+ "04-14-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "checked on candidate sheet; matches shot and caption"
+ },
+ "04-14-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "checked on candidate sheet; matches shot and caption"
+ },
+ "08-13-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "checked on candidate sheet; matches shot and caption"
+ },
+ "08-13-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "checked on candidate sheet; matches shot and caption"
  }
 }
