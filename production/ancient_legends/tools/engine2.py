@@ -414,8 +414,13 @@ def video(chs):
             out = os.path.join(E.PARTS, f'{ch}.seg{i:02d}.mp4'); parts.append(out); tasks.append((ch, k0, min(n, k0 + seg), out))
         joins[ch] = parts
     os.makedirs(E.PARTS, exist_ok=True)
+    def done(t):   # resume: a segment already on disk with the right length is kept
+        if not os.path.exists(t[3]): return False
+        r = subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', t[3]], capture_output=True, text=True)
+        return r.stdout.strip().isdigit() and int(r.stdout.strip()) == t[2] - t[1]
+    todo = [t for t in tasks if not done(t)]; print('segments to render:', len(todo), 'of', len(tasks), flush=True)
     with ProcessPoolExecutor(max_workers=4) as ex:
-        for r in ex.map(render_segment, tasks): print('segment', os.path.basename(r), flush=True)
+        for r in ex.map(render_segment, todo): print('segment', os.path.basename(r), flush=True)
     for ch, parts in joins.items():
         lst = os.path.join(E.PARTS, ch + '.segs.txt'); open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', os.path.join(E.PARTS, ch + '.mp4')], check=True)
