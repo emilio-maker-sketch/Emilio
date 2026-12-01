@@ -1,183 +1,7 @@
 [
 [
-"00-00-3",
-"missing image"
-],
-[
-"00-02-0",
-"missing image"
-],
-[
-"00-02",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"01-00-1",
-"missing image"
-],
-[
-"01-00-2",
-"missing image"
-],
-[
-"01-00-3",
-"missing image"
-],
-[
-"01-01-0",
-"missing image"
-],
-[
-"01-01-1",
-"missing image"
-],
-[
-"01-01",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"01-02-2",
-"missing image"
-],
-[
-"01-03-0",
-"missing image"
-],
-[
-"01-03-1",
-"missing image"
-],
-[
-"01-03",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
 "01-04-0",
 "missing image"
-],
-[
-"01-04-1",
-"missing image"
-],
-[
-"01-04",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"01-05-0",
-"missing image"
-],
-[
-"01-05-1",
-"missing image"
-],
-[
-"01-05",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"01-06-0",
-"missing image"
-],
-[
-"01-06",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"01-07-0",
-"missing image"
-],
-[
-"01-07-1",
-"missing image"
-],
-[
-"01-07-2",
-"missing image"
-],
-[
-"01-08-0",
-"missing image"
-],
-[
-"01-08",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"01-10-0",
-"missing image"
-],
-[
-"01-10",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"01-11-1",
-"missing image"
-],
-[
-"01-12-1",
-"missing image"
-],
-[
-"02-00-0",
-"missing image"
-],
-[
-"02-01-0",
-"missing image"
-],
-[
-"02-01",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"02-02-0",
-"missing image"
-],
-[
-"02-02-1",
-"missing image"
-],
-[
-"02-02",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"02-03-0",
-"missing image"
-],
-[
-"02-03-1",
-"missing image"
-],
-[
-"02-03",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"02-04-0",
-"missing image"
-],
-[
-"02-04-1",
-"missing image"
-],
-[
-"02-04-2",
-"missing image"
-],
-[
-"02-04",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"02-06-0",
-"missing image"
-],
-[
-"02-06",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
 ],
 [
 "02-08-0",
@@ -196,27 +20,7 @@
 "missing image"
 ],
 [
-"02-09-1",
-"missing image"
-],
-[
 "02-10-0",
-"missing image"
-],
-[
-"02-10-1",
-"missing image"
-],
-[
-"02-10",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"02-12-1",
-"missing image"
-],
-[
-"02-12-2",
 "missing image"
 ],
 [
@@ -224,232 +28,16 @@
 "missing image"
 ],
 [
-"02-13-1",
-"missing image"
-],
-[
-"02-13",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"02-14-0",
-"missing image"
-],
-[
-"02-14",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"03-00-2",
-"missing image"
-],
-[
-"03-01-1",
-"missing image"
-],
-[
-"03-02-0",
-"missing image"
-],
-[
-"03-02-2",
-"missing image"
-],
-[
-"03-04-0",
-"missing image"
-],
-[
-"03-04-1",
-"missing image"
-],
-[
-"03-04",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"03-05-0",
-"missing image"
-],
-[
-"03-06-0",
-"missing image"
-],
-[
-"03-06",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"03-07-0",
-"missing image"
-],
-[
-"03-07-1",
-"missing image"
-],
-[
-"03-07-2",
-"missing image"
-],
-[
-"03-07",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"03-08-0",
-"missing image"
-],
-[
-"03-08",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"03-09-0",
-"missing image"
-],
-[
-"03-09-1",
-"missing image"
-],
-[
-"03-09",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"03-11-1",
-"missing image"
-],
-[
-"03-12-0",
-"missing image"
-],
-[
 "03-12-1",
 "missing image"
 ],
 [
-"03-12",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"03-13-0",
-"missing image"
-],
-[
-"04-00-1",
-"missing image"
-],
-[
-"04-00-2",
-"missing image"
-],
-[
-"04-01-0",
-"missing image"
-],
-[
-"04-01-1",
-"missing image"
-],
-[
-"04-01",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"04-02-0",
-"missing image"
-],
-[
-"04-02-1",
-"missing image"
-],
-[
-"04-02-2",
-"missing image"
-],
-[
-"04-02",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"04-03-0",
-"missing image"
-],
-[
-"04-03",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"04-04-1",
-"missing image"
-],
-[
-"04-05-0",
-"missing image"
-],
-[
-"04-05",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"04-06-1",
-"missing image"
-],
-[
-"04-07-0",
-"missing image"
-],
-[
-"04-07-2",
-"missing image"
-],
-[
-"04-08-0",
-"missing image"
-],
-[
-"04-08",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
 "04-09-1",
-"missing image"
-],
-[
-"04-10-0",
-"missing image"
-],
-[
-"04-10",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"04-11-0",
-"missing image"
-],
-[
-"04-11-1",
-"missing image"
-],
-[
-"04-11",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"04-12-1",
-"missing image"
-],
-[
-"04-13-0",
-"missing image"
+"not verified: same photo as 04-07-0 a few seconds earlier"
 ],
 [
 "04-13-1",
 "missing image"
-],
-[
-"04-13",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
 ],
 [
 "04-14-0",
@@ -469,7 +57,7 @@
 ],
 [
 "05-00-1",
-"missing image"
+"not verified: stock-site watermark (fine art america)"
 ],
 [
 "05-00-2",
@@ -477,30 +65,6 @@
 ],
 [
 "05-00",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"05-01-0",
-"missing image"
-],
-[
-"05-01-1",
-"missing image"
-],
-[
-"05-01",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"05-02-2",
-"missing image"
-],
-[
-"05-05-0",
-"missing image"
-],
-[
-"05-05",
 "paragraph had no verified picture: reused the previous one, reframed on its subject"
 ],
 [
@@ -516,24 +80,8 @@
 "paragraph had no verified picture: reused the previous one, reframed on its subject"
 ],
 [
-"05-10-0",
-"missing image"
-],
-[
-"05-10",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
 "05-11-0",
 "missing image"
-],
-[
-"05-11-1",
-"missing image"
-],
-[
-"05-11",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
 ],
 [
 "05-12-1",
@@ -552,159 +100,7 @@
 "paragraph had no verified picture: reused the previous one, reframed on its subject"
 ],
 [
-"06-00-1",
-"missing image"
-],
-[
-"06-00-2",
-"missing image"
-],
-[
-"06-01-0",
-"missing image"
-],
-[
-"06-03-0",
-"missing image"
-],
-[
-"06-03",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"06-04-1",
-"missing image"
-],
-[
-"06-05-0",
-"missing image"
-],
-[
-"06-05",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"06-06-1",
-"missing image"
-],
-[
-"06-07-0",
-"missing image"
-],
-[
-"06-09-0",
-"missing image"
-],
-[
-"06-11-2",
-"missing image"
-],
-[
-"06-12-0",
-"missing image"
-],
-[
-"06-12",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"07-00-0",
-"missing image"
-],
-[
-"07-00-2",
-"missing image"
-],
-[
-"07-01-0",
-"missing image"
-],
-[
-"07-01-1",
-"missing image"
-],
-[
-"07-01",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"07-02-1",
-"missing image"
-],
-[
-"07-02-2",
-"missing image"
-],
-[
-"07-03-0",
-"missing image"
-],
-[
-"07-03-1",
-"missing image"
-],
-[
-"07-04-0",
-"missing image"
-],
-[
-"07-04-1",
-"missing image"
-],
-[
 "07-04-2",
-"missing image"
-],
-[
-"07-04-3",
-"missing image"
-],
-[
-"07-04",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"07-05-0",
-"missing image"
-],
-[
-"07-05-1",
-"missing image"
-],
-[
-"07-05",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"07-07-0",
-"missing image"
-],
-[
-"07-07-1",
-"missing image"
-],
-[
-"07-07",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"07-08-0",
-"missing image"
-],
-[
-"07-08-1",
-"missing image"
-],
-[
-"07-10-1",
-"missing image"
-],
-[
-"07-10-2",
-"missing image"
-],
-[
-"07-11-1",
 "missing image"
 ],
 [
@@ -716,64 +112,8 @@
 "paragraph had no verified picture: reused the previous one, reframed on its subject"
 ],
 [
-"08-00-2",
-"missing image"
-],
-[
-"08-01-0",
-"missing image"
-],
-[
-"08-02-0",
-"missing image"
-],
-[
-"08-02-1",
-"missing image"
-],
-[
-"08-02",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"08-03-0",
-"missing image"
-],
-[
-"08-05-0",
-"missing image"
-],
-[
-"08-05",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"08-07-0",
-"missing image"
-],
-[
-"08-07",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
 "08-08-0",
 "missing image"
-],
-[
-"08-09-2",
-"missing image"
-],
-[
-"08-12-0",
-"missing image"
-],
-[
-"08-12-1",
-"missing image"
-],
-[
-"08-12",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
 ],
 [
 "08-13-0",
@@ -788,47 +128,7 @@
 "paragraph had no verified picture: reused the previous one, reframed on its subject"
 ],
 [
-"09-00-0",
-"missing image"
-],
-[
-"09-00-2",
-"missing image"
-],
-[
-"09-01-1",
-"missing image"
-],
-[
-"09-01-2",
-"missing image"
-],
-[
-"09-01-3",
-"missing image"
-],
-[
-"09-02-0",
-"missing image"
-],
-[
 "09-02-1",
 "missing image"
-],
-[
-"09-02",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
-],
-[
-"09-03-0",
-"missing image"
-],
-[
-"09-03-1",
-"missing image"
-],
-[
-"09-03",
-"paragraph had no verified picture: reused the previous one, reframed on its subject"
 ]
 ]
