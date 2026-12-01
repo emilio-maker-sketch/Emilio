@@ -279,16 +279,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:AbuQirBay.png",
   "via": "Aboukir Bay coast Egypt"
  },
- "02-04-2": {
-  "title": "File:Title page of Herodotus' history of the Greek and Persian Wars 1502.jpg",
-  "w": 1107,
-  "h": 1536,
-  "license": "Public domain",
-  "artist": "Venice; Nicolinis, Johannes Antonius de, de Sabio, printer; Sessa, Melchiorre, fl. 1506-1549; Boiardo, Matteo Maria, 144",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Title_page_of_Herodotus%27_history_of_the_Greek_and_Persian_Wars_1502.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Title_page_of_Herodotus%27_history_of_the_Greek_and_Persian_Wars_1502.jpg",
-  "via": "Herodotus manuscript"
- },
  "02-04-3": {
   "title": "File:Herodotus, Histories, with marginalia by Lorenzo Valla, Vat. gr. 122, fol. 41r und 122r.jpg",
   "w": 2309,
@@ -309,7 +299,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:The_Destruction_of_%27L%27Orient%27_at_the_Battle_of_the_Nile,_1_August_1798_RMG_BHC0509.tiff",
   "via": "Battle of the Nile L'Orient explosion painting"
  },
- "02-10-2": {
+ "02-10-1": {
   "title": "File:Neith statuette, bronze - Museo Egizio, Turin C 315 p02.jpg",
   "w": 4500,
   "h": 6208,
@@ -349,7 +339,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Red-figure_kylix_Scythian_archer_(Boston_MFA_01.8074).jpg",
   "via": "Scythian archer Greek vase"
  },
- "03-01-3": {
+ "03-01-2": {
   "title": "File:Olbia - 400-380 BC - bronze coin - gorgoneion - eagle with dolphin - Berlin MK BM 18202520.jpg",
   "w": 4428,
   "h": 3648,
@@ -369,7 +359,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Scythian_gold_comb_with_the_image_of_a_battle_scene,_from_the_Solokha_kurgan,_430-390_BC_(47362587962).jpg",
   "via": "Solokha comb"
  },
- "03-02-4": {
+ "03-02-3": {
   "title": "File:Scythian Gold Vessel from Crimea, 4th Cent. BC, on Loan from Hermitage. Displayed at Athens Acropolis Museum (27825961604).jpg",
   "w": 3456,
   "h": 5184,
@@ -419,7 +409,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Solokha_barrow._V_c._BC_-_panoramio.jpg",
   "via": "Scythian kurgan Ukraine"
  },
- "03-07-4": {
+ "03-07-3": {
   "title": "File:Pazyryk felt carpet.jpg",
   "w": 1911,
   "h": 1589,
@@ -429,7 +419,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Pazyryk_felt_carpet.jpg",
   "via": "Pazyryk felt"
  },
- "03-07-5": {
+ "03-07-4": {
   "title": "File:SPb Hermitage PazyrykСarpet 019 9786.jpg",
   "w": 1500,
   "h": 1402,
@@ -439,7 +429,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:SPb_Hermitage_Pazyryk%D0%A1arpet_019_9786.jpg",
   "via": "Pazyryk carpet Hermitage"
  },
- "03-07-6": {
+ "03-07-5": {
   "title": "File:Pazyryk griffon tattoo.png",
   "w": 1160,
   "h": 2205,
@@ -469,7 +459,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ukok_Plateau_2.jpg",
   "via": "Ukok Plateau Altai"
  },
- "03-09-2": {
+ "03-09-1": {
   "title": "File:Siberian Ice Maiden (reconstruction).jpg",
   "w": 2587,
   "h": 4525,
@@ -479,7 +469,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Siberian_Ice_Maiden_(reconstruction).jpg",
   "via": "Siberian Ice Maiden"
  },
- "03-11-2": {
+ "03-11-1": {
   "title": "File:Arzhan 2 belt elements.jpg",
   "w": 3920,
   "h": 1597,
@@ -759,27 +749,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_74-76_HDR.jpg",
   "via": "Ramesses II chariot Kadesh"
  },
- "05-11-2": {
-  "title": "File:Chamber A, Yazilikaya 01.jpg",
-  "w": 4858,
-  "h": 3238,
-  "license": "CC BY-SA 3.0",
-  "artist": "Bernard Gagnon",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Chamber_A%2C_Yazilikaya_01.jpg/1920px-Chamber_A%2C_Yazilikaya_01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Chamber_A,_Yazilikaya_01.jpg",
-  "via": "Yazılıkaya reliefs"
- },
- "06-00-1": {
-  "title": "File:Theseus Minotaur BM Vase E84.jpg",
-  "w": 1800,
-  "h": 1800,
-  "license": "CC BY 2.5",
-  "artist": "Unknown artistUnknown artist",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Theseus_Minotaur_BM_Vase_E84.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Theseus_Minotaur_BM_Vase_E84.jpg",
-  "via": "Theseus Minotaur kylix British Museum"
- },
- "06-00-4": {
+ "06-00-3": {
   "title": "File:Mosaic depicting Theseus fighting the Minotaur from Room 42 the House of the Labyrinth Pompeii VI 11,9.jpg",
   "w": 3345,
   "h": 3322,
@@ -1069,16 +1039,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lions_Gate_detail.JPG",
   "via": "Lion Gate Mycenae"
  },
- "07-11-1": {
-  "title": "File:Portrait Bust of Homer - British Museum - Joy of Museums.jpg",
-  "w": 3462,
-  "h": 4722,
-  "license": "CC BY-SA 4.0",
-  "artist": "Joyofmuseums",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portrait_Bust_of_Homer_-_British_Museum_-_Joy_of_Museums.jpg/1920px-Portrait_Bust_of_Homer_-_British_Museum_-_Joy_of_Museums.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Portrait_Bust_of_Homer_-_British_Museum_-_Joy_of_Museums.jpg",
-  "via": "Homer bust British Museum"
- },
  "08-00-3": {
   "title": "File:Mykonos vase 7th cent bce early depiction of Trojan Horse photographed by Travellingrunes Flickr 2949254926 4c9dc0882d o.png",
   "w": 3264,
@@ -1119,7 +1079,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Troy_view_of_mound_(1991).jpg",
   "via": "Hisarlik Troy mound"
  },
- "08-05-5": {
+ "08-05-4": {
   "title": "File:Tesoro di priamo, bracciale lamellare con decorazione a spirale, dal tesoro F, oro, cat. 123 (02).jpg",
   "w": 2950,
   "h": 2041,
@@ -1129,7 +1089,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Tesoro_di_priamo,_bracciale_lamellare_con_decorazione_a_spirale,_dal_tesoro_F,_oro,_cat._123_(02).jpg",
   "via": "Priam's Treasure Pushkin Museum gold"
  },
- "08-07-1": {
+ "08-07-0": {
   "title": "File:Container Ship South of 1915 Çanakkale Bridge, Dardanelles Strait, 2024.jpg",
   "w": 5714,
   "h": 2708,
@@ -1188,36 +1148,6 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Eastern_Harbour_of_Alexandria.jpg/1920px-Eastern_Harbour_of_Alexandria.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Eastern_Harbour_of_Alexandria.jpg",
   "via": "Alexandria Egypt eastern harbour"
- },
- "05-10-1": {
-  "title": "File:Yazilikaya.12gods.jpg",
-  "w": 2182,
-  "h": 987,
-  "license": "CC BY-SA 2.5",
-  "artist": "User:China Crisis",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Yazilikaya.12gods.jpg/1920px-Yazilikaya.12gods.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya.12gods.jpg",
-  "via": "Yazılıkaya twelve gods relief"
- },
- "05-13-1": {
-  "title": "File:T. E. Lawrence and L. Woolley at Carchemish (1913).jpg",
-  "w": 5499,
-  "h": 3820,
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/T._E._Lawrence_and_L._Woolley_at_Carchemish_%281913%29.jpg/1920px-T._E._Lawrence_and_L._Woolley_at_Carchemish_%281913%29.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:T._E._Lawrence_and_L._Woolley_at_Carchemish_(1913).jpg",
-  "via": "T. E. Lawrence 1910s photograph"
- },
- "02-09-3": {
-  "title": "File:Egyptian Museum 9.JPG",
-  "w": 2417,
-  "h": 1766,
-  "license": "CC BY-SA 3.0",
-  "artist": "Kristoferb",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Egyptian_Museum_9.JPG/1920px-Egyptian_Museum_9.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Egyptian_Museum_9.JPG",
-  "via": "Thonis-Heracleion stele Nectanebo"
  },
  "05-08-0": {
   "title": "File:Kultepe Karum excavations (1993) 01.jpg",
@@ -1378,5 +1308,255 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Egyptian_Museum_9.JPG/1920px-Egyptian_Museum_9.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Egyptian_Museum_9.JPG",
   "via": "Thonis-Heracleion stele Nectanebo"
+ },
+ "02-04-2": {
+  "title": "File:Aristotelis omnem logicam - Upper cover (c19b11-16).jpg",
+  "w": 2152,
+  "h": 3005,
+  "license": "CC0",
+  "artist": "Unspecified",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Aristotelis_omnem_logicam_-_Upper_cover_%28c19b11-16%29.jpg/1920px-Aristotelis_omnem_logicam_-_Upper_cover_%28c19b11-16%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aristotelis_omnem_logicam_-_Upper_cover_(c19b11-16).jpg",
+  "via": "Herodotus Histories Aldine"
+ },
+ "05-11-2": {
+  "title": "File:Ramses III (Ramesses II) lanciato col suo carro, e seguito da tre figli ugualmente sul carro, assale una fortezza piantata sopra una rupe, saettandone gli atterriti difensori (NYPL b14291206-425635).jpg",
+  "w": 6582,
+  "h": 4560,
+  "license": "Public domain",
+  "artist": "Scan by NYPL",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ramses_III_%28Ramesses_II%29_lanciato_col_suo_carro%2C_e_seguito_da_tre_figli_ugualmente_sul_carro%2C_assale_una_fortezza_piantata_sopra_una_rupe%2C_saettandone_gli_atterriti_difensori_%28NYPL_b14291206-425635%29.jpg/1920px-thumbnail.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ramses_III_(Ramesses_II)_lanciato_col_suo_carro,_e_seguito_da_tre_figli_ugualmente_sul_carro,_assale_una_fortezza_piantata_sopra_una_rupe,_saettandone_gli_atterriti_difensori_(NYPL_b14291206-425635).jpg",
+  "via": "Ramesses II chariot Kadesh"
+ },
+ "07-11-1": {
+  "title": "File:Greece-0400 (2215125395).jpg",
+  "w": 2448,
+  "h": 3264,
+  "license": "CC BY-SA 2.0",
+  "artist": "Dennis G. Jarvis",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Greece-0400_%282215125395%29.jpg/1920px-Greece-0400_%282215125395%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Greece-0400_(2215125395).jpg",
+  "via": "Mycenae palace megaron ruins summit"
+ },
+ "05-10-1": {
+  "title": "File:Sirkeli entferntes Relief1.jpg",
+  "w": 3456,
+  "h": 5184,
+  "license": "CC BY-SA 3.0",
+  "artist": "Klaus-Peter Simon",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Sirkeli_entferntes_Relief1.jpg/1920px-Sirkeli_entferntes_Relief1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sirkeli_entferntes_Relief1.jpg",
+  "via": "Sirkeli Höyük relief"
+ },
+ "05-13-1": {
+  "title": "File:Hattusa Royal citadel from south.JPG",
+  "w": 2816,
+  "h": 1880,
+  "license": "CC BY-SA 3.0",
+  "artist": "Rita1234",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hattusa_Royal_citadel_from_south.JPG/1920px-Hattusa_Royal_citadel_from_south.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Hattusa_Royal_citadel_from_south.JPG",
+  "via": "Büyükkale Hattusa citadel"
+ },
+ "02-09-3": {
+  "title": "File:US Navy 100804-N-9671T-032 Underwater archeologists George Schwarz, left, and Alexis Catsambis position a lift bag to readjust shoring during the excavation of the U.S. sloop-of-war Scorpion.jpg",
+  "w": 4288,
+  "h": 2848,
+  "license": "Public domain",
+  "artist": "U.S. Navy photo by Mass Communication Specialist 2nd Class Kenneth G. Takada",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/US_Navy_100804-N-9671T-032_Underwater_archeologists_George_Schwarz%2C_left%2C_and_Alexis_Catsambis_position_a_lift_bag_to_readjust_shoring_during_the_excavation_of_the_U.S._sloop-of-war_Scorpion.jpg/1920px-thumbnail.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_100804-N-9671T-032_Underwater_archeologists_George_Schwarz,_left,_and_Alexis_Catsambis_position_a_lift_bag_to_readjust_shoring_during_the_excavation_of_the_U.S._sloop-of-war_Scorpion.jpg",
+  "via": "underwater archaeology lifting bag"
+ },
+ "00-03-1": {
+  "title": "File:Histoire ancienne jusqu'à César, second redaction (folio 67r).png",
+  "w": 1620,
+  "h": 2270,
+  "license": "Public domain",
+  "artist": "",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Histoire_ancienne_jusqu%27%C3%A0_C%C3%A9sar%2C_second_redaction_%28folio_67r%29.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Histoire_ancienne_jusqu%27%C3%A0_C%C3%A9sar,_second_redaction_(folio_67r).png",
+  "via": "Troy medieval manuscript"
+ },
+ "00-04-0": {
+  "title": "File:Fort Pulaski archeologist excavates a laborer’s quarter in the Workers’ Village, 2023. A two-year archeology project recently (43c39a6e-483f-4d8d-9701-7ed71ed41b3e).JPG",
+  "w": 4032,
+  "h": 3024,
+  "license": "Public domain",
+  "artist": "NPS",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Fort_Pulaski_archeologist_excavates_a_laborer%E2%80%99s_quarter_in_the_Workers%E2%80%99_Village%2C_2023._A_two-year_archeology_project_recently_%2843c39a6e-483f-4d8d-9701-7ed71ed41b3e%29.JPG/1920px-thumbnail.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fort_Pulaski_archeologist_excavates_a_laborer%E2%80%99s_quarter_in_the_Workers%E2%80%99_Village,_2023._A_two-year_archeology_project_recently_(43c39a6e-483f-4d8d-9701-7ed71ed41b3e).JPG",
+  "via": "archaeological excavation trench trowel"
+ },
+ "01-01-1": {
+  "title": "File:Pergamon Acropolis.jpg",
+  "w": 3456,
+  "h": 2304,
+  "license": "CC BY-SA 3.0",
+  "artist": "Ingo Mehling",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Pergamon_Acropolis.jpg/1920px-Pergamon_Acropolis.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pergamon_Acropolis.jpg",
+  "via": "Pergamon acropolis"
+ },
+ "01-01-2": {
+  "title": "File:The hot springs and travertines, terraces of carbonate minerals left by the flowing water, Hierapolis, Phrygia, Turkey (32234179532).jpg",
+  "w": 4866,
+  "h": 3227,
+  "license": "CC BY-SA 2.0",
+  "artist": "Carole Raddato from FRANKFURT, Germany",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_hot_springs_and_travertines%2C_terraces_of_carbonate_minerals_left_by_the_flowing_water%2C_Hierapolis%2C_Phrygia%2C_Turkey_%2832234179532%29.jpg/1920px-The_hot_springs_and_travertines%2C_terraces_of_carbonate_minerals_left_by_the_flowing_water%2C_Hierapolis%2C_Phrygia%2C_Turkey_%2832234179532%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_hot_springs_and_travertines,_terraces_of_carbonate_minerals_left_by_the_flowing_water,_Hierapolis,_Phrygia,_Turkey_(32234179532).jpg",
+  "via": "Pamukkale hot spring water flowing"
+ },
+ "01-01-3": {
+  "title": "File:View of the travertine shelves of Pamukkale, Turkey.jpg",
+  "w": 3284,
+  "h": 2125,
+  "license": "CC BY 2.0",
+  "artist": "Frank K.",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/View_of_the_travertine_shelves_of_Pamukkale%2C_Turkey.jpg/1920px-View_of_the_travertine_shelves_of_Pamukkale%2C_Turkey.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_the_travertine_shelves_of_Pamukkale,_Turkey.jpg",
+  "via": "Pamukkale travertine detail"
+ },
+ "01-01-4": {
+  "title": "File:Pamukkale 004.JPG",
+  "w": 3872,
+  "h": 2592,
+  "license": "CC BY-SA 3.0",
+  "artist": "Ad Meskens/Eva Meskens",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Pamukkale_004.JPG/1920px-Pamukkale_004.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamukkale_004.JPG",
+  "via": "Pamukkale cotton castle terraces"
+ },
+ "01-02-1": {
+  "title": "File:Heavily restored architectural relief depicting a scene of a sacrificial procession which would precede the animal sacrifice of two bulls (suovetaurilia), dated to the end of the 2nd century AD.jpg",
+  "w": 3728,
+  "h": 3264,
+  "license": "CC BY-SA 2.0",
+  "artist": "Carole Raddato from FRANKFURT, Germany",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Heavily_restored_architectural_relief_depicting_a_scene_of_a_sacrificial_procession_which_would_precede_the_animal_sacrifice_of_two_bulls_%28suovetaurilia%29%2C_dated_to_the_end_of_the_2nd_century_AD.jpg/1920px-thumbnail.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Heavily_restored_architectural_relief_depicting_a_scene_of_a_sacrificial_procession_which_would_precede_the_animal_sacrifice_of_two_bulls_(suovetaurilia),_dated_to_the_end_of_the_2nd_century_AD.jpg",
+  "via": "Roman relief bull sacrifice procession"
+ },
+ "01-03-0": {
+  "title": "File:Enthroned Cybele (49344792688).jpg",
+  "w": 1960,
+  "h": 4032,
+  "license": "CC BY-SA 2.0",
+  "artist": "Jamie Heath",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Enthroned_Cybele_%2849344792688%29.jpg/1920px-Enthroned_Cybele_%2849344792688%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Enthroned_Cybele_(49344792688).jpg",
+  "via": "Cybele enthroned statue"
+ },
+ "01-03-2": {
+  "title": "File:The Plutonium (Pluto's Gate), a sacred cave believed to be an entrance to the underworld and the oldest local sanctuary, Hierapolis, Phrygia, Turkey (31528582034).jpg",
+  "w": 4928,
+  "h": 3264,
+  "license": "CC BY-SA 2.0",
+  "artist": "Carole Raddato from FRANKFURT, Germany",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_Plutonium_%28Pluto%27s_Gate%29%2C_a_sacred_cave_believed_to_be_an_entrance_to_the_underworld_and_the_oldest_local_sanctuary%2C_Hierapolis%2C_Phrygia%2C_Turkey_%2831528582034%29.jpg/1920px-thumbnail.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Plutonium_(Pluto%27s_Gate),_a_sacred_cave_believed_to_be_an_entrance_to_the_underworld_and_the_oldest_local_sanctuary,_Hierapolis,_Phrygia,_Turkey_(31528582034).jpg",
+  "via": "Plutonium Hierapolis"
+ },
+ "01-04-0": {
+  "title": "File:Vatican, Apostolic Library MS Vatican Greek 1288 fol 2v Cassius Dio Roman History 78.8.6-78.11.1.jpg",
+  "w": 3510,
+  "h": 4650,
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vatican%2C_Apostolic_Library_MS_Vatican_Greek_1288_fol_2v_Cassius_Dio_Roman_History_78.8.6-78.11.1.jpg/1920px-Vatican%2C_Apostolic_Library_MS_Vatican_Greek_1288_fol_2v_Cassius_Dio_Roman_History_78.8.6-78.11.1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vatican,_Apostolic_Library_MS_Vatican_Greek_1288_fol_2v_Cassius_Dio_Roman_History_78.8.6-78.11.1.jpg",
+  "via": "Cassius Dio manuscript"
+ },
+ "01-04-1": {
+  "title": "File:Ruins of Hierapolis - 2014.10 - panoramio.jpg",
+  "w": 4608,
+  "h": 3456,
+  "license": "CC BY 3.0",
+  "artist": "rheins",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Ruins_of_Hierapolis_-_2014.10_-_panoramio.jpg/1920px-Ruins_of_Hierapolis_-_2014.10_-_panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruins_of_Hierapolis_-_2014.10_-_panoramio.jpg",
+  "via": "Hierapolis ruins"
+ },
+ "01-04-3": {
+  "title": "File:Denarius A. Postumius A.f. S.n. Albinus.jpg",
+  "w": 3792,
+  "h": 1896,
+  "license": "CC BY-SA 4.0",
+  "artist": "Johny SYSEL",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Denarius_A._Postumius_A.f._S.n._Albinus.jpg/1920px-Denarius_A._Postumius_A.f._S.n._Albinus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Denarius_A._Postumius_A.f._S.n._Albinus.jpg",
+  "via": "Roman altar bucranium"
+ },
+ "01-04-4": {
+  "title": "File:Votive relief sacrifice Louvre Ma756.jpg",
+  "w": 2450,
+  "h": 1350,
+  "license": "Public domain",
+  "artist": "Marie-Lan Nguyen",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Votive_relief_sacrifice_Louvre_Ma756.jpg/1920px-Votive_relief_sacrifice_Louvre_Ma756.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Votive_relief_sacrifice_Louvre_Ma756.jpg",
+  "via": "Roman relief priest sacrifice altar"
+ },
+ "01-04-5": {
+  "title": "File:ProserpinaSarkophag.jpg",
+  "w": 4040,
+  "h": 1200,
+  "license": "Public domain",
+  "artist": "Unknown artistUnknown artist",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/ProserpinaSarkophag.jpg/1920px-ProserpinaSarkophag.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ProserpinaSarkophag.jpg",
+  "via": "Hades Persephone relief Roman sarcophagus"
+ },
+ "01-05-1": {
+  "title": "File:Pliny the Elder, Natural History, Florence, Plut. 82.4.jpg",
+  "w": 2316,
+  "h": 3275,
+  "license": "Public domain",
+  "artist": "Pliny the Elder",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Pliny_the_Elder%2C_Natural_History%2C_Florence%2C_Plut._82.4.jpg/1920px-Pliny_the_Elder%2C_Natural_History%2C_Florence%2C_Plut._82.4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pliny_the_Elder,_Natural_History,_Florence,_Plut._82.4.jpg",
+  "via": "Pliny Natural History manuscript"
+ },
+ "01-05-3": {
+  "title": "File:Roman baths, Hierapolis - panoramio.jpg",
+  "w": 2032,
+  "h": 1354,
+  "license": "CC BY 3.0",
+  "artist": "serkany",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Roman_baths%2C_Hierapolis_-_panoramio.jpg/1920px-Roman_baths%2C_Hierapolis_-_panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Roman_baths,_Hierapolis_-_panoramio.jpg",
+  "via": "Hierapolis Roman baths"
+ },
+ "01-06-0": {
+  "title": "File:Hagia Sophia Enthroned madonna with Constantine and Justinian Constantine side in 2019 2460.jpg",
+  "w": 5504,
+  "h": 8256,
+  "license": "CC BY-SA 4.0",
+  "artist": "Dosseman",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Hagia_Sophia_Enthroned_madonna_with_Constantine_and_Justinian_Constantine_side_in_2019_2460.jpg/1920px-Hagia_Sophia_Enthroned_madonna_with_Constantine_and_Justinian_Constantine_side_in_2019_2460.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Enthroned_madonna_with_Constantine_and_Justinian_Constantine_side_in_2019_2460.jpg",
+  "via": "Constantine mosaic Hagia Sophia"
+ },
+ "01-06-1": {
+  "title": "File:Hierápolis 1998 02.jpg",
+  "w": 1044,
+  "h": 707,
+  "license": "CC BY-SA 4.0",
+  "artist": "LBM1948",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Hier%C3%A1polis_1998_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hier%C3%A1polis_1998_02.jpg",
+  "via": "Hierapolis fallen columns ruins"
+ },
+ "01-06-3": {
+  "title": "File:Hierapolis Cathedral 5073.jpg",
+  "w": 4256,
+  "h": 2832,
+  "license": "CC BY-SA 4.0",
+  "artist": "Dosseman",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hierapolis_Cathedral_5073.jpg/1920px-Hierapolis_Cathedral_5073.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hierapolis_Cathedral_5073.jpg",
+  "via": "Hierapolis overgrown"
  }
 }
