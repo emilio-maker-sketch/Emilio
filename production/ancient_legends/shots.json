@@ -3495,12 +3495,12 @@
   "grade": "warm",
   "refs": [],
   "lt": [
-   "The Griffin Warrior",
-   "Pylos, about 1450 BC"
+   "Pylos",
+   "the Griffin Warrior's grave lay beside the palace"
   ],
   "at": "In 2015, at Pylos",
-  "q": "Griffin Warrior tomb Pylos",
-  "desc": "The excavated grave of the Griffin Warrior at Pylos"
+  "src": "build/photos/07-08-0.jpg",
+  "desc": "The Palace of Nestor at Pylos, beside which the Griffin Warrior's grave was found"
  },
  {
   "id": "08-00-0",

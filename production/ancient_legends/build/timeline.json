@@ -201,7 +201,7 @@
    "src": "/home/user/Emilio/production/ancient_legends/build/photos/00-02-0.jpg",
    "focus": [
     0.5,
-    0.45
+    0.4
    ],
    "move": "explore",
    "tr": [
@@ -4162,27 +4162,21 @@
   },
   {
    "type": "shot",
-   "id": "05-00-x",
-   "sid": "05-00-x",
+   "id": "05-00-1",
+   "sid": "05-00-1",
    "chapter": "05_hittites",
    "para": 0,
    "start": 1775.562,
    "dur": 26.717,
-   "kind": "still",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "",
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Medieval manuscript illustration of Uriah the Hittite",
    "beat": 0,
-   "src": "/home/user/Emilio/production/ancient_legends/build/photos/04-14-1.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/05-00-1.jpg",
    "focus": [
     0.5,
-    0.45
+    0.4
    ],
    "move": "explore",
    "tr": [
@@ -4190,7 +4184,7 @@
     0.8
    ],
    "tone": "explain",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -4552,7 +4546,7 @@
    "src": "/home/user/Emilio/production/ancient_legends/build/photos/05-05-0.jpg",
    "focus": [
     0.5,
-    0.45
+    0.4
    ],
    "lt": [
     "The treaty tablet",
@@ -6153,12 +6147,12 @@
    "line2": "MYCENAE, RICH IN GOLD",
    "chapter": "07_mycenae",
    "bg": {
-    "id": "07-12-x",
+    "id": "07-01-1",
     "grade": "neutral",
-    "desc": "",
+    "desc": "Greek vase painting of the murder of Agamemnon",
     "clip": null,
-    "clip_from": 2885.934,
-    "clip_dur": 29.145999999999997
+    "clip_from": 2591.402,
+    "clip_dur": 14.653
    }
   },
   {
@@ -7041,27 +7035,25 @@
   },
   {
    "type": "shot",
-   "id": "07-12-x",
-   "sid": "07-12-x",
+   "id": "07-12-0",
+   "sid": "07-12-0",
    "chapter": "07_mycenae",
    "para": 12,
    "start": 2885.934,
    "dur": 27.746,
-   "kind": "still",
+   "kind": "photo",
    "size": "WS",
-   "grade": "neutral",
-   "desc": "",
+   "grade": "warm",
+   "desc": "The Palace of Nestor at Pylos, beside which the Griffin Warrior's grave was found",
    "beat": 0,
-   "src": "/home/user/Emilio/production/ancient_legends/build/photos/07-11-1.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/07-08-0.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Pylos",
+    "the Griffin Warrior's grave lay beside the palace"
    ],
    "move": "dolly_out",
    "tr": [
@@ -7069,7 +7061,7 @@
     0.9
    ],
    "tone": "discovery",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {

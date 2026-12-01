@@ -111,9 +111,11 @@ def main():
         else: seen[h] = ids[0]
     # the same Commons file in another format (.tif and .jpg of one archive photo) is also a reuse
     try:
-        pk = json.load(open(os.path.join(ROOT, 'build', 'picks.json'))); pc = json.load(open(os.path.join(ROOT, 'build', 'photo_candidates.json')))
+        pk = json.load(open(os.path.join(ROOT, 'build', 'picks.json')))
+        _cf = os.path.join(ROOT, 'build', 'photo_candidates2.json'); pc = json.load(open(_cf if os.path.exists(_cf) else os.path.join(ROOT, 'build', 'photo_candidates.json')))
         base = {}
-        for sid, (k, i) in sorted(pk.items()):
+        norm_pk = {sid: (v if isinstance(v, list) else [sid, v]) for sid, v in pk.items() if v is not None}   # picks: int index or [other shot, index]
+        for sid, (k, i) in sorted(norm_pk.items()):
             if k not in pc or i >= len(pc[k]['cands']) or sid not in {x['sid'] for x in sh}: continue
             b = os.path.splitext(pc[k]['cands'][i]['title'])[0].lower()
             if b in base and base[b] != sid: fails[sid].append(f'REUSE same archive photo as {base[b]} (other file format)')

@@ -988,8 +988,12 @@
   "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
  },
  "05-00-1": {
-  "status": "REJECTED",
-  "note": "stock-site watermark (fine art america)"
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "note": "Weltchronik (Fulda Aa 88) detail: the death of Uriah"
  },
  "08-07-0": {
   "status": "VERIFIED",
@@ -1003,9 +1007,9 @@
   "status": "VERIFIED",
   "focus": [
    0.5,
-   0.45
+   0.4
   ],
-  "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
+  "note": "the second fragment of the Akkadian Kadesh treaty tablet, Istanbul"
  },
  "05-13-1": {
   "status": "VERIFIED",
@@ -1247,9 +1251,9 @@
   "status": "VERIFIED",
   "focus": [
    0.5,
-   0.45
+   0.4
   ],
-  "note": "real photograph or artwork, Wikimedia Commons; checked on the photo sheet; matches the shot description"
+  "note": "Schliemann studio photograph, HeidICON 28762"
  },
  "03-11-1": {
   "status": "VERIFIED",

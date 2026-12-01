@@ -55,4 +55,4 @@ Those tablets survived only because of a disaster. Around 1200 to 1180 BC, the M
 
 
 And the discoveries have not stopped. In 2015, at Pylos, archaeologists found the untouched grave of a warrior from around 1450 BC, buried with weapons, gold rings and more than a thousand beads. They called him the Griffin Warrior. Homer's heroes may be poetry, but the warrior lords who inspired them are coming out of the ground one by one.
-> WS | slow push | photo | warm | | The excavated grave of the Griffin Warrior at Pylos [q: Griffin Warrior tomb Pylos] {at: In 2015, at Pylos} {LT: The Griffin Warrior | Pylos, about 1450 BC}
+> WS | slow push | photo | warm | | The Palace of Nestor at Pylos, beside which the Griffin Warrior's grave was found {src: build/photos/07-08-0.jpg} {at: In 2015, at Pylos} {LT: Pylos | the Griffin Warrior's grave lay beside the palace}
