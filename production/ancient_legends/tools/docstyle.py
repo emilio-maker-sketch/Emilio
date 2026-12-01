@@ -176,7 +176,22 @@ class PunchTitle:
 class ChapterTitle:
     def __init__(self, kicker, title, big=False):
         self.k = rgba_text(kicker.upper(), F_BOLD, 30, ACCENT + (255,), track=0.32, shadow=6)
-        self.t = rgba_text(title.upper(), F_BLACK, 150 if not big else 132, (255, 255, 255, 255), track=0.01, shadow=12)
+        mk = lambda s_, px: rgba_text(s_, F_BLACK, px, (255, 255, 255, 255), track=0.01, shadow=12)
+        T = title.upper(); maxw = W - 280; base = 150 if not big else 132   # always inside the frame
+        spr = mk(T, base)
+        if spr.shape[1] > maxw:
+            px = int(base * maxw / spr.shape[1])
+            if px >= 104: spr = mk(T, px)
+            else:                                             # too long for one line: two balanced lines
+                w = T.split(); cut = min(range(1, len(w)), key=lambda i: abs(len(' '.join(w[:i])) - len(' '.join(w[i:]))))
+                l1, l2 = ' '.join(w[:cut]), ' '.join(w[cut:]); px = base
+                while px > 64 and max(mk(l1, px).shape[1], mk(l2, px).shape[1]) > maxw: px -= 4
+                a1, a2 = mk(l1, px), mk(l2, px); ww = max(a1.shape[1], a2.shape[1]); gap = -int(px * 0.12)
+                spr = np.zeros((a1.shape[0] + a2.shape[0] + gap, ww, 4), a1.dtype)
+                spr[:a1.shape[0], (ww - a1.shape[1]) // 2:(ww - a1.shape[1]) // 2 + a1.shape[1]] = a1
+                y2 = a1.shape[0] + gap; reg = spr[y2:y2 + a2.shape[0], (ww - a2.shape[1]) // 2:(ww - a2.shape[1]) // 2 + a2.shape[1]]
+                np.maximum(reg, a2, out=reg)
+        self.t = spr
     def draw(self, a, t, dur):
         k = min(sstep((t - 0.2) / 0.6), sstep((dur - t) / 0.7)); a = a * (1 - 0.38 * min(sstep(t / 0.6), sstep((dur - t) / 0.7)))
         cy = H / 2
