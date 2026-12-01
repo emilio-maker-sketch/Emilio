@@ -23,8 +23,8 @@ def main():
     NUM = {'EIGHT': 8, 'SEVEN': 7, 'SIX': 6, 'FIVE': 5, 'FOUR': 4, 'THREE': 3, 'TWO': 2, 'ONE': 1, 'TEN': 10, 'NINE': 9, 'EIGHT': 8, 'SEVEN': 7, 'SIX': 6, 'FIVE': 5, 'FOUR': 4, 'THREE': 3, 'TWO': 2, 'ONE': 1}
     for x in tl['items']:
         if x['type'] == 'card' and x.get('line1', '').startswith(('LEGEND', 'EPILOGUE')): chapters.append((x['start'], (f"#{NUM[x['line1'].split()[-1]]} " if x['line1'].startswith('LEGEND') else 'Epilogue: ') + nice_title(x['line2'])))
-    desc = ["For centuries, scholars treated these stories as myths: a cave that killed every living thing, a sunken Egyptian port, "
-            "kings buried with their horsemen, a King David who never existed, a forgotten empire, the labyrinth of Minos, golden Mycenae "
+    desc = ["For centuries, scholars treated these stories as myths: a doorway to the underworld that killed every living thing, a sunken Egyptian port, "
+            "kings buried with their horsemen, a King David many thought never existed, a forgotten empire, the labyrinth of Minos, golden Mycenae "
             "and Troy itself. Then archaeologists started digging.",
             "",
             "Eight ancient legends that turned out to be true, counting down from the Gate to Hell at Hierapolis to Troy: what the ancient "
@@ -47,10 +47,16 @@ def main():
     used = sorted({c['file'].rsplit('.', 1)[0] for c in json.load(open(os.path.join(ROOT, 'music.json')))['cues']})
     desc += ['Tracks: ' + ', '.join(f'"{u}"' for u in used if not u.startswith('Score '))]
     if any(u.startswith('Score ') for u in used): desc += ['Original score (cold open, Gate to Hell, discoveries and finale): generated for this video with vidIQ.']
-    cr = json.load(open(os.path.join(B, 'photos', 'credits.json')))
-    lines = ['IMAGE CREDITS (Wikimedia Commons; full links in the pinned comment / credits file)']; full = ['IMAGE CREDITS (Wikimedia Commons)']
+    cr = {}
     items = tl['items']; srcs = {x.get('src', '') for x in items} | {sd.get('src', '') for x in items for sd in x.get('sides', [])}
-    on_screen = {os.path.splitext(os.path.basename(s_))[0] for s_ in srcs if '/photos/' in s_}   # credit only photos that are actually in the film
+    on_screen = set()
+    for s_ in srcs:   # photos may come from this film's build or another production's (each folder has its own credits.json)
+        if '/photos/' not in s_: continue
+        d = os.path.dirname(os.path.abspath(s_)); k = os.path.splitext(os.path.basename(s_))[0]
+        cj = json.load(open(os.path.join(d, 'credits.json'))); key = os.path.relpath(d, ROOT) + ':' + k
+        if k in cj: cr[key] = cj[k]
+        on_screen.add(key)
+    lines = ['IMAGE CREDITS (Wikimedia Commons; full links in the pinned comment / credits file)']; full = ['IMAGE CREDITS (Wikimedia Commons)']
     miss = sorted(on_screen - set(cr)); assert not miss, f'photos on screen without a credit: {miss}'
     for k, c in sorted(cr.items()):
         if k not in on_screen: continue
@@ -58,7 +64,8 @@ def main():
         art = {'Unknown authorUnknown author': 'unknown'}.get(art, art)
         full.append(f"- {c['title'][5:].rsplit('.', 1)[0]} · {art} · {c['license']} · {c['page']}")
         lines.append(f"- {c['title'][5:].rsplit('.', 1)[0][:30].rstrip(' ,-(')} · {art[:22].strip()} · {c['license'].replace('Public domain', 'PD')}")
-    tail = ['', 'Maps and diagrams: made for this video with Natural Earth data (public domain); borders and positions approximate.', 'Sound effects: synthesized for this video.']
+    tail = ['', 'Maps and diagrams: made for this video with Natural Earth data (public domain); borders and positions approximate.',
+            'Satellite imagery: Sentinel-2 cloudless (https://s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0.', 'Sound effects: synthesized for this video.']
     full += tail
     short = desc + [''] + lines + tail
     if len('\n'.join(short)) >= 5000:   # YouTube limit: keep the full list in credits.txt and point to it
@@ -79,9 +86,12 @@ def main():
     # Thumbnail: the real photograph of the Mask of Agamemnon, two short lines over a dark band at the top.
     W, H = 1280, 720
     src = Image.open(os.path.join(B, 'photos', '07-04-0.jpg')).convert('RGB'); sw, sh = src.size
-    cw = sw; ch = int(cw * 9 / 16); y0 = max(0, min(sh - ch, int(sh * 0.30 - ch / 2)))
-    if ch > sh: ch = sh; cw = int(ch * 16 / 9); y0 = 0
-    th = src.crop(((sw - cw) // 2, y0, (sw - cw) // 2 + cw, y0 + ch)).resize((W, H), Image.LANCZOS)
+    from PIL import ImageFilter   # the whole mask (frame objects whole): full photo under the title, soft-edged over a blurred copy of itself
+    bg = src.crop((0, (sh - int(sw * 9 / 16)) // 2, sw, (sh + int(sw * 9 / 16)) // 2)).resize((W, H)).filter(ImageFilter.GaussianBlur(30))
+    th = ImageEnhance.Brightness(bg).enhance(0.55)
+    fh = 520; fg = src.resize((int(sw * fh / sh), fh), Image.LANCZOS)
+    fm = Image.new('L', fg.size, 0); ImageDraw.Draw(fm).rectangle([40, 40, fg.width - 40, fg.height - 1], fill=255); fm = fm.filter(ImageFilter.GaussianBlur(25))
+    th.paste(fg, ((W - fg.width) // 2, H - fh), fm)
     th = ImageEnhance.Color(ImageEnhance.Contrast(th).enhance(1.15)).enhance(1.1)
     g = Image.new('L', (W, H), 0); dg = ImageDraw.Draw(g)
     for y in range(H): dg.line([0, y, W, y], fill=int(max(0, (H * 0.45 - y) / (H * 0.45)) * 200))
