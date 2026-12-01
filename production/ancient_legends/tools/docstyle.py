@@ -152,9 +152,24 @@ class ContextCard:
 
 class PunchTitle:
     def __init__(self, text):
-        self.spr = rgba_text(text.upper(), F_BLACK, 112, (255, 255, 255, 255), track=0.02, shadow=10)
+        mk = lambda s_, px: rgba_text(s_, F_BLACK, px, (255, 255, 255, 255), track=0.02, shadow=10)
+        T = text.upper(); maxw = W - 280                      # always inside the frame, with a wide safe margin
+        spr = mk(T, 104)
+        if spr.shape[1] > maxw:
+            px = int(104 * maxw / spr.shape[1])
+            if px >= 80: spr = mk(T, px)
+            else:                                             # too long for one line: two balanced lines
+                w = T.split(); cut = min(range(1, len(w)), key=lambda i: abs(len(' '.join(w[:i])) - len(' '.join(w[i:]))))
+                l1, l2 = ' '.join(w[:cut]), ' '.join(w[cut:]); px = 96
+                while px > 56 and max(mk(l1, px).shape[1], mk(l2, px).shape[1]) > maxw: px -= 4
+                a1, a2 = mk(l1, px), mk(l2, px); ww = max(a1.shape[1], a2.shape[1]); gap = -int(px * 0.12)
+                spr = np.zeros((a1.shape[0] + a2.shape[0] + gap, ww, 4), a1.dtype)
+                spr[:a1.shape[0], (ww - a1.shape[1]) // 2:(ww - a1.shape[1]) // 2 + a1.shape[1]] = a1
+                y2 = a1.shape[0] + gap; reg = spr[y2:y2 + a2.shape[0], (ww - a2.shape[1]) // 2:(ww - a2.shape[1]) // 2 + a2.shape[1]]
+                np.maximum(reg, a2, out=reg)
+        self.spr = spr
     def draw(self, a, t, dur):
-        k = min(sstep(t / 0.4), sstep((dur - t) / 0.5)); a = a * (1 - 0.30 * k)
+        k = min(sstep(t / 0.4), sstep((dur - t) / 0.5)); a = a * (1 - 0.55 * k)
         s = 1.04 - 0.04 * sstep(t / 1.2)
         return paste(a, self.spr, W / 2 - self.spr.shape[1] * s / 2, H / 2 - self.spr.shape[0] * s / 2, k, s)
 
@@ -192,7 +207,7 @@ class LowerThird2:
         return a
 
 class Watermark:
-    def __init__(self, text='ANCIENT MYSTERIES'):
+    def __init__(self, text='ANCIENT WORLD FILES'):
         self.spr = rgba_text('◆ ' + text, F_BOLD, 22, (255, 255, 255, 170), track=0.18, shadow=4)
     def draw(self, a): return paste(a, self.spr, W - self.spr.shape[1] - 48, 40, 0.9)
 
