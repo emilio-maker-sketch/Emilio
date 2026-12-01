@@ -127,6 +127,25 @@ def main():
         for ln in open(os.path.join(B, 'placecheck.txt')):
             m = re.match(r'\d\d:\d\d (\S+): (shows .*)', ln)
             if m: fails[m.group(1)].append('SYNC ' + m.group(2))
+    # PACE (rule of 1 Dec, from Sample H): a new picture about every sentence. One still on screen longer than
+    # MAX_STILL, or a graphic longer than MAX_GFX, reads as a frozen film. Clips play near their natural speed,
+    # and one clip is not shown twice within five minutes, nor more than twice in a film.
+    MAX_STILL, MAX_GFX = 10.0, 18.0
+    for x in sh:
+        if x['kind'] in ('photo', 'still', 'detail') and not x.get('clip') and x['dur'] > MAX_STILL: fails[x['id']].append(f"PACE one still for {x['dur']:.1f} s")
+        if x['kind'] in ('map', 'diagram') and x['dur'] > MAX_GFX: fails[x['id']].append(f"PACE graphic for {x['dur']:.1f} s")
+    clipuse = collections.defaultdict(list)
+    for x in sh:
+        if not x.get('clip'): continue
+        clipuse[os.path.basename(x['clip'])].append(x)
+        try:
+            cd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', x['clip']], capture_output=True, text=True).stdout)
+            if x['dur'] > 1.5 * max(0.1, cd - (x.get('clip_in') or 0)): fails[x['id']].append(f"PACE clip stretched: {x['dur']:.1f} s from {cd - (x.get('clip_in') or 0):.1f} s of footage")
+        except ValueError: pass
+    for name, xs in clipuse.items():
+        if len(xs) > 2: fails[xs[2]['id']].append(f'REUSE clip shown {len(xs)} times ({name})')
+        for a, b_ in zip(xs, xs[1:]):
+            if b_['start'] - a['start'] < 300: fails[b_['id']].append(f"REUSE clip again after {b_['start'] - a['start']:.0f} s ({name})")
     # TECH
     for a, b_ in zip(sh, sh[1:]):
         gap0, gap1 = a['start'] + a['dur'], b_['start']

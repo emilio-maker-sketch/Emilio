@@ -90,3 +90,11 @@ Each rule exists because a mistake happened. The tools enforce the rules; the ey
 - Don't use AI clips that morph or look fake (e.g. a face appearing out of smooth sand). Prefer real photos or a believable clip.
 - Photos of objects are framed so the whole object is visible; no tight crops of seals or tablets.
 - Chapter openers: 5 s card plus 1.5 s before the narration. Never 10 s or more of music only.
+
+## Added 1 Dec (viewer feedback on Ancient Legends: "same image for 20 s", "sped-up video")
+- Match Sample H's pace: a new picture about every sentence. Sample H has a median shot of about 4 s and a maximum of about 10 s. Target a median of 4–6 s. `qc.py` fails any still over 10 s and any graphic over 18 s (PACE). The 8 s rule above was never enforced, because engine 2 films each picture as one continuous move. The pace is set in the script, by giving every sentence its own picture with an `{at:}` anchor.
+- No two pictures of the same person within a minute, even when they are different files (e.g. two portraits of Schliemann at 0:01 and 0:30).
+- Watch every clip at normal speed before use. Check what happens in the part actually shown: buildings growing, crowds rushing or morphing are rejected.
+- A clip plays at its natural speed, stretched at most 1.5 times. Show each clip at most twice in a film, and never twice within 5 minutes (`qc.py` REUSE clip).
+- Anchors inside a paragraph must follow the narration order (`tools/scriptedit.check_order`). An out-of-order anchor silently gives a shot 0 s, which then makes its neighbour a long hold.
+- Frame QC means watching motion (`tools/annot.py`, clip strips at playback rate), not only sampled stills.
