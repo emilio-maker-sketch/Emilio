@@ -234,15 +234,15 @@
    }
   ]
  },
- "01-01-1": {
+ "01-01-5": {
   "q": "Hierapolis antique pool columns",
   "cands": []
  },
- "01-02-2": {
+ "01-02-3": {
   "q": "Strabo Geographica 1587 edition title page",
   "cands": []
  },
- "01-03-0": {
+ "01-03-1": {
   "q": "Archigallus relief Capitoline",
   "cands": [
    {
@@ -256,7 +256,7 @@
    }
   ]
  },
- "01-03-1": {
+ "01-03-3": {
   "q": "Pluto Cerberus statue Heraklion",
   "cands": [
    {
@@ -303,65 +303,6 @@
     "artist": "Carole Raddato from Frankfurt, Germany",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Statue_group_of_Persephone_%28as_Isis%29_and_Pluto_%28as_Serapis%29%2C_from_the_Sanctuary_of_the_Egyptian_Gods_at_Gortyna%2C_mid-2nd_century_AD%2C_Heraklion_Archaeological_Museum_%2830305257931%29.jpg/1920px-thumbnail.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Statue_group_of_Persephone_(as_Isis)_and_Pluto_(as_Serapis),_from_the_Sanctuary_of_the_Egyptian_Gods_at_Gortyna,_mid-2nd_century_AD,_Heraklion_Archaeological_Museum_(30305257931).jpg"
-   }
-  ]
- },
- "01-04-0": {
-  "q": "Cassius Dio bust",
-  "cands": [
-   {
-    "title": "File:The remains of the Temple of Hadrian, Cyzicus (Kyzikos), the eighth wonder of the ancient world, Mysia, Turkey - 53075777364.jpg",
-    "w": 6016,
-    "h": 4016,
-    "license": "CC BY-SA 2.0",
-    "artist": "Carole Raddato",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075777364.jpg/1920px-The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075777364.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:The_remains_of_the_Temple_of_Hadrian,_Cyzicus_(Kyzikos),_the_eighth_wonder_of_the_ancient_world,_Mysia,_Turkey_-_53075777364.jpg"
-   },
-   {
-    "title": "File:The remains of the Temple of Hadrian, Cyzicus (Kyzikos), the eighth wonder of the ancient world, Mysia, Turkey - 53075581376.jpg",
-    "w": 6016,
-    "h": 4016,
-    "license": "CC BY-SA 2.0",
-    "artist": "Carole Raddato",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075581376.jpg/1920px-The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075581376.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:The_remains_of_the_Temple_of_Hadrian,_Cyzicus_(Kyzikos),_the_eighth_wonder_of_the_ancient_world,_Mysia,_Turkey_-_53075581376.jpg"
-   },
-   {
-    "title": "File:The remains of the Temple of Hadrian, Cyzicus (Kyzikos), the eighth wonder of the ancient world, Mysia, Turkey - 53075581966.jpg",
-    "w": 6016,
-    "h": 4016,
-    "license": "CC BY-SA 2.0",
-    "artist": "Carole Raddato",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075581966.jpg/1920px-The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075581966.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:The_remains_of_the_Temple_of_Hadrian,_Cyzicus_(Kyzikos),_the_eighth_wonder_of_the_ancient_world,_Mysia,_Turkey_-_53075581966.jpg"
-   },
-   {
-    "title": "File:The remains of the Temple of Hadrian, Cyzicus (Kyzikos), the eighth wonder of the ancient world, Mysia, Turkey - 53075003242.jpg",
-    "w": 6016,
-    "h": 4016,
-    "license": "CC BY-SA 2.0",
-    "artist": "Carole Raddato",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075003242.jpg/1920px-The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075003242.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:The_remains_of_the_Temple_of_Hadrian,_Cyzicus_(Kyzikos),_the_eighth_wonder_of_the_ancient_world,_Mysia,_Turkey_-_53075003242.jpg"
-   },
-   {
-    "title": "File:The remains of the Temple of Hadrian, Cyzicus (Kyzikos), the eighth wonder of the ancient world, Mysia, Turkey - 53075006952.jpg",
-    "w": 6016,
-    "h": 4016,
-    "license": "CC BY-SA 2.0",
-    "artist": "Carole Raddato",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075006952.jpg/1920px-The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075006952.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:The_remains_of_the_Temple_of_Hadrian,_Cyzicus_(Kyzikos),_the_eighth_wonder_of_the_ancient_world,_Mysia,_Turkey_-_53075006952.jpg"
-   },
-   {
-    "title": "File:The remains of the Temple of Hadrian, Cyzicus (Kyzikos), the eighth wonder of the ancient world, Mysia, Turkey - 53075775294.jpg",
-    "w": 6016,
-    "h": 4016,
-    "license": "CC BY-SA 2.0",
-    "artist": "Carole Raddato",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075775294.jpg/1920px-The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075775294.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:The_remains_of_the_Temple_of_Hadrian,_Cyzicus_(Kyzikos),_the_eighth_wonder_of_the_ancient_world,_Mysia,_Turkey_-_53075775294.jpg"
    }
   ]
  },
@@ -424,7 +365,7 @@
    }
   ]
  },
- "01-05-1": {
+ "01-05-2": {
   "q": "Hierapolis necropolis tombs",
   "cands": [
    {
@@ -483,7 +424,7 @@
    }
   ]
  },
- "01-06-0": {
+ "01-06-2": {
   "q": "Martyrium of St Philip Hierapolis",
   "cands": [
    {
@@ -542,11 +483,11 @@
    }
   ]
  },
- "01-07-1": {
+ "01-07-2": {
   "q": "Plutonium Hierapolis 2013 excavation",
   "cands": []
  },
- "01-07-2": {
+ "01-07-3": {
   "q": "Hierapolis Plutonion inscription",
   "cands": []
  },
@@ -603,11 +544,11 @@
    }
   ]
  },
- "02-01-0": {
+ "02-01-4": {
   "q": "Menelaus Helen vase painting Louvre",
   "cands": []
  },
- "02-02-1": {
+ "02-02-3": {
   "q": "Greek transport amphorae museum",
   "cands": [
    {
@@ -666,7 +607,7 @@
    }
   ]
  },
- "02-03-1": {
+ "02-03-4": {
   "q": "Osiris statue Late Period bronze",
   "cands": [
    {
@@ -784,7 +725,7 @@
    }
   ]
  },
- "02-04-2": {
+ "02-04-3": {
   "q": "Herodotus manuscript Laurentianus",
   "cands": [
    {
@@ -861,21 +802,7 @@
   "q": "Sunken Cities exhibition Thonis Heracleion",
   "cands": []
  },
- "02-09-0": {
-  "q": "Thonis-Heracleion stele Nectanebo",
-  "cands": [
-   {
-    "title": "File:Egyptian Museum 9.JPG",
-    "w": 2417,
-    "h": 1766,
-    "license": "CC BY-SA 3.0",
-    "artist": "Kristoferb",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Egyptian_Museum_9.JPG/1920px-Egyptian_Museum_9.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Egyptian_Museum_9.JPG"
-   }
-  ]
- },
- "02-09-1": {
+ "02-09-3": {
   "q": "Naukratis stele Nectanebo I",
   "cands": []
  },

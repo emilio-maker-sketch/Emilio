@@ -1,0 +1,38 @@
+import sys; sys.path.insert(0,'tools'); from scriptedit import after, before, replace, setat
+C='03_scythian_kings'
+after(C,"Scythian gold comb from the Solokha","> MS | slow push | photo | neutral | | Scythian mourners on a gold plaque [q: Scythian gold plaque Hermitage figures] {at: while his people mourned}")
+after(C,"What Herodotus described: a king embalmed","> MS | slow push | photo | neutral | | Horse skeletons excavated in a steppe royal burial [q: horse burial skeletons kurgan excavation] {at: and set them up around the mound}")
+after(C,"The Behistun inscription of Darius I","> MS | slow push | photo | neutral | | A Scythian king on a gold plaque from Kul-Oba [q: Kul-Oba Scythian king gold plaque] {at: the Scythian king Idanthyrsus}")
+after(C,"A valley in the Altai Mountains","> WS | slow push | photo | neutral | | Excavated Pazyryk burial mounds in the Ulagan valley [q: Pazyryk kurgans Ulagan] {at: Their builders were not}")
+after(C,"The preserved body of the Pazyryk chieftain","> MS | slow push | photo | neutral | | A Scythian horse bridle with gold ornaments [q: Scythian bridle gold ornaments museum] {at: Herodotus had written that}")
+after(C,"The bronze cauldron with stones from Pazyryk","> MS | slow push | photo | neutral | | Page of a Renaissance edition of Herodotus [q: Herodotus Histories 1502 Aldine edition] {at: but otherwise it was}")
+after(C,"The great royal mound of Arzhan","> MS | slow push | photo | neutral | | Horse skeletons in the burial chambers of Arzhan [q: Arzhan horse burial Tuva] {at: surrounded by retainers}")
+after(C,"Gold animal-style objects from the Arzhan 2","> CU | slow push | photo | neutral | | A gold panther plaque from Arzhan 2 [q: Arzhan panther gold] {at: buried in the seventh century}") if False else None
+after(C,"The Scythian gold pectoral from Tovsta Mohyla","> CU | slow push | photo | neutral | | Scythian gold plaque of a man and animals from daily life [q: Scythian gold plaque Hermitage animals] {at: foals and calves}")
+after(C,"Roman statue of a wounded Amazon","> MS | slow push | photo | neutral | | A Sarmatian woman warrior's grave goods in a museum [q: Sarmatian grave goods museum bow arrows] {at: whose women rode, hunted}")
+after(C,"An archaeologist's hands brushing earth from a bronze arrowhead","> MS | slow push | photo | neutral | | Scythian bronze arrowheads [q: Scythian bronze arrowheads] {at: some of them with battle wounds}")
+after(C,"Confirmed: great mounds","> WS | slow push | photo | warm | | A Scythian kurgan on the steppe at evening [q: kurgan steppe evening Ukraine] {at: But the core of the story}")
+C='04_house_of_david'
+after(C,"destruction of Jerusalem by the Babylonians","> MS | slow push | photo | neutral | | Babylonian chronicle tablet recording the capture of Jerusalem [q: Jerusalem Chronicle Babylonian tablet British Museum] {at: until the Babylonians destroyed}")
+after(C,"A Torah scroll","> CU | slow push | photo | neutral | | Medieval Hebrew manuscript of the Books of Samuel [q: Hebrew manuscript Samuel medieval] {at: with little reliable history}")
+after(C,"The flight of the prisoners to Babylon","> WS | slow push | photo | warm | | The hills of Judah after rain [q: Judean hills green winter] {at: If a king of David's time}")
+after(C,"The archaeologist Avraham Biran","> CU | slow push | photo | neutral | | Basalt stones in the wall at Tel Dan [q: Tel Dan basalt stones wall gate] {at: noticed a piece of dark basalt}")
+after(C,"The Jehu panel of the Black Obelisk","> MS | slow push | photo | neutral | | The Tel Dan stele, close view [q: Tel Dan stele close] {at: The Tel Dan stele claims}")
+after(C,"The Tel Dan stele, close view","> CU | slow push | photo | neutral | | Assyrian cuneiform inscription on the Black Obelisk [q: Black Obelisk cuneiform inscription detail] {at: Historians still argue}")
+after(C,"The Tel Dan stele from a second angle","> WS | slow push | photo | neutral | | Aramaean king relief, ninth century BC [q: Aramaean king relief Hadad] {at: in an inscription written by an enemy}")
+after(C,"The fortified site of Khirbet Qeiyafa","> MS | slow push | photo | neutral | | The Qeiyafa ostracon, an inscribed pottery sherd [q: Qeiyafa ostracon] {at: has fuelled the debate}")
+after(C,"What the stele shows","> MS | slow push | photo | neutral | | Painting of King David playing the harp [q: King David harp painting] {at: Not that David killed}")
+after(C,"Painting of King David playing the harp","> CU | slow push | photo | neutral | | The words House of David on the Tel Dan stele [q: Tel Dan stele BYTDWD House of David] {at: the kings of Judah were known}")
+after(C,"The Ophel excavations below","> CU | slow push | photo | neutral | | Ancient clay seal impressions from Jerusalem [q: bulla clay seal impression Jerusalem Iron Age] {at: a tiny clay seal impression}")
+after(C,"The Gihon spring in Jerusalem","> CU | slow push | photo | neutral | | Page of a Hebrew Bible, Second Book of Kings [q: Hebrew Bible Kings manuscript Aleppo] {at: The Bible says that he brought}")
+after(C,"The Siloam inscription in the Istanbul","> WS | slow push | photo | warm | | Water flowing through Hezekiah's Tunnel [q: Hezekiah's tunnel water walking] {at: It describes the moment}")
+C='05_hittites'
+after(C,"Hittite chariots at the Battle of Kadesh, Ramesseum","> MS | slow push | photo | neutral | | Bible illustration of an army fleeing its camp [q: Syrians flee camp Samaria Bible illustration] {at: an entire army flees}")
+after(C,"A page of an early printed Bible","> MS | slow push | photo | neutral | | Map of Canaan in a nineteenth-century Bible atlas [q: Canaan map 19th century Bible atlas] {at: must have been a small Canaanite}")
+after(C,"Hattusa, near the village of Boğazköy","> MS | slow push | photo | neutral | | Hugo Winckler, the German scholar who dug at Hattusa [q: Hugo Winckler Assyriologist] {at: the German scholar Hugo Winckler}")
+after(C,"Hugo Winckler, the German scholar","> WS | slow push | photo | neutral | | The village of Boğazköy in the early twentieth century [q: Boğazköy village photograph 1900s] {at: began digging at the ruins}")
+after(C,"Old Assyrian letters from Kültepe","> CU | slow push | photo | neutral | | Cuneiform signs on an Old Assyrian tablet, close view [q: Old Assyrian tablet cuneiform close] {at: the earliest written traces}") if False else None
+after(C,"The Hittite Empire at its height","> MS | slow push | photo | neutral | | A Hittite cuneiform letter from the royal archive [q: Hittite letter tablet Amarna] {at: Their kings wrote to the pharaohs}")
+after(C,"Rock relief of the Hittite king Muwatalli","> MS | slow push | photo | neutral | | Egyptian relief of the camp at Kadesh under attack [q: Kadesh camp relief Abu Simbel Egyptian camp] {at: and the battle ended}")
+after(C,"The reconstructed section of the walls of Hattusa","> WS | slow push | photo | warm | | Burnt ruins of a Bronze Age city, about 1180 BC [q: Ugarit ruins destruction] {at: in the same wave of destruction}")
+after(C,"A Syro-Hittite relief from Carchemish","> MS | slow push | photo | neutral | | A Syro-Hittite king's statue [q: Syro-Hittite statue king basalt] {at: and many scholars think}")
