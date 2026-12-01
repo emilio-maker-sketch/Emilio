@@ -334,7 +334,22 @@ def prep_image(key, src, crop, gkey, mode='normal', size=(SW, SH), focus=None):
     if crop:
         x0, y0, x1, y1 = crop; im = im.crop((int(x0 * w), int(y0 * h), int(x1 * w), int(y1 * h)))
         fx, fy = (fx - x0) / (x1 - x0), (fy - y0) / (y1 - y0)
-    srcw = im.size[0]
+    srcw = im.size[0]; fitted = False
+    if mode == 'normal' and size == (SW, SH) and im.size[0] / im.size[1] < 1.2:
+        fitted = True
+        # Rule (1 Dec): a tall picture (statue, painting, manuscript page, tondo) is shown whole, never cropped to a strip.
+        # It sits centred at 92% of the frame height over a blurred, darkened copy of itself that fills the frame.
+        bg, _ = cover(im, *size, 0.5, 0.5)
+        bga = cv2.GaussianBlur(np.asarray(bg, np.float32), (0, 0), 28) * 0.38
+        fh = int(size[1] * 0.92); fw = int(im.size[0] * fh / im.size[1])
+        fg = np.asarray(im.resize((fw, fh), Image.LANCZOS), np.float32)
+        x0_, y0_ = (size[0] - fw) // 2, (size[1] - fh) // 2
+        sh_ = np.zeros(bga.shape[:2], np.float32); sh_[y0_:y0_ + fh, x0_:x0_ + fw] = 1
+        sh_ = cv2.GaussianBlur(sh_, (0, 0), 18)[..., None]                  # soft shadow around the picture
+        canvas = bga * (1 - 0.55 * sh_); canvas[y0_:y0_ + fh, x0_:x0_ + fw] = fg
+        im = Image.fromarray(np.clip(canvas, 0, 255).astype(np.uint8))
+        fx, fy = (x0_ + fx * fw) / size[0], (y0_ + fy * fh) / size[1]
+        srcw = int(srcw * size[0] / fw)                                       # the whole frame is now covered by the picture's own pixels at this density
     im, (fx, fy) = cover(im, *size, min(max(fx, 0), 1), min(max(fy, 0), 1))
     a = np.asarray(im, np.float32) / 255
     a = (np.clip(grade(a, gkey), 0, 1) * 255).astype(np.uint8)
@@ -342,7 +357,7 @@ def prep_image(key, src, crop, gkey, mode='normal', size=(SW, SH), focus=None):
         a = (cv2.GaussianBlur(a, (0, 0), 16).astype(np.float32) * 0.32).astype(np.uint8); d = np.full(a.shape[:2], 0.5, np.float32)
     else:
         d = depth_of(a) if size == (SW, SH) else cv2.resize(depth_of(cv2.resize(a, (SW, SH))), size)
-    np.savez_compressed(out, img=a, depth=d.astype(np.float16), target=np.array([fx, fy], np.float32), srcw=srcw, sig=sig)
+    np.savez_compressed(out, img=a, depth=d.astype(np.float16), target=np.array([fx, fy], np.float32), srcw=srcw, sig=sig, fitted=fitted)
     return out
 
 def prep_item(it):

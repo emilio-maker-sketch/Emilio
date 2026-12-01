@@ -98,3 +98,4 @@ Each rule exists because a mistake happened. The tools enforce the rules; the ey
 - A clip plays at its natural speed, stretched at most 1.5 times. Show each clip at most twice in a film, and never twice within 5 minutes (`qc.py` REUSE clip).
 - Anchors inside a paragraph must follow the narration order (`tools/scriptedit.check_order`). An out-of-order anchor silently gives a shot 0 s, which then makes its neighbour a long hold.
 - Frame QC means watching motion (`tools/annot.py`, clip strips at playback rate), not only sampled stills.
+- Tall pictures (narrower than 1.2:1: statues, paintings, manuscript pages, tondos) are shown whole, centred at 92% of frame height over a blurred, darkened copy of themselves, with a slow straight push. They are never cropped to a widescreen strip (`edit.prep_image`, `engine2.Shot2`). Before 1 Dec, 40% of the shots in Ancient Legends were cropped this way.

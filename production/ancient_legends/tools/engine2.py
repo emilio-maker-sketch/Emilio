@@ -212,6 +212,7 @@ class Shot2:
         if k in ('still', 'vid', 'photo', 'detail', 'stat') and not it.get('clip'):
             z = np.load(os.path.join(E.PREP, it['id'].replace('#', '_') + '.npz'))
             d = it.get('desc', '').lower(); ext = bool(re.search(EXTERIOR, d))
+            self.fitted = bool(z['fitted']) if 'fitted' in z.files else False   # a tall picture shown whole over its own blurred copy
             self.plate = C.Plate(z['img'], z['depth'].astype(np.float32), z['target'], it['grade'], d, self.seed, sky_ok=ext)
             self.living = C.Living(self.plate.bg, self.plate.dn, d, it['grade'], self.plate.sky)
             self.atm = C.Atmos(self.plate, it['grade'], d, k, self.seed)
@@ -253,7 +254,9 @@ class Shot2:
         it = self.it; k = it['kind']; ts = t_abs - it['start']
         if self.plate is not None:
             mv = it['move'] if k != 'stat' else 'dolly_in'
-            cam = C.camera2(mv, lt, it['dur'], self.plate.tgt, self.seed, flat=self.plate.flat, align=self.align, pois=self.plate.pois,
+            if getattr(self, 'fitted', False):   # a whole picture stays centred: a slow straight push, no sideways travel
+                cam = C.camera2('dolly_in', lt, it['dur'], (0.5, 0.5), self.seed, flat=True)
+            else: cam = C.camera2(mv, lt, it['dur'], self.plate.tgt, self.seed, flat=self.plate.flat, align=self.align, pois=self.plate.pois,
                             shake=0.6 if (it.get('tone') == 'tension' and mv == 'explore') else 0.0)
             fr = self.plate.render(cam, sky_t=ts / 10.0, blur=cam.get('blur', 0), living=self.living, t=ts)
             fr = self.atm.apply(fr, self.plate, cam, ts, lt)
