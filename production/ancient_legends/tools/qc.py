@@ -18,6 +18,13 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); B = os.path.join(ROOT, 'build')
 sys.path.insert(0, os.path.dirname(__file__))
 
+def gfx_texts(v):   # every on-screen string in a docgfx.json map/diagram spec
+    if isinstance(v, dict):
+        for k, w in v.items():
+            if k in ('text', 'sub', 'kicker', 'title', 'label', 'caption', 'value', 'note') and isinstance(w, str) and w.strip(): yield w.strip()
+            elif isinstance(w, (dict, list)): yield from gfx_texts(w)
+    elif isinstance(v, list):
+        for w in v: yield from gfx_texts(w)
 def norm(t): return re.sub(r'[^a-z0-9 ]', '', t.lower().replace('’', "'")).split()
 
 def screen_texts(sh):
@@ -35,7 +42,10 @@ def screen_texts(sh):
         if x.get('lt'): out += [(x['id'], 'lower third', ' | '.join(x['lt']))]
         if k in ('map', 'diagram') and not x.get('beat'):
             spec = os.path.join(B, 'gfx', x.get('gfx') or x['sid'], 'spec.json')
+            dg = json.load(open(os.path.join(ROOT, 'docgfx.json'))) if os.path.exists(os.path.join(ROOT, 'docgfx.json')) else {}
+            key = os.path.basename(x.get('gfx') or x.get('src') or x['sid'])
             if os.path.exists(spec): out += [(x['id'], 'map text', t) for t in json.load(open(spec)).get('texts', [])]
+            elif key in dg: out += [(x['id'], 'map text', t) for t in dict.fromkeys(gfx_texts(dg[key]))]
             else: out.append((x['id'], 'map text', 'MISSING GRAPHIC'))
     return out
 

@@ -1,0 +1,14 @@
+{
+ "note": "Custom score. L1 cold open: track 113 s (start of decay) lands on the title at 104.2. L3 Dread: hit at track 64 s lands on 'It was a real, deadly place' (482.3), with a held silence just before. L2 Revelation: swell peak (track 80 s) on the Thonis (775.7), Tel Dan (1692.2) and Troy (3359.5) proof lines. L4 Finale: whole track ends with the film; climax under the closing lines.",
+ "until": 120.3,
+ "windows": [[418.0, 489.0], [695.0, 792.0], [1612.0, 1708.0], [3279.0, 3365.0], [3362.0, 3514.0]],
+ "cues": [
+  {"file": "Score L1 - Cold open.mp3", "start": 0.0, "end": 119.3, "gain": 0.7, "fade_in": 0.5, "fade_out": 4.0, "offset": 8.8},
+  {"file": "Score L3 - Dread.mp3", "start": 418.3, "end": 488.6, "gain": 0.72, "fade_in": 3.0, "fade_out": 3.0, "offset": 0.0},
+  {"file": "Score L2 - Revelation.mp3", "start": 695.7, "end": 790.5, "gain": 0.7, "fade_in": 3.0, "fade_out": 4.0, "offset": 0.0},
+  {"file": "Score L2 - Revelation.mp3", "start": 1612.2, "end": 1707.0, "gain": 0.7, "fade_in": 3.0, "fade_out": 4.0, "offset": 0.0},
+  {"file": "Score L2 - Revelation.mp3", "start": 3279.5, "end": 3364.0, "gain": 0.7, "fade_in": 3.0, "fade_out": 2.5, "offset": 0.0},
+  {"file": "Score L4 - Finale.mp3", "start": 3363.3, "end": 3513.3, "gain": 0.72, "fade_in": 1.5, "fade_out": 4.0, "offset": 0.0}
+ ],
+ "silence": [[480.4, 482.2]]
+}
