@@ -1624,5 +1624,21 @@
    0.5
   ],
   "note": "Walls of Troy, Hisarlik (CC BY-SA 3.0)"
+ },
+ "00-00-0": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "note": "Schliemann portrait"
+ },
+ "00-00-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.35,
+   0.42
+  ],
+  "note": "Troy view of mound (1991): the Hisarlik hill from the plain (Commons)"
  }
 }

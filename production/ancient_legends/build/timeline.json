@@ -8,24 +8,26 @@
    "chapter": "00_cold_open",
    "para": 0,
    "start": 0.0,
-   "dur": 1.159,
-   "kind": "footage",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s",
+   "dur": 2.819,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "Portrait of Heinrich Schliemann",
    "beat": 0,
-   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
+   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-01-0.jpg",
    "focus": [
     0.5,
-    0.5
+    0.45
    ],
-   "clip_in": 1.9,
-   "move": "footage",
+   "lt": [
+    "Heinrich Schliemann",
+    "1822\u20131890"
+   ],
+   "move": "rack",
    "tr": [
     "dissolve",
     0.8
    ],
-   "clip": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
    "tone": "tension",
    "anchored": false,
    "lb": 0
@@ -42,23 +44,19 @@
    "sid": "00-00-1",
    "chapter": "00_cold_open",
    "para": 0,
-   "start": 1.159,
-   "dur": 7.774,
+   "start": 2.819,
+   "dur": 6.114,
    "kind": "photo",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "Portrait of Heinrich Schliemann",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The low hill of Hisarl\u0131k rising from the plain of Troy, seen from the fields",
    "beat": 0,
-   "src": "/home/user/Emilio/production/ancient_legends/../lost_civilizations/build/photos/10-01-0.jpg",
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/00-00-0.jpg",
    "focus": [
     0.5,
-    0.45
+    0.4
    ],
-   "lt": [
-    "Heinrich Schliemann",
-    "1822\u20131890"
-   ],
-   "move": "rack",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -85,7 +83,7 @@
     0.5,
     0.5
    ],
-   "move": "dolly_in",
+   "move": "rack",
    "tr": [
     "cut",
     0.0
@@ -112,7 +110,7 @@
     0.5,
     0.45
    ],
-   "move": "rack",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0

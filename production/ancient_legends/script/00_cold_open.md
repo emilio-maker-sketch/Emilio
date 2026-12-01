@@ -1,8 +1,8 @@
 # COLD OPEN
 
 In 1868, a retired businessman climbed a low hill in north-western Turkey with a copy of Homer in his hand. Most scholars of his day were certain that the Trojan War had never happened. Troy, they said, was a story, as imaginary as the Cyclops or the Sirens.
-> WS | crane | vid | warm | | Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s {src: ../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4} {in: 1.9}
-> CU | slow push | photo | neutral | | Portrait of Heinrich Schliemann {src: ../lost_civilizations/build/photos/10-01-0.jpg} {at: a retired businessman} {LT: Heinrich Schliemann | 1822–1890}
+> CU | slow push | photo | neutral | | Portrait of Heinrich Schliemann {src: ../lost_civilizations/build/photos/10-01-0.jpg} {LT: Heinrich Schliemann | 1822–1890}
+> WS | slow push | photo | warm | | The low hill of Hisarlık rising from the plain of Troy, seen from the fields {src: build/photos/00-00-0.jpg} {at: climbed a low hill}
 > MS | slow push | photo | neutral | | Ancient Greek vase painting of a scene from the Trojan War {src: ../lost_civilizations/build/photos/10-00-0.png} {at: Most scholars}
 > WS | drift | photo | neutral | | A Greek vase painting of Odysseus and the Sirens [q: Odysseus Sirens vase British Museum] {at: as imaginary as}
 

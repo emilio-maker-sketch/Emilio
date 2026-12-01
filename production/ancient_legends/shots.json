@@ -4,20 +4,6 @@
   "chapter": "00_cold_open",
   "para": 0,
   "idx": 0,
-  "kind": "vid",
-  "size": "WS",
-  "move": "crane",
-  "grade": "warm",
-  "refs": [],
-  "clip_in": 1.9,
-  "src": "../lost_civilizations/build/motion/vidiq/v_troy_trench.mp4",
-  "desc": "Labourers digging a deep trench into a hill while a man in a dark suit watches, 1870s"
- },
- {
-  "id": "00-00-1",
-  "chapter": "00_cold_open",
-  "para": 0,
-  "idx": 1,
   "kind": "photo",
   "size": "CU",
   "move": "slow push",
@@ -27,9 +13,22 @@
    "Heinrich Schliemann",
    "1822–1890"
   ],
-  "at": "a retired businessman",
   "src": "../lost_civilizations/build/photos/10-01-0.jpg",
   "desc": "Portrait of Heinrich Schliemann"
+ },
+ {
+  "id": "00-00-1",
+  "chapter": "00_cold_open",
+  "para": 0,
+  "idx": 1,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "climbed a low hill",
+  "src": "build/photos/00-00-0.jpg",
+  "desc": "The low hill of Hisarlık rising from the plain of Troy, seen from the fields"
  },
  {
   "id": "00-00-2",

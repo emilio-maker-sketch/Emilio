@@ -1,11 +1,11 @@
 # Scene-by-scene QC report
 
-Runtime 58.6 min · 270 shots · 211/270 cuts on a sentence boundary · 21 shots failing
+Runtime 58.6 min · 270 shots · 211/270 cuts on a sentence boundary · 22 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
-| 00:00–00:01 | 00-00-0 | In 1868, a retired businessman climbed a low hill in north-western Tur | footage: Labourers digging a deep trench into a hill while a man in a | pass | pass | pass | pass | Approved |
-| 00:01–00:08 | 00-00-1 | In 1868, a retired businessman climbed a low hill in north-western Tur | photo: Portrait of Heinrich Schliemann | pass | pass | pass | pass | Approved |
+| 00:00–00:02 | 00-00-0 | In 1868, a retired businessman climbed a low hill in north-western Tur | photo: Portrait of Heinrich Schliemann | pass | pass | pass | pass | Approved |
+| 00:02–00:08 | 00-00-1 | In 1868, a retired businessman climbed a low hill in north-western Tur | photo: The low hill of Hisarlık rising from the plain of Troy, seen | pass | pass | pass | pass | Approved |
 | 00:08–00:16 | 00-00-2 | Most scholars of his day were certain that the Trojan War had never ha | photo: Ancient Greek vase painting of a scene from the Trojan War | pass | pass | pass | pass | Approved |
 | 00:16–00:21 | 00-00-3 | Troy, they said, was a story, as imaginary as the Cyclops or the Siren | photo: A Greek vase painting of Odysseus and the Sirens | pass | pass | pass | pass | Approved |
 | 00:21–00:24 | 00-01-0 | Three years later, he began to dig. | photo: Schliemann's great trench through the mound at Troy | pass | pass | pass | pass | Approved |
@@ -173,7 +173,7 @@ Runtime 58.6 min · 270 shots · 211/270 cuts on a sentence boundary · 21 shots
 | 36:49–36:57 | 06-01-0 | The Greek historian Thucydides, who was usually sceptical of legends,  | photo: Bust of Thucydides | pass | pass | pass | pass | Approved |
 | 36:57–37:09 | 06-01-1 | The Greek historian Thucydides, who was usually sceptical of legends,  | still: Bronze Age Minoan merchant ships with oars and a single squa | pass | pass | pass | pass | Approved |
 | 37:09–37:24 | 06-02-0 | In 1878, a Cretan merchant with a passion for antiquities, Minos Kalok | photo: Giant storage jars, pithoi, at Knossos | pass | pass | pass | pass | Approved |
-| 37:24–37:31 | 06-02-1 | Heinrich Schliemann, fresh from Troy and Mycenae, tried to buy the sit | photo: Portrait of Heinrich Schliemann | pass | pass | pass | pass | FIX: REUSE same image as 00-00-1 |
+| 37:24–37:31 | 06-02-1 | Heinrich Schliemann, fresh from Troy and Mycenae, tried to buy the sit | photo: Portrait of Heinrich Schliemann | pass | pass | pass | pass | FIX: REUSE same image as 00-00-0 |
 | 37:31–37:40 | 06-02-2 | It was a wealthy Englishman, Arthur Evans, who finally bought the land | photo: Bust of Arthur Evans at Knossos | pass | pass | pass | pass | Approved |
 | 37:40–37:57 | 06-03-0 | The hill itself turned out to be one of the oldest inhabited places in | photo: The palace of Knossos and the hills of central Crete | pass | pass | pass | pass | Approved |
 | 37:57–38:06 | 06-04-0 | Within weeks, his workmen were uncovering a building unlike anything k | footage: A great Bronze Age palace complex of several storeys with re | pass | pass | pass | pass | Approved |
@@ -235,8 +235,8 @@ Runtime 58.6 min · 270 shots · 211/270 cuts on a sentence boundary · 21 shots
 | 49:16–49:20 | 08-01-1 | And even if there had once been a Troy, where was it? | map: The Troad, at the entrance to the Dardanelles, north-western | pass | pass | pass | pass | Approved |
 | 49:20–49:40 | 08-02-0 | It had not always been so. | photo: Bust of Alexander the Great | pass | pass | pass | pass | Approved |
 | 49:40–49:52 | 08-02-1 | The Romans, who believed they were descended from the Trojan prince Ae | photo: The Roman odeon at Troy | pass | pass | pass | pass | Approved |
-| 49:52–50:10 | 08-03-0 | One man who believed it was real was not Schliemann but an Englishman, | photo: The mound of Hisarlık, site of Troy | pass | pass | pass | pass | Approved |
-| 50:10–50:18 | 08-03-1 | In 1868, he met Schliemann and persuaded him. | photo: Portrait of Heinrich Schliemann | pass | pass | pass | pass | FIX: REUSE same image as 00-00-1 |
+| 49:52–50:10 | 08-03-0 | One man who believed it was real was not Schliemann but an Englishman, | photo: The mound of Hisarlık, site of Troy | pass | pass | pass | pass | FIX: REUSE same picture as 00-00-1 (different file) |
+| 50:10–50:18 | 08-03-1 | In 1868, he met Schliemann and persuaded him. | photo: Portrait of Heinrich Schliemann | pass | pass | pass | pass | FIX: REUSE same image as 00-00-0 |
 | 50:18–50:27 | 08-04-0 | From 1871, Schliemann attacked the hill with dozens of workmen, cuttin | footage: Labourers digging a deep trench into a hill while a man in a | pass | pass | pass | pass | Approved |
 | 50:27–50:40 | 08-04-1 | He found city after city, built one on top of another, at least nine m | diagram: The layers of Troy, from Troy I, about 3000 BC, to Troy IX,  | pass | pass | pass | pass | Approved |
 | 50:40–50:47 | 08-04-2 | He called it the Treasure of Priam, and photographed his wife Sophia w | photo: Sophia Schliemann wearing the jewels of Priam's Treasure | pass | pass | pass | pass | Approved |
