@@ -15,7 +15,7 @@ def thumb_url(c):
     ext = '.jpg' if m[3].lower().endswith(('.tif', '.tiff', '.pdf', '.webp')) else ('.png' if m[3].lower().endswith('.svg') else '')
     return f'https://thumb.wikimedia.org/wikipedia/commons/thumb/{m[1]}/{m[2]}/{m[3]}/{px}px-{m[3]}' + ext
 OUT = os.path.join(ROOT, 'build', 'photos'); os.makedirs(OUT, exist_ok=True)
-cand = json.load(open(os.path.join(ROOT, 'build', 'photo_candidates.json'))); picks = json.load(open(os.path.join(ROOT, 'build', 'picks.json')))
+_cf = os.path.join(ROOT, 'build', 'photo_candidates2.json'); cand = json.load(open(_cf if os.path.exists(_cf) else os.path.join(ROOT, 'build', 'photo_candidates.json'))); picks = json.load(open(os.path.join(ROOT, 'build', 'picks.json')))
 cf = os.path.join(OUT, 'credits.json'); cr = json.load(open(cf)) if os.path.exists(cf) else {}
 for sid, i in picks.items():
     if i is None or sid in cr and any(os.path.exists(os.path.join(OUT, sid + e)) for e in ('.jpg', '.png')): continue

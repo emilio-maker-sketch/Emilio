@@ -1148,14 +1148,15 @@
   "chapter": "02_thonis_heracleion",
   "para": 14,
   "idx": 0,
-  "kind": "photo",
-  "size": "MS",
+  "kind": "vid",
+  "size": "WS",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "sea",
   "refs": [],
   "at": "The work is far from finished",
-  "q": "Thonis-Heracleion objects exhibition",
-  "desc": "Objects raised from Thonis-Heracleion on display in a museum exhibition"
+  "clip_in": 5.0,
+  "src": "build/motion/clip_diver.mp4",
+  "desc": "A diver with a torch swimming slowly over the sandy seabed towards the dark outline of a fallen stone wall"
  },
  {
   "id": "03-00-0",
@@ -2289,12 +2290,12 @@
   "grade": "neutral",
   "refs": [],
   "lt": [
-   "Treaty replica",
-   "United Nations, New York"
+   "The treaty tablet",
+   "Hittite copy · Istanbul Archaeology Museums"
   ],
   "at": "A replica of the treaty",
   "q": "Kadesh treaty replica United Nations",
-  "desc": "The replica of the Treaty of Kadesh at the United Nations headquarters"
+  "desc": "The clay tablet of the Treaty of Kadesh, Hittite copy"
  },
  {
   "id": "05-06-0",
@@ -3717,11 +3718,11 @@
   "refs": [],
   "lt": [
    "The so-called Treasure of Priam",
-   "Pushkin Museum, Moscow"
+   "gold from Troy II"
   ],
   "at": "Only in the 1990s",
   "q": "Priam's Treasure Pushkin Museum gold",
-  "desc": "Gold jewellery of Priam's Treasure in the Pushkin Museum, Moscow"
+  "desc": "A gold bracelet from Priam's Treasure"
  },
  {
   "id": "08-06-0",

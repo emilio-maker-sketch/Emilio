@@ -25,7 +25,7 @@ Some of them were written in Akkadian, the diplomatic language of the age, and t
 > EWS | slow push | vid | dusk | | A great Bronze Age Hittite capital of massive stone walls, towers and temples on rocky hills {src: ../lost_civilizations/build/gen/z_09-05-0.png} {at: The city was Hattusa}
 
 The archive brought the Hittite kings back to life. There were royal annals, laws, prayers and letters. There was even correspondence between the Hittite queen Puduhepa and the court of Ramesses, arranging for a Hittite princess to marry the pharaoh. A replica of the treaty tablet now hangs at the headquarters of the United Nations in New York, as one of the oldest known peace treaties in the world.
-> MS | slow push | photo | neutral | | The replica of the Treaty of Kadesh at the United Nations headquarters [q: Kadesh treaty replica United Nations] {at: A replica of the treaty} {LT: Treaty replica | United Nations, New York}
+> MS | slow push | photo | neutral | | The clay tablet of the Treaty of Kadesh, Hittite copy [q: Kadesh treaty replica United Nations] {at: A replica of the treaty} {LT: The treaty tablet | Hittite copy · Istanbul Archaeology Museums}
 
 Most of the tablets, though, were in an unknown language. In 1915, the Czech scholar Bedřich Hrozný cracked it, and discovered that it was Indo-European, related to Greek, Latin and English. One of the first sentences he worked out read: now you will eat bread, and drink water.
 > CU | slow push | photo | neutral | | Bedřich Hrozný, Czech orientalist {src: ../lost_civilizations/build/photos/09-04-0.jpg} {at: In 1915} {LT: Bedřich Hrozný | 1879–1952}

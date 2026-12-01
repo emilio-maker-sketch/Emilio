@@ -10,9 +10,16 @@ cands = json.load(open(os.path.join(B, 'photo_candidates2.json')))
 picks = json.load(open(os.path.join(B, 'picks.json'))) if os.path.exists(os.path.join(B, 'picks.json')) else {}
 TD = os.path.join(B, 'cand_thumbs'); os.makedirs(TD, exist_ok=True); SD = os.path.join(B, 'cand_sheets'); os.makedirs(SD, exist_ok=True)
 FD = '/home/user/Emilio/production/assets/fonts/'; f1 = ImageFont.truetype(FD + 'Inter-SemiBold.otf', 17); f2 = ImageFont.truetype(FD + 'Inter-Regular.otf', 13)
+def thumb_url(c):
+    u = c['url'].replace('//upload.wikimedia.org/', '//thumb.wikimedia.org/')
+    if '/thumb/' in u: return u
+    m = re.match(r'https://thumb\.wikimedia\.org/wikipedia/commons/(\w)/(\w\w)/([^/]+)$', u)
+    if not m: return c['url']
+    ext = '.jpg' if m[3].lower().endswith(('.tif', '.tiff', '.pdf', '.webp')) else ('.png' if m[3].lower().endswith('.svg') else '')
+    return f'https://thumb.wikimedia.org/wikipedia/commons/thumb/{m[1]}/{m[2]}/{m[3]}/330px-{m[3]}' + ext
 def thumb(c, path):
     if os.path.exists(path): return True
-    u = re.sub(r'/\d+px-', '/330px-', c['url']) if '/thumb/' in c['url'] else c['url']
+    u = re.sub(r'/\d+px-', '/330px-', thumb_url(dict(c, w=330)))   # thumbnail server only: the original-file server throttles us
     for i in range(6):
         try:
             r = requests.get(u, headers=C.UA, timeout=40)

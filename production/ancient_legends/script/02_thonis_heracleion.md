@@ -62,4 +62,4 @@ Did Paris and Helen ever land there? That we cannot know, and no inscription wil
 
 
 The work is far from finished. After more than two decades of diving, the excavators say that only a small part of the drowned city has been explored. Canopus, its neighbour, was found nearby too. Much of what Herodotus saw is still lying under the sand of the bay.
-> MS | slow push | photo | neutral | | Objects raised from Thonis-Heracleion on display in a museum exhibition [q: Thonis-Heracleion objects exhibition] {at: The work is far from finished}
+> WS | slow push | vid | sea | | A diver with a torch swimming slowly over the sandy seabed towards the dark outline of a fallen stone wall {src: build/motion/clip_diver.mp4} {in: 5} {at: The work is far from finished}
