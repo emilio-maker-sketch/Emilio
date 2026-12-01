@@ -1250,10 +1250,10 @@
  "00-02-0": {
   "status": "VERIFIED",
   "focus": [
-   0.5,
-   0.4
+   0.45,
+   0.55
   ],
-  "note": "Schliemann studio photograph, HeidICON 28762"
+  "note": "Former parsonage at Ankershagen, now Heinrich Schliemann Museum (Commons)"
  },
  "03-11-1": {
   "status": "VERIFIED",
@@ -1592,5 +1592,37 @@
    0.45
   ],
   "note": "checked on candidate sheet; matches shot and caption"
+ },
+ "00-02-1": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "note": "Daguerreotype, California gold miners with a long tom, 1850s (PD)"
+ },
+ "00-02-2": {
+  "status": "VERIFIED",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "note": "François de Nomé, Burning of Troy with the Flight of Aeneas and Anchises, Nationalmuseum (PD); Wooden Horse visible"
+ },
+ "00-02-3": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "note": "Letter from Schliemann, Athens, 3 Dec 1874 (PD)"
+ },
+ "00-02-4": {
+  "status": "VERIFIED",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "note": "Walls of Troy, Hisarlik (CC BY-SA 3.0)"
  }
 }

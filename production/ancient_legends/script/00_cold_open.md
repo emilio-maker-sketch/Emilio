@@ -11,7 +11,11 @@ Three years later, he began to dig. And what he found changed the way we read th
 > EWS | slow push | vid | gold | | A Late Bronze Age citadel with sloping stone walls and towers on a low hill above a plain and a wide bay, around 1250 BC {src: ../lost_civilizations/build/gen/z_10-03-0.png} {at: And what he found}
 
 He was a self-made man from a poor German family, who had grown rich in trade and in the Californian gold rush, and who claimed that he had dreamed of finding Troy ever since he was a boy. Many of the stories he told about himself were exaggerated, some were invented. But the ruins he found were real.
-> CU | slow push | photo | neutral | | Portrait of Heinrich Schliemann in later life [q: Heinrich Schliemann photograph 1880s] {at: He was a self-made man}
+> WS | slow push | photo | warm | | The former parsonage at Ankershagen, where Schliemann grew up, today the Heinrich Schliemann Museum {src: build/photos/00-02-0.jpg} {at: He was a self-made man} {LT: Ankershagen, Germany | Schliemann's childhood home}
+> MS | slow push | photo | neutral | | Daguerreotype of California gold miners with a long tom sluice, 1850s {src: build/photos/00-02-1.jpg} {at: who had grown rich} {LT: California gold miners | 1850s}
+> WS | drift | photo | neutral | | Painting of the burning of Troy, with the Wooden Horse and Aeneas carrying his father from the city, by François de Nomé {src: build/photos/00-02-2.jpg} {at: and who claimed}
+> CU | scan | photo | neutral | | A handwritten letter by Heinrich Schliemann from Athens, 1874 {src: build/photos/00-02-3.jpg} {at: Many of the stories} {LT: Letter by Schliemann | Athens, 1874}
+> WS | slow push | photo | warm | | The stone walls of Troy at Hisarlık today {src: build/photos/00-02-4.jpg} {at: But the ruins he found}
 
 Again and again, stories that educated people had dismissed as myth, legend or pious invention turned out to have something real beneath them. A palace that matched the home of King Minos. An empire known only from a few lines of the Bible. A city that slid beneath the sea. And a cave the Romans called a gateway to the underworld, which really did kill whatever walked inside.
 > MS | slow push | photo | neutral | | Ancient Greek vase painting of Theseus killing the Minotaur {src: ../lost_civilizations/build/photos/07-00-0.jpg} {at: Again and again}

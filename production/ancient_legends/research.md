@@ -4,6 +4,7 @@ Every factual statement in the narration and on screen, with its source. "Debate
 
 ## Cold open
 - Schliemann visited Hisarlık in 1868 and began digging in 1871. Source: D. Traill, *Schliemann of Troy* (1995); S. Allen, *Finding the Walls of Troy* (1999).
+- Schliemann (b. 1822) grew up in the parsonage at Ankershagen, Mecklenburg, where his father was pastor (now the Heinrich Schliemann Museum); the family was poor after the father lost his post. He made his fortune as a merchant (indigo, Crimean War supplies) and by gold-dust banking in Sacramento during the California gold rush, 1851–52. His claim of a boyhood dream of Troy (from a picture book of burning Troy) is doubted. Source: Traill (1995); Allen (1999).
 - He came from a poor German family and made his money in trade and in the California gold-rush years (a bank in Sacramento). He claimed a childhood dream of Troy, a claim historians doubt. Source: Traill (1995).
 
 ## 8. The Gate to Hell (Hierapolis)

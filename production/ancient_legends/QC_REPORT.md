@@ -1,6 +1,6 @@
 # Scene-by-scene QC report
 
-Runtime 58.6 min · 266 shots · 209/266 cuts on a sentence boundary · 21 shots failing
+Runtime 58.6 min · 270 shots · 211/270 cuts on a sentence boundary · 21 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
@@ -10,7 +10,11 @@ Runtime 58.6 min · 266 shots · 209/266 cuts on a sentence boundary · 21 shots
 | 00:16–00:21 | 00-00-3 | Troy, they said, was a story, as imaginary as the Cyclops or the Siren | photo: A Greek vase painting of Odysseus and the Sirens | pass | pass | pass | pass | Approved |
 | 00:21–00:24 | 00-01-0 | Three years later, he began to dig. | photo: Schliemann's great trench through the mound at Troy | pass | pass | pass | pass | Approved |
 | 00:24–00:29 | 00-01-1 | And what he found changed the way we read the ancient world. | vid: A Late Bronze Age citadel with sloping stone walls and tower | pass | pass | pass | pass | Approved |
-| 00:29–00:52 | 00-02-0 | He was a self-made man from a poor German family, who had grown rich i | photo: Portrait of Heinrich Schliemann in later life | pass | pass | pass | pass | Approved |
+| 00:29–00:33 | 00-02-0 | He was a self-made man from a poor German family, who had grown rich i | photo: The former parsonage at Ankershagen, where Schliemann grew u | pass | pass | pass | pass | Approved |
+| 00:33–00:37 | 00-02-1 | He was a self-made man from a poor German family, who had grown rich i | photo: Daguerreotype of California gold miners with a long tom slui | pass | pass | pass | pass | Approved |
+| 00:37–00:42 | 00-02-2 | He was a self-made man from a poor German family, who had grown rich i | photo: Painting of the burning of Troy, with the Wooden Horse and A | pass | pass | pass | pass | Approved |
+| 00:42–00:48 | 00-02-3 | Many of the stories he told about himself were exaggerated, some were  | photo: A handwritten letter by Heinrich Schliemann from Athens, 187 | pass | pass | pass | pass | Approved |
+| 00:48–00:52 | 00-02-4 | But the ruins he found were real. | photo: The stone walls of Troy at Hisarlık today | pass | pass | pass | pass | Approved |
 | 00:52–01:02 | 00-03-0 | Again and again, stories that educated people had dismissed as myth, l | photo: Ancient Greek vase painting of Theseus killing the Minotaur | pass | pass | pass | pass | Approved |
 | 01:02–01:05 | 00-03-1 | A palace that matched the home of King Minos. | photo: The palace of Knossos with its reconstructed north entrance | pass | pass | pass | pass | Approved |
 | 01:05–01:09 | 00-03-2 | An empire known only from a few lines of the Bible. | photo: The Lion Gate at Hattusa | pass | pass | pass | pass | Approved |

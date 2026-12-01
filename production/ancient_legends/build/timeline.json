@@ -192,18 +192,22 @@
    "chapter": "00_cold_open",
    "para": 2,
    "start": 29.957,
-   "dur": 22.266,
+   "dur": 3.703,
    "kind": "photo",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "Portrait of Heinrich Schliemann in later life",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The former parsonage at Ankershagen, where Schliemann grew up, today the Heinrich Schliemann Museum",
    "beat": 0,
    "src": "/home/user/Emilio/production/ancient_legends/build/photos/00-02-0.jpg",
    "focus": [
-    0.5,
-    0.4
+    0.45,
+    0.55
    ],
-   "move": "explore",
+   "lt": [
+    "Ankershagen, Germany",
+    "Schliemann's childhood home"
+   ],
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -217,6 +221,122 @@
    "start": 30.557,
    "wav": "/home/user/Emilio/production/ancient_legends/build/narration/00_cold_open/02.wav",
    "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-02-1",
+   "sid": "00-02-1",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 33.66,
+   "dur": 3.996,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Daguerreotype of California gold miners with a long tom sluice, 1850s",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/00-02-1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "California gold miners",
+    "1850s"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-2",
+   "sid": "00-02-2",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 37.656,
+   "dur": 5.278,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Painting of the burning of Troy, with the Wooden Horse and Aeneas carrying his father from the city, by Fran\u00e7ois de Nom\u00e9",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/00-02-2.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-3",
+   "sid": "00-02-3",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 42.934,
+   "dur": 5.489,
+   "kind": "photo",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "A handwritten letter by Heinrich Schliemann from Athens, 1874",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/00-02-3.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "lt": [
+    "Letter by Schliemann",
+    "Athens, 1874"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-4",
+   "sid": "00-02-4",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 48.423,
+   "dur": 3.8,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The stone walls of Troy at Hisarl\u0131k today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/ancient_legends/build/photos/00-02-4.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
