@@ -256,7 +256,7 @@
    }
   ]
  },
- "01-03-3": {
+ "01-03-2": {
   "q": "Pluto Cerberus statue Heraklion",
   "cands": [
    {
@@ -607,7 +607,7 @@
    }
   ]
  },
- "02-03-4": {
+ "02-03-5": {
   "q": "Osiris statue Late Period bronze",
   "cands": [
    {
@@ -797,10 +797,6 @@
     "page": "https://commons.wikimedia.org/wiki/File:Nelson_coming_on_deck_at_the_battle_of_the_Nile,_1_August_1798_RMG_BHC0514.tiff"
    }
   ]
- },
- "02-08-1": {
-  "q": "Sunken Cities exhibition Thonis Heracleion",
-  "cands": []
  },
  "02-09-3": {
   "q": "Naukratis stele Nectanebo I",
