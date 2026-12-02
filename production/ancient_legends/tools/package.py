@@ -85,7 +85,7 @@ def main():
     shutil.copy(os.path.join(B, 'captions.srt'), os.path.join(OUT, 'captions_en.srt'))
     # Thumbnail: the real photograph of the Mask of Agamemnon, two short lines over a dark band at the top.
     W, H = 1280, 720
-    src = Image.open(os.path.join(B, 'photos', '07-04-0.jpg')).convert('RGB'); sw, sh = src.size
+    src = Image.open(os.path.join(B, 'photos', 'ref_07-04-2.jpg')).convert('RGB'); sw, sh = src.size   # the Mask of Agamemnon (stable name: shot ids move when the script changes)
     from PIL import ImageFilter   # the whole mask (frame objects whole): full photo under the title, soft-edged over a blurred copy of itself
     bg = src.crop((0, (sh - int(sw * 9 / 16)) // 2, sw, (sh + int(sw * 9 / 16)) // 2)).resize((W, H)).filter(ImageFilter.GaussianBlur(30))
     th = ImageEnhance.Brightness(bg).enhance(0.55)
