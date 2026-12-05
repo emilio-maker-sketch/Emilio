@@ -1,5 +1,37 @@
-{"rule": "max 60 credits per day per provider (UTC days)", "higgsfield": [
- {"date": "2026-12-05", "what": "video analysis of reference 2 (Miyako)", "credits": 19.6},
- {"date": "2026-12-05", "what": "16 Soul Cinema stills", "credits": 1.92},
- {"date": "2026-12-05", "what": "7 Hailuo 2.3 Fast i2v clips (6 s, 768p)", "credits": 28}],
- "vidiq": [{"date": "2026-12-05", "what": "transcript of reference 2", "credits": 5}]}
+{
+ "rule": "max 60 credits per day per provider (UTC days)",
+ "higgsfield": [
+  {
+   "date": "2026-12-05",
+   "what": "video analysis of reference 2 (Miyako)",
+   "credits": 19.6
+  },
+  {
+   "date": "2026-12-05",
+   "what": "16 Soul Cinema stills",
+   "credits": 1.92
+  },
+  {
+   "date": "2026-12-05",
+   "what": "7 Hailuo 2.3 Fast i2v clips (6 s, 768p)",
+   "credits": 28
+  },
+  {
+   "date": "2026-12-05",
+   "what": "2 Hailuo 2.3 Fast clips",
+   "credits": 8
+  },
+  {
+   "date": "2026-12-05",
+   "what": "15 Soul Cinema stills",
+   "credits": 1.8
+  }
+ ],
+ "vidiq": [
+  {
+   "date": "2026-12-05",
+   "what": "transcript of reference 2",
+   "credits": 5
+  }
+ ]
+}

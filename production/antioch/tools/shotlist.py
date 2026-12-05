@@ -9,6 +9,8 @@ import os, re, json, sys
 from script_parse import chapters, load_bible, ROOT
 
 LT_RE = re.compile(r'\{LT:\s*([^|}]+)\|\s*([^}]+)\}')
+STAMP_RE = re.compile(r'\{STAMP:\s*([^|}]+)\|\s*([^}]+)\}')   # place | time stamp, top left (Documentario style)
+QUOTE_RE = re.compile(r'\{QUOTE:\s*([^|}]+)\|\s*([^}]+)\}')   # quotation | source, over the picture
 Q_RE = re.compile(r'\[q:\s*([^\]]+)\]')
 Z_RE = re.compile(r'\{z:\s*([^}]+)\}')
 AT_RE = re.compile(r'\{at:\s*([^}]+)\}')   # the shot starts on these spoken words
@@ -38,6 +40,10 @@ def main():
                 d = s['desc']; x = {'id': sid, 'chapter': ch['id'], 'para': pi, 'idx': si, **{k: s[k] for k in ('kind', 'size', 'move', 'grade', 'refs')}}
                 m = LT_RE.search(d)
                 if m: x['lt'] = [m.group(1).strip(), m.group(2).strip()]; d = LT_RE.sub('', d).strip()
+                m = STAMP_RE.search(d)
+                if m: x['stamp'] = [m.group(1).strip(), m.group(2).strip()]; d = STAMP_RE.sub('', d).strip()
+                m = QUOTE_RE.search(d)
+                if m: x['quote'] = [m.group(1).strip(), m.group(2).strip()]; d = QUOTE_RE.sub('', d).strip()
                 m = AT_RE.search(d)
                 if m: x['at'] = m.group(1).strip(); d = AT_RE.sub('', d).strip()
                 m = IN_RE.search(d)

@@ -1,0 +1,1376 @@
+{
+ "duration": 238.34999999999994,
+ "items": [
+  {
+   "type": "shot",
+   "id": "00-00-0",
+   "sid": "00-00-0",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 0.0,
+   "dur": 6.49,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "dawn",
+   "desc": "Aerial dawn glide over Roman Antioch on the river Orontes under Mount Silpius, winter, smoke from roofs",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_aerial_dawn.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_aerial_dawn.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 0.6,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/00_cold_open/00.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-00-1",
+   "sid": "00-00-1",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 6.49,
+   "dur": 4.014,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Crowded colonnaded main street of Roman Antioch in the morning, citizens in tunics and cloaks",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_street_crowd.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_street_crowd.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-01-0",
+   "sid": "00-01-0",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 10.504,
+   "dur": 3.754,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Marble bust of the emperor Trajan",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_trajan.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Trajan",
+    "Roman emperor, AD 98\u2013117"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 11.104,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/00_cold_open/01.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-01-1",
+   "sid": "00-01-1",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 14.258,
+   "dur": 2.153,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "Roman Empire and Parthia, AD 115, Antioch marked as Trajan's base",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/g_parthia115.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/g_parthia115.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-01-2",
+   "sid": "00-01-2",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 16.411,
+   "dur": 2.199,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Roman legionaries in segmented armour marching four abreast down a colonnaded street, townspeople stepping aside",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_legion.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_legion.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-01-3",
+   "sid": "00-01-3",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 18.61,
+   "dur": 5.988,
+   "kind": "footage",
+   "size": "MS",
+   "grade": "warm",
+   "desc": "Envoys in travelling cloaks dismounting at a city gate, officials greeting them",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_envoys.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_envoys.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-01-4",
+   "sid": "00-01-4",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 24.598,
+   "dur": 1.908,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "A Roman magistrate on a raised tribunal in a crowded basilica hall hearing a lawsuit, litigants and advocates in togas",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_lawsuit.png",
+   "crop": [
+    0.0,
+    0.25,
+    0.62,
+    0.87
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-01-5",
+   "sid": "00-01-5",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 26.506,
+   "dur": 3.099,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Merchants unloading amphorae from river boats at a stone quay on the Orontes",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_quay.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-0",
+   "sid": "00-02-0",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 29.605,
+   "dur": 4.934,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "night",
+   "desc": "The sleeping city under a night sky, a few lamps glowing in windows",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_night_city.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_night_city.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 30.205,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/00_cold_open/02.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-02-1",
+   "sid": "00-02-1",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 34.539,
+   "dur": 4.323,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "night",
+   "desc": "An oil lamp on a table; its flame starts to tremble and dust drifts down from the roof beams",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_lamp.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_lamp.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-2",
+   "sid": "00-02-2",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 38.862,
+   "dur": 3.191,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "night",
+   "desc": "A clay cup of water on a wooden shelf, rings trembling on the surface",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_cup.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_cup.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-0",
+   "sid": "00-03-0",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 42.053,
+   "dur": 2.279,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "night",
+   "desc": "High wide view: a colonnaded avenue of the night city collapsing, roofs caving in, dust rising",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_collapse_wide.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_collapse_wide.mp4",
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 42.653,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/00_cold_open/03.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-03-1",
+   "sid": "00-03-1",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 44.332,
+   "dur": 3.88,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "A row of columns toppling into a street at night, roof tiles sliding",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_columns.mp4",
+   "crop": [
+    0.25,
+    0.1,
+    1.0,
+    0.85
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_columns.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-2",
+   "sid": "00-03-2",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 48.212,
+   "dur": 2.604,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "A cypress tree tearing out of the ground at a garden wall, roots and earth lifting",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_tree.mp4",
+   "crop": [
+    0.0,
+    0.0,
+    0.85,
+    0.85
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_tree.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-3",
+   "sid": "00-03-3",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 50.816,
+   "dur": 3.056,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "People in tunics thrown to the ground in a dark square as the paving buckles",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_people.mp4",
+   "crop": [
+    0.3,
+    0.3,
+    1.0,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_people.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-4",
+   "sid": "00-03-4",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 53.872,
+   "dur": 6.739,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "A street filled with thick grey dust lit by a single torch, shapes barely visible",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_dust.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_dust.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-04-0",
+   "sid": "00-04-0",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 60.611,
+   "dur": 4.332,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "A cracked villa wall at night, a shuttered window bursting open as plaster falls",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_villa.mp4",
+   "crop": [
+    0.0,
+    0.2,
+    0.55,
+    0.75
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_villa.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 61.211,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/00_cold_open/04.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-04-1",
+   "sid": "00-04-1",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 64.943,
+   "dur": 4.08,
+   "kind": "footage",
+   "size": "MS",
+   "grade": "night",
+   "desc": "A man in a dark cloak climbing out through a window into a courtyard full of dust, seen from behind",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_window.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_window.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-04-2",
+   "sid": "00-04-2",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 69.023,
+   "dur": 6.93,
+   "kind": "still",
+   "size": "WS",
+   "grade": "ash",
+   "desc": "Collapsed roof timbers and broken masonry in a grand Roman house, dust settling, first grey light",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_rubble.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Marcus Pedo Vergilianus",
+    "consul, AD 115"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-05-0",
+   "sid": "00-05-0",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 75.953,
+   "dur": 3.769,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "ash",
+   "desc": "Grey dawn over the ruined city, dust hanging in the air, Mount Silpius behind",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_ash_dawn.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_ash_dawn.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 76.553,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/00_cold_open/05.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-05-1",
+   "sid": "00-05-1",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 79.722,
+   "dur": 5.321,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "ash",
+   "desc": "Tents and campfires on the sand of a great Roman circus, soldiers on guard, grey morning",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_circus_camp.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_circus_camp.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-05-2",
+   "sid": "00-05-2",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 85.043,
+   "dur": 3.376,
+   "kind": "still",
+   "size": "CU",
+   "grade": "ash",
+   "desc": "A dusty hand among broken stones and timbers, a faint shaft of light through the gaps",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_trapped.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-05-3",
+   "sid": "00-05-3",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 88.419,
+   "dur": 4.739,
+   "kind": "still",
+   "size": "CU",
+   "grade": "ash",
+   "desc": "An extinguished clay oil lamp lying in grey dust among broken roof tiles, cold light",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_deadlamp.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-06-0",
+   "sid": "00-06-0",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 93.158,
+   "dur": 6.043,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Late Roman floor mosaic from Antioch, Hatay Archaeology Museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_mosaic1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 93.758,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/00_cold_open/06.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-06-1",
+   "sid": "00-06-1",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 99.201,
+   "dur": 6.187,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "Sixth-century Antioch at morning, churches and colonnades, crowds in festival clothes",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_526_city.mp4",
+   "crop": [
+    0.0,
+    0.2,
+    0.8,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_526_city.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-06-2",
+   "sid": "00-06-2",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 105.388,
+   "dur": 2.131,
+   "kind": "still",
+   "size": "WS",
+   "grade": "ash",
+   "desc": "A late Roman basilica with a timber roof collapsing in daylight, dust bursting through its colonnade",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_526_collapse.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-06-3",
+   "sid": "00-06-3",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 107.519,
+   "dur": 5.054,
+   "kind": "footage",
+   "size": "GFX",
+   "grade": "map",
+   "desc": "\"c. 250,000 dead\" counter on black",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/g_count250k.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/g_count250k.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-07-0",
+   "sid": "00-07-0",
+   "chapter": "00_cold_open",
+   "para": 7,
+   "start": 112.573,
+   "dur": 7.273,
+   "kind": "footage",
+   "size": "GFX",
+   "grade": "map",
+   "desc": "Timeline of Antioch's disasters drawing on as each is named: 115, 526, 528, 540, 542, 2023",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/g_timeline_disasters.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/g_timeline_disasters.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 113.173,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/00_cold_open/07.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-07-1",
+   "sid": "00-07-1",
+   "chapter": "00_cold_open",
+   "para": 7,
+   "start": 119.846,
+   "dur": 6.577,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Collapsed buildings in Antakya after the earthquake of 6 February 2023",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_antakya2023a.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Antakya, Turkey",
+    "February 2023"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-08-0",
+   "sid": "00-08-0",
+   "chapter": "00_cold_open",
+   "para": 8,
+   "start": 126.423,
+   "dur": 8.819,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "dusk",
+   "desc": "Antakya on the Orontes below Mount Habib-i Neccar, the ancient Mount Silpius",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_antakya_view.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 127.023,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/00_cold_open/08.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "title",
+   "start": 135.242,
+   "dur": 7.5,
+   "chapter": "00_cold_open",
+   "bg": {
+    "id": "00-07-0",
+    "grade": "map",
+    "desc": "Timeline of Antioch's disasters drawing on as each is named: 115, 526, 528, 540, 542, 2023",
+    "clip": "/home/user/Emilio/production/antioch/build/motion/g_timeline_disasters.mp4",
+    "clip_from": 112.573,
+    "clip_dur": 8.373
+   }
+  },
+  {
+   "type": "card",
+   "start": 142.742,
+   "dur": 5.0,
+   "line1": "CHAPTER 1",
+   "line2": "THE FAIR CROWN OF THE ORIENT",
+   "chapter": "01_crown",
+   "bg": {
+    "id": "01-07-x",
+    "grade": "warm",
+    "desc": "",
+    "clip": null,
+    "clip_from": 229.411,
+    "clip_dur": 10.339
+   }
+  },
+  {
+   "type": "shot",
+   "id": "01-00-0",
+   "sid": "01-00-0",
+   "chapter": "01_crown",
+   "para": 0,
+   "start": 147.342,
+   "dur": 12.199,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "dawn",
+   "desc": "Sunrise over the empty green plain of the Orontes below a long mountain ridge, 300 BC, no buildings",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_founding_dawn.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_founding_dawn.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 148.842,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/00.wav",
+   "chapter": "01_crown"
+  },
+  {
+   "type": "shot",
+   "id": "01-01-0",
+   "sid": "01-01-0",
+   "chapter": "01_crown",
+   "para": 1,
+   "start": 159.541,
+   "dur": 4.908,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Bronze bust of Seleucus I Nicator from the Villa of the Papyri, Naples",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_seleucus.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Seleucus I",
+    "founder of Antioch"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 160.141,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/01.wav",
+   "chapter": "01_crown"
+  },
+  {
+   "type": "shot",
+   "id": "01-01-1",
+   "sid": "01-01-1",
+   "chapter": "01_crown",
+   "para": 1,
+   "start": 164.449,
+   "dur": 7.72,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The Seleucid kingdom about 300 BC, from Syria to the borders of India",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/g_seleucid300.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/g_seleucid300.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-02-0",
+   "sid": "01-02-0",
+   "chapter": "01_crown",
+   "para": 2,
+   "start": 172.169,
+   "dur": 6.255,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "A Macedonian king in a purple cloak and diadem at a stone altar with smoke rising, priests beside him, at dawn",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_sacrifice.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_sacrifice.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 172.769,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/02.wav",
+   "chapter": "01_crown"
+  },
+  {
+   "type": "shot",
+   "id": "01-02-1",
+   "sid": "01-02-1",
+   "chapter": "01_crown",
+   "para": 2,
+   "start": 178.424,
+   "dur": 8.558,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "dawn",
+   "desc": "An eagle soaring low over the Orontes plain toward the mountain",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_eagle.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_eagle.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-03-0",
+   "sid": "01-03-0",
+   "chapter": "01_crown",
+   "para": 3,
+   "start": 186.982,
+   "dur": 9.443,
+   "kind": "footage",
+   "size": "GFX",
+   "grade": "map",
+   "desc": "Plan of Antioch: the Orontes, the island, Mount Silpius and the grid of streets",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/g_antioch_plan.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/g_antioch_plan.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 187.582,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/03.wav",
+   "chapter": "01_crown"
+  },
+  {
+   "type": "shot",
+   "id": "01-03-1",
+   "sid": "01-03-1",
+   "chapter": "01_crown",
+   "para": 3,
+   "start": 196.425,
+   "dur": 3.709,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Houses on the slope of Mount Silpius above Antakya",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_silpius.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Antakya",
+    "from the slopes of Mount Silpius"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-04-0",
+   "sid": "01-04-0",
+   "chapter": "01_crown",
+   "para": 4,
+   "start": 200.134,
+   "dur": 6.603,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "The Roman province of Syria, 64 BC, Antioch its capital",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/g_syria64.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/g_syria64.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 200.734,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/04.wav",
+   "chapter": "01_crown"
+  },
+  {
+   "type": "shot",
+   "id": "01-04-1",
+   "sid": "01-04-1",
+   "chapter": "01_crown",
+   "para": 4,
+   "start": 206.737,
+   "dur": 5.672,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "warm",
+   "desc": "Aerial over Roman Antioch at midday: temples on the slope, red-tiled roofs, a long colonnaded avenue, the river with an island",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_roman_aerial.mp4",
+   "crop": [
+    0.0,
+    0.32,
+    0.68,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_roman_aerial.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-05-0",
+   "sid": "01-05-0",
+   "chapter": "01_crown",
+   "para": 5,
+   "start": 212.409,
+   "dur": 8.904,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Low tracking shot along a paved Roman colonnaded avenue with shops behind the columns, morning sun",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_colonnade_track.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Herod the Great",
+    "king of Judaea, 37\u20134 BC"
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_colonnade_track.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 213.009,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/05.wav",
+   "chapter": "01_crown"
+  },
+  {
+   "type": "shot",
+   "id": "01-06-0",
+   "sid": "01-06-0",
+   "chapter": "01_crown",
+   "para": 6,
+   "start": 221.313,
+   "dur": 8.098,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "The cave church of Saint Peter cut into the mountainside at Antakya",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_stpeter.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Cave church of St Peter, Antakya",
+    "its fa\u00e7ade was rebuilt in later centuries"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 221.913,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/06.wav",
+   "chapter": "01_crown"
+  },
+  {
+   "type": "shot",
+   "id": "01-07-x",
+   "sid": "01-07-x",
+   "chapter": "01_crown",
+   "para": 7,
+   "start": 229.411,
+   "dur": 8.939,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_stpeter.jpg",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 230.011,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/07.wav",
+   "chapter": "01_crown"
+  }
+ ],
+ "engine": 2
+}

@@ -221,6 +221,36 @@ class LowerThird2:
         a = paste(a, self.n, x + 14, y, k); a = paste(a, self.r, x + 22, y + 62, k)
         return a
 
+class Stamp:
+    """Place and time stamp, top left: small amber kicker with a thin rule, the date in white, typed on (Documentario style)."""
+    def __init__(self, place, when):
+        self.k = rgba_text(place.upper(), F_SEMI, 24, ACCENT + (255,), track=0.22, shadow=4)
+        self.when = when.upper()
+        self.full = rgba_text(self.when, F_BOLD, 44, (255, 255, 255, 255), track=0.06, shadow=6)
+    def draw(self, a, t, dur=5.2):
+        if t < 0 or t > dur: return a
+        k = min(sstep(t / 0.4), sstep((dur - t) / 0.5)); x, y = 96, 92
+        a[:260, :1100] *= (1 - 0.35 * k * np.clip(1 - np.mgrid[0:260, 0:1100][1] / 1100, 0, 1)[..., None] * np.clip(1 - np.mgrid[0:260, 0:1100][0] / 260, 0, 1)[..., None])
+        a = paste(a, self.k, x, y, k)
+        rl = int(60 + 220 * sstep((t - 0.1) / 0.6)); cv2.line(a, (x, y + 40), (x + rl, y + 40), ACCENT, 2, cv2.LINE_AA)
+        n = max(0, min(len(self.when), int((t - 0.35) / 0.045)))   # typed on, letter by letter
+        if n:
+            frac = n / len(self.when); w = int(self.full.shape[1] * frac) if n < len(self.when) else self.full.shape[1]
+            a = paste(a, self.full[:, :max(1, w)], x, y + 54, k)
+        return a
+
+class QuoteCard:
+    """A short quotation over the picture: large serif-free white text, centred low, with its source line."""
+    def __init__(self, q, src):
+        self.q = rgba_text(q, F_BOLD, 64, (255, 255, 255, 255), shadow=10); self.s = rgba_text(src.upper(), F_SEMI, 24, ACCENT + (255,), track=0.18, shadow=5)
+    def draw(self, a, t, dur):
+        if t < 0.4: return a
+        k = min(sstep((t - 0.4) / 0.7), sstep((dur - t) / 0.5)); y = H * 0.62
+        yy = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]; a *= (1 - 0.45 * k * np.clip((yy - 0.4) / 0.6, 0, 1))
+        a = paste(a, self.q, W / 2 - self.q.shape[1] / 2, y + 16 * (1 - k), k)
+        a = paste(a, self.s, W / 2 - self.s.shape[1] / 2, y + self.q.shape[0] + 18, k)
+        return a
+
 class Watermark:
     def __init__(self, text='ANCIENT WORLD FILES'):
         self.spr = rgba_text('◆ ' + text, F_BOLD, 22, (255, 255, 255, 170), track=0.18, shadow=4)

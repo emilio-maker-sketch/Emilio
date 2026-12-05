@@ -1,0 +1,228 @@
+{
+ "c_aerial_dawn": {
+  "status": "VERIFIED",
+  "note": "checked by eye (stills sheet + motion strip)"
+ },
+ "c_street_crowd": {
+  "status": "VERIFIED",
+  "note": "checked by eye (stills sheet + motion strip)"
+ },
+ "ref_trajan": {
+  "status": "VERIFIED",
+  "note": "real photograph (Wikimedia Commons); title and content confirm the subject"
+ },
+ "g_parthia115": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_legion": {
+  "status": "VERIFIED",
+  "note": "checked by eye (stills sheet + motion strip)"
+ },
+ "c_envoys": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_quay": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_night_city": {
+  "status": "VERIFIED",
+  "note": "checked by eye (stills sheet + motion strip)"
+ },
+ "c_lamp": {
+  "status": "VERIFIED",
+  "note": "checked by eye (stills sheet + motion strip); ends dark after ~4.2 s, use the first 4 s"
+ },
+ "c_cup": {
+  "status": "VERIFIED",
+  "note": "checked by eye (stills sheet + motion strip)"
+ },
+ "c_collapse_wide": {
+  "status": "VERIFIED",
+  "note": "checked by eye (stills sheet + motion strip)"
+ },
+ "c_columns": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery; crop removes a torch pole that reads as a street lamp",
+  "crop": [
+   0.25,
+   0.1,
+   1.0,
+   0.85
+  ]
+ },
+ "c_tree": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery; crop removes an agave (New World plant)",
+  "crop": [
+   0.0,
+   0.0,
+   0.85,
+   0.85
+  ]
+ },
+ "c_people": {
+  "status": "VERIFIED",
+  "note": "fountain splash morphs: cropped to the falling people (checked in motion)",
+  "crop": [
+   0.3,
+   0.3,
+   1.0,
+   1.0
+  ]
+ },
+ "c_dust": {
+  "status": "VERIFIED",
+  "note": "checked in motion"
+ },
+ "c_villa": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery; crop removes louvred shutters (post-medieval)",
+  "crop": [
+   0.0,
+   0.2,
+   0.55,
+   0.75
+  ]
+ },
+ "c_window": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_rubble": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_ash_dawn": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_circus_camp": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_trapped": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "ref_mosaic1": {
+  "status": "VERIFIED",
+  "note": "real photograph (Wikimedia Commons); title and content confirm the subject"
+ },
+ "c_526_city": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery; crop removes a tower that reads as a church bell tower",
+  "crop": [
+   0.0,
+   0.2,
+   0.8,
+   1.0
+  ]
+ },
+ "g_count250k": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "g_timeline_disasters": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_burning": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "ref_antakya2023a": {
+  "status": "VERIFIED",
+  "note": "real photograph (Wikimedia Commons); title and content confirm the subject"
+ },
+ "ref_antakya_view": {
+  "status": "VERIFIED",
+  "note": "real photograph (Wikimedia Commons); title and content confirm the subject"
+ },
+ "c_founding_dawn": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "ref_seleucus": {
+  "status": "VERIFIED",
+  "note": "real photograph (Wikimedia Commons); title and content confirm the subject"
+ },
+ "g_seleucid300": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_sacrifice": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_eagle": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "g_antioch_plan": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "ref_silpius": {
+  "status": "VERIFIED",
+  "note": "real photograph (Wikimedia Commons); title and content confirm the subject"
+ },
+ "g_syria64": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_roman_aerial": {
+  "status": "VERIFIED",
+  "crop": [
+   0.0,
+   0.32,
+   0.68,
+   1.0
+  ],
+  "note": "crop removes a modern bridge and a car-park-like area"
+ },
+ "c_colonnade_track": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "ref_stpeter": {
+  "status": "VERIFIED",
+  "note": "real photograph (Wikimedia Commons), St Peter cave church, Antakya"
+ },
+ "c_golden": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_lawsuit": {
+  "status": "VERIFIED",
+  "note": "checked by eye at 700 px; recheck at full size after render; crop removes a codex/lectern and a round window",
+  "crop": [
+   0.0,
+   0.25,
+   0.62,
+   0.87
+  ]
+ },
+ "s_526_collapse": {
+  "status": "VERIFIED",
+  "note": "checked by eye at 700 px; recheck at full size after render"
+ },
+ "s_quay": {
+  "status": "VERIFIED",
+  "note": "checked by eye"
+ },
+ "s_rubble": {
+  "status": "VERIFIED",
+  "note": "checked by eye"
+ },
+ "s_trapped": {
+  "status": "VERIFIED",
+  "note": "checked by eye"
+ },
+ "s_deadlamp": {
+  "status": "VERIFIED",
+  "note": "checked by eye"
+ }
+}

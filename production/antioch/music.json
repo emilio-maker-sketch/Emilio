@@ -1,0 +1,322 @@
+{
+ "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0; original score cues generated for this channel",
+ "cues": [
+  {
+   "file": "Lightless Dawn.mp3",
+   "start": 0,
+   "end": 31.5,
+   "gain": 0.55,
+   "fade_in": 3,
+   "fade_out": 3,
+   "offset": 0
+  },
+  {
+   "file": "Long Note One.mp3",
+   "start": 29.0,
+   "end": 42.4,
+   "gain": 0.6,
+   "fade_in": 3,
+   "fade_out": 0.4,
+   "offset": 0
+  },
+  {
+   "file": "Dark Times.mp3",
+   "start": 59.8,
+   "end": 77.5,
+   "gain": 0.55,
+   "fade_in": 2.5,
+   "fade_out": 3,
+   "offset": 0
+  },
+  {
+   "file": "Anguish.mp3",
+   "start": 75.5,
+   "end": 95.5,
+   "gain": 0.6,
+   "fade_in": 3,
+   "fade_out": 3,
+   "offset": 0
+  },
+  {
+   "file": "Eternal Hope.mp3",
+   "start": 92.5,
+   "end": 105.6,
+   "gain": 0.5,
+   "fade_in": 2.5,
+   "fade_out": 0.4,
+   "offset": 30
+  },
+  {
+   "file": "Score L3 - Dread.mp3",
+   "start": 111.8,
+   "end": 128.5,
+   "gain": 0.65,
+   "fade_in": 1.5,
+   "fade_out": 3,
+   "offset": 0
+  },
+  {
+   "file": "Score L1 - Cold open.mp3",
+   "start": 126.0,
+   "end": 150.6,
+   "gain": 0.7,
+   "fade_in": 3,
+   "fade_out": 2.5,
+   "offset": 60
+  },
+  {
+   "file": "Echoes of Time v2.mp3",
+   "start": 150.6,
+   "end": 208.0,
+   "gain": 0.55,
+   "fade_in": 3,
+   "fade_out": 3,
+   "offset": 0
+  },
+  {
+   "file": "Dreams Become Real.mp3",
+   "start": 205.0,
+   "end": 246.0,
+   "gain": 0.55,
+   "fade_in": 3,
+   "fade_out": 4,
+   "offset": 0
+  }
+ ],
+ "sfx": [
+  {
+   "file": "crowd.wav",
+   "start": 6.5,
+   "gain": 0.16,
+   "end": 29.6
+  },
+  {
+   "file": "march.wav",
+   "start": 16.4,
+   "gain": 0.35,
+   "end": 18.9
+  },
+  {
+   "file": "waves.wav",
+   "start": 26.5,
+   "gain": 0.1,
+   "end": 29.6
+  },
+  {
+   "file": "night.wav",
+   "start": 29.6,
+   "gain": 0.3,
+   "end": 42.1
+  },
+  {
+   "file": "heartbeat.wav",
+   "start": 34.5,
+   "gain": 0.22,
+   "end": 42.1
+  },
+  {
+   "file": "riser.wav",
+   "start": 36.2,
+   "gain": 0.35,
+   "hit": true
+  },
+  {
+   "file": "sub.wav",
+   "start": 41.95,
+   "gain": 0.9,
+   "hit": true
+  },
+  {
+   "file": "impact.wav",
+   "start": 42.1,
+   "gain": 0.8,
+   "hit": true
+  },
+  {
+   "file": "rumble.wav",
+   "start": 42.1,
+   "gain": 0.55,
+   "end": 60.6
+  },
+  {
+   "file": "boom.wav",
+   "start": 44.3,
+   "gain": 0.6,
+   "hit": true
+  },
+  {
+   "file": "stone.wav",
+   "start": 45.0,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "thud.wav",
+   "start": 48.4,
+   "gain": 0.6,
+   "hit": true
+  },
+  {
+   "file": "stone.wav",
+   "start": 51.0,
+   "gain": 0.45,
+   "hit": true
+  },
+  {
+   "file": "wind.wav",
+   "start": 53.9,
+   "gain": 0.22,
+   "end": 60.6
+  },
+  {
+   "file": "stone.wav",
+   "start": 61.0,
+   "gain": 0.4,
+   "hit": true
+  },
+  {
+   "file": "room.wav",
+   "start": 60.6,
+   "gain": 0.15,
+   "end": 76.0
+  },
+  {
+   "file": "wind.wav",
+   "start": 76.0,
+   "gain": 0.25,
+   "end": 93.2
+  },
+  {
+   "file": "fire.wav",
+   "start": 79.7,
+   "gain": 0.1,
+   "end": 85.0
+  },
+  {
+   "file": "crowd.wav",
+   "start": 99.2,
+   "gain": 0.18,
+   "end": 105.4
+  },
+  {
+   "file": "impact.wav",
+   "start": 105.4,
+   "gain": 0.8,
+   "hit": true
+  },
+  {
+   "file": "rumble.wav",
+   "start": 105.4,
+   "gain": 0.4,
+   "end": 107.6
+  },
+  {
+   "file": "sub.wav",
+   "start": 107.6,
+   "gain": 0.7,
+   "hit": true
+  },
+  {
+   "file": "tick.wav",
+   "start": 113.0,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "tick.wav",
+   "start": 113.5,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "flare.wav",
+   "start": 115.8,
+   "gain": 0.4,
+   "hit": true
+  },
+  {
+   "file": "tick.wav",
+   "start": 118.6,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "impact.wav",
+   "start": 119.6,
+   "gain": 0.45,
+   "hit": true
+  },
+  {
+   "file": "wind.wav",
+   "start": 119.8,
+   "gain": 0.2,
+   "end": 126.4
+  },
+  {
+   "file": "swell.wav",
+   "start": 132.4,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "impact.wav",
+   "start": 135.2,
+   "gain": 0.85,
+   "hit": true
+  },
+  {
+   "file": "sting.wav",
+   "start": 150.2,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "wind.wav",
+   "start": 154.8,
+   "gain": 0.12,
+   "end": 167.0
+  },
+  {
+   "file": "whoosh.wav",
+   "start": 171.7,
+   "gain": 0.35,
+   "hit": true
+  },
+  {
+   "file": "fire.wav",
+   "start": 179.7,
+   "gain": 0.08,
+   "end": 185.9
+  },
+  {
+   "file": "whoosh.wav",
+   "start": 194.3,
+   "gain": 0.3,
+   "hit": true
+  },
+  {
+   "file": "whoosh.wav",
+   "start": 207.4,
+   "gain": 0.3,
+   "hit": true
+  },
+  {
+   "file": "crowd.wav",
+   "start": 219.9,
+   "gain": 0.1,
+   "end": 228.8
+  }
+ ],
+ "ducks": [
+  [
+   42.1,
+   59.8,
+   0.0
+  ],
+  [
+   107.5,
+   111.8,
+   0.0
+  ]
+ ]
+}

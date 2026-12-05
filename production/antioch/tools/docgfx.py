@@ -189,8 +189,10 @@ class MapPro:
                         pts = np.array([P(x, y) for x, y in ln], np.int32)
                         cv2.polylines(img8, [pts], False, (78, 150, 222), 7, cv2.LINE_AA)
             Image.fromarray(img8).save(cache, quality=94)
+            Image.fromarray((np.clip(m, 0, 1) * 255).astype(np.uint8)).save(cache + '.land.png')
             json.dump({'proj': [P.lon0, P.lat1, P.cos, P.s, P.ox, P.oy]}, open(cache + '.json', 'w'))
         self.img = np.asarray(Image.open(cache).convert('RGB')); pr = json.load(open(cache + '.json'))['proj']
+        self.land = np.asarray(Image.open(cache + '.land.png'), np.float32) / 255 if os.path.exists(cache + '.land.png') else None
         self.proj = lambda lon, lat: (pr[4] + (lon - pr[0]) * pr[2] * pr[3], pr[5] + (pr[1] - lat) * pr[3])
         self.hd = header(spec['header'].get('kicker', ''), spec['header']['title']) if spec.get('header') else None
         self.regions = [(R, D.rgba_text(R['text'].upper(), D.F_BOLD, R.get('size', 40), (255, 255, 255, 235), track=0.32, shadow=7), self.proj(R['lon'], R['lat']))
@@ -246,17 +248,22 @@ class MapPro:
             x, y = scr(q)
             if not (spr.shape[1] / 2 + 20 < x < W - spr.shape[1] / 2 - 20 and 60 < y < H - 90): continue   # never a name cut by the frame edge
             a = D.paste(a, spr, x - spr.shape[1] / 2, y - spr.shape[0] / 2, 0.92 * k, 0.94 + 0.06 * k)
+        lw_ = cv2.warpAffine(self.land, M, (W, H), flags=cv2.INTER_LINEAR) if (self.land is not None and self.areas) else None   # territory is land: fills and edges stop at the coast
         for A, pts, spr, lq in self.areas:          # an extent fades in: soft fill, a dashed amber edge, its name
             k = sstep((t - tm(A, self.times, 0.5)) / 0.9)
             if k <= 0: continue
             sp = np.array([scr(q) for q in pts], np.float32); col = np.array(A.get('color', ACC), np.float32)
             m = np.zeros((H, W), np.float32); cv2.fillPoly(m, [sp.astype(np.int32)], 1.0, cv2.LINE_AA)
-            m = cv2.GaussianBlur(m, (0, 0), 3); a = a * (1 - m[..., None] * 0.30 * k) + col * m[..., None] * 0.30 * k
+            m = cv2.GaussianBlur(m, (0, 0), 3)
+            if lw_ is not None: m = m * lw_
+            a = a * (1 - m[..., None] * 0.34 * k) + col * m[..., None] * 0.34 * k
             ring = np.vstack([sp, sp[:1]]); cum = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(ring, axis=0).T))])
             lay = np.zeros((H, W), np.uint8)
             for i in range(len(ring) - 1):
                 if cum[i] <= cum[-1] * k: cv2.line(lay, tuple(map(int, ring[i])), tuple(map(int, ring[i + 1])), 255, 3, cv2.LINE_AA)
-            mm = lay.astype(np.float32)[..., None] / 255 * 0.9; a = a * (1 - mm) + col * mm
+            mm = lay.astype(np.float32) / 255 * 0.9
+            if lw_ is not None: mm = mm * np.clip(lw_ * 1.5, 0, 1)
+            mm = mm[..., None]; a = a * (1 - mm) + col * mm
             if spr is not None:
                 x, y = scr(lq) if lq is not None else sp.mean(0)
                 a = D.paste(a, spr, x - spr.shape[1] / 2, y - spr.shape[0] / 2, 0.95 * sstep((t - tm(A, self.times, 0.5) - 0.5) / 0.6))

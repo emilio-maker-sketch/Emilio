@@ -133,6 +133,9 @@ def plan(_=None):
     tl, caps, t = [], [], 0.0; title_done = False; last_src = None; prev = None; prev_move = None; prev_img = None
     for ch in order:
         n = narr[ch]; title = n['title']; ch_start = True
+        if any(s['chapter'] == ch and s['para'] == 0 and s['kind'] == 'card' and s['desc'].strip() == 'TITLE' for s in shots):
+            tl.append({'type': 'title', 'start': t, 'dur': 7.5, 'chapter': ch}); t += 7.5; prev = None; title_done = True   # cold open, black, title, then chapter one
+            shots = [s for s in shots if not (s['chapter'] == ch and s['para'] == 0 and s['kind'] == 'card' and s['desc'].strip() == 'TITLE')]
         if not ch.startswith('00'):
             num, name = title.split(':', 1)
             tl.append({'type': 'card', 'start': t, 'dur': CARD, 'line1': num.strip(), 'line2': name.strip(), 'chapter': ch}); t += CARD - 0.4
