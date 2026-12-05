@@ -1,0 +1,104 @@
+{
+ "id": "01_crown",
+ "title": "THE FAIR CROWN OF THE ORIENT",
+ "paras": [
+  {
+   "wav": "build/narration/01_crown/00.wav",
+   "dur": 9.299,
+   "sentences": [
+    {
+     "text": "According to the chronicler John Malalas, Antioch was founded at sunrise, on the twenty-second of May, in the year 300 BC.",
+     "start": 0.0,
+     "end": 9.299
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_crown/01.wav",
+   "dur": 10.628,
+   "sentences": [
+    {
+     "text": "Its founder was Seleucus, one of the generals of Alexander the Great, who had fought his way to a kingdom that stretched from the Mediterranean to the borders of India.",
+     "start": 0.0,
+     "end": 10.628
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_crown/02.wav",
+   "dur": 12.813,
+   "sentences": [
+    {
+     "text": "Legend said that an eagle chose the spot.",
+     "start": 0.0,
+     "end": 2.886
+    },
+    {
+     "text": "Seleucus offered a sacrifice to Zeus, and an eagle snatched the meat from the altar and carried it away.",
+     "start": 3.266,
+     "end": 10.132
+    },
+    {
+     "text": "Where it dropped it, he built his city.",
+     "start": 10.512,
+     "end": 12.813
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_crown/03.wav",
+   "dur": 11.152,
+   "sentences": [
+    {
+     "text": "He named it after his father, Antiochus, and laid it out like Alexandria, on a grid of straight streets, between the river Orontes and the slopes of Mount Silpius.",
+     "start": 0.0,
+     "end": 11.152
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_crown/04.wav",
+   "dur": 10.275,
+   "sentences": [
+    {
+     "text": "When Rome took Syria in 64 BC, Antioch became the seat of the Roman governor of Syria, and the base from which emperors fought their eastern wars.",
+     "start": 0.0,
+     "end": 10.275
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_crown/05.wav",
+   "dur": 6.904,
+   "sentences": [
+    {
+     "text": "Herod, the king of Judaea, paved its long main street with polished stone and lined it with colonnades.",
+     "start": 0.0,
+     "end": 6.904
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_crown/06.wav",
+   "dur": 6.098,
+   "sentences": [
+    {
+     "text": "And it was in Antioch, the Bible says, that the followers of Jesus were first called Christians.",
+     "start": 0.0,
+     "end": 6.098
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_crown/07.wav",
+   "dur": 6.939,
+   "sentences": [
+    {
+     "text": "A Roman soldier and historian, Ammianus Marcellinus, called it the fair crown of the Orient.",
+     "start": 0.0,
+     "end": 6.939
+    }
+   ]
+  }
+ ]
+}

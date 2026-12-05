@@ -87,3 +87,11 @@ production/ancient_legends/build/prep/
 production/ancient_legends/build/framecheck/
 production/ancient_legends/build/*.mp4
 production/ancient_legends/build/flatmaps/*.jpg
+production/antioch/build/gen/
+production/antioch/build/motion/
+production/antioch/build/narration/**/*.wav
+production/antioch/build/audio/
+production/antioch/build/photos/*.jpg
+production/antioch/build/photos/*.png
+production/antioch/build/*.log
+production/antioch/build/prep/
