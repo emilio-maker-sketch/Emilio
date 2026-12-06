@@ -1,0 +1,154 @@
+{{Short description|Eastern Mediterranean natural disaster}}
+{{Infobox earthquake
+| name = 365 Crete earthquake
+| pre_1900 = yes
+| local_date = {{Start date text|21 July 365}}
+| local_time = Sunrise
+| map2 = {{Location map+ | Mediterranean
+| places =
+{{Location map~|Mediterranean|lat=41.01|long=28.96|label=Constantinople|label_size=100|position=top|mark=Green pog.svg}}
+{{Location map~|Mediterranean|lat=32.9|long=13.19|label=Tripoli|position=left|label_size=100|mark=Green pog.svg}}
+{{Location map~|Mediterranean|lat=31.198|long=29.9192|label=Alexandria|label_size=100|mark=Green pog.svg}}
+{{Location map~|Mediterranean|lat=35.0|long=23.0|mark=Bullseye1.png|marksize=40}}
+ | width= 250
+ | float=right
+ | caption=
+ | relief=yes}}
+| magnitude = {{M|w|link=y}} 8.5+<ref name="Stiros_2010">{{cite journal|last=Stiros|first=S. C.|year=2010|title=The 8.5+ magnitude, AD365 earthquake in Crete: Coastal uplift, topography changes, archaeological and historical signature|journal=Quaternary International|volume=216|issue=1–2|pages=54–63|doi=10.1016/j.quaint.2009.05.005|bibcode = 2010QuInt.216...54S }}</ref>
+| depth = 
+| location = near [[Crete]]<br/>{{Coord|35.0|23.0|display=inline,title}}<ref name="NGDC">{{cite journal|url=https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/95|title=Comments for the Significant Earthquake|website=National Centers for Environmental Information|year=1972 |publisher=NOAA National Centers for Environmental Information |access-date=29 March 2022|doi=10.7289/V5TD9V7K |author1=National Geophysical Data Center }}</ref>
+| fault = ''Unknown'' ([[Hellenic subduction zone|HSZ]])
+| tsunami = Yes
+| max_intensity = {{MMI|XI}}<ref name=NGDC/>
+| casualties = "Many thousands"<ref name=NGDC/><ref name="Ammianus Marcellinus, 26.10.15-19"/>
+| areas_affected = [[Mediterranean Basin]]
+}}
+
+The '''365 Crete earthquake''' occurred at about sunrise on 21 July 365 in the Eastern [[Mediterranean]],<ref>[https://earthquake.usgs.gov/learning/today/his_07_21.php Today in Earthquake History<!-- Bot generated title -->] {{webarchive|url=https://web.archive.org/web/20070325085617/http://earthquake.usgs.gov/learning/today/his_07_21.php |date=2007-03-25 }}</ref><ref name="Stiros 2001, 545">{{harnvb|Stiros|2001|p=545}}</ref> with an assumed epicentre near [[Crete]].<ref>{{harnvb|Stiros|2001|p=546, fig. 1}}</ref> Geologists today estimate the [[submarine earthquake|undersea earthquake]] to have been a [[Moment magnitude scale|moment magnitude]] 8.5 or higher.<ref name="Stiros 2001, 545"/> It caused widespread destruction in the central and southern [[Diocese of Macedonia]] (modern [[Greece]]), [[Africa (Roman province)|Africa Proconsularis]] (northern [[Libya]]), [[Roman Egypt|Egypt]], [[Roman Cyprus|Cyprus]], [[Sicilia (Roman province)|Sicily]],<ref name="Stiros 2001, 558-560, app. B">{{harnvb|Stiros|2001|pp=558–560, app. B}}</ref> and [[Hispania]] ([[Spain]]).<ref>{{citation|title=Los estudios de sismicidad histórica en Andalucía: Los terremotos históricos de la Provincia de Almería|url=http://www.solosequenosenada.com/misc/terremotos/Estudios_de_sismicidad_historica_en_Andalucia.pdf|first=M. E.|last=Moreno|publisher=Instituto Andaluz de Geofísica y Prevención de Desastres Sísmicos|pages=124–126}}</ref> On Crete, nearly all towns were destroyed.<ref name="Stiros 2001, 545"/>
+
+The earthquake was followed by a [[tsunami]] which devastated the southern and eastern coasts of the Mediterranean, particularly Libya, [[Alexandria]], and the [[Nile Delta]], killing thousands and hurling ships {{convert|3|km|mi|abbr=on}} inland.<ref name="Ammianus Marcellinus, 26.10.15-19">[[Ammianus Marcellinus]], [http://www.tertullian.org/fathers/ammianus_26_book26.htm#C9 "Res Gestae"], 26.10.15–19</ref> The quake left a deep impression on the [[Late Antiquity|late antique]] mind, and numerous writers of the time referred to the event in their works.<ref>For summaries of the sources, see: {{harnvb|Stiros|2001|pp=557f., app. A}}</ref>
+
+== Geological evidence ==
+[[File:Crete 365 uplift.png|thumb|Uplift contours (metres) associated with the 365 earthquake in western Crete after Flemming 1978]]
+Recent (2001) geological studies view the 365 Crete earthquake in connection with a clustering of major seismic activity in the Eastern Mediterranean between the fourth and sixth centuries which may have reflected a reactivation of all major [[tectonic plate|plate]] boundaries in the region.<ref name="Stiros 2001, 545"/> The earthquake is thought to be responsible for an uplift of {{Convert|9|m|abbr=off|spell=in}} of the island of Crete, which is estimated to correspond to a [[seismic moment]] of {{Cvt|1e22|Nm|lk=on}}, or 8.6 on the [[moment magnitude scale]]. An earthquake of such a magnitude exceeds all modern ones known to have affected the region.<ref name="Stiros 2001, 545"/>
+
+Carbon dating shows that corals on the coast of [[Crete]] were lifted {{Convert|10|m|abbr=off|spell=in}} and clear of the water in one massive push. This indicates that the tsunami of 365 was generated by an earthquake in a steep fault in the [[Hellenic Trench]] near Crete. Scientists estimate that such a large uplift is likely to occur only once in 5,000 years; however, the other segments of the fault could slip on a similar scale—and this could happen every 800 years or so. It is uncertain whether "one of the contiguous patches might slip in the future."<ref name="Hecht">{{cite journal |author=Jeff Hecht|title=Mediterranean's 'horror' tsunami may strike again |journal=[[New Scientist]]|volume=197 |issue=2647 |pages=16 |date=15 March 2008 |doi=10.1016/S0262-4079(08)60641-7|url= https://www.newscientist.com/article/dn13439-mediterraneans-horror-tsunami-may-strike-again.html |url-access=subscription }}</ref><ref name="Shaw">{{cite journal|last1=Shaw|first1=B. |last2=Ambraseys|first2=N.N. |author-link2=Nicholas Ambraseys |last3=England|first3=P.C. |last4=Floyd|first4=M.A. |last5=Gorman|first5=G.J. |last6=Higham|first6=T.F.G. |last7=Jackson|first7=J.A. |last8=Nocquet|first8=J.-M. |last9=Pain|first9=C.C.| last10=Piggott|first10=M.D. |year=2008|title=Eastern Mediterranean tectonics and tsunami hazard inferred from the AD 365 earthquake|journal=Nature Geoscience|volume=1|pages=268–276|doi=10.1038/ngeo151|url=http://renag.unice.fr/regal/PERSO/JMN/publis/shaw_nature_2008.pdf |access-date=20 May 2011|issue=4|bibcode=2008NatGe...1..268S|archive-url= https://web.archive.org/web/20160304085908/http://renag.unice.fr/regal/PERSO/JMN/publis/shaw_nature_2008.pdf |archive-date=4 March 2016|url-status=dead}}</ref>
+
+Sedimentation increased dramatically in some areas of the Mediterranean Sea, while other areas had coastal sediments moved to deep waters.<ref>{{cite journal |last1=Polonia |first1=Alina |last2=Bonatti |first2=Enrico |last3=Camerlenghi |first3=Angelo |last4=Lucchi |first4=Renata Giulia |last5=Panieri |first5=Giuliana |last6=Gasperini |first6=Luca |title=Mediterranean megaturbidite triggered by the AD 365 Crete earthquake and tsunami |journal=Scientific Reports |date=December 2013 |volume=3 |issue=1 |pages=1285 |doi=10.1038/srep01285  |doi-access=free|pmid=23412517 |pmc=3573340 |bibcode=2013NatSR...3E1285P }}</ref>
+
+== Literary evidence ==
+[[Image:365_Crete_Earthquake,_Apollonia,_Map_(Jona).png|thumb|left|Large parts of [[Apollonia, Cyrenaica|Apollonia]], in modern-day [[Libya]], were submerged]]
+
+Historians continue to debate whether ancient sources refer to a single [[Disaster|catastrophic]] earthquake in 365, or whether they represent a historical amalgamation of a number of earthquakes occurring between 350 and 450.<ref>{{harnvb|Stiros|2001|pp=545f.}}</ref> The interpretation of the surviving literary evidence is complicated by the tendency of late antique writers to describe natural disasters as divine responses or warnings to political and religious events.<ref name="Kelly 2004, 145">{{harnvb|Kelly|2004|p=145}}</ref> In particular, the virulent antagonism between rising [[Christianity]] and [[paganism]] at the time led contemporary writers to distort the evidence. Thus, the [[Sophist]] [[Libanius]] and the church historian [[Sozomenus]] appear to conflate the great earthquake of 365 with other lesser ones to present it as either divine sorrow or wrath—depending on their viewpoint—for the death of Emperor [[Julian the Apostate|Julian]], who had tried to restore the pagan religion two years earlier.<ref>{{harnvb|Stiros|2001|pp=547 & 557f.}}</ref>
+
+On the whole, however, the relatively numerous references to earthquakes in a time which is otherwise characterized by a paucity of historical records strengthens the case for a period of heightened seismic activity.<ref>{{harnvb|Stiros|2001|p=553}}</ref> [[Kourion]] on Cyprus, for example, is known to have been hit then by five strong earthquakes within a period of eighty years, leading to its permanent destruction.<ref>{{cite journal |first=D. |last=Soren |title=The Day the World Ended at Kourion. Reconstructing an Ancient Earthquake |journal=[[National Geographic (magazine)|National Geographic]] |volume=174 |issue=1 |year=1988 |pages=30–53 }}</ref>
+
+==Archaeology==
+Archaeological evidence for the particularly devastating effect of the 365 earthquake is provided by a survey of excavations which document the destruction of most late antique towns and cities in the Eastern and Southern Mediterranean around 365.<ref name="Stiros 2001, 558-560, app. B"/>
+[[File:Ptolemais_Villa_of_Columns.JPG|thumb|Ruins of the ''[[Palazzo delle Colonne]]'' at [[Ptolemais, Cyrenaica|Ptolemais, Libya]], where column collapse and human remains found in the peristyle pool attest to sudden destruction caused by the earthquake]]
+In [[Cyrenaica]] (northwestern [[Libya]]), two [[Hoard|coin hoards]] attest to the destruction: one from [[Balagrae]], recovered beneath the ambulacrum of the Sanctuary Theater of Asclepius, and another from [[Cyrene, Libya|Cyrene]], found beneath a late-antique domestic structure south of the Lower Agora. Both hoards consist predominantly of small bronze coins minted between 350 and 361, with the latest identifiable coin dating to 364.<ref name=":0">{{Cite journal |last=Bacchielli |first=L. |date=1995-11-25 |title=A Cyrenaica earthquake post 364 A.D.: written sources and archaeological evidences |url=https://www.annalsofgeophysics.eu/index.php/annals/article/view/4098 |journal=Annals of Geophysics |volume=38 |issue=5-6 |doi=10.4401/ag-4098 |issn=2037-416X}}</ref> Architectural remains across this region also display earthquake damage. At Cyrene, excavations in the Agora, the North Stoa, the House of Jason Magnus, the Baths of Trajan, and the Temple of Apollo, all uncovered fallen colonnades with column drums displaced sequentially, overturned blocks, and walls collapsed inward, patterns compatible with violent ground motion rather than gradual decay.<ref name=":0" /> In several cases, human skeletal remains were discovered crushed beneath fallen masonry, confirming the sudden and lethal nature of the event. Comparable destruction is documented at [[Ptolemais, Cyrenaica|Ptolemais]], where collapsed columns along the ''Via Monumentale'' and within the palace complex were never fully restored, despite later imperial rebuilding initiatives.<ref name=":0" /> The remains of inhabitants attempting to flee were discovered in the peristyle pool of the city's [[Palazzo delle Colonne]].<ref name=":0" />
+
+There is also epigraphic evidence that helps corroborate the structural damage. In the necropolis north of Cyrene, a funerary inscription commemorating a woman named Demetria and her son Theodoulos explicitly records their deaths as caused by an earthquake. [[Palaeography|Paleographically]], the inscription can be dated to the second half of the 4th century.<ref name=":0" />
+
+== Tsunami ==
+[[Image:Nile delta landsat false color.jpg|right|thumb|[[Nile Delta]]]]
+
+The [[Ancient Rome|Roman]] historian [[Ammianus Marcellinus]] described in detail the tsunami that hit Alexandria and other places in the early hours of 21 July 365.<ref name="Ammianus Marcellinus, 26.10.15-19"/> His account is particularly noteworthy for clearly distinguishing the three main phases of a tsunami, namely an initial earthquake, the sudden retreat of the sea and an ensuing gigantic wave rolling inland:
+
+{{blockquote|Slightly after daybreak, and heralded by a thick succession of fiercely shaken thunderbolts, the solidity of the whole earth was made to shake and shudder, and the sea was driven away, its waves were rolled back, and it disappeared, so that the abyss of the depths was uncovered and many-shaped varieties of sea-creatures were seen stuck in the slime; the great wastes of those valleys and mountains, which the very creation had dismissed beneath the vast whirlpools, at that moment, as it was given to be believed, looked up at the sun's rays. Many ships, then, were stranded as if on dry land, and people wandered at will about the paltry remains of the waters to collect fish and the like in their hands; then the roaring sea as if insulted by its repulse rises back in turn, and through the teeming shoals dashed itself violently on islands and extensive tracts of the mainland, and flattened innumerable buildings in towns or wherever they were found. Thus in the raging conflict of the elements, the face of the earth was changed to reveal wondrous sights. For the mass of waters returning when least expected killed many thousands by drowning, and with the tides whipped up to a height as they rushed back, some ships, after the anger of the watery element had grown old, were seen to have sunk, and the bodies of people killed in shipwrecks lay there, faces up or down. Other huge ships, thrust out by the mad blasts, perched on the roofs of houses, as happened at Alexandria, and others were hurled nearly two miles from the shore, like the Laconian vessel near the town of [[Methoni, Messenia|Methone]] which I saw when I passed by, yawning apart from long decay.<ref>{{harnvb|Kelly|2004|p=141}}</ref>}}
+
+The tsunami in 365 was so devastating that the anniversary of the disaster was still commemorated annually at the end of the sixth century in Alexandria as a "day of horror".<ref>{{harnvb|Stiros|2001|pp=549, 557}}</ref><ref name="Hecht"/> 
+
+According to the ''Life of Hilarion'', a hagiography, the [[Hilarion|eponymous saint]] saved the town of [[Cavtat|Epidauros]] in the [[Adriatic Sea]] from the waves of the tsunami by raising his hands in the sign of the cross; this has been often taken uncritically as evidence that the tsunami also affected the Adriatic, though there is little evidence for that.<ref name="Stiros_2010" />
+
+==Gallery==
+Effects of the earthquake visible in the ancient remains:
+
+<gallery class="center" widths="220" heights="160">
+File:Raised beach western Crete.jpg|Raised beach 2&nbsp;km west of [[Paleochora]] (Crete) showing wave-cut notch and sea caves uplifted by about 9 m during the earthquake
+Image:Seaward Baths, Sabratha.JPG|Sea advanced close to the baths at [[Sabratha]] (Libya)
+Image:365 Crete Earthquake, Apollonia, Pier (Jona).JPG|Submerged harbors at [[Apollonia, Cyrenaica|Apollonia]] (Libya)
+Image:Phalasarna Quay.jpg|The no-longer-submerged harbor in [[Phalasarna]] (Crete)
+</gallery>
+
+== See also ==
+*[[426 BC Malian Gulf tsunami]]
+*[[List of earthquakes in Greece]]
+*[[List of historical earthquakes]]
+*[[List of tsunamis]]
+
+== Footnotes ==
+{{Reflist}}
+
+== References ==
+*{{Citation
+ | last = Kelly
+ | first = Gavin
+ | title = Ammianus and the Great Tsunami
+ | journal = [[The Journal of Roman Studies]]
+ | volume = 94
+ | pages = 141–167
+ | year = 2004
+ | doi = 10.2307/4135013
+ | jstor = 4135013
+ | hdl = 20.500.11820/635a4807-14c9-4044-9caa-8f8e3005cb24
+ | s2cid = 160152988
+ | url = https://www.pure.ed.ac.uk/ws/files/11934968/Ammianus_and_the_Great_Tsunami.pdf
+ | hdl-access = free
+ }}
+*{{Citation
+ | last = Stiros
+ | first = Stathis C.
+ | title = The AD 365 Crete Earthquake and Possible Seismic Clustering During the Fourth to Sixth Centuries AD in the Eastern Mediterranean: A Review of Historical and Archaeological Data
+ | journal = Journal of Structural Geology
+ | volume = 23
+ | issue = 2–3
+ | pages = 545–562
+ | year = 2001
+ | doi = 10.1016/S0191-8141(00)00118-8
+ | bibcode = 2001JSG....23..545S }}
+
+== Further reading ==
+'''Literary discussion on sources and providentialist tendencies'''
+* G. J. Baudy, "Die Wiederkehr des Typhon. Katastrophen-Topoi in nachjulianischer Rhetorik und Annalistik: zu literarischen Reflexen des 21 Juli 365 n.C.", ''JAC'' 35 (1992), 47–82
+* M. Henry, "Le temoignage de Libanius et les phenomenes sismiques de IVe siecle de notre ere. Essai d'interpretation', ''Phoenix'' 39 (1985), 36–61
+* F. Jacques and B. Bousquet, "Le raz de maree du 21 juillet 365“, ''[[Mélanges de l'École française de Rome]], Antiquité'' (MEFRA), Vol. 96, No.1 (1984), 423–61
+* C. Lepelley, "Le presage du nouveau desastre de Cannes: la signification du raz de maree du 21 juillet 365 dans l'imaginaire d' [[Ammien Marcellin]]", ''Kokalos'', 36–37 (1990–91) [1994], 359–74
+* M. Mazza, "Cataclismi e calamità naturali: la documentazione letteraria", ''Kokalos'' 36–37 (1990–91) [1994], 307–30
+
+'''Geological discussion'''
+* Bibliography in: [[Emanuela Guidoboni|E. Guidoboni]] (with A. Comastri and G. Traina, trans. B. Phillips), Catalogue of Ancient Earthquakes in the Mediterranean Area up to the 10th Century (1994)
+* D. Kelletat, "Geologische Belege katastrophaler Erdkrustenbewegungen 365 AD im Raum von Kreta", in E. Olhausen and H. Sonnabend (eds), ''Naturkatastrophen in der antiken Welt: Stuttgarter Kolloquium zur historischen Geographie des Altertums'' 6, 1996 (1998), 156–61
+* P. Pirazzoli, J. Laborel, S. Stiros, "Earthquake clustering in the Eastern Mediterranean during historical times", ''Journal of Geophysical Research'', Vol. 101 (1996), 6083–6097
+* S. Price, T. Higham, L. Nixon, J. Moody, "Relative sea-level changes in Crete: reassessment of radiocarbon dates from Sphakia and West Crete", ''BSA'' 97 (2002), 171–200
+* G. Waldherr, "Die Geburt der "kosmischen Katastrophe". Das seismische Großereignis am 21. Juli 365 n. Chr.", ''Orbis Terrarum'' 3 (1997), 169–201
+* {{citation|doi=10.1785/0220200045 |title=Was Alexandria (Egypt) Destroyed in A.D. 365? A Famous Historical Tsunami Revisited |date=2020 |last1=Stiros |first1=Stathis C. |journal=Seismological Research Letters |volume=91 |issue=5 |pages=2662–2673 |bibcode=2020SeiRL..91.2662S |s2cid=225284716 }}
+*{{citation|doi=10.1016/j.quascirev.2023.108240 |title=Quaternary uplift of palaeoshorelines in southwestern Crete: The combined effect of extensional and compressional faulting |date=2023 |last1=Robertson |first1=J. |last2=Roberts |first2=G.P. |last3=Ganas |first3=A. |last4=Meschis |first4=M. |last5=Gheorghiu |first5=D.M. |last6=Shanks |first6=R.P. |journal=Quaternary Science Reviews |volume=316 |article-number=108240 |doi-access=free |bibcode=2023QSRv..31608240R }}
+* {{cite journal | last1=Causse | first1=M. | last2=Maufroy | first2=E. | last3=André | first3=L. | last4=Bard | first4=P.-Y. | title=What Was the Level of Ground Motion across Europe during the Great A.D. 365 Crete Earthquake? | journal=Seismological Research Letters | volume=94 | issue=5 | date=2023 | issn=0895-0695 | doi=10.1785/0220220385 | pages=2397–2410| bibcode=2023SeiRL..94.2397C | s2cid=260021052 }}
+
+== External links ==
+*[https://web.archive.org/web/20080311235712/http://news.nationalgeographic.com/news/2008/03/080310-tsunami.html Ancient Mediterranean Tsunami May Strike Again] – ''[[National Geographic (magazine)|National Geographic]]''
+*[http://gsa.confex.com/gsa/2005AM/finalprogram/abstract_96386.htm The 365 A.D. Tsunami Destruction of Alexandria, Egypt: Erosion, Deformation of Strata and Introduction of Allochthonous Material] {{Webarchive|url=https://web.archive.org/web/20170525095324/https://gsa.confex.com/gsa/2005AM/finalprogram/abstract_96386.htm |date=2017-05-25 }} – [[Geological Society of America]]
+* [https://web.archive.org/web/20181004071707/http://odur.let.rug.nl/~drijvers/ammianus/index.htm Ammianus Marcellinus Online Project]
+* [https://web.archive.org/web/20100910113545/http://news.yahoo.com/s/ap/20100907/ap_on_sc/ml_egypt_ancient_city_by_the_sea_2 Ancient city by the sea rises amid Egypt's resorts] – [[Associated Press]]
+* [https://www.livius.org/sources/content/ammianus-marcellinus/the-tsunami-of-365/ The tsunami of 365] – [[Livius.org]]
+* [http://www.drgeorgepc.com/Tsunami365ADeEastMedSea.html Earthquake and tsunami of July 21, 365 AD in the eastern Mediterranean Sea] – George Pararas-Carayannis
+
+{{Earthquakes in Greece}}
+{{1st-millennium earthquakes}}
+
+{{DEFAULTSORT:365 Crete Earthquake}}
+[[Category:Megathrust earthquakes in Greece|0365 Crete]]
+[[Category:Earthquakes in Crete|0365 Crete]]
+[[Category:Earthquakes in Africa]]
+[[Category:Natural disasters in Libya]]
+[[Category:4th-century natural disasters]]
+[[Category:365|Crete earthquake]]
+[[Category:Byzantine Crete]]
+[[Category:Greece in the Roman era]]
+[[Category:Nile Delta]]
+[[Category:1st-millennium earthquakes]]
+[[Category:360s in the Byzantine Empire]]
+[[Category:Tsunamis in Greece]]
+[[Category:Tsunamis in Egypt]]
+[[Category:Earthquakes in the Byzantine Empire]]
