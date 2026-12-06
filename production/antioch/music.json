@@ -454,12 +454,6 @@
    "gain": 0.18
   },
   {
-   "file": "fire.wav",
-   "start": 472.19,
-   "end": 477.29,
-   "gain": 0.18
-  },
-  {
    "file": "sting.wav",
    "start": 509.28,
    "gain": 0.5,
@@ -584,6 +578,12 @@
    "start": 746.36,
    "gain": 0.5,
    "hit": true
+  },
+  {
+   "file": "fire.wav",
+   "start": 770.73,
+   "end": 775.32,
+   "gain": 0.18
   },
   {
    "file": "crowd.wav",
@@ -844,10 +844,10 @@
    "gain": 0.14
   },
   {
-   "file": "fire.wav",
+   "file": "wind.wav",
    "start": 1148.13,
    "end": 1153.61,
-   "gain": 0.18
+   "gain": 0.14
   },
   {
    "file": "wind.wav",
@@ -882,7 +882,7 @@
   {
    "file": "fire.wav",
    "start": 1208.26,
-   "end": 1211.95,
+   "end": 1214.64,
    "gain": 0.18
   },
   {
@@ -970,18 +970,6 @@
    "gain": 0.14
   },
   {
-   "file": "wind.wav",
-   "start": 1401.28,
-   "end": 1405.77,
-   "gain": 0.14
-  },
-  {
-   "file": "march.wav",
-   "start": 1405.77,
-   "end": 1411.27,
-   "gain": 0.18
-  },
-  {
    "file": "fire.wav",
    "start": 1411.27,
    "end": 1417.02,
@@ -1042,12 +1030,6 @@
    "gain": 0.14
   },
   {
-   "file": "wind.wav",
-   "start": 1516.29,
-   "end": 1521.21,
-   "gain": 0.14
-  },
-  {
    "file": "sting.wav",
    "start": 1542.98,
    "gain": 0.5,
@@ -1086,12 +1068,12 @@
  ],
  "ducks": [
   [
-   41.3,
+   41.1,
    59.8,
    0.0
   ],
   [
-   106.7,
+   106.5,
    111.8,
    0.0
   ],
