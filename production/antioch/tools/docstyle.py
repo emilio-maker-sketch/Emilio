@@ -232,7 +232,7 @@ class Stamp:
         k = min(sstep(t / 0.4), sstep((dur - t) / 0.5)); x, y = 96, 92
         a[:300, :1200] *= (1 - 0.62 * k * np.clip(1 - np.mgrid[0:300, 0:1200][1] / 1200, 0, 1)[..., None] ** 0.7 * np.clip(1 - np.mgrid[0:300, 0:1200][0] / 300, 0, 1)[..., None] ** 0.7)
         a = paste(a, self.k, x, y, k)
-        rl = int(60 + 220 * sstep((t - 0.1) / 0.6)); ly = int(y + self.k.shape[0] + 6); cv2.line(a, (x + 4, ly), (x + 4 + rl, ly), ACCENT, 2, cv2.LINE_AA)
+        rl = int(60 + 220 * sstep((t - 0.1) / 0.6)); ly = int(y + self.k.shape[0] + 6); ln = a.copy(); cv2.line(ln, (x + 4, ly), (x + 4 + rl, ly), ACCENT, 2, cv2.LINE_AA); a = a * (1 - k) + ln * k
         n = max(0, min(len(self.when), int((t - 0.35) / 0.045)))   # typed on, letter by letter
         if n:
             frac = n / len(self.when); w = int(self.full.shape[1] * frac) if n < len(self.when) else self.full.shape[1]
