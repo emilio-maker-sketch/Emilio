@@ -1,4 +1,4 @@
-# CHAPTER 4: THE GOLDEN CITY
+# CHAPTER 5: THE GOLDEN CITY
 
 By the fourth century, Antioch was one of the great cities of the Roman Empire, the seat of the governor of the whole Roman East. The emperor Constantine began a great octagonal church there, gilded so richly that it was called the Golden House.
 > EWS | slow push | still | gold | | Late Roman Antioch in the 4th century AD at golden hour: colonnaded avenues, temples and a large octagonal church with a gilded roof on the river island {src: build/gen/s_antioch4c.png}

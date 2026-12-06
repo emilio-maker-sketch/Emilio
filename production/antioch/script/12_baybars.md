@@ -1,4 +1,4 @@
-# CHAPTER 11: THE LAST PRINCE
+# CHAPTER 12: THE LAST PRINCE
 
 The prince of Antioch was not even there. Bohemond the Sixth was away in Tripoli. The city, badly defended and abandoned by many of its people, fell on the eighteenth of May 1268, and its citadel two days later.
 > MS | slow push | still | warm | | A worried crusader prince in a surcoat reading a letter in a stone hall by a window overlooking the sea, 13th century {src: build/gen/s_bohemond.png} {LT: Bohemond VI | prince of Antioch}

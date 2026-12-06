@@ -771,7 +771,583 @@
  },
  {
   "id": "02-00-0",
-  "chapter": "02_trajan",
+  "chapter": "02_kings",
+  "para": 0,
+  "idx": 0,
+  "kind": "still",
+  "size": "EWS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "stamp": [
+   "ANTIOCH",
+   "2ND CENTURY BC"
+  ],
+  "src": "build/gen/s_hellenistic_city.png",
+  "desc": "A Hellenistic royal city of the 2nd century BC between a river and a rocky mountain ridge: pale stone temples, a palace on a river island, walled districts"
+ },
+ {
+  "id": "02-00-1",
+  "chapter": "02_kings",
+  "para": 0,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Seleucus and his successors",
+  "src": "build/gen/s_newwalls.png",
+  "desc": "Masons building a new stone city wall around a district of a Hellenistic city, 2nd century BC"
+ },
+ {
+  "id": "02-00-2",
+  "chapter": "02_kings",
+  "para": 0,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "The Greeks called it",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "02-00-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-01-0",
+  "chapter": "02_kings",
+  "para": 1,
+  "idx": 0,
+  "kind": "still",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "lt": [
+   "Antiochus IV",
+   "king, 175–164 BC"
+  ],
+  "src": "build/gen/s_antiochus4.png",
+  "desc": "A Hellenistic king in a purple cloak and white diadem ribbon on a throne in a marble hall, courtiers bowing, 2nd century BC"
+ },
+ {
+  "id": "02-01-1",
+  "chapter": "02_kings",
+  "para": 1,
+  "idx": 1,
+  "kind": "photo",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "He called himself Epiphanes",
+  "src": "build/photos/ref_antiochus4.jpg",
+  "desc": "Detail of a silver coin of Antiochus IV with its Greek inscription"
+ },
+ {
+  "id": "02-01-2",
+  "chapter": "02_kings",
+  "para": 1,
+  "idx": 2,
+  "kind": "still",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Some of his own subjects",
+  "src": "build/gen/s_whispers.png",
+  "desc": "Courtiers whispering and smirking behind columns as a Hellenistic king passes, 2nd century BC"
+ },
+ {
+  "id": "02-02-0",
+  "chapter": "02_kings",
+  "para": 2,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "track",
+  "grade": "warm",
+  "refs": [],
+  "stamp": [
+   "DAPHNE",
+   "166 BC"
+  ],
+  "src": "build/gen/s_procession166.png",
+  "desc": "A vast Hellenistic military procession through a grove of cypress trees: soldiers with long pikes, chariots and war elephants, crowds watching, 2nd century BC"
+ },
+ {
+  "id": "02-02-1",
+  "chapter": "02_kings",
+  "para": 2,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "chariots, elephants",
+  "src": "build/gen/s_elephants.png",
+  "desc": "War elephants with towers and riders in a Hellenistic parade, gold and silver vessels carried behind"
+ },
+ {
+  "id": "02-02-2",
+  "chapter": "02_kings",
+  "para": 2,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "to show the world",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "02-02-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-03-0",
+  "chapter": "02_kings",
+  "para": 3,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/s_civilwar.png",
+  "desc": "Two rival Hellenistic armies clashing outside a walled city, dust and spears, 2nd century BC"
+ },
+ {
+  "id": "02-03-1",
+  "chapter": "02_kings",
+  "para": 3,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "and the people of Antioch rebelled",
+  "src": "build/gen/s_rebellion.png",
+  "desc": "An angry crowd in a Hellenistic city square shouting at palace guards, 2nd century BC"
+ },
+ {
+  "id": "02-03-2",
+  "chapter": "02_kings",
+  "para": 3,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Tigranes the Great",
+   "king of Armenia"
+  ],
+  "at": "In 83 BC",
+  "src": "build/photos/ref_tigranes.jpg",
+  "desc": "Coin of Tigranes the Great, king of Armenia, wearing the tall Armenian tiara"
+ },
+ {
+  "id": "02-03-3",
+  "chapter": "02_kings",
+  "para": 3,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "to rule them instead",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "02-03-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-04-0",
+  "chapter": "02_kings",
+  "para": 4,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Pompey the Great",
+   "Roman general"
+  ],
+  "at": "the Roman general Pompey",
+  "src": "build/photos/ref_pompey.jpg",
+  "desc": "Marble portrait bust of Pompey the Great"
+ },
+ {
+  "id": "02-04-1",
+  "chapter": "02_kings",
+  "para": 4,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Antioch became Roman",
+  "src": "build/gen/s_pompey_enters.png",
+  "desc": "Roman legionaries of the late Republic marching into a Hellenistic city through a gate, townspeople watching, 64 BC"
+ },
+ {
+  "id": "02-04-2",
+  "chapter": "02_kings",
+  "para": 4,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Julius Caesar",
+   "visited Antioch in 47 BC"
+  ],
+  "at": "In 47 BC",
+  "src": "build/photos/ref_caesar.jpg",
+  "desc": "Marble portrait bust of Julius Caesar"
+ },
+ {
+  "id": "02-05-0",
+  "chapter": "02_kings",
+  "para": 5,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Tiberius",
+   "emperor AD 14–37"
+  ],
+  "at": "and the emperor Tiberius",
+  "src": "build/photos/ref_tiberius.jpg",
+  "desc": "Marble portrait of the emperor Tiberius"
+ },
+ {
+  "id": "02-05-1",
+  "chapter": "02_kings",
+  "para": 5,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "A great temple of Jupiter",
+  "src": "build/gen/s_jupiter.png",
+  "desc": "A Roman temple of Jupiter with tall columns on the slope of a rocky mountain above a city, 1st century AD"
+ },
+ {
+  "id": "02-05-2",
+  "chapter": "02_kings",
+  "para": 5,
+  "idx": 2,
+  "kind": "still",
+  "size": "WS",
+  "move": "track",
+  "grade": "warm",
+  "refs": [],
+  "at": "a Roman forum was laid out",
+  "src": "build/gen/s_forum.png",
+  "desc": "A new Roman forum with porticoes, statues and a basilica, citizens in togas, 1st century AD"
+ },
+ {
+  "id": "02-06-0",
+  "chapter": "02_kings",
+  "para": 6,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "stamp": [
+   "ANTIOCH",
+   "AD 19"
+  ],
+  "src": "build/gen/s_villa19.png",
+  "desc": "A Roman villa at night, oil lamps in the windows, guards at the door, 1st century AD"
+ },
+ {
+  "id": "02-06-1",
+  "chapter": "02_kings",
+  "para": 6,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Germanicus",
+   "15 BC – AD 19"
+  ],
+  "at": "Germanicus, the emperor's adopted son",
+  "src": "build/photos/ref_germanicus.jpg",
+  "desc": "Marble portrait bust of Germanicus"
+ },
+ {
+  "id": "02-06-2",
+  "chapter": "02_kings",
+  "para": 6,
+  "idx": 2,
+  "kind": "still",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "He was convinced",
+  "src": "build/gen/s_germanicus_bed.png",
+  "desc": "A sick young Roman nobleman lying in bed by lamplight, his wife and a physician beside him, faces in shadow, 1st century AD"
+ },
+ {
+  "id": "02-07-0",
+  "chapter": "02_kings",
+  "para": 7,
+  "idx": 0,
+  "kind": "still",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/s_curse.png",
+  "desc": "Lead curse tablets with scratched lettering and small bones hidden in a wall niche, lamplight, no readable words"
+ },
+ {
+  "id": "02-07-1",
+  "chapter": "02_kings",
+  "para": 7,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "and his own name scratched",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "02-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-07-2",
+  "chapter": "02_kings",
+  "para": 7,
+  "idx": 2,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "dusk",
+  "refs": [],
+  "at": "and his body was laid out",
+  "src": "build/gen/s_pyre.png",
+  "desc": "A funeral pyre being prepared in a Roman forum at dusk, a body on a bier, mourners and soldiers, 1st century AD"
+ },
+ {
+  "id": "02-08-0",
+  "chapter": "02_kings",
+  "para": 8,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/s_preachers.png",
+  "desc": "A small group of 1st-century men in simple tunics and cloaks talking with townspeople in a colonnaded street of a Roman city"
+ },
+ {
+  "id": "02-08-1",
+  "chapter": "02_kings",
+  "para": 8,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "among Antioch's large Jewish community",
+  "src": "build/gen/s_synagogue.png",
+  "desc": "The interior of a 1st-century synagogue in a Roman city, men reading a scroll"
+ },
+ {
+  "id": "02-09-0",
+  "chapter": "02_kings",
+  "para": 9,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Peter and Paul",
+   "later depiction"
+  ],
+  "src": "build/photos/ref_peterpaul.jpg",
+  "desc": "Early mosaic or icon of the apostles Peter and Paul"
+ },
+ {
+  "id": "02-09-1",
+  "chapter": "02_kings",
+  "para": 9,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "and Paul and Barnabas set out",
+  "src": "build/gen/s_journey.png",
+  "desc": "Two travellers in cloaks with staffs walking out of a city gate towards the sea road at dawn, 1st century AD"
+ },
+ {
+  "id": "02-09-2",
+  "chapter": "02_kings",
+  "para": 9,
+  "idx": 2,
+  "kind": "still",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "In one of his letters",
+  "src": "build/gen/s_letter_paul.png",
+  "desc": "A hand writing a letter in Greek on papyrus with a reed pen by lamplight, no readable words"
+ },
+ {
+  "id": "02-10-0",
+  "chapter": "02_kings",
+  "para": 10,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "static",
+  "grade": "night",
+  "refs": [],
+  "stamp": [
+   "JERUSALEM",
+   "AD 70"
+  ],
+  "src": "build/gen/s_jerusalem70.png",
+  "desc": "Roman soldiers looting golden objects from a burning temple in Jerusalem, AD 70, seen from a distance"
+ },
+ {
+  "id": "02-10-1",
+  "chapter": "02_kings",
+  "para": 10,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Arch of Titus, Rome",
+   "the spoils of Jerusalem"
+  ],
+  "at": "The emperor Titus",
+  "src": "build/photos/ref_titusarch.jpg",
+  "desc": "Relief on the Arch of Titus in Rome showing the spoils of the Temple of Jerusalem"
+ },
+ {
+  "id": "02-10-2",
+  "chapter": "02_kings",
+  "para": 10,
+  "idx": 2,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "which became known",
+  "src": "build/gen/s_cherubim_gate.png",
+  "desc": "A monumental Roman city gate with bronze winged figures mounted above the arch, 1st century AD"
+ },
+ {
+  "id": "02-11-0",
+  "chapter": "02_kings",
+  "para": 11,
+  "idx": 0,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Titus Tunnel",
+   "Seleucia Pieria, today"
+  ],
+  "src": "build/photos/ref_tunnel.jpg",
+  "desc": "The Vespasianus Titus Tunnel cut through the rock at Seleucia Pieria"
+ },
+ {
+  "id": "02-11-1",
+  "chapter": "02_kings",
+  "para": 11,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "to turn aside the floods",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "02-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-11-2",
+  "chapter": "02_kings",
+  "para": 11,
+  "idx": 2,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Their names are still carved",
+  "src": "build/photos/ref_tunnel_inscr.jpg",
+  "desc": "The rock-carved inscription with the names of Vespasian and Titus at the entrance of the tunnel"
+ },
+ {
+  "id": "03-00-0",
+  "chapter": "03_trajan",
   "para": 0,
   "idx": 0,
   "kind": "photo",
@@ -787,8 +1363,8 @@
   "desc": "Marble bust of Trajan"
  },
  {
-  "id": "02-00-1",
-  "chapter": "02_trajan",
+  "id": "03-00-1",
+  "chapter": "03_trajan",
   "para": 0,
   "idx": 1,
   "kind": "photo",
@@ -805,8 +1381,8 @@
   "desc": "Trajan's Column in Rome, carved with the conquest of Dacia"
  },
  {
-  "id": "02-00-2",
-  "chapter": "02_trajan",
+  "id": "03-00-2",
+  "chapter": "03_trajan",
   "para": 0,
   "idx": 2,
   "kind": "vid",
@@ -819,8 +1395,8 @@
   "desc": "The Roman Empire at its greatest extent and Parthia to the east"
  },
  {
-  "id": "02-01-0",
-  "chapter": "02_trajan",
+  "id": "03-01-0",
+  "chapter": "03_trajan",
   "para": 1,
   "idx": 0,
   "kind": "still",
@@ -832,8 +1408,8 @@
   "desc": "A Roman army column with standards marching through a mountain valley in Armenia, AD 114"
  },
  {
-  "id": "02-01-1",
-  "chapter": "02_trajan",
+  "id": "03-01-1",
+  "chapter": "03_trajan",
   "para": 1,
   "idx": 1,
   "kind": "still",
@@ -846,8 +1422,8 @@
   "desc": "Roman officers in cloaks and cuirasses gathered in a courtyard of a grand palace in Antioch, maps on a table"
  },
  {
-  "id": "02-01-2",
-  "chapter": "02_trajan",
+  "id": "03-01-2",
+  "chapter": "03_trajan",
   "para": 1,
   "idx": 2,
   "kind": "photo",
@@ -864,8 +1440,8 @@
   "desc": "Marble bust of Hadrian"
  },
  {
-  "id": "02-02-0",
-  "chapter": "02_trajan",
+  "id": "03-02-0",
+  "chapter": "03_trajan",
   "para": 2,
   "idx": 0,
   "kind": "still",
@@ -877,8 +1453,8 @@
   "desc": "A Roman historian writing on papyrus by lamplight in a study with scroll shelves, early 3rd century"
  },
  {
-  "id": "02-02-1",
-  "chapter": "02_trajan",
+  "id": "03-02-1",
+  "chapter": "03_trajan",
   "para": 2,
   "idx": 1,
   "kind": "detail",
@@ -893,12 +1469,12 @@
    0.82,
    0.78
   ],
-  "parent": "02-02-0",
+  "parent": "03-02-0",
   "desc": "closer view"
  },
  {
-  "id": "02-03-0",
-  "chapter": "02_trajan",
+  "id": "03-03-0",
+  "chapter": "03_trajan",
   "para": 3,
   "idx": 0,
   "kind": "vid",
@@ -910,8 +1486,8 @@
   "desc": "An oil lamp flame trembling, dust falling"
  },
  {
-  "id": "02-03-1",
-  "chapter": "02_trajan",
+  "id": "03-03-1",
+  "chapter": "03_trajan",
   "para": 3,
   "idx": 1,
   "kind": "vid",
@@ -924,8 +1500,8 @@
   "desc": "A cypress tree tearing out of the ground at night"
  },
  {
-  "id": "02-03-2",
-  "chapter": "02_trajan",
+  "id": "03-03-2",
+  "chapter": "03_trajan",
   "para": 3,
   "idx": 2,
   "kind": "vid",
@@ -938,8 +1514,8 @@
   "desc": "People thrown to the ground in a dark square"
  },
  {
-  "id": "02-04-0",
-  "chapter": "02_trajan",
+  "id": "03-04-0",
+  "chapter": "03_trajan",
   "para": 4,
   "idx": 0,
   "kind": "vid",
@@ -951,8 +1527,8 @@
   "desc": "Columns toppling into a street at night"
  },
  {
-  "id": "02-04-1",
-  "chapter": "02_trajan",
+  "id": "03-04-1",
+  "chapter": "03_trajan",
   "para": 4,
   "idx": 1,
   "kind": "still",
@@ -965,8 +1541,8 @@
   "desc": "A narrow street choked with rubble and grey dust, a torch glowing faintly"
  },
  {
-  "id": "02-05-0",
-  "chapter": "02_trajan",
+  "id": "03-05-0",
+  "chapter": "03_trajan",
   "para": 5,
   "idx": 0,
   "kind": "still",
@@ -978,8 +1554,8 @@
   "desc": "Dust-covered broken timbers and stones with a dark gap beneath them"
  },
  {
-  "id": "02-05-1",
-  "chapter": "02_trajan",
+  "id": "03-05-1",
+  "chapter": "03_trajan",
   "para": 5,
   "idx": 1,
   "kind": "still",
@@ -992,8 +1568,8 @@
   "desc": "Survivors digging through rubble with bare hands at grey dawn in a ruined Roman street"
  },
  {
-  "id": "02-06-0",
-  "chapter": "02_trajan",
+  "id": "03-06-0",
+  "chapter": "03_trajan",
   "para": 6,
   "idx": 0,
   "kind": "still",
@@ -1005,8 +1581,8 @@
   "desc": "Rescuers in tunics lifting a beam from a collapsed house at dawn, dust in the light, seen from a distance"
  },
  {
-  "id": "02-06-1",
-  "chapter": "02_trajan",
+  "id": "03-06-1",
+  "chapter": "03_trajan",
   "para": 6,
   "idx": 1,
   "kind": "still",
@@ -1019,8 +1595,8 @@
   "desc": "A woman's dusty hands holding a small wrapped infant in a gap of light beneath rubble, faces not visible"
  },
  {
-  "id": "02-06-2",
-  "chapter": "02_trajan",
+  "id": "03-06-2",
+  "chapter": "03_trajan",
   "para": 6,
   "idx": 2,
   "kind": "still",
@@ -1033,8 +1609,8 @@
   "desc": "Rescuers in tunics kneeling in rubble at dawn, one carefully lifting a small child from beside a still figure covered in dust, seen from a distance"
  },
  {
-  "id": "02-07-0",
-  "chapter": "02_trajan",
+  "id": "03-07-0",
+  "chapter": "03_trajan",
   "para": 7,
   "idx": 0,
   "kind": "vid",
@@ -1046,8 +1622,8 @@
   "desc": "A man in a dark cloak at a window in a dusty courtyard, seen from behind"
  },
  {
-  "id": "02-07-1",
-  "chapter": "02_trajan",
+  "id": "03-07-1",
+  "chapter": "03_trajan",
   "para": 7,
   "idx": 1,
   "kind": "still",
@@ -1060,8 +1636,8 @@
   "desc": "A tall shadowy figure silhouetted in dust and lamplight in a ruined doorway"
  },
  {
-  "id": "02-08-0",
-  "chapter": "02_trajan",
+  "id": "03-08-0",
+  "chapter": "03_trajan",
   "para": 8,
   "idx": 0,
   "kind": "vid",
@@ -1073,8 +1649,8 @@
   "desc": "Tents and campfires in the great circus, grey morning"
  },
  {
-  "id": "02-08-1",
-  "chapter": "02_trajan",
+  "id": "03-08-1",
+  "chapter": "03_trajan",
   "para": 8,
   "idx": 1,
   "kind": "still",
@@ -1091,8 +1667,8 @@
   "desc": "A tall bare mountain peak rising above the sea coast of Syria under grey cloud, dust and haze"
  },
  {
-  "id": "02-08-2",
-  "chapter": "02_trajan",
+  "id": "03-08-2",
+  "chapter": "03_trajan",
   "para": 8,
   "idx": 2,
   "kind": "still",
@@ -1105,8 +1681,8 @@
   "desc": "Water bursting out of cracked ground in a field below a mountain at dawn"
  },
  {
-  "id": "03-00-0",
-  "chapter": "03_reborn",
+  "id": "04-00-0",
+  "chapter": "04_reborn",
   "para": 0,
   "idx": 0,
   "kind": "vid",
@@ -1118,8 +1694,8 @@
   "desc": "Roman builders raising a new marble column with a treadwheel crane"
  },
  {
-  "id": "03-00-1",
-  "chapter": "03_reborn",
+  "id": "04-00-1",
+  "chapter": "04_reborn",
   "para": 0,
   "idx": 1,
   "kind": "still",
@@ -1132,8 +1708,8 @@
   "desc": "Stonemasons carving a new Corinthian capital in a Roman workshop yard, chips of marble flying"
  },
  {
-  "id": "03-01-0",
-  "chapter": "03_reborn",
+  "id": "04-01-0",
+  "chapter": "04_reborn",
   "para": 1,
   "idx": 0,
   "kind": "still",
@@ -1145,8 +1721,8 @@
   "desc": "A Roman theatre built into a mountainside, newly rebuilt, with a seated bronze goddess statue on a pedestal in the centre"
  },
  {
-  "id": "03-01-1",
-  "chapter": "03_reborn",
+  "id": "04-01-1",
+  "chapter": "04_reborn",
   "para": 1,
   "idx": 1,
   "kind": "photo",
@@ -1163,8 +1739,8 @@
   "desc": "The Tyche of Antioch: her crown in the form of the city's walls, Vatican Museums"
  },
  {
-  "id": "03-01-2",
-  "chapter": "03_reborn",
+  "id": "04-01-2",
+  "chapter": "04_reborn",
   "para": 1,
   "idx": 2,
   "kind": "photo",
@@ -1177,8 +1753,8 @@
   "desc": "The Tyche of Antioch seated on a rock, the river Orontes as a youth at her feet"
  },
  {
-  "id": "03-01-3",
-  "chapter": "03_reborn",
+  "id": "04-01-3",
+  "chapter": "04_reborn",
   "para": 1,
   "idx": 3,
   "kind": "photo",
@@ -1191,8 +1767,8 @@
   "desc": "The Tyche of Antioch in the Galleria dei Candelabri, Vatican"
  },
  {
-  "id": "03-02-0",
-  "chapter": "03_reborn",
+  "id": "04-02-0",
+  "chapter": "04_reborn",
   "para": 2,
   "idx": 0,
   "kind": "still",
@@ -1204,8 +1780,8 @@
   "desc": "Morning over the rebuilt Roman city of Antioch, 2nd century AD: new white marble colonnades and fresh red roof tiles, the river and the mountain"
  },
  {
-  "id": "03-02-1",
-  "chapter": "03_reborn",
+  "id": "04-02-1",
+  "chapter": "04_reborn",
   "para": 2,
   "idx": 1,
   "kind": "photo",
@@ -1218,8 +1794,8 @@
   "desc": "A Roman floor mosaic from Antioch"
  },
  {
-  "id": "03-02-2",
-  "chapter": "03_reborn",
+  "id": "04-02-2",
+  "chapter": "04_reborn",
   "para": 2,
   "idx": 2,
   "kind": "photo",
@@ -1232,8 +1808,8 @@
   "desc": "Roman floor mosaic of Amazons in battle, from Daphne near Antioch, Louvre Museum"
  },
  {
-  "id": "03-03-0",
-  "chapter": "03_reborn",
+  "id": "04-03-0",
+  "chapter": "04_reborn",
   "para": 3,
   "idx": 0,
   "kind": "photo",
@@ -1245,8 +1821,8 @@
   "desc": "A Roman floor mosaic excavated at Antioch, now in a museum"
  },
  {
-  "id": "03-03-1",
-  "chapter": "03_reborn",
+  "id": "04-03-1",
+  "chapter": "04_reborn",
   "para": 3,
   "idx": 1,
   "kind": "detail",
@@ -1261,12 +1837,12 @@
    0.82,
    0.78
   ],
-  "parent": "03-03-0",
+  "parent": "04-03-0",
   "desc": "closer view"
  },
  {
-  "id": "03-03-2",
-  "chapter": "03_reborn",
+  "id": "04-03-2",
+  "chapter": "04_reborn",
   "para": 3,
   "idx": 2,
   "kind": "photo",
@@ -1283,8 +1859,8 @@
   "desc": "Roman mosaics displayed in the Hatay Archaeology Museum"
  },
  {
-  "id": "03-04-0",
-  "chapter": "03_reborn",
+  "id": "04-04-0",
+  "chapter": "04_reborn",
   "para": 4,
   "idx": 0,
   "kind": "photo",
@@ -1296,8 +1872,8 @@
   "desc": "Antioch mosaic: the Four Seasons, Hatay Archaeology Museum"
  },
  {
-  "id": "03-04-1",
-  "chapter": "03_reborn",
+  "id": "04-04-1",
+  "chapter": "04_reborn",
   "para": 4,
   "idx": 1,
   "kind": "photo",
@@ -1310,8 +1886,8 @@
   "desc": "Antioch mosaic floor with the head of Medusa, Princeton University Art Museum"
  },
  {
-  "id": "03-04-2",
-  "chapter": "03_reborn",
+  "id": "04-04-2",
+  "chapter": "04_reborn",
   "para": 4,
   "idx": 2,
   "kind": "photo",
@@ -1324,8 +1900,8 @@
   "desc": "Rows of mosaic floors in the Hatay Archaeology Museum"
  },
  {
-  "id": "04-00-0",
-  "chapter": "04_golden",
+  "id": "05-00-0",
+  "chapter": "05_golden",
   "para": 0,
   "idx": 0,
   "kind": "still",
@@ -1337,8 +1913,8 @@
   "desc": "Late Roman Antioch in the 4th century AD at golden hour: colonnaded avenues, temples and a large octagonal church with a gilded roof on the river island"
  },
  {
-  "id": "04-00-1",
-  "chapter": "04_golden",
+  "id": "05-00-1",
+  "chapter": "05_golden",
   "para": 0,
   "idx": 1,
   "kind": "detail",
@@ -1353,12 +1929,12 @@
    0.82,
    0.78
   ],
-  "parent": "04-00-0",
+  "parent": "05-00-0",
   "desc": "closer view"
  },
  {
-  "id": "04-00-2",
-  "chapter": "04_golden",
+  "id": "05-00-2",
+  "chapter": "05_golden",
   "para": 0,
   "idx": 2,
   "kind": "photo",
@@ -1375,8 +1951,8 @@
   "desc": "Colossal marble head of the emperor Constantine, Capitoline Museums, Rome"
  },
  {
-  "id": "04-00-3",
-  "chapter": "04_golden",
+  "id": "05-00-3",
+  "chapter": "05_golden",
   "para": 0,
   "idx": 3,
   "kind": "still",
@@ -1389,8 +1965,8 @@
   "desc": "Interior of a vast octagonal late Roman church glittering with gold mosaics and marble columns, lamps hanging, 4th century AD"
  },
  {
-  "id": "04-01-0",
-  "chapter": "04_golden",
+  "id": "05-01-0",
+  "chapter": "05_golden",
   "para": 1,
   "idx": 0,
   "kind": "vid",
@@ -1402,8 +1978,8 @@
   "desc": "A Roman colonnaded street at night lit by rows of hanging oil lamps, people strolling, 4th century AD"
  },
  {
-  "id": "04-01-1",
-  "chapter": "04_golden",
+  "id": "05-01-1",
+  "chapter": "05_golden",
   "para": 1,
   "idx": 1,
   "kind": "still",
@@ -1416,8 +1992,8 @@
   "desc": "Bronze oil lamps hanging on chains between marble columns at night, glowing warmly"
  },
  {
-  "id": "04-01-2",
-  "chapter": "04_golden",
+  "id": "05-01-2",
+  "chapter": "05_golden",
   "para": 1,
   "idx": 2,
   "kind": "detail",
@@ -1432,12 +2008,12 @@
    0.82,
    0.78
   ],
-  "parent": "04-01-1",
+  "parent": "05-01-1",
   "desc": "closer view"
  },
  {
-  "id": "04-02-0",
-  "chapter": "04_golden",
+  "id": "05-02-0",
+  "chapter": "05_golden",
   "para": 2,
   "idx": 0,
   "kind": "still",
@@ -1449,8 +2025,8 @@
   "desc": "A Greek rhetoric teacher in a himation speaking to young students seated on benches in a colonnaded courtyard, 4th century AD"
  },
  {
-  "id": "04-02-1",
-  "chapter": "04_golden",
+  "id": "05-02-1",
+  "chapter": "05_golden",
   "para": 2,
   "idx": 1,
   "kind": "detail",
@@ -1465,12 +2041,12 @@
    0.82,
    0.78
   ],
-  "parent": "04-02-0",
+  "parent": "05-02-0",
   "desc": "closer view"
  },
  {
-  "id": "04-02-2",
-  "chapter": "04_golden",
+  "id": "05-02-2",
+  "chapter": "05_golden",
   "para": 2,
   "idx": 2,
   "kind": "still",
@@ -1483,8 +2059,8 @@
   "desc": "A serious young man in a plain tunic reading a scroll among other students in a colonnaded school courtyard, 4th century AD"
  },
  {
-  "id": "04-02-3",
-  "chapter": "04_golden",
+  "id": "05-02-3",
+  "chapter": "05_golden",
   "para": 2,
   "idx": 3,
   "kind": "photo",
@@ -1501,8 +2077,8 @@
   "desc": "Mosaic of Saint John Chrysostom, Hagia Sophia, Istanbul"
  },
  {
-  "id": "04-03-0",
-  "chapter": "04_golden",
+  "id": "05-03-0",
+  "chapter": "05_golden",
   "para": 3,
   "idx": 0,
   "kind": "still",
@@ -1514,8 +2090,8 @@
   "desc": "Townspeople gossiping and laughing together at a market stall in a colonnaded street, 4th century AD"
  },
  {
-  "id": "04-03-1",
-  "chapter": "04_golden",
+  "id": "05-03-1",
+  "chapter": "05_golden",
   "para": 3,
   "idx": 1,
   "kind": "photo",
@@ -1532,8 +2108,8 @@
   "desc": "Silver coin (siliqua) of the emperor Julian"
  },
  {
-  "id": "04-03-2",
-  "chapter": "04_golden",
+  "id": "05-03-2",
+  "chapter": "05_golden",
   "para": 3,
   "idx": 2,
   "kind": "still",
@@ -1546,8 +2122,8 @@
   "desc": "A crowd in a colonnaded street of late Roman Antioch jeering and laughing, some pointing, 4th century AD"
  },
  {
-  "id": "04-04-0",
-  "chapter": "04_golden",
+  "id": "05-04-0",
+  "chapter": "05_golden",
   "para": 4,
   "idx": 0,
   "kind": "vid",
@@ -1559,8 +2135,8 @@
   "desc": "A Greek temple with columns burning at night among cypress trees"
  },
  {
-  "id": "04-04-1",
-  "chapter": "04_golden",
+  "id": "05-04-1",
+  "chapter": "05_golden",
   "para": 4,
   "idx": 1,
   "kind": "still",
@@ -1573,8 +2149,8 @@
   "desc": "Roman soldiers closing the great bronze doors of a gilded church while a crowd watches"
  },
  {
-  "id": "04-04-2",
-  "chapter": "04_golden",
+  "id": "05-04-2",
+  "chapter": "05_golden",
   "para": 4,
   "idx": 2,
   "kind": "still",
@@ -1587,8 +2163,8 @@
   "desc": "A hand writing in Greek on a wax tablet with a stylus by lamplight"
  },
  {
-  "id": "04-05-0",
-  "chapter": "04_golden",
+  "id": "05-05-0",
+  "chapter": "05_golden",
   "para": 5,
   "idx": 0,
   "kind": "vid",
@@ -1600,8 +2176,8 @@
   "desc": "A rioting crowd pulling down a bronze statue of a Roman emperor in a forum with ropes, 4th century AD"
  },
  {
-  "id": "04-05-1",
-  "chapter": "04_golden",
+  "id": "05-05-1",
+  "chapter": "05_golden",
   "para": 5,
   "idx": 1,
   "kind": "still",
@@ -1614,8 +2190,8 @@
   "desc": "A crowd dragging a toppled bronze statue of a Roman emperor through a colonnaded street with ropes, 4th century AD"
  },
  {
-  "id": "04-05-2",
-  "chapter": "04_golden",
+  "id": "05-05-2",
+  "chapter": "05_golden",
   "para": 5,
   "idx": 2,
   "kind": "still",
@@ -1628,8 +2204,8 @@
   "desc": "A preacher speaking from a raised pulpit to a packed, frightened congregation in a late Roman basilica"
  },
  {
-  "id": "04-05-3",
-  "chapter": "04_golden",
+  "id": "05-05-3",
+  "chapter": "05_golden",
   "para": 5,
   "idx": 3,
   "kind": "still",
@@ -1642,8 +2218,8 @@
   "desc": "Late Roman Antioch at peace at sunset, smoke rising from hearths"
  },
  {
-  "id": "05-00-0",
-  "chapter": "05_festival",
+  "id": "06-00-0",
+  "chapter": "06_festival",
   "para": 0,
   "idx": 0,
   "kind": "still",
@@ -1655,8 +2231,8 @@
   "desc": "Antioch in the 6th century AD seen from Mount Silpius at morning: red roofs, colonnaded avenues, stone basilica churches with pitched timber roofs, the river and its island"
  },
  {
-  "id": "05-00-1",
-  "chapter": "05_festival",
+  "id": "06-00-1",
+  "chapter": "06_festival",
   "para": 0,
   "idx": 1,
   "kind": "photo",
@@ -1673,8 +2249,8 @@
   "desc": "Gold coin (solidus) of the emperor Justin I"
  },
  {
-  "id": "05-00-2",
-  "chapter": "05_festival",
+  "id": "06-00-2",
+  "chapter": "06_festival",
   "para": 0,
   "idx": 2,
   "kind": "still",
@@ -1687,8 +2263,8 @@
   "desc": "A large octagonal church with a gilded roof on a river island in a late Roman city, morning light, 6th century"
  },
  {
-  "id": "05-01-0",
-  "chapter": "05_festival",
+  "id": "06-01-0",
+  "chapter": "06_festival",
   "para": 1,
   "idx": 0,
   "kind": "still",
@@ -1700,8 +2276,8 @@
   "desc": "A Byzantine official in a long tunic and cloak writing a chronicle at a desk in a 6th-century house, codex books on a shelf"
  },
  {
-  "id": "05-01-1",
-  "chapter": "05_festival",
+  "id": "06-01-1",
+  "chapter": "06_festival",
   "para": 1,
   "idx": 1,
   "kind": "still",
@@ -1714,8 +2290,8 @@
   "desc": "A 6th-century Greek codex open on a desk, columns of handwritten text, a reed pen and inkpot"
  },
  {
-  "id": "05-02-0",
-  "chapter": "05_festival",
+  "id": "06-02-0",
+  "chapter": "06_festival",
   "para": 2,
   "idx": 0,
   "kind": "still",
@@ -1727,8 +2303,8 @@
   "desc": "A great fire spreading along the timber-roofed houses of a late Roman street at night, people carrying water jars"
  },
  {
-  "id": "05-02-1",
-  "chapter": "05_festival",
+  "id": "06-02-1",
+  "chapter": "06_festival",
   "para": 2,
   "idx": 1,
   "kind": "still",
@@ -1741,8 +2317,8 @@
   "desc": "Charred roof beams and ash in a burnt-out house in morning light"
  },
  {
-  "id": "05-03-0",
-  "chapter": "05_festival",
+  "id": "06-03-0",
+  "chapter": "06_festival",
   "para": 3,
   "idx": 0,
   "kind": "vid",
@@ -1754,8 +2330,8 @@
   "desc": "Crowds in colourful 6th-century tunics and cloaks filling a colonnaded street of Antioch for a festival, banners and garlands"
  },
  {
-  "id": "05-03-1",
-  "chapter": "05_festival",
+  "id": "06-03-1",
+  "chapter": "06_festival",
   "para": 3,
   "idx": 1,
   "kind": "vid",
@@ -1768,8 +2344,8 @@
   "desc": "Sixth-century Antioch at morning, crowds filling the main street"
  },
  {
-  "id": "05-04-0",
-  "chapter": "05_festival",
+  "id": "06-04-0",
+  "chapter": "06_festival",
   "para": 4,
   "idx": 0,
   "kind": "still",
@@ -1781,8 +2357,8 @@
   "desc": "A cup of wine on a table in a sunlit 6th-century house in the morning, ripples on its surface"
  },
  {
-  "id": "05-05-0",
-  "chapter": "05_festival",
+  "id": "06-05-0",
+  "chapter": "06_festival",
   "para": 5,
   "idx": 0,
   "kind": "vid",
@@ -1794,8 +2370,8 @@
   "desc": "A colonnaded street in a late Roman city collapsing in daylight during an earthquake, people running, dust bursting"
  },
  {
-  "id": "05-05-1",
-  "chapter": "05_festival",
+  "id": "06-05-1",
+  "chapter": "06_festival",
   "para": 5,
   "idx": 1,
   "kind": "still",
@@ -1808,8 +2384,8 @@
   "desc": "A late Roman basilica collapsing in daylight, dust bursting through its colonnade"
  },
  {
-  "id": "05-05-2",
-  "chapter": "05_festival",
+  "id": "06-05-2",
+  "chapter": "06_festival",
   "para": 5,
   "idx": 2,
   "kind": "still",
@@ -1822,8 +2398,8 @@
   "desc": "Houses on the steep lower slope of a rocky mountain above a ruined city, still standing, dust below"
  },
  {
-  "id": "06-00-0",
-  "chapter": "06_fire",
+  "id": "07-00-0",
+  "chapter": "07_fire",
   "para": 0,
   "idx": 0,
   "kind": "still",
@@ -1835,8 +2411,8 @@
   "desc": "Smoke beginning to rise from collapsed houses in a ruined late Roman street, small flames among the timbers"
  },
  {
-  "id": "06-00-1",
-  "chapter": "06_fire",
+  "id": "07-00-1",
+  "chapter": "07_fire",
   "para": 0,
   "idx": 1,
   "kind": "vid",
@@ -1849,8 +2425,8 @@
   "desc": "Flames spreading through the ruins of a late Roman city at night, driven by wind, embers flying"
  },
  {
-  "id": "06-00-2",
-  "chapter": "06_fire",
+  "id": "07-00-2",
+  "chapter": "07_fire",
   "para": 0,
   "idx": 2,
   "kind": "still",
@@ -1863,8 +2439,8 @@
   "desc": "A whole late Roman city burning at night seen from the mountain, a wall of fire and smoke, glowing embers raining down"
  },
  {
-  "id": "06-00-3",
-  "chapter": "06_fire",
+  "id": "07-00-3",
+  "chapter": "07_fire",
   "para": 0,
   "idx": 3,
   "kind": "still",
@@ -1877,8 +2453,8 @@
   "desc": "Embers and burning fragments falling like rain through smoke onto broken columns"
  },
  {
-  "id": "06-01-0",
-  "chapter": "06_fire",
+  "id": "07-01-0",
+  "chapter": "07_fire",
   "para": 1,
   "idx": 0,
   "kind": "still",
@@ -1890,8 +2466,8 @@
   "desc": "A large octagonal church with a gilded roof standing amid ruins and smoke in a late Roman city"
  },
  {
-  "id": "06-01-1",
-  "chapter": "06_fire",
+  "id": "07-01-1",
+  "chapter": "07_fire",
   "para": 1,
   "idx": 1,
   "kind": "vid",
@@ -1904,8 +2480,8 @@
   "desc": "A large octagonal late Roman church burning at night, its gilded roof collapsing in flames"
  },
  {
-  "id": "06-02-0",
-  "chapter": "06_fire",
+  "id": "07-02-0",
+  "chapter": "07_fire",
   "para": 2,
   "idx": 0,
   "kind": "still",
@@ -1921,8 +2497,8 @@
   "desc": "An elderly bishop in 6th-century vestments in a burning street at night, seen from behind, flames ahead"
  },
  {
-  "id": "06-02-1",
-  "chapter": "06_fire",
+  "id": "07-02-1",
+  "chapter": "07_fire",
   "para": 2,
   "idx": 1,
   "kind": "still",
@@ -1935,8 +2511,8 @@
   "desc": "A huge iron cauldron of black boiling pitch over a fire in a craftsmen's workshop, smoke rising"
  },
  {
-  "id": "06-03-0",
-  "chapter": "06_fire",
+  "id": "07-03-0",
+  "chapter": "07_fire",
   "para": 3,
   "idx": 0,
   "kind": "vid",
@@ -1948,8 +2524,8 @@
   "desc": "\"c. 250,000 dead\" counter"
  },
  {
-  "id": "06-03-1",
-  "chapter": "06_fire",
+  "id": "07-03-1",
+  "chapter": "07_fire",
   "para": 3,
   "idx": 1,
   "kind": "still",
@@ -1962,8 +2538,8 @@
   "desc": "The ruins of a late Roman city at a grey smoky dawn after a fire, blackened columns, not a roof standing"
  },
  {
-  "id": "06-03-2",
-  "chapter": "06_fire",
+  "id": "07-03-2",
+  "chapter": "07_fire",
   "para": 3,
   "idx": 2,
   "kind": "still",
@@ -1976,8 +2552,8 @@
   "desc": "Abandoned festival garlands and a broken pottery jar lying in ash on a street"
  },
  {
-  "id": "06-04-0",
-  "chapter": "06_fire",
+  "id": "07-04-0",
+  "chapter": "07_fire",
   "para": 4,
   "idx": 0,
   "kind": "still",
@@ -1989,8 +2565,8 @@
   "desc": "Refugees with bundles and children walking out of a ruined smoking city along a road, 6th century"
  },
  {
-  "id": "06-04-1",
-  "chapter": "06_fire",
+  "id": "07-04-1",
+  "chapter": "07_fire",
   "para": 4,
   "idx": 1,
   "kind": "still",
@@ -2003,8 +2579,8 @@
   "desc": "Bandits with clubs stopping refugees on a country road at dusk, seen from a distance"
  },
  {
-  "id": "06-05-0",
-  "chapter": "06_fire",
+  "id": "07-05-0",
+  "chapter": "07_fire",
   "para": 5,
   "idx": 0,
   "kind": "still",
@@ -2016,8 +2592,8 @@
   "desc": "Townspeople in 6th-century tunics digging through a mountain of rubble with bare hands and wooden shovels, dust in the morning light"
  },
  {
-  "id": "06-05-1",
-  "chapter": "06_fire",
+  "id": "07-05-1",
+  "chapter": "07_fire",
   "para": 5,
   "idx": 1,
   "kind": "still",
@@ -2030,8 +2606,8 @@
   "desc": "A small hand reaching up from a gap in rubble towards the light"
  },
  {
-  "id": "06-05-2",
-  "chapter": "06_fire",
+  "id": "07-05-2",
+  "chapter": "07_fire",
   "para": 5,
   "idx": 2,
   "kind": "still",
@@ -2044,8 +2620,8 @@
   "desc": "A mother holding a newborn baby wrapped in cloth in a makeshift shelter among ruins, faces hidden in shadow, 6th century"
  },
  {
-  "id": "06-06-0",
-  "chapter": "06_fire",
+  "id": "07-06-0",
+  "chapter": "07_fire",
   "para": 6,
   "idx": 0,
   "kind": "still",
@@ -2057,8 +2633,8 @@
   "desc": "Clouds parting in a pale sky above a ruined city with a faint shape of light like a cross, crowds kneeling among the ruins"
  },
  {
-  "id": "06-06-1",
-  "chapter": "06_fire",
+  "id": "07-06-1",
+  "chapter": "07_fire",
   "para": 6,
   "idx": 1,
   "kind": "detail",
@@ -2073,12 +2649,12 @@
    0.82,
    0.78
   ],
-  "parent": "06-06-0",
+  "parent": "07-06-0",
   "desc": "closer view"
  },
  {
-  "id": "06-07-0",
-  "chapter": "06_fire",
+  "id": "07-07-0",
+  "chapter": "07_fire",
   "para": 7,
   "idx": 0,
   "kind": "still",
@@ -2090,8 +2666,8 @@
   "desc": "A grand 6th-century imperial palace hall in Constantinople, a messenger kneeling before the elderly emperor on his throne"
  },
  {
-  "id": "06-07-1",
-  "chapter": "06_fire",
+  "id": "07-07-1",
+  "chapter": "07_fire",
   "para": 7,
   "idx": 1,
   "kind": "still",
@@ -2104,8 +2680,8 @@
   "desc": "An elderly Byzantine emperor without his crown, in a plain tunic, weeping in a dim church lit by lamps, seen from the side"
  },
  {
-  "id": "06-07-2",
-  "chapter": "06_fire",
+  "id": "07-07-2",
+  "chapter": "07_fire",
   "para": 7,
   "idx": 2,
   "kind": "photo",
@@ -2118,8 +2694,8 @@
   "desc": "Gold coins (solidi) of Justin I"
  },
  {
-  "id": "07-00-0",
-  "chapter": "07_cityofgod",
+  "id": "08-00-0",
+  "chapter": "08_cityofgod",
   "para": 0,
   "idx": 0,
   "kind": "still",
@@ -2131,8 +2707,8 @@
   "desc": "Workmen rebuilding a stone basilica church with timber scaffolding in a ruined 6th-century city"
  },
  {
-  "id": "07-00-1",
-  "chapter": "07_cityofgod",
+  "id": "08-00-1",
+  "chapter": "08_cityofgod",
   "para": 0,
   "idx": 1,
   "kind": "still",
@@ -2145,8 +2721,8 @@
   "desc": "A 6th-century Byzantine official in a long cloak inspecting building plans with masons on a building site"
  },
  {
-  "id": "07-00-2",
-  "chapter": "07_cityofgod",
+  "id": "08-00-2",
+  "chapter": "08_cityofgod",
   "para": 0,
   "idx": 2,
   "kind": "photo",
@@ -2163,8 +2739,8 @@
   "desc": "Mosaic of the emperor Justinian, San Vitale, Ravenna"
  },
  {
-  "id": "07-00-3",
-  "chapter": "07_cityofgod",
+  "id": "08-00-3",
+  "chapter": "08_cityofgod",
   "para": 0,
   "idx": 3,
   "kind": "photo",
@@ -2181,8 +2757,8 @@
   "desc": "Mosaic of the empress Theodora, San Vitale, Ravenna"
  },
  {
-  "id": "07-01-0",
-  "chapter": "07_cityofgod",
+  "id": "08-01-0",
+  "chapter": "08_cityofgod",
   "para": 1,
   "idx": 0,
   "kind": "still",
@@ -2198,8 +2774,8 @@
   "desc": "A half-rebuilt late Roman city with scaffolding, struck by an earthquake in winter, walls and new buildings falling, grey sky"
  },
  {
-  "id": "07-01-1",
-  "chapter": "07_cityofgod",
+  "id": "08-01-1",
+  "chapter": "08_cityofgod",
   "para": 1,
   "idx": 1,
   "kind": "detail",
@@ -2214,12 +2790,12 @@
    0.82,
    0.78
   ],
-  "parent": "07-01-0",
+  "parent": "08-01-0",
   "desc": "closer view"
  },
  {
-  "id": "07-01-2",
-  "chapter": "07_cityofgod",
+  "id": "08-01-2",
+  "chapter": "08_cityofgod",
   "para": 1,
   "idx": 2,
   "kind": "vid",
@@ -2232,8 +2808,8 @@
   "desc": "City walls with towers collapsing down a mountainside in an earthquake, winter, dust"
  },
  {
-  "id": "07-01-3",
-  "chapter": "07_cityofgod",
+  "id": "08-01-3",
+  "chapter": "08_cityofgod",
   "para": 1,
   "idx": 3,
   "kind": "vid",
@@ -2246,8 +2822,8 @@
   "desc": "\"At least 4,870 dead\" counter"
  },
  {
-  "id": "07-02-0",
-  "chapter": "07_cityofgod",
+  "id": "08-02-0",
+  "chapter": "08_cityofgod",
   "para": 2,
   "idx": 0,
   "kind": "still",
@@ -2260,8 +2836,8 @@
   "desc": "A ruined late Roman city under falling snow, survivors huddled around small fires"
  },
  {
-  "id": "07-02-1",
-  "chapter": "07_cityofgod",
+  "id": "08-02-1",
+  "chapter": "08_cityofgod",
   "para": 2,
   "idx": 1,
   "kind": "vid",
@@ -2274,8 +2850,8 @@
   "desc": "A long procession of barefoot townspeople in 6th-century cloaks walking along a muddy road out of a ruined city in winter, carrying crosses and candles"
  },
  {
-  "id": "07-03-0",
-  "chapter": "07_cityofgod",
+  "id": "08-03-0",
+  "chapter": "08_cityofgod",
   "para": 3,
   "idx": 0,
   "kind": "still",
@@ -2287,8 +2863,8 @@
   "desc": "People kneeling in prayer in the snowy ruins of a church at dusk, candles burning"
  },
  {
-  "id": "07-03-1",
-  "chapter": "07_cityofgod",
+  "id": "08-03-1",
+  "chapter": "08_cityofgod",
   "para": 3,
   "idx": 1,
   "kind": "still",
@@ -2305,8 +2881,8 @@
   "desc": "The ruined city at a cold winter dawn, light breaking through clouds over the mountain"
  },
  {
-  "id": "08-00-0",
-  "chapter": "08_persia",
+  "id": "09-00-0",
+  "chapter": "09_persia",
   "para": 0,
   "idx": 0,
   "kind": "still",
@@ -2318,8 +2894,8 @@
   "desc": "Byzantine and Persian envoys exchanging a sealed treaty in a grand hall, 6th century"
  },
  {
-  "id": "08-00-1",
-  "chapter": "08_persia",
+  "id": "09-00-1",
+  "chapter": "09_persia",
   "para": 0,
   "idx": 1,
   "kind": "detail",
@@ -2334,12 +2910,12 @@
    0.82,
    0.78
   ],
-  "parent": "08-00-0",
+  "parent": "09-00-0",
   "desc": "closer view"
  },
  {
-  "id": "08-00-2",
-  "chapter": "08_persia",
+  "id": "09-00-2",
+  "chapter": "09_persia",
   "para": 0,
   "idx": 2,
   "kind": "still",
@@ -2352,8 +2928,8 @@
   "desc": "Heavy chests of gold coins and ingots being counted by Byzantine officials in a palace treasury, 6th century"
  },
  {
-  "id": "08-00-3",
-  "chapter": "08_persia",
+  "id": "09-00-3",
+  "chapter": "09_persia",
   "para": 0,
   "idx": 3,
   "kind": "vid",
@@ -2366,8 +2942,8 @@
   "desc": "The Roman and Persian empires in 540, Antioch near the frontier"
  },
  {
-  "id": "08-01-0",
-  "chapter": "08_persia",
+  "id": "09-01-0",
+  "chapter": "09_persia",
   "para": 1,
   "idx": 0,
   "kind": "photo",
@@ -2383,8 +2959,8 @@
   "desc": "Silver drachm of the Persian king Khosrow I"
  },
  {
-  "id": "08-01-1",
-  "chapter": "08_persia",
+  "id": "09-01-1",
+  "chapter": "09_persia",
   "para": 1,
   "idx": 1,
   "kind": "vid",
@@ -2397,8 +2973,8 @@
   "desc": "A Sasanian Persian army on the march through the Syrian plain, armoured cavalry with long lances and mail, banners, dust, 6th century"
  },
  {
-  "id": "08-01-2",
-  "chapter": "08_persia",
+  "id": "09-01-2",
+  "chapter": "09_persia",
   "para": 1,
   "idx": 2,
   "kind": "photo",
@@ -2415,8 +2991,8 @@
   "desc": "Rock relief of a Sasanian armoured horseman at Taq-e Bostan, Iran"
  },
  {
-  "id": "08-02-0",
-  "chapter": "08_persia",
+  "id": "09-02-0",
+  "chapter": "09_persia",
   "para": 2,
   "idx": 0,
   "kind": "vid",
@@ -2428,8 +3004,8 @@
   "desc": "Persian soldiers storming over a damaged late Roman city wall on a mountainside, defenders falling back, smoke"
  },
  {
-  "id": "08-02-1",
-  "chapter": "08_persia",
+  "id": "09-02-1",
+  "chapter": "09_persia",
   "para": 2,
   "idx": 1,
   "kind": "still",
@@ -2442,8 +3018,8 @@
   "desc": "Sasanian soldiers looting a colonnaded street of a late Roman city, townspeople fleeing"
  },
  {
-  "id": "08-03-0",
-  "chapter": "08_persia",
+  "id": "09-03-0",
+  "chapter": "09_persia",
   "para": 3,
   "idx": 0,
   "kind": "vid",
@@ -2455,8 +3031,8 @@
   "desc": "A late Roman city burning at night, flames over colonnades and basilica roofs"
  },
  {
-  "id": "08-03-1",
-  "chapter": "08_persia",
+  "id": "09-03-1",
+  "chapter": "09_persia",
   "para": 3,
   "idx": 1,
   "kind": "still",
@@ -2469,8 +3045,8 @@
   "desc": "A 6th-century Byzantine historian writing at a desk with codices, a window behind, Constantinople"
  },
  {
-  "id": "08-03-2",
-  "chapter": "08_persia",
+  "id": "09-03-2",
+  "chapter": "09_persia",
   "para": 3,
   "idx": 2,
   "kind": "detail",
@@ -2485,12 +3061,12 @@
    0.82,
    0.78
   ],
-  "parent": "08-03-1",
+  "parent": "09-03-1",
   "desc": "closer view"
  },
  {
-  "id": "08-04-0",
-  "chapter": "08_persia",
+  "id": "09-04-0",
+  "chapter": "09_persia",
   "para": 4,
   "idx": 0,
   "kind": "still",
@@ -2502,8 +3078,8 @@
   "desc": "A Persian king with courtiers at the shore of the Mediterranean Sea beside an ancient harbour town, horses waiting, 6th century"
  },
  {
-  "id": "08-04-1",
-  "chapter": "08_persia",
+  "id": "09-04-1",
+  "chapter": "09_persia",
   "para": 4,
   "idx": 1,
   "kind": "vid",
@@ -2516,8 +3092,8 @@
   "desc": "A long column of captives, men, women and children, walking east across a dusty plain guarded by Persian horsemen, 6th century"
  },
  {
-  "id": "08-05-0",
-  "chapter": "08_persia",
+  "id": "09-05-0",
+  "chapter": "09_persia",
   "para": 5,
   "idx": 0,
   "kind": "photo",
@@ -2533,8 +3109,8 @@
   "desc": "The great arch of the Sasanian palace at Ctesiphon, Iraq"
  },
  {
-  "id": "08-05-1",
-  "chapter": "08_persia",
+  "id": "09-05-1",
+  "chapter": "09_persia",
   "para": 5,
   "idx": 1,
   "kind": "still",
@@ -2547,8 +3123,8 @@
   "desc": "A new late antique city being built beside a wide river in Mesopotamia: a grid of streets, a bath building and a hippodrome under construction, palm trees, 6th century"
  },
  {
-  "id": "08-05-2",
-  "chapter": "08_persia",
+  "id": "09-05-2",
+  "chapter": "09_persia",
   "para": 5,
   "idx": 2,
   "kind": "vid",
@@ -2561,8 +3137,8 @@
   "desc": "The deportation route from Antioch to Ctesiphon"
  },
  {
-  "id": "09-00-0",
-  "chapter": "09_plague",
+  "id": "10-00-0",
+  "chapter": "10_plague",
   "para": 0,
   "idx": 0,
   "kind": "still",
@@ -2578,8 +3154,8 @@
   "desc": "A busy 6th-century harbour in Egypt at the mouth of the Nile, merchant ships unloading sacks of grain"
  },
  {
-  "id": "09-00-1",
-  "chapter": "09_plague",
+  "id": "10-00-1",
+  "chapter": "10_plague",
   "para": 0,
   "idx": 1,
   "kind": "vid",
@@ -2592,8 +3168,8 @@
   "desc": "The spread of the plague from Pelusium across the eastern Mediterranean, 541–542"
  },
  {
-  "id": "09-00-2",
-  "chapter": "09_plague",
+  "id": "10-00-2",
+  "chapter": "10_plague",
   "para": 0,
   "idx": 2,
   "kind": "still",
@@ -2606,8 +3182,8 @@
   "desc": "Rats running between grain sacks in the dark hold of a wooden ship"
  },
  {
-  "id": "09-01-0",
-  "chapter": "09_plague",
+  "id": "10-01-0",
+  "chapter": "10_plague",
   "para": 1,
   "idx": 0,
   "kind": "still",
@@ -2619,8 +3195,8 @@
   "desc": "A sick boy lying on a simple bed in a 6th-century house, his mother sitting beside him by lamplight, faces in shadow"
  },
  {
-  "id": "09-01-1",
-  "chapter": "09_plague",
+  "id": "10-01-1",
+  "chapter": "10_plague",
   "para": 1,
   "idx": 1,
   "kind": "still",
@@ -2637,8 +3213,8 @@
   "desc": "A middle-aged 6th-century scholar writing at a desk in Antioch, codices around him, grey light from a window"
  },
  {
-  "id": "09-02-0",
-  "chapter": "09_plague",
+  "id": "10-02-0",
+  "chapter": "10_plague",
   "para": 2,
   "idx": 0,
   "kind": "vid",
@@ -2650,8 +3226,8 @@
   "desc": "An empty street of a late antique city in grey light, a cart with shrouded bodies, smoke rising, a few figures in cloaks"
  },
  {
-  "id": "09-02-1",
-  "chapter": "09_plague",
+  "id": "10-02-1",
+  "chapter": "10_plague",
   "para": 2,
   "idx": 1,
   "kind": "still",
@@ -2664,8 +3240,8 @@
   "desc": "A grieving man's hands resting on a small wrapped shroud, candles, 6th century, no face visible"
  },
  {
-  "id": "09-03-0",
-  "chapter": "09_plague",
+  "id": "10-03-0",
+  "chapter": "10_plague",
   "para": 3,
   "idx": 0,
   "kind": "still",
@@ -2681,8 +3257,8 @@
   "desc": "A large octagonal church with a damaged roof collapsing in an earthquake, 6th century, grey light"
  },
  {
-  "id": "09-03-1",
-  "chapter": "09_plague",
+  "id": "10-03-1",
+  "chapter": "10_plague",
   "para": 3,
   "idx": 1,
   "kind": "detail",
@@ -2697,12 +3273,12 @@
    0.82,
    0.78
   ],
-  "parent": "09-03-0",
+  "parent": "10-03-0",
   "desc": "closer view"
  },
  {
-  "id": "09-03-2",
-  "chapter": "09_plague",
+  "id": "10-03-2",
+  "chapter": "10_plague",
   "para": 3,
   "idx": 2,
   "kind": "still",
@@ -2715,8 +3291,8 @@
   "desc": "Overgrown broken columns and a fallen marble capital in long grass"
  },
  {
-  "id": "10-00-0",
-  "chapter": "10_centuries",
+  "id": "11-00-0",
+  "chapter": "11_centuries",
   "para": 0,
   "idx": 0,
   "kind": "vid",
@@ -2732,8 +3308,8 @@
   "desc": "Antioch between the Byzantine Empire and the caliphate, 7th to 11th centuries"
  },
  {
-  "id": "10-00-1",
-  "chapter": "10_centuries",
+  "id": "11-00-1",
+  "chapter": "11_centuries",
   "para": 0,
   "idx": 1,
   "kind": "photo",
@@ -2750,8 +3326,8 @@
   "desc": "The ancient walls of Antioch climbing the slopes of Mount Silpius"
  },
  {
-  "id": "10-01-0",
-  "chapter": "10_centuries",
+  "id": "11-01-0",
+  "chapter": "11_centuries",
   "para": 1,
   "idx": 0,
   "kind": "photo",
@@ -2771,8 +3347,8 @@
   "desc": "Medieval manuscript illumination of the crusaders besieging Antioch"
  },
  {
-  "id": "10-01-1",
-  "chapter": "10_centuries",
+  "id": "11-01-1",
+  "chapter": "11_centuries",
   "para": 1,
   "idx": 1,
   "kind": "detail",
@@ -2787,12 +3363,12 @@
    0.82,
    0.78
   ],
-  "parent": "10-01-0",
+  "parent": "11-01-0",
   "desc": "closer view"
  },
  {
-  "id": "10-01-2",
-  "chapter": "10_centuries",
+  "id": "11-01-2",
+  "chapter": "11_centuries",
   "para": 1,
   "idx": 2,
   "kind": "vid",
@@ -2805,8 +3381,8 @@
   "desc": "Medieval crusader knights in mail and surcoats on a hill looking down at a walled city between a river and a mountain at dusk, tents of a siege camp below"
  },
  {
-  "id": "10-01-3",
-  "chapter": "10_centuries",
+  "id": "11-01-3",
+  "chapter": "11_centuries",
   "para": 1,
   "idx": 3,
   "kind": "still",
@@ -2819,8 +3395,8 @@
   "desc": "A massive medieval stone city wall with dozens of square towers running up a steep rocky mountain to a citadel on the summit, 11th century"
  },
  {
-  "id": "10-02-0",
-  "chapter": "10_centuries",
+  "id": "11-02-0",
+  "chapter": "11_centuries",
   "para": 2,
   "idx": 0,
   "kind": "still",
@@ -2836,8 +3412,8 @@
   "desc": "A Seljuk Turkish governor in a fur-trimmed robe and turban on a city wall looking down at an enemy camp, 11th century"
  },
  {
-  "id": "10-02-1",
-  "chapter": "10_centuries",
+  "id": "11-02-1",
+  "chapter": "11_centuries",
   "para": 2,
   "idx": 1,
   "kind": "detail",
@@ -2852,12 +3428,12 @@
    0.82,
    0.78
   ],
-  "parent": "10-02-0",
+  "parent": "11-02-0",
   "desc": "closer view"
  },
  {
-  "id": "10-02-2",
-  "chapter": "10_centuries",
+  "id": "11-02-2",
+  "chapter": "11_centuries",
   "para": 2,
   "idx": 2,
   "kind": "still",
@@ -2870,8 +3446,8 @@
   "desc": "A muddy crusader siege camp in winter rain outside high stone walls, ragged tents, thin horses, 11th century"
  },
  {
-  "id": "10-02-3",
-  "chapter": "10_centuries",
+  "id": "11-02-3",
+  "chapter": "11_centuries",
   "para": 2,
   "idx": 3,
   "kind": "still",
@@ -2884,8 +3460,8 @@
   "desc": "Starving crusader soldiers in torn mail sharing a crust of bread around a smoking fire in the rain"
  },
  {
-  "id": "10-03-0",
-  "chapter": "10_centuries",
+  "id": "11-03-0",
+  "chapter": "11_centuries",
   "para": 3,
   "idx": 0,
   "kind": "still",
@@ -2901,8 +3477,8 @@
   "desc": "A crusader camp at night shaken by an earthquake, tents collapsing, men stumbling, the walls of a city behind"
  },
  {
-  "id": "10-03-1",
-  "chapter": "10_centuries",
+  "id": "11-03-1",
+  "chapter": "11_centuries",
   "para": 3,
   "idx": 1,
   "kind": "detail",
@@ -2917,12 +3493,12 @@
    0.82,
    0.78
   ],
-  "parent": "10-03-0",
+  "parent": "11-03-0",
   "desc": "closer view"
  },
  {
-  "id": "10-03-2",
-  "chapter": "10_centuries",
+  "id": "11-03-2",
+  "chapter": "11_centuries",
   "para": 3,
   "idx": 2,
   "kind": "still",
@@ -2935,8 +3511,8 @@
   "desc": "A medieval bishop in a mitre leading kneeling crusaders in prayer in a muddy camp"
  },
  {
-  "id": "10-04-0",
-  "chapter": "10_centuries",
+  "id": "11-04-0",
+  "chapter": "11_centuries",
   "para": 4,
   "idx": 0,
   "kind": "still",
@@ -2948,8 +3524,8 @@
   "desc": "Crusader knights charging a Seljuk army of horse archers on a plain beside a river, 11th century"
  },
  {
-  "id": "10-04-1",
-  "chapter": "10_centuries",
+  "id": "11-04-1",
+  "chapter": "11_centuries",
   "para": 4,
   "idx": 1,
   "kind": "still",
@@ -2962,8 +3538,8 @@
   "desc": "Crusaders pouring through a gate into a medieval city at night, fires and fighting in the streets"
  },
  {
-  "id": "10-04-2",
-  "chapter": "10_centuries",
+  "id": "11-04-2",
+  "chapter": "11_centuries",
   "para": 4,
   "idx": 2,
   "kind": "still",
@@ -2976,8 +3552,8 @@
   "desc": "A vast Seljuk Turkish army with banners encamped around a walled city, seen from the walls"
  },
  {
-  "id": "10-04-3",
-  "chapter": "10_centuries",
+  "id": "11-04-3",
+  "chapter": "11_centuries",
   "para": 4,
   "idx": 3,
   "kind": "detail",
@@ -2992,12 +3568,12 @@
    0.82,
    0.78
   ],
-  "parent": "10-04-2",
+  "parent": "11-04-2",
   "desc": "closer view"
  },
  {
-  "id": "10-05-0",
-  "chapter": "10_centuries",
+  "id": "11-05-0",
+  "chapter": "11_centuries",
   "para": 5,
   "idx": 0,
   "kind": "vid",
@@ -3009,8 +3585,8 @@
   "desc": "The Principality of Antioch and the crusader states, 12th century"
  },
  {
-  "id": "10-05-1",
-  "chapter": "10_centuries",
+  "id": "11-05-1",
+  "chapter": "11_centuries",
   "para": 5,
   "idx": 1,
   "kind": "still",
@@ -3023,8 +3599,8 @@
   "desc": "A Mamluk army with yellow banners, armoured horsemen and siege engines advancing on a walled city, 13th century"
  },
  {
-  "id": "11-00-0",
-  "chapter": "11_baybars",
+  "id": "12-00-0",
+  "chapter": "12_baybars",
   "para": 0,
   "idx": 0,
   "kind": "still",
@@ -3040,8 +3616,8 @@
   "desc": "A worried crusader prince in a surcoat reading a letter in a stone hall by a window overlooking the sea, 13th century"
  },
  {
-  "id": "11-00-1",
-  "chapter": "11_baybars",
+  "id": "12-00-1",
+  "chapter": "12_baybars",
   "para": 0,
   "idx": 1,
   "kind": "detail",
@@ -3056,12 +3632,12 @@
    0.82,
    0.78
   ],
-  "parent": "11-00-0",
+  "parent": "12-00-0",
   "desc": "closer view"
  },
  {
-  "id": "11-00-2",
-  "chapter": "11_baybars",
+  "id": "12-00-2",
+  "chapter": "12_baybars",
   "para": 0,
   "idx": 2,
   "kind": "still",
@@ -3078,8 +3654,8 @@
   "desc": "A medieval walled city burning at night, Mamluk horsemen with banners riding in through a gate, 13th century"
  },
  {
-  "id": "11-01-0",
-  "chapter": "11_baybars",
+  "id": "12-01-0",
+  "chapter": "12_baybars",
   "para": 1,
   "idx": 0,
   "kind": "still",
@@ -3091,8 +3667,8 @@
   "desc": "Mamluk soldiers leading captives in chains out of a burning medieval city gate at night"
  },
  {
-  "id": "11-01-1",
-  "chapter": "11_baybars",
+  "id": "12-01-1",
+  "chapter": "12_baybars",
   "para": 1,
   "idx": 1,
   "kind": "detail",
@@ -3107,12 +3683,12 @@
    0.82,
    0.78
   ],
-  "parent": "11-01-0",
+  "parent": "12-01-0",
   "desc": "closer view"
  },
  {
-  "id": "11-01-2",
-  "chapter": "11_baybars",
+  "id": "12-01-2",
+  "chapter": "12_baybars",
   "para": 1,
   "idx": 2,
   "kind": "vid",
@@ -3125,8 +3701,8 @@
   "desc": "\"17,000 killed, 100,000 enslaved\" counter"
  },
  {
-  "id": "11-01-3",
-  "chapter": "11_baybars",
+  "id": "12-01-3",
+  "chapter": "12_baybars",
   "para": 1,
   "idx": 3,
   "kind": "still",
@@ -3139,8 +3715,8 @@
   "desc": "The interior of a large medieval church burning, its roof collapsing in flames"
  },
  {
-  "id": "11-02-0",
-  "chapter": "11_baybars",
+  "id": "12-02-0",
+  "chapter": "12_baybars",
   "para": 2,
   "idx": 0,
   "kind": "still",
@@ -3152,8 +3728,8 @@
   "desc": "A 13th-century scribe writing an Arabic letter with a reed pen on paper in a tent, a seal beside him, no readable text"
  },
  {
-  "id": "11-02-1",
-  "chapter": "11_baybars",
+  "id": "12-02-1",
+  "chapter": "12_baybars",
   "para": 2,
   "idx": 1,
   "kind": "still",
@@ -3170,8 +3746,8 @@
   "desc": "The smoking ruins of a medieval city on a mountainside at dawn, empty of people"
  },
  {
-  "id": "11-03-0",
-  "chapter": "11_baybars",
+  "id": "12-03-0",
+  "chapter": "12_baybars",
   "para": 3,
   "idx": 0,
   "kind": "still",
@@ -3183,8 +3759,8 @@
   "desc": "Empty ruins of medieval and Roman walls on a hillside above a small town, morning mist"
  },
  {
-  "id": "11-03-1",
-  "chapter": "11_baybars",
+  "id": "12-03-1",
+  "chapter": "12_baybars",
   "para": 3,
   "idx": 1,
   "kind": "still",
@@ -3197,8 +3773,8 @@
   "desc": "A small Ottoman-era town of low houses and gardens beside a river, below a rocky mountain with long ruined ancient walls, 19th century, no cars"
  },
  {
-  "id": "11-03-2",
-  "chapter": "11_baybars",
+  "id": "12-03-2",
+  "chapter": "12_baybars",
   "para": 3,
   "idx": 2,
   "kind": "photo",
@@ -3215,8 +3791,8 @@
   "desc": "Old photograph of Antioch and its stone bridge over the Orontes"
  },
  {
-  "id": "11-04-0",
-  "chapter": "11_baybars",
+  "id": "12-04-0",
+  "chapter": "12_baybars",
   "para": 4,
   "idx": 0,
   "kind": "still",
@@ -3228,8 +3804,8 @@
   "desc": "A cross-section of layered earth showing ancient Roman paving and broken columns buried deep beneath a modern street"
  },
  {
-  "id": "11-04-1",
-  "chapter": "11_baybars",
+  "id": "12-04-1",
+  "chapter": "12_baybars",
   "para": 4,
   "idx": 1,
   "kind": "photo",
@@ -3246,8 +3822,8 @@
   "desc": "Antakya and the Orontes today"
  },
  {
-  "id": "12-00-0",
-  "chapter": "12_2023",
+  "id": "13-00-0",
+  "chapter": "13_2023",
   "para": 0,
   "idx": 0,
   "kind": "photo",
@@ -3263,8 +3839,8 @@
   "desc": "A street in the old city of Antakya before 2023"
  },
  {
-  "id": "12-00-1",
-  "chapter": "12_2023",
+  "id": "13-00-1",
+  "chapter": "13_2023",
   "para": 0,
   "idx": 1,
   "kind": "detail",
@@ -3279,12 +3855,12 @@
    0.82,
    0.78
   ],
-  "parent": "12-00-0",
+  "parent": "13-00-0",
   "desc": "closer view"
  },
  {
-  "id": "12-00-2",
-  "chapter": "12_2023",
+  "id": "13-00-2",
+  "chapter": "13_2023",
   "para": 0,
   "idx": 2,
   "kind": "photo",
@@ -3301,8 +3877,8 @@
   "desc": "The Habib-i Neccar Mosque in Antakya"
  },
  {
-  "id": "12-01-0",
-  "chapter": "12_2023",
+  "id": "13-01-0",
+  "chapter": "13_2023",
   "para": 1,
   "idx": 0,
   "kind": "vid",
@@ -3318,8 +3894,8 @@
   "desc": "The two earthquakes of 6 February 2023 and Antakya"
  },
  {
-  "id": "12-01-1",
-  "chapter": "12_2023",
+  "id": "13-01-1",
+  "chapter": "13_2023",
   "para": 1,
   "idx": 1,
   "kind": "photo",
@@ -3336,8 +3912,8 @@
   "desc": "Collapsed buildings in Antakya after the earthquakes of February 2023"
  },
  {
-  "id": "12-02-0",
-  "chapter": "12_2023",
+  "id": "13-02-0",
+  "chapter": "13_2023",
   "para": 2,
   "idx": 0,
   "kind": "photo",
@@ -3349,8 +3925,8 @@
   "desc": "Aerial view of destroyed neighbourhoods of Antakya, February 2023"
  },
  {
-  "id": "12-02-1",
-  "chapter": "12_2023",
+  "id": "13-02-1",
+  "chapter": "13_2023",
   "para": 2,
   "idx": 1,
   "kind": "photo",
@@ -3363,8 +3939,8 @@
   "desc": "Rubble filling a street in Antakya after the earthquake"
  },
  {
-  "id": "12-02-2",
-  "chapter": "12_2023",
+  "id": "13-02-2",
+  "chapter": "13_2023",
   "para": 2,
   "idx": 2,
   "kind": "vid",
@@ -3377,8 +3953,8 @@
   "desc": "\"More than 20,000 killed in Hatay province\" counter"
  },
  {
-  "id": "12-03-0",
-  "chapter": "12_2023",
+  "id": "13-03-0",
+  "chapter": "13_2023",
   "para": 3,
   "idx": 0,
   "kind": "vid",
@@ -3394,8 +3970,8 @@
   "desc": "A British search and rescue team bringing a woman out of the rubble in Hatay, 9 February 2023"
  },
  {
-  "id": "12-03-1",
-  "chapter": "12_2023",
+  "id": "13-03-1",
+  "chapter": "13_2023",
   "para": 3,
   "idx": 1,
   "kind": "still",
@@ -3408,8 +3984,8 @@
   "desc": "Survivors digging through rubble with bare hands at grey dawn in a ruined Roman street"
  },
  {
-  "id": "12-03-2",
-  "chapter": "12_2023",
+  "id": "13-03-2",
+  "chapter": "13_2023",
   "para": 3,
   "idx": 2,
   "kind": "still",
@@ -3422,8 +3998,8 @@
   "desc": "Townspeople in 6th-century tunics digging through a mountain of rubble"
  },
  {
-  "id": "12-04-0",
-  "chapter": "12_2023",
+  "id": "13-04-0",
+  "chapter": "13_2023",
   "para": 4,
   "idx": 0,
   "kind": "photo",
@@ -3439,8 +4015,8 @@
   "desc": "A damaged historic house in Antakya after the earthquake"
  },
  {
-  "id": "12-04-1",
-  "chapter": "12_2023",
+  "id": "13-04-1",
+  "chapter": "13_2023",
   "para": 4,
   "idx": 1,
   "kind": "detail",
@@ -3455,12 +4031,12 @@
    0.82,
    0.78
   ],
-  "parent": "12-04-0",
+  "parent": "13-04-0",
   "desc": "closer view"
  },
  {
-  "id": "12-04-2",
-  "chapter": "12_2023",
+  "id": "13-04-2",
+  "chapter": "13_2023",
   "para": 4,
   "idx": 2,
   "kind": "photo",
@@ -3477,8 +4053,8 @@
   "desc": "Aerial view of a tent camp for earthquake survivors in Antakya, 2023"
  },
  {
-  "id": "12-05-0",
-  "chapter": "12_2023",
+  "id": "13-05-0",
+  "chapter": "13_2023",
   "para": 5,
   "idx": 0,
   "kind": "vid",
@@ -3490,8 +4066,8 @@
   "desc": "The meeting point of the plates near Antioch"
  },
  {
-  "id": "12-05-1",
-  "chapter": "12_2023",
+  "id": "13-05-1",
+  "chapter": "13_2023",
   "para": 5,
   "idx": 1,
   "kind": "still",
@@ -3504,8 +4080,8 @@
   "desc": "The long rocky ridge of Mount Silpius above a modern city at dusk, lights coming on"
  },
  {
-  "id": "12-06-0",
-  "chapter": "12_2023",
+  "id": "13-06-0",
+  "chapter": "13_2023",
   "para": 6,
   "idx": 0,
   "kind": "still",
@@ -3517,8 +4093,8 @@
   "desc": "Roman builders raising a new marble column with a wooden crane"
  },
  {
-  "id": "12-06-1",
-  "chapter": "12_2023",
+  "id": "13-06-1",
+  "chapter": "13_2023",
   "para": 6,
   "idx": 1,
   "kind": "still",
@@ -3531,8 +4107,8 @@
   "desc": "The rebuilt Roman city of Antioch at its height"
  },
  {
-  "id": "12-07-0",
-  "chapter": "12_2023",
+  "id": "13-07-0",
+  "chapter": "13_2023",
   "para": 7,
   "idx": 0,
   "kind": "photo",
@@ -3544,8 +4120,8 @@
   "desc": "The Tyche of Antioch, Roman marble copy, Vatican Museums"
  },
  {
-  "id": "12-07-1",
-  "chapter": "12_2023",
+  "id": "13-07-1",
+  "chapter": "13_2023",
   "para": 7,
   "idx": 1,
   "kind": "photo",
@@ -3558,8 +4134,8 @@
   "desc": "Antakya on the Orontes below Mount Silpius"
  },
  {
-  "id": "12-07-2",
-  "chapter": "12_2023",
+  "id": "13-07-2",
+  "chapter": "13_2023",
   "para": 7,
   "idx": 2,
   "kind": "card",

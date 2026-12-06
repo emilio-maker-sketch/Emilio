@@ -7,10 +7,10 @@ for c in cues: c['end'] = min(c['end'], COLD_END + 1.0)
 chs = {x['chapter']: x['start'] for x in items if x['type'] == 'card'}
 order = sorted(chs, key=chs.get); bounds = [(c, chs[c], chs[order[i + 1]] if i + 1 < len(order) else D) for i, c in enumerate(order)]
 PLAN = {'01_crown': [('Echoes of Time v2', 0.0), ('Dreams Become Real', 0.45), ('Long Note Two', 0.86)],
-        '02_trajan': [('Lost Frontier', 0.0), ('Ossuary 1 - A Beginning', 0.62)], '03_reborn': [('Eternal Hope', 0.0)], '04_golden': [('Bittersweet', 0.0)],
-        '05_festival': [('Unwritten Return', 0.0)], '06_fire': [('Long Note Four', 0.0), ('Ossuary 5 - Rest', 0.78)], '07_cityofgod': [('Ossuary 6 - Air', 0.0)],
-        '08_persia': [('Despair and Triumph', 0.0)], '09_plague': [('Ossuary 2 - Turn', 0.0)], '10_centuries': [('Score L2 - Revelation', 0.0)],
-        '11_baybars': [('Dark Times', 0.0)], '12_2023': [('Long Note One', 0.0), ('Score L4 - Finale', 0.62)]}
+        '02_kings': [('Lightless Dawn', 0.0), ('Long Note Three', 0.55)], '03_trajan': [('Lost Frontier', 0.0), ('Ossuary 1 - A Beginning', 0.62)], '04_reborn': [('Eternal Hope', 0.0)], '05_golden': [('Bittersweet', 0.0)],
+        '06_festival': [('Unwritten Return', 0.0)], '07_fire': [('Long Note Four', 0.0), ('Ossuary 5 - Rest', 0.78)], '08_cityofgod': [('Ossuary 6 - Air', 0.0)],
+        '09_persia': [('Despair and Triumph', 0.0)], '10_plague': [('Ossuary 2 - Turn', 0.0)], '11_centuries': [('Score L2 - Revelation', 0.0)],
+        '12_baybars': [('Dark Times', 0.0)], '13_2023': [('Long Note One', 0.0), ('Score L4 - Finale', 0.62)]}
 for ch, a, b in bounds:
     if ch == '01_crown':
         a2 = a; a = a2

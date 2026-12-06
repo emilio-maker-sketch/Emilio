@@ -1,0 +1,233 @@
+{
+ "id": "02_kings",
+ "title": "CHAPTER 2: KINGS AND ROMANS",
+ "paras": [
+  {
+   "wav": "build/narration/02_kings/00.wav",
+   "dur": 15.946,
+   "sentences": [
+    {
+     "text": "For more than two centuries, Antioch was the royal city of the Seleucid kings.",
+     "start": 0.0,
+     "end": 5.295
+    },
+    {
+     "text": "Seleucus and his successors added new quarters to it, until it had four, each with its own walls.",
+     "start": 5.675,
+     "end": 12.25
+    },
+    {
+     "text": "The Greeks called it the Tetrapolis, the Four Cities.",
+     "start": 12.63,
+     "end": 15.946
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/01.wav",
+   "dur": 12.477,
+   "sentences": [
+    {
+     "text": "The most famous of these kings was Antiochus the Fourth.",
+     "start": 0.0,
+     "end": 3.758
+    },
+    {
+     "text": "He called himself Epiphanes, God Made Manifest.",
+     "start": 4.138,
+     "end": 7.569
+    },
+    {
+     "text": "Some of his own subjects, it was said, called him Epimanes, the Madman.",
+     "start": 7.949,
+     "end": 12.477
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/02.wav",
+   "dur": 15.851,
+   "sentences": [
+    {
+     "text": "In 166 BC, he staged a vast festival and procession at Daphne, with thousands of soldiers, chariots, elephants, and treasure carried through the streets, to show the world that the Seleucid kingdom was still a great power.",
+     "start": 0.0,
+     "end": 15.851
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/03.wav",
+   "dur": 18.152,
+   "sentences": [
+    {
+     "text": "But the kingdom was already breaking apart.",
+     "start": 0.0,
+     "end": 2.562
+    },
+    {
+     "text": "Its kings fought each other for the throne, and the people of Antioch rebelled again and again.",
+     "start": 2.942,
+     "end": 8.863
+    },
+    {
+     "text": "In 83 BC, tired of their own dynasty, they invited a foreign king, Tigranes of Armenia, to rule them instead.",
+     "start": 9.243,
+     "end": 18.152
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/04.wav",
+   "dur": 19.919,
+   "sentences": [
+    {
+     "text": "Then came Rome.",
+     "start": 0.0,
+     "end": 1.163
+    },
+    {
+     "text": "In 64 BC, the Roman general Pompey arrived in Syria and ended the Seleucid kingdom for ever.",
+     "start": 1.543,
+     "end": 8.953
+    },
+    {
+     "text": "Antioch became Roman, but Rome allowed it to remain a free city.",
+     "start": 9.333,
+     "end": 13.862
+    },
+    {
+     "text": "In 47 BC, Julius Caesar himself visited and confirmed its freedom.",
+     "start": 14.242,
+     "end": 19.919
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/05.wav",
+   "dur": 15.471,
+   "sentences": [
+    {
+     "text": "The first emperors rebuilt Antioch as a showpiece of Roman power.",
+     "start": 0.0,
+     "end": 4.749
+    },
+    {
+     "text": "A great temple of Jupiter rose on the slopes of Mount Silpius, a Roman forum was laid out, and the emperor Tiberius built two long colonnades.",
+     "start": 5.129,
+     "end": 15.471
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/06.wav",
+   "dur": 17.432,
+   "sentences": [
+    {
+     "text": "It was in Antioch, in the year 19, that one of the most popular men in the empire died.",
+     "start": 0.0,
+     "end": 5.982
+    },
+    {
+     "text": "Germanicus, the emperor's adopted son and heir, fell ill here after a bitter feud with the governor of Syria, Piso.",
+     "start": 6.362,
+     "end": 14.128
+    },
+    {
+     "text": "He was convinced that Piso was poisoning him.",
+     "start": 14.508,
+     "end": 17.432
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/07.wav",
+   "dur": 20.842,
+   "sentences": [
+    {
+     "text": "The historian Tacitus records that in Germanicus's house were found strange things, remains of human bodies, spells, and his own name scratched on lead tablets.",
+     "start": 0.0,
+     "end": 11.171
+    },
+    {
+     "text": "He died in October of the year 19, and his body was laid out in the forum of Antioch before it was burned.",
+     "start": 11.551,
+     "end": 18.719
+    },
+    {
+     "text": "Nothing was ever proved.",
+     "start": 19.099,
+     "end": 20.842
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/08.wav",
+   "dur": 14.643,
+   "sentences": [
+    {
+     "text": "A few years later, a new movement reached the city.",
+     "start": 0.0,
+     "end": 3.218
+    },
+    {
+     "text": "Followers of Jesus of Nazareth came to preach among Antioch's large Jewish community, and then to the Greeks as well.",
+     "start": 3.598,
+     "end": 11.416
+    },
+    {
+     "text": "It was here that they were first called Christians.",
+     "start": 11.796,
+     "end": 14.643
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/09.wav",
+   "dur": 13.963,
+   "sentences": [
+    {
+     "text": "Peter is said to have led the community here, and Paul and Barnabas set out from Antioch on their journeys across the Roman world.",
+     "start": 0.0,
+     "end": 8.25
+    },
+    {
+     "text": "In one of his letters, Paul recalls that at Antioch he opposed Peter to his face.",
+     "start": 8.63,
+     "end": 13.963
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/10.wav",
+   "dur": 15.662,
+   "sentences": [
+    {
+     "text": "In 70, the Romans destroyed Jerusalem and its Temple.",
+     "start": 0.0,
+     "end": 4.233
+    },
+    {
+     "text": "The emperor Titus, the chronicler Malalas says, set up bronze figures taken from the Temple on one of Antioch's gates, which became known as the Gate of the Cherubim.",
+     "start": 4.613,
+     "end": 15.662
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_kings/11.wav",
+   "dur": 17.43,
+   "sentences": [
+    {
+     "text": "Titus and his father Vespasian also ordered one of the great engineering works of the Roman East: a tunnel cut through solid rock at Antioch's port, Seleucia, to turn aside the floods that threatened its harbour.",
+     "start": 0.0,
+     "end": 14.228
+    },
+    {
+     "text": "Their names are still carved at its entrance.",
+     "start": 14.608,
+     "end": 17.43
+    }
+   ]
+  }
+ ]
+}

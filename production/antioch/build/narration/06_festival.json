@@ -1,9 +1,9 @@
 {
- "id": "05_festival",
- "title": "CHAPTER 5: THE FESTIVAL",
+ "id": "06_festival",
+ "title": "CHAPTER 6: THE FESTIVAL",
  "paras": [
   {
-   "wav": "build/narration/05_festival/00.wav",
+   "wav": "build/narration/06_festival/00.wav",
    "dur": 15.721,
    "sentences": [
     {
@@ -24,7 +24,7 @@
    ]
   },
   {
-   "wav": "build/narration/05_festival/01.wav",
+   "wav": "build/narration/06_festival/01.wav",
    "dur": 14.503,
    "sentences": [
     {
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "wav": "build/narration/05_festival/02.wav",
+   "wav": "build/narration/06_festival/02.wav",
    "dur": 12.549,
    "sentences": [
     {
@@ -61,7 +61,7 @@
    ]
   },
   {
-   "wav": "build/narration/05_festival/03.wav",
+   "wav": "build/narration/06_festival/03.wav",
    "dur": 9.6,
    "sentences": [
     {
@@ -77,7 +77,7 @@
    ]
   },
   {
-   "wav": "build/narration/05_festival/04.wav",
+   "wav": "build/narration/06_festival/04.wav",
    "dur": 3.442,
    "sentences": [
     {
@@ -88,7 +88,7 @@
    ]
   },
   {
-   "wav": "build/narration/05_festival/05.wav",
+   "wav": "build/narration/06_festival/05.wav",
    "dur": 13.647,
    "sentences": [
     {

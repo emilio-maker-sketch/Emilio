@@ -1,9 +1,9 @@
 {
- "id": "09_plague",
- "title": "CHAPTER 9: THE PLAGUE",
+ "id": "10_plague",
+ "title": "CHAPTER 10: THE PLAGUE",
  "paras": [
   {
-   "wav": "build/narration/09_plague/00.wav",
+   "wav": "build/narration/10_plague/00.wav",
    "dur": 15.081,
    "sentences": [
     {
@@ -24,7 +24,7 @@
    ]
   },
   {
-   "wav": "build/narration/09_plague/01.wav",
+   "wav": "build/narration/10_plague/01.wav",
    "dur": 14.02,
    "sentences": [
     {
@@ -45,7 +45,7 @@
    ]
   },
   {
-   "wav": "build/narration/09_plague/02.wav",
+   "wav": "build/narration/10_plague/02.wav",
    "dur": 12.271,
    "sentences": [
     {
@@ -61,7 +61,7 @@
    ]
   },
   {
-   "wav": "build/narration/09_plague/03.wav",
+   "wav": "build/narration/10_plague/03.wav",
    "dur": 11.813,
    "sentences": [
     {

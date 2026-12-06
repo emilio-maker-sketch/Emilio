@@ -1,4 +1,4 @@
-# CHAPTER 7: THE CITY OF GOD
+# CHAPTER 8: THE CITY OF GOD
 
 Rebuilding began at once. The official in charge, Ephraim, worked so well that he was made patriarch in Euphrasius's place. In 527, Justin's nephew Justinian became emperor, and he and his wife Theodora sent even more money, for churches, baths, cisterns and a hospice.
 > WS | slow push | still | warm | | Workmen rebuilding a stone basilica church with timber scaffolding in a ruined 6th-century city {src: build/gen/s_rebuild6c.png}

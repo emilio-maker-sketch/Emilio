@@ -1,9 +1,9 @@
 {
- "id": "07_cityofgod",
- "title": "CHAPTER 7: THE CITY OF GOD",
+ "id": "08_cityofgod",
+ "title": "CHAPTER 8: THE CITY OF GOD",
  "paras": [
   {
-   "wav": "build/narration/07_cityofgod/00.wav",
+   "wav": "build/narration/08_cityofgod/00.wav",
    "dur": 21.169,
    "sentences": [
     {
@@ -24,7 +24,7 @@
    ]
   },
   {
-   "wav": "build/narration/07_cityofgod/01.wav",
+   "wav": "build/narration/08_cityofgod/01.wav",
    "dur": 18.619,
    "sentences": [
     {
@@ -50,7 +50,7 @@
    ]
   },
   {
-   "wav": "build/narration/07_cityofgod/02.wav",
+   "wav": "build/narration/08_cityofgod/02.wav",
    "dur": 14.414,
    "sentences": [
     {
@@ -76,7 +76,7 @@
    ]
   },
   {
-   "wav": "build/narration/07_cityofgod/03.wav",
+   "wav": "build/narration/08_cityofgod/03.wav",
    "dur": 9.331,
    "sentences": [
     {

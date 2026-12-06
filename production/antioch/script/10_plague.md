@@ -1,4 +1,4 @@
-# CHAPTER 9: THE PLAGUE
+# CHAPTER 10: THE PLAGUE
 
 The next disaster came by sea. In 541, a new disease appeared in the Egyptian port of Pelusium and spread along the trade routes to every corner of the Mediterranean. It was the bubonic plague.
 > WS | slow push | still | warm | | A busy 6th-century harbour in Egypt at the mouth of the Nile, merchant ships unloading sacks of grain {src: build/gen/s_pelusium.png} {STAMP: PELUSIUM, EGYPT | AD 541}

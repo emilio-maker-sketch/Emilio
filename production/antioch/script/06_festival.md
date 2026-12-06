@@ -1,4 +1,4 @@
-# CHAPTER 5: THE FESTIVAL
+# CHAPTER 6: THE FESTIVAL
 
 Four centuries passed. Antioch was now a Christian city of the eastern Roman Empire, ruled from Constantinople by the emperor Justin. Its skyline was crowded with churches, and the Golden House still stood at its heart.
 > EWS | slow push | still | warm | | Antioch in the 6th century AD seen from Mount Silpius at morning: red roofs, colonnaded avenues, stone basilica churches with pitched timber roofs, the river and its island {src: build/gen/s_antioch6c.png}

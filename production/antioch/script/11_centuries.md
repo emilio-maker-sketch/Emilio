@@ -1,4 +1,4 @@
-# CHAPTER 10: THE CRUSADERS
+# CHAPTER 11: THE CRUSADERS
 
 Antioch never recovered its old greatness. In 637, it was taken by the armies of the Arab caliphate. In the centuries that followed it changed hands again and again: Arabs, Byzantines, Seljuk Turks.
 > MAP | static | vid | map | | Antioch between the Byzantine Empire and the caliphate, 7th to 11th centuries {src: build/motion/g_frontier.mp4} {STAMP: ANTIOCH | AD 637}

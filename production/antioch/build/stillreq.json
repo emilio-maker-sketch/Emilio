@@ -8,6 +8,90 @@
   "prompt": "Dusk over a Roman city of red-tiled roofs spread along a plain at the foot of a long, high, rocky mountain ridge (not a single peak) with a city wall climbing its slope, heavy ominous clouds above the ridge, 2nd century AD. No castles, no towers. Setting: Roman Syria, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
+  "name": "s_hellenistic_city",
+  "prompt": "A Hellenistic royal city of the 2nd century BC between a river and a rocky mountain ridge: pale stone temples, a palace on a river island, walled districts. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_newwalls",
+  "prompt": "Masons building a new stone city wall around a district of a Hellenistic city, 2nd century BC. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_antiochus4",
+  "prompt": "A Hellenistic king in a purple cloak and white diadem ribbon on a throne in a marble hall, courtiers bowing, 2nd century BC. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_whispers",
+  "prompt": "Courtiers whispering and smirking behind columns as a Hellenistic king passes, 2nd century BC. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_procession166",
+  "prompt": "A vast Hellenistic military procession through a grove of cypress trees: soldiers with long pikes, chariots and war elephants, crowds watching, 2nd century BC. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_elephants",
+  "prompt": "War elephants with towers and riders in a Hellenistic parade, gold and silver vessels carried behind. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_civilwar",
+  "prompt": "Two rival Hellenistic armies clashing outside a walled city, dust and spears, 2nd century BC. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_rebellion",
+  "prompt": "An angry crowd in a Hellenistic city square shouting at palace guards, 2nd century BC. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_pompey_enters",
+  "prompt": "Roman legionaries of the late Republic marching into a Hellenistic city through a gate, townspeople watching, 64 BC. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_jupiter",
+  "prompt": "A Roman temple of Jupiter with tall columns on the slope of a rocky mountain above a city, 1st century AD. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_forum",
+  "prompt": "A new Roman forum with porticoes, statues and a basilica, citizens in togas, 1st century AD. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_villa19",
+  "prompt": "A Roman villa at night, oil lamps in the windows, guards at the door, 1st century AD. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_germanicus_bed",
+  "prompt": "A sick young Roman nobleman lying in bed by lamplight, his wife and a physician beside him, faces in shadow, 1st century AD. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_curse",
+  "prompt": "Lead curse tablets with scratched lettering and small bones hidden in a wall niche, lamplight, no readable words. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_pyre",
+  "prompt": "A funeral pyre being prepared in a Roman forum at dusk, a body on a bier, mourners and soldiers, 1st century AD. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_preachers",
+  "prompt": "A small group of 1st-century men in simple tunics and cloaks talking with townspeople in a colonnaded street of a Roman city. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_synagogue",
+  "prompt": "The interior of a 1st-century synagogue in a Roman city, men reading a scroll. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_journey",
+  "prompt": "Two travellers in cloaks with staffs walking out of a city gate towards the sea road at dawn, 1st century AD. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_letter_paul",
+  "prompt": "A hand writing a letter in Greek on papyrus with a reed pen by lamplight, no readable words. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_jerusalem70",
+  "prompt": "Roman soldiers looting golden objects from a burning temple in Jerusalem, AD 70, seen from a distance. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_cherubim_gate",
+  "prompt": "A monumental Roman city gate with bronze winged figures mounted above the arch, 1st century AD. Setting: Antioch, between the 2nd century BC and the 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
   "name": "s_armenia_march",
   "prompt": "A long column of Roman legionaries of the early 2nd century AD in segmented armour with rectangular red shields and eagle standards marching along a dirt road through a wide green mountain valley, baggage mules behind. No monuments, no columns, no civilians. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },

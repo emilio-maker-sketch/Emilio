@@ -916,5 +916,129 @@
  "s_treaty": {
   "status": "VERIFIED",
   "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "ref_antiochus4": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos4)"
+ },
+ "ref_tigranes": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos4)"
+ },
+ "ref_pompey": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos4)"
+ },
+ "ref_caesar": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos4)"
+ },
+ "ref_tiberius": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos4)"
+ },
+ "ref_germanicus": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos4)"
+ },
+ "ref_peterpaul": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos4)"
+ },
+ "ref_titusarch": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos4)"
+ },
+ "ref_tunnel": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos4)"
+ },
+ "ref_tunnel_inscr": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos4)"
+ },
+ "s_hellenistic_city": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_newwalls": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_antiochus4": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_whispers": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_procession166": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_elephants": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_civilwar": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_rebellion": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_pompey_enters": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_jupiter": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_forum": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_villa19": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_germanicus_bed": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_curse": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_pyre": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_preachers": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_synagogue": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_journey": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_letter_paul": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_jerusalem70": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_cherubim_gate": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
  }
 }

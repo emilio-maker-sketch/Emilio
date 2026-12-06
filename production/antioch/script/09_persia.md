@@ -1,4 +1,4 @@
-# CHAPTER 8: THE KING OF KINGS
+# CHAPTER 9: THE KING OF KINGS
 
 In 532, Justinian made a treaty with Persia that was meant to last for ever. It was called the Perpetual Peace, and it cost him eleven thousand pounds of gold. It lasted eight years.
 > WS | slow push | still | warm | | Byzantine and Persian envoys exchanging a sealed treaty in a grand hall, 6th century {src: build/gen/s_treaty.png}

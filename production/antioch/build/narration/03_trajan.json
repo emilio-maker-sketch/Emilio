@@ -1,9 +1,9 @@
 {
- "id": "02_trajan",
- "title": "CHAPTER 2: THE EMPEROR'S WINTER",
+ "id": "03_trajan",
+ "title": "CHAPTER 3: THE EMPEROR'S WINTER",
  "paras": [
   {
-   "wav": "build/narration/02_trajan/00.wav",
+   "wav": "build/narration/03_trajan/00.wav",
    "dur": 16.545,
    "sentences": [
     {
@@ -24,7 +24,7 @@
    ]
   },
   {
-   "wav": "build/narration/02_trajan/01.wav",
+   "wav": "build/narration/03_trajan/01.wav",
    "dur": 16.707,
    "sentences": [
     {
@@ -50,7 +50,7 @@
    ]
   },
   {
-   "wav": "build/narration/02_trajan/02.wav",
+   "wav": "build/narration/03_trajan/02.wav",
    "dur": 11.493,
    "sentences": [
     {
@@ -66,7 +66,7 @@
    ]
   },
   {
-   "wav": "build/narration/02_trajan/03.wav",
+   "wav": "build/narration/03_trajan/03.wav",
    "dur": 12.595,
    "sentences": [
     {
@@ -82,7 +82,7 @@
    ]
   },
   {
-   "wav": "build/narration/02_trajan/04.wav",
+   "wav": "build/narration/03_trajan/04.wav",
    "dur": 12.413,
    "sentences": [
     {
@@ -98,7 +98,7 @@
    ]
   },
   {
-   "wav": "build/narration/02_trajan/05.wav",
+   "wav": "build/narration/03_trajan/05.wav",
    "dur": 12.119,
    "sentences": [
     {
@@ -119,7 +119,7 @@
    ]
   },
   {
-   "wav": "build/narration/02_trajan/06.wav",
+   "wav": "build/narration/03_trajan/06.wav",
    "dur": 13.478,
    "sentences": [
     {
@@ -140,7 +140,7 @@
    ]
   },
   {
-   "wav": "build/narration/02_trajan/07.wav",
+   "wav": "build/narration/03_trajan/07.wav",
    "dur": 11.07,
    "sentences": [
     {
@@ -156,7 +156,7 @@
    ]
   },
   {
-   "wav": "build/narration/02_trajan/08.wav",
+   "wav": "build/narration/03_trajan/08.wav",
    "dur": 17.267,
    "sentences": [
     {

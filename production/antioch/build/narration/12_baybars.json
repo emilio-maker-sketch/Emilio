@@ -1,9 +1,9 @@
 {
- "id": "11_baybars",
- "title": "CHAPTER 11: THE LAST PRINCE",
+ "id": "12_baybars",
+ "title": "CHAPTER 12: THE LAST PRINCE",
  "paras": [
   {
-   "wav": "build/narration/11_baybars/00.wav",
+   "wav": "build/narration/12_baybars/00.wav",
    "dur": 15.972,
    "sentences": [
     {
@@ -24,7 +24,7 @@
    ]
   },
   {
-   "wav": "build/narration/11_baybars/01.wav",
+   "wav": "build/narration/12_baybars/01.wav",
    "dur": 19.359,
    "sentences": [
     {
@@ -55,7 +55,7 @@
    ]
   },
   {
-   "wav": "build/narration/11_baybars/02.wav",
+   "wav": "build/narration/12_baybars/02.wav",
    "dur": 17.021,
    "sentences": [
     {
@@ -71,7 +71,7 @@
    ]
   },
   {
-   "wav": "build/narration/11_baybars/03.wav",
+   "wav": "build/narration/12_baybars/03.wav",
    "dur": 21.468,
    "sentences": [
     {
@@ -97,7 +97,7 @@
    ]
   },
   {
-   "wav": "build/narration/11_baybars/04.wav",
+   "wav": "build/narration/12_baybars/04.wav",
    "dur": 10.462,
    "sentences": [
     {

@@ -1,4 +1,4 @@
-# CHAPTER 2: THE EMPEROR'S WINTER
+# CHAPTER 3: THE EMPEROR'S WINTER
 
 By the year one hundred and fourteen, Trajan had ruled Rome for sixteen years. He had conquered Dacia, beyond the Danube, and carried the empire to its greatest size. Now he turned east, against Rome's oldest rival, the Parthian empire.
 > MS | slow push | photo | neutral | | Marble bust of Trajan {src: build/photos/ref_trajan2.jpg} {LT: Trajan | emperor since AD 98}

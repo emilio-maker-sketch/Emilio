@@ -1,4 +1,4 @@
-# CHAPTER 6: THE RAIN OF FIRE
+# CHAPTER 7: THE RAIN OF FIRE
 
 Then came the fire. Flames broke out among the ruins and, driven by the wind, spread through what was left of the city. It burned for days. The sources describe it as a rain of fire, falling on Antioch until the city was desolate.
 > WS | slow push | still | ash | | Smoke beginning to rise from collapsed houses in a ruined late Roman street, small flames among the timbers {src: build/gen/s_smoke_ruins.png}

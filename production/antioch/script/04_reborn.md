@@ -1,4 +1,4 @@
-# CHAPTER 3: THE CITY REBORN
+# CHAPTER 4: THE CITY REBORN
 
 Antioch was too important to abandon. Trajan began to rebuild it, and Hadrian, who succeeded him in 117, completed the work.
 > WS | slow push | vid | warm | | Roman builders raising a new marble column with a treadwheel crane {src: build/motion/c_rebuild.mp4}
