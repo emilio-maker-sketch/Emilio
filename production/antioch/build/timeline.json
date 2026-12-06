@@ -769,9 +769,9 @@
    "src": "/home/user/Emilio/production/antioch/build/motion/c_526_city.mp4",
    "crop": [
     0.0,
-    0.2,
-    0.8,
-    1.0
+    0.3,
+    0.6,
+    0.9
    ],
    "focus": [
     0.5,

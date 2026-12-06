@@ -113,12 +113,12 @@
  },
  "c_526_city": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; crop removes a tower that reads as a church bell tower; checked in motion",
+  "note": "PLACEHOLDER - must be replaced before delivery; crop removes a tower that reads as a church bell tower; checked in motion; crop tightened: the palazzo-like building with a tower drifts into the earlier crop",
   "crop": [
    0.0,
-   0.2,
-   0.8,
-   1.0
+   0.3,
+   0.6,
+   0.9
   ]
  },
  "g_count250k": {
