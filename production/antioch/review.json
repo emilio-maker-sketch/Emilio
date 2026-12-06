@@ -256,5 +256,23 @@
  "ref_antakya2023b": {
   "status": "VERIFIED",
   "note": "real photograph (Commons, public domain), AFAD tent camp after the 2023 earthquake, Antakya"
+ },
+ "s_consul": {
+  "status": "VERIFIED",
+  "crop": [
+   0.0,
+   0.38,
+   0.6,
+   1.0
+  ],
+  "note": "face cropped out: no likeness of Pedo survives; shows the toga praetexta and hand only"
+ },
+ "c_rebuild": {
+  "status": "VERIFIED",
+  "note": "checked in motion; a worker seems to hang on the rope after ~3.5 s: shot is under 3 s"
+ },
+ "s_splendid": {
+  "status": "VERIFIED",
+  "note": "checked by eye; 2.5D"
  }
 }

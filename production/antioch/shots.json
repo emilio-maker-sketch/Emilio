@@ -264,7 +264,7 @@
   "para": 4,
   "idx": 2,
   "kind": "still",
-  "size": "WS",
+  "size": "MS",
   "move": "slow push",
   "grade": "ash",
   "refs": [],
@@ -273,8 +273,8 @@
    "consul, AD 115"
   ],
   "at": "One of the two consuls",
-  "src": "build/gen/s_rubble.png",
-  "desc": "Collapsed roof timbers and broken masonry in a grand Roman house, dust settling, first grey light"
+  "src": "build/gen/s_consul.png",
+  "desc": "A Roman consul killed in the ruins, shown only by the purple-bordered toga of his office (no likeness of Pedo survives)"
  },
  {
   "id": "00-05-0",
@@ -336,19 +336,33 @@
   "chapter": "00_cold_open",
   "para": 6,
   "idx": 0,
-  "kind": "photo",
+  "kind": "vid",
   "size": "WS",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "src": "build/photos/ref_mosaic1.jpg",
-  "desc": "Late Roman floor mosaic from Antioch, Hatay Archaeology Museum"
+  "src": "build/motion/c_rebuild.mp4",
+  "desc": "Roman builders raising a new marble column with a treadwheel crane beside a half-built colonnade"
  },
  {
   "id": "00-06-1",
   "chapter": "00_cold_open",
   "para": 6,
   "idx": 1,
+  "kind": "still",
+  "size": "EWS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "It would become richer",
+  "src": "build/gen/s_splendid.png",
+  "desc": "The rebuilt Roman city of Antioch at its height, new marble colonnades along the avenue, temples, theatre and circus"
+ },
+ {
+  "id": "00-06-2",
+  "chapter": "00_cold_open",
+  "para": 6,
+  "idx": 2,
   "kind": "vid",
   "size": "EWS",
   "move": "glide",
@@ -363,10 +377,10 @@
   "desc": "Sixth-century Antioch at morning, churches and colonnades, crowds in festival clothes"
  },
  {
-  "id": "00-06-2",
+  "id": "00-06-3",
   "chapter": "00_cold_open",
   "para": 6,
-  "idx": 2,
+  "idx": 3,
   "kind": "still",
   "size": "WS",
   "move": "shake",
@@ -377,10 +391,10 @@
   "desc": "A late Roman basilica with a timber roof collapsing in daylight, dust bursting through its colonnade"
  },
  {
-  "id": "00-06-3",
+  "id": "00-06-4",
   "chapter": "00_cold_open",
   "para": 6,
-  "idx": 3,
+  "idx": 4,
   "kind": "vid",
   "size": "GFX",
   "move": "static",

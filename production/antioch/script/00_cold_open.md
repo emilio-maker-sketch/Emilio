@@ -27,7 +27,7 @@ Then the earth heaved. Buildings were thrown into the air and came crashing down
 The house where the emperor was staying was shaken apart. Trajan escaped through a window, with only minor injuries. One of the two consuls of that year, Marcus Pedo Vergilianus, was killed.
 > WS | push | vid | night | | A cracked villa wall at night, a shuttered window bursting open as plaster falls {src: build/motion/c_villa.mp4}
 > MS | static | vid | night | | A man in a dark cloak climbing out through a window into a courtyard full of dust, seen from behind {src: build/motion/c_window.mp4} {at: Trajan escaped}
-> WS | slow push | still | ash | | Collapsed roof timbers and broken masonry in a grand Roman house, dust settling, first grey light {src: build/gen/s_rubble.png} {at: One of the two consuls} {LT: Marcus Pedo Vergilianus | consul, AD 115}
+> MS | slow push | still | ash | | A Roman consul killed in the ruins, shown only by the purple-bordered toga of his office (no likeness of Pedo survives) {src: build/gen/s_consul.png} {at: One of the two consuls} {LT: Marcus Pedo Vergilianus | consul, AD 115}
 
 For days afterwards the ground kept moving. Trajan lived in the open air, in the city's great circus, the hippodrome. Under the ruins, many people were still alive. And many of them, Dio writes, died there of hunger.
 > EWS | glide | vid | ash | | Grey dawn over the ruined city, dust hanging in the air, Mount Silpius behind {src: build/motion/c_ash_dawn.mp4}
@@ -36,7 +36,8 @@ For days afterwards the ground kept moving. Trajan lived in the open air, in the
 > CU | slow push | still | ash | | An extinguished clay oil lamp lying in grey dust among broken roof tiles, cold light {src: build/gen/s_deadlamp.png} {at: And many of them}
 
 Antioch would rebuild. It would become richer and more beautiful than ever. But four hundred years later, on a spring morning when the city was crowded with visitors for a festival, the earth would take it again. This time, around a quarter of a million people would die.
-> WS | slow push | photo | warm | | Late Roman floor mosaic from Antioch, Hatay Archaeology Museum {src: build/photos/ref_mosaic1.jpg}
+> WS | slow push | vid | warm | | Roman builders raising a new marble column with a treadwheel crane beside a half-built colonnade {src: build/motion/c_rebuild.mp4}
+> EWS | slow push | still | gold | | The rebuilt Roman city of Antioch at its height, new marble colonnades along the avenue, temples, theatre and circus {src: build/gen/s_splendid.png} {at: It would become richer}
 > EWS | glide | vid | warm | | Sixth-century Antioch at morning, churches and colonnades, crowds in festival clothes {src: build/motion/c_526_city.mp4} {at: But four hundred years later} {STAMP: ANTIOCH | MAY, AD 526}
 > WS | shake | still | ash | | A late Roman basilica with a timber roof collapsing in daylight, dust bursting through its colonnade {src: build/gen/s_526_collapse.png} {at: the earth would take it again}
 > GFX | static | vid | map | | "c. 250,000 dead" counter on black {src: build/motion/g_count250k.mp4} {at: This time}

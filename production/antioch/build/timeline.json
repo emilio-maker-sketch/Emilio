@@ -582,11 +582,17 @@
    "start": 69.023,
    "dur": 6.93,
    "kind": "still",
-   "size": "WS",
+   "size": "MS",
    "grade": "ash",
-   "desc": "Collapsed roof timbers and broken masonry in a grand Roman house, dust settling, first grey light",
+   "desc": "A Roman consul killed in the ruins, shown only by the purple-bordered toga of his office (no likeness of Pedo survives)",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_rubble.png",
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_consul.png",
+   "crop": [
+    0.0,
+    0.38,
+    0.6,
+    1.0
+   ],
    "focus": [
     0.5,
     0.45
@@ -727,22 +733,23 @@
    "chapter": "00_cold_open",
    "para": 6,
    "start": 93.158,
-   "dur": 6.043,
-   "kind": "photo",
+   "dur": 2.594,
+   "kind": "footage",
    "size": "WS",
    "grade": "warm",
-   "desc": "Late Roman floor mosaic from Antioch, Hatay Archaeology Museum",
+   "desc": "Roman builders raising a new marble column with a treadwheel crane beside a half-built colonnade",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/photos/ref_mosaic1.jpg",
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_rebuild.mp4",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "track",
+   "move": "footage",
    "tr": [
     "cut",
     0.0
    ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_rebuild.mp4",
    "tone": "explain",
    "anchored": false,
    "lb": 0
@@ -757,6 +764,33 @@
    "type": "shot",
    "id": "00-06-1",
    "sid": "00-06-1",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 95.752,
+   "dur": 3.449,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "The rebuilt Roman city of Antioch at its height, new marble colonnades along the avenue, temples, theatre and circus",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_splendid.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-06-2",
+   "sid": "00-06-2",
    "chapter": "00_cold_open",
    "para": 6,
    "start": 99.201,
@@ -793,8 +827,8 @@
   },
   {
    "type": "shot",
-   "id": "00-06-2",
-   "sid": "00-06-2",
+   "id": "00-06-3",
+   "sid": "00-06-3",
    "chapter": "00_cold_open",
    "para": 6,
    "start": 105.388,
@@ -820,8 +854,8 @@
   },
   {
    "type": "shot",
-   "id": "00-06-3",
-   "sid": "00-06-3",
+   "id": "00-06-4",
+   "sid": "00-06-4",
    "chapter": "00_cold_open",
    "para": 6,
    "start": 107.519,
