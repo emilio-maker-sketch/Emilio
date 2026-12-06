@@ -19,6 +19,10 @@
     0.5,
     0.45
    ],
+   "stamp": [
+    "ANTIOCH, ROMAN SYRIA",
+    "WINTER, AD 115"
+   ],
    "move": "footage",
    "tr": [
     "dissolve",
@@ -164,22 +168,21 @@
    "para": 1,
    "start": 18.61,
    "dur": 5.988,
-   "kind": "footage",
+   "kind": "still",
    "size": "MS",
    "grade": "warm",
    "desc": "Envoys in travelling cloaks dismounting at a city gate, officials greeting them",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/motion/c_envoys.mp4",
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_envoys.png",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "footage",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
    ],
-   "clip": "/home/user/Emilio/production/antioch/build/motion/c_envoys.mp4",
    "tone": "tension",
    "anchored": true,
    "lb": 0
@@ -208,7 +211,7 @@
     0.5,
     0.45
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -235,7 +238,7 @@
     0.5,
     0.45
    ],
-   "move": "arc",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -261,6 +264,10 @@
    "focus": [
     0.5,
     0.45
+   ],
+   "stamp": [
+    "13 DECEMBER, AD 115",
+    "BEFORE DAWN"
    ],
    "move": "footage",
    "tr": [
@@ -770,6 +777,10 @@
     0.5,
     0.45
    ],
+   "stamp": [
+    "ANTIOCH",
+    "MAY, AD 526"
+   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -939,12 +950,12 @@
    "dur": 7.5,
    "chapter": "00_cold_open",
    "bg": {
-    "id": "00-07-0",
-    "grade": "map",
-    "desc": "Timeline of Antioch's disasters drawing on as each is named: 115, 526, 528, 540, 542, 2023",
-    "clip": "/home/user/Emilio/production/antioch/build/motion/g_timeline_disasters.mp4",
-    "clip_from": 112.573,
-    "clip_dur": 8.373
+    "id": "title",
+    "grade": "dusk",
+    "desc": "title background",
+    "clip": "/home/user/Emilio/production/antioch/build/motion/c_title.mp4",
+    "clip_from": 135.242,
+    "clip_dur": 7.5
    }
   },
   {
@@ -955,9 +966,9 @@
    "line2": "THE FAIR CROWN OF THE ORIENT",
    "chapter": "01_crown",
    "bg": {
-    "id": "01-07-x",
-    "grade": "warm",
-    "desc": "",
+    "id": "01-07-0",
+    "grade": "gold",
+    "desc": "Golden-hour aerial of Roman Antioch, the city glowing between river and mountain",
     "clip": null,
     "clip_from": 229.411,
     "clip_dur": 10.339
@@ -970,23 +981,26 @@
    "chapter": "01_crown",
    "para": 0,
    "start": 147.342,
-   "dur": 12.199,
-   "kind": "footage",
+   "dur": 7.02,
+   "kind": "still",
    "size": "EWS",
    "grade": "dawn",
    "desc": "Sunrise over the empty green plain of the Orontes below a long mountain ridge, 300 BC, no buildings",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/motion/c_founding_dawn.mp4",
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_founding_dawn.png",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "footage",
+   "stamp": [
+    "THE ORONTES VALLEY",
+    "22 MAY, 300 BC"
+   ],
+   "move": "track",
    "tr": [
     "dissolve",
     0.8
    ],
-   "clip": "/home/user/Emilio/production/antioch/build/motion/c_founding_dawn.mp4",
    "tone": "explain",
    "anchored": false,
    "lb": 0
@@ -996,6 +1010,34 @@
    "start": 148.842,
    "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/00.wav",
    "chapter": "01_crown"
+  },
+  {
+   "type": "shot",
+   "id": "01-00-1",
+   "sid": "01-00-1",
+   "chapter": "01_crown",
+   "para": 0,
+   "start": 154.362,
+   "dur": 5.179,
+   "kind": "footage",
+   "size": "EWS",
+   "grade": "dawn",
+   "desc": "Sunrise over the empty plain, the camera gliding on",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/motion/c_founding_dawn.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/antioch/build/motion/c_founding_dawn.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -1070,22 +1112,21 @@
    "para": 2,
    "start": 172.169,
    "dur": 6.255,
-   "kind": "footage",
+   "kind": "still",
    "size": "WS",
    "grade": "dawn",
    "desc": "A Macedonian king in a purple cloak and diadem at a stone altar with smoke rising, priests beside him, at dawn",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/motion/c_sacrifice.mp4",
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_sacrifice.png",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "footage",
+   "move": "crane",
    "tr": [
     "cut",
     0.0
    ],
-   "clip": "/home/user/Emilio/production/antioch/build/motion/c_sacrifice.mp4",
    "tone": "mystery",
    "anchored": true,
    "lb": 0
@@ -1264,7 +1305,44 @@
    "chapter": "01_crown",
    "para": 5,
    "start": 212.409,
-   "dur": 8.904,
+   "dur": 2.29,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Bronze coins (double prutah) of Herod the Great",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_herodcoin.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Herod the Great",
+    "king of Judaea, 37\u20134 BC"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 213.009,
+   "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/05.wav",
+   "chapter": "01_crown"
+  },
+  {
+   "type": "shot",
+   "id": "01-05-1",
+   "sid": "01-05-1",
+   "chapter": "01_crown",
+   "para": 5,
+   "start": 214.699,
+   "dur": 6.614,
    "kind": "footage",
    "size": "WS",
    "grade": "warm",
@@ -1275,10 +1353,6 @@
     0.5,
     0.45
    ],
-   "lt": [
-    "Herod the Great",
-    "king of Judaea, 37\u20134 BC"
-   ],
    "move": "footage",
    "tr": [
     "cut",
@@ -1286,14 +1360,8 @@
    ],
    "clip": "/home/user/Emilio/production/antioch/build/motion/c_colonnade_track.mp4",
    "tone": "explain",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
-  },
-  {
-   "type": "voice",
-   "start": 213.009,
-   "wav": "/home/user/Emilio/production/antioch/build/narration/01_crown/05.wav",
-   "chapter": "01_crown"
   },
   {
    "type": "shot",
@@ -1334,23 +1402,21 @@
   },
   {
    "type": "shot",
-   "id": "01-07-x",
-   "sid": "01-07-x",
+   "id": "01-07-0",
+   "sid": "01-07-0",
    "chapter": "01_crown",
    "para": 7,
    "start": 229.411,
    "dur": 8.939,
    "kind": "still",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "",
+   "size": "EWS",
+   "grade": "gold",
+   "desc": "Golden-hour aerial of Roman Antioch, the city glowing between river and mountain",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/photos/ref_stpeter.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_golden.png",
+   "quote": [
+    "\"the fair crown of the Orient\"",
+    "Ammianus Marcellinus, 22.9.14 (translated)"
    ],
    "focus": [
     0.5,

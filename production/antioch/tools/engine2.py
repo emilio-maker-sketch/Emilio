@@ -124,6 +124,10 @@ def direct(data):
                     next((y for y in reversed(shots) if y['start'] < c['start'] and y.get('clip') and y['chapter'] == c['chapter']), None)) or \
                    next((y for y in reversed(shots) if y['start'] < c['start'] and y['kind'] in ('still', 'photo', 'vid')), None)   # a moving picture under the title
         if bg: c['bg'] = {'id': bg['id'], 'grade': bg['grade'], 'desc': bg.get('desc', ''), 'clip': bg.get('clip'), 'clip_from': bg['start'], 'clip_dur': bg['dur'] + bg['tr'][1]}
+        if bg and c['type'] == 'title' and FILM.get('title_bg') and FILM['title_bg'] in str(bg.get('src', '')): c['bg']['clip_from'] = c['start']   # a chosen title picture plays from its start
+        tb = os.path.join(E.B, 'motion', str(FILM.get('title_bg')) + '.mp4')
+        if c['type'] == 'title' and FILM.get('title_bg') and os.path.exists(tb) and not any(FILM['title_bg'] in str(y.get('src', '')) for y in shots):   # a clip made for the title alone
+            c['bg'] = {'id': 'title', 'grade': 'dusk', 'desc': 'title background', 'clip': tb, 'clip_from': c['start'], 'clip_dur': c['dur']}
     if STYLE == 'doc':                          # the reference cuts hard on the rhythm of the voice; soft only into and out of graphics
         last_shot = None
         for x in shots:

@@ -58,7 +58,7 @@
   {
    "file": "Score L1 - Cold open.mp3",
    "start": 126.0,
-   "end": 150.6,
+   "end": 143.1,
    "gain": 0.7,
    "fade_in": 3,
    "fade_out": 2.5,
@@ -66,8 +66,8 @@
   },
   {
    "file": "Echoes of Time v2.mp3",
-   "start": 150.6,
-   "end": 208.0,
+   "start": 143.1,
+   "end": 200.5,
    "gain": 0.55,
    "fade_in": 3,
    "fade_out": 3,
@@ -75,8 +75,8 @@
   },
   {
    "file": "Dreams Become Real.mp3",
-   "start": 205.0,
-   "end": 246.0,
+   "start": 197.5,
+   "end": 238.5,
    "gain": 0.55,
    "fade_in": 3,
    "fade_out": 4,
@@ -266,45 +266,45 @@
   },
   {
    "file": "sting.wav",
-   "start": 150.2,
+   "start": 142.7,
    "gain": 0.5,
    "hit": true
   },
   {
    "file": "wind.wav",
-   "start": 154.8,
+   "start": 147.3,
    "gain": 0.12,
-   "end": 167.0
+   "end": 159.5
   },
   {
    "file": "whoosh.wav",
-   "start": 171.7,
+   "start": 164.2,
    "gain": 0.35,
    "hit": true
   },
   {
    "file": "fire.wav",
-   "start": 179.7,
+   "start": 172.2,
    "gain": 0.08,
-   "end": 185.9
+   "end": 178.4
   },
   {
    "file": "whoosh.wav",
-   "start": 194.3,
+   "start": 186.8,
    "gain": 0.3,
    "hit": true
   },
   {
    "file": "whoosh.wav",
-   "start": 207.4,
+   "start": 199.9,
    "gain": 0.3,
    "hit": true
   },
   {
    "file": "crowd.wav",
-   "start": 219.9,
+   "start": 212.4,
    "gain": 0.1,
-   "end": 228.8
+   "end": 221.3
   }
  ],
  "ducks": [

@@ -10,5 +10,6 @@
  "engine": 2,
  "style": "doc",
  "card_dur": 5.0,
- "chapter_lead": 1.5
+ "chapter_lead": 1.5,
+ "title_bg": "c_title"
 }

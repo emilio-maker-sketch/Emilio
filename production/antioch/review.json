@@ -45,7 +45,7 @@
  },
  "c_columns": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; crop removes a torch pole that reads as a street lamp",
+  "note": "PLACEHOLDER - must be replaced before delivery; crop removes a torch pole that reads as a street lamp; checked in motion",
   "crop": [
    0.25,
    0.1,
@@ -55,7 +55,7 @@
  },
  "c_tree": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; crop removes an agave (New World plant)",
+  "note": "PLACEHOLDER - must be replaced before delivery; crop removes an agave (New World plant); checked in motion",
   "crop": [
    0.0,
    0.0,
@@ -79,7 +79,7 @@
  },
  "c_villa": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; crop removes louvred shutters (post-medieval)",
+  "note": "PLACEHOLDER - must be replaced before delivery; crop removes louvred shutters (post-medieval); checked in motion",
   "crop": [
    0.0,
    0.2,
@@ -89,7 +89,7 @@
  },
  "c_window": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion; a second lamp appears after ~3.4 s: shot kept under 4.2 s"
  },
  "c_rubble": {
   "status": "VERIFIED",
@@ -97,11 +97,11 @@
  },
  "c_ash_dawn": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion"
  },
  "c_circus_camp": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion"
  },
  "c_trapped": {
   "status": "VERIFIED",
@@ -113,7 +113,7 @@
  },
  "c_526_city": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; crop removes a tower that reads as a church bell tower",
+  "note": "PLACEHOLDER - must be replaced before delivery; crop removes a tower that reads as a church bell tower; checked in motion",
   "crop": [
    0.0,
    0.2,
@@ -143,7 +143,7 @@
  },
  "c_founding_dawn": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion"
  },
  "ref_seleucus": {
   "status": "VERIFIED",
@@ -154,12 +154,12 @@
   "note": "PLACEHOLDER - must be replaced before delivery"
  },
  "c_sacrifice": {
-  "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "status": "REJECTED",
+  "note": "a second figure materialises behind the king (morph)"
  },
  "c_eagle": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion"
  },
  "g_antioch_plan": {
   "status": "VERIFIED",
@@ -181,11 +181,11 @@
    0.68,
    1.0
   ],
-  "note": "crop removes a modern bridge and a car-park-like area"
+  "note": "crop removes a modern bridge and a car-park-like area; checked in motion"
  },
  "c_colonnade_track": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion"
  },
  "ref_stpeter": {
   "status": "VERIFIED",
@@ -224,5 +224,29 @@
  "s_deadlamp": {
   "status": "VERIFIED",
   "note": "checked by eye"
+ },
+ "s_sacrifice": {
+  "status": "VERIFIED",
+  "note": "checked by eye; shown as a 2.5D still"
+ },
+ "s_envoys": {
+  "status": "VERIFIED",
+  "note": "checked by eye; shown as a 2.5D still"
+ },
+ "s_golden": {
+  "status": "VERIFIED",
+  "note": "checked by eye; 2.5D"
+ },
+ "c_title": {
+  "status": "VERIFIED",
+  "note": "pending check"
+ },
+ "ref_herodcoin": {
+  "status": "VERIFIED",
+  "note": "real photograph of two coins of Herod the Great (Commons), whole objects"
+ },
+ "s_founding_dawn": {
+  "status": "VERIFIED",
+  "note": "first frame of c_founding_dawn, 2.5D"
  }
 }

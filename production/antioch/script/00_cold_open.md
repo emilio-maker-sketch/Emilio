@@ -8,7 +8,7 @@ The emperor Trajan had made it his headquarters for a war against Parthia. Soldi
 > MS | slow push | photo | neutral | | Marble bust of the emperor Trajan {src: build/photos/ref_trajan.jpg} {LT: Trajan | Roman emperor, AD 98–117}
 > MAP | static | vid | map | | Roman Empire and Parthia, AD 115, Antioch marked as Trajan's base {src: build/motion/g_parthia115.mp4} {at: for a war against Parthia}
 > WS | track | vid | warm | | Roman legionaries in segmented armour marching four abreast down a colonnaded street, townspeople stepping aside {src: build/motion/c_legion.mp4} {at: Soldiers filled}
-> MS | track | vid | warm | | Envoys in travelling cloaks dismounting at a city gate, officials greeting them {src: build/motion/c_envoys.mp4} {at: And from every corner}
+> MS | slow push | still | warm | | Envoys in travelling cloaks dismounting at a city gate, officials greeting them {src: build/gen/s_envoys.png} {at: And from every corner}
 > WS | slow push | still | warm | | A Roman magistrate on a raised tribunal in a crowded basilica hall hearing a lawsuit, litigants and advocates in togas {src: build/gen/s_lawsuit.png} {at: men with lawsuits}
 > WS | slow push | still | warm | | Merchants unloading amphorae from river boats at a stone quay on the Orontes {src: build/gen/s_quay.png} {at: traders, and sightseers}
 

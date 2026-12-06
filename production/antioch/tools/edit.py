@@ -240,6 +240,8 @@ def plan(_=None):
                         it['crop'] = window(s.get('crop'), f, fracs[bi % 4]); it['focus'] = f
                     if bi == 0 and os.path.exists(clip) and s['kind'] == 'vid': it['clip'] = clip
                     if bi == 0 and s.get('lt'): it['lt'] = s['lt']
+                    if bi == 0 and s.get('stamp'): it['stamp'] = s['stamp']
+                    if bi == 0 and s.get('quote'): it['quote'] = s['quote']
                     it['move'] = choose_move(dict(s, move=s['move'] if bi == 0 else ['push', 'drift', 'pull', 'tilt'][(bi - 1 + zlib.crc32(s['id'].encode())) % 4]), prev_move)
                     tr = choose_trans(prev, it, k == 0 and bi == 0, ch_start)
                     if prev is not None and tr[0] == prev['tr'][0] and tr[0] in ('burn', 'smoke', 'focus', 'flash') and it['kind'] not in GRAPHIC:
