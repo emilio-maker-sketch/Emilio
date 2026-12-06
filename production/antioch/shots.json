@@ -427,12 +427,16 @@
   "para": 8,
   "idx": 0,
   "kind": "photo",
-  "size": "EWS",
+  "size": "WS",
   "move": "slow push",
-  "grade": "dusk",
+  "grade": "neutral",
   "refs": [],
-  "src": "build/photos/ref_antakya_view.jpg",
-  "desc": "Antakya on the Orontes below Mount Habib-i Neccar, the ancient Mount Silpius"
+  "lt": [
+   "Antakya",
+   "tents for survivors, 2023"
+  ],
+  "src": "build/photos/ref_antakya2023b.jpg",
+  "desc": "Aerial view of a tent camp for earthquake survivors in Antakya, 2023"
  },
  {
   "id": "01-00-0",
@@ -598,7 +602,7 @@
    "Herod the Great",
    "king of Judaea, 37–4 BC"
   ],
-  "src": "build/photos/ref_herodcoin.jpg",
+  "src": "build/photos/ref_herodcoin_pad.jpg",
   "desc": "Bronze coins (double prutah) of Herod the Great"
  },
  {

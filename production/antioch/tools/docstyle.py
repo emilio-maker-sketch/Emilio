@@ -224,13 +224,13 @@ class LowerThird2:
 class Stamp:
     """Place and time stamp, top left: small amber kicker with a thin rule, the date in white, typed on (Documentario style)."""
     def __init__(self, place, when):
-        self.k = rgba_text(place.upper(), F_SEMI, 24, ACCENT + (255,), track=0.22, shadow=4)
+        self.k = rgba_text(place.upper(), F_BOLD, 27, ACCENT + (255,), track=0.20, shadow=8)
         self.when = when.upper()
         self.full = rgba_text(self.when, F_BOLD, 44, (255, 255, 255, 255), track=0.06, shadow=6)
     def draw(self, a, t, dur=5.2):
         if t < 0 or t > dur: return a
         k = min(sstep(t / 0.4), sstep((dur - t) / 0.5)); x, y = 96, 92
-        a[:260, :1100] *= (1 - 0.35 * k * np.clip(1 - np.mgrid[0:260, 0:1100][1] / 1100, 0, 1)[..., None] * np.clip(1 - np.mgrid[0:260, 0:1100][0] / 260, 0, 1)[..., None])
+        a[:300, :1200] *= (1 - 0.62 * k * np.clip(1 - np.mgrid[0:300, 0:1200][1] / 1200, 0, 1)[..., None] ** 0.7 * np.clip(1 - np.mgrid[0:300, 0:1200][0] / 300, 0, 1)[..., None] ** 0.7)
         a = paste(a, self.k, x, y, k)
         rl = int(60 + 220 * sstep((t - 0.1) / 0.6)); cv2.line(a, (x, y + 40), (x + rl, y + 40), ACCENT, 2, cv2.LINE_AA)
         n = max(0, min(len(self.when), int((t - 0.35) / 0.045)))   # typed on, letter by letter

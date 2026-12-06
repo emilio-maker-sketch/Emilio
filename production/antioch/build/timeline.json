@@ -920,14 +920,18 @@
    "start": 126.423,
    "dur": 8.819,
    "kind": "photo",
-   "size": "EWS",
-   "grade": "dusk",
-   "desc": "Antakya on the Orontes below Mount Habib-i Neccar, the ancient Mount Silpius",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Aerial view of a tent camp for earthquake survivors in Antakya, 2023",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/photos/ref_antakya_view.jpg",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_antakya2023b.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Antakya",
+    "tents for survivors, 2023"
    ],
    "move": "dolly_out",
    "tr": [
@@ -1311,7 +1315,7 @@
    "grade": "neutral",
    "desc": "Bronze coins (double prutah) of Herod the Great",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/photos/ref_herodcoin.jpg",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_herodcoin_pad.jpg",
    "focus": [
     0.5,
     0.45

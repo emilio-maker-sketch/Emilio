@@ -46,4 +46,4 @@ Then the ground would shake again. Then a Persian king would burn it. Then a pla
 > WS | slow push | photo | neutral | | Collapsed buildings in Antakya after the earthquake of 6 February 2023 {src: build/photos/ref_antakya2023a.jpg} {at: And in February 2023} {LT: Antakya, Turkey | February 2023}
 
 This is the story of the city the earth destroyed again and again. The tragedy of Antioch.
-> EWS | slow push | photo | dusk | | Antakya on the Orontes below Mount Habib-i Neccar, the ancient Mount Silpius {src: build/photos/ref_antakya_view.jpg}
+> WS | slow push | photo | neutral | | Aerial view of a tent camp for earthquake survivors in Antakya, 2023 {src: build/photos/ref_antakya2023b.jpg} {LT: Antakya | tents for survivors, 2023}

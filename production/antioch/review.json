@@ -29,7 +29,7 @@
  },
  "c_night_city": {
   "status": "VERIFIED",
-  "note": "checked by eye (stills sheet + motion strip)"
+  "note": "checked by eye (stills sheet + motion strip); very dark: lifted in grade"
  },
  "c_lamp": {
   "status": "VERIFIED",
@@ -248,5 +248,13 @@
  "s_founding_dawn": {
   "status": "VERIFIED",
   "note": "first frame of c_founding_dawn, 2.5D"
+ },
+ "ref_herodcoin_pad": {
+  "status": "VERIFIED",
+  "note": "coins photo padded to 16:9 so both coins stay whole"
+ },
+ "ref_antakya2023b": {
+  "status": "VERIFIED",
+  "note": "real photograph (Commons, public domain), AFAD tent camp after the 2023 earthquake, Antakya"
  }
 }

@@ -21,7 +21,7 @@ When Rome took Syria in 64 BC, Antioch became the seat of the Roman governor of 
 > EWS | glide | vid | warm | | Aerial over Roman Antioch at midday: temples on the slope, red-tiled roofs, a long colonnaded avenue, the river with an island {src: build/motion/c_roman_aerial.mp4} {at: and the base from which}
 
 Herod, the king of Judaea, paved its long main street with polished stone and lined it with colonnades.
-> MS | slow push | photo | neutral | | Bronze coins (double prutah) of Herod the Great {src: build/photos/ref_herodcoin.jpg} {LT: Herod the Great | king of Judaea, 37–4 BC}
+> MS | slow push | photo | neutral | | Bronze coins (double prutah) of Herod the Great {src: build/photos/ref_herodcoin_pad.jpg} {LT: Herod the Great | king of Judaea, 37–4 BC}
 > WS | track | vid | warm | | Low tracking shot along a paved Roman colonnaded avenue with shops behind the columns, morning sun {src: build/motion/c_colonnade_track.mp4} {at: paved its long main street}
 
 And it was in Antioch, the Bible says, that the followers of Jesus were first called Christians.

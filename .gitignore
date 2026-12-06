@@ -101,3 +101,5 @@ production/antioch/build/parts/
 production/antioch/build/music/
 production/antioch/build/sfx/
 production/antioch/build/prep/
+production/antioch/build/clips_orig/
+production/antioch/build/*.mp4
