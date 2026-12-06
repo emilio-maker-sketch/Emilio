@@ -2402,15 +2402,19 @@
    "para": 7,
    "start": 416.744,
    "dur": 8.649,
-   "kind": "still",
+   "kind": "photo",
    "size": "CU",
-   "grade": "night",
-   "desc": "Lead curse tablets with scratched lettering and small bones hidden in a wall niche, lamplight, no readable words",
+   "grade": "neutral",
+   "desc": "A real Roman lead curse tablet, scratched with letters and figures",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_curse.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_cursetablet2.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "A Roman lead curse tablet",
+    "National Roman Museum, Rome"
    ],
    "move": "scan",
    "tr": [
@@ -2440,7 +2444,7 @@
    "grade": "night",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_curse.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_cursetablet2.jpg",
    "crop": [
     0.18,
     0.14,
@@ -2619,15 +2623,19 @@
    "para": 9,
    "start": 465.339,
    "dur": 6.853,
-   "kind": "still",
+   "kind": "photo",
    "size": "CU",
-   "grade": "warm",
-   "desc": "A hand writing a letter in Greek on papyrus with a reed pen by lamplight, no readable words",
+   "grade": "neutral",
+   "desc": "Papyrus 46, the oldest surviving copy of Paul's letters",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_letter_paul.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_p46.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Papyrus 46, letters of Paul",
+    "copied around AD 200"
    ],
    "move": "arc",
    "tr": [
@@ -2646,12 +2654,12 @@
    "para": 10,
    "start": 472.192,
    "dur": 5.093,
-   "kind": "still",
+   "kind": "photo",
    "size": "WS",
-   "grade": "night",
-   "desc": "Roman soldiers looting golden objects from a burning temple in Jerusalem, AD 70, seen from a distance",
+   "grade": "neutral",
+   "desc": "Painting of the Roman siege and destruction of Jerusalem in AD 70",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_jerusalem70.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_roberts70.jpg",
    "focus": [
     0.5,
     0.45
@@ -2660,7 +2668,7 @@
     "JERUSALEM",
     "AD 70"
    ],
-   "move": "crane",
+   "move": "rack",
    "tr": [
     "cut",
     0.0
@@ -4191,22 +4199,21 @@
    "para": 1,
    "start": 770.73,
    "dur": 4.593,
-   "kind": "footage",
+   "kind": "still",
    "size": "WS",
    "grade": "night",
-   "desc": "A Roman colonnaded street at night lit by rows of hanging oil lamps, people strolling, 4th century AD",
+   "desc": "A Roman colonnade at night lit by the open flames of oil lamps, people strolling, 4th century AD",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/motion/c_lamps_street.mp4",
+   "src": "/home/user/Emilio/production/antioch/build/gen/cs_lamps_street.png",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "footage",
+   "move": "track",
    "tr": [
     "cut",
     0.0
    ],
-   "clip": "/home/user/Emilio/production/antioch/build/motion/c_lamps_street.mp4",
    "tone": "explain",
    "anchored": false,
    "lb": 0
@@ -4567,15 +4574,19 @@
    "para": 4,
    "start": 839.604,
    "dur": 7.975,
-   "kind": "still",
+   "kind": "photo",
    "size": "CU",
-   "grade": "warm",
-   "desc": "A hand writing in Greek on a wax tablet with a stylus by lamplight",
+   "grade": "neutral",
+   "desc": "A real Roman wooden writing tablet and stylus",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_satire.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_waxtablet.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Roman writing tablet and stylus",
+    "Narbo Via museum, Narbonne"
    ],
    "move": "scan",
    "tr": [
@@ -4709,12 +4720,12 @@
    "line2": "THE FESTIVAL",
    "chapter": "06_festival",
    "bg": {
-    "id": "06-01-1",
-    "grade": "warm",
-    "desc": "A 6th-century Greek codex open on a desk, columns of handwritten text, a reed pen and inkpot",
+    "id": "06-02-0",
+    "grade": "night",
+    "desc": "A great fire spreading along the timber-roofed houses of a late Roman street at night, people carrying water jars",
     "clip": null,
-    "clip_from": 903.192,
-    "clip_dur": 7.53
+    "clip_from": 910.722,
+    "clip_dur": 9.548
    }
   },
   {
@@ -4757,7 +4768,7 @@
    "chapter": "06_festival",
    "para": 0,
    "start": 883.49,
-   "dur": 3.9,
+   "dur": 6.336,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -4787,17 +4798,21 @@
    "sid": "06-00-2",
    "chapter": "06_festival",
    "para": 0,
-   "start": 887.39,
-   "dur": 6.829,
-   "kind": "still",
+   "start": 889.826,
+   "dur": 4.393,
+   "kind": "photo",
    "size": "WS",
-   "grade": "gold",
-   "desc": "A large octagonal church with a gilded roof on a river island in a late Roman city, morning light, 6th century",
+   "grade": "neutral",
+   "desc": "San Vitale in Ravenna, a surviving 6th-century octagonal church, for comparison with Antioch's lost octagon",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_octagon6c.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_sanvitale.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "San Vitale, Ravenna",
+    "an octagonal church of the same age"
    ],
    "move": "arc",
    "tr": [
@@ -4817,11 +4832,11 @@
    "start": 894.219,
    "dur": 8.973,
    "kind": "still",
-   "size": "MS",
+   "size": "CU",
    "grade": "warm",
-   "desc": "A Byzantine official in a long tunic and cloak writing a chronicle at a desk in a 6th-century house, codex books on a shelf",
+   "desc": "A 6th-century Greek codex open on a desk, columns of handwritten text, a reed pen and inkpot",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_malalas.png",
+   "src": "/home/user/Emilio/production/antioch/build/gen/s_codex.png",
    "focus": [
     0.5,
     0.45
@@ -4849,17 +4864,23 @@
    "para": 1,
    "start": 903.192,
    "dur": 7.53,
-   "kind": "still",
+   "kind": "detail",
    "size": "CU",
    "grade": "warm",
-   "desc": "A 6th-century Greek codex open on a desk, columns of handwritten text, a reed pen and inkpot",
+   "desc": "closer view",
    "beat": 0,
    "src": "/home/user/Emilio/production/antioch/build/gen/s_codex.png",
-   "focus": [
-    0.5,
-    0.45
+   "crop": [
+    0.28,
+    0.2,
+    0.88,
+    0.8
    ],
-   "move": "rack",
+   "focus": [
+    0.5800000000000001,
+    0.5
+   ],
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -4886,7 +4907,7 @@
     0.5,
     0.45
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -4919,7 +4940,7 @@
     0.5,
     0.45
    ],
-   "move": "arc",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -5293,8 +5314,8 @@
    "dur": 6.884,
    "kind": "footage",
    "size": "WS",
-   "grade": "night",
-   "desc": "A large octagonal late Roman church burning at night, its gilded roof collapsing in flames",
+   "grade": "ash",
+   "desc": "The same view: fire reaches the church and spreads over its gilded roof",
    "beat": 0,
    "src": "/home/user/Emilio/production/antioch/build/motion/c_church_fire.mp4",
    "focus": [
@@ -5747,9 +5768,9 @@
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
-   "desc": "Gold coins (solidi) of Justin I",
+   "desc": "Gold solidus of Justin I, minted at Thessalonica",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/photos/ref_justin.jpg",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_justin2.jpg",
    "focus": [
     0.5,
     0.45
@@ -6100,7 +6121,7 @@
    "kind": "still",
    "size": "WS",
    "grade": "dusk",
-   "desc": "People kneeling in prayer in the snowy ruins of a church at dusk, candles burning",
+   "desc": "Hooded townspeople walking in prayer through the snowy ruins at dusk",
    "beat": 0,
    "src": "/home/user/Emilio/production/antioch/build/gen/s_prayer.png",
    "focus": [
@@ -6177,15 +6198,19 @@
    "para": 0,
    "start": 1164.061,
    "dur": 8.165,
-   "kind": "still",
+   "kind": "photo",
    "size": "WS",
-   "grade": "warm",
-   "desc": "Byzantine and Persian envoys exchanging a sealed treaty in a grand hall, 6th century",
+   "grade": "neutral",
+   "desc": "Sasanian silver-gilt plate showing a Persian king hunting",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_treaty.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_sasanian_plate.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "A Persian king hunting",
+    "Sasanian silver plate"
    ],
    "move": "track",
    "tr": [
@@ -6215,7 +6240,7 @@
    "grade": "warm",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_treaty.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_sasanian_plate.jpg",
    "crop": [
     0.18,
     0.14,
@@ -6455,7 +6480,7 @@
    "chapter": "09_persia",
    "para": 3,
    "start": 1208.256,
-   "dur": 3.695,
+   "dur": 6.384,
    "kind": "footage",
    "size": "WS",
    "grade": "night",
@@ -6488,25 +6513,29 @@
    "sid": "09-03-1",
    "chapter": "09_persia",
    "para": 3,
-   "start": 1211.951,
-   "dur": 6.044,
-   "kind": "still",
+   "start": 1214.64,
+   "dur": 3.355,
+   "kind": "photo",
    "size": "MS",
-   "grade": "warm",
-   "desc": "A 6th-century Byzantine historian writing at a desk with codices, a window behind, Constantinople",
+   "grade": "neutral",
+   "desc": "A medieval manuscript of Procopius's History of the Wars",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_procopius.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_procopius_ms.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "dolly_in",
+   "lt": [
+    "Procopius, History of the Wars",
+    "medieval manuscript, Venice"
+   ],
+   "move": "rack",
    "tr": [
     "cut",
     0.0
    ],
    "tone": "tension",
-   "anchored": true,
+   "anchored": false,
    "lb": 0
   },
   {
@@ -6522,7 +6551,7 @@
    "grade": "warm",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_procopius.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_procopius_ms.jpg",
    "crop": [
     0.18,
     0.14,
@@ -6533,7 +6562,7 @@
     0.5,
     0.46
    ],
-   "move": "arc",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -6550,15 +6579,19 @@
    "para": 4,
    "start": 1226.132,
    "dur": 8.017,
-   "kind": "still",
+   "kind": "photo",
    "size": "WS",
-   "grade": "warm",
-   "desc": "A Persian king with courtiers at the shore of the Mediterranean Sea beside an ancient harbour town, horses waiting, 6th century",
+   "grade": "neutral",
+   "desc": "The Mediterranean shore at \u00c7evlik, the site of ancient Seleucia Pieria, today",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_khosrow_sea.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_cevlik.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "The sea at Seleucia Pieria",
+    "\u00c7evlik, Turkey, today"
    ],
    "move": "track",
    "tr": [
@@ -6719,21 +6752,21 @@
    "para": 0,
    "start": 1260.703,
    "dur": 8.878,
-   "kind": "still",
+   "kind": "photo",
    "size": "WS",
-   "grade": "warm",
-   "desc": "A busy 6th-century harbour in Egypt at the mouth of the Nile, merchant ships unloading sacks of grain",
+   "grade": "neutral",
+   "desc": "Roman relief of a merchant ship in harbour",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_pelusium.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_portus16.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "stamp": [
-    "PELUSIUM, EGYPT",
-    "AD 541"
+   "lt": [
+    "A Roman merchant ship",
+    "relief, about AD 200"
    ],
-   "move": "dolly_in",
+   "move": "scan",
    "tr": [
     "dissolve",
     0.8
@@ -6784,15 +6817,19 @@
    "para": 0,
    "start": 1275.373,
    "dur": 3.311,
-   "kind": "still",
+   "kind": "photo",
    "size": "CU",
-   "grade": "night",
-   "desc": "Rats running between grain sacks in the dark hold of a wooden ship",
+   "grade": "neutral",
+   "desc": "A black rat",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_rats.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_blackrat.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Black rat",
+    "its fleas carried the plague"
    ],
    "move": "dolly_in",
    "tr": [
@@ -7449,17 +7486,21 @@
    "para": 3,
    "start": 1401.277,
    "dur": 4.493,
-   "kind": "still",
+   "kind": "photo",
    "size": "MS",
-   "grade": "ash",
-   "desc": "A medieval bishop in a mitre leading kneeling crusaders in prayer in a muddy camp",
+   "grade": "neutral",
+   "desc": "Medieval manuscript illumination of Adhemar of Le Puy at Antioch",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_fast.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_adhemar.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "arc",
+   "lt": [
+    "Bishop Adhemar at Antioch",
+    "medieval manuscript"
+   ],
+   "move": "rack",
    "tr": [
     "cut",
     0.0
@@ -7476,17 +7517,21 @@
    "para": 4,
    "start": 1405.77,
    "dur": 5.501,
-   "kind": "still",
+   "kind": "photo",
    "size": "WS",
-   "grade": "warm",
-   "desc": "Crusader knights charging a Seljuk army of horse archers on a plain beside a river, 11th century",
+   "grade": "neutral",
+   "desc": "Medieval manuscript illumination of the siege of Antioch",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_battle.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_siege_lyon.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "track",
+   "lt": [
+    "The siege of Antioch",
+    "medieval manuscript, Lyon"
+   ],
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -7519,7 +7564,7 @@
     0.5,
     0.45
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -7546,7 +7591,7 @@
     0.5,
     0.45
    ],
-   "move": "arc",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -7579,7 +7624,7 @@
     0.5,
     0.46
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -7959,15 +8004,19 @@
    "para": 3,
    "start": 1507.05,
    "dur": 9.237,
-   "kind": "still",
+   "kind": "photo",
    "size": "WS",
-   "grade": "ash",
-   "desc": "Empty ruins of medieval and Roman walls on a hillside above a small town, morning mist",
+   "grade": "neutral",
+   "desc": "Old photograph of the ruined walls on Mount Silpius above Antioch",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_empty_ruins.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_silpiuswall.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Walls on Mount Silpius",
+    "early 20th-century photograph"
    ],
    "move": "track",
    "tr": [
@@ -7992,15 +8041,19 @@
    "para": 3,
    "start": 1516.287,
    "dur": 4.92,
-   "kind": "still",
+   "kind": "photo",
    "size": "EWS",
-   "grade": "warm",
-   "desc": "A small Ottoman-era town of low houses and gardens beside a river, below a rocky mountain with long ruined ancient walls, 19th century, no cars",
+   "grade": "neutral",
+   "desc": "19th-century engraving of Antioch below Mount Silpius",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_antakya1800s.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_antioch_engraving.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Antioch",
+    "19th-century engraving"
    ],
    "move": "dolly_in",
    "tr": [
@@ -8050,15 +8103,19 @@
    "para": 4,
    "start": 1530.518,
    "dur": 7.635,
-   "kind": "still",
+   "kind": "photo",
    "size": "WS",
-   "grade": "warm",
-   "desc": "A cross-section of layered earth showing ancient Roman paving and broken columns buried deep beneath a modern street",
+   "grade": "neutral",
+   "desc": "Excavated remains of a Roman temple podium in Antakya today",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/gen/s_layers.png",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_temple_podium.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Remains of a Roman temple",
+    "Antakya today"
    ],
    "move": "crane",
    "tr": [

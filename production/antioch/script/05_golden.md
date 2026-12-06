@@ -7,7 +7,7 @@ By the fourth century, Antioch was one of the great cities of the Roman Empire, 
 > WS | slow push | still | gold | | Interior of a vast octagonal late Roman church glittering with gold mosaics and marble columns, lamps hanging, 4th century AD {src: build/gen/s_golden_church.png} {at: gilded so richly}
 
 At night, Antioch did something few ancient cities did. Its main streets were lit by lamps. The historian Ammianus wrote that in Antioch the brilliance of the lights at night rivalled the day.
-> WS | track | vid | night | | A Roman colonnaded street at night lit by rows of hanging oil lamps, people strolling, 4th century AD {src: build/motion/c_lamps_street.mp4}
+> WS | slow push | still | night | | A Roman colonnade at night lit by the open flames of oil lamps, people strolling, 4th century AD {src: build/gen/cs_lamps_street.png}
 > CU | slow push | still | night | | Bronze oil lamps hanging on chains between marble columns at night, glowing warmly {src: build/gen/s_lamps.png} {at: Its main streets were lit}
 > CU | slow push | detail | night | | crop=0.18,0.14,0.82,0.78 · closer view {at: The historian Ammianus}
 
@@ -25,7 +25,7 @@ But the people of Antioch were also famous for their sharp tongues. In 362, the 
 That autumn, the great temple of Apollo at Daphne burned down. Julian blamed the Christians and closed their Golden Church. Before he left, he wrote a bitter satire against the city, called the Misopogon, the Beard-Hater.
 > WS | static | vid | night | | A Greek temple with columns burning at night among cypress trees {src: build/motion/c_temple_fire.mp4}
 > MS | slow push | still | warm | | Roman soldiers closing the great bronze doors of a gilded church while a crowd watches {src: build/gen/s_church_closed.png} {at: Julian blamed the Christians}
-> CU | slow push | still | warm | | A hand writing in Greek on a wax tablet with a stylus by lamplight {src: build/gen/s_satire.png} {at: Before he left}
+> CU | slow push | photo | neutral | | A real Roman wooden writing tablet and stylus {src: build/photos/ref_waxtablet.jpg} {at: Before he left} {LT: Roman writing tablet and stylus | Narbo Via museum, Narbonne}
 
 In 387, a new tax provoked a riot. Crowds tore down the statues of the emperor Theodosius and his family and dragged them through the streets. For weeks the city waited in terror for the emperor's revenge, while John preached sermon after sermon to calm it. In the end, Theodosius forgave Antioch.
 > WS | slow push | vid | warm | | A rioting crowd pulling down a bronze statue of a Roman emperor in a forum with ropes, 4th century AD {src: build/motion/c_statue_riot.mp4}

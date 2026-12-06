@@ -16,10 +16,10 @@ Baybars's secretary then wrote a letter to the absent prince, describing in deta
 > EWS | slow push | still | ash | | The smoking ruins of a medieval city on a mountainside at dawn, empty of people {src: build/gen/s_ruins1268.png} {at: The historian Thomas Madden} {QUOTE: "the single greatest massacre of the entire crusading era" | Thomas F. Madden, historian}
 
 Antioch never recovered. By the fifteenth century, there were only about three hundred inhabited houses inside its walls. Earthquakes struck again in 1822 and 1872. When an Egyptian general made it his headquarters in 1835, the town had only some five thousand people.
-> WS | slow push | still | ash | | Empty ruins of medieval and Roman walls on a hillside above a small town, morning mist {src: build/gen/s_empty_ruins.png}
-> EWS | slow push | still | warm | | A small Ottoman-era town of low houses and gardens beside a river, below a rocky mountain with long ruined ancient walls, 19th century, no cars {src: build/gen/s_antakya1800s.png} {at: Earthquakes struck again}
+> WS | slow push | photo | neutral | | Old photograph of the ruined walls on Mount Silpius above Antioch {src: build/photos/ref_silpiuswall.jpg} {LT: Walls on Mount Silpius | early 20th-century photograph}
+> EWS | slow push | photo | neutral | | 19th-century engraving of Antioch below Mount Silpius {src: build/photos/ref_antioch_engraving.jpg} {at: Earthquakes struck again} {LT: Antioch | 19th-century engraving}
 > WS | slow push | photo | neutral | | Old photograph of Antioch and its stone bridge over the Orontes {src: build/photos/ref_engraving.jpg} {at: When an Egyptian general} {LT: Antioch and its old bridge | early 20th-century photograph}
 
 The great city of the Seleucids and the Romans was gone, buried metres deep under the mud of the Orontes, beneath the houses and fields of the modern town.
-> WS | slow push | still | warm | | A cross-section of layered earth showing ancient Roman paving and broken columns buried deep beneath a modern street {src: build/gen/s_layers.png}
+> WS | slow push | photo | neutral | | Excavated remains of a Roman temple podium in Antakya today {src: build/photos/ref_temple_podium.jpg} {LT: Remains of a Roman temple | Antakya today}
 > EWS | slow push | photo | neutral | | Antakya and the Orontes today {src: build/photos/ref_view2.jpg} {at: beneath the houses and fields} {LT: Antakya | today}

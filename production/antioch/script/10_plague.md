@@ -1,9 +1,9 @@
 # CHAPTER 10: THE PLAGUE
 
 The next disaster came by sea. In 541, a new disease appeared in the Egyptian port of Pelusium and spread along the trade routes to every corner of the Mediterranean. It was the bubonic plague.
-> WS | slow push | still | warm | | A busy 6th-century harbour in Egypt at the mouth of the Nile, merchant ships unloading sacks of grain {src: build/gen/s_pelusium.png} {STAMP: PELUSIUM, EGYPT | AD 541}
+> WS | slow push | photo | neutral | | Roman relief of a merchant ship in harbour {src: build/photos/ref_portus16.jpg} {LT: A Roman merchant ship | relief, about AD 200}
 > MAP | static | vid | map | | The spread of the plague from Pelusium across the eastern Mediterranean, 541–542 {src: build/motion/g_plague.mp4} {at: and spread along the trade routes}
-> CU | slow push | still | night | | Rats running between grain sacks in the dark hold of a wooden ship {src: build/gen/s_rats.png} {at: It was the bubonic plague}
+> CU | slow push | photo | neutral | | A black rat {src: build/photos/ref_blackrat.jpg} {at: It was the bubonic plague} {LT: Black rat | its fleas carried the plague}
 
 In Antioch, one of those who caught it was a boy named Evagrius. He developed the swellings of the disease, but he survived. Years later, as a lawyer and historian, he wrote down what the plague had done.
 > MS | slow push | still | night | | A sick boy lying on a simple bed in a 6th-century house, his mother sitting beside him by lamplight, faces in shadow {src: build/gen/s_sick_boy.png}

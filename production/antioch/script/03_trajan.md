@@ -12,7 +12,7 @@ In 114 he marched into Armenia and made it a Roman province. He made Antioch his
 
 The historian Cassius Dio, who wrote about a century later, tells us what happened next. It is one of the most vivid accounts of an earthquake to survive from the ancient world.
 > MS | slow push | still | warm | | A Roman historian writing on papyrus by lamplight in a study with scroll shelves, early 3rd century {src: build/gen/s_dio_writing.png}
-> CU | slow push | detail | warm | | crop=0.18,0.14,0.82,0.78 · closer view {at: It is one of the most vivid}
+> CU | slow push | detail | warm | | crop=0.12,0.1,0.86,0.84 · closer view {at: It is one of the most vivid}
 
 First came a great bellowing roar. Then the ground shook so violently that, Dio says, whole trees were torn up and flung into the air, and many people outdoors were tossed up and dashed to the ground.
 > CU | static | vid | night | | An oil lamp flame trembling, dust falling {src: build/motion/c_lamp.mp4}

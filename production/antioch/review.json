@@ -13,7 +13,7 @@
  },
  "g_parthia115": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "c_legion": {
   "status": "VERIFIED",
@@ -21,11 +21,11 @@
  },
  "c_envoys": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "c_quay": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "c_night_city": {
   "status": "VERIFIED",
@@ -45,7 +45,7 @@
  },
  "c_columns": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; crop removes a torch pole that reads as a street lamp; checked in motion",
+  "note": "crop removes a torch pole that reads as a street lamp; checked in motion",
   "crop": [
    0.25,
    0.1,
@@ -55,7 +55,7 @@
  },
  "c_tree": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; crop removes an agave (New World plant); checked in motion",
+  "note": "crop removes an agave (New World plant); checked in motion",
   "crop": [
    0.0,
    0.0,
@@ -79,7 +79,7 @@
  },
  "c_villa": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; crop removes louvred shutters (post-medieval); checked in motion",
+  "note": "crop removes louvred shutters (post-medieval); checked in motion",
   "crop": [
    0.0,
    0.2,
@@ -89,23 +89,23 @@
  },
  "c_window": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion; a second lamp appears after ~3.4 s: shot kept under 4.2 s"
+  "note": "checked in motion; a second lamp appears after ~3.4 s: shot kept under 4.2 s"
  },
  "c_rubble": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "c_ash_dawn": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion"
+  "note": "checked in motion"
  },
  "c_circus_camp": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion"
+  "note": "checked in motion"
  },
  "c_trapped": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "ref_mosaic1": {
   "status": "VERIFIED",
@@ -113,7 +113,7 @@
  },
  "c_526_city": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; crop removes a tower that reads as a church bell tower; checked in motion; crop tightened: the palazzo-like building with a tower drifts into the earlier crop",
+  "note": "crop removes a tower that reads as a church bell tower; checked in motion; crop tightened: the palazzo-like building with a tower drifts into the earlier crop",
   "crop": [
    0.0,
    0.3,
@@ -123,15 +123,15 @@
  },
  "g_count250k": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "g_timeline_disasters": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "c_burning": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "ref_antakya2023a": {
   "status": "VERIFIED",
@@ -143,7 +143,7 @@
  },
  "c_founding_dawn": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion"
+  "note": "checked in motion"
  },
  "ref_seleucus": {
   "status": "VERIFIED",
@@ -151,7 +151,7 @@
  },
  "g_seleucid300": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "c_sacrifice": {
   "status": "REJECTED",
@@ -159,11 +159,11 @@
  },
  "c_eagle": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion"
+  "note": "checked in motion"
  },
  "g_antioch_plan": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "ref_silpius": {
   "status": "VERIFIED",
@@ -171,7 +171,7 @@
  },
  "g_syria64": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "c_roman_aerial": {
   "status": "VERIFIED",
@@ -185,7 +185,7 @@
  },
  "c_colonnade_track": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery; checked in motion"
+  "note": "checked in motion"
  },
  "ref_stpeter": {
   "status": "VERIFIED",
@@ -193,7 +193,7 @@
  },
  "c_golden": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "final asset (sample v2 approved)"
  },
  "s_lawsuit": {
   "status": "VERIFIED",
@@ -329,15 +329,15 @@
  },
  "s_silpius_dusk": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_armenia_march": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_officers": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_dio_writing": {
   "status": "VERIFIED",
@@ -351,7 +351,7 @@
  },
  "s_mother": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_figure": {
   "status": "VERIFIED",
@@ -359,15 +359,15 @@
  },
  "s_spring": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_antioch4c": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_golden_church": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_papyrus": {
   "status": "REJECTED",
@@ -485,7 +485,7 @@
  },
  "c_rescue2023": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "real footage, UK ISAR team rescue in Hatay, 9 Feb 2023 (Wikimedia Commons; Foreign, Commonwealth and Development Office, CC BY 2.0); 4.0-11.5 s; checked by eye"
  },
  "ref_column": {
   "status": "VERIFIED",
@@ -515,315 +515,315 @@
  },
  "s_daphne_falls": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_lamps_street": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_temple_fire": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_church_closed": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_satire": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_statue_riot": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_sermon": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_antioch_sunset": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_antioch6c": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_octagon6c": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_malalas": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_codex": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_fire525": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_ash_house": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_festival": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_wine_cup": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_526_street": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_mountain_houses": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_fire_wind": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_city_fire": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_ember_rain": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_octagon_ruins": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_church_fire": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_patriarch": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_cauldron": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_ruins_dawn6c": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_garlands": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_refugees": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_robbers": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_digging6c": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_hand_light": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_cross_sky": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_messenger": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_justin_mourns": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_528_quake": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_walls_fall": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_winter": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_procession": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_prayer": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_dawn_winter": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_gold": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_persian_army": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_walls_storm": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_looting": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_sack_fire": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_procopius": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_khosrow_sea": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_captives": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_better_antioch": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_pelusium": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_rats": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_sick_boy": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_evagrius": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_plague_street": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_grief": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_octagon_fall": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_overgrown": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "c_crusaders": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_towers": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_yaghi": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_camp_winter": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_starving": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_camp_quake": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_fast": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_battle": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_breakin": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_kerbogha": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_mamluks": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_bohemond": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_1268": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_captives1268": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_church1268": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_letter": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_ruins1268": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_empty_ruins": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_antakya1800s": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_layers": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_silpius_modern": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "g_plates": {
   "status": "VERIFIED",
@@ -879,43 +879,43 @@
  },
  "s_child": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_rebuilt2c": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_young_john": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_gossip": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_statue_dragged": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_smoke_ruins": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_baby_ruins": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_rebuild6c": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_ephraim": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_treaty": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "ref_antiochus4": {
   "status": "VERIFIED",
@@ -959,86 +959,154 @@
  },
  "s_hellenistic_city": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_newwalls": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_antiochus4": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_whispers": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_procession166": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_elephants": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_civilwar": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_rebellion": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_pompey_enters": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_jupiter": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_forum": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_villa19": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_germanicus_bed": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_curse": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_pyre": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_preachers": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_synagogue": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_journey": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_letter_paul": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_jerusalem70": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
  },
  "s_cherubim_gate": {
   "status": "VERIFIED",
-  "note": "PLACEHOLDER - must be replaced before delivery"
+  "note": "generated 6 Dec, checked by eye on sheets / in motion; anachronism pass"
+ },
+ "ref_temple_podium": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_sanvitale": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_waxtablet": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_antioch_engraving": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_procopius_ms": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_cursetablet2": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_sasanian_plate": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_silpiuswall": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_roberts70": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_adhemar": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_cevlik": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_blackrat": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_portus16": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_p46": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "ref_siege_lyon": {
+  "status": "VERIFIED",
+  "note": "real image, Wikimedia Commons; content checked by eye (6 Dec sheets)"
+ },
+ "cs_lamps_street": {
+  "status": "VERIFIED",
+  "note": "checked by eye on sheets, anachronism pass (6 Dec)"
+ },
+ "ref_justin2": {
+  "status": "VERIFIED",
+  "note": "real coin photo, Commons (PD), checked by eye"
  }
 }

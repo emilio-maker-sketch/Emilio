@@ -1,5 +1,5 @@
 {
- "rule": "max 60 credits per day per provider (UTC days)",
+ "rule": "max 60 credits per day per provider (UTC days) | 6 Dec: user lifted the 60/day limit for the Antioch film only.",
  "higgsfield": [
   {
    "date": "2026-12-05",
@@ -60,6 +60,21 @@
    "date": "2026-12-06",
    "what": "26 Soul Cinema stills (full film)",
    "credits": 3.12
+  },
+  {
+   "date": "2026-12-06",
+   "what": "Antioch full film, daily limit lifted by the user for this film: ~178 Soul Cinema stills incl. redos of rejected ones (0.12 each)",
+   "credits": 21.4
+  },
+  {
+   "date": "2026-12-06",
+   "what": "16 Hailuo 2.3 Fast clips, 6 s, 768p (4 each)",
+   "credits": 64.0
+  },
+  {
+   "date": "2026-12-06",
+   "what": "balance after: 533.78 (checked with balance tool)",
+   "credits": 0
   }
  ],
  "vidiq": [

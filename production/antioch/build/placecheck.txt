@@ -1,3 +1,3 @@
-07:57 02-10-1: shows ['jerusalem', 'rome'] while saying ['antioch']
-      picture: Relief on the Arch of Titus in Rome showing the spoils of the Temple of Jerusalem
-      words:   e emperor Titus, the chronicler Malalas says, set up bronze figures taken from the Temple on one of Antioch's 
+08:09 02-11-0: shows ['seleucia'] while saying ['antioch']
+      picture: The Vespasianus Titus Tunnel cut through the rock at Seleucia Pieria
+      words:   Titus and his father Vespasian also ordered one of the great engineering works of the Roman East: a tunnel cut through solid rock at Antioch's port, Sel

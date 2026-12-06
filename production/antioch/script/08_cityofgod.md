@@ -17,5 +17,5 @@ This time there was no fire. Then came a hard winter. Many of the survivors fled
 > WS | track | vid | ash | | A long procession of barefoot townspeople in 6th-century cloaks walking along a muddy road out of a ruined city in winter, carrying crosses and candles {src: build/motion/c_procession.mp4} {at: Those who stayed walked}
 
 The people came to believe that their sufferings were meant to purify the city. Antioch was given a new name, Theoupolis, the City of God.
-> WS | slow push | still | dusk | | People kneeling in prayer in the snowy ruins of a church at dusk, candles burning {src: build/gen/s_prayer.png}
+> WS | slow push | still | dusk | | Hooded townspeople walking in prayer through the snowy ruins at dusk {src: build/gen/s_prayer.png}
 > EWS | slow push | still | dawn | | The ruined city at a cold winter dawn, light breaking through clouds over the mountain {src: build/gen/s_dawn_winter.png} {at: Antioch was given a new name} {QUOTE: Theoupolis | "City of God"}

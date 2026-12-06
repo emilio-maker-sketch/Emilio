@@ -8,7 +8,7 @@ Then came the fire. Flames broke out among the ruins and, driven by the wind, sp
 
 The Golden House had survived the earthquake. Seven days later, the fire reached it, and the great church of Constantine burned.
 > WS | slow push | still | gold | | A large octagonal church with a gilded roof standing amid ruins and smoke in a late Roman city {src: build/gen/s_octagon_ruins.png}
-> WS | static | vid | night | | A large octagonal late Roman church burning at night, its gilded roof collapsing in flames {src: build/motion/c_church_fire.mp4} {at: Seven days later}
+> WS | static | vid | ash | | The same view: fire reaches the church and spreads over its gilded roof {src: build/motion/c_church_fire.mp4} {at: Seven days later}
 
 Among the dead was Euphrasius, the patriarch of Antioch. According to the chronicle, he fell into a cauldron of boiling pitch used by the city's wineskin makers, and only his head was found unburnt.
 > MS | slow push | still | night | | An elderly bishop in 6th-century vestments in a burning street at night, seen from behind, flames ahead {src: build/gen/s_patriarch.png} {LT: Euphrasius | patriarch of Antioch, 521–526}
@@ -35,4 +35,4 @@ On the third day, people said, a cross appeared in the clouds above the northern
 When the news reached Constantinople, the emperor Justin took off his crown and his purple cloak and went into church to mourn for Antioch. He sent money for the survivors and to rebuild the city.
 > WS | slow push | still | warm | | A grand 6th-century imperial palace hall in Constantinople, a messenger kneeling before the elderly emperor on his throne {src: build/gen/s_messenger.png}
 > MS | slow push | still | warm | | An elderly Byzantine emperor without his crown, in a plain tunic, weeping in a dim church lit by lamps, seen from the side {src: build/gen/s_justin_mourns.png} {at: and went into church}
-> CU | slow push | photo | neutral | | Gold coins (solidi) of Justin I {src: build/photos/ref_justin.jpg} {at: He sent money}
+> CU | slow push | photo | neutral | | Gold solidus of Justin I, minted at Thessalonica {src: build/photos/ref_justin2.jpg} {at: He sent money}

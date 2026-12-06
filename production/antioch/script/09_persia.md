@@ -1,7 +1,7 @@
 # CHAPTER 9: THE KING OF KINGS
 
 In 532, Justinian made a treaty with Persia that was meant to last for ever. It was called the Perpetual Peace, and it cost him eleven thousand pounds of gold. It lasted eight years.
-> WS | slow push | still | warm | | Byzantine and Persian envoys exchanging a sealed treaty in a grand hall, 6th century {src: build/gen/s_treaty.png}
+> WS | slow push | photo | neutral | | Sasanian silver-gilt plate showing a Persian king hunting {src: build/photos/ref_sasanian_plate.jpg} {LT: A Persian king hunting | Sasanian silver plate}
 > CU | slow push | detail | warm | | crop=0.18,0.14,0.82,0.78 · closer view {at: It was called the Perpetual Peace}
 > CU | slow push | still | warm | | Heavy chests of gold coins and ingots being counted by Byzantine officials in a palace treasury, 6th century {src: build/gen/s_gold.png} {at: and it cost him}
 > MAP | static | vid | map | | The Roman and Persian empires in 540, Antioch near the frontier {src: build/motion/g_persia540.mp4} {at: It lasted eight years}
@@ -17,11 +17,11 @@ Antioch, still half in ruins from the earthquakes, could not hold out. The Persi
 
 Then Khosrow ordered the city to be burned. The historian Procopius, who lived through these years, wrote the history of this war. He wrote that he could not understand why God would raise a city so high, only to let it be destroyed.
 > WS | static | vid | night | | A late Roman city burning at night, flames over colonnades and basilica roofs {src: build/motion/c_sack_fire.mp4}
-> MS | slow push | still | warm | | A 6th-century Byzantine historian writing at a desk with codices, a window behind, Constantinople {src: build/gen/s_procopius.png} {at: The historian Procopius}
+> MS | slow push | photo | neutral | | A medieval manuscript of Procopius's History of the Wars {src: build/photos/ref_procopius_ms.jpg} {LT: Procopius, History of the Wars | medieval manuscript, Venice}
 > CU | slow push | detail | warm | | crop=0.18,0.14,0.82,0.78 · closer view {at: He wrote that he could not understand}
 
 Before he went home, Khosrow rode to Antioch's port, Seleucia, and bathed in the Mediterranean Sea. Then he took the people of Antioch with him, as prisoners.
-> WS | slow push | still | warm | | A Persian king with courtiers at the shore of the Mediterranean Sea beside an ancient harbour town, horses waiting, 6th century {src: build/gen/s_khosrow_sea.png}
+> WS | slow push | photo | neutral | | The Mediterranean shore at Çevlik, the site of ancient Seleucia Pieria, today {src: build/photos/ref_cevlik.jpg} {LT: The sea at Seleucia Pieria | Çevlik, Turkey, today}
 > WS | track | vid | ash | | A long column of captives, men, women and children, walking east across a dusty plain guarded by Persian horsemen, 6th century {src: build/motion/c_captives.mp4} {at: Then he took the people}
 
 Near his capital, Ctesiphon, on the river Tigris, he built a new city for them. It had baths, a hippodrome and streets laid out like those of Antioch. He called it Weh Antiok Khosrow, Khosrow's Better Antioch.

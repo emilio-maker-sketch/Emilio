@@ -37,7 +37,7 @@ It was in Antioch, in the year 19, that one of the most popular men in the empir
 > MS | slow push | still | night | | A sick young Roman nobleman lying in bed by lamplight, his wife and a physician beside him, faces in shadow, 1st century AD {src: build/gen/s_germanicus_bed.png} {at: He was convinced}
 
 The historian Tacitus records that in Germanicus's house were found strange things, remains of human bodies, spells, and his own name scratched on lead tablets. He died in October of the year 19, and his body was laid out in the forum of Antioch before it was burned. Nothing was ever proved.
-> CU | slow push | still | night | | Lead curse tablets with scratched lettering and small bones hidden in a wall niche, lamplight, no readable words {src: build/gen/s_curse.png}
+> CU | slow push | photo | neutral | | A real Roman lead curse tablet, scratched with letters and figures {src: build/photos/ref_cursetablet2.jpg} {LT: A Roman lead curse tablet | National Roman Museum, Rome}
 > CU | slow push | detail | night | | crop=0.18,0.14,0.82,0.78 · closer view {at: and his own name scratched}
 > WS | slow push | still | dusk | | A funeral pyre being prepared in a Roman forum at dusk, a body on a bier, mourners and soldiers, 1st century AD {src: build/gen/s_pyre.png} {at: and his body was laid out}
 
@@ -48,14 +48,14 @@ A few years later, a new movement reached the city. Followers of Jesus of Nazare
 Peter is said to have led the community here, and Paul and Barnabas set out from Antioch on their journeys across the Roman world. In one of his letters, Paul recalls that at Antioch he opposed Peter to his face.
 > MS | slow push | photo | neutral | | Early mosaic or icon of the apostles Peter and Paul {src: build/photos/ref_peterpaul.jpg} {LT: Peter and Paul | later depiction}
 > WS | slow push | still | warm | | Two travellers in cloaks with staffs walking out of a city gate towards the sea road at dawn, 1st century AD {src: build/gen/s_journey.png} {at: and Paul and Barnabas set out}
-> CU | slow push | still | warm | | A hand writing a letter in Greek on papyrus with a reed pen by lamplight, no readable words {src: build/gen/s_letter_paul.png} {at: In one of his letters}
+> CU | slow push | photo | neutral | | Papyrus 46, the oldest surviving copy of Paul's letters {src: build/photos/ref_p46.jpg} {at: In one of his letters} {LT: Papyrus 46, letters of Paul | copied around AD 200}
 
 In 70, the Romans destroyed Jerusalem and its Temple. The emperor Titus, the chronicler Malalas says, set up bronze figures taken from the Temple on one of Antioch's gates, which became known as the Gate of the Cherubim.
-> WS | static | still | night | | Roman soldiers looting golden objects from a burning temple in Jerusalem, AD 70, seen from a distance {src: build/gen/s_jerusalem70.png} {STAMP: JERUSALEM | AD 70}
+> WS | slow push | photo | neutral | | Painting of the Roman siege and destruction of Jerusalem in AD 70 {src: build/photos/ref_roberts70.jpg} {STAMP: JERUSALEM | AD 70}
 > MS | slow push | photo | neutral | | Relief on the Arch of Titus in Rome showing the spoils of the Temple of Jerusalem {src: build/photos/ref_titusarch.jpg} {at: The emperor Titus} {LT: Arch of Titus, Rome | the spoils of Jerusalem}
 > WS | slow push | still | warm | | A monumental Roman city gate with bronze winged figures mounted above the arch, 1st century AD {src: build/gen/s_cherubim_gate.png} {at: which became known}
 
 Titus and his father Vespasian also ordered one of the great engineering works of the Roman East: a tunnel cut through solid rock at Antioch's port, Seleucia, to turn aside the floods that threatened its harbour. Their names are still carved at its entrance.
-> WS | slow push | photo | neutral | | The Vespasianus Titus Tunnel cut through the rock at Seleucia Pieria {src: build/photos/ref_tunnel.jpg} {LT: The Titus Tunnel | Seleucia Pieria, today}
+> WS | slow push | photo | neutral | | The Vespasianus Titus Tunnel cut through the rock at Seleucia Pieria {src: build/photos/ref_tunnel.jpg} {at: a tunnel cut through} {LT: The Titus Tunnel | Seleucia Pieria, today}
 > CU | slow push | detail | neutral | | crop=0.18,0.14,0.82,0.78 · closer view {at: to turn aside the floods}
 > WS | slow push | photo | neutral | | The rock-carved inscription with the names of Vespasian and Titus at the entrance of the tunnel {src: build/photos/ref_tunnel_inscr.jpg} {at: Their names are still carved}

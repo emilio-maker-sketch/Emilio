@@ -19,10 +19,10 @@ The Turkish governor, Yaghi-Siyan, prepared for a long siege. The crusaders coul
 And even then, the earth moved. On the thirtieth of December 1097, an earthquake shook the region. The crusaders feared it meant they had lost God's favour, and their bishop ordered three days of fasting.
 > WS | shake | still | ash | | A crusader camp at night shaken by an earthquake, tents collapsing, men stumbling, the walls of a city behind {src: build/gen/s_camp_quake.png} {STAMP: ANTIOCH | 30 DECEMBER 1097}
 > CU | slow push | detail | ash | | crop=0.18,0.14,0.82,0.78 · closer view {at: an earthquake shook the region}
-> MS | slow push | still | ash | | A medieval bishop in a mitre leading kneeling crusaders in prayer in a muddy camp {src: build/gen/s_fast.png} {at: and their bishop ordered}
+> MS | slow push | photo | neutral | | Medieval manuscript illumination of Adhemar of Le Puy at Antioch {src: build/photos/ref_adhemar.jpg} {at: and their bishop ordered} {LT: Bishop Adhemar at Antioch | medieval manuscript}
 
 Two Muslim armies came to relieve the city, and both were beaten back. On the third of June 1098, the crusaders finally broke into Antioch. Within days they were themselves besieged inside it, by a huge army under Kerbogha of Mosul. On the twenty-eighth of June they marched out and defeated him.
-> WS | slow push | still | warm | | Crusader knights charging a Seljuk army of horse archers on a plain beside a river, 11th century {src: build/gen/s_battle.png}
+> WS | slow push | photo | neutral | | Medieval manuscript illumination of the siege of Antioch {src: build/photos/ref_siege_lyon.jpg} {LT: The siege of Antioch | medieval manuscript, Lyon}
 > WS | static | still | night | | Crusaders pouring through a gate into a medieval city at night, fires and fighting in the streets {src: build/gen/s_breakin.png} {at: On the third of June 1098}
 > WS | slow push | still | warm | | A vast Seljuk Turkish army with banners encamped around a walled city, seen from the walls {src: build/gen/s_kerbogha.png} {at: Within days they were themselves besieged}
 > CU | slow push | detail | warm | | crop=0.18,0.14,0.82,0.78 · closer view {at: On the twenty-eighth of June}
