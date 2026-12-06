@@ -190,5 +190,237 @@
  "Antakya | tents for survivors, 2023": {
   "source": "Commons file \"Aerial View of the Antakya after the 7.8 magnitude earthquake...\" (public domain)",
   "checked": "2026-12-06"
+ },
+ "c. 250,000": {
+  "source": "graphic count250k (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "AD 114": {
+  "source": "graphic empire117 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "ROME AND PARTHIA": {
+  "source": "graphic empire117 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "AD 540": {
+  "source": "graphic persia540 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "ROME AND PERSIA": {
+  "source": "graphic persia540 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Eastern Roman Empire": {
+  "source": "graphic persia540 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Sasanian Persia": {
+  "source": "graphic persia540 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Persian capital": {
+  "source": "graphic persia540 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "THE DEPORTATION": {
+  "source": "graphic deport (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Route schematic": {
+  "source": "graphic deport (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Weh Antiok Khosrow": {
+  "source": "graphic deport (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "near Ctesiphon": {
+  "source": "graphic deport (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Beneath Antioch": {
+  "source": "graphic plates (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "WHERE THREE PLATES MEET": {
+  "source": "graphic plates (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Plate boundaries simplified": {
+  "source": "graphic plates (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Arabian Plate": {
+  "source": "graphic plates (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "African Plate": {
+  "source": "graphic plates (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Anatolian Plate": {
+  "source": "graphic plates (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "AD 541–542": {
+  "source": "graphic plague (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "THE PLAGUE SPREADS": {
+  "source": "graphic plague (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Routes simplified": {
+  "source": "graphic plague (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Pelusium": {
+  "source": "graphic plague (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Alexandria": {
+  "source": "graphic plague (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Constantinople": {
+  "source": "graphic plague (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "AD 637–1084": {
+  "source": "graphic frontier (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "A FRONTIER CITY": {
+  "source": "graphic frontier (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Damascus": {
+  "source": "graphic frontier (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Baghdad": {
+  "source": "graphic frontier (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Byzantine Empire": {
+  "source": "graphic frontier (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Caliphate": {
+  "source": "graphic frontier (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "12th century": {
+  "source": "graphic crusader_states (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "THE CRUSADER STATES": {
+  "source": "graphic crusader_states (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Edessa": {
+  "source": "graphic crusader_states (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Tripoli": {
+  "source": "graphic crusader_states (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Jerusalem": {
+  "source": "graphic crusader_states (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Principality of Antioch": {
+  "source": "graphic crusader_states (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "County of Edessa": {
+  "source": "graphic crusader_states (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "County of Tripoli": {
+  "source": "graphic crusader_states (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Kingdom of Jerusalem": {
+  "source": "graphic crusader_states (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "6 February 2023": {
+  "source": "graphic quake2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "TWO EARTHQUAKES": {
+  "source": "graphic quake2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Epicentres approximate": {
+  "source": "graphic quake2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "M7.8 · 04:17": {
+  "source": "graphic quake2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "M7.7 · 13:24": {
+  "source": "graphic quake2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Antakya": {
+  "source": "graphic quake2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Turkey": {
+  "source": "graphic quake2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Syria": {
+  "source": "graphic quake2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Antioch, 29 November 528": {
+  "source": "graphic count4870 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "killed, at least": {
+  "source": "graphic count4870 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "4,870": {
+  "source": "graphic count4870 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Hatay province, February 2023": {
+  "source": "graphic count2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "killed": {
+  "source": "graphic count2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Official figures reported in 2023": {
+  "source": "graphic count2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "20,000+": {
+  "source": "graphic count2023 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Antioch, May 1268": {
+  "source": "graphic count1268 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "killed, and 100,000 taken as slaves, according to the chroniclers": {
+  "source": "graphic count1268 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "Medieval chronicles, as cited by modern historians": {
+  "source": "graphic count1268 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
+ },
+ "17,000": {
+  "source": "graphic count1268 (gfx.json): checked against research.md and real coordinates",
+  "checked": "2026-12-06"
  }
 }

@@ -1,19 +1,11 @@
 [
  {
-  "name": "s_daphne_grove",
-  "prompt": "Cypress groves and a small Greek temple of Apollo beside springs and streams, Roman Syria, 2nd century AD. Setting: Roman Syria, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
-  "name": "s_circus_race",
-  "prompt": "A huge Roman chariot-racing circus on a river island packed with spectators, four-horse chariots racing round the central barrier, 2nd century AD. Setting: Roman Syria, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "name": "s_daphne_falls",
+  "prompt": "Waterfalls and springs cascading through a cypress grove, Roman Syria, 2nd century AD. Setting: Roman Syria, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_silpius_dusk",
   "prompt": "The long rocky ridge of Mount Silpius above the Roman city at dusk, ominous clouds. Setting: Roman Syria, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
-  "name": "s_fissure",
-  "prompt": "Ancient cracked stone paving of a Roman street with a deep fissure running through it. Setting: Roman Syria, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_armenia_march",
@@ -24,52 +16,20 @@
   "prompt": "Roman officers in cloaks and cuirasses gathered in a courtyard of a grand palace in Antioch, maps on a table. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
-  "name": "s_dio_writing",
-  "prompt": "A Roman historian writing on papyrus by lamplight in a study with scroll shelves, early 3rd century. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
-  "name": "s_papyrus",
-  "prompt": "Close-up of Greek handwriting on a papyrus scroll in lamplight. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
-  "name": "s_dust_street2",
-  "prompt": "A narrow street choked with rubble and grey dust, a torch glowing faintly. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
-  "name": "s_trapped2",
-  "prompt": "Dust-covered broken timbers and stones with a dark gap beneath them. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
-  "name": "s_digging",
-  "prompt": "Survivors digging through rubble with bare hands at grey dawn in a ruined Roman street. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
-  "name": "s_rescue",
-  "prompt": "Rescuers in tunics lifting a beam from a collapsed house at dawn, dust in the light, seen from a distance. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
   "name": "s_mother",
   "prompt": "A woman's dusty hands holding a small wrapped infant in a gap of light beneath rubble, faces not visible. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
-  "name": "s_figure",
-  "prompt": "A tall shadowy figure silhouetted in dust and lamplight in a ruined doorway. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
-  "name": "s_casius",
-  "prompt": "A tall bare mountain peak rising above the sea coast of Syria under grey cloud, dust and haze. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "name": "s_child",
+  "prompt": "Rescuers in tunics kneeling in rubble at dawn, one carefully lifting a small child from beside a still figure covered in dust, seen from a distance. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_spring",
   "prompt": "Water bursting out of cracked ground in a field below a mountain at dawn. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
-  "name": "s_masons",
-  "prompt": "Stonemasons carving a new Corinthian capital in a Roman workshop yard, chips of marble flying. Setting: Roman Antioch, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
-  "name": "s_theatre",
-  "prompt": "A Roman theatre built into a mountainside, newly rebuilt, with a seated bronze goddess statue on a pedestal in the centre. Setting: Roman Antioch, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "name": "s_rebuilt2c",
+  "prompt": "Morning over the rebuilt Roman city of Antioch, 2nd century AD: new white marble colonnades and fresh red roof tiles, the river and the mountain. Setting: Roman Antioch, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_antioch4c",
@@ -80,16 +40,12 @@
   "prompt": "Interior of a vast octagonal late Roman church glittering with gold mosaics and marble columns, lamps hanging, 4th century AD. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
-  "name": "s_lamps",
-  "prompt": "Bronze oil lamps hanging on chains between marble columns at night, glowing warmly. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "name": "s_young_john",
+  "prompt": "A serious young man in a plain tunic reading a scroll among other students in a colonnaded school courtyard, 4th century AD. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
-  "name": "s_libanius",
-  "prompt": "A Greek rhetoric teacher in a himation speaking to young students seated on benches in a colonnaded courtyard, 4th century AD. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
- },
- {
-  "name": "s_mockery",
-  "prompt": "A crowd in a colonnaded street of late Roman Antioch jeering and laughing, some pointing, 4th century AD. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "name": "s_gossip",
+  "prompt": "Townspeople gossiping and laughing together at a market stall in a colonnaded street, 4th century AD. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_church_closed",
@@ -98,6 +54,10 @@
  {
   "name": "s_satire",
   "prompt": "A hand writing in Greek on a wax tablet with a stylus by lamplight. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_statue_dragged",
+  "prompt": "A crowd dragging a toppled bronze statue of a Roman emperor through a colonnaded street with ropes, 4th century AD. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_sermon",
@@ -138,6 +98,10 @@
  {
   "name": "s_mountain_houses",
   "prompt": "Houses on the steep lower slope of a rocky mountain above a ruined city, still standing, dust below. Setting: eastern Roman Antioch, 6th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_smoke_ruins",
+  "prompt": "Smoke beginning to rise from collapsed houses in a ruined late Roman street, small flames among the timbers. Setting: eastern Roman Antioch, AD 526. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_city_fire",
@@ -184,6 +148,10 @@
   "prompt": "A small hand reaching up from a gap in rubble towards the light. Setting: eastern Roman Antioch, AD 526. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
+  "name": "s_baby_ruins",
+  "prompt": "A mother holding a newborn baby wrapped in cloth in a makeshift shelter among ruins, faces hidden in shadow, 6th century. Setting: eastern Roman Antioch, AD 526. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
   "name": "s_cross_sky",
   "prompt": "Clouds parting in a pale sky above a ruined city with a faint shape of light like a cross, crowds kneeling among the ruins. Setting: eastern Roman Antioch, AD 526. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
@@ -194,6 +162,14 @@
  {
   "name": "s_justin_mourns",
   "prompt": "An elderly Byzantine emperor without his crown, in a plain tunic, weeping in a dim church lit by lamps, seen from the side. Setting: eastern Roman Antioch, AD 526. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_rebuild6c",
+  "prompt": "Workmen rebuilding a stone basilica church with timber scaffolding in a ruined 6th-century city. Setting: eastern Roman Antioch, AD 528. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_ephraim",
+  "prompt": "A 6th-century Byzantine official in a long cloak inspecting building plans with masons on a building site. Setting: eastern Roman Antioch, AD 528. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_528_quake",
@@ -210,6 +186,10 @@
  {
   "name": "s_dawn_winter",
   "prompt": "The ruined city at a cold winter dawn, light breaking through clouds over the mountain. Setting: eastern Roman Antioch, AD 528. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "s_treaty",
+  "prompt": "Byzantine and Persian envoys exchanging a sealed treaty in a grand hall, 6th century. Setting: AD 540, Sasanian Persia and Roman Syria. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_gold",

@@ -1151,15 +1151,15 @@
    },
    {
     "text": "African Plate",
-    "lon": 31.0,
-    "lat": 31.2,
+    "lon": 30.5,
+    "lat": 32.6,
     "size": 32,
     "t": 2.9
    },
    {
     "text": "Anatolian Plate",
-    "lon": 32.5,
-    "lat": 38.9,
+    "lon": 32.0,
+    "lat": 38.0,
     "size": 32,
     "t": 3.2
    }
@@ -1244,8 +1244,8 @@
     "style": "major",
     "t": 3.4,
     "off": [
-     -40,
-     -70
+     60,
+     50
     ]
    }
   ],
@@ -1357,16 +1357,6 @@
     "off": [
      -70,
      -80
-    ]
-   },
-   {
-    "text": "Constantinople",
-    "lon": 28.98,
-    "lat": 41.01,
-    "t": 1.6,
-    "off": [
-     40,
-     -60
     ]
    },
    {
@@ -1558,7 +1548,7 @@
   "fmt": "{n}+",
   "kicker": "Hatay province, February 2023",
   "sub": "killed",
-  "source": "Turkish government figures, reported 2023"
+  "source": "Official figures reported in 2023"
  },
  "count1268": {
   "type": "counter",

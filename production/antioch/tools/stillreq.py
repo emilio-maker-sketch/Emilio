@@ -11,7 +11,7 @@ for f in sorted(glob.glob('script/*.md')):
     ch = os.path.basename(f)[:2]
     for line in open(f):
         m = re.search(r'\| ([^|]*?)\s*\{src: build/gen/(s_[\w]+)\.png\}', line)
-        if not m or os.path.exists(f'build/gen/{m.group(2)}.png') or any(r['name'] == m.group(2) for r in reqs): continue
+        if not m or (os.path.exists(f'build/gen/{m.group(2)}.png') and not os.path.exists(f'build/placeholders/{m.group(2)}.png')) or any(r['name'] == m.group(2) for r in reqs): continue
         desc = re.sub(r'\{[^}]*\}', '', m.group(1)).strip()
         era = OVR.get(m.group(2), ERA.get(ch, '')); suf = SUF if era != 'present day' else 'Photorealistic cinematic photograph. No text, no lettering.'
         reqs.append({'name': m.group(2), 'prompt': f"{desc}. Setting: {era}. {suf}"})

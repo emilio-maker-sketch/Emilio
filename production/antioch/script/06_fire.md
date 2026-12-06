@@ -1,7 +1,8 @@
 # CHAPTER 6: THE RAIN OF FIRE
 
 Then came the fire. Flames broke out among the ruins and, driven by the wind, spread through what was left of the city. It burned for days. The sources describe it as a rain of fire, falling on Antioch until the city was desolate.
-> WS | static | vid | night | | Flames spreading through the ruins of a late Roman city at night, driven by wind, embers flying {src: build/motion/c_fire_wind.mp4}
+> WS | slow push | still | ash | | Smoke beginning to rise from collapsed houses in a ruined late Roman street, small flames among the timbers {src: build/gen/s_smoke_ruins.png}
+> WS | static | vid | night | | Flames spreading through the ruins of a late Roman city at night, driven by wind, embers flying {src: build/motion/c_fire_wind.mp4} {at: Flames broke out}
 > EWS | static | still | night | | A whole late Roman city burning at night seen from the mountain, a wall of fire and smoke, glowing embers raining down {src: build/gen/s_city_fire.png} {at: It burned for days}
 > CU | slow push | still | night | | Embers and burning fragments falling like rain through smoke onto broken columns {src: build/gen/s_ember_rain.png} {at: The sources describe it}
 
@@ -25,9 +26,11 @@ In the chaos, order collapsed. Survivors who fled with their families and their 
 Those who stayed dug through the ruins for the living. Many who were pulled out alive died soon afterwards of their injuries. But some, it was reported, survived beneath the rubble for as long as thirty days, and there were babies born in the ruins who lived, with their mothers.
 > WS | slow push | still | ash | | Townspeople in 6th-century tunics digging through a mountain of rubble with bare hands and wooden shovels, dust in the morning light {src: build/gen/s_digging6c.png}
 > CU | slow push | still | ash | | A small hand reaching up from a gap in rubble towards the light {src: build/gen/s_hand_light.png} {at: But some, it was reported}
+> MS | slow push | still | ash | | A mother holding a newborn baby wrapped in cloth in a makeshift shelter among ruins, faces hidden in shadow, 6th century {src: build/gen/s_baby_ruins.png} {at: and there were babies born}
 
 On the third day, people said, a cross appeared in the clouds above the northern part of the city, and those who saw it wept and prayed for an hour.
 > EWS | slow push | still | dusk | | Clouds parting in a pale sky above a ruined city with a faint shape of light like a cross, crowds kneeling among the ruins {src: build/gen/s_cross_sky.png}
+> CU | slow push | detail | dusk | | crop=0.18,0.14,0.82,0.78 · closer view {at: and those who saw it wept}
 
 When the news reached Constantinople, the emperor Justin took off his crown and his purple cloak and went into church to mourn for Antioch. He sent money for the survivors and to rebuild the city.
 > WS | slow push | still | warm | | A grand 6th-century imperial palace hall in Constantinople, a messenger kneeling before the elderly emperor on his throne {src: build/gen/s_messenger.png}

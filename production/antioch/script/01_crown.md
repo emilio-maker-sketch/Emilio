@@ -39,3 +39,4 @@ But Antioch had been built in one of the most dangerous places on Earth. The cit
 > EWS | slow push | still | dusk | | The long rocky ridge of Mount Silpius above the Roman city at dusk, ominous clouds {src: build/gen/s_silpius_dusk.png}
 > MAP | static | vid | map | | The meeting point of the Arabian, African and Anatolian plates near Antioch {src: build/motion/g_plates.mp4} {at: The city sits close}
 > WS | slow push | still | dusk | | Ancient cracked stone paving of a Roman street with a deep fissure running through it {src: build/gen/s_fissure.png} {at: The chronicler Malalas}
+> CU | slow push | detail | dusk | | crop=0.18,0.14,0.82,0.78 · closer view {at: And there would be many more}

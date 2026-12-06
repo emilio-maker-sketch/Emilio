@@ -1,12 +1,14 @@
 # CHAPTER 8: THE KING OF KINGS
 
 In 532, Justinian made a treaty with Persia that was meant to last for ever. It was called the Perpetual Peace, and it cost him eleven thousand pounds of gold. It lasted eight years.
-> MS | slow push | photo | neutral | | Silver drachm of the Persian king Khosrow I {src: build/photos/ref_khosrow.jpg} {LT: Khosrow I | king of Persia, 531–579}
+> WS | slow push | still | warm | | Byzantine and Persian envoys exchanging a sealed treaty in a grand hall, 6th century {src: build/gen/s_treaty.png}
+> CU | slow push | detail | warm | | crop=0.18,0.14,0.82,0.78 · closer view {at: It was called the Perpetual Peace}
 > CU | slow push | still | warm | | Heavy chests of gold coins and ingots being counted by Byzantine officials in a palace treasury, 6th century {src: build/gen/s_gold.png} {at: and it cost him}
 > MAP | static | vid | map | | The Roman and Persian empires in 540, Antioch near the frontier {src: build/motion/g_persia540.mp4} {at: It lasted eight years}
 
 In 540, the Persian king Khosrow the First broke the peace and invaded Roman Syria. His army was a match for any in the world, with heavily armoured cavalry, archers and siege engineers.
-> WS | track | vid | warm | | A Sasanian Persian army on the march through the Syrian plain, armoured cavalry with long lances and mail, banners, dust, 6th century {src: build/motion/c_persian_army.mp4}
+> MS | slow push | photo | neutral | | Silver drachm of the Persian king Khosrow I {src: build/photos/ref_khosrow.jpg} {LT: Khosrow I | king of Persia, 531–579}
+> WS | track | vid | warm | | A Sasanian Persian army on the march through the Syrian plain, armoured cavalry with long lances and mail, banners, dust, 6th century {src: build/motion/c_persian_army.mp4} {at: broke the peace}
 > MS | slow push | photo | neutral | | Rock relief of a Sasanian armoured horseman at Taq-e Bostan, Iran {src: build/photos/ref_sasanian_rider.jpg} {at: His army was a match} {LT: Sasanian armoured cavalryman | rock relief, Taq-e Bostan, Iran}
 
 Antioch, still half in ruins from the earthquakes, could not hold out. The Persians broke into the city and sacked it, killing many of its people.
@@ -16,6 +18,7 @@ Antioch, still half in ruins from the earthquakes, could not hold out. The Persi
 Then Khosrow ordered the city to be burned. The historian Procopius, who lived through these years, wrote the history of this war. He wrote that he could not understand why God would raise a city so high, only to let it be destroyed.
 > WS | static | vid | night | | A late Roman city burning at night, flames over colonnades and basilica roofs {src: build/motion/c_sack_fire.mp4}
 > MS | slow push | still | warm | | A 6th-century Byzantine historian writing at a desk with codices, a window behind, Constantinople {src: build/gen/s_procopius.png} {at: The historian Procopius}
+> CU | slow push | detail | warm | | crop=0.18,0.14,0.82,0.78 · closer view {at: He wrote that he could not understand}
 
 Before he went home, Khosrow rode to Antioch's port, Seleucia, and bathed in the Mediterranean Sea. Then he took the people of Antioch with him, as prisoners.
 > WS | slow push | still | warm | | A Persian king with courtiers at the shore of the Mediterranean Sea beside an ancient harbour town, horses waiting, 6th century {src: build/gen/s_khosrow_sea.png}

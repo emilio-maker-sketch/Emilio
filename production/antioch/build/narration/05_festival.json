@@ -1,0 +1,112 @@
+{
+ "id": "05_festival",
+ "title": "CHAPTER 5: THE FESTIVAL",
+ "paras": [
+  {
+   "wav": "build/narration/05_festival/00.wav",
+   "dur": 15.721,
+   "sentences": [
+    {
+     "text": "Four centuries passed.",
+     "start": 0.0,
+     "end": 1.585
+    },
+    {
+     "text": "Antioch was now a Christian city of the eastern Roman Empire, ruled from Constantinople by the emperor Justin.",
+     "start": 1.965,
+     "end": 10.032
+    },
+    {
+     "text": "Its skyline was crowded with churches, and the Golden House still stood at its heart.",
+     "start": 10.412,
+     "end": 15.721
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_festival/01.wav",
+   "dur": 14.503,
+   "sentences": [
+    {
+     "text": "One of its citizens was a man named John Malalas, who would write a chronicle of the world from the Creation to his own day.",
+     "start": 0.0,
+     "end": 8.113
+    },
+    {
+     "text": "For the year 526, he recorded the worst disaster in the city's history.",
+     "start": 8.493,
+     "end": 14.503
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_festival/02.wav",
+   "dur": 12.549,
+   "sentences": [
+    {
+     "text": "The disasters had already begun.",
+     "start": 0.0,
+     "end": 2.322
+    },
+    {
+     "text": "In 525, a great fire destroyed parts of the city.",
+     "start": 2.702,
+     "end": 7.588
+    },
+    {
+     "text": "Malalas saw that fire, and everything that came after it, as connected.",
+     "start": 7.968,
+     "end": 12.549
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_festival/03.wav",
+   "dur": 9.6,
+   "sentences": [
+    {
+     "text": "It was late May, in the days around the feast of the Ascension.",
+     "start": 0.0,
+     "end": 3.912
+    },
+    {
+     "text": "Visitors had poured in from the countryside for the celebrations, and the streets were packed.",
+     "start": 4.292,
+     "end": 9.6
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_festival/04.wav",
+   "dur": 3.442,
+   "sentences": [
+    {
+     "text": "Then, in the middle of a morning, the earth began to move.",
+     "start": 0.0,
+     "end": 3.442
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_festival/05.wav",
+   "dur": 13.647,
+   "sentences": [
+    {
+     "text": "Buildings collapsed across the whole city in moments.",
+     "start": 0.0,
+     "end": 3.24
+    },
+    {
+     "text": "Houses, churches and colonnades came down on the crowds in the streets.",
+     "start": 3.62,
+     "end": 8.319
+    },
+    {
+     "text": "It was said that only the houses built close against the mountain were left standing.",
+     "start": 8.699,
+     "end": 13.647
+    }
+   ]
+  }
+ ]
+}

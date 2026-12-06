@@ -1,0 +1,85 @@
+{
+ "id": "09_plague",
+ "title": "CHAPTER 9: THE PLAGUE",
+ "paras": [
+  {
+   "wav": "build/narration/09_plague/00.wav",
+   "dur": 15.081,
+   "sentences": [
+    {
+     "text": "The next disaster came by sea.",
+     "start": 0.0,
+     "end": 2.239
+    },
+    {
+     "text": "In 541, a new disease appeared in the Egyptian port of Pelusium and spread along the trade routes to every corner of the Mediterranean.",
+     "start": 2.619,
+     "end": 12.91
+    },
+    {
+     "text": "It was the bubonic plague.",
+     "start": 13.29,
+     "end": 15.081
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_plague/01.wav",
+   "dur": 14.02,
+   "sentences": [
+    {
+     "text": "In Antioch, one of those who caught it was a boy named Evagrius.",
+     "start": 0.0,
+     "end": 4.703
+    },
+    {
+     "text": "He developed the swellings of the disease, but he survived.",
+     "start": 5.083,
+     "end": 8.596
+    },
+    {
+     "text": "Years later, as a lawyer and historian, he wrote down what the plague had done.",
+     "start": 8.976,
+     "end": 14.02
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_plague/02.wav",
+   "dur": 12.271,
+   "sentences": [
+    {
+     "text": "The plague came back again and again over the years that followed.",
+     "start": 0.0,
+     "end": 4.158
+    },
+    {
+     "text": "In its later outbreaks, Evagrius lost his wife, a daughter and her child, other children, and most of his servants.",
+     "start": 4.538,
+     "end": 12.271
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_plague/03.wav",
+   "dur": 11.813,
+   "sentences": [
+    {
+     "text": "And in 588, another earthquake struck Antioch.",
+     "start": 0.0,
+     "end": 4.251
+    },
+    {
+     "text": "It brought down the Golden House, the great church of Constantine, for the last time.",
+     "start": 4.631,
+     "end": 9.818
+    },
+    {
+     "text": "It was never rebuilt.",
+     "start": 10.198,
+     "end": 11.813
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "03_reborn",
+ "title": "CHAPTER 3: THE CITY REBORN",
+ "paras": [
+  {
+   "wav": "build/narration/03_reborn/00.wav",
+   "dur": 10.222,
+   "sentences": [
+    {
+     "text": "Antioch was too important to abandon.",
+     "start": 0.0,
+     "end": 2.645
+    },
+    {
+     "text": "Trajan began to rebuild it, and Hadrian, who succeeded him in 117, completed the work.",
+     "start": 3.025,
+     "end": 10.222
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_reborn/01.wav",
+   "dur": 19.212,
+   "sentences": [
+    {
+     "text": "In the new theatre, Trajan set up a statue of the city's guardian goddess, the Tyche, or Fortune, of Antioch.",
+     "start": 0.0,
+     "end": 7.451
+    },
+    {
+     "text": "She sat on a rock, crowned with the city's walls, with a young man at her feet who stood for the river Orontes.",
+     "start": 7.831,
+     "end": 14.957
+    },
+    {
+     "text": "A Roman copy of the statue still survives in the Vatican.",
+     "start": 15.337,
+     "end": 19.212
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_reborn/02.wav",
+   "dur": 14.131,
+   "sentences": [
+    {
+     "text": "The rebuilt city became richer than ever.",
+     "start": 0.0,
+     "end": 2.754
+    },
+    {
+     "text": "Its wealthy families covered the floors of their houses with mosaics, and almost all the mosaics ever found at Antioch date from after the earthquake of 115.",
+     "start": 3.134,
+     "end": 14.131
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_reborn/03.wav",
+   "dur": 17.699,
+   "sentences": [
+    {
+     "text": "Between 1932 and 1939, an expedition organised by Princeton University and several museums dug at Antioch and its suburbs.",
+     "start": 0.0,
+     "end": 10.579
+    },
+    {
+     "text": "They never found the great palace or the cathedral they were looking for.",
+     "start": 10.959,
+     "end": 14.788
+    },
+    {
+     "text": "But they found nearly three hundred mosaics.",
+     "start": 15.168,
+     "end": 17.699
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_reborn/04.wav",
+   "dur": 13.121,
+   "sentences": [
+    {
+     "text": "They show gods and heroes, hunters and banquets, the seasons of the year, and the faces of the people of Antioch.",
+     "start": 0.0,
+     "end": 7.681
+    },
+    {
+     "text": "Today they form one of the largest collections of Roman mosaics in the world.",
+     "start": 8.061,
+     "end": 13.121
+    }
+   ]
+  }
+ ]
+}

@@ -15,4 +15,5 @@ The plague came back again and again over the years that followed. In its later 
 
 And in 588, another earthquake struck Antioch. It brought down the Golden House, the great church of Constantine, for the last time. It was never rebuilt.
 > WS | shake | still | ash | | A large octagonal church with a damaged roof collapsing in an earthquake, 6th century, grey light {src: build/gen/s_octagon_fall.png} {STAMP: ANTIOCH | AD 588}
+> CU | slow push | detail | ash | | crop=0.18,0.14,0.82,0.78 · closer view {at: It brought down the Golden House}
 > WS | slow push | still | ash | | Overgrown broken columns and a fallen marble capital in long grass {src: build/gen/s_overgrown.png} {at: It was never rebuilt}

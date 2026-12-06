@@ -1,0 +1,149 @@
+{
+ "id": "12_2023",
+ "title": "CHAPTER 12: THE SIXTH OF FEBRUARY",
+ "paras": [
+  {
+   "wav": "build/narration/12_2023/00.wav",
+   "dur": 16.945,
+   "sentences": [
+    {
+     "text": "The town grew again in the twentieth century.",
+     "start": 0.0,
+     "end": 2.875
+    },
+    {
+     "text": "Antakya became the capital of the Turkish province of Hatay, a busy, crowded city where Arabic and Turkish were both spoken, and where mosques, churches and a synagogue stood within a few streets of each other.",
+     "start": 3.255,
+     "end": 16.945
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_2023/01.wav",
+   "dur": 17.825,
+   "sentences": [
+    {
+     "text": "On the sixth of February 2023, at seventeen minutes past four in the morning, an earthquake of magnitude 7.8 struck southern Turkey and northern Syria.",
+     "start": 0.0,
+     "end": 11.303
+    },
+    {
+     "text": "Nine hours later, a second earthquake, of magnitude 7.7, struck again.",
+     "start": 11.683,
+     "end": 17.825
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_2023/02.wav",
+   "dur": 10.985,
+   "sentences": [
+    {
+     "text": "In Antakya, the shaking reached the highest level on the scale.",
+     "start": 0.0,
+     "end": 3.939
+    },
+    {
+     "text": "Whole neighbourhoods collapsed.",
+     "start": 4.319,
+     "end": 6.12
+    },
+    {
+     "text": "In Hatay province alone, more than twenty thousand people were killed.",
+     "start": 6.499,
+     "end": 10.985
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_2023/03.wav",
+   "dur": 14.037,
+   "sentences": [
+    {
+     "text": "Rescue workers came from all over Turkey and from ninety-four countries.",
+     "start": 0.0,
+     "end": 4.654
+    },
+    {
+     "text": "For days they searched the ruins for survivors, as the people of Antioch had done in 115 and in 526.",
+     "start": 5.034,
+     "end": 14.037
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_2023/04.wav",
+   "dur": 15.12,
+   "sentences": [
+    {
+     "text": "Many of the city's historic buildings were destroyed or badly damaged, among them the Greek Orthodox church, the synagogue and the Habib-i Neccar Mosque.",
+     "start": 0.0,
+     "end": 10.351
+    },
+    {
+     "text": "Survivors lived in tents and container towns for months afterwards.",
+     "start": 10.731,
+     "end": 15.12
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_2023/05.wav",
+   "dur": 18.036,
+   "sentences": [
+    {
+     "text": "The earthquakes of 2023 came from the same restless meeting of the Earth's plates that destroyed Antioch in 115, in 526 and in 528.",
+     "start": 0.0,
+     "end": 13.343
+    },
+    {
+     "text": "The ground beneath the city has not changed.",
+     "start": 13.723,
+     "end": 16.424
+    },
+    {
+     "text": "It will move again.",
+     "start": 16.804,
+     "end": 18.036
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_2023/06.wav",
+   "dur": 10.775,
+   "sentences": [
+    {
+     "text": "Antioch has been shaken down, burned, sacked, emptied by plague and buried by its own river.",
+     "start": 0.0,
+     "end": 6.524
+    },
+    {
+     "text": "And every time, its people have come back and built it again.",
+     "start": 6.904,
+     "end": 10.775
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_2023/07.wav",
+   "dur": 13.212,
+   "sentences": [
+    {
+     "text": "For more than two thousand years, the Tyche of Antioch, the city's Fortune, has sat crowned with its walls, with the river at her feet.",
+     "start": 0.0,
+     "end": 8.583
+    },
+    {
+     "text": "The walls have fallen many times.",
+     "start": 8.963,
+     "end": 11.204
+    },
+    {
+     "text": "The city is still there.",
+     "start": 11.584,
+     "end": 13.212
+    }
+   ]
+  }
+ ]
+}

@@ -11,12 +11,13 @@ In the new theatre, Trajan set up a statue of the city's guardian goddess, the T
 > MS | slow push | photo | neutral | | The Tyche of Antioch in the Galleria dei Candelabri, Vatican {src: build/photos/ref_tyche3.jpg} {at: A Roman copy of the statue}
 
 The rebuilt city became richer than ever. Its wealthy families covered the floors of their houses with mosaics, and almost all the mosaics ever found at Antioch date from after the earthquake of 115.
-> EWS | slow push | still | gold | | The rebuilt Roman city of Antioch at its height {src: build/gen/s_splendid.png}
+> EWS | slow push | still | gold | | Morning over the rebuilt Roman city of Antioch, 2nd century AD: new white marble colonnades and fresh red roof tiles, the river and the mountain {src: build/gen/s_rebuilt2c.png}
 > WS | slow push | photo | warm | | A Roman floor mosaic from Antioch {src: build/photos/ref_mosaic1.jpg} {at: Its wealthy families covered}
 > WS | slow push | photo | warm | | Roman floor mosaic of Amazons in battle, from Daphne near Antioch, Louvre Museum {src: build/photos/ref_mosaic2.jpg} {at: and almost all the mosaics}
 
 Between 1932 and 1939, an expedition organised by Princeton University and several museums dug at Antioch and its suburbs. They never found the great palace or the cathedral they were looking for. But they found nearly three hundred mosaics.
 > WS | slow push | photo | warm | | A Roman floor mosaic excavated at Antioch, now in a museum {src: build/photos/ref_mosaic5.jpg}
+> CU | slow push | detail | warm | | crop=0.18,0.14,0.82,0.78 · closer view {at: They never found}
 > WS | slow push | photo | warm | | Roman mosaics displayed in the Hatay Archaeology Museum {src: build/photos/ref_museum.jpg} {at: But they found nearly} {LT: Hatay Archaeology Museum | Antakya}
 
 They show gods and heroes, hunters and banquets, the seasons of the year, and the faces of the people of Antioch. Today they form one of the largest collections of Roman mosaics in the world.

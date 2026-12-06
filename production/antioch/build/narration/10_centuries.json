@@ -1,0 +1,137 @@
+{
+ "id": "10_centuries",
+ "title": "CHAPTER 10: THE CRUSADERS",
+ "paras": [
+  {
+   "wav": "build/narration/10_centuries/00.wav",
+   "dur": 16.27,
+   "sentences": [
+    {
+     "text": "Antioch never recovered its old greatness.",
+     "start": 0.0,
+     "end": 3.115
+    },
+    {
+     "text": "In 637, it was taken by the armies of the Arab caliphate.",
+     "start": 3.495,
+     "end": 8.822
+    },
+    {
+     "text": "In the centuries that followed it changed hands again and again: Arabs, Byzantines, Seljuk Turks.",
+     "start": 9.202,
+     "end": 16.27
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_centuries/01.wav",
+   "dur": 20.196,
+   "sentences": [
+    {
+     "text": "In October 1097, a new enemy arrived outside its walls: the armies of the First Crusade, on their way to Jerusalem.",
+     "start": 0.0,
+     "end": 9.223
+    },
+    {
+     "text": "Antioch was still enormous.",
+     "start": 9.603,
+     "end": 11.506
+    },
+    {
+     "text": "Its walls were studded with some four hundred towers, and a citadel crowned Mount Silpius, a thousand feet above the valley.",
+     "start": 11.886,
+     "end": 20.196
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_centuries/02.wav",
+   "dur": 18.757,
+   "sentences": [
+    {
+     "text": "The Turkish governor, Yaghi-Siyan, prepared for a long siege.",
+     "start": 0.0,
+     "end": 4.318
+    },
+    {
+     "text": "The crusaders could not take the walls by assault, so they camped outside them and waited.",
+     "start": 4.698,
+     "end": 10.389
+    },
+    {
+     "text": "Winter came, and with it hunger.",
+     "start": 10.77,
+     "end": 12.928
+    },
+    {
+     "text": "By early 1098, one in seven of the crusaders was dying of starvation.",
+     "start": 13.308,
+     "end": 18.757
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_centuries/03.wav",
+   "dur": 14.259,
+   "sentences": [
+    {
+     "text": "And even then, the earth moved.",
+     "start": 0.0,
+     "end": 2.043
+    },
+    {
+     "text": "On the thirtieth of December 1097, an earthquake shook the region.",
+     "start": 2.423,
+     "end": 7.238
+    },
+    {
+     "text": "The crusaders feared it meant they had lost God's favour, and their bishop ordered three days of fasting.",
+     "start": 7.618,
+     "end": 14.259
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_centuries/04.wav",
+   "dur": 21.493,
+   "sentences": [
+    {
+     "text": "Two Muslim armies came to relieve the city, and both were beaten back.",
+     "start": 0.0,
+     "end": 4.641
+    },
+    {
+     "text": "On the third of June 1098, the crusaders finally broke into Antioch.",
+     "start": 5.021,
+     "end": 10.395
+    },
+    {
+     "text": "Within days they were themselves besieged inside it, by a huge army under Kerbogha of Mosul.",
+     "start": 10.775,
+     "end": 17.318
+    },
+    {
+     "text": "On the twenty-eighth of June they marched out and defeated him.",
+     "start": 17.698,
+     "end": 21.493
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_centuries/05.wav",
+   "dur": 11.935,
+   "sentences": [
+    {
+     "text": "For the next hundred and seventy years, Antioch was the capital of a crusader state, the Principality of Antioch.",
+     "start": 0.0,
+     "end": 7.383
+    },
+    {
+     "text": "Then, in 1268, the Mamluk sultan Baybars came.",
+     "start": 7.763,
+     "end": 11.935
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "06_fire",
+ "title": "CHAPTER 6: THE RAIN OF FIRE",
+ "paras": [
+  {
+   "wav": "build/narration/06_fire/00.wav",
+   "dur": 16.685,
+   "sentences": [
+    {
+     "text": "Then came the fire.",
+     "start": 0.0,
+     "end": 1.493
+    },
+    {
+     "text": "Flames broke out among the ruins and, driven by the wind, spread through what was left of the city.",
+     "start": 1.873,
+     "end": 8.159
+    },
+    {
+     "text": "It burned for days.",
+     "start": 8.539,
+     "end": 9.845
+    },
+    {
+     "text": "The sources describe it as a rain of fire, falling on Antioch until the city was desolate.",
+     "start": 10.225,
+     "end": 16.685
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_fire/01.wav",
+   "dur": 8.607,
+   "sentences": [
+    {
+     "text": "The Golden House had survived the earthquake.",
+     "start": 0.0,
+     "end": 2.863
+    },
+    {
+     "text": "Seven days later, the fire reached it, and the great church of Constantine burned.",
+     "start": 3.243,
+     "end": 8.607
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_fire/02.wav",
+   "dur": 13.551,
+   "sentences": [
+    {
+     "text": "Among the dead was Euphrasius, the patriarch of Antioch.",
+     "start": 0.0,
+     "end": 4.05
+    },
+    {
+     "text": "According to the chronicle, he fell into a cauldron of boiling pitch used by the city's wineskin makers, and only his head was found unburnt.",
+     "start": 4.43,
+     "end": 13.551
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_fire/03.wav",
+   "dur": 13.347,
+   "sentences": [
+    {
+     "text": "Around a quarter of a million people died in the earthquake and the fire.",
+     "start": 0.0,
+     "end": 4.677
+    },
+    {
+     "text": "Other writers put the number higher still.",
+     "start": 5.057,
+     "end": 7.542
+    },
+    {
+     "text": "So many had died, it was said, because the city was so full of visitors for the festival.",
+     "start": 7.922,
+     "end": 13.347
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_fire/04.wav",
+   "dur": 11.687,
+   "sentences": [
+    {
+     "text": "In the chaos, order collapsed.",
+     "start": 0.0,
+     "end": 2.0
+    },
+    {
+     "text": "Survivors who fled with their families and their belongings were attacked and robbed on the roads by other people, some of whom killed them for what they carried.",
+     "start": 2.38,
+     "end": 11.687
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_fire/05.wav",
+   "dur": 17.619,
+   "sentences": [
+    {
+     "text": "Those who stayed dug through the ruins for the living.",
+     "start": 0.0,
+     "end": 3.067
+    },
+    {
+     "text": "Many who were pulled out alive died soon afterwards of their injuries.",
+     "start": 3.447,
+     "end": 7.952
+    },
+    {
+     "text": "But some, it was reported, survived beneath the rubble for as long as thirty days, and there were babies born in the ruins who lived, with their mothers.",
+     "start": 8.332,
+     "end": 17.619
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_fire/06.wav",
+   "dur": 9.166,
+   "sentences": [
+    {
+     "text": "On the third day, people said, a cross appeared in the clouds above the northern part of the city, and those who saw it wept and prayed for an hour.",
+     "start": 0.0,
+     "end": 9.166
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_fire/07.wav",
+   "dur": 12.306,
+   "sentences": [
+    {
+     "text": "When the news reached Constantinople, the emperor Justin took off his crown and his purple cloak and went into church to mourn for Antioch.",
+     "start": 0.0,
+     "end": 8.526
+    },
+    {
+     "text": "He sent money for the survivors and to rebuild the city.",
+     "start": 8.906,
+     "end": 12.306
+    }
+   ]
+  }
+ ]
+}

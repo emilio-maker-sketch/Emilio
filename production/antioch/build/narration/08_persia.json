@@ -1,0 +1,117 @@
+{
+ "id": "08_persia",
+ "title": "CHAPTER 8: THE KING OF KINGS",
+ "paras": [
+  {
+   "wav": "build/narration/08_persia/00.wav",
+   "dur": 13.978,
+   "sentences": [
+    {
+     "text": "In 532, Justinian made a treaty with Persia that was meant to last for ever.",
+     "start": 0.0,
+     "end": 6.405
+    },
+    {
+     "text": "It was called the Perpetual Peace, and it cost him eleven thousand pounds of gold.",
+     "start": 6.785,
+     "end": 11.894
+    },
+    {
+     "text": "It lasted eight years.",
+     "start": 12.274,
+     "end": 13.978
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_persia/01.wav",
+   "dur": 14.071,
+   "sentences": [
+    {
+     "text": "In 540, the Persian king Khosrow the First broke the peace and invaded Roman Syria.",
+     "start": 0.0,
+     "end": 7.176
+    },
+    {
+     "text": "His army was a match for any in the world, with heavily armoured cavalry, archers and siege engineers.",
+     "start": 7.556,
+     "end": 14.071
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_persia/02.wav",
+   "dur": 9.246,
+   "sentences": [
+    {
+     "text": "Antioch, still half in ruins from the earthquakes, could not hold out.",
+     "start": 0.0,
+     "end": 4.442
+    },
+    {
+     "text": "The Persians broke into the city and sacked it, killing many of its people.",
+     "start": 4.822,
+     "end": 9.246
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_persia/03.wav",
+   "dur": 15.876,
+   "sentences": [
+    {
+     "text": "Then Khosrow ordered the city to be burned.",
+     "start": 0.0,
+     "end": 2.835
+    },
+    {
+     "text": "The historian Procopius, who lived through these years, wrote the history of this war.",
+     "start": 3.215,
+     "end": 8.879
+    },
+    {
+     "text": "He wrote that he could not understand why God would raise a city so high, only to let it be destroyed.",
+     "start": 9.259,
+     "end": 15.876
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_persia/04.wav",
+   "dur": 11.047,
+   "sentences": [
+    {
+     "text": "Before he went home, Khosrow rode to Antioch's port, Seleucia, and bathed in the Mediterranean Sea.",
+     "start": 0.0,
+     "end": 7.157
+    },
+    {
+     "text": "Then he took the people of Antioch with him, as prisoners.",
+     "start": 7.537,
+     "end": 11.047
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_persia/05.wav",
+   "dur": 14.924,
+   "sentences": [
+    {
+     "text": "Near his capital, Ctesiphon, on the river Tigris, he built a new city for them.",
+     "start": 0.0,
+     "end": 5.541
+    },
+    {
+     "text": "It had baths, a hippodrome and streets laid out like those of Antioch.",
+     "start": 5.921,
+     "end": 10.246
+    },
+    {
+     "text": "He called it Weh Antiok Khosrow, Khosrow's Better Antioch.",
+     "start": 10.626,
+     "end": 14.924
+    }
+   ]
+  }
+ ]
+}

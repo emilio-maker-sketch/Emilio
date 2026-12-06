@@ -12,6 +12,7 @@ In 114 he marched into Armenia and made it a Roman province. He made Antioch his
 
 The historian Cassius Dio, who wrote about a century later, tells us what happened next. It is one of the most vivid accounts of an earthquake to survive from the ancient world.
 > MS | slow push | still | warm | | A Roman historian writing on papyrus by lamplight in a study with scroll shelves, early 3rd century {src: build/gen/s_dio_writing.png}
+> CU | slow push | detail | warm | | crop=0.18,0.14,0.82,0.78 · closer view {at: It is one of the most vivid}
 
 First came a great bellowing roar. Then the ground shook so violently that, Dio says, whole trees were torn up and flung into the air, and many people outdoors were tossed up and dashed to the ground.
 > CU | static | vid | night | | An oil lamp flame trembling, dust falling {src: build/motion/c_lamp.mp4}
@@ -29,6 +30,7 @@ Many of those who survived the first shock were trapped under the ruins. Some we
 Dio records two scenes he found astonishing. A woman was found alive in the ruins with her baby, whom she had kept alive with her own milk. And a child was found still suckling at the breast of its dead mother.
 > MS | slow push | still | ash | | Rescuers in tunics lifting a beam from a collapsed house at dawn, dust in the light, seen from a distance {src: build/gen/s_rescue.png}
 > CU | slow push | still | ash | | A woman's dusty hands holding a small wrapped infant in a gap of light beneath rubble, faces not visible {src: build/gen/s_mother.png} {at: A woman was found alive}
+> WS | slow push | still | ash | | Rescuers in tunics kneeling in rubble at dawn, one carefully lifting a small child from beside a still figure covered in dust, seen from a distance {src: build/gen/s_child.png} {at: And a child was found}
 
 Trajan himself escaped through a window of the room where he was staying. Dio says he was led out by a figure of more than human size, and suffered only minor injuries.
 > MS | static | vid | night | | A man in a dark cloak at a window in a dusty courtyard, seen from behind {src: build/motion/c_window.mp4}

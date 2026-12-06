@@ -750,6 +750,26 @@
   "desc": "Ancient cracked stone paving of a Roman street with a deep fissure running through it"
  },
  {
+  "id": "01-09-3",
+  "chapter": "01_crown",
+  "para": 9,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "dusk",
+  "refs": [],
+  "at": "And there would be many more",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "01-09-2",
+  "desc": "closer view"
+ },
+ {
   "id": "02-00-0",
   "chapter": "02_trajan",
   "para": 0,
@@ -855,6 +875,26 @@
   "refs": [],
   "src": "build/gen/s_dio_writing.png",
   "desc": "A Roman historian writing on papyrus by lamplight in a study with scroll shelves, early 3rd century"
+ },
+ {
+  "id": "02-02-1",
+  "chapter": "02_trajan",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "It is one of the most vivid",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "02-02-0",
+  "desc": "closer view"
  },
  {
   "id": "02-03-0",
@@ -977,6 +1017,20 @@
   "at": "A woman was found alive",
   "src": "build/gen/s_mother.png",
   "desc": "A woman's dusty hands holding a small wrapped infant in a gap of light beneath rubble, faces not visible"
+ },
+ {
+  "id": "02-06-2",
+  "chapter": "02_trajan",
+  "para": 6,
+  "idx": 2,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "ash",
+  "refs": [],
+  "at": "And a child was found",
+  "src": "build/gen/s_child.png",
+  "desc": "Rescuers in tunics kneeling in rubble at dawn, one carefully lifting a small child from beside a still figure covered in dust, seen from a distance"
  },
  {
   "id": "02-07-0",
@@ -1146,8 +1200,8 @@
   "move": "slow push",
   "grade": "gold",
   "refs": [],
-  "src": "build/gen/s_splendid.png",
-  "desc": "The rebuilt Roman city of Antioch at its height"
+  "src": "build/gen/s_rebuilt2c.png",
+  "desc": "Morning over the rebuilt Roman city of Antioch, 2nd century AD: new white marble colonnades and fresh red roof tiles, the river and the mountain"
  },
  {
   "id": "03-02-1",
@@ -1195,6 +1249,26 @@
   "chapter": "03_reborn",
   "para": 3,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "They never found",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "03-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-03-2",
+  "chapter": "03_reborn",
+  "para": 3,
+  "idx": 2,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -1267,6 +1341,26 @@
   "chapter": "04_golden",
   "para": 0,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "the seat of the governor",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "04-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-00-2",
+  "chapter": "04_golden",
+  "para": 0,
+  "idx": 2,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -1281,10 +1375,10 @@
   "desc": "Colossal marble head of the emperor Constantine, Capitoline Museums, Rome"
  },
  {
-  "id": "04-00-2",
+  "id": "04-00-3",
   "chapter": "04_golden",
   "para": 0,
-  "idx": 2,
+  "idx": 3,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
@@ -1322,6 +1416,26 @@
   "desc": "Bronze oil lamps hanging on chains between marble columns at night, glowing warmly"
  },
  {
+  "id": "04-01-2",
+  "chapter": "04_golden",
+  "para": 1,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "The historian Ammianus",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "04-01-1",
+  "desc": "closer view"
+ },
+ {
   "id": "04-02-0",
   "chapter": "04_golden",
   "para": 2,
@@ -1339,6 +1453,40 @@
   "chapter": "04_golden",
   "para": 2,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "its colonnades, its baths",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "04-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-02-2",
+  "chapter": "04_golden",
+  "para": 2,
+  "idx": 2,
+  "kind": "still",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "One of his students",
+  "src": "build/gen/s_young_john.png",
+  "desc": "A serious young man in a plain tunic reading a scroll among other students in a colonnaded school courtyard, 4th century AD"
+ },
+ {
+  "id": "04-02-3",
+  "chapter": "04_golden",
+  "para": 2,
+  "idx": 3,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -1348,7 +1496,7 @@
    "John Chrysostom",
    "c. 347–407"
   ],
-  "at": "One of his students",
+  "at": "who became the greatest preacher",
   "src": "build/photos/ref_chrysostom.jpg",
   "desc": "Mosaic of Saint John Chrysostom, Hagia Sophia, Istanbul"
  },
@@ -1362,8 +1510,8 @@
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "src": "build/gen/s_mockery.png",
-  "desc": "A crowd in a colonnaded street of late Roman Antioch jeering and laughing, some pointing, 4th century AD"
+  "src": "build/gen/s_gossip.png",
+  "desc": "Townspeople gossiping and laughing together at a market stall in a colonnaded street, 4th century AD"
  },
  {
   "id": "04-03-1",
@@ -1382,6 +1530,20 @@
   "at": "the emperor Julian arrived",
   "src": "build/photos/ref_julian.jpg",
   "desc": "Silver coin (siliqua) of the emperor Julian"
+ },
+ {
+  "id": "04-03-2",
+  "chapter": "04_golden",
+  "para": 3,
+  "idx": 2,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "The Antiochenes, largely Christian",
+  "src": "build/gen/s_mockery.png",
+  "desc": "A crowd in a colonnaded street of late Roman Antioch jeering and laughing, some pointing, 4th century AD"
  },
  {
   "id": "04-04-0",
@@ -1447,15 +1609,29 @@
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "at": "For weeks the city waited",
-  "src": "build/gen/s_sermon.png",
-  "desc": "A preacher speaking from a raised pulpit to a packed, frightened congregation in a late Roman basilica"
+  "at": "Crowds tore down",
+  "src": "build/gen/s_statue_dragged.png",
+  "desc": "A crowd dragging a toppled bronze statue of a Roman emperor through a colonnaded street with ropes, 4th century AD"
  },
  {
   "id": "04-05-2",
   "chapter": "04_golden",
   "para": 5,
   "idx": 2,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "For weeks the city waited",
+  "src": "build/gen/s_sermon.png",
+  "desc": "A preacher speaking from a raised pulpit to a packed, frightened congregation in a late Roman basilica"
+ },
+ {
+  "id": "04-05-3",
+  "chapter": "04_golden",
+  "para": 5,
+  "idx": 3,
   "kind": "still",
   "size": "EWS",
   "move": "slow push",
@@ -1650,19 +1826,33 @@
   "chapter": "06_fire",
   "para": 0,
   "idx": 0,
-  "kind": "vid",
+  "kind": "still",
   "size": "WS",
-  "move": "static",
-  "grade": "night",
+  "move": "slow push",
+  "grade": "ash",
   "refs": [],
-  "src": "build/motion/c_fire_wind.mp4",
-  "desc": "Flames spreading through the ruins of a late Roman city at night, driven by wind, embers flying"
+  "src": "build/gen/s_smoke_ruins.png",
+  "desc": "Smoke beginning to rise from collapsed houses in a ruined late Roman street, small flames among the timbers"
  },
  {
   "id": "06-00-1",
   "chapter": "06_fire",
   "para": 0,
   "idx": 1,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "night",
+  "refs": [],
+  "at": "Flames broke out",
+  "src": "build/motion/c_fire_wind.mp4",
+  "desc": "Flames spreading through the ruins of a late Roman city at night, driven by wind, embers flying"
+ },
+ {
+  "id": "06-00-2",
+  "chapter": "06_fire",
+  "para": 0,
+  "idx": 2,
   "kind": "still",
   "size": "EWS",
   "move": "static",
@@ -1673,10 +1863,10 @@
   "desc": "A whole late Roman city burning at night seen from the mountain, a wall of fire and smoke, glowing embers raining down"
  },
  {
-  "id": "06-00-2",
+  "id": "06-00-3",
   "chapter": "06_fire",
   "para": 0,
-  "idx": 2,
+  "idx": 3,
   "kind": "still",
   "size": "CU",
   "move": "slow push",
@@ -1840,6 +2030,20 @@
   "desc": "A small hand reaching up from a gap in rubble towards the light"
  },
  {
+  "id": "06-05-2",
+  "chapter": "06_fire",
+  "para": 5,
+  "idx": 2,
+  "kind": "still",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "ash",
+  "refs": [],
+  "at": "and there were babies born",
+  "src": "build/gen/s_baby_ruins.png",
+  "desc": "A mother holding a newborn baby wrapped in cloth in a makeshift shelter among ruins, faces hidden in shadow, 6th century"
+ },
+ {
   "id": "06-06-0",
   "chapter": "06_fire",
   "para": 6,
@@ -1851,6 +2055,26 @@
   "refs": [],
   "src": "build/gen/s_cross_sky.png",
   "desc": "Clouds parting in a pale sky above a ruined city with a faint shape of light like a cross, crowds kneeling among the ruins"
+ },
+ {
+  "id": "06-06-1",
+  "chapter": "06_fire",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "dusk",
+  "refs": [],
+  "at": "and those who saw it wept",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "06-06-0",
+  "desc": "closer view"
  },
  {
   "id": "06-07-0",
@@ -1898,19 +2122,33 @@
   "chapter": "07_cityofgod",
   "para": 0,
   "idx": 0,
-  "kind": "vid",
+  "kind": "still",
   "size": "WS",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "src": "build/motion/c_rebuild.mp4",
-  "desc": "Roman builders raising a new column"
+  "src": "build/gen/s_rebuild6c.png",
+  "desc": "Workmen rebuilding a stone basilica church with timber scaffolding in a ruined 6th-century city"
  },
  {
   "id": "07-00-1",
   "chapter": "07_cityofgod",
   "para": 0,
   "idx": 1,
+  "kind": "still",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "The official in charge",
+  "src": "build/gen/s_ephraim.png",
+  "desc": "A 6th-century Byzantine official in a long cloak inspecting building plans with masons on a building site"
+ },
+ {
+  "id": "07-00-2",
+  "chapter": "07_cityofgod",
+  "para": 0,
+  "idx": 2,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -1925,10 +2163,10 @@
   "desc": "Mosaic of the emperor Justinian, San Vitale, Ravenna"
  },
  {
-  "id": "07-00-2",
+  "id": "07-00-3",
   "chapter": "07_cityofgod",
   "para": 0,
-  "idx": 2,
+  "idx": 3,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -1964,6 +2202,26 @@
   "chapter": "07_cityofgod",
   "para": 1,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "ash",
+  "refs": [],
+  "at": "Every building that had been rebuilt",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "07-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-01-2",
+  "chapter": "07_cityofgod",
+  "para": 1,
+  "idx": 2,
   "kind": "vid",
   "size": "WS",
   "move": "shake",
@@ -1974,10 +2232,10 @@
   "desc": "City walls with towers collapsing down a mountainside in an earthquake, winter, dust"
  },
  {
-  "id": "07-01-2",
+  "id": "07-01-3",
   "chapter": "07_cityofgod",
   "para": 1,
-  "idx": 2,
+  "idx": 3,
   "kind": "vid",
   "size": "GFX",
   "move": "static",
@@ -2051,23 +2309,39 @@
   "chapter": "08_persia",
   "para": 0,
   "idx": 0,
-  "kind": "photo",
-  "size": "MS",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "warm",
   "refs": [],
-  "lt": [
-   "Khosrow I",
-   "king of Persia, 531–579"
-  ],
-  "src": "build/photos/ref_khosrow.jpg",
-  "desc": "Silver drachm of the Persian king Khosrow I"
+  "src": "build/gen/s_treaty.png",
+  "desc": "Byzantine and Persian envoys exchanging a sealed treaty in a grand hall, 6th century"
  },
  {
   "id": "08-00-1",
   "chapter": "08_persia",
   "para": 0,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "It was called the Perpetual Peace",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "08-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-00-2",
+  "chapter": "08_persia",
+  "para": 0,
+  "idx": 2,
   "kind": "still",
   "size": "CU",
   "move": "slow push",
@@ -2078,10 +2352,10 @@
   "desc": "Heavy chests of gold coins and ingots being counted by Byzantine officials in a palace treasury, 6th century"
  },
  {
-  "id": "08-00-2",
+  "id": "08-00-3",
   "chapter": "08_persia",
   "para": 0,
-  "idx": 2,
+  "idx": 3,
   "kind": "vid",
   "size": "MAP",
   "move": "static",
@@ -2096,19 +2370,37 @@
   "chapter": "08_persia",
   "para": 1,
   "idx": 0,
-  "kind": "vid",
-  "size": "WS",
-  "move": "track",
-  "grade": "warm",
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
   "refs": [],
-  "src": "build/motion/c_persian_army.mp4",
-  "desc": "A Sasanian Persian army on the march through the Syrian plain, armoured cavalry with long lances and mail, banners, dust, 6th century"
+  "lt": [
+   "Khosrow I",
+   "king of Persia, 531–579"
+  ],
+  "src": "build/photos/ref_khosrow.jpg",
+  "desc": "Silver drachm of the Persian king Khosrow I"
  },
  {
   "id": "08-01-1",
   "chapter": "08_persia",
   "para": 1,
   "idx": 1,
+  "kind": "vid",
+  "size": "WS",
+  "move": "track",
+  "grade": "warm",
+  "refs": [],
+  "at": "broke the peace",
+  "src": "build/motion/c_persian_army.mp4",
+  "desc": "A Sasanian Persian army on the march through the Syrian plain, armoured cavalry with long lances and mail, banners, dust, 6th century"
+ },
+ {
+  "id": "08-01-2",
+  "chapter": "08_persia",
+  "para": 1,
+  "idx": 2,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -2175,6 +2467,26 @@
   "at": "The historian Procopius",
   "src": "build/gen/s_procopius.png",
   "desc": "A 6th-century Byzantine historian writing at a desk with codices, a window behind, Constantinople"
+ },
+ {
+  "id": "08-03-2",
+  "chapter": "08_persia",
+  "para": 3,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "He wrote that he could not understand",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "08-03-1",
+  "desc": "closer view"
  },
  {
   "id": "08-04-0",
@@ -2373,6 +2685,26 @@
   "chapter": "09_plague",
   "para": 3,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "ash",
+  "refs": [],
+  "at": "It brought down the Golden House",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "09-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-03-2",
+  "chapter": "09_plague",
+  "para": 3,
+  "idx": 2,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
@@ -2443,6 +2775,26 @@
   "chapter": "10_centuries",
   "para": 1,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "on their way to Jerusalem",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "10-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-01-2",
+  "chapter": "10_centuries",
+  "para": 1,
+  "idx": 2,
   "kind": "vid",
   "size": "WS",
   "move": "slow push",
@@ -2453,10 +2805,10 @@
   "desc": "Medieval crusader knights in mail and surcoats on a hill looking down at a walled city between a river and a mountain at dusk, tents of a siege camp below"
  },
  {
-  "id": "10-01-2",
+  "id": "10-01-3",
   "chapter": "10_centuries",
   "para": 1,
-  "idx": 2,
+  "idx": 3,
   "kind": "still",
   "size": "EWS",
   "move": "slow push",
@@ -2488,6 +2840,26 @@
   "chapter": "10_centuries",
   "para": 2,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "The crusaders could not take",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "10-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-02-2",
+  "chapter": "10_centuries",
+  "para": 2,
+  "idx": 2,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
@@ -2498,10 +2870,10 @@
   "desc": "A muddy crusader siege camp in winter rain outside high stone walls, ragged tents, thin horses, 11th century"
  },
  {
-  "id": "10-02-2",
+  "id": "10-02-3",
   "chapter": "10_centuries",
   "para": 2,
-  "idx": 2,
+  "idx": 3,
   "kind": "still",
   "size": "CU",
   "move": "slow push",
@@ -2533,6 +2905,26 @@
   "chapter": "10_centuries",
   "para": 3,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "ash",
+  "refs": [],
+  "at": "an earthquake shook the region",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "10-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-03-2",
+  "chapter": "10_centuries",
+  "para": 3,
+  "idx": 2,
   "kind": "still",
   "size": "MS",
   "move": "slow push",
@@ -2584,6 +2976,26 @@
   "desc": "A vast Seljuk Turkish army with banners encamped around a walled city, seen from the walls"
  },
  {
+  "id": "10-04-3",
+  "chapter": "10_centuries",
+  "para": 4,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "On the twenty-eighth of June",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "10-04-2",
+  "desc": "closer view"
+ },
+ {
   "id": "10-05-0",
   "chapter": "10_centuries",
   "para": 5,
@@ -2632,6 +3044,26 @@
   "chapter": "11_baybars",
   "para": 0,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "The city, badly defended",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "11-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "11-00-2",
+  "chapter": "11_baybars",
+  "para": 0,
+  "idx": 2,
   "kind": "still",
   "size": "WS",
   "move": "static",
@@ -2663,6 +3095,26 @@
   "chapter": "11_baybars",
   "para": 1,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "For three days",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "11-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "11-01-2",
+  "chapter": "11_baybars",
+  "para": 1,
+  "idx": 2,
   "kind": "vid",
   "size": "GFX",
   "move": "static",
@@ -2673,10 +3125,10 @@
   "desc": "\"17,000 killed, 100,000 enslaved\" counter"
  },
  {
-  "id": "11-01-2",
+  "id": "11-01-3",
   "chapter": "11_baybars",
   "para": 1,
-  "idx": 2,
+  "idx": 3,
   "kind": "still",
   "size": "WS",
   "move": "static",
@@ -2815,6 +3267,26 @@
   "chapter": "12_2023",
   "para": 0,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "a busy, crowded city",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "12-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-00-2",
+  "chapter": "12_2023",
+  "para": 0,
+  "idx": 2,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -2918,7 +3390,7 @@
    "UK search and rescue team",
    "Hatay, 9 February 2023"
   ],
-  "src": "build/motion/c_rescue2023.webm",
+  "src": "build/motion/c_rescue2023.mp4",
   "desc": "A British search and rescue team bringing a woman out of the rubble in Hatay, 9 February 2023"
  },
  {
@@ -2934,6 +3406,20 @@
   "at": "as the people of Antioch had done",
   "src": "build/gen/s_digging.png",
   "desc": "Survivors digging through rubble with bare hands at grey dawn in a ruined Roman street"
+ },
+ {
+  "id": "12-03-2",
+  "chapter": "12_2023",
+  "para": 3,
+  "idx": 2,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "ash",
+  "refs": [],
+  "at": "and in 526",
+  "src": "build/gen/s_digging6c.png",
+  "desc": "Townspeople in 6th-century tunics digging through a mountain of rubble"
  },
  {
   "id": "12-04-0",
@@ -2957,6 +3443,26 @@
   "chapter": "12_2023",
   "para": 4,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "the synagogue and the Habib-i Neccar",
+  "crop": [
+   0.18,
+   0.14,
+   0.82,
+   0.78
+  ],
+  "parent": "12-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-04-2",
+  "chapter": "12_2023",
+  "para": 4,
+  "idx": 2,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -3002,13 +3508,13 @@
   "chapter": "12_2023",
   "para": 6,
   "idx": 0,
-  "kind": "vid",
+  "kind": "still",
   "size": "WS",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "src": "build/motion/c_rebuild.mp4",
-  "desc": "Roman builders raising a new column"
+  "src": "build/gen/s_rebuild.png",
+  "desc": "Roman builders raising a new marble column with a wooden crane"
  },
  {
   "id": "12-06-1",

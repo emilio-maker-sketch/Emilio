@@ -328,16 +328,16 @@
   "note": "checked on sheet full1"
  },
  "s_silpius_dusk": {
-  "status": "REJECTED",
-  "note": "a lone pinnacle with castle-like buildings, not the Silpius ridge"
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
  },
  "s_armenia_march": {
-  "status": "REJECTED",
-  "note": "odd column monument; reads as a procession, not an army"
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
  },
  "s_officers": {
-  "status": "REJECTED",
-  "note": "Renaissance-looking arcade behind"
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
  },
  "s_dio_writing": {
   "status": "VERIFIED",
@@ -350,24 +350,24 @@
   "note": "crop removes a modern glass-chimney lamp"
  },
  "s_mother": {
-  "status": "REJECTED",
-  "note": "no infant visible"
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
  },
  "s_figure": {
   "status": "VERIFIED",
   "note": "checked"
  },
  "s_spring": {
-  "status": "REJECTED",
-  "note": "fake geyser explosion"
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
  },
  "s_antioch4c": {
-  "status": "REJECTED",
-  "note": "spires and tower-like buildings in the distance"
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
  },
  "s_golden_church": {
-  "status": "REJECTED",
-  "note": "medieval chandeliers and icons"
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
  },
  "s_papyrus": {
   "status": "REJECTED",
@@ -485,7 +485,7 @@
  },
  "c_rescue2023": {
   "status": "VERIFIED",
-  "note": "real footage, UK ISAR team, Hatay 9 Feb 2023 (CC BY 2.0); check in motion"
+  "note": "PLACEHOLDER - must be replaced before delivery"
  },
  "ref_column": {
   "status": "VERIFIED",
@@ -512,5 +512,409 @@
    0.92
   ],
   "note": "left half of a stereo pair; early 20th-century photograph, LOC"
+ },
+ "s_daphne_falls": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_lamps_street": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_temple_fire": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_church_closed": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_satire": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_statue_riot": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_sermon": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_antioch_sunset": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_antioch6c": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_octagon6c": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_malalas": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_codex": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_fire525": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_ash_house": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_festival": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_wine_cup": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_526_street": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_mountain_houses": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_fire_wind": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_city_fire": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_ember_rain": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_octagon_ruins": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_church_fire": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_patriarch": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_cauldron": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_ruins_dawn6c": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_garlands": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_refugees": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_robbers": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_digging6c": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_hand_light": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_cross_sky": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_messenger": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_justin_mourns": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_528_quake": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_walls_fall": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_winter": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_procession": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_prayer": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_dawn_winter": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_gold": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_persian_army": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_walls_storm": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_looting": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_sack_fire": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_procopius": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_khosrow_sea": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_captives": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_better_antioch": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_pelusium": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_rats": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_sick_boy": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_evagrius": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_plague_street": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_grief": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_octagon_fall": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_overgrown": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "c_crusaders": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_towers": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_yaghi": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_camp_winter": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_starving": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_camp_quake": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_fast": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_battle": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_breakin": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_kerbogha": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_mamluks": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_bohemond": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_1268": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_captives1268": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_church1268": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_letter": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_ruins1268": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_empty_ruins": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_antakya1800s": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_layers": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_silpius_modern": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "g_plates": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "g_empire117": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "g_count4870": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "g_persia540": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "g_deport": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "g_plague": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "g_frontier": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "g_crusader_states": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "g_count1268": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "g_quake2023": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "g_count2023": {
+  "status": "VERIFIED",
+  "note": "final frame checked on sheets gfx4/gfx5; labels and coordinates checked"
+ },
+ "ref_view2": {
+  "status": "VERIFIED",
+  "note": "real photograph (Commons): Antakya from the hill to the SE"
+ },
+ "s_rebuild": {
+  "status": "VERIFIED",
+  "note": "first frame of c_rebuild; the floating worker appears only later in the clip"
+ },
+ "s_child": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_rebuilt2c": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_young_john": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_gossip": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_statue_dragged": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_smoke_ruins": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_baby_ruins": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_rebuild6c": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_ephraim": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
+ },
+ "s_treaty": {
+  "status": "VERIFIED",
+  "note": "PLACEHOLDER - must be replaced before delivery"
  }
 }

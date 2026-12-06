@@ -2,10 +2,12 @@
 
 The prince of Antioch was not even there. Bohemond the Sixth was away in Tripoli. The city, badly defended and abandoned by many of its people, fell on the eighteenth of May 1268, and its citadel two days later.
 > MS | slow push | still | warm | | A worried crusader prince in a surcoat reading a letter in a stone hall by a window overlooking the sea, 13th century {src: build/gen/s_bohemond.png} {LT: Bohemond VI | prince of Antioch}
+> CU | slow push | detail | warm | | crop=0.18,0.14,0.82,0.78 · closer view {at: The city, badly defended}
 > WS | static | still | night | | A medieval walled city burning at night, Mamluk horsemen with banners riding in through a gate, 13th century {src: build/gen/s_1268.png} {at: fell on the eighteenth of May} {STAMP: ANTIOCH | 18 MAY 1268}
 
 The defenders had surrendered on a promise that their lives would be spared. The promise was broken. For three days the city was sacked. The chroniclers recorded seventeen thousand killed and a hundred thousand taken as slaves. The churches of Saint Peter and Saint Paul were destroyed.
 > WS | slow push | still | night | | Mamluk soldiers leading captives in chains out of a burning medieval city gate at night {src: build/gen/s_captives1268.png}
+> CU | slow push | detail | night | | crop=0.18,0.14,0.82,0.78 · closer view {at: For three days}
 > GFX | static | vid | map | | "17,000 killed, 100,000 enslaved" counter {src: build/motion/g_count1268.mp4} {at: The chroniclers recorded}
 > WS | static | still | night | | The interior of a large medieval church burning, its roof collapsing in flames {src: build/gen/s_church1268.png} {at: The churches of Saint Peter}
 

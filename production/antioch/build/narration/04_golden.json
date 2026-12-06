@@ -1,0 +1,127 @@
+{
+ "id": "04_golden",
+ "title": "CHAPTER 4: THE GOLDEN CITY",
+ "paras": [
+  {
+   "wav": "build/narration/04_golden/00.wav",
+   "dur": 16.874,
+   "sentences": [
+    {
+     "text": "By the fourth century, Antioch was one of the great cities of the Roman Empire, the seat of the governor of the whole Roman East.",
+     "start": 0.0,
+     "end": 8.493
+    },
+    {
+     "text": "The emperor Constantine began a great octagonal church there, gilded so richly that it was called the Golden House.",
+     "start": 8.873,
+     "end": 16.874
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_golden/01.wav",
+   "dur": 13.464,
+   "sentences": [
+    {
+     "text": "At night, Antioch did something few ancient cities did.",
+     "start": 0.0,
+     "end": 3.733
+    },
+    {
+     "text": "Its main streets were lit by lamps.",
+     "start": 4.113,
+     "end": 6.511
+    },
+    {
+     "text": "The historian Ammianus wrote that in Antioch the brilliance of the lights at night rivalled the day.",
+     "start": 6.891,
+     "end": 13.464
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_golden/02.wav",
+   "dur": 22.435,
+   "sentences": [
+    {
+     "text": "The city's most famous teacher, Libanius, wrote a long speech in praise of his home town, its colonnades, its baths, its springs and its people.",
+     "start": 0.0,
+     "end": 9.961
+    },
+    {
+     "text": "One of his students was a young man named John, born in Antioch around 347, who became the greatest preacher of his age, John Chrysostom, the golden-mouthed.",
+     "start": 10.341,
+     "end": 22.435
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_golden/03.wav",
+   "dur": 17.538,
+   "sentences": [
+    {
+     "text": "But the people of Antioch were also famous for their sharp tongues.",
+     "start": 0.0,
+     "end": 4.092
+    },
+    {
+     "text": "In 362, the emperor Julian arrived, determined to restore the old gods.",
+     "start": 4.472,
+     "end": 11.001
+    },
+    {
+     "text": "The Antiochenes, largely Christian by now, laughed at him and mocked his philosopher's beard.",
+     "start": 11.381,
+     "end": 17.538
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_golden/04.wav",
+   "dur": 15.412,
+   "sentences": [
+    {
+     "text": "That autumn, the great temple of Apollo at Daphne burned down.",
+     "start": 0.0,
+     "end": 4.231
+    },
+    {
+     "text": "Julian blamed the Christians and closed their Golden Church.",
+     "start": 4.611,
+     "end": 8.577
+    },
+    {
+     "text": "Before he left, he wrote a bitter satire against the city, called the Misopogon, the Beard-Hater.",
+     "start": 8.957,
+     "end": 15.412
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_golden/05.wav",
+   "dur": 21.419,
+   "sentences": [
+    {
+     "text": "In 387, a new tax provoked a riot.",
+     "start": 0.0,
+     "end": 4.098
+    },
+    {
+     "text": "Crowds tore down the statues of the emperor Theodosius and his family and dragged them through the streets.",
+     "start": 4.478,
+     "end": 10.792
+    },
+    {
+     "text": "For weeks the city waited in terror for the emperor's revenge, while John preached sermon after sermon to calm it.",
+     "start": 11.172,
+     "end": 18.227
+    },
+    {
+     "text": "In the end, Theodosius forgave Antioch.",
+     "start": 18.607,
+     "end": 21.419
+    }
+   ]
+  }
+ ]
+}
