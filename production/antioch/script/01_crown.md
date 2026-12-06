@@ -29,3 +29,13 @@ And it was in Antioch, the Bible says, that the followers of Jesus were first ca
 
 A Roman soldier and historian, Ammianus Marcellinus, called it the fair crown of the Orient.
 > EWS | slow push | still | gold | | Golden-hour aerial of Roman Antioch, the city glowing between river and mountain {src: build/gen/s_golden.png} {QUOTE: "the fair crown of the Orient" | Ammianus Marcellinus, 22.9.14 (translated)}
+
+Five miles to the south lay Daphne, a suburb of springs, waterfalls and cypress groves sacred to Apollo, famous across the ancient world for its beauty and its pleasures. In the city itself, a great hippodrome modelled on the Circus Maximus in Rome could hold tens of thousands of spectators.
+> WS | slow push | still | warm | | Waterfalls and springs cascading through a cypress grove, Roman Syria, 2nd century AD {src: build/gen/s_daphne_falls.png}
+> WS | slow push | still | warm | | Cypress groves and a small Greek temple of Apollo beside springs and streams, Roman Syria, 2nd century AD {src: build/gen/s_daphne_grove.png} {at: sacred to Apollo}
+> EWS | slow push | still | warm | | A huge Roman chariot-racing circus on a river island packed with spectators, four-horse chariots racing round the central barrier, 2nd century AD {src: build/gen/s_circus_race.png} {at: In the city itself}
+
+But Antioch had been built in one of the most dangerous places on Earth. The city sits close to the point where three of the great plates of the Earth's crust meet. The chronicler Malalas records a great earthquake here as early as 148 BC. And there would be many more.
+> EWS | slow push | still | dusk | | The long rocky ridge of Mount Silpius above the Roman city at dusk, ominous clouds {src: build/gen/s_silpius_dusk.png}
+> MAP | static | vid | map | | The meeting point of the Arabian, African and Anatolian plates near Antioch {src: build/motion/g_plates.mp4} {at: The city sits close}
+> WS | slow push | still | dusk | | Ancient cracked stone paving of a Roman street with a deep fissure running through it {src: build/gen/s_fissure.png} {at: The chronicler Malalas}

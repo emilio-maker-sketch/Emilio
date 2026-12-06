@@ -274,5 +274,243 @@
  "s_splendid": {
   "status": "VERIFIED",
   "note": "checked by eye; 2.5D"
+ },
+ "s_daphne_grove": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_circus_race": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_fissure": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_dust_street2": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_trapped2": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_digging": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_rescue": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_casius": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_masons": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_theatre": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_lamps": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_libanius": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_mockery": {
+  "status": "VERIFIED",
+  "note": "checked on sheet full1"
+ },
+ "s_silpius_dusk": {
+  "status": "REJECTED",
+  "note": "a lone pinnacle with castle-like buildings, not the Silpius ridge"
+ },
+ "s_armenia_march": {
+  "status": "REJECTED",
+  "note": "odd column monument; reads as a procession, not an army"
+ },
+ "s_officers": {
+  "status": "REJECTED",
+  "note": "Renaissance-looking arcade behind"
+ },
+ "s_dio_writing": {
+  "status": "VERIFIED",
+  "crop": [
+   0.25,
+   0.0,
+   1.0,
+   0.75
+  ],
+  "note": "crop removes a modern glass-chimney lamp"
+ },
+ "s_mother": {
+  "status": "REJECTED",
+  "note": "no infant visible"
+ },
+ "s_figure": {
+  "status": "VERIFIED",
+  "note": "checked"
+ },
+ "s_spring": {
+  "status": "REJECTED",
+  "note": "fake geyser explosion"
+ },
+ "s_antioch4c": {
+  "status": "REJECTED",
+  "note": "spires and tower-like buildings in the distance"
+ },
+ "s_golden_church": {
+  "status": "REJECTED",
+  "note": "medieval chandeliers and icons"
+ },
+ "s_papyrus": {
+  "status": "REJECTED",
+  "note": "AI gibberish lettering"
+ },
+ "ref_hadrian": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_trajan2": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_tyche": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_tyche2": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_tyche3": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_chrysostom": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_justin": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_justinian": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_theodora": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_mosaic2": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_mosaic3": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_mosaic4": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_mosaic5": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_museum": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_museum2": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_crusade": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_engraving": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_ctesiphon": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_antakya2023c": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_antakya2023d": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_habib": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_oldstreet": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_damaged_house": {
+  "status": "VERIFIED",
+  "note": "real photograph, Wikimedia Commons; title and content confirm the subject (sheet photos2)"
+ },
+ "ref_julian": {
+  "status": "VERIFIED",
+  "crop": [
+   0.24,
+   0.0,
+   1.0,
+   0.62
+  ],
+  "note": "crop removes the scale bar"
+ },
+ "ref_rescue2023": {
+  "status": "REJECTED",
+  "note": "group photo in Manila, not a rescue"
+ },
+ "ref_habib2023": {
+  "status": "REJECTED",
+  "note": "does not show the damage"
+ },
+ "c_rescue2023": {
+  "status": "VERIFIED",
+  "note": "real footage, UK ISAR team, Hatay 9 Feb 2023 (CC BY 2.0); check in motion"
+ },
+ "ref_column": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos3)"
+ },
+ "ref_constantine": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos3)"
+ },
+ "ref_sasanian_rider": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos3)"
+ },
+ "ref_khosrow": {
+  "status": "VERIFIED",
+  "note": "real photograph, Commons (sheet photos3)"
+ },
+ "ref_walls": {
+  "status": "VERIFIED",
+  "crop": [
+   0.03,
+   0.12,
+   0.49,
+   0.92
+  ],
+  "note": "left half of a stereo pair; early 20th-century photograph, LOC"
  }
 }

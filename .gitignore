@@ -103,3 +103,4 @@ production/antioch/build/sfx/
 production/antioch/build/prep/
 production/antioch/build/clips_orig/
 production/antioch/build/*.mp4
+production/antioch/build/gen_rejected/

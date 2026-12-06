@@ -1,0 +1,180 @@
+{
+ "id": "02_trajan",
+ "title": "CHAPTER 2: THE EMPEROR'S WINTER",
+ "paras": [
+  {
+   "wav": "build/narration/02_trajan/00.wav",
+   "dur": 16.545,
+   "sentences": [
+    {
+     "text": "By the year one hundred and fourteen, Trajan had ruled Rome for sixteen years.",
+     "start": 0.0,
+     "end": 5.115
+    },
+    {
+     "text": "He had conquered Dacia, beyond the Danube, and carried the empire to its greatest size.",
+     "start": 5.495,
+     "end": 11.03
+    },
+    {
+     "text": "Now he turned east, against Rome's oldest rival, the Parthian empire.",
+     "start": 11.41,
+     "end": 16.545
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_trajan/01.wav",
+   "dur": 16.707,
+   "sentences": [
+    {
+     "text": "In 114 he marched into Armenia and made it a Roman province.",
+     "start": 0.0,
+     "end": 5.365
+    },
+    {
+     "text": "He made Antioch his headquarters.",
+     "start": 5.745,
+     "end": 8.104
+    },
+    {
+     "text": "The city filled with his officers, his legions and his court.",
+     "start": 8.484,
+     "end": 12.343
+    },
+    {
+     "text": "His relative and future successor, Hadrian, was there too.",
+     "start": 12.723,
+     "end": 16.707
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_trajan/02.wav",
+   "dur": 11.493,
+   "sentences": [
+    {
+     "text": "The historian Cassius Dio, who wrote about a century later, tells us what happened next.",
+     "start": 0.0,
+     "end": 5.924
+    },
+    {
+     "text": "It is one of the most vivid accounts of an earthquake to survive from the ancient world.",
+     "start": 6.304,
+     "end": 11.493
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_trajan/03.wav",
+   "dur": 12.595,
+   "sentences": [
+    {
+     "text": "First came a great bellowing roar.",
+     "start": 0.0,
+     "end": 2.054
+    },
+    {
+     "text": "Then the ground shook so violently that, Dio says, whole trees were torn up and flung into the air, and many people outdoors were tossed up and dashed to the ground.",
+     "start": 2.434,
+     "end": 12.595
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_trajan/04.wav",
+   "dur": 12.413,
+   "sentences": [
+    {
+     "text": "Houses crashed down on the people inside them.",
+     "start": 0.0,
+     "end": 2.909
+    },
+    {
+     "text": "The noise of breaking timbers and falling stone was terrible, and the dust was so thick that no one could see, or speak, or hear a word.",
+     "start": 3.289,
+     "end": 12.413
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_trajan/05.wav",
+   "dur": 12.119,
+   "sentences": [
+    {
+     "text": "Many of those who survived the first shock were trapped under the ruins.",
+     "start": 0.0,
+     "end": 4.281
+    },
+    {
+     "text": "Some were crushed slowly by the weight above them.",
+     "start": 4.661,
+     "end": 7.612
+    },
+    {
+     "text": "Others lived on for days, unable to move, and died of hunger.",
+     "start": 7.992,
+     "end": 12.119
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_trajan/06.wav",
+   "dur": 13.478,
+   "sentences": [
+    {
+     "text": "Dio records two scenes he found astonishing.",
+     "start": 0.0,
+     "end": 2.924
+    },
+    {
+     "text": "A woman was found alive in the ruins with her baby, whom she had kept alive with her own milk.",
+     "start": 3.304,
+     "end": 9.058
+    },
+    {
+     "text": "And a child was found still suckling at the breast of its dead mother.",
+     "start": 9.438,
+     "end": 13.478
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_trajan/07.wav",
+   "dur": 11.07,
+   "sentences": [
+    {
+     "text": "Trajan himself escaped through a window of the room where he was staying.",
+     "start": 0.0,
+     "end": 4.571
+    },
+    {
+     "text": "Dio says he was led out by a figure of more than human size, and suffered only minor injuries.",
+     "start": 4.951,
+     "end": 11.07
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_trajan/08.wav",
+   "dur": 17.267,
+   "sentences": [
+    {
+     "text": "As the aftershocks went on, the emperor lived in the open air, in the hippodrome.",
+     "start": 0.0,
+     "end": 5.127
+    },
+    {
+     "text": "Dio says that even Mount Casius, the great peak to the south, seemed to lean over as if its summits would fall on the city.",
+     "start": 5.507,
+     "end": 13.251
+    },
+    {
+     "text": "Springs vanished, and new streams burst out of the ground.",
+     "start": 13.631,
+     "end": 17.267
+    }
+   ]
+  }
+ ]
+}

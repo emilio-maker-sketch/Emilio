@@ -580,5 +580,993 @@
     "t": 7.0
    }
   ]
+ },
+ "empire117": {
+  "type": "map",
+  "dur": 12,
+  "basemap": "satellite",
+  "bounds": [
+   24,
+   58,
+   24,
+   45
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 39.5,
+    "lat": 35.0,
+    "z": 1.0
+   },
+   {
+    "t": 4,
+    "lon": 38.5,
+    "lat": 35.4,
+    "z": 1.12
+   }
+  ],
+  "header": {
+   "kicker": "AD 114",
+   "title": "ROME AND PARTHIA",
+   "t": 0
+  },
+  "areas": [
+   {
+    "label": "Roman Empire",
+    "lpos": [
+     31.5,
+     38.6
+    ],
+    "t": 0.0,
+    "color": [
+     196,
+     46,
+     46
+    ],
+    "pts": [
+     [
+      10,
+      46
+     ],
+     [
+      28,
+      44.3
+     ],
+     [
+      39.7,
+      41.6
+     ],
+     [
+      40.3,
+      40.0
+     ],
+     [
+      38.8,
+      38.5
+     ],
+     [
+      38.2,
+      36.9
+     ],
+     [
+      38.5,
+      35.9
+     ],
+     [
+      38.6,
+      34.5
+     ],
+     [
+      37.9,
+      32.5
+     ],
+     [
+      37.5,
+      30.0
+     ],
+     [
+      37.8,
+      27.0
+     ],
+     [
+      36.0,
+      25.0
+     ],
+     [
+      34,
+      20
+     ],
+     [
+      10,
+      20
+     ]
+    ]
+   },
+   {
+    "label": "Parthia",
+    "lpos": [
+     50.5,
+     33.5
+    ],
+    "t": 0.15,
+    "color": [
+     235,
+     170,
+     60
+    ],
+    "pts": [
+     [
+      44,
+      39.0
+     ],
+     [
+      70,
+      39.5
+     ],
+     [
+      70,
+      20
+     ],
+     [
+      48,
+      29.5
+     ],
+     [
+      47.5,
+      30.5
+     ],
+     [
+      46,
+      31.5
+     ],
+     [
+      42.5,
+      33
+     ],
+     [
+      40.8,
+      34.4
+     ],
+     [
+      39.5,
+      36.0
+     ],
+     [
+      40,
+      37.3
+     ],
+     [
+      41.5,
+      37.8
+     ]
+    ]
+   }
+  ],
+  "places": [
+   {
+    "text": "Antioch",
+    "lon": 36.16,
+    "lat": 36.2,
+    "style": "major",
+    "t": 0.3,
+    "off": [
+     -60,
+     -80
+    ]
+   }
+  ],
+  "note": "Borders approximate"
+ },
+ "persia540": {
+  "type": "map",
+  "dur": 12,
+  "basemap": "satellite",
+  "bounds": [
+   24,
+   58,
+   24,
+   45
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 39.5,
+    "lat": 35.0,
+    "z": 1.0
+   },
+   {
+    "t": 4,
+    "lon": 38.5,
+    "lat": 35.4,
+    "z": 1.12
+   }
+  ],
+  "header": {
+   "kicker": "AD 540",
+   "title": "ROME AND PERSIA",
+   "t": 0
+  },
+  "areas": [
+   {
+    "label": "Eastern Roman Empire",
+    "lpos": [
+     31.5,
+     38.6
+    ],
+    "t": 0.0,
+    "color": [
+     196,
+     46,
+     46
+    ],
+    "pts": [
+     [
+      10,
+      46
+     ],
+     [
+      28,
+      44.3
+     ],
+     [
+      39.7,
+      41.6
+     ],
+     [
+      40.3,
+      40.0
+     ],
+     [
+      38.8,
+      38.5
+     ],
+     [
+      38.2,
+      36.9
+     ],
+     [
+      38.5,
+      35.9
+     ],
+     [
+      38.6,
+      34.5
+     ],
+     [
+      37.9,
+      32.5
+     ],
+     [
+      37.5,
+      30.0
+     ],
+     [
+      37.8,
+      27.0
+     ],
+     [
+      36.0,
+      25.0
+     ],
+     [
+      34,
+      20
+     ],
+     [
+      10,
+      20
+     ]
+    ]
+   },
+   {
+    "label": "Sasanian Persia",
+    "lpos": [
+     50.5,
+     33.5
+    ],
+    "t": 0.15,
+    "color": [
+     235,
+     170,
+     60
+    ],
+    "pts": [
+     [
+      44,
+      39.0
+     ],
+     [
+      70,
+      39.5
+     ],
+     [
+      70,
+      20
+     ],
+     [
+      48,
+      29.5
+     ],
+     [
+      47.5,
+      30.5
+     ],
+     [
+      46,
+      31.5
+     ],
+     [
+      42.5,
+      33
+     ],
+     [
+      40.8,
+      34.4
+     ],
+     [
+      39.5,
+      36.0
+     ],
+     [
+      40,
+      37.3
+     ],
+     [
+      41.5,
+      37.8
+     ]
+    ]
+   }
+  ],
+  "places": [
+   {
+    "text": "Antioch",
+    "lon": 36.16,
+    "lat": 36.2,
+    "style": "major",
+    "t": 0.3,
+    "off": [
+     -60,
+     -80
+    ]
+   },
+   {
+    "text": "Ctesiphon",
+    "lon": 44.58,
+    "lat": 33.09,
+    "sub": "Persian capital",
+    "t": 0.6,
+    "off": [
+     40,
+     70
+    ]
+   }
+  ],
+  "note": "Borders approximate"
+ },
+ "deport": {
+  "type": "map",
+  "dur": 12,
+  "basemap": "satellite",
+  "bounds": [
+   24,
+   58,
+   24,
+   45
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 39.5,
+    "lat": 35.0,
+    "z": 1.0
+   },
+   {
+    "t": 4,
+    "lon": 38.5,
+    "lat": 35.4,
+    "z": 1.12
+   }
+  ],
+  "header": {
+   "kicker": "AD 540",
+   "title": "THE DEPORTATION",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "Antioch",
+    "lon": 36.16,
+    "lat": 36.2,
+    "style": "major",
+    "t": 0.2,
+    "off": [
+     -60,
+     -80
+    ]
+   },
+   {
+    "text": "Weh Antiok Khosrow",
+    "sub": "near Ctesiphon",
+    "lon": 44.6,
+    "lat": 33.05,
+    "style": "major",
+    "t": 2.6,
+    "off": [
+     40,
+     80
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      36.4,
+      36.1
+     ],
+     [
+      44.4,
+      33.2
+     ]
+    ],
+    "bend": -0.12,
+    "style": "land",
+    "t": 0.6,
+    "len": 2.6
+   }
+  ],
+  "note": "Route schematic"
+ },
+ "plates": {
+  "type": "map",
+  "dur": 12,
+  "basemap": "relief",
+  "bounds": [
+   26,
+   46,
+   28,
+   42
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 36,
+    "lat": 35.5,
+    "z": 1.0
+   },
+   {
+    "t": 12,
+    "lon": 36.2,
+    "lat": 36.0,
+    "z": 1.18
+   }
+  ],
+  "header": {
+   "kicker": "Beneath Antioch",
+   "title": "WHERE THREE PLATES MEET",
+   "t": 0
+  },
+  "routes": [
+   {
+    "pts": [
+     [
+      35.0,
+      29.5
+     ],
+     [
+      35.5,
+      31.5
+     ],
+     [
+      35.6,
+      33.0
+     ],
+     [
+      36.0,
+      34.5
+     ],
+     [
+      36.3,
+      35.5
+     ],
+     [
+      36.4,
+      36.2
+     ]
+    ],
+    "style": "land",
+    "t": 0.5,
+    "len": 1.8,
+    "arrow": false
+   },
+   {
+    "pts": [
+     [
+      36.4,
+      36.2
+     ],
+     [
+      36.9,
+      37.0
+     ],
+     [
+      37.5,
+      37.6
+     ],
+     [
+      38.5,
+      38.2
+     ],
+     [
+      39.5,
+      38.6
+     ],
+     [
+      41.0,
+      39.2
+     ]
+    ],
+    "style": "land",
+    "t": 1.2,
+    "len": 1.8,
+    "arrow": false
+   },
+   {
+    "pts": [
+     [
+      36.0,
+      36.05
+     ],
+     [
+      34.5,
+      35.0
+     ],
+     [
+      32.5,
+      34.4
+     ],
+     [
+      30.5,
+      34.0
+     ],
+     [
+      28.5,
+      34.5
+     ]
+    ],
+    "style": "land",
+    "t": 1.9,
+    "len": 1.8,
+    "arrow": false
+   }
+  ],
+  "regions": [
+   {
+    "text": "Arabian Plate",
+    "lon": 39.8,
+    "lat": 32.2,
+    "size": 32,
+    "t": 2.6
+   },
+   {
+    "text": "African Plate",
+    "lon": 31.0,
+    "lat": 31.2,
+    "size": 32,
+    "t": 2.9
+   },
+   {
+    "text": "Anatolian Plate",
+    "lon": 32.5,
+    "lat": 38.9,
+    "size": 32,
+    "t": 3.2
+   }
+  ],
+  "places": [
+   {
+    "text": "Antioch",
+    "lon": 36.16,
+    "lat": 36.2,
+    "style": "major",
+    "t": 0.2,
+    "off": [
+     -70,
+     -80
+    ]
+   }
+  ],
+  "note": "Plate boundaries simplified"
+ },
+ "plague": {
+  "type": "map",
+  "dur": 12,
+  "basemap": "relief",
+  "bounds": [
+   20,
+   42,
+   26,
+   44
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 31,
+    "lat": 35,
+    "z": 1.0
+   },
+   {
+    "t": 12,
+    "lon": 31.5,
+    "lat": 35.5,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "AD 541\u2013542",
+   "title": "THE PLAGUE SPREADS",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "Pelusium",
+    "lon": 32.55,
+    "lat": 31.04,
+    "style": "fire",
+    "t": 0.3
+   },
+   {
+    "text": "Alexandria",
+    "lon": 29.92,
+    "lat": 31.2,
+    "t": 1.4,
+    "off": [
+     -60,
+     60
+    ]
+   },
+   {
+    "text": "Antioch",
+    "lon": 36.16,
+    "lat": 36.2,
+    "style": "major",
+    "t": 2.4,
+    "off": [
+     40,
+     -70
+    ]
+   },
+   {
+    "text": "Constantinople",
+    "lon": 28.98,
+    "lat": 41.01,
+    "style": "major",
+    "t": 3.4,
+    "off": [
+     -40,
+     -70
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      32.4,
+      31.2
+     ],
+     [
+      30.1,
+      31.3
+     ]
+    ],
+    "bend": 0.1,
+    "style": "sea",
+    "t": 0.9,
+    "len": 1.0,
+    "arrow": true
+   },
+   {
+    "pts": [
+     [
+      32.6,
+      31.3
+     ],
+     [
+      35.8,
+      35.9
+     ]
+    ],
+    "bend": -0.15,
+    "style": "sea",
+    "t": 1.8,
+    "len": 1.2
+   },
+   {
+    "pts": [
+     [
+      32.3,
+      31.4
+     ],
+     [
+      29.2,
+      40.8
+     ]
+    ],
+    "bend": 0.2,
+    "style": "sea",
+    "t": 2.8,
+    "len": 1.4
+   }
+  ],
+  "note": "Routes simplified"
+ },
+ "frontier": {
+  "type": "map",
+  "dur": 12,
+  "basemap": "relief",
+  "bounds": [
+   22,
+   52,
+   26,
+   44
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 36,
+    "lat": 36,
+    "z": 1.0
+   },
+   {
+    "t": 12,
+    "lon": 36,
+    "lat": 36.2,
+    "z": 1.1
+   }
+  ],
+  "header": {
+   "kicker": "AD 637\u20131084",
+   "title": "A FRONTIER CITY",
+   "t": 0
+  },
+  "regions": [
+   {
+    "text": "Byzantine Empire",
+    "lon": 31.0,
+    "lat": 39.5,
+    "size": 34,
+    "t": 0.8
+   },
+   {
+    "text": "Caliphate",
+    "lon": 41.0,
+    "lat": 32.0,
+    "size": 34,
+    "t": 1.2
+   }
+  ],
+  "places": [
+   {
+    "text": "Antioch",
+    "lon": 36.16,
+    "lat": 36.2,
+    "style": "major",
+    "t": 0.3,
+    "off": [
+     -70,
+     -80
+    ]
+   },
+   {
+    "text": "Constantinople",
+    "lon": 28.98,
+    "lat": 41.01,
+    "t": 1.6,
+    "off": [
+     40,
+     -60
+    ]
+   },
+   {
+    "text": "Damascus",
+    "lon": 36.29,
+    "lat": 33.51,
+    "t": 1.9,
+    "off": [
+     50,
+     40
+    ]
+   },
+   {
+    "text": "Baghdad",
+    "lon": 44.36,
+    "lat": 33.31,
+    "t": 2.2,
+    "off": [
+     40,
+     50
+    ]
+   }
+  ]
+ },
+ "crusader_states": {
+  "type": "map",
+  "dur": 12,
+  "basemap": "relief",
+  "bounds": [
+   30,
+   42,
+   29,
+   40
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 36,
+    "lat": 34.5,
+    "z": 1.0
+   },
+   {
+    "t": 12,
+    "lon": 36.2,
+    "lat": 35.0,
+    "z": 1.1
+   }
+  ],
+  "header": {
+   "kicker": "12th century",
+   "title": "THE CRUSADER STATES",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "Antioch",
+    "lon": 36.16,
+    "lat": 36.2,
+    "style": "major",
+    "sub": "Principality of Antioch",
+    "t": 0.3,
+    "off": [
+     -80,
+     -80
+    ]
+   },
+   {
+    "text": "Edessa",
+    "lon": 38.79,
+    "lat": 37.16,
+    "sub": "County of Edessa",
+    "t": 0.9,
+    "off": [
+     50,
+     -60
+    ]
+   },
+   {
+    "text": "Tripoli",
+    "lon": 35.85,
+    "lat": 34.44,
+    "sub": "County of Tripoli",
+    "t": 1.5,
+    "off": [
+     -90,
+     40
+    ]
+   },
+   {
+    "text": "Jerusalem",
+    "lon": 35.22,
+    "lat": 31.78,
+    "sub": "Kingdom of Jerusalem",
+    "t": 2.1,
+    "off": [
+     -90,
+     40
+    ]
+   }
+  ]
+ },
+ "quake2023": {
+  "type": "map",
+  "dur": 12,
+  "basemap": "satellite",
+  "bounds": [
+   33,
+   42,
+   34.5,
+   39.5
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 37,
+    "lat": 37.2,
+    "z": 1.0
+   },
+   {
+    "t": 12,
+    "lon": 36.8,
+    "lat": 36.9,
+    "z": 1.2
+   }
+  ],
+  "header": {
+   "kicker": "6 February 2023",
+   "title": "TWO EARTHQUAKES",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "M7.8 \u00b7 04:17",
+    "lon": 37.03,
+    "lat": 37.17,
+    "style": "fire",
+    "t": 0.4
+   },
+   {
+    "text": "M7.7 \u00b7 13:24",
+    "lon": 37.2,
+    "lat": 38.0,
+    "style": "fire",
+    "t": 2.2
+   },
+   {
+    "text": "Antakya",
+    "lon": 36.16,
+    "lat": 36.2,
+    "style": "major",
+    "t": 3.4,
+    "off": [
+     -80,
+     60
+    ]
+   }
+  ],
+  "regions": [
+   {
+    "text": "Turkey",
+    "lon": 35.2,
+    "lat": 38.6,
+    "size": 30,
+    "t": 1.0
+   },
+   {
+    "text": "Syria",
+    "lon": 38.3,
+    "lat": 35.4,
+    "size": 30,
+    "t": 1.0
+   }
+  ],
+  "note": "Epicentres approximate"
+ },
+ "count4870": {
+  "type": "counter",
+  "dur": 6,
+  "value": 4870,
+  "fmt": "{n}",
+  "kicker": "Antioch, 29 November 528",
+  "sub": "killed, at least",
+  "source": "John Malalas, Chronicle (6th century)"
+ },
+ "count2023": {
+  "type": "counter",
+  "dur": 6,
+  "value": 20000,
+  "fmt": "{n}+",
+  "kicker": "Hatay province, February 2023",
+  "sub": "killed",
+  "source": "Turkish government figures, reported 2023"
+ },
+ "count1268": {
+  "type": "counter",
+  "dur": 7,
+  "value": 17000,
+  "fmt": "{n}",
+  "kicker": "Antioch, May 1268",
+  "sub": "killed, and 100,000 taken as slaves, according to the chroniclers",
+  "source": "Medieval chronicles, as cited by modern historians"
  }
 }

@@ -99,6 +99,48 @@
      "end": 6.939
     }
    ]
+  },
+  {
+   "wav": "build/narration/01_crown/08.wav",
+   "dur": 20.179,
+   "sentences": [
+    {
+     "text": "Five miles to the south lay Daphne, a suburb of springs, waterfalls and cypress groves sacred to Apollo, famous across the ancient world for its beauty and its pleasures.",
+     "start": 0.0,
+     "end": 11.691
+    },
+    {
+     "text": "In the city itself, a great hippodrome modelled on the Circus Maximus in Rome could hold tens of thousands of spectators.",
+     "start": 12.071,
+     "end": 20.179
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_crown/09.wav",
+   "dur": 19.467,
+   "sentences": [
+    {
+     "text": "But Antioch had been built in one of the most dangerous places on Earth.",
+     "start": 0.0,
+     "end": 4.564
+    },
+    {
+     "text": "The city sits close to the point where three of the great plates of the Earth's crust meet.",
+     "start": 4.944,
+     "end": 10.126
+    },
+    {
+     "text": "The chronicler Malalas records a great earthquake here as early as 148 BC.",
+     "start": 10.506,
+     "end": 17.465
+    },
+    {
+     "text": "And there would be many more.",
+     "start": 17.845,
+     "end": 19.467
+    }
+   ]
   }
  ]
 }

@@ -13,7 +13,11 @@ VOICE, SPEED, LANG, SR, GAP = 'bm_lewis', 0.92, 'en-gb', 24000, 0.38
 SUBS = [('Orontes', 'Or-ron-teez'), ('Seleucus', 'Seh-loo-kus'), ('Seleucid', 'Seh-loo-sid'), ('Silpius', 'Sil-pee-us'), ('Malalas', 'Ma-la-las'),
         ('Vergilianus', 'Ver-jil-ee-ah-nus'), ('Pedo', 'Pee-do'), ('Antiochus', 'An-tie-o-kus'), ('Ammianus Marcellinus', 'Am-ee-ah-nus Mar-sel-ee-nus'),
         ('Cassius Dio', 'Kass-ee-us Dee-o'), ('Parthia', 'Par-thee-a'), ('Judaea', 'Joo-dee-a'), ('300 BC', 'three hundred B C'), ('64 BC', 'sixty-four B C'),
-        ('2023', 'twenty twenty-three')]
+        ('2023', 'twenty twenty-three'), ('Yaghi-Siyan', 'Yaghi See-yan'), ('Kerbogha', 'Ker-bo-ga'), ('Baybars', 'Bay-bars'), ('Bohemond', 'Bo-he-mond'),
+        ('Theoupolis', 'Thay-oo-po-lis'), ('Euphrasius', 'Yoo-fray-zee-us'), ('Evagrius', 'Ee-vag-ree-us'), ('Pelusium', 'Pe-loo-see-um'), ('Ctesiphon', 'Tess-i-fon'),
+        ('Weh Antiok Khosrow', 'Way An-tee-ok Koss-roh'), ('Khosrow', 'Koss-roh'), ('Misopogon', 'Miso-po-gon'), ('Libanius', 'Li-bay-nee-us'), ('Chrysostom', 'Kriss-oss-tom'),
+        ('Theodosius', 'Thee-o-doh-shus'), ('Seleucia', 'Seh-loo-sha'), ('Habib-i Neccar', 'Ha-beeb ee Nedge-ar'), ('Mamluk', 'Mam-luke'), ('Antiochenes', 'An-tee-o-keenz'),
+        ('Antakya', 'An-tak-ya'), ('Hatay', 'Ha-tie'), ('Procopius', 'Pro-ko-pee-us'), ('Seleucids', 'Seh-loo-sids'), ('4,870', 'four thousand, eight hundred and seventy')]
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
 def two(n): return ONES[n] if n < 20 else TENS[n // 10] + ('' if n % 10 == 0 else '-' + ONES[n % 10])
