@@ -1,0 +1,6 @@
+16:38 08-04-0: shows ['parthia'] while saying ['antioch', 'seleucia']
+      picture: A Persian king with courtiers at the shore of the Mediterranean Sea beside an ancient harb
+      words:   Before he went home, Khosrow rode to Antioch's port, Seleucia, and bathed in the Mediterranean Sea
+21:33 11-03-2: shows ['antioch'] while saying ['egypt']
+      picture: Old photograph of Antioch and its stone bridge over the Orontes
+      words:   en an Egyptian general made it his headquarters in 1835, the town had only some five thousand people.

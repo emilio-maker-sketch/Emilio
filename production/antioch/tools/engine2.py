@@ -263,7 +263,7 @@ class Shot2:
             if getattr(self, 'fitted', False):   # a whole picture stays centred: a slow straight push, no sideways travel
                 cam = C.camera2('dolly_in', lt, it['dur'], (0.5, 0.5), self.seed, flat=True)
             else: cam = C.camera2(mv, lt, it['dur'], self.plate.tgt, self.seed, flat=self.plate.flat, align=self.align, pois=self.plate.pois,
-                            shake=0.6 if (it.get('tone') == 'tension' and mv == 'explore') else 0.0)
+                            shake=0.9 if it.get('shake') else 0.6 if (it.get('tone') == 'tension' and mv == 'explore') else 0.0)
             fr = self.plate.render(cam, sky_t=ts / 10.0, blur=cam.get('blur', 0), living=self.living, t=ts)
             fr = self.atm.apply(fr, self.plate, cam, ts, lt)
             if self.stat is not None: fr = self.stat.draw(fr, lt, counted(self.stat.text, lt))
@@ -274,7 +274,7 @@ class Shot2:
             mv = self.seed % 4; z = 1.0 + (0.07 * e_ if mv != 3 else 0.07 * (1 - e_))
             w_, h_ = int(cw_ / z), int(ch_ / z); sx = (cw_ - w_) // 2; sy = (ch_ - h_) // 2
             x0 = int(sx * (1 + (0.8 if mv == 1 else -0.8 if mv == 2 else 0) * (e_ - 0.5))); y0 = sy
-            if it.get('move') == 'shake':          # the quake: a synthetic camera shake, only on the earthquake shots (Documentario)
+            if it.get('shake') or it.get('move') == 'shake':          # the quake: a synthetic camera shake, only on the earthquake shots (Documentario)
                 amp = 0.012 * cw_ * (0.6 + 0.4 * math.sin(ts * 1.7)); dx = int(amp * (math.sin(ts * 23.1) + 0.6 * math.sin(ts * 41.7 + 1)))
                 dy = int(amp * 0.7 * (math.sin(ts * 19.3 + 2) + 0.5 * math.sin(ts * 37.9))); x0 = min(max(0, x0 + dx), cw_ - w_); y0 = min(max(0, y0 + dy), ch_ - h_)
             fr = cv2.resize(c[y0:y0 + h_, x0:x0 + w_], (W, H), interpolation=cv2.INTER_AREA).astype(np.float32)

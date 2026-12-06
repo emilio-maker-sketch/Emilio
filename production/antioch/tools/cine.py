@@ -200,6 +200,8 @@ def camera2(move, p, dur, tgt, seed, tgt2=None, flat=False, align=None, pois=Non
         cam.update(z=1.0 + 0.06 * rate * e, dolly=0.1 * rate * e * par, cx=lerp(c0x, fx, 0.4 * e), cy=lerp(c0y, fy, 0.35 * e))
     if shake > 0:                                   # tension: a nervous operator
         t = p * dur; cam['cx'] += shake * (7 * math.sin(t * 1.3 + 1) + 4 * math.sin(t * 3.1 + 2)); cam['cy'] += shake * (5 * math.sin(t * 1.7 + 4) + 3 * math.sin(t * 4.3 + 5))
+        if shake >= 0.9:                            # an earthquake: fast, uneven jolts
+            cam['cx'] += 9 * math.sin(t * 21.7) + 5 * math.sin(t * 37.3 + 1); cam['cy'] += 7 * math.sin(t * 19.1 + 2) + 4 * math.sin(t * 33.9)
     if align is not None:                           # matched cut: start where the last shot's subject was, then let go
         k = 1 - sstep(min(1.0, p * dur / align[2]))
         cam['cx'] += align[0] * k; cam['cy'] += align[1] * k

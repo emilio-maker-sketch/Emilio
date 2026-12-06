@@ -66,20 +66,155 @@
   },
   {
    "file": "Echoes of Time v2.mp3",
-   "start": 143.1,
-   "end": 200.5,
-   "gain": 0.55,
-   "fade_in": 3,
-   "fade_out": 3,
+   "start": 142.74,
+   "end": 207.41,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
    "offset": 0
   },
   {
    "file": "Dreams Become Real.mp3",
-   "start": 197.5,
-   "end": 238.5,
-   "gain": 0.55,
-   "fade_in": 3,
-   "fade_out": 4,
+   "start": 203.41,
+   "end": 264.5,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Two.mp3",
+   "start": 260.5,
+   "end": 284.0,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Lost Frontier.mp3",
+   "start": 282.0,
+   "end": 375.25,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 1 - A Beginning.mp3",
+   "start": 371.25,
+   "end": 431.18,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Eternal Hope.mp3",
+   "start": 429.18,
+   "end": 521.07,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Bittersweet.mp3",
+   "start": 519.07,
+   "end": 645.71,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Unwritten Return.mp3",
+   "start": 643.71,
+   "end": 732.67,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Four.mp3",
+   "start": 730.67,
+   "end": 829.76,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 5 - Rest.mp3",
+   "start": 825.76,
+   "end": 857.14,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 6 - Air.mp3",
+   "start": 855.14,
+   "end": 934.17,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Despair and Triumph.mp3",
+   "start": 932.17,
+   "end": 1030.82,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 2 - Turn.mp3",
+   "start": 1028.82,
+   "end": 1097.5,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L2 - Revelation.mp3",
+   "start": 1095.5,
+   "end": 1217.91,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Dark Times.mp3",
+   "start": 1215.91,
+   "end": 1317.69,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note One.mp3",
+   "start": 1315.69,
+   "end": 1406.5,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L4 - Finale.mp3",
+   "start": 1402.5,
+   "end": 1460.93,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
    "offset": 0
   }
  ],
@@ -169,16 +304,16 @@
    "end": 60.6
   },
   {
-   "file": "stone.wav",
-   "start": 61.0,
-   "gain": 0.4,
-   "hit": true
-  },
-  {
    "file": "room.wav",
    "start": 60.6,
    "gain": 0.15,
    "end": 76.0
+  },
+  {
+   "file": "stone.wav",
+   "start": 61.0,
+   "gain": 0.4,
+   "hit": true
   },
   {
    "file": "wind.wav",
@@ -266,56 +401,680 @@
   },
   {
    "file": "sting.wav",
-   "start": 142.7,
+   "start": 142.74,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "crowd.wav",
+   "start": 250.9,
+   "end": 260.53,
+   "gain": 0.14
+  },
+  {
+   "file": "sting.wav",
+   "start": 282.0,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "march.wav",
+   "start": 306.04,
+   "end": 312.27,
+   "gain": 0.18
+  },
+  {
+   "file": "fire.wav",
+   "start": 338.24,
+   "end": 341.15,
+   "gain": 0.18
+  },
+  {
+   "file": "impact.wav",
+   "start": 341.15,
+   "gain": 0.7,
+   "hit": true
+  },
+  {
+   "file": "rumble.wav",
+   "start": 341.15,
+   "end": 347.31,
+   "gain": 0.5
+  },
+  {
+   "file": "impact.wav",
+   "start": 347.31,
+   "gain": 0.7,
+   "hit": true
+  },
+  {
+   "file": "rumble.wav",
+   "start": 347.31,
+   "end": 352.84,
+   "gain": 0.5
+  },
+  {
+   "file": "impact.wav",
+   "start": 352.84,
+   "gain": 0.7,
+   "hit": true
+  },
+  {
+   "file": "rumble.wav",
+   "start": 352.84,
+   "end": 360.76,
+   "gain": 0.5
+  },
+  {
+   "file": "wind.wav",
+   "start": 360.76,
+   "end": 367.25,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 367.25,
+   "end": 375.72,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 375.72,
+   "end": 381.37,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 381.37,
+   "end": 385.15,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 385.15,
+   "end": 391.29,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 391.29,
+   "end": 396.85,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 402.28,
+   "end": 409.92,
+   "gain": 0.14
+  },
+  {
+   "file": "fire.wav",
+   "start": 409.92,
+   "end": 415.9,
+   "gain": 0.18
+  },
+  {
+   "file": "wind.wav",
+   "start": 415.9,
+   "end": 424.03,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 424.03,
+   "end": 429.18,
+   "gain": 0.14
+  },
+  {
+   "file": "sting.wav",
+   "start": 429.18,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "sting.wav",
+   "start": 519.07,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "crowd.wav",
+   "start": 583.34,
+   "end": 589.03,
+   "gain": 0.14
+  },
+  {
+   "file": "crowd.wav",
+   "start": 595.2,
+   "end": 602.88,
+   "gain": 0.14
+  },
+  {
+   "file": "fire.wav",
+   "start": 602.88,
+   "end": 607.97,
+   "gain": 0.18
+  },
+  {
+   "file": "crowd.wav",
+   "start": 607.97,
+   "end": 612.32,
+   "gain": 0.14
+  },
+  {
+   "file": "crowd.wav",
+   "start": 620.29,
+   "end": 625.25,
+   "gain": 0.14
+  },
+  {
+   "file": "crowd.wav",
+   "start": 625.25,
+   "end": 631.94,
+   "gain": 0.14
+  },
+  {
+   "file": "sting.wav",
+   "start": 643.71,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "fire.wav",
+   "start": 683.43,
+   "end": 691.88,
+   "gain": 0.18
+  },
+  {
+   "file": "fire.wav",
+   "start": 691.88,
+   "end": 697.98,
+   "gain": 0.18
+  },
+  {
+   "file": "crowd.wav",
+   "start": 697.98,
+   "end": 702.75,
+   "gain": 0.14
+  },
+  {
+   "file": "crowd.wav",
+   "start": 702.75,
+   "end": 709.58,
+   "gain": 0.14
+  },
+  {
+   "file": "impact.wav",
+   "start": 715.02,
+   "gain": 0.7,
+   "hit": true
+  },
+  {
+   "file": "rumble.wav",
+   "start": 715.02,
+   "end": 719.12,
+   "gain": 0.5
+  },
+  {
+   "file": "impact.wav",
+   "start": 719.12,
+   "gain": 0.7,
+   "hit": true
+  },
+  {
+   "file": "rumble.wav",
+   "start": 719.12,
+   "end": 724.2,
+   "gain": 0.5
+  },
+  {
+   "file": "wind.wav",
+   "start": 724.2,
+   "end": 730.67,
+   "gain": 0.14
+  },
+  {
+   "file": "sting.wav",
+   "start": 730.67,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "fire.wav",
+   "start": 735.27,
+   "end": 738.53,
+   "gain": 0.18
+  },
+  {
+   "file": "fire.wav",
+   "start": 738.52,
+   "end": 745.19,
+   "gain": 0.18
+  },
+  {
+   "file": "fire.wav",
+   "start": 745.19,
+   "end": 746.88,
+   "gain": 0.18
+  },
+  {
+   "file": "fire.wav",
+   "start": 746.88,
+   "end": 754.86,
+   "gain": 0.18
+  },
+  {
+   "file": "wind.wav",
+   "start": 754.86,
+   "end": 758.58,
+   "gain": 0.14
+  },
+  {
+   "file": "fire.wav",
+   "start": 758.58,
+   "end": 765.46,
+   "gain": 0.18
+  },
+  {
+   "file": "fire.wav",
+   "start": 765.46,
+   "end": 772.19,
+   "gain": 0.18
+  },
+  {
+   "file": "fire.wav",
+   "start": 772.18,
+   "end": 781.01,
+   "gain": 0.18
+  },
+  {
+   "file": "sub.wav",
+   "start": 781.01,
+   "gain": 0.6,
+   "hit": true
+  },
+  {
+   "file": "fire.wav",
+   "start": 786.55,
+   "end": 789.42,
+   "gain": 0.18
+  },
+  {
+   "file": "crowd.wav",
+   "start": 789.42,
+   "end": 796.36,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 796.36,
+   "end": 802.67,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 802.67,
+   "end": 810.05,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 810.05,
+   "end": 818.86,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 818.86,
+   "end": 823.9,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 823.9,
+   "end": 829.67,
+   "gain": 0.14
+  },
+  {
+   "file": "crowd.wav",
+   "start": 829.67,
+   "end": 836.28,
+   "gain": 0.14
+  },
+  {
+   "file": "sting.wav",
+   "start": 855.14,
    "gain": 0.5,
    "hit": true
   },
   {
    "file": "wind.wav",
-   "start": 147.3,
-   "gain": 0.12,
-   "end": 159.5
+   "start": 859.74,
+   "end": 863.44,
+   "gain": 0.14
   },
   {
-   "file": "whoosh.wav",
-   "start": 164.2,
-   "gain": 0.35,
+   "file": "wind.wav",
+   "start": 883.81,
+   "end": 890.14,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 890.14,
+   "end": 897.41,
+   "gain": 0.14
+  },
+  {
+   "file": "impact.wav",
+   "start": 897.4,
+   "gain": 0.7,
+   "hit": true
+  },
+  {
+   "file": "rumble.wav",
+   "start": 897.4,
+   "end": 899.17,
+   "gain": 0.5
+  },
+  {
+   "file": "sub.wav",
+   "start": 899.17,
+   "gain": 0.6,
    "hit": true
   },
   {
    "file": "fire.wav",
-   "start": 172.2,
-   "gain": 0.08,
-   "end": 178.4
+   "start": 904.43,
+   "end": 913.61,
+   "gain": 0.18
   },
   {
-   "file": "whoosh.wav",
-   "start": 186.8,
-   "gain": 0.3,
+   "file": "wind.wav",
+   "start": 913.61,
+   "end": 920.84,
+   "gain": 0.14
+  },
+  {
+   "file": "fire.wav",
+   "start": 920.84,
+   "end": 926.32,
+   "gain": 0.18
+  },
+  {
+   "file": "wind.wav",
+   "start": 926.32,
+   "end": 932.17,
+   "gain": 0.14
+  },
+  {
+   "file": "sting.wav",
+   "start": 932.17,
+   "gain": 0.5,
    "hit": true
   },
   {
-   "file": "whoosh.wav",
-   "start": 199.9,
-   "gain": 0.3,
+   "file": "march.wav",
+   "start": 957.85,
+   "end": 961.69,
+   "gain": 0.18
+  },
+  {
+   "file": "impact.wav",
+   "start": 969.72,
+   "gain": 0.7,
    "hit": true
   },
   {
-   "file": "crowd.wav",
-   "start": 212.4,
-   "gain": 0.1,
-   "end": 221.3
+   "file": "rumble.wav",
+   "start": 969.72,
+   "end": 975.02,
+   "gain": 0.5
+  },
+  {
+   "file": "fire.wav",
+   "start": 980.97,
+   "end": 984.66,
+   "gain": 0.18
+  },
+  {
+   "file": "march.wav",
+   "start": 1006.86,
+   "end": 1011.89,
+   "gain": 0.18
+  },
+  {
+   "file": "sting.wav",
+   "start": 1028.82,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "wind.wav",
+   "start": 1067.42,
+   "end": 1072.43,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 1072.43,
+   "end": 1081.69,
+   "gain": 0.14
+  },
+  {
+   "file": "impact.wav",
+   "start": 1081.69,
+   "gain": 0.7,
+   "hit": true
+  },
+  {
+   "file": "rumble.wav",
+   "start": 1081.69,
+   "end": 1086.8,
+   "gain": 0.5
+  },
+  {
+   "file": "wind.wav",
+   "start": 1086.8,
+   "end": 1092.37,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 1092.37,
+   "end": 1095.5,
+   "gain": 0.14
+  },
+  {
+   "file": "sting.wav",
+   "start": 1095.5,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "wind.wav",
+   "start": 1152.72,
+   "end": 1155.25,
+   "gain": 0.14
+  },
+  {
+   "file": "fire.wav",
+   "start": 1155.25,
+   "end": 1162.22,
+   "gain": 0.18
+  },
+  {
+   "file": "impact.wav",
+   "start": 1162.22,
+   "gain": 0.7,
+   "hit": true
+  },
+  {
+   "file": "rumble.wav",
+   "start": 1162.22,
+   "end": 1167.68,
+   "gain": 0.5
+  },
+  {
+   "file": "wind.wav",
+   "start": 1167.68,
+   "end": 1173.99,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 1173.99,
+   "end": 1178.48,
+   "gain": 0.14
+  },
+  {
+   "file": "march.wav",
+   "start": 1178.48,
+   "end": 1183.98,
+   "gain": 0.18
+  },
+  {
+   "file": "fire.wav",
+   "start": 1183.98,
+   "end": 1189.74,
+   "gain": 0.18
+  },
+  {
+   "file": "march.wav",
+   "start": 1189.74,
+   "end": 1196.66,
+   "gain": 0.18
+  },
+  {
+   "file": "march.wav",
+   "start": 1210.22,
+   "end": 1215.91,
+   "gain": 0.18
+  },
+  {
+   "file": "sting.wav",
+   "start": 1215.91,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "fire.wav",
+   "start": 1233.01,
+   "end": 1239.38,
+   "gain": 0.18
+  },
+  {
+   "file": "fire.wav",
+   "start": 1239.38,
+   "end": 1246.74,
+   "gain": 0.18
+  },
+  {
+   "file": "sub.wav",
+   "start": 1249.37,
+   "gain": 0.6,
+   "hit": true
+  },
+  {
+   "file": "fire.wav",
+   "start": 1255.6,
+   "end": 1260.74,
+   "gain": 0.18
+  },
+  {
+   "file": "wind.wav",
+   "start": 1269.94,
+   "end": 1279.76,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 1279.76,
+   "end": 1289.0,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 1289.0,
+   "end": 1293.92,
+   "gain": 0.14
+  },
+  {
+   "file": "sting.wav",
+   "start": 1315.69,
+   "gain": 0.5,
+   "hit": true
+  },
+  {
+   "file": "wind.wav",
+   "start": 1364.76,
+   "end": 1366.94,
+   "gain": 0.14
+  },
+  {
+   "file": "sub.wav",
+   "start": 1366.94,
+   "gain": 0.6,
+   "hit": true
+  },
+  {
+   "file": "wind.wav",
+   "start": 1372.95,
+   "end": 1382.78,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 1382.78,
+   "end": 1386.47,
+   "gain": 0.14
+  },
+  {
+   "file": "wind.wav",
+   "start": 1386.47,
+   "end": 1388.98,
+   "gain": 0.14
   }
  ],
  "ducks": [
   [
-   42.1,
+   41.7,
    59.8,
    0.0
   ],
   [
-   107.5,
+   107.1,
    111.8,
+   0.0
+  ],
+  [
+   340.95,
+   360.76,
+   0.0
+  ],
+  [
+   714.82,
+   724.2,
+   0.0
+  ],
+  [
+   897.2,
+   899.17,
+   0.0
+  ],
+  [
+   969.52,
+   975.02,
+   0.0
+  ],
+  [
+   1081.49,
+   1086.8,
+   0.0
+  ],
+  [
+   1162.02,
+   1167.68,
    0.0
   ]
  ]

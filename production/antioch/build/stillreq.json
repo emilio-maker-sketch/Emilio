@@ -5,19 +5,19 @@
  },
  {
   "name": "s_silpius_dusk",
-  "prompt": "The long rocky ridge of Mount Silpius above the Roman city at dusk, ominous clouds. Setting: Roman Syria, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "prompt": "Dusk over a Roman city of red-tiled roofs spread along a plain at the foot of a long, high, rocky mountain ridge (not a single peak) with a city wall climbing its slope, heavy ominous clouds above the ridge, 2nd century AD. No castles, no towers. Setting: Roman Syria, 2nd century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_armenia_march",
-  "prompt": "A Roman army column with standards marching through a mountain valley in Armenia, AD 114. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "prompt": "A long column of Roman legionaries of the early 2nd century AD in segmented armour with rectangular red shields and eagle standards marching along a dirt road through a wide green mountain valley, baggage mules behind. No monuments, no columns, no civilians. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_officers",
-  "prompt": "Roman officers in cloaks and cuirasses gathered in a courtyard of a grand palace in Antioch, maps on a table. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "prompt": "Roman army officers of the early 2nd century AD in red cloaks and muscled bronze cuirasses standing around a wooden table with a parchment map, in a simple courtyard of plastered walls and plain Doric columns. No arcades with windows, no monks. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_mother",
-  "prompt": "A woman's dusty hands holding a small wrapped infant in a gap of light beneath rubble, faces not visible. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "prompt": "Close view in a dark gap beneath fallen stones and timbers: a dusty Roman woman, her face turned away, cradling a small baby wrapped in cloth against her chest, a thin shaft of light falling on them. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_child",
@@ -25,7 +25,7 @@
  },
  {
   "name": "s_spring",
-  "prompt": "Water bursting out of cracked ground in a field below a mountain at dawn. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "prompt": "At dawn a new spring of clear water welling up and flowing out from a crack in the ground at the foot of a mountain, forming a small stream across a field. Calm, natural, no explosion, no spray. Setting: Roman Empire, AD 114-115. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_rebuilt2c",
@@ -33,11 +33,11 @@
  },
  {
   "name": "s_antioch4c",
-  "prompt": "Late Roman Antioch in the 4th century AD at golden hour: colonnaded avenues, temples and a large octagonal church with a gilded roof on the river island. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "prompt": "Aerial view at golden hour of a late Roman city in Syria in the 4th century AD: long straight colonnaded avenues, red-tiled roofs, classical temples with pediments, and on an island in a wide river one large eight-sided church with a low gilded roof, a long rocky mountain ridge behind. Strictly classical Roman architecture: no onion domes, no spires, no towers, no minarets, no boats. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_golden_church",
-  "prompt": "Interior of a vast octagonal late Roman church glittering with gold mosaics and marble columns, lamps hanging, 4th century AD. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+  "prompt": "Interior of a large eight-sided late Roman church of the 4th century AD: marble columns in two storeys, gold mosaic on the upper walls, a timber roof, bronze oil lamps hanging on chains, daylight from high windows. No chandeliers with candles, no icons, no pews. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  },
  {
   "name": "s_young_john",
@@ -318,5 +318,95 @@
  {
   "name": "s_silpius_modern",
   "prompt": "The long rocky ridge of Mount Silpius above a modern city at dusk, lights coming on. Setting: present day. Photorealistic cinematic photograph. No text, no lettering."
+ },
+ {
+  "name": "cs_lamps_street",
+  "clip": "c_lamps_street",
+  "motion": "A Roman colonnaded street at night lit by rows of hanging oil lamps, people strolling, 4th century AD",
+  "prompt": "A Roman colonnaded street at night lit by rows of hanging oil lamps, people strolling, 4th century AD. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_temple_fire",
+  "clip": "c_temple_fire",
+  "motion": "A Greek temple with columns burning at night among cypress trees",
+  "prompt": "A Greek temple with columns burning at night among cypress trees. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_statue_riot",
+  "clip": "c_statue_riot",
+  "motion": "A rioting crowd pulling down a bronze statue of a Roman emperor in a forum with ropes, 4th century AD",
+  "prompt": "A rioting crowd pulling down a bronze statue of a Roman emperor in a forum with ropes, 4th century AD. Setting: late Roman Antioch, 4th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_festival",
+  "clip": "c_festival",
+  "motion": "Crowds in colourful 6th-century tunics and cloaks filling a colonnaded street of Antioch for a festival, banners and garlands",
+  "prompt": "Crowds in colourful 6th-century tunics and cloaks filling a colonnaded street of Antioch for a festival, banners and garlands. Setting: eastern Roman Antioch, 6th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_526_street",
+  "clip": "c_526_street",
+  "motion": "A colonnaded street in a late Roman city collapsing in daylight during an earthquake, people running, dust bursting",
+  "prompt": "A colonnaded street in a late Roman city collapsing in daylight during an earthquake, people running, dust bursting. Setting: eastern Roman Antioch, 6th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_fire_wind",
+  "clip": "c_fire_wind",
+  "motion": "Flames spreading through the ruins of a late Roman city at night, driven by wind, embers flying",
+  "prompt": "Flames spreading through the ruins of a late Roman city at night, driven by wind, embers flying. Setting: eastern Roman Antioch, AD 526. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_church_fire",
+  "clip": "c_church_fire",
+  "motion": "A large octagonal late Roman church burning at night, its gilded roof collapsing in flames",
+  "prompt": "A large octagonal late Roman church burning at night, its gilded roof collapsing in flames. Setting: eastern Roman Antioch, AD 526. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_walls_fall",
+  "clip": "c_walls_fall",
+  "motion": "City walls with towers collapsing down a mountainside in an earthquake, winter, dust",
+  "prompt": "City walls with towers collapsing down a mountainside in an earthquake, winter, dust. Setting: eastern Roman Antioch, AD 528. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_procession",
+  "clip": "c_procession",
+  "motion": "A long procession of barefoot townspeople in 6th-century cloaks walking along a muddy road out of a ruined city in winter, carrying crosses and candles",
+  "prompt": "A long procession of barefoot townspeople in 6th-century cloaks walking along a muddy road out of a ruined city in winter, carrying crosses and candles. Setting: eastern Roman Antioch, AD 528. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_persian_army",
+  "clip": "c_persian_army",
+  "motion": "A Sasanian Persian army on the march through the Syrian plain, armoured cavalry with long lances and mail, banners, dust, 6th century",
+  "prompt": "A Sasanian Persian army on the march through the Syrian plain, armoured cavalry with long lances and mail, banners, dust, 6th century. Setting: AD 540, Sasanian Persia and Roman Syria. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_walls_storm",
+  "clip": "c_walls_storm",
+  "motion": "Persian soldiers storming over a damaged late Roman city wall on a mountainside, defenders falling back, smoke",
+  "prompt": "Persian soldiers storming over a damaged late Roman city wall on a mountainside, defenders falling back, smoke. Setting: AD 540, Sasanian Persia and Roman Syria. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_sack_fire",
+  "clip": "c_sack_fire",
+  "motion": "A late Roman city burning at night, flames over colonnades and basilica roofs",
+  "prompt": "A late Roman city burning at night, flames over colonnades and basilica roofs. Setting: AD 540, Sasanian Persia and Roman Syria. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_captives",
+  "clip": "c_captives",
+  "motion": "A long column of captives, men, women and children, walking east across a dusty plain guarded by Persian horsemen, 6th century",
+  "prompt": "A long column of captives, men, women and children, walking east across a dusty plain guarded by Persian horsemen, 6th century. Setting: AD 540, Sasanian Persia and Roman Syria. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_plague_street",
+  "clip": "c_plague_street",
+  "motion": "An empty street of a late antique city in grey light, a cart with shrouded bodies, smoke rising, a few figures in cloaks",
+  "prompt": "An empty street of a late antique city in grey light, a cart with shrouded bodies, smoke rising, a few figures in cloaks. Setting: eastern Mediterranean, 6th century AD. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
+ },
+ {
+  "name": "cs_crusaders",
+  "clip": "c_crusaders",
+  "motion": "Medieval crusader knights in mail and surcoats on a hill looking down at a walled city between a river and a mountain at dusk, tents of a siege camp below",
+  "prompt": "Medieval crusader knights in mail and surcoats on a hill looking down at a walled city between a river and a mountain at dusk, tents of a siege camp below. Setting: Syria during the First Crusade, AD 1097-1098. Photorealistic cinematic film still, natural light, historically accurate clothing, armour and architecture for the period. No text, no lettering, no modern objects, no electric lights."
  }
 ]

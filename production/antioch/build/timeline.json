@@ -359,6 +359,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "footage",
    "tr": [
     "cut",
@@ -399,6 +400,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "footage",
    "tr": [
     "cut",
@@ -433,6 +435,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "footage",
    "tr": [
     "cut",
@@ -467,6 +470,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "footage",
    "tr": [
     "cut",
@@ -843,6 +847,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "dolly_in",
    "tr": [
     "cut",
@@ -1009,7 +1014,7 @@
     "desc": "Golden-hour aerial of Roman Antioch, the city glowing between river and mountain",
     "clip": null,
     "clip_from": 229.411,
-    "clip_dur": 10.039
+    "clip_dur": 11.139
    }
   },
   {
@@ -2016,6 +2021,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "footage",
    "tr": [
     "cut",
@@ -2050,6 +2056,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "footage",
    "tr": [
     "cut",
@@ -2084,6 +2091,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "footage",
    "tr": [
     "cut",
@@ -2440,7 +2448,7 @@
     "desc": "Morning over the rebuilt Roman city of Antioch, 2nd century AD: new white marble colonnades and fresh red roof tiles, the river and the mountain",
     "clip": null,
     "clip_from": 468.117,
-    "clip_dur": 4.714
+    "clip_dur": 5.814
    }
   },
   {
@@ -3897,6 +3905,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "footage",
    "tr": [
     "cut",
@@ -3931,6 +3940,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "dolly_in",
    "tr": [
     "cut",
@@ -4837,6 +4847,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "footage",
    "tr": [
     "cut",
@@ -5251,6 +5262,7 @@
     0.5,
     0.45
    ],
+   "shake": true,
    "move": "footage",
    "tr": [
     "cut",
@@ -5796,6 +5808,7 @@
     "ANTIOCH",
     "AD 588"
    ],
+   "shake": true,
    "move": "dolly_in",
    "tr": [
     "cut",
@@ -6237,6 +6250,7 @@
     "ANTIOCH",
     "30 DECEMBER 1097"
    ],
+   "shake": true,
    "move": "crane",
    "tr": [
     "cut",
