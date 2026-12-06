@@ -7,7 +7,7 @@ For more than two centuries, Antioch was the royal city of the Seleucid kings. S
 
 The most famous of these kings was Antiochus the Fourth. He called himself Epiphanes, God Made Manifest. Some of his own subjects, it was said, called him Epimanes, the Madman.
 > MS | slow push | still | warm | | A Hellenistic king in a purple cloak and white diadem ribbon on a throne in a marble hall, courtiers bowing, 2nd century BC {src: build/gen/s_antiochus4.png} {LT: Antiochus IV | king, 175–164 BC}
-> CU | slow push | photo | neutral | | Detail of a silver coin of Antiochus IV with its Greek inscription {src: build/photos/ref_antiochus4.jpg} {at: He called himself Epiphanes}
+> CU | slow push | photo | neutral | | Silver tetradrachm with the portrait of Antiochus IV {src: build/photos/ref_antiochus4_b.jpg} {at: He called himself Epiphanes}
 > MS | slow push | still | warm | | Courtiers whispering and smirking behind columns as a Hellenistic king passes, 2nd century BC {src: build/gen/s_whispers.png} {at: Some of his own subjects}
 
 In 166 BC, he staged a vast festival and procession at Daphne, with thousands of soldiers, chariots, elephants, and treasure carried through the streets, to show the world that the Seleucid kingdom was still a great power.

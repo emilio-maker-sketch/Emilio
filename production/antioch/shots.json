@@ -848,8 +848,8 @@
   "grade": "neutral",
   "refs": [],
   "at": "He called himself Epiphanes",
-  "src": "build/photos/ref_antiochus4.jpg",
-  "desc": "Detail of a silver coin of Antiochus IV with its Greek inscription"
+  "src": "build/photos/ref_antiochus4_b.jpg",
+  "desc": "Silver tetradrachm with the portrait of Antiochus IV"
  },
  {
   "id": "02-01-2",
@@ -1316,6 +1316,7 @@
    "The Titus Tunnel",
    "Seleucia Pieria, today"
   ],
+  "at": "a tunnel cut through",
   "src": "build/photos/ref_tunnel.jpg",
   "desc": "The Vespasianus Titus Tunnel cut through the rock at Seleucia Pieria"
  },
@@ -1472,10 +1473,10 @@
   "refs": [],
   "at": "It is one of the most vivid",
   "crop": [
-   0.18,
-   0.14,
-   0.82,
-   0.78
+   0.12,
+   0.1,
+   0.86,
+   0.84
   ],
   "parent": "03-02-0",
   "desc": "closer view"

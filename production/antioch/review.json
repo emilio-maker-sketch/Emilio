@@ -1108,5 +1108,9 @@
  "ref_justin2": {
   "status": "VERIFIED",
   "note": "real coin photo, Commons (PD), checked by eye"
+ },
+ "ref_antiochus4_b": {
+  "status": "VERIFIED",
+  "note": "real coin photo, Commons 'Antiochos IV Epiphanes tetradrachm' (CC BY-SA 4.0), checked by eye"
  }
 }

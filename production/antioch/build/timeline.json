@@ -1849,9 +1849,9 @@
    "kind": "photo",
    "size": "CU",
    "grade": "neutral",
-   "desc": "Detail of a silver coin of Antiochus IV with its Greek inscription",
+   "desc": "Silver tetradrachm with the portrait of Antiochus IV",
    "beat": 0,
-   "src": "/home/user/Emilio/production/antioch/build/photos/ref_antiochus4.jpg",
+   "src": "/home/user/Emilio/production/antioch/build/photos/ref_antiochus4_b.jpg",
    "focus": [
     0.5,
     0.45
@@ -2769,7 +2769,7 @@
     0.0
    ],
    "tone": "wonder",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -3095,14 +3095,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/antioch/build/gen/s_dio_writing.png",
    "crop": [
-    0.385,
-    0.10500000000000001,
-    0.865,
-    0.585
+    0.33999999999999997,
+    0.07500000000000001,
+    0.895,
+    0.63
    ],
    "focus": [
-    0.625,
-    0.345
+    0.6174999999999999,
+    0.35250000000000004
    ],
    "move": "arc",
    "tr": [
