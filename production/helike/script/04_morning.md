@@ -1,0 +1,17 @@
+# CHAPTER 4: THE MORNING
+
+When daylight came, the people of the neighbouring towns looked down on a scene no one had ever seen. Helike was gone. Where the city had stood there was a sheet of water, with the broken tops of a few buildings showing above it.
+> EWS | glide | vid | ash | | Grey dawn over still water covering the plain, broken columns above the surface {src: build/motion/c_dawn_water.mp4} {STAMP: THE NEXT MORNING | 373 BC}
+> WS | slow push | still | ash | | People from a neighbouring town standing on a hillside at dawn, staring down at a flooded plain {src: build/gen/s_onlookers.png} {at: the people of the neighbouring towns}
+> CU | slow push | still | ash | | The pediment of a temple sticking out of still water, a seabird standing on it {src: build/gen/s_pediment_water.png} {at: with the broken tops}
+
+According to Strabo, twelve stadia of land, more than two kilometres, had sunk with the city. Every person in Helike had died.
+> GFX | static | vid | map | | Counter: "12 stadia sank" {src: build/motion/g_count12.mp4}
+> WS | slow push | still | ash | | A single sandal and a child's clay toy horse on wet sand at the water's edge at dawn {src: build/gen/s_sandal.png} {at: Every person}
+
+The Achaeans sent two thousand men to recover the bodies. They found none.
+> WS | slow push | still | ash | | Hundreds of men in small boats and wading in shallow water at a flooded plain, searching, grey morning {src: build/gen/s_search.png}
+> MS | slow push | still | ash | | Men pulling an empty fishing net out of murky water from a boat {src: build/gen/s_empty_net.png} {at: They found none}
+
+The neighbouring city of Aigion took over Helike's land. The league of the Achaeans had lost its leading city, and Poseidon had lost his greatest temple.
+> WS | slow push | photo | neutral | | Aigio today, on its hill above the Gulf of Corinth {src: build/photos/ref_aigio.jpg} {LT: Aigio | the ancient Aigion, today}
