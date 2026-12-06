@@ -1,0 +1,159 @@
+{{Short description|Bronze age archeological site on Santorini}}
+{{About||other uses of "Akrotiri"|Akrotiri (disambiguation)}}
+{{multiple issues|
+{{Expand German|topic=geo|Akrotiri (Santorini)|fa=yes|date=June 2026}}
+{{Expand Greek|topic=geo|Ακρωτήρι Θήρας|fa=yes|date=June 2026}}
+}}
+{{Infobox historic site
+| name = Akrotiri
+| native_name = 
+| other_name = 
+| image = Ancient Akrotiri.jpeg
+| alt = 
+| caption = Excavation of Akrotiri in 2018
+| pushpin_map = Greece
+| pushpin_alt = 
+| coordinates = {{coord|36|21|05|N|25|24|13|E|display=inline,title}}
+| location = [[Santorini]], Greece
+| region = Aegean sea
+| type = Settlement
+| part_of = 
+| length = 
+| width = 
+| area = 
+| height = 
+| builder = 
+| material = 
+| built = {{circa|5000–4001 BC}}
+| abandoned = 16th century BC
+| epochs = 
+| cultures = [[Cycladic Culture|Cycladic]]
+| dependency_of = 
+| occupants = 
+| events = [[Minoan eruption|Theran eruption]]
+| excavations = since 1967
+| archaeologists = 
+| condition = Ruins
+| owner = 
+| management = 
+| public_access = 
+| website = <!-- {{URL|example.com}} -->
+| notes = 
+}}
+
+[[File:Plastico degli scavi di Akrotiri - Santorini - Grecia - agosto 2018.jpg|thumb|Model of the excavations]]
+[[File: Akrotiri Triangle Square.jpg|thumb<!-- |left -->|A view down onto Triangle Square in front of the West House in Akrotiri, Greece. Taken on 16 May 2001, 4 years before the 23 September 2005 roof collapse.<ref name="site roof collapses">
+* {{cite news |title=Disaster on Santorini |url=http://www.ekathimerini.com/4dcgi/_w_articles_politics_100003_24/09/2005_61129 |access-date=3 November 2023 |work=[[Kathimerini]] |date=24 September 2005 |archive-url=https://web.archive.org/web/20051004093544/http://www.ekathimerini.com/4dcgi/_w_articles_politics_100003_24/09/2005_61129 |archive-date=2005-10-04}}
+* {{cite news |title=Greek archaeological site roof collapses |url=https://timesofmalta.com/articles/view/greek-archaeological-site-roof-collapses.77402 |access-date=3 November 2023 |work=Times of Malta |date=24 September 2005 |language=en-gb}}
+* {{cite news |title=Body of tourist found after roof collapse |url=https://www.irishexaminer.com/world/arid-30222312.html |access-date=3 November 2023 |work=[[Irish Examiner]] |date=24 September 2005 |language=en}}
+* {{cite news |title=Man dies in Greece ruin cave-in |url=https://news.bbc.co.uk/2/hi/europe/4278190.stm |access-date=3 November 2023 |work=[[news.bbc.co.uk]] |date=26 September 2005 |archive-url=https://web.archive.org/web/20210201160316/https://news.bbc.co.uk/2/hi/europe/4278190.stm |archive-date=2021-02-01}}
+* {{cite web |title=About Akrotiri accident |url=https://www.greeka.com/cyclades/santorini/news/general/the-truth-about-akrotiri-accident/ |website=Greeka: Travel Agency for Greece since 1999 |access-date=3 November 2023 |language=en |date=October 18, 2005}}
+* {{cite news |title=Akrotiri roof was 'overloaded' |url=https://www.ekathimerini.com/news/37379/akrotiri-roof-was-overloaded/ |access-date=3 November 2023 |work=[[Kathimerini]] |date=12 January 2006 |language=English}}
+* {{cite web |title=Roof of Akrotiri will soon be replaced |url=https://www.greeka.com/cyclades/santorini/news/general/roof-of-akrotiri-will-soon-be-replaced/ |website=Greeka: Travel Agency for Greece since 19 |access-date=3 November 2023 |language=en |date=November 23, 2010}}
+* {{cite news |title=Trial for fatal Santorini roof collapse to begin next week |url=https://www.ekathimerini.com/news/132305/trial-for-fatal-santorini-roof-collapse-to-begin-next-week/ |access-date=3 November 2023 |work=[[Kathimerini]] |date=3 March 2011 |language=English}}
+* {{cite news |title=Greece reopens Bronze Age site on Santorini island |url=https://www.reuters.com/article/uk-greece-tourism-akrotiri/greece-reopens-bronze-age-site-on-santorini-island-idUKLNE83A02I20120411 |access-date=3 November 2023 |work=Reuters |date=11 April 2012 |language=en}}
+* {{cite journal |last1=Hawdon-Earl |first1=Sarah |last2=Tsavdaridis |first2=Konstantinos Daniel |title=Form Finding and Dimensioning of Reinfornced Concrete Shell Roof for Akrotiri (Santorini) |journal=Journal of the International Association for Shell and Spatial Structures |date=1 December 2018 |volume=59 |issue=4 |pages=276–285 |doi=10.20898/j.iass.2018.198.014 |s2cid=135440335 |url=https://www.researchgate.net/publication/327245252 |access-date=3 November 2023}}
+</ref>]]
+
+[[Image:Map Akrotiri 1600 BC-en.png|thumb|Layout map of Akrotiri in the [[Bronze Age]]]]
+
+[[File:Akrotiri-Santorini_volcanic-pumice_Aegean-Sea_Greece.jpg<!--|left -->|thumb|upright|[[Pumice]] on the shelving northern coast]]
+
+'''Akrotiri''' ([[Greek language|Greek]]: Ακρωτήρι, pronounced {{IPA|el|akroˈtiri|lang}}) is a [[Cycladic Culture|Cycladic]] [[Bronze Age]] settlement site on the volcanic [[Greece|Greek]] island of [[Santorini]]. The name comes from the nearby village of [[Akrotiri, Santorini|Akrotiri]], the name of the site in antiquity is unknown.
+
+The settlement was destroyed during the [[Minoan eruption|Theran eruption]] sometime in the 16th century BC,<ref name="Pearson2018">{{cite journal |first1=Charlotte |last1=Pearson |first2=Peter |last2=Brewer |first3=David |last3=Brown |first4=Timothy |last4=Heaton |first5=Gregory |last5=Hodgkins |first6=Timothy |last6=Jull |first7=Todd |last7=Lange |first8=Matthew |last8=Salzer|title=Annual radiocarbon record indicates 16th century BCE date for the Thera eruption |journal=Science Advances |volume=4 |issue=8 |article-number=eaar8241 |date=2018 |doi=10.1126/sciadv.aar8241  |doi-access=free|pmid=30116779 |pmc=6093623 |bibcode=2018SciA....4.8241P }}</ref> and was buried in volcanic ash, which helped preserve its fine [[Wall Paintings of Thera|frescoes]]. Akrotiri has been excavated since 1967, after earlier excavations on the island.
+
+==History==
+The earliest evidence for human habitation of Akrotiri can be traced back as early as the fifth millennium BCE when it was a small fishing and farming village. By the end of the third millennium, this community developed and expanded significantly. One factor for Akrotiri's growth may be the trade relations it established with other [[Aegean civilization|cultures in the Aegean]], as evidenced in fragments of foreign pottery at the site. Akrotiri's strategic position on the primary sailing route between [[Ancient Cyprus|Cyprus]] and [[Minoan Crete]] also made it an important point for the [[copper]] trade,<ref>{{cite journal |first1=Carl |last1=Knappelt |first2=Tim |last2=Evans |first3=Ray |last3=Rivers |title=Modeling Maritime Interactions in the Aegean Bronze Age |journal=Antiquity |volume=82 |issue=318 |date=2008 |pages=1009–1024 [p. 1020] |doi=10.1017/S0003598X0009774X |doi-access=free }}</ref>{{Dubious|odd, because it is nowhere near the route from Cyprus to Crete|date=July 2025}} thus allowing it to become an important centre for processing copper, as proven by the discovery of moulds and crucibles there. Akrotiri's prosperity continued for about another 500 years; paved streets, an extensive drainage system, the production of high-quality pottery and further craft specialization all point to the level of sophistication achieved by the settlement.
+
+This all came to an end, however, in the 16th century BC with the volcanic eruption of Thera. There is a variety of dating evidence for the eruption, but its exact year is not known. [[Radiocarbon dating]] places it most probably between 1620 and 1530 BC, which is also in accord with the date range of 1570 to 1500 BC suggested by similarities of the [[material culture]] with other sites in the Aegean. Unusual growth patterns observed in [[tree ring]]s in 1597, 1560, 1546 and 1544 BC are consistent with a major volcanic event in any of those years. The latter three dates might be the best candidates as they are also considered possible for [[Egyptian New Kingdom]] records that are thought to refer to the eruption.<ref name="Pearson2018" />
+
+==Excavations==
+Akrotiri was buried by the massive [[Minoan eruption|Theran eruption]] in the middle of the second millennium [[Before Christ|BC]]<ref>Floyd W. McCoy and Grant Heiken, ''Volcanic Hazards and Disasters in Human Antiquity'', 2000</ref> (during the [[Minoan chronology|Late Minoan IA period]]); as a result, like the [[Roman Empire|Roman]] ruins of [[Pompeii]] after it, it is remarkably well-preserved. [[Fresco]]es,<ref>Christos G. Doumas, ''The Wall Paintings of Thera'', Athens 1991</ref> pottery, furniture, advanced drainage systems and three-story buildings have been discovered at the site.<ref>C. Michael Hogan, ''[http://themodernantiquarian.com/site/10846/akrotiri.html#fieldnotes Akrotiri]'', The Modern Antiquarian</ref>
+
+Despite being a [[Cycladic culture|Cycladic]] settlement, the site is associated with the [[Minoan civilization]] due to inscriptions in [[Linear A]], and close similarities in [[Artifact (archaeology)|artifact]] and [[fresco]] styles.<ref>[[Christos G. Doumas]], ''Thera – Pompeii of the Ancient Aegean'', London 1983</ref>
+
+The earliest excavations on the island of Santorini were conducted by French geologist [[F. Fouque]] in 1867 after some local people found old artifacts at a quarry. Later, in 1895–1900, the digs by German archeologist Baron [[Friedrich Hiller von Gaertringen]] revealed the ruins of [[ancient Thera]] on Mesa Vouno, which date from the archaic period, much after the Minoan eruption.<ref>Centro Universitario europeo per I beni culturali di Ravello, [https://books.google.com/books?id=T0s9DeosdA0C&pg=PA161 ''Ancient Buildings and Earthquakes: the Local Seismic Culture Approach.''] Edipuglia srl, 2005 {{ISBN|8872284031}}</ref> Also, a little later, [[R. Zahn]] excavated in the locality of Potamos, near Akrotiri, under the auspices of the [[German Archaeological Institute at Athens]].
+
+The extensive modern excavation was started in 1967 by [[Spyridon Marinatos]] and revealed the full value of this site. Marinatos's choice of the site proved to be correct and a few hours into the excavation, the remains of the buried city began to be discovered.<ref name=Thera>{{cite book|last1=Doumas|first1=Christos|title=Thera: Pompeii of the ancient Aegean|date=1983|publisher=Thames and Hudson Inc|location=New York, New York}}</ref> The next step was to determine the extent of the city, which took two seasons devoted to the site in 1967 and 1968. In the early years of the excavation, a great deal of attention was paid towards the organization of proper facilities for the dig, including substantial workshops, laboratories built for storage, repair, and treatment, and areas for examination of archaeological finds.<ref name=Thera /> Because of the site being preserved in thick, volcanic debris, Marinatos noted that many of the buildings were preserved to a height of more than a single storey, creating unique challenges for excavation. He experimented with tunnelling into the [[pumice]], but this technique was later abandoned. In 1975, after Marinatos' death, [[Christos Doumas]] took over as the head of excavations.
+
+Excavated artifacts have been installed in a museum distant from the site ([[Museum of Prehistoric Thera]]), with many objects and artworks presented. Only a single gold object has been found, hidden beneath flooring, and no uninterred human skeletal remains have been found. This indicates that an orderly evacuation was performed with little or no loss of life.
+
+In 2005, a new roof structure, meant to protect the site, collapsed just before its completion, killing one visitor.<ref name="site roof collapses"/><ref name="AkrotiriReopened">{{cite web|title=Ancient Akrotiri reopened to visitors|url=http://www.greeka.com/cyclades/santorini/news/news/1130.htm|website=The Greek Island Specialists|access-date=14 May 2016|date=11 Apr 2012|archive-url=https://web.archive.org/web/20160530144031/http://www.greeka.com/cyclades/santorini/news/news/1130.htm|archive-date=30 May 2016}}</ref> No damage was caused to the antiquities.<ref name="site roof collapses"/><ref>Although, those charged with criminal negligence were charged with "damaging a monument". Staff (3 March 2011) [http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_03/03/2011_381339 "Trial for fatal Santorini roof collapse to begin next week: Twelve people to appear in court in connection to the death of one tourist and damage to ancient site"] ''[[Kathimerini]]'', archived [https://web.archive.org/web/20110307121320/http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_3834_03/03/2011_381339 here] by [[WebCite]]</ref> Between 2005 and April 2012, the site was closed to visitors.<ref name="site roof collapses"/><ref name="AkrotiriReopened" /><ref>"[http://www.tanea.gr/politismos/article/?aid=4710518 Άνοιξε ο αρχαιολογικός χώρος του Ακρωτηρίου Σαντορίνης]," ''Ta Nea'', April 10, 2012  {{webarchive |url=https://web.archive.org/web/20120413172655/http://www.tanea.gr/politismos/article/?aid=4710518 |date=April 13, 2012 }}</ref> Between 2005 and 2016, excavations stopped, due to lack of funding, then resumed with sponsor support.<ref name="site roof collapses" /><ref>{{Cite web|url=https://eugene.kaspersky.com/2016/06/28/santorini-dreams-do-come-true-sometimes/|title = Santorini: Dreams do Come True Sometimes}}</ref>
+
+[[File:Akrotiri golden goat.jpg|thumb|A golden goat figurine, found in 1999]]
+
+In October 2018, a small shrine with a marble figurine of a woman was discovered in the "House of the Thrania" which is located near Xeste 3, where a golden goat was found in 1999.<ref>{{cite web|url=https://greece.greekreporter.com/2018/10/12/santorini-excavation-brings-to-light-impressive-new-findings-photos/|title=Santorini Excavation Brings to Light Impressive New Findings|work=Greek Reporter|date=12 October 2018}}</ref>
+
+==Frescoes==
+{{See also|Wall Paintings of Thera}}
+[[File:Akrotiri Spring Fresco.jpg|thumb<!-- |left -->|Spring flowers and swallows]]
+The frescoes in Akrotiri are especially important for the study of [[Minoan art]] because they are much better preserved than those that were already known from [[Knossos]] and other sites on [[Crete]], which have nearly all survived only in small fragments, usually fallen to the ground.
+
+All of the pigments used by the artists at Akrotiri for painting the frescoes look as though they are mineral based and thus have resulted in the great preservation of the pieces. The colors used in Theran painting include white, yellow, red, brown, blue and black. The technique used is not true fresco, except for a few isolated instances, and instead appears as though the painting was begun while the plaster was still wet, but as though the artist made no effort to keep it wet, and seemed content to complete the work on a dry surface. As a result, often on the same fresco, the paint has penetrated the plaster in some areas but flakes off easily in others.<ref name=Thera />
+
+Specialized techniques were required when it was discovered early on in the excavation process that the site contained numerous well preserved fresco wall paintings. [[Tassos Margaritoff]], one of the leading restorers of Byzantine frescoes, is currently{{When|date=September 2019}} the supervisor of the Akrotiri project.<ref name=Thera /> The first fragments of fresco were discovered in 1968 in Sector Alpha and depict the head of an African, the head of a blue monkey and some large flying blue birds.
+
+[[File:Minoan fresco, showing a fleet and settlement Akrotiri.jpg|thumb|Akrotiri Minoan town-2]]
+
+In 1969, the fresco of the Blue Monkeys in Room Beta 6 was discovered and created increased excitement at the site.<ref name=Thera /> The rocky landscape which the monkeys are depicted climbing upon mimics the similar volcanic rocks near the site presently.
+
+In 1970 the Spring Fresco was uncovered in Room Delta 2. It is the first fresco to have been found perfectly preserved and still standing in its original installed position.<ref name=Thera /> The supporting wall of the fresco was not in the best condition and thus the fresco had to be removed immediately in order to preserve it. Rescuing the fresco was a delicate procedure and allowed the archaeologists and restorers to develop invaluable experience.
+
+A few other frescoes including The Fisherman and the Lady from the House of Ladies have been found standing, though detached from the wall.
+
+==Artifacts==
+The excavations at Akrotiri have produced a large variety of artifacts revealing numerous varieties of Late Cycladic (LC I) pottery from the area. Pottery is the most common and most enduring commodity in the culture of the majority of ancient societies and, thus, is of great importance to archaeologists in interpreting Ancient Greek societies. At Akrotiri, pottery is particularly abundant because of the circumstances surrounding the demise of the town, in that its sudden evacuation meant that inhabitants were only able to take their most valuable possessions with them.<ref name=Thera />
+
+Serving a multitude of purposes, pottery can tell a great deal about the society in which it were produced. Large jars were used as containers for storage of goods, while others like stirrup jars were designed for the transportation of certain commodities. As well, there were also vessels for preparing and cooking food, for eating and drinking and many other diverse activities, including bathtubs, braziers, oil lamps, bee-hives, flower pots, etc. Most evidently, the shape, size and perhaps even the decoration of the vases were closely related to their use in the ancient world.<ref name=Thera />
+
+[[File:Prähistorisches Museum Thira Holztisch Gipsausguss 02.jpg|thumb|Offering table, plaster cast of a wooden 16th-century-BC original]]
+In regards to furniture, the volcanic ash which engulfed the city often penetrated into the houses in large quantities and, in these layers of fine volcanic dust, produced negatives of the disintegrated wooden objects. Using these negatives as molds, liquid [[plaster-of-Paris]] can be poured in and produce casts of parts, or even entire pieces of furniture such as beds, tables, chairs or stools. Offering tables are one of the most common finds in Akrotiri and were either made of clay or coated with plaster, decorated in the same technique as the wall paintings, and only consisted of three highly decorated legs and a top.<ref name=Thera />
+
+In the 'House of the Benches' a large deposit of between 300 and 500 horns were found. The horns were from cattle, sheep and goats and almost all of them were altered by fire, with keratinous sheath removed and painted with patterns in ochre. The religious use is currently unknown.<ref>Trantalidou, Katerina. (2021). 'Sheep-rearing at LCI Akrotiri and the deposit of horns', C. Doumas - An. Devetzi (eds.) Akrotiri, Thera, 40 years of research (1967 - 2007).</ref>
+
+==Connecting path==
+There is a path descending from the first houses of the [[Akrotiri, Santorini|modern settlement]] to the parking lot of the excavations of Akrotiri, connecting the old excavation site to the town of Akrotiri. The path was signposted and reopened in September 2012 and now regularly undergoes maintenance, thanks to international [[Volunteering|volunteer]]s. The local population has been the first supporter of this initiative and in charge of the upkeep of the path, working alongside the volunteers. The path is suitable for [[mountain biking]], hiking and many other activities.
+
+{{wide image|Santorini - Panorama degli scavi di Akrotiri - Grecia - agosto 2018.jpg|800px|Panorama of Akrotiri excavation. |center}}
+
+==See also==
+* [[Akrotiri Boxer Fresco]], one of the frescoes at Akrotiri
+* [[Akrotiri, Santorini]], modern village located north of the ancient settlement
+* [[Castle of Akrotiri]], a ruined castle on Santorini
+* [[List of Aegean frescos]]
+* ''[[Summer Lovers]]'', a 1982 Randal Kleiser film with filmed scenes at Akrotiri
+* [[Lava#Towns destroyed by tephra|Towns destroyed by volcanic deposits]]
+
+==References==
+{{Reflist}}
+
+== Further reading ==
+* {{cite book |last1=Doumas |first1=Christos G. |title=Thera, Pompeii of the Ancient Aegean: Excavations at Akrotiri 1967-1979 |date=1983 |publisher=Thames and Hudson |location=London}}
+* {{cite book |last1=Morgan |first1=Lyvia |title=The miniature wall paintings of Thera: a study in Aegean culture and iconography |date=1988 |publisher=Cambridge University Press |location=New York |isbn=0-521-24727-6}}
+
+==External links==
+{{Commons}}
+{{Wikivoyage|Akrotiri}}
+* {{cite web |title=TimeTable |url=https://www.ktel-santorini.gr/index.php/en/services/timetable/list/15 |website=ktel-santorini.gr |publisher=KTEL Buses |access-date=3 November 2023}}<!-- https://santorinidave.com/santorini-buses
+ https://santorinibus.com/santorini-bus-schedule-2023-survival-guide/ -->
+* {{cite web | title=Akrotiri of Thera | website=Odysseus: Archaeological Sites | year=2012 | publisher=Greek government, Ministry of Culture and Sports | url=http://odysseus.culture.gr/h/3/eh351.jsp?obj_id=2410 | access-date=2007-09-02 | archive-date=2007-09-03 | archive-url=https://web.archive.org/web/20070903060111/http://odysseus.culture.gr/h/3/eh351.jsp?obj_id=2410 }}
+* {{cite news |title=Disaster on Santorini |url=http://www.ekathimerini.com/4dcgi/_w_articles_politics_100003_24/09/2005_61129 |access-date=3 November 2023 |work=[[Kathimerini]] |date=24 September 2005 |archive-url=https://web.archive.org/web/20051004093544/http://www.ekathimerini.com/4dcgi/_w_articles_politics_100003_24/09/2005_61129 |archive-date=2005-10-04}}
+*[https://visitsantorini.travel/akrotiri/ Akrotiri], Akrotiri on Visit Santorini Tourist Information Website
+*[https://akrotiri-museum.com/ Akrotiri Tickets], Akrotiri Online Tickets
+
+{{Santorini div}}
+{{Authority control}}
+
+[[Category:Populated places disestablished in the 2nd millennium BC]]
+[[Category:1867 archaeological discoveries]]
+[[Category:Minoan sites in the Cyclades]]
+[[Category:Santorini]]
+[[Category:Populated places in the ancient Aegean islands]]
+[[Category:Archaeological sites on the Aegean Islands]]
+[[Category:Former populated places in Greece]]
+[[Category:Ancient Thera]]
+[[Category:17th-century BC disestablishments]]
+[[Category:Disestablishments in the Minoan civilization]]
+[[Category:Natural disaster ghost towns]]
+[[Category:Populated places destroyed by volcanic eruptions]]

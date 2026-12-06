@@ -1,0 +1,78 @@
+{{Short description|Natural disaster in Ancient Greece}}
+{{Infobox earthquake
+|name= 426 BC Malian Gulf tsunami
+|pre_1900 = yes
+|local_date= 426 BC
+|pushpin_map = 
+ Greece
+|image= 
+|alt= 
+|map= 
+|map_alt= 
+|magnitude= Unknown
+|depth= 
+|coordinates= {{coord|38.87|N|22.62|E|display=inline,title}}<!-- this is an arbitrary point in the center of the gulf where the epicenter was located, see {{harnvb|Antonopoulos|1992|p=84, fig. 1}} -->
+|areas_affected=[[Ancient Greece]]
+|tsunami= Yes
+|casualties= Unknown
+}}
+
+The '''426 BC Malian Gulf tsunami''' devastated the coasts of the [[Malian Gulf|Malian]] and [[Gulf of Euboea|Euboean]] Gulfs, [[Greece]], in the summer of 426 BC.<ref>{{harnvb|Antonopoulos|1992|pp=83–93}}</ref><ref>{{cite web|url=https://prezi.com/jyrvnauuohhx/malian-gulf-greece-tsunami/|title=Malian Gulf, Greece Tsunami|work=prezi.com|access-date=13 February 2015}}</ref> [[Thucydides]] inquired into its causes, and concluded that the [[tsunami]] must have been caused by an [[earthquake]].<ref name="Thucydides 3.89.2-5">[[Thucydides]]: [https://www.perseus.tufts.edu/cgi-bin/ptext?lookup=Thuc.+3.89.1 "A History of the Peloponnesian War", 3.89.2–5]</ref> He was thus historically the first known to correctly interpret the cause of a tsunami as a preceding geological event.<ref>{{harnvb|Smid|1970|pp=103f.}}</ref> [[Herodotus]], in contrast, had attributed the [[479 BC Potidaea earthquake|Potidaea tsunami]] to the divine wrath of [[Poseidon]].<ref>[[Herodotus]]: [https://www.perseus.tufts.edu/cgi-bin/ptext?lookup=Hdt.+8.129.1 "The Histories", 8.129]</ref>
+
+== Ancient records ==
+The Malian Gulf [[paleotsunami]] was caused by one of a series of earthquakes in the summer of 426 BC which affected the course of the [[Peloponnesian War]] by forcing the advancing [[History of Sparta|Spartans]] to abort their planned invasion of [[Attica]].<ref name="Thucydides 3.89.1">[[Thucydides]]: [https://www.perseus.tufts.edu/cgi-bin/ptext?lookup=Thuc.+3.89.1 “A History of the Peloponnesian War”, 3.89.1]</ref> [[Strabo]] reported that throughout Greece parts of islands were submerged, rivers permanently displaced and towns devastated.<ref name="Strabo, 1.3.20">[[Strabo]], [https://www.perseus.tufts.edu/cgi-bin/ptext?lookup=Strab.+1.3.1 "Geography", 1.3.20]</ref> The tsunami itself hit the coast of the Malian Gulf at three different places,<ref name="Strabo, 1.3.20"/> reaching towns as far as three quarters of a mile inland.<ref>{{harnvb|Antonopoulos|1992|p=87}}</ref> The force of the tsunami was such that at one place a [[trireme]] was lifted out of its dock and thrown over a city wall.<ref name="Strabo, 1.3.20"/>
+
+Thucydides gave the following account, noting the characteristic sequence of quake, receding water and huge wave:
+
+<blockquote>About the same time that these earthquakes were so common, the sea at [[Orobiae]], in Euboea, retiring from the then line of coast, returned in a huge wave and invaded a great part of the town, and retreated leaving some of it still under water; so that what was once land is now sea; such of the inhabitants perishing as could not run up to the higher ground in time. A similar inundation also occurred at Atalanta, the island off the Opuntian-Locrian coast, carrying away part of the Athenian fort and wrecking one of two ships which were drawn up on the beach. At Peparethus also the sea retreated a little, without however any inundation following; and an earthquake threw down part of the wall, the town hall, and a few other buildings.
+...
+The cause, in my opinion, of this phenomenon must be sought in the earthquake. At the point where its shock has been the most violent the sea is driven back, and suddenly recoiling with redoubled force, causes the inundation. Without an earthquake I do not see how such an accident could happen.<ref name="Thucydides 3.89.2-5"/></blockquote>
+
+While the [[epicentre]] of the 426 BC Malian Gulf tsunami quake is yet to be located, evidence points at a crustal movement along one of the [[Fault (geology)|faults]] in the Euboean gulf, rather than submarine landslides.<ref>{{harnvb|Antonopoulos|1992|p=88}}</ref>
+
+== See also ==
+*[[365 Crete earthquake]]
+*[[List of tsunamis]]
+
+== Footnotes ==
+{{Reflist}}
+
+== References ==
+*{{Citation
+ | last = Antonopoulos
+ | first = John
+ | title = The Tsunami of 426 BC in the Maliakos Gulf, Eastern Greece
+ | journal = Natural Hazards
+ | volume = 5
+ | pages = 83–93
+ | year = 1992
+ | doi=10.1007/BF00127141
+ | s2cid = 129459786
+ }}
+*{{Citation
+ | last = Smid
+ | first = T. C.
+ | title = 'Tsunamis' in Greek Literature
+ | journal = Greece & Rome
+ | volume = 17
+ | issue = 1
+ | pages = 100–104
+ | year = 1970
+ | doi=10.1017/s0017383500017393
+ | s2cid = 163021268
+ }}
+
+== Further reading ==
+*I. Papaioannou, G.A. Papadopoulos, S. Pavlides: [http://www.geo.auth.gr/ege2004/articles/SE15_172.pdf "The Earthquake of 426BC in N. Evoikos Gulf Revisited: Amalgamation of two Different Strong Earthquake Events?"], Proceedings of the 10th International Congress, Thessaloniki (April 2004), ''Bulletin of the Geological Society of Greece'', Vol. 36 (2004), pp.&nbsp;1477–1481
+
+{{Earthquakes in Greece}}
+
+{{DEFAULTSORT:426 Bc Malian Gulf Tsunami}}
+[[Category:Earthquakes in Greece|Malian]]
+[[Category:1st-millennium BC earthquakes]]
+[[Category:426 BC|Malian Gulf tsunami]]
+[[Category:Historiography of Greece]]
+[[Category:Classical Greece]]
+[[Category:History of Phthiotis]]
+[[Category:Ancient natural disasters]]
+[[Category:Tsunamis in Greece]]
