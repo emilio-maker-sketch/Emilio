@@ -19,7 +19,7 @@ By morning, Helike was gone. Where the city had stood, there was only water. Not
 > CU | slow push | still | ash | | A broken roof beam and a clay water jar floating in still grey water at dawn {src: build/gen/s_floating.png} {at: Not one person}
 
 For centuries, travellers sailed out to look down at its walls beneath the waves. Then the ruins vanished from sight, and for more than two thousand years nobody could find Helike. When archaeologists finally did, it was not under the sea at all.
-> WS | track | vid | warm | | A Roman rowing boat gliding over clear water, passengers looking down at sunken ruins {src: build/motion/c_roman_boat.mp4}
+> WS | slow push | still | warm | | A Roman rowing boat on clear water, passengers looking down at sunken ruins {src: build/gen/s_roman_boat.png}
 > WS | slow push | photo | neutral | | The coastal plain near Aigio today, the Gulf of Corinth beyond {src: build/photos/ref_helike_plain.jpg} {at: and for more than two thousand years} {LT: The plain of Helike | Achaea, Greece, today}
 > WS | slow push | photo | neutral | | Excavated ancient walls at Helike {src: build/photos/ref_helike_dig.jpg} {at: When archaeologists finally did}
 

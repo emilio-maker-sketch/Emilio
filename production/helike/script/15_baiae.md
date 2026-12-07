@@ -2,14 +2,13 @@
 
 On the Bay of Naples there was a town where Rome's rich and powerful went to enjoy themselves. Its name was Baiae.
 > MAP | static | vid | map | | The Bay of Naples: Baiae, Puteoli, Misenum, Pompeii {src: build/motion/g_naples.mp4}
-> EWS | slow push | still | gold | | A luxurious Roman seaside resort town on the slope of a bay, villas with porticoes, bath buildings with domes, pleasure boats, 1st century AD {src: build/gen/s_baiae_resort.png}
 
 From about a hundred years before Christ, the great men of Rome built villas there. Marius, Lucullus and Pompey all came here, and Julius Caesar had a villa. Later, emperors built palaces, each trying to outdo the last. Nero had a villa there. The emperor Hadrian died at his villa in Baiae in AD 138.
 > MS | slow push | photo | neutral | | Marble bust of Hadrian {src: build/photos/ref_hadrian.jpg} {at: The emperor Hadrian} {LT: Hadrian | emperor, AD 117–138}
 > WS | slow push | still | warm | | A Roman seaside villa with porticoes over the water, servants and guests on a terrace, 1st century AD {src: build/gen/s_baiae_villa.png} {at: Later, emperors built}
 
 From 36 BC, the nearby Portus Julius was the base of Rome's western fleet, until its lake harbour silted up and the fleet moved to Cape Misenum.
-> WS | slow push | still | warm | | Roman warships moored in a lake harbour lined with warehouses, 1st century BC {src: build/gen/s_portus_julius.png}
+> WS | slow push | photo | neutral | | Underwater remains of Portus Julius near Pozzuoli {src: build/photos/ref_portus_julius.jpg} {LT: Portus Julius | underwater remains, Pozzuoli}
 
 Hot springs fed its famous baths. Roman doctors sent patients there to be healed. The great domed halls that still stand today, called temples by later visitors, were really parts of these baths.
 > WS | slow push | photo | neutral | | The so-called Temple of Mercury at Baiae, a domed Roman bath hall {src: build/photos/ref_baiae_mercury.jpg} {LT: The "Temple of Mercury" | a Roman bath hall, Baiae}
@@ -40,6 +39,13 @@ In 1830 the geologist Charles Lyell chose these columns for the frontispiece of 
 
 Between the third and fifth centuries AD, and again a century later, the shore of Baiae sank. By the eighth century, the lower town, with its villas and its harbour, lay under the sea.
 > WS | slow push | still | ash | | Seawater slowly creeping over the marble floors and steps of an abandoned Roman villa on a grey day {src: build/gen/s_baiae_sinking.png}
+
+Even after the lower town had gone, Baiae was not forgotten. In the sixth century, the Ostrogothic king Athalaric still praised its bay, its oysters and its healing waters. The town was sacked by raiders, and by 1500 it had been abandoned because of malaria. In the sixteenth century a Spanish viceroy built a castle on the headland above it.
+> WS | slow push | photo | neutral | | The Aragonese Castle of Baia on its headland {src: build/photos/ref_baia_castle.jpg} {LT: Castle of Baia | 16th century}
+
+And the ground is still moving. Between 1968 and 1972 the land around Pozzuoli rose by 1.7 metres. Between 1982 and 1984 it rose another 1.8 metres, with swarms of small earthquakes, and thirty thousand people were evacuated.
+> WS | slow push | photo | neutral | | The harbour of Pozzuoli today {src: build/photos/ref_pozzuoli.jpg} {LT: Pozzuoli | Phlegraean Fields, today}
+> GFX | static | vid | map | | Counter: 30,000 evacuated, 1984 {src: build/motion/g_count30000.mp4} {at: and thirty thousand people}
 
 Today it is an underwater archaeological park. Divers swim over mosaic floors, the walls of villas, and statues still lying where they fell. In 2023 archaeologists found the remains of another sunken villa, with marble floors and an ornate mosaic.
 > WS | slow push | photo | neutral | | Underwater Roman mosaic floor at Baiae {src: build/photos/ref_baiae_underwater.jpg} {LT: Underwater Park of Baiae | Italy}

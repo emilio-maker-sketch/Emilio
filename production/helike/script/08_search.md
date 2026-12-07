@@ -14,6 +14,9 @@ Scholars began to hunt for the lost city. For more than a century they argued ov
 > MS | slow push | photo | neutral | | Photograph of Spyridon Marinatos {src: build/photos/ref_marinatos.jpg} {LT: Spyridon Marinatos | Greek archaeologist}
 > WS | slow push | photo | neutral | | Excavated Bronze Age streets at Akrotiri, Santorini {src: build/photos/ref_akrotiri.jpg} {at: who uncovered} {LT: Akrotiri | Santorini, buried by a volcanic eruption}
 
+Akrotiri had been buried under volcanic ash when the volcano of Thera erupted, sometime in the sixteenth century BC. Marinatos began digging there in 1967, and within hours the first remains of the buried town appeared. The ash had preserved houses three storeys high, with their furniture, drains and wall paintings.
+> WS | slow push | photo | neutral | | Wall painting from Akrotiri {src: build/photos/ref_akrotiri_fresco.jpg} {LT: Fresco from Akrotiri | Santorini, before 1500 BC}
+
 Everyone believed it was under the sea. In 1967 the American engineer Harold Edgerton built special sonar to scan the floor of the gulf, but he was refused permission to search. Jacques Cousteau came in 1967 and again in 1976. He found nothing.
 > MS | slow push | photo | neutral | | Photograph of Harold Edgerton {src: build/photos/ref_edgerton.jpg} {LT: Harold Edgerton | engineer, MIT}
 > WS | slow push | still | warm | | A research ship with divers on the calm Gulf of Corinth, 1970s {src: build/gen/s_research_ship.png} {at: Jacques Cousteau came}

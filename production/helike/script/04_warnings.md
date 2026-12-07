@@ -5,7 +5,6 @@ In 373 BC Greece was a world of rival cities. Sparta was the strongest power on 
 > WS | slow push | still | warm | | Spartan hoplites with red cloaks and round bronze shields marching on a road, 4th century BC {src: build/gen/s_spartans.png} {at: Sparta was the strongest}
 
 That winter, ten Spartan warships lay at anchor in Helike's harbour.
-> WS | slow push | still | dusk | | Ten Greek triremes riding at anchor in a small harbour at dusk, oars shipped {src: build/gen/s_triremes.png}
 > MS | slow push | photo | neutral | | The reconstructed trireme Olympias under oars {src: build/photos/ref_olympias.jpg} {LT: Olympias | modern reconstruction of a Greek trireme}
 
 Later writers remembered a quarrel. The Ionians of Asia Minor had asked Helike for its statue of Poseidon, or at least for a model of it, for their own sanctuary. Helike refused. Some said the people of Helike and of its neighbour Boura even killed the Ionian envoys.

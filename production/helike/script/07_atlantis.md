@@ -16,9 +16,11 @@ Some historians think it may also have helped to inspire the most famous lost ci
 > MS | slow push | photo | neutral | | Marble bust of Plato {src: build/photos/ref_plato.jpg} {LT: Plato | Roman copy of a Greek portrait}
 > EWS | slow push | still | night | | An imagined island city sinking into a stormy sea at night, waves breaking over its walls {src: build/gen/s_atlantis.png} {at: a mighty island} {QUOTE: "in a single day and night of misfortune" | Plato, Timaeus 25d (translated)}
 
+Plato presented the story as old Egyptian history. The Athenian lawmaker Solon, he wrote, had heard it from Egyptian priests when he visited Egypt two centuries earlier, and the events had happened nine thousand years before that.
+> WS | slow push | still | warm | | An elderly Greek traveller in a cloak listening to Egyptian priests in white linen in the shade of a temple colonnade, 6th century BC {src: build/gen/s_solon_priests.png}
+
 In Plato's story, the gods had once divided the world between them, and the island of Atlantis fell to Poseidon. He built a palace on its central hill and ringed it with circles of water and land. His son Atlas was its first king, and gave his name to the island and to the ocean around it.
 > EWS | slow push | still | gold | | An imagined island city of concentric rings of water and land around a central hill with a palace and a temple of Poseidon, ships in the canals {src: build/gen/s_atlantis_rings.png}
-> GFX | static | vid | map | | Diagram: Plato's Atlantis, a central island ringed by circles of water and land {src: build/motion/g_atlantis_rings.mp4} {at: and ringed it}
 
 The Atlanteans, Plato wrote, grew proud and greedy, and set out to conquer the Mediterranean, until Athens stood against them. Then came earthquakes and floods. In a single terrible day and night the island sank beneath the sea, and left behind a shoal of mud that ships could not cross.
 > EWS | shake | still | night | | Huge waves and earthquake destroying the ringed island city at night, the sea pouring into its canals {src: build/gen/s_atlantis_sinks.png}

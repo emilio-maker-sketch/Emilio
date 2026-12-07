@@ -5,8 +5,7 @@ Helike was gone, but the Achaeans were not. A century after the disaster, in 281
 > WS | slow push | still | warm | | Delegates in Greek cloaks meeting in a stone council hall with columns, voting with pebbles, 3rd century BC {src: build/gen/s_council.png} {at: to revive the Achaean League}
 
 Under its leader Aratus, the League grew powerful. In 243 BC, in a daring night attack, Aratus captured Corinth and its great hilltop fortress, the Acrocorinth.
-> WS | slow push | still | night | | Soldiers with ladders climbing the walls of a hilltop fortress at night, moonlight {src: build/gen/s_acrocorinth_night.png}
-> WS | slow push | photo | neutral | | The Acrocorinth fortress above Corinth {src: build/photos/ref_acrocorinth.jpg} {at: and its great hilltop fortress} {LT: Acrocorinth | Corinth, Greece}
+> WS | slow push | photo | neutral | | The Acrocorinth fortress above Corinth {src: build/photos/ref_acrocorinth.jpg} {LT: Acrocorinth | Corinth, Greece}
 
 Soon the League held much of the Peloponnese. For a time it was the greatest power in southern Greece.
 > MAP | static | vid | map | | The Achaean League at its height, c. 200 BC {src: build/motion/g_league_height.mp4}

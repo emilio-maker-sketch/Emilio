@@ -1,8 +1,8 @@
 # CHAPTER 10: THE LAGOON
 
 In 1988 the Greek archaeologist Dora Katsonopoulou and the American scientist Steven Soter began the Helike Project. They went back to a single word in the ancient texts. Helike, the writers said, had sunk into a "poros".
-> WS | slow push | still | warm | | Two researchers studying old maps and books at a table in a field tent, the gulf visible outside {src: build/gen/s_researchers.png}
-> CU | slow push | still | warm | | An open old book of Greek text with one word underlined in pencil, the letters out of focus {src: build/gen/s_poros.png} {at: Helike, the writers said}
+> WS | slow push | still | warm | | Old maps, notebooks and books spread on a folding table in a field tent, no people, the gulf visible outside {src: build/gen/s_researchers.png}
+> WS | slow push | still | warm | | A calm coastal lagoon behind a strip of sand, reeds at its edge, the sea beyond {src: build/gen/s_poros.png} {at: Helike, the writers said} {QUOTE: "poros" | the word used by the ancient writers for the water that covered Helike}
 
 Everyone had taken that to mean the open sea. But the word could also mean a lagoon, a body of water on land. What if the earthquake had dropped the city into a coastal lagoon, and the rivers had then filled that lagoon with mud? Helike would not be under the sea at all. It would be under the fields.
 > MAP | static | vid | map | | The Helike delta: rivers, the old lagoon, the modern shoreline {src: build/motion/g_delta.mp4}

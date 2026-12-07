@@ -7,7 +7,6 @@ Helike was old, far older than classical Greece. Beneath it, archaeologists have
 
 The poet Homer names Helike in the Iliad, among the cities that followed King Agamemnon to Troy.
 > MS | slow push | photo | neutral | | Marble bust of Homer {src: build/photos/ref_homer.jpg} {LT: Homer | Roman copy of a Greek portrait}
-> WS | slow push | still | warm | | Bronze Age Greek warships drawn up on a beach at dawn, warriors loading shields {src: build/gen/s_ships_troy.png} {at: among the cities}
 
 By the fourth century before Christ, Helike was the leading city of Achaea, the head of a league of twelve towns along the coast. Its pride was the sanctuary of Poseidon Helikonios, Poseidon of Helike, and it was here that the Achaean League met.
 > MAP | static | vid | map | | The twelve cities of the Achaean League along the Gulf of Corinth, Helike marked {src: build/motion/g_achaea.mp4}

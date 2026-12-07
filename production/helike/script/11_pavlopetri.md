@@ -23,7 +23,6 @@ Around 1000 BC, the first of three earthquakes lowered the town towards the sea.
 
 Because it sank, Pavlopetri was never built over or ploughed. Its streets lie much as they were. In 2009 it became the first submerged town to be surveyed digitally in three dimensions.
 > WS | slow push | still | warm | | Divers with measuring tapes and a camera survey stone walls on a sandy sea bed in clear shallow water {src: build/gen/s_divers_survey.png}
-> GFX | static | vid | map | | 3D-style plan of streets and buildings of Pavlopetri {src: build/motion/g_pav_plan.mp4} {at: In 2009}
 
 The team from the University of Nottingham worked with engineers from Australia, who built robots to survey the site. They found that when Pavlopetri was built, it stood two or three metres above the sea. By about 1200 BC, as the sea rose, it was only a metre above the water, and in danger of flooding.
 > WS | slow push | still | warm | | A small underwater survey robot gliding over stone walls on a sandy sea bed in clear water {src: build/gen/s_robot_survey.png}

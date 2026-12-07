@@ -20,6 +20,9 @@ A decree of the priests issued at Canopus in 239 BC, written in hieroglyphs, in 
 The Greeks wove the place into their legends. Herodotus wrote that Paris and Helen of Troy landed here on their flight from Sparta.
 > MS | slow push | photo | neutral | | Ancient vase painting of Paris and Helen {src: build/photos/ref_paris_helen.jpg} {LT: Paris and Helen | Greek vase painting}
 
+According to Herodotus, some of Paris's servants fled to a temple of Heracles on the coast and told the priests how Paris had stolen Helen from her husband. The watchman of the river mouth, named Thonis, seized Paris and his ships and sent them up the Nile to be judged by the king.
+> CU | slow push | detail | neutral | | crop=0.2,0.15,0.8,0.85 · closer view
+
 But the land was weak. Around 101 BC, probably after a great flood, the soaked clay beneath the central island turned to liquid, and buildings collapsed into the water. Earthquakes and floods kept coming. By the end of the eighth century AD, what was left of Thonis-Heracleion had sunk beneath the sea.
 > WS | shake | still | ash | | Egyptian temple walls collapsing into water as the ground turns to mud, people fleeing in boats {src: build/gen/s_heracleion_collapse.png}
 > EWS | slow push | still | ash | | An abandoned flooded Egyptian city, temple pylons half under the sea, grey sky {src: build/gen/s_heracleion_sinking.png} {at: By the end of the eighth century}
