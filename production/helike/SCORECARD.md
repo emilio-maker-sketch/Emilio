@@ -11,7 +11,7 @@ Film: Helike: The Real Atlantis and the Cities the Sea Swallowed  Render file: d
 | Motion graphics | 9/10 | 9 | Counters step by 1 for small numbers (26 dead at 19:23), wrapped quote cards (5:55, 12:25, 28:29), timeline at 15:19. | Counter rounding and quote overflow fixed after Pass 4 of the first render. |
 | Camera movement | 9/10 | 9 | Slow pushes and lateral drifts on every still; detail crops chained for long holds (Macellum 33:50 to 33:56; Homer 2:17 to 2:21). | - |
 | Transitions | 9/10 | 9 | Cross-dissolves on scene changes, hard cuts on shake shots, dip-to-dark into chapter cards; no black gaps (final_check: black = none). | - |
-| Sound design | 9/10 | 9 | Music per chapter, impact + rumble on quake shots with ducks, ambience beds; master -14.0 LUFS. Delivery true peak after limiter: see report below. | True peak -0.9 dBTP on master; limiter at encode. |
+| Sound design | 9/10 | 9 | Music per chapter, impact + rumble on quake shots with ducks, ambience beds; master -14.0 LUFS. Delivery file: -14.4 LUFS integrated, true peak -1.6 dBTP (ebur128). | True peak -0.9 dBTP on master; limiter at encode. |
 | Pacing and storytelling | 9/10 | **8** | Median shot 6.6 s (target 4-6 s); 81 stills over 8 s and 9 over 12 s; qc.py PACE fails at 11-07-0 (13.9 s), 15-14-1 (13.6 s) and the stretched clip at 20-03-0 (9.8 s). | Improved from 11 s median to 6.6 s with closer views; reaching 4-6 s needs more pictures (no AI budget left). **Below target, not hidden.** |
 | Overall production quality | 9/10 | 9 | final_check: no black frames, only freeze is the deliberate 2.1 s timeline hold at 15:20; possible reuse 19:21/27:05 is two different counter graphics on the same navy ground. | - |
 
