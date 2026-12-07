@@ -6,7 +6,6 @@ On the coast of Egypt, at the old western mouth of the Nile, there was once a gr
 
 It was built on islands in the Nile delta, around a great temple, and criss-crossed by canals, harbours and anchorages. In the last centuries of the pharaohs, before Alexandria rose, it was Egypt's main port for international trade, where taxes were collected on the goods that came in.
 > WS | slow push | still | warm | | Egyptian and Greek merchant ships unloading at a stone quay, scribes recording the cargo, 4th century BC {src: build/gen/s_heracleion_quay.png}
-> MS | slow push | photo | neutral | | The stele of Nectanebo I from Thonis-Heracleion {src: build/photos/ref_nectanebo_stele.jpg} {at: where taxes were collected} {LT: Decree of Nectanebo I | stele found at Thonis-Heracleion}
 
 It had a sister city, Naucratis, further up the Nile, where Greek traders were allowed to settle. New finds suggest that Greeks were already putting down roots in Thonis itself, and that Greek soldiers were hired to defend it.
 > WS | slow push | still | warm | | Greek mercenaries in bronze helmets standing guard at an Egyptian temple gateway beside a canal, 6th century BC {src: build/gen/s_greek_guards.png}
@@ -31,14 +30,13 @@ For twelve hundred years it lay hidden under sand on the floor of Abu Qir Bay. H
 > WS | slow push | photo | neutral | | Abu Qir Bay, Egypt {src: build/photos/ref_abuqir.jpg} {LT: Abu Qir Bay | Egypt, today}
 
 Then, in 2000, after a five-year search with sonar and magnetometers, the French underwater archaeologist Franck Goddio and his team found the city.
-> MS | slow push | photo | neutral | | Photograph of Franck Goddio {src: build/photos/ref_goddio.jpg} {STAMP: ABU QIR BAY | 2000} {LT: Franck Goddio | underwater archaeologist}
+> WS | slow push | still | neutral | | A modern survey boat towing a sonar on a calm bay off the Egyptian coast, divers on deck {src: build/gen/s_survey_boat.png} {STAMP: ABU QIR BAY | 2000}
 
 They found the stele of Nectanebo I, ordering that it be set up in the city of Thonis. It had been found in the temple of Heracleion. The two names were one city.
-> CU | slow push | detail | neutral | | crop=0.2,0.15,0.8,0.85 · closer view {src: build/photos/ref_nectanebo_stele.jpg}
+> WS | slow push | still | neutral | | Two divers with torches examining a large granite slab on a murky sea bed {src: build/gen/s_divers_slab.png}
 
 They raised colossal granite statues of a king and a queen, and of Hapi, the god of the Nile flood, more than five metres tall.
-> MS | slow push | photo | neutral | | Colossal statue of Hapi from Thonis-Heracleion {src: build/photos/ref_heracleion_statue.jpg} {LT: Colossal statue of Hapi | from Thonis-Heracleion}
-> WS | slow push | photo | neutral | | Colossal statues of a Ptolemaic king and queen from Thonis-Heracleion {src: build/photos/ref_heracleion_statues2.jpg} {at: of a king and a queen}
+> WS | slow push | photo | neutral | | Colossal statues raised from Thonis-Heracleion, shown at the exhibition "Osiris, Sunken Mysteries of Egypt", Paris, 2016 {src: build/photos/ref_heracleion_museum.jpg} {LT: Osiris, Sunken Mysteries of Egypt | Institut du Monde Arabe, Paris, 2016}
 
 Nearby lay Canopus, another sunken port. Its name lives on in the "canopic jars" of Egyptian mummies, named by early Egyptologists after a mistaken link with a god worshipped there in the form of a jar with a human head.
 > MS | slow push | photo | neutral | | Egyptian canopic jars {src: build/photos/ref_canopic.jpg} {LT: Canopic jars | ancient Egypt}

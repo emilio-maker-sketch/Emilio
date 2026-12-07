@@ -11,7 +11,23 @@
   {
    "what": "8 clips minimax-2.3-fast 6s",
    "credits": 32
+  },
+  {
+   "what": "10 still redos",
+   "credits": 1.2
+  },
+  {
+   "what": "wave_city clip resubmit (counted in 8 clips)",
+   "credits": 0
+  },
+  {
+   "what": "5 replacement stills (no free photo)",
+   "credits": 0.6
+  },
+  {
+   "what": "1 still",
+   "credits": 0.12
   }
  ],
- "total": 49.5
+ "total": 51.42
 }

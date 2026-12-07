@@ -4,8 +4,7 @@ Pavlopetri, Thonis-Heracleion, Baiae, Olous and Atlit Yam each sank in their own
 > MAP | static | vid | map | | The Mediterranean: the drowned cities {src: build/motion/g_drowned.mp4}
 
 Some of them we can now visit. Divers swim over the villas of Baiae and the breakwaters of Herod. Boats drift above the stairs of Kekova. The statues of Thonis-Heracleion have travelled to museums around the world. Others, like Pavlopetri and Atlit Yam, can be seen only by scientists, and their greatest threat now is us.
-> WS | slow push | photo | neutral | | Underwater Roman mosaic floor at Baiae {src: build/photos/ref_baiae_underwater2.jpg}
-> MS | slow push | photo | neutral | | Colossal statue from Thonis-Heracleion on display in a museum {src: build/photos/ref_heracleion_museum.jpg} {at: The statues of Thonis-Heracleion}
+> WS | slow push | photo | neutral | | The submerged floor of a Roman bath at Baiae {src: build/photos/ref_baiae_underwater2.jpg}
 
 All of them are reminders that the Mediterranean, the sea at the heart of the ancient world, sits on a restless earth. Its coasts rise and sink. Its faults slip. Its waves can return.
 > EWS | slow push | still | dusk | | The Mediterranean coast at dusk seen from a high cliff, waves breaking far below, an ancient ruin on the headland {src: build/gen/s_med_coast.png}

@@ -25,4 +25,4 @@ But it had a hidden weakness. The concrete was not as strong as in Italy, and th
 
 Today Herod's breakwaters lie more than five metres under the water, where divers can swim along them.
 > WS | slow push | photo | neutral | | The ruins of the harbour of Caesarea Maritima today {src: build/photos/ref_caesarea.jpg} {LT: Caesarea Maritima | Israel, today}
-> WS | slow push | photo | neutral | | Underwater remains of the harbour of Caesarea {src: build/photos/ref_caesarea_underwater.jpg} {at: where divers}
+> WS | slow push | photo | neutral | | Stones of Herod's ruined harbour in the shallows at Caesarea {src: build/photos/ref_caesarea_underwater.jpg} {at: where divers}

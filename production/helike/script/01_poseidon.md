@@ -17,8 +17,8 @@ Poseidon ruled the sea, horses and earthquakes. The Greeks called him the Earth-
 > MS | slow push | photo | neutral | | Ancient bronze statue of a god with outstretched arm (Artemision Bronze) {src: build/photos/ref_artemision.jpg} {LT: Bronze god from Cape Artemision | Poseidon or Zeus, c. 460 BC}
 > WS | slow push | still | warm | | Pilgrims and traders with offerings crowding a sanctuary gate, stalls outside, 4th century BC {src: build/gen/s_pilgrims.png} {at: and Greeks travelled there}
 
-The city struck its own coins, with the head of Poseidon on one side and his trident on the other. Only a few have survived.
-> CU | slow push | detail | neutral | | crop=0.15,0.12,0.85,0.88 · closer view {src: build/photos/ref_helike_coin.jpg}
+The city struck its own coins. Only a few have survived.
+> MS | slow push | photo | neutral | | Silver coin attributed to Helike {src: build/photos/ref_helike_coin.jpg} {LT: Silver coin attributed to Helike | Bibliothèque nationale de France}
 
 Across the Aegean, the Ionian Greeks of Asia Minor also worshipped this Poseidon, at a sanctuary on Mount Mycale called the Panionion. Even there, the god was named after Helike.
 > MAP | static | vid | map | | Helike, the Aegean and Mount Mycale in Asia Minor {src: build/motion/g_aegean.mp4}

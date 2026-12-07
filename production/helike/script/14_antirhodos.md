@@ -5,7 +5,7 @@ Alexandria itself lost a part of its past to the sea. In the eastern harbour of 
 > EWS | slow push | still | gold | | A small paved island with a marble palace and a temple in the harbour of Ptolemaic Alexandria, the lighthouse of Pharos in the distance, 1st century BC {src: build/gen/s_antirhodos.png}
 
 The geographer Strabo described a royal house there in 27 BC. Its name meant "counter-Rhodes", a rival to the famous island of Rhodes.
-> MS | slow push | photo | neutral | | Old engraving of Strabo {src: build/photos/ref_strabo.jpg} {LT: Strabo | Greek geographer, 1st century BC}
+> MS | slow push | photo | neutral | | The known world according to Strabo, a later reconstruction {src: build/photos/ref_strabo2.jpg} {LT: The world of Strabo | Greek geographer, 1st century BC}
 
 The island probably sank in the fourth century AD, struck by earthquakes and by the tsunami of 365. Today it lies about five metres under the water, just off the seafront of modern Alexandria.
 > WS | slow push | photo | neutral | | The Eastern Harbour of Alexandria today {src: build/photos/ref_alex_harbour.jpg} {LT: The Eastern Harbour | Alexandria, today}

@@ -2,10 +2,9 @@
 
 At the southern tip of the Peloponnese, in the shallow water of Vatika Bay, lie the streets of a town that is around five thousand years old. It is often called the oldest submerged town known in the world. Its name is Pavlopetri.
 > MAP | static | vid | map | | Pavlopetri in Vatika Bay, southern Laconia {src: build/motion/g_pavlopetri.mp4}
-> WS | slow push | photo | neutral | | Underwater ruins of Pavlopetri {src: build/photos/ref_pavlopetri.jpg} {at: It is often called} {LT: Pavlopetri | Vatika Bay, Greece}
 
 A geologist first noticed walls under the water here in 1904. In 1967 the marine scientist Nicholas Flemming rediscovered the site, and the next year a team from Cambridge mapped it.
-> WS | slow push | photo | neutral | | Shallow clear water over the submerged walls at Pavlopetri, the islet behind {src: build/photos/ref_pavlopetri2.jpg} {STAMP: VATIKA BAY | 1967}
+> WS | slow push | photo | neutral | | Shallow clear water at Pounta, where Pavlopetri lies, Elafonisos behind {src: build/photos/ref_pavlopetri2.jpg} {STAMP: VATIKA BAY | 1967}
 
 When people lived here, the island of Elafonisos, across the water, was joined to the mainland. The traveller Pausanias knew it as a headland called the Donkey's Jaw. The land that linked it ran through Pavlopetri.
 > MAP | static | vid | map | | Vatika Bay then and now: the land bridge to Elafonisos {src: build/motion/g_elafonisos.mp4}
@@ -28,4 +27,4 @@ The team from the University of Nottingham worked with engineers from Australia,
 > WS | slow push | still | warm | | A small underwater survey robot gliding over stone walls on a sandy sea bed in clear water {src: build/gen/s_robot_survey.png}
 
 Today its greatest danger is not the sea, but boat anchors and souvenir hunters.
-> WS | slow push | photo | neutral | | Boats anchored in Vatika Bay near Elafonisos {src: build/photos/ref_elafonisos.jpg}
+> WS | slow push | photo | neutral | | The beach at Pounta, opposite Elafonisos {src: build/photos/ref_elafonisos.jpg}

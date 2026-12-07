@@ -25,4 +25,4 @@ In the harbour, the ten Spartan warships were dragged down with it.
 > WS | shake | still | night | | Greek triremes tossed and overturned by a huge wave in a harbour at night {src: build/gen/s_ships_wave.png}
 
 According to Diodorus, the same disaster struck Boura, on the hills above.
-> EWS | slow push | still | night | | A small Greek hill town on a ridge above a dark flooded plain at night, its houses in ruins, fires burning {src: build/gen/s_boura.png}
+> MAP | static | vid | map | | Boura, in the hills above Helike {src: build/motion/g_achaea.mp4}

@@ -1,7 +1,7 @@
 # CHAPTER 7: THE LEAGUE WITHOUT HELIKE
 
-Helike was gone, but the Achaeans were not. A century after the disaster, in 281 BC, four small cities of the coast came together to revive the Achaean League. Aigion, the city that had taken Helike's land, joined them soon after.
-> MAP | static | vid | map | | The revived Achaean League: Dyme, Patrae, Pharae, Tritaea, Aigion {src: build/motion/g_league.mp4}
+Helike was gone, but the Achaeans were not. A century after the disaster, in 281 BC, four small cities of western Achaea came together to revive the Achaean League. Aigion, the city that had taken Helike's land, joined them soon after.
+> MAP | static | vid | map | | The revived Achaean League: Dyme, Patrae, Tritaea, Aigion {src: build/motion/g_league.mp4}
 > WS | slow push | still | warm | | Delegates in Greek cloaks meeting in a stone council hall with columns, voting with pebbles, 3rd century BC {src: build/gen/s_council.png} {at: to revive the Achaean League}
 
 Under its leader Aratus, the League grew powerful. In 243 BC, in a daring night attack, Aratus captured Corinth and its great hilltop fortress, the Acrocorinth.

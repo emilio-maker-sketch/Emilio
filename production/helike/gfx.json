@@ -33,35 +33,55 @@
     "lon": 22.132,
     "lat": 38.222,
     "style": "major",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     -40,
+     -60
+    ]
    },
    {
     "text": "Corinth",
     "lon": 22.88,
     "lat": 37.906,
     "style": "minor",
-    "t": 0.55
+    "t": 0.55,
+    "off": [
+     -30,
+     50
+    ]
    },
    {
     "text": "Athens",
     "lon": 23.728,
     "lat": 37.984,
     "style": "minor",
-    "t": 0.8
+    "t": 0.8,
+    "off": [
+     40,
+     30
+    ]
    },
    {
     "text": "Sparta",
     "lon": 22.424,
     "lat": 37.082,
     "style": "minor",
-    "t": 1.05
+    "t": 1.05,
+    "off": [
+     40,
+     30
+    ]
    },
    {
     "text": "Thebes",
     "lon": 23.318,
     "lat": 38.321,
     "style": "minor",
-    "t": 1.3
+    "t": 1.3,
+    "off": [
+     40,
+     -50
+    ]
    }
   ],
   "basemap": "satellite"
@@ -100,21 +120,33 @@
     "lon": 22.132,
     "lat": 38.222,
     "style": "major",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     40,
+     40
+    ]
    },
    {
     "text": "Aigion",
     "lon": 22.081,
     "lat": 38.251,
     "style": "minor",
-    "t": 0.55
+    "t": 0.55,
+    "off": [
+     -40,
+     -60
+    ]
    },
    {
     "text": "Boura",
     "lon": 22.24,
     "lat": 38.15,
     "style": "minor",
-    "t": 0.8
+    "t": 0.8,
+    "off": [
+     -30,
+     50
+    ]
    },
    {
     "text": "Aigeira",
@@ -325,13 +357,6 @@
     "lat": 38.65,
     "style": "minor",
     "t": 0.55
-   },
-   {
-    "text": "Athens",
-    "lon": 23.728,
-    "lat": 37.984,
-    "style": "minor",
-    "t": 0.8
    }
   ],
   "basemap": "satellite"
@@ -384,7 +409,11 @@
     "lon": 23.2,
     "lat": 38.25,
     "style": "minor",
-    "t": 0.8
+    "t": 0.8,
+    "off": [
+     -40,
+     50
+    ]
    },
    {
     "text": "Helike",
@@ -409,20 +438,20 @@
   "bounds": [
    21.4,
    23.2,
-   37.85,
-   38.65
+   37.7,
+   38.75
   ],
   "cam": [
    {
     "t": 0,
     "lon": 22.299999999999997,
-    "lat": 38.25,
+    "lat": 38.225,
     "z": 1.0
    },
    {
     "t": 6,
     "lon": 22.299999999999997,
-    "lat": 38.25,
+    "lat": 38.225,
     "z": 1.08
    }
   ],
@@ -437,21 +466,33 @@
     "lon": 22.132,
     "lat": 38.222,
     "style": "major",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     40,
+     40
+    ]
    },
    {
     "text": "Aigion",
     "lon": 22.081,
     "lat": 38.251,
     "style": "minor",
-    "t": 0.55
+    "t": 0.55,
+    "off": [
+     -40,
+     -60
+    ]
    },
    {
     "text": "Corinth",
     "lon": 22.88,
     "lat": 37.906,
     "style": "minor",
-    "t": 0.8
+    "t": 0.8,
+    "off": [
+     -40,
+     -60
+    ]
    }
   ],
   "basemap": "satellite",
@@ -482,7 +523,7 @@
   ],
   "header": {
    "kicker": "THE HELIKE FAULT",
-   "title": "373 BC · 1817 · 1861 · 1888 · 1995",
+   "title": "373 BC \u00b7 1817 \u00b7 1861 \u00b7 1888 \u00b7 1995",
    "t": 0.0
   },
   "places": [
@@ -596,18 +637,33 @@
     "t": 0.55
    },
    {
+    "text": "Tritaea",
+    "lon": 21.687,
+    "lat": 37.959,
+    "style": "minor",
+    "t": 0.65
+   },
+   {
     "text": "Aigion",
     "lon": 22.081,
     "lat": 38.251,
     "style": "major",
-    "t": 0.8
+    "t": 0.8,
+    "off": [
+     30,
+     -60
+    ]
    },
    {
     "text": "Helike",
     "lon": 22.132,
     "lat": 38.222,
     "style": "minor",
-    "t": 1.05
+    "t": 1.05,
+    "off": [
+     40,
+     40
+    ]
    }
   ],
   "basemap": "satellite"
@@ -616,22 +672,22 @@
   "type": "map",
   "dur": 6,
   "bounds": [
-   20.8,
-   24.0,
-   36.4,
-   38.8
+   20.6,
+   24.4,
+   36.3,
+   39.4
   ],
   "cam": [
    {
     "t": 0,
-    "lon": 22.4,
-    "lat": 37.599999999999994,
+    "lon": 22.5,
+    "lat": 37.849999999999994,
     "z": 1.0
    },
    {
     "t": 6,
-    "lon": 22.4,
-    "lat": 37.599999999999994,
+    "lon": 22.5,
+    "lat": 37.849999999999994,
     "z": 1.08
    }
   ],
@@ -667,7 +723,11 @@
     "lon": 21.733,
     "lat": 38.25,
     "style": "minor",
-    "t": 1.05
+    "t": 1.05,
+    "off": [
+     -40,
+     -60
+    ]
    }
   ],
   "basemap": "satellite",
@@ -677,22 +737,22 @@
   "type": "map",
   "dur": 7,
   "bounds": [
-   10,
-   36,
-   29.5,
-   42.5
+   3,
+   43,
+   26.5,
+   46
   ],
   "cam": [
    {
     "t": 0,
     "lon": 23.0,
-    "lat": 36.0,
+    "lat": 36.25,
     "z": 1.0
    },
    {
     "t": 7,
     "lon": 23.0,
-    "lat": 36.0,
+    "lat": 36.25,
     "z": 1.08
    }
   ],
@@ -728,21 +788,22 @@
     "lon": 14.07,
     "lat": 40.82,
     "style": "minor",
-    "t": 1.05
+    "t": 1.05,
+    "off": [
+     40,
+     60
+    ]
    },
    {
     "text": "Thonis-Heracleion",
     "lon": 30.1,
     "lat": 31.33,
     "style": "minor",
-    "t": 1.3
-   },
-   {
-    "text": "Caesarea",
-    "lon": 34.892,
-    "lat": 32.5,
-    "style": "minor",
-    "t": 1.55
+    "t": 1.3,
+    "off": [
+     40,
+     30
+    ]
    },
    {
     "text": "Kekova",
@@ -756,7 +817,11 @@
     "lon": 34.935,
     "lat": 32.711,
     "style": "minor",
-    "t": 2.05
+    "t": 2.05,
+    "off": [
+     -40,
+     -60
+    ]
    }
   ],
   "basemap": "satellite"
@@ -852,28 +917,28 @@
    }
   ],
   "basemap": "satellite",
-  "zmax": 11
+  "zmax": 13
  },
  "nile": {
   "type": "map",
   "dur": 6,
   "bounds": [
-   29.6,
-   31.0,
-   30.7,
-   31.6
+   29.5,
+   31.1,
+   30.65,
+   31.75
   ],
   "cam": [
    {
     "t": 0,
     "lon": 30.3,
-    "lat": 31.15,
+    "lat": 31.2,
     "z": 1.0
    },
    {
     "t": 6,
     "lon": 30.3,
-    "lat": 31.15,
+    "lat": 31.2,
     "z": 1.08
    }
   ],
@@ -895,14 +960,22 @@
     "lon": 30.083,
     "lat": 31.3,
     "style": "minor",
-    "t": 0.55
+    "t": 0.55,
+    "off": [
+     -40,
+     40
+    ]
    },
    {
     "text": "Alexandria",
     "lon": 29.892,
     "lat": 31.198,
     "style": "minor",
-    "t": 0.8
+    "t": 0.8,
+    "off": [
+     -40,
+     -50
+    ]
    },
    {
     "text": "Naucratis",
@@ -962,14 +1035,22 @@
     "lon": 20.953,
     "lat": 32.707,
     "style": "minor",
-    "t": 0.8
+    "t": 0.8,
+    "off": [
+     -40,
+     40
+    ]
    },
    {
     "text": "Kourion",
     "lon": 32.888,
     "lat": 34.664,
     "style": "minor",
-    "t": 1.05
+    "t": 1.05,
+    "off": [
+     -40,
+     -60
+    ]
    }
   ],
   "basemap": "satellite",
@@ -1009,7 +1090,11 @@
     "lon": 29.886,
     "lat": 31.215,
     "style": "minor",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     40,
+     50
+    ]
    },
    {
     "text": "Antirhodos",
@@ -1021,7 +1106,7 @@
   ],
   "basemap": "satellite",
   "note": "Positions approximate",
-  "zmax": 14
+  "zmax": 13
  },
  "naples": {
   "type": "map",
@@ -1057,7 +1142,11 @@
     "lon": 14.07,
     "lat": 40.82,
     "style": "major",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     -40,
+     -40
+    ]
    },
    {
     "text": "Puteoli",
@@ -1071,7 +1160,11 @@
     "lon": 14.08,
     "lat": 40.78,
     "style": "minor",
-    "t": 0.8
+    "t": 0.8,
+    "off": [
+     -40,
+     50
+    ]
    },
    {
     "text": "Pompeii",
@@ -1088,22 +1181,22 @@
   "type": "map",
   "dur": 6,
   "bounds": [
-   12,
-   36.5,
-   29.5,
-   42
+   6,
+   42,
+   27,
+   46
   ],
   "cam": [
    {
     "t": 0,
-    "lon": 24.25,
-    "lat": 35.75,
+    "lon": 24.0,
+    "lat": 36.5,
     "z": 1.0
    },
    {
     "t": 6,
-    "lon": 24.25,
-    "lat": 35.75,
+    "lon": 24.0,
+    "lat": 36.5,
     "z": 1.08
    }
   ],
@@ -1118,14 +1211,22 @@
     "lon": 14.093,
     "lat": 40.844,
     "style": "minor",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     40,
+     50
+    ]
    },
    {
     "text": "Caesarea",
     "lon": 34.892,
     "lat": 32.5,
     "style": "major",
-    "t": 0.55
+    "t": 0.55,
+    "off": [
+     -40,
+     -50
+    ]
    }
   ],
   "basemap": "satellite",
@@ -1182,14 +1283,22 @@
     "lon": 29.878,
     "lat": 36.181,
     "style": "major",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     40,
+     40
+    ]
    },
    {
     "text": "Simena",
     "lon": 29.86,
     "lat": 36.19,
     "style": "minor",
-    "t": 0.55
+    "t": 0.55,
+    "off": [
+     -40,
+     -60
+    ]
    },
    {
     "text": "Myra",
@@ -1200,7 +1309,7 @@
    }
   ],
   "basemap": "satellite",
-  "zmax": 11
+  "zmax": 12
  },
  "crete": {
   "type": "map",
@@ -1243,7 +1352,11 @@
     "lon": 25.654,
     "lat": 35.178,
     "style": "minor",
-    "t": 0.55
+    "t": 0.55,
+    "off": [
+     -40,
+     40
+    ]
    }
   ],
   "basemap": "satellite"
@@ -1299,22 +1412,22 @@
   "type": "map",
   "dur": 6,
   "bounds": [
-   12,
-   36.5,
+   10,
+   38,
    29.5,
-   40
+   44
   ],
   "cam": [
    {
     "t": 0,
-    "lon": 24.25,
-    "lat": 34.75,
+    "lon": 24.0,
+    "lat": 36.75,
     "z": 1.0
    },
    {
     "t": 6,
-    "lon": 24.25,
-    "lat": 34.75,
+    "lon": 24.0,
+    "lat": 36.75,
     "z": 1.08
    }
   ],
@@ -1329,14 +1442,22 @@
     "lon": 14.995,
     "lat": 37.755,
     "style": "major",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     40,
+     50
+    ]
    },
    {
     "text": "Atlit Yam",
     "lon": 34.935,
     "lat": 32.711,
     "style": "major",
-    "t": 0.55
+    "t": 0.55,
+    "off": [
+     -40,
+     -50
+    ]
    }
   ],
   "basemap": "satellite",
@@ -1400,8 +1521,8 @@
   "type": "counter",
   "dur": 4.5,
   "value": 24000,
-  "fmt": "{n} m³",
-  "kicker": "Caesarea, 22–10 BC",
+  "fmt": "{n} m\u00b3",
+  "kicker": "Caesarea, 22\u201310 BC",
   "sub": "of volcanic ash shipped from Puteoli",
   "source": "Wikipedia, \"Caesarea Maritima\""
  },
