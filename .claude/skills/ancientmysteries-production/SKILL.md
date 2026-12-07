@@ -34,15 +34,20 @@ Fill in `production/PREPRO_TEMPLATE.md` as `production/<film>/PREPRO.md`:
 5. Plan the sound for each section: the music bed, where the score stops at impact, foley details and silences.
 6. Plan the grade for each section (calm, rupture, night, aftermath, present).
 
+## Stage 1b: pacing budget (before any generation)
+- Count the shot lines against the target of about 8–9 shots per minute of film. Run `tools/shotlist.py`, then `edit.py plan`, then `tools/paceview.py <chapters>`.
+- Add shots until no still is held longer than 8 s without a closer view.
+- Spend credits only after the count is right. Remember that about 40% of Soul Cinema stills fail review.
+
 ## Stage 2: assets
-- **Photos:** use `tools/autophoto.py` with a queries file, then contact sheets, then picks, then `tools/getpicks.py`.
+- **Photos:** `getpicks.py` downloads with curl at 1280 px. Check every downloaded file on a labelled sheet, because names lie (a racehorse called "Abu Qir Bay"). Then use `tools/autophoto.py` with a queries file, then contact sheets, then picks, then `tools/getpicks.py`.
   - Look at every candidate. Reject a picture when its title or content does not confirm the subject.
   - If no free photo exists, change the visual: use a map, a different real subject, or an honest reconstruction. Never relabel a different object.
 - **Reconstructions:** Soul Cinema stills (prompts carry the negative list from `QC_RULES.md`).
   - Review them on sheets, then animate only verified stills.
   - Check every clip in motion on frame strips for morphing, fake detail, modern objects and dragon prows.
   - Ships, statues of specific artefacts, and lettering fail often. Avoid them or prefer real photos.
-- **Maps:** render every map, then check its last frame at full size and run the label-collision check (`mapcast`, docgfx).
+- **Maps:** set each graphic's `dur` to its screen time (no slowed clips). Render every map, then check its last frame at full size and run the label-collision check (`mapcast`, docgfx).
   - Check: labels inside the frame, clear of the header, not overlapping; geography correct; borders marked approximate.
 - **Narration:** Kokoro, voice bm_lewis, speed 0.92. Once the script is approved, never regenerate it.
 

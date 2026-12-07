@@ -984,7 +984,7 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "Today we call it",
+  "at": "The sea may first",
   "crop": [
    0.15,
    0.1,
@@ -3536,19 +3536,17 @@
   "chapter": "12_heracleion",
   "para": 8,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "photo",
+  "size": "WS",
   "move": "slow push",
-  "grade": "ash",
+  "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.15,
-   0.2,
-   0.75,
-   0.75
+  "lt": [
+   "Abu Qir Bay",
+   "British chart, 1798"
   ],
-  "parent": "12-07-3",
-  "desc": "closer view"
+  "src": "build/photos/ref_aboukir1798.jpg",
+  "desc": "A chart of Abu Qir Bay at the mouth of the Nile, 1798"
  },
  {
   "id": "12-09-0",
@@ -4969,7 +4967,7 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "In the sixteenth century",
+  "at": "The town was sacked",
   "crop": [
    0.15,
    0.15,
