@@ -113,3 +113,5 @@ production/helike/build/photos/*.jpg
 production/helike/build/prep/
 production/helike/build/parts/
 production/helike/build/audio/
+production/helike/build/full.mp4
+production/helike/build/full_check/
