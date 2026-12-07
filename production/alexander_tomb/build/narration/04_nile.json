@@ -1,0 +1,195 @@
+{
+ "id": "04_nile",
+ "title": "CHAPTER 4: WAR ON THE NILE",
+ "paras": [
+  {
+   "wav": "build/narration/04_nile/00.wav",
+   "dur": 14.006,
+   "sentences": [
+    {
+     "text": "Perdiccas brought the royal family with him: Alexander's half-brother, and Alexander's infant son, born after his father's death.",
+     "start": 0.0,
+     "end": 8.486
+    },
+    {
+     "text": "With them at his side, he could claim he was fighting for the true kings against a rebel.",
+     "start": 8.866,
+     "end": 14.006
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_nile/01.wav",
+   "dur": 9.064,
+   "sentences": [
+    {
+     "text": "But Egypt is a hard country to invade.",
+     "start": 0.0,
+     "end": 2.926
+    },
+    {
+     "text": "Its border is desert, and its heart is the Nile, a river wide enough to stop an army.",
+     "start": 3.306,
+     "end": 9.064
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_nile/02.wav",
+   "dur": 22.566,
+   "sentences": [
+    {
+     "text": "Perdiccas attacked a fortified post near the river and was driven back after a day of fighting.",
+     "start": 0.0,
+     "end": 6.301
+    },
+    {
+     "text": "Then he tried a different place.",
+     "start": 6.681,
+     "end": 8.463
+    },
+    {
+     "text": "He marched at night to a point opposite Memphis, the ancient capital of Egypt, where the Nile divides around an island large enough to hold his whole army.",
+     "start": 8.843,
+     "end": 18.993
+    },
+    {
+     "text": "If he could get his men onto that island, he could cross.",
+     "start": 19.373,
+     "end": 22.566
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_nile/03.wav",
+   "dur": 5.169,
+   "sentences": [
+    {
+     "text": "The soldiers began to wade into the river.",
+     "start": 0.0,
+     "end": 2.717
+    },
+    {
+     "text": "The water came up to their chins.",
+     "start": 3.097,
+     "end": 5.169
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_nile/04.wav",
+   "dur": 23.446,
+   "sentences": [
+    {
+     "text": "What happened in that crossing was a disaster.",
+     "start": 0.0,
+     "end": 2.774
+    },
+    {
+     "text": "The first men reached the island safely.",
+     "start": 3.154,
+     "end": 5.833
+    },
+    {
+     "text": "Then, Diodorus says, for no visible reason, the river became much deeper.",
+     "start": 6.213,
+     "end": 11.35
+    },
+    {
+     "text": "The men behind them went under the water and could not save themselves.",
+     "start": 11.73,
+     "end": 16.283
+    },
+    {
+     "text": "Many were swept away by the current.",
+     "start": 16.663,
+     "end": 18.875
+    },
+    {
+     "text": "Those who tried to swim back were taken by the crocodiles of the Nile.",
+     "start": 19.255,
+     "end": 23.446
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_nile/05.wav",
+   "dur": 5.671,
+   "sentences": [
+    {
+     "text": "Perdiccas lost a large part of his army in a single day, without ever reaching Ptolemy.",
+     "start": 0.0,
+     "end": 5.671
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_nile/06.wav",
+   "dur": 11.252,
+   "sentences": [
+    {
+     "text": "His own officers had had enough.",
+     "start": 0.0,
+     "end": 2.214
+    },
+    {
+     "text": "That night, a group of them went into his tent and killed him.",
+     "start": 2.594,
+     "end": 6.371
+    },
+    {
+     "text": "Strabo says he was run through by the long spears of his own soldiers.",
+     "start": 6.751,
+     "end": 11.252
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_nile/07.wav",
+   "dur": 16.651,
+   "sentences": [
+    {
+     "text": "The war for Alexander's body had cost the regent of the empire his life.",
+     "start": 0.0,
+     "end": 5.109
+    },
+    {
+     "text": "And the winner was the man who now held that body.",
+     "start": 5.489,
+     "end": 8.483
+    },
+    {
+     "text": "When the army of Perdiccas came over to his side, Ptolemy was in a position to be offered the regency of the whole empire.",
+     "start": 8.863,
+     "end": 16.651
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_nile/08.wav",
+   "dur": 10.008,
+   "sentences": [
+    {
+     "text": "He turned it down.",
+     "start": 0.0,
+     "end": 1.276
+    },
+    {
+     "text": "He did not want the whole world.",
+     "start": 1.656,
+     "end": 3.657
+    },
+    {
+     "text": "He wanted Egypt, and he wanted it forever.",
+     "start": 4.037,
+     "end": 6.83
+    },
+    {
+     "text": "And for that, he already had everything he needed.",
+     "start": 7.21,
+     "end": 10.008
+    }
+   ]
+  }
+ ]
+}

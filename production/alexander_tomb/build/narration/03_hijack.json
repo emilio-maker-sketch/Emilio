@@ -1,0 +1,160 @@
+{
+ "id": "03_hijack",
+ "title": "CHAPTER 3: THE HIJACKING",
+ "paras": [
+  {
+   "wav": "build/narration/03_hijack/00.wav",
+   "dur": 5.59,
+   "sentences": [
+    {
+     "text": "Two years had passed since Alexander's death, and the empire was already falling apart.",
+     "start": 0.0,
+     "end": 5.59
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hijack/01.wav",
+   "dur": 18.504,
+   "sentences": [
+    {
+     "text": "Perdiccas, the regent, wanted to hold it together under his own control.",
+     "start": 0.0,
+     "end": 4.477
+    },
+    {
+     "text": "Ptolemy, in Egypt, wanted to be left alone.",
+     "start": 4.857,
+     "end": 8.048
+    },
+    {
+     "text": "He had taken over the treasury, hired soldiers, and was ruling the country as if it were his own kingdom.",
+     "start": 8.428,
+     "end": 15.03
+    },
+    {
+     "text": "Perdiccas did not trust him, and Ptolemy knew it.",
+     "start": 15.41,
+     "end": 18.504
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hijack/02.wav",
+   "dur": 2.037,
+   "sentences": [
+    {
+     "text": "Then Ptolemy made his move.",
+     "start": 0.0,
+     "end": 2.037
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hijack/03.wav",
+   "dur": 6.462,
+   "sentences": [
+    {
+     "text": "As the funeral carriage came down through Syria, Ptolemy marched out of Egypt to meet it, with an army.",
+     "start": 0.0,
+     "end": 6.462
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hijack/04.wav",
+   "dur": 26.141,
+   "sentences": [
+    {
+     "text": "What happened next depends on whom you read.",
+     "start": 0.0,
+     "end": 2.835
+    },
+    {
+     "text": "Diodorus makes it sound like an act of respect.",
+     "start": 3.215,
+     "end": 6.944
+    },
+    {
+     "text": "Ptolemy, he says, went to honour Alexander, received the body, and decided not to send it on to the oracle of Ammon, but to bury it in the city that Alexander had founded himself.",
+     "start": 7.324,
+     "end": 18.902
+    },
+    {
+     "text": "Pausanias says that Ptolemy persuaded the Macedonians escorting the body to hand it over to him.",
+     "start": 19.282,
+     "end": 26.141
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hijack/05.wav",
+   "dur": 15.528,
+   "sentences": [
+    {
+     "text": "The geographer Strabo, writing about three hundred years later, does not bother with the polite version.",
+     "start": 0.0,
+     "end": 6.234
+    },
+    {
+     "text": "Ptolemy, he says, forestalled Perdiccas by taking the body away from him, moved by greed and by the desire to make Egypt his own.",
+     "start": 6.614,
+     "end": 15.528
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hijack/06.wav",
+   "dur": 14.779,
+   "sentences": [
+    {
+     "text": "However it was done, the result was the same.",
+     "start": 0.0,
+     "end": 2.918
+    },
+    {
+     "text": "The body of Alexander the Great, the golden carriage and the sixty-four mules turned south, and crossed into Egypt.",
+     "start": 3.298,
+     "end": 10.622
+    },
+    {
+     "text": "Ptolemy now held the most powerful symbol in the Greek world.",
+     "start": 11.002,
+     "end": 14.779
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hijack/07.wav",
+   "dur": 10.724,
+   "sentences": [
+    {
+     "text": "For Perdiccas, this was more than an insult.",
+     "start": 0.0,
+     "end": 2.914
+    },
+    {
+     "text": "It was a challenge to his right to rule.",
+     "start": 3.294,
+     "end": 5.725
+    },
+    {
+     "text": "The regent who could not even bury his own king was not much of a regent.",
+     "start": 6.105,
+     "end": 10.724
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hijack/08.wav",
+   "dur": 3.079,
+   "sentences": [
+    {
+     "text": "So he gathered his army, and he marched on Egypt.",
+     "start": 0.0,
+     "end": 3.079
+    }
+   ]
+  }
+ ]
+}

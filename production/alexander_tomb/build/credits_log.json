@@ -1,1 +1,19 @@
-{"budget": {"higgsfield": 60, "vidiq": 0, "note": "No per-film cap set by the owner yet; 60 Higgsfield is the per-day limit and the Helike cap. Helike used 59.46 on 7 Dec, so no Higgsfield spend before 8 Dec."}, "spend": []}
+{
+ "budget": {
+  "higgsfield": 100,
+  "vidiq": 0,
+  "note": "Owner set ~100 Higgsfield credits for this film and allowed spending from 7 Dec (msg 7 Dec)."
+ },
+ "spend": [
+  {
+   "provider": "higgsfield",
+   "what": "68 soul_cinematic stills (1.5k) at 0.12",
+   "credits": 8.16
+  },
+  {
+   "provider": "higgsfield",
+   "what": "14 clips minimax-2.3 768p 6s at 6",
+   "credits": 84
+  }
+ ]
+}

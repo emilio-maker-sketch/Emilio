@@ -1,0 +1,274 @@
+[
+ {
+  "name": "x_dig_trench",
+  "prompt": "Night archaeological excavation trench in a city park, massive pale limestone foundation blocks exposed, work lights, wet earth, water pumps hoses, measuring tapes, palm trees silhouetted, documentary photograph style, no people, no text"
+ },
+ {
+  "name": "x_tunnel",
+  "prompt": "A dark narrow ancient stone tunnel opening at the bottom of an excavation pit, rough limestone walls, torchlight beam, dust in the air, eerie, documentary style, no people, no text"
+ },
+ {
+  "name": "x_blocks_cu",
+  "prompt": "Extreme close-up of huge worn ancient limestone ashlar blocks in an excavation, chisel marks, damp, soft work light, shallow depth of field, no text"
+ },
+ {
+  "name": "c_gold_coffin",
+  "prompt": "A coffin of hammered gold in a dim chamber, its lid being lowered by two Macedonian attendants in tunics, lamplight, gold reflections, purple cloth, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_spices",
+  "prompt": "Hands of an embalmer pouring dark aromatic spices and resins from a bronze bowl into a gold coffin lined with linen, lamplight, close-up, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_purple_robe",
+  "prompt": "A gold-embroidered purple robe laid over a closed gold coffin, a Macedonian helmet, a sword and a spear laid beside it, temple-like chamber, lamplight, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_carriage_wide",
+  "prompt": "A magnificent golden funeral carriage like a small temple on wheels, golden Ionic columns, a vaulted gold roof covered with jewelled scales, golden Victory statues at the corners, pulled by many mules in teams on a dusty plain in Mesopotamia, soldiers escorting, dust, golden hour, wide shot, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_carriage_side",
+  "prompt": "Side view of a golden funeral carriage with gold Ionic colonnade and a golden net hung with painted panels, large bells on tassels, slowly rolling on a dirt road, Macedonian soldiers walking beside, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_mule_bell",
+  "prompt": "Close-up of a strong mule wearing a gilded crown, a golden bell hanging by its cheek and a collar set with precious stones, harness straps, dust, warm sunlight, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_mules_teams",
+  "prompt": "Many mules harnessed four abreast pulling long wooden poles, seen from behind, a golden vehicle ahead, dusty road, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_crowd_gate",
+  "prompt": "Crowds of ancient Near Eastern townspeople pouring out of a mud-brick city gate to watch a golden funeral procession pass, Mesopotamia, dust, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_roadmenders",
+  "prompt": "Ancient workmen with picks and baskets levelling and repairing a dirt road ahead of a procession, Macedonian engineer directing, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "b_babylon_night",
+  "prompt": "The great palace of Babylon at night, mud-brick walls, glazed brick friezes of lions, torches, Euphrates beyond, wide establishing shot, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "b_deathbed",
+  "prompt": "A dim palace chamber in Babylon, a young clean-shaven Macedonian king lying ill on a bed, his generals in tunics and cloaks standing around in silence, oil lamps, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "b_soldiers_file",
+  "prompt": "Macedonian soldiers filing slowly past a royal bed in a torchlit palace hall, grief on their faces, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "b_ring",
+  "prompt": "Close-up of a gold signet ring being passed between two hands in a dim chamber, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "b_generals",
+  "prompt": "Six Macedonian generals in cloaks arguing around a table with a map in a Babylonian palace hall, torchlight, tension, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "b_siwa",
+  "prompt": "The oasis of Siwa in the Western Desert, palm groves, a salt lake and a rocky hill with an ancient temple on top, golden light, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "b_sandstorm",
+  "prompt": "A small column of Macedonian soldiers and camels marching through a desert sandstorm, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "h_army_road",
+  "prompt": "A Macedonian army with long sarissa pikes and small round shields drawn up across a road in the hills of Syria, cavalry on the flanks, dust, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "h_ptolemy",
+  "prompt": "A Macedonian general in his forties in a bronze cuirass and purple cloak on horseback, watching from a hill, determined, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "h_turn_south",
+  "prompt": "A golden funeral carriage turning off the road and heading south, escorted by cavalry, desert edge, long shadows, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "h_tent_night",
+  "prompt": "A Macedonian commander's tent at night in a military camp beside a river, shadows of armed men on the canvas, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "n_nile_wide",
+  "prompt": "The Nile at Memphis, a wide brown river with an island, palm trees, an army camp on the far bank, dawn haze, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "n_wading",
+  "prompt": "Macedonian soldiers wading chest-deep across a wide brown river in a long line, holding pikes and shields above their heads, elephants upstream, dramatic, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "n_croc",
+  "prompt": "A Nile crocodile's eye and snout breaking the surface of brown water, close-up, ripples, no text"
+ },
+ {
+  "name": "n_swept",
+  "prompt": "Soldiers being swept away by a strong river current, struggling, splashes, wide brown river, dusk, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "a_alex_aerial",
+  "prompt": "Aerial view of ancient Alexandria in the 3rd century BC, the royal quarter of palaces and colonnades along the Great Harbour, the tall Pharos lighthouse on its island, straight grid streets, golden hour, no domes, no minarets, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "a_pharos",
+  "prompt": "The Pharos lighthouse of Alexandria, a tall three-tiered white stone tower with a fire at the top, harbour, 3rd century BC, no domes, no minarets, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "a_sema_vault",
+  "prompt": "A dark underground burial vault of white stone with a coffin on a plinth lit by a single shaft of light, offerings of flowers, Ptolemaic period, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "a_glass_coffin",
+  "prompt": "A translucent glass or alabaster coffin glowing softly in a dark stone vault, the shrouded outline of a body inside, lamplight, eerie, Ptolemaic period, no text"
+ },
+ {
+  "name": "a_gold_pry",
+  "prompt": "Close-up of hands prying sheets of gold off a coffin with a chisel in a dark vault, torchlight, theft, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "r_crown",
+  "prompt": "A Roman ruler's hand placing a golden laurel crown on the shrouded head of an ancient mummified body in a coffin, flowers scattered, lamplight, close-up, cinematic film still, realistic, historically accurate, Roman period 1st century, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "r_touch",
+  "prompt": "A Roman man's fingers gently touching the nose of an ancient mummified face, dust and a tiny fragment falling, extreme close-up, lamplight, cinematic film still, realistic, historically accurate, Roman period 1st century, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "r_breastplate",
+  "prompt": "Hands lifting an ornate ancient bronze and gold breastplate out of a coffin in a dark vault, cinematic film still, realistic, historically accurate, Roman period 1st century, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "r_doors",
+  "prompt": "Massive bronze-clad doors of a stone tomb being pushed shut by Roman soldiers, torchlight, dust, cinematic film still, realistic, historically accurate, Roman period 1st century, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "r_empty_vault",
+  "prompt": "An empty dark stone vault, a bare stone plinth, dust in a shaft of light, abandonment, ancient, no text"
+ },
+ {
+  "name": "c_gold_coffin2",
+  "prompt": "A rectangular chest-shaped coffin of hammered gold with a fitted gold lid, no handles, resting on a stone plinth in a dim lamplit chamber, purple cloth beneath, no people, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_purple_robe2",
+  "prompt": "A gold-embroidered purple robe draped over a rectangular hammered-gold chest coffin with no handles, a bronze Macedonian helmet and a sword laid beside it, lamplight, no people, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_mules_teams2",
+  "prompt": "Rear view of many mules in harness pulling a golden funeral carriage along an ancient dirt track across a flat plain, dust, no vehicles, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_crowd_gate2",
+  "prompt": "Crowds of ancient townspeople in simple wool tunics and cloaks outside the mud-brick gate of an ancient Mesopotamian city, watching something pass, dust, golden light, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "c_roadmenders2",
+  "prompt": "Ancient labourers in plain wool tunics, bareheaded, with wooden mattocks and woven baskets levelling a dirt track, no hats, no modern clothing, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "b_soldiers_file2",
+  "prompt": "Grieving Macedonian soldiers in tunics with bowed heads filing slowly through a dim torchlit palace hall, solemn faces, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "b_generals2",
+  "prompt": "Bearded Macedonian generals in wool cloaks and bronze cuirasses, bareheaded, in tense discussion in a torchlit palace hall with glazed brick walls, no helmets, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "b_sandstorm2",
+  "prompt": "A distant column of ancient soldiers in tunics and cloaks with camels marching through a desert sandstorm, silhouettes in orange dust, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "h_turn_south2",
+  "prompt": "A golden funeral carriage like a small temple on wheels with golden Ionic columns and a jewelled vaulted gold roof, escorted by Macedonian cavalry along a dirt track at the edge of the desert, long shadows, no paved road, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "h_tent_night2",
+  "prompt": "A large military commander's tent at night in an ancient camp beside a river, campfires, shadows of men with spears on the lit canvas, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "m_memphis",
+  "prompt": "The ancient city of Memphis in Egypt beside the Nile, white walls, Egyptian temple pylons and obelisks, palm groves, pyramids on the desert horizon, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "m_barge",
+  "prompt": "A golden coffin carried on a decorated barge down the Nile, Egyptian priests in white linen and Greek soldiers aboard, palm trees, 3rd century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "a_library",
+  "prompt": "Scholars in Greek himatia reading papyrus scrolls in a colonnaded hall lined with wooden shelves of scrolls, warm light, Library of Alexandria, 3rd century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "a_royal_street",
+  "prompt": "A broad colonnaded street in Hellenistic Alexandria with Greek and Egyptian people, white stone buildings, 3rd century BC, no domes, no minarets, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "a_mausoleum",
+  "prompt": "A monumental Hellenistic royal mausoleum of white limestone with a stepped pyramidal roof inside a walled garden enclosure in a palace quarter by the sea, 3rd century BC, no domes, no minarets, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "g_ptolemy_throne",
+  "prompt": "A Ptolemaic king wearing a white diadem and a Greek royal robe on a throne in a dim columned hall, courtiers whispering, 1st century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "cl_window",
+  "prompt": "A young Ptolemaic queen with a royal diadem and Greek melon hairstyle at a palace window overlooking the harbour of Alexandria at dusk, 1st century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "r_caesar_harbour",
+  "prompt": "A Roman general in a red cloak standing on a quay looking at a tall white lighthouse across the harbour of Alexandria, Roman soldiers, 48 BC, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "r_augustus_vault",
+  "prompt": "A young Roman ruler in a toga with a laurel wreath standing over an open coffin in a lamplit stone vault, Alexandrian officials watching, 30 BC, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "r_caligula",
+  "prompt": "A young Roman emperor in a purple cloak wearing an ornate gilded Greek breastplate, standing arrogantly in a marble palace hall, 1st century AD, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s_severus_books",
+  "prompt": "Roman soldiers carrying armfuls of papyrus scrolls out of the gate of an Egyptian temple, around AD 200, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s_caracalla",
+  "prompt": "A Roman emperor with a short curly beard and a scowl laying a purple cloak and jewelled rings on a closed stone tomb, AD 215, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s_fire_quarter",
+  "prompt": "A burning palace district of an ancient Mediterranean city at night, collapsed colonnades, smoke and embers, 3rd century AD, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s_toppled",
+  "prompt": "A toppled marble statue lying in a ruined temple courtyard, dust, broken columns, late antiquity, no text, no modern objects"
+ },
+ {
+  "name": "s_preacher",
+  "prompt": "An early Christian preacher in a plain robe speaking to a crowd in a basilica lit by oil lamps, late 4th century AD, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "e_carriage_sunset",
+  "prompt": "A golden funeral carriage silhouetted tiny on an endless plain at sunset, a line of mules and soldiers, vast sky, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "a_glass_coffin2",
+  "prompt": "A rectangular coffin of translucent alabaster with straight sides and a flat lid on a stone plinth in a dark vault, the shrouded outline of a body faintly visible through it, warm lamplight, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "a_gold_pry2",
+  "prompt": "Close-up of a thief's hands with an iron chisel prying a sheet of hammered gold from the flat side of a rectangular gold coffin, torchlight, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "a_alex_aerial2",
+  "prompt": "Aerial view of ancient Alexandria at golden hour, straight grid streets of flat-roofed and gabled Greek stone buildings, colonnaded palaces along a curved harbour, a long causeway to an island, absolutely no domes, no minarets, no towers, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "r_breastplate2",
+  "prompt": "A hand lifting an ancient Greek bronze muscle cuirass with gilded decoration out of an open stone coffin in a dark vault, torchlight, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "r_doors2",
+  "prompt": "Two massive plain bronze doors set in a white limestone wall swinging shut on a dark tomb chamber, the strip of light narrowing, dust in the air, no people, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ }
+]

@@ -1,0 +1,243 @@
+{
+ "id": "02_carriage",
+ "title": "CHAPTER 2: THE GOLDEN CARRIAGE",
+ "paras": [
+  {
+   "wav": "build/narration/02_carriage/00.wav",
+   "dur": 12.369,
+   "sentences": [
+    {
+     "text": "The task was given to an officer named Arrhidaeus, not the king's half-brother but a different man with the same name.",
+     "start": 0.0,
+     "end": 7.376
+    },
+    {
+     "text": "His orders were to prepare the body and to build the vehicle that would carry it.",
+     "start": 7.756,
+     "end": 12.369
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/01.wav",
+   "dur": 1.843,
+   "sentences": [
+    {
+     "text": "It took him nearly two years.",
+     "start": 0.0,
+     "end": 1.843
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/02.wav",
+   "dur": 10.469,
+   "sentences": [
+    {
+     "text": "What he built was described in detail by the historian Diodorus, who drew on writers who had seen it, and it was unlike anything the ancient world had known.",
+     "start": 0.0,
+     "end": 10.469
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/03.wav",
+   "dur": 16.824,
+   "sentences": [
+    {
+     "text": "First, a coffin of hammered gold, made to fit the body.",
+     "start": 0.0,
+     "end": 3.508
+    },
+    {
+     "text": "The space around the body was packed with spices, to keep it sweet-smelling and to stop it decaying.",
+     "start": 3.888,
+     "end": 10.09
+    },
+    {
+     "text": "Over the coffin lay a purple robe embroidered with gold, and beside it, Alexander's weapons.",
+     "start": 10.47,
+     "end": 16.824
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/04.wav",
+   "dur": 38.676,
+   "sentences": [
+    {
+     "text": "Then the carriage itself.",
+     "start": 0.0,
+     "end": 1.604
+    },
+    {
+     "text": "Its roof was a vault of gold, covered in overlapping scales set with precious stones.",
+     "start": 1.984,
+     "end": 7.623
+    },
+    {
+     "text": "At each corner stood a golden figure of Victory, holding a trophy.",
+     "start": 8.003,
+     "end": 12.255
+    },
+    {
+     "text": "The vault rested on a colonnade of gold, with Ionic capitals.",
+     "start": 12.635,
+     "end": 16.926
+    },
+    {
+     "text": "Between the columns hung a golden net, made of cords as thick as a finger, and from it hung four long painted panels.",
+     "start": 17.306,
+     "end": 25.339
+    },
+    {
+     "text": "On the first, Alexander sat in a chariot, holding a sceptre, surrounded by his guards.",
+     "start": 25.719,
+     "end": 31.793
+    },
+    {
+     "text": "Along the edges hung tassels with large bells, so that anyone approaching could hear it from far away.",
+     "start": 32.173,
+     "end": 38.676
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/05.wav",
+   "dur": 3.419,
+   "sentences": [
+    {
+     "text": "It was, in effect, a golden temple on wheels.",
+     "start": 0.0,
+     "end": 3.419
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/06.wav",
+   "dur": 20.957,
+   "sentences": [
+    {
+     "text": "The carriage was so heavy that it needed sixty-four mules to pull it.",
+     "start": 0.0,
+     "end": 4.151
+    },
+    {
+     "text": "They were harnessed in teams of four, to four separate poles, and they were chosen for their strength and their size.",
+     "start": 4.531,
+     "end": 11.576
+    },
+    {
+     "text": "Each mule wore a gilded crown.",
+     "start": 11.956,
+     "end": 14.096
+    },
+    {
+     "text": "A golden bell hung by each of its cheeks.",
+     "start": 14.476,
+     "end": 17.147
+    },
+    {
+     "text": "Around its neck was a collar set with precious stones.",
+     "start": 17.527,
+     "end": 20.957
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/07.wav",
+   "dur": 13.005,
+   "sentences": [
+    {
+     "text": "The axles had a special bearing, so that the chamber would not be shaken on rough ground.",
+     "start": 0.0,
+     "end": 5.192
+    },
+    {
+     "text": "And ahead of the procession went a crowd of road-menders and engineers, rebuilding the road so that the carriage could pass.",
+     "start": 5.572,
+     "end": 13.005
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/08.wav",
+   "dur": 17.088,
+   "sentences": [
+    {
+     "text": "Diodorus says it was more magnificent to see than to describe.",
+     "start": 0.0,
+     "end": 4.674
+    },
+    {
+     "text": "And the people of the empire came to see it.",
+     "start": 5.054,
+     "end": 7.576
+    },
+    {
+     "text": "From every city it approached, he writes, the whole population went out to meet it, and when it left, they followed it out again, unable to stop looking.",
+     "start": 7.956,
+     "end": 17.088
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/09.wav",
+   "dur": 14.717,
+   "sentences": [
+    {
+     "text": "Imagine the sound of it coming over the plain.",
+     "start": 0.0,
+     "end": 3.092
+    },
+    {
+     "text": "The bells of sixty-four mules, ringing together.",
+     "start": 3.472,
+     "end": 6.446
+    },
+    {
+     "text": "The gold catching the sun.",
+     "start": 6.826,
+     "end": 8.595
+    },
+    {
+     "text": "The soldiers marching beside it.",
+     "start": 8.975,
+     "end": 11.352
+    },
+    {
+     "text": "A dead king, crossing the empire he had built.",
+     "start": 11.732,
+     "end": 14.717
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/10.wav",
+   "dur": 11.035,
+   "sentences": [
+    {
+     "text": "Sometime around the year 321 before Christ, the procession finally left Babylon.",
+     "start": 0.0,
+     "end": 6.689
+    },
+    {
+     "text": "It headed north-west along the Euphrates, towards Syria.",
+     "start": 7.069,
+     "end": 11.035
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_carriage/11.wav",
+   "dur": 3.533,
+   "sentences": [
+    {
+     "text": "But somewhere on that road, the funeral turned into a robbery.",
+     "start": 0.0,
+     "end": 3.533
+    }
+   ]
+  }
+ ]
+}

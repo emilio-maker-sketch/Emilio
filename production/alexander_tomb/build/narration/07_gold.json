@@ -1,0 +1,148 @@
+{
+ "id": "07_gold",
+ "title": "CHAPTER 7: THE STOLEN GOLD",
+ "paras": [
+  {
+   "wav": "build/narration/07_gold/00.wav",
+   "dur": 17.796,
+   "sentences": [
+    {
+     "text": "The dynasty that Ptolemy founded ruled Egypt for almost three hundred years.",
+     "start": 0.0,
+     "end": 5.206
+    },
+    {
+     "text": "In that time it grew rich, then weak, then vicious.",
+     "start": 5.586,
+     "end": 9.045
+    },
+    {
+     "text": "Brothers fought brothers.",
+     "start": 9.425,
+     "end": 10.924
+    },
+    {
+     "text": "Queens murdered their children.",
+     "start": 11.304,
+     "end": 13.299
+    },
+    {
+     "text": "Kings were driven out by mobs and brought back by foreign armies.",
+     "start": 13.679,
+     "end": 17.796
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_gold/01.wav",
+   "dur": 8.327,
+   "sentences": [
+    {
+     "text": "And at some point in that long decline, one of those kings looked at the gold around Alexander's body, and decided he needed it more.",
+     "start": 0.0,
+     "end": 8.327
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_gold/02.wav",
+   "dur": 14.108,
+   "sentences": [
+    {
+     "text": "Strabo tells us that the body still lay in Alexandria in his own day, but not in the same coffin.",
+     "start": 0.0,
+     "end": 6.332
+    },
+    {
+     "text": "The coffin in which Ptolemy had laid it was made of gold.",
+     "start": 6.712,
+     "end": 10.434
+    },
+    {
+     "text": "The one there now, Strabo says, is made of glass.",
+     "start": 10.814,
+     "end": 14.108
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_gold/03.wav",
+   "dur": 18.306,
+   "sentences": [
+    {
+     "text": "The gold one, he writes, was plundered by a Ptolemy whom the people called by two nicknames: Kokkes, and Pareisaktos, which means the intruder.",
+     "start": 0.0,
+     "end": 9.712
+    },
+    {
+     "text": "A king who came over from Syria to seize the throne, and was immediately driven out again, so that his plunder did him no good at all.",
+     "start": 10.092,
+     "end": 18.306
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_gold/04.wav",
+   "dur": 18.038,
+   "sentences": [
+    {
+     "text": "Strabo never gives this king his number, and historians still argue about which Ptolemy it was.",
+     "start": 0.0,
+     "end": 6.229
+    },
+    {
+     "text": "But the picture is clear enough.",
+     "start": 6.609,
+     "end": 8.618
+    },
+    {
+     "text": "A member of the same family that had stolen the body two hundred years earlier, stripping the gold from the corpse of the man who had given them their crown.",
+     "start": 8.998,
+     "end": 18.038
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_gold/05.wav",
+   "dur": 21.213,
+   "sentences": [
+    {
+     "text": "The word Strabo uses for the new coffin is the Greek word for glass, or for something clear like crystal.",
+     "start": 0.0,
+     "end": 6.726
+    },
+    {
+     "text": "Some scholars think it means a coffin of transparent glass.",
+     "start": 7.106,
+     "end": 10.834
+    },
+    {
+     "text": "Others think it means alabaster.",
+     "start": 11.214,
+     "end": 13.297
+    },
+    {
+     "text": "Either way, the effect is haunting.",
+     "start": 13.677,
+     "end": 15.848
+    },
+    {
+     "text": "For the first time, anyone standing at the tomb could see the dead king inside.",
+     "start": 16.228,
+     "end": 21.213
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_gold/06.wav",
+   "dur": 4.319,
+   "sentences": [
+    {
+     "text": "And soon, a new kind of visitor was coming to Alexandria to look.",
+     "start": 0.0,
+     "end": 4.319
+    }
+   ]
+  }
+ ]
+}

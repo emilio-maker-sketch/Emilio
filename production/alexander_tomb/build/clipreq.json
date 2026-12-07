@@ -1,0 +1,58 @@
+[
+ {
+  "name": "v_dig",
+  "src": "x_dig_trench"
+ },
+ {
+  "name": "v_tunnel",
+  "src": "x_tunnel"
+ },
+ {
+  "name": "v_spices",
+  "src": "c_spices"
+ },
+ {
+  "name": "v_carriage",
+  "src": "c_carriage_wide"
+ },
+ {
+  "name": "v_mule",
+  "src": "c_mule_bell"
+ },
+ {
+  "name": "v_army",
+  "src": "h_army_road"
+ },
+ {
+  "name": "v_wading",
+  "src": "n_wading"
+ },
+ {
+  "name": "v_croc",
+  "src": "n_croc"
+ },
+ {
+  "name": "v_crown",
+  "src": "r_crown"
+ },
+ {
+  "name": "v_touch",
+  "src": "r_touch"
+ },
+ {
+  "name": "v_vault",
+  "src": "r_empty_vault"
+ },
+ {
+  "name": "v_babylon",
+  "src": "b_babylon_night"
+ },
+ {
+  "name": "v_fire",
+  "src": "s_fire_quarter"
+ },
+ {
+  "name": "v_sunset",
+  "src": "e_carriage_sunset"
+ }
+]

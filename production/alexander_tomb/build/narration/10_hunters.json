@@ -1,0 +1,300 @@
+{
+ "id": "10_hunters",
+ "title": "CHAPTER 10: THE HUNTERS",
+ "paras": [
+  {
+   "wav": "build/narration/10_hunters/00.wav",
+   "dur": 3.465,
+   "sentences": [
+    {
+     "text": "For more than a thousand years after that, almost nothing.",
+     "start": 0.0,
+     "end": 3.465
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/01.wav",
+   "dur": 19.258,
+   "sentences": [
+    {
+     "text": "Alexandria shrank.",
+     "start": 0.0,
+     "end": 1.542
+    },
+    {
+     "text": "The great royal quarter disappeared under new streets and new houses, and much of the ancient city sank beneath the sea and the rising ground.",
+     "start": 1.922,
+     "end": 11.197
+    },
+    {
+     "text": "But the memory of Alexander never left it entirely.",
+     "start": 11.577,
+     "end": 15.341
+    },
+    {
+     "text": "And in 1798, the tomb seemed to come back.",
+     "start": 15.721,
+     "end": 19.258
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/02.wav",
+   "dur": 26.065,
+   "sentences": [
+    {
+     "text": "That summer, Napoleon Bonaparte invaded Egypt.",
+     "start": 0.0,
+     "end": 3.686
+    },
+    {
+     "text": "With his army came a team of scholars, and in Alexandria they found something extraordinary.",
+     "start": 4.066,
+     "end": 9.941
+    },
+    {
+     "text": "In the courtyard of an old mosque, the Attarine Mosque, stood a gigantic stone coffin of dark green stone, covered inside and out with hieroglyphs.",
+     "start": 10.321,
+     "end": 20.975
+    },
+    {
+     "text": "It weighed around seven tonnes, and it was being used as a basin for washing.",
+     "start": 21.355,
+     "end": 26.065
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/03.wav",
+   "dur": 16.794,
+   "sentences": [
+    {
+     "text": "When the French were defeated, the British took the coffin as a prize of war, together with another stone the French had found, the Rosetta Stone.",
+     "start": 0.0,
+     "end": 8.95
+    },
+    {
+     "text": "And the people of Alexandria told the British something remarkable.",
+     "start": 9.33,
+     "end": 13.493
+    },
+    {
+     "text": "This, they said, was the tomb of Alexander.",
+     "start": 13.873,
+     "end": 16.794
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/04.wav",
+   "dur": 13.849,
+   "sentences": [
+    {
+     "text": "An English scholar, Edward Daniel Clarke, was so convinced that in 1805 he published a whole book about it, called The Tomb of Alexander.",
+     "start": 0.0,
+     "end": 9.607
+    },
+    {
+     "text": "The coffin was shipped to London and placed in the British Museum.",
+     "start": 9.987,
+     "end": 13.849
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/05.wav",
+   "dur": 22.716,
+   "sentences": [
+    {
+     "text": "There was one problem.",
+     "start": 0.0,
+     "end": 1.355
+    },
+    {
+     "text": "No one could yet read hieroglyphs.",
+     "start": 1.735,
+     "end": 4.035
+    },
+    {
+     "text": "When the code was finally broken, with the help of the Rosetta Stone, the coffin's inscriptions were read at last.",
+     "start": 4.415,
+     "end": 11.572
+    },
+    {
+     "text": "They did not name Alexander.",
+     "start": 11.952,
+     "end": 14.002
+    },
+    {
+     "text": "They named Nectanebo the Second, the last native pharaoh of Egypt, who had fled the country before he could ever be buried in it.",
+     "start": 14.382,
+     "end": 22.716
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/06.wav",
+   "dur": 4.754,
+   "sentences": [
+    {
+     "text": "The coffin had never held Alexander.",
+     "start": 0.0,
+     "end": 2.703
+    },
+    {
+     "text": "But the hunt had begun.",
+     "start": 3.083,
+     "end": 4.754
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/07.wav",
+   "dur": 22.794,
+   "sentences": [
+    {
+     "text": "In 1866, an Egyptian astronomer named Mahmoud el-Falaki was asked to map the ancient city for a biography of Julius Caesar being written by the French emperor, Napoleon the Third.",
+     "start": 0.0,
+     "end": 13.762
+    },
+    {
+     "text": "He dug trenches across modern Alexandria and traced the lines of the ancient streets, giving every later searcher a map to work from.",
+     "start": 14.142,
+     "end": 22.794
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/08.wav",
+   "dur": 34.231,
+   "sentences": [
+    {
+     "text": "In the nineteenth century, many searchers became convinced the tomb lay beneath another mosque in Alexandria, the Nabi Daniel Mosque, which stands on one of the city's main ancient streets.",
+     "start": 0.0,
+     "end": 12.139
+    },
+    {
+     "text": "There is a story that in 1879, workers repairing the basement broke into an underground vault, and saw ancient stonework inside, before the entrance was walled up again.",
+     "start": 12.519,
+     "end": 24.558
+    },
+    {
+     "text": "In 1888 the great excavator Heinrich Schliemann, the man who had dug up Troy, asked to excavate there.",
+     "start": 24.938,
+     "end": 32.706
+    },
+    {
+     "text": "He was refused.",
+     "start": 33.086,
+     "end": 34.231
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/09.wav",
+   "dur": 30.72,
+   "sentences": [
+    {
+     "text": "In 1907, in a Christian cemetery in the east of the city, workers found a small chamber built of huge, polished blocks of alabaster.",
+     "start": 0.0,
+     "end": 9.536
+    },
+    {
+     "text": "It was the entrance hall of a grand Macedonian-style tomb, and nothing else of it survived.",
+     "start": 9.916,
+     "end": 15.856
+    },
+    {
+     "text": "Decades later, the Italian archaeologist Achille Adriani suggested that it might have been part of the original tomb of Alexander.",
+     "start": 16.236,
+     "end": 25.254
+    },
+    {
+     "text": "It has never been proved, and the chamber stands today, empty, in the cemetery.",
+     "start": 25.634,
+     "end": 30.72
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/10.wav",
+   "dur": 15.248,
+   "sentences": [
+    {
+     "text": "In the twentieth century, a waiter at a Greek restaurant in Alexandria, an amateur named Stelios Koumoutsos, spent decades and more than a hundred unauthorised digs looking for the tomb under the city.",
+     "start": 0.0,
+     "end": 13.586
+    },
+    {
+     "text": "He never found it.",
+     "start": 13.966,
+     "end": 15.248
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/11.wav",
+   "dur": 25.986,
+   "sentences": [
+    {
+     "text": "In 1995, a Greek archaeologist announced that she had found the tomb far out in the desert, at Siwa, near the oracle Alexander had visited.",
+     "start": 0.0,
+     "end": 10.281
+    },
+    {
+     "text": "Experts who went to see it rejected the claim.",
+     "start": 10.661,
+     "end": 13.591
+    },
+    {
+     "text": "In 2014, a vast tomb was uncovered at Amphipolis, in northern Greece, and for a few weeks the world wondered whether it might be Alexander's.",
+     "start": 13.971,
+     "end": 24.637
+    },
+    {
+     "text": "It was not.",
+     "start": 25.017,
+     "end": 25.986
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/12.wav",
+   "dur": 20.261,
+   "sentences": [
+    {
+     "text": "Some researchers have gone further still.",
+     "start": 0.0,
+     "end": 2.372
+    },
+    {
+     "text": "The British writer Andrew Chugg has argued that a body taken from Alexandria to Venice in the year 828, and worshipped there for twelve centuries as the body of Saint Mark, could in fact be Alexander's.",
+     "start": 2.752,
+     "end": 17.594
+    },
+    {
+     "text": "It is a theory, and only a theory.",
+     "start": 17.974,
+     "end": 20.261
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_hunters/13.wav",
+   "dur": 6.107,
+   "sentences": [
+    {
+     "text": "Again and again, the tomb of Alexander was found.",
+     "start": 0.0,
+     "end": 3.469
+    },
+    {
+     "text": "And again and again, it was not him.",
+     "start": 3.849,
+     "end": 6.107
+    }
+   ]
+  }
+ ]
+}

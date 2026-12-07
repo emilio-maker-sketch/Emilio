@@ -1,0 +1,283 @@
+{
+ "id": "01_babylon",
+ "title": "CHAPTER 1: THE KING IS DEAD",
+ "paras": [
+  {
+   "wav": "build/narration/01_babylon/00.wav",
+   "dur": 8.568,
+   "sentences": [
+    {
+     "text": "In June of the year 323 before Christ, in the city of Babylon, Alexander of Macedon lay dying.",
+     "start": 0.0,
+     "end": 8.568
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/01.wav",
+   "dur": 21.497,
+   "sentences": [
+    {
+     "text": "He was thirty-two years old.",
+     "start": 0.0,
+     "end": 1.9
+    },
+    {
+     "text": "In little more than ten years he had marched from the small kingdom of Macedonia, in the north of Greece, across the Persian Empire to Egypt, to the deserts of Iran, and to the rivers of India.",
+     "start": 2.28,
+     "end": 14.869
+    },
+    {
+     "text": "He had never lost a major battle.",
+     "start": 15.249,
+     "end": 17.536
+    },
+    {
+     "text": "He ruled more of the known world than any king before him.",
+     "start": 17.916,
+     "end": 21.497
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/02.wav",
+   "dur": 6.192,
+   "sentences": [
+    {
+     "text": "And now, after days of fever, in the palace of the old kings of Babylon, he could no longer speak.",
+     "start": 0.0,
+     "end": 6.192
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/03.wav",
+   "dur": 11.385,
+   "sentences": [
+    {
+     "text": "His generals came to his bedside.",
+     "start": 0.0,
+     "end": 2.336
+    },
+    {
+     "text": "His soldiers filed past him one by one, and he could only move his eyes to greet them.",
+     "start": 2.716,
+     "end": 8.234
+    },
+    {
+     "text": "Then, in the second week of June, he died.",
+     "start": 8.614,
+     "end": 11.385
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/04.wav",
+   "dur": 19.419,
+   "sentences": [
+    {
+     "text": "He left no clear plan for what would come next.",
+     "start": 0.0,
+     "end": 2.977
+    },
+    {
+     "text": "His wife Roxane was pregnant.",
+     "start": 3.357,
+     "end": 5.738
+    },
+    {
+     "text": "His half-brother Arrhidaeus was considered unfit to rule alone.",
+     "start": 6.118,
+     "end": 10.627
+    },
+    {
+     "text": "Around the dead king stood his generals, the hardest and most ambitious men in the world, and each of them was already calculating.",
+     "start": 11.007,
+     "end": 19.419
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/05.wav",
+   "dur": 14.559,
+   "sentences": [
+    {
+     "text": "One of them was Perdiccas, the senior commander, who held the dying king's ring.",
+     "start": 0.0,
+     "end": 5.155
+    },
+    {
+     "text": "Another was Ptolemy, one of Alexander's oldest friends, who had grown up with him in Macedonia and followed him all the way to India.",
+     "start": 5.535,
+     "end": 14.559
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/06.wav",
+   "dur": 13.42,
+   "sentences": [
+    {
+     "text": "The generals agreed, for the moment, to share the empire.",
+     "start": 0.0,
+     "end": 3.567
+    },
+    {
+     "text": "Perdiccas would act as regent.",
+     "start": 3.947,
+     "end": 6.16
+    },
+    {
+     "text": "The others would govern the provinces.",
+     "start": 6.54,
+     "end": 8.766
+    },
+    {
+     "text": "Ptolemy asked for one of the richest of them all.",
+     "start": 9.146,
+     "end": 12.195
+    },
+    {
+     "text": "Egypt.",
+     "start": 12.575,
+     "end": 13.42
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/07.wav",
+   "dur": 6.601,
+   "sentences": [
+    {
+     "text": "But there was one more thing to decide, and it was not a small one.",
+     "start": 0.0,
+     "end": 3.855
+    },
+    {
+     "text": "What should be done with the body of the king?",
+     "start": 4.235,
+     "end": 6.601
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/08.wav",
+   "dur": 30.735,
+   "sentences": [
+    {
+     "text": "Egypt had a special place in Alexander's story.",
+     "start": 0.0,
+     "end": 3.21
+    },
+    {
+     "text": "He had arrived there in the year 332 before Christ, and the Egyptians, who had suffered under Persian rule, welcomed him as a liberator.",
+     "start": 3.59,
+     "end": 13.459
+    },
+    {
+     "text": "He was accepted as their pharaoh.",
+     "start": 13.839,
+     "end": 16.026
+    },
+    {
+     "text": "Then he did something that astonished his own officers.",
+     "start": 16.406,
+     "end": 19.799
+    },
+    {
+     "text": "He left his army and marched for days across the Western Desert, through a sandstorm, to a remote oasis called Siwa, to consult the oracle of the god Ammon.",
+     "start": 20.179,
+     "end": 30.735
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/09.wav",
+   "dur": 20.874,
+   "sentences": [
+    {
+     "text": "What the priests told him in private, he never revealed.",
+     "start": 0.0,
+     "end": 3.344
+    },
+    {
+     "text": "But from that moment on, Alexander let himself be called the son of Ammon.",
+     "start": 3.724,
+     "end": 8.273
+    },
+    {
+     "text": "His coins later showed him wearing the curling horns of the god.",
+     "start": 8.653,
+     "end": 12.691
+    },
+    {
+     "text": "It is one reason why some ancient writers believed he wanted to be buried there, in the desert, with his divine father.",
+     "start": 13.071,
+     "end": 20.874
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/10.wav",
+   "dur": 17.151,
+   "sentences": [
+    {
+     "text": "In the ancient world, a royal funeral was not only grief.",
+     "start": 0.0,
+     "end": 3.813
+    },
+    {
+     "text": "It was politics.",
+     "start": 4.193,
+     "end": 5.518
+    },
+    {
+     "text": "The man who buried a king was seen as his heir.",
+     "start": 5.898,
+     "end": 8.892
+    },
+    {
+     "text": "And Alexander was no ordinary king.",
+     "start": 9.272,
+     "end": 12.001
+    },
+    {
+     "text": "Whoever held his body held something sacred, and something enormously useful.",
+     "start": 12.381,
+     "end": 17.151
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_babylon/11.wav",
+   "dur": 27.94,
+   "sentences": [
+    {
+     "text": "Where the body was supposed to go is still argued about.",
+     "start": 0.0,
+     "end": 3.503
+    },
+    {
+     "text": "The historian Diodorus says it was meant to travel to Ammon, in the Egyptian desert.",
+     "start": 3.883,
+     "end": 9.744
+    },
+    {
+     "text": "Pausanias, writing centuries later, says it was meant for Aegae, the old royal burial ground of the kings of Macedon.",
+     "start": 10.124,
+     "end": 18.605
+    },
+    {
+     "text": "Either way, it would have to make a journey of well over a thousand kilometres.",
+     "start": 18.985,
+     "end": 23.706
+    },
+    {
+     "text": "And before it could go anywhere, it needed a carriage worthy of it.",
+     "start": 24.086,
+     "end": 27.94
+    }
+   ]
+  }
+ ]
+}

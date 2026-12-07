@@ -1,0 +1,220 @@
+{
+ "id": "00_cold_open",
+ "title": "COLD OPEN",
+ "paras": [
+  {
+   "wav": "build/narration/00_cold_open/00.wav",
+   "dur": 23.283,
+   "sentences": [
+    {
+     "text": "Under a public garden in the middle of Alexandria, an archaeologist has spent almost twenty years digging for one man.",
+     "start": 0.0,
+     "end": 7.173
+    },
+    {
+     "text": "In November 2026, her team reached the foundations of an enormous building.",
+     "start": 7.553,
+     "end": 13.839
+    },
+    {
+     "text": "Massive limestone blocks, laid in a square about forty metres across, sealed inside a wall.",
+     "start": 14.219,
+     "end": 20.581
+    },
+    {
+     "text": "And running away beneath it, a tunnel.",
+     "start": 20.961,
+     "end": 23.283
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/01.wav",
+   "dur": 19.418,
+   "sentences": [
+    {
+     "text": "She believes it is the tomb of Alexander the Great.",
+     "start": 0.0,
+     "end": 3.377
+    },
+    {
+     "text": "Egypt's own experts are more careful.",
+     "start": 3.757,
+     "end": 6.263
+    },
+    {
+     "text": "They call it a possible royal tomb, and nothing more.",
+     "start": 6.643,
+     "end": 9.901
+    },
+    {
+     "text": "Because Alexander's tomb has been lost for more than fifteen hundred years.",
+     "start": 10.281,
+     "end": 14.953
+    },
+    {
+     "text": "And the story of how it was lost is stranger than any legend.",
+     "start": 15.333,
+     "end": 19.418
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/02.wav",
+   "dur": 18.366,
+   "sentences": [
+    {
+     "text": "When Alexander died, his body did not go quietly to its grave.",
+     "start": 0.0,
+     "end": 4.363
+    },
+    {
+     "text": "It was sealed in a coffin of hammered gold, packed in spices, and placed inside a golden temple on wheels, pulled by sixty-four mules wearing golden bells.",
+     "start": 4.743,
+     "end": 15.297
+    },
+    {
+     "text": "Whole cities came out to watch it pass.",
+     "start": 15.677,
+     "end": 18.366
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/03.wav",
+   "dur": 18.761,
+   "sentences": [
+    {
+     "text": "Then it was hijacked.",
+     "start": 0.0,
+     "end": 1.52
+    },
+    {
+     "text": "One of Alexander's own generals met the funeral with an army, and carried the body off to Egypt.",
+     "start": 1.901,
+     "end": 7.96
+    },
+    {
+     "text": "The regent of the empire marched after him to take it back, and lost his army in the Nile, to the current and to the crocodiles.",
+     "start": 8.34,
+     "end": 16.452
+    },
+    {
+     "text": "His own officers killed him.",
+     "start": 16.832,
+     "end": 18.761
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/04.wav",
+   "dur": 25.645,
+   "sentences": [
+    {
+     "text": "For more than five hundred years after that, the body lay on display in Alexandria.",
+     "start": 0.0,
+     "end": 5.388
+    },
+    {
+     "text": "Kings stripped the gold from its coffin.",
+     "start": 5.768,
+     "end": 8.095
+    },
+    {
+     "text": "Roman rulers came to look at its face.",
+     "start": 8.475,
+     "end": 10.926
+    },
+    {
+     "text": "One placed a golden crown on it, reached out to touch it, and a piece of the nose broke off.",
+     "start": 11.306,
+     "end": 17.295
+    },
+    {
+     "text": "Another took the armour from the coffin, and wore it.",
+     "start": 17.675,
+     "end": 20.708
+    },
+    {
+     "text": "A third locked the doors, so that no one would ever see Alexander again.",
+     "start": 21.088,
+     "end": 25.645
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/05.wav",
+   "dur": 11.845,
+   "sentences": [
+    {
+     "text": "And then the tomb vanished.",
+     "start": 0.0,
+     "end": 1.596
+    },
+    {
+     "text": "Within two centuries, a preacher could stand in front of his congregation and ask: tell me, where is the tomb of Alexander?",
+     "start": 1.976,
+     "end": 9.884
+    },
+    {
+     "text": "And no one could answer.",
+     "start": 10.264,
+     "end": 11.845
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/06.wav",
+   "dur": 10.789,
+   "sentences": [
+    {
+     "text": "Since then, it has been claimed again and again.",
+     "start": 0.0,
+     "end": 3.1
+    },
+    {
+     "text": "In a mosque, in the desert, in Greece, even in a cathedral in Venice.",
+     "start": 3.48,
+     "end": 8.173
+    },
+    {
+     "text": "None of them has ever been proved.",
+     "start": 8.553,
+     "end": 10.789
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/07.wav",
+   "dur": 10.623,
+   "sentences": [
+    {
+     "text": "So what really happened to the body of Alexander the Great?",
+     "start": 0.0,
+     "end": 3.628
+    },
+    {
+     "text": "Who took it, who robbed it, who lost it?",
+     "start": 4.008,
+     "end": 6.512
+    },
+    {
+     "text": "And is it lying, at last, under a garden in Alexandria?",
+     "start": 6.892,
+     "end": 10.623
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/08.wav",
+   "dur": 3.56,
+   "sentences": [
+    {
+     "text": "This is the story of the most fought-over corpse in history.",
+     "start": 0.0,
+     "end": 3.56
+    }
+   ]
+  }
+ ]
+}

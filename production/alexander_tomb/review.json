@@ -1,1 +1,458 @@
-{}
+{
+ "x_dig_trench": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "x_tunnel": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "x_blocks_cu": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "c_spices": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec. lamp pops in during first 1.2 s: use from 1.2 s",
+  "trim_in": 1.2
+ },
+ "c_carriage_wide": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "c_carriage_side": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "c_mule_bell": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "b_babylon_night": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "b_deathbed": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "b_ring": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "b_siwa": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "h_army_road": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "h_ptolemy": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "n_nile_wide": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "n_wading": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "n_croc": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "n_swept": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "a_sema_vault": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "r_crown": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "r_touch": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "r_empty_vault": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "c_purple_robe2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; crop off sword hilt",
+  "crop": [
+   0,
+   0,
+   1,
+   0.82
+  ]
+ },
+ "c_gold_coffin": {
+  "status": "REJECTED",
+  "note": "odd pointed hat"
+ },
+ "c_purple_robe": {
+  "status": "REJECTED",
+  "note": "modern casket handles"
+ },
+ "c_mules_teams": {
+  "status": "REJECTED",
+  "note": "modern truck"
+ },
+ "c_crowd_gate": {
+  "status": "REJECTED",
+  "note": "medieval Arab clothing"
+ },
+ "c_roadmenders": {
+  "status": "REJECTED",
+  "note": "modern clothes"
+ },
+ "b_soldiers_file": {
+  "status": "REJECTED",
+  "note": "smiling, wrong mood"
+ },
+ "b_generals": {
+  "status": "REJECTED",
+  "note": "medieval helmets"
+ },
+ "b_sandstorm": {
+  "status": "REJECTED",
+  "note": "modern clothing"
+ },
+ "h_turn_south": {
+  "status": "REJECTED",
+  "note": "asphalt road, different carriage"
+ },
+ "h_tent_night": {
+  "status": "REJECTED",
+  "note": "chainmail (anachronistic)"
+ },
+ "a_alex_aerial": {
+  "status": "REJECTED",
+  "note": "dome"
+ },
+ "a_pharos": {
+  "status": "REJECTED",
+  "note": "single-tier modern tower"
+ },
+ "a_glass_coffin": {
+  "status": "REJECTED",
+  "note": "shapeless blob"
+ },
+ "a_gold_pry": {
+  "status": "REJECTED",
+  "note": "unreadable"
+ },
+ "r_breastplate": {
+  "status": "REJECTED",
+  "note": "looks like a vessel"
+ },
+ "r_doors": {
+  "status": "REJECTED",
+  "note": "medieval panels"
+ },
+ "c_gold_coffin2": {
+  "status": "REJECTED",
+  "note": "modern casket shape"
+ },
+ "c_mules_teams2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "c_crowd_gate2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "c_roadmenders2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "b_generals2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "h_tent_night2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "b_soldiers_file2": {
+  "status": "REJECTED",
+  "note": "modern bucket hat"
+ },
+ "b_sandstorm2": {
+  "status": "REJECTED",
+  "note": "empty orange frame"
+ },
+ "h_turn_south2": {
+  "status": "REJECTED",
+  "note": "carriage design inconsistent with c_carriage_wide"
+ },
+ "m_memphis": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "m_barge": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "cl_window": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "a_library": {
+  "status": "REJECTED",
+  "note": "medieval turbans and crowns"
+ },
+ "a_royal_street": {
+  "status": "REJECTED",
+  "note": "modern tower"
+ },
+ "a_mausoleum": {
+  "status": "REJECTED",
+  "note": "domes; too speculative"
+ },
+ "g_ptolemy_throne": {
+  "status": "REJECTED",
+  "note": "Arab headwrap, not a diadem"
+ },
+ "r_caesar_harbour": {
+  "status": "REJECTED",
+  "note": "modern lighthouse and flag"
+ },
+ "r_augustus_vault": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "r_caligula": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s_severus_books": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s_fire_quarter": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s_toppled": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s_preacher": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "e_carriage_sunset": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s_caracalla": {
+  "status": "REJECTED",
+  "note": "emperor lying on tomb, odd pose"
+ },
+ "a_gold_pry2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "a_alex_aerial2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "r_doors2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "a_glass_coffin2": {
+  "status": "REJECTED",
+  "note": "a hand reaching up inside: reads as horror"
+ },
+ "r_breastplate2": {
+  "status": "REJECTED",
+  "note": "too dark to read"
+ },
+ "ref_alex_harbour": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description (verified for Helike, reused)"
+ },
+ "ref_ammianus_ms": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description (verified for Helike, reused)",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ "ref_augustus": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec (verified for Helike, reused)",
+  "focus": [
+   0.45,
+   0.25
+  ]
+ },
+ "ref_caesar_bust": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec (verified for Helike, reused)",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ "ref_caesarion": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description (verified for Helike, reused)",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ "ref_caligula": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description (verified for Helike, reused)",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ "ref_cleopatra": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description (verified for Helike, reused)",
+  "focus": [
+   0.55,
+   0.35
+  ]
+ },
+ "ref_qaitbay": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec (verified for Helike, reused)",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ "ref_rosetta": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec (verified for Helike, reused)",
+  "focus": [
+   0.5,
+   0.45
+  ]
+ },
+ "ref_serapeum": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec (verified for Helike, reused)"
+ },
+ "ref_severus": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec (verified for Helike, reused)",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ "ref_strabo": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description (verified for Helike, reused)",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ "ref_strabo2": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description (verified for Helike, reused)",
+  "focus": [
+   0.5,
+   0.28
+  ]
+ },
+ "ref_canopic": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description (verified for Helike, reused)",
+  "focus": [
+   0.5,
+   0.55
+  ]
+ },
+ "s_365_ship_roof": {
+  "status": "VERIFIED",
+  "note": "Soul Cinema still, checked by eye on sheets 6-7 Dec (anachronisms, hands, ships, lettering); rejects moved to build/gen/rejected (verified for Helike, reused)"
+ },
+ "s_alex_divers": {
+  "status": "VERIFIED",
+  "note": "Soul Cinema still, checked by eye on sheets 6-7 Dec (anachronisms, hands, ships, lettering); rejects moved to build/gen/rejected (verified for Helike, reused)"
+ },
+ "s_365_recede": {
+  "status": "VERIFIED",
+  "note": "Soul Cinema still, checked by eye on sheets 6-7 Dec (anachronisms, hands, ships, lettering); rejects moved to build/gen/rejected (verified for Helike, reused)"
+ },
+ "c_365_wave": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion on frame strips 7 Dec (no morphing, no modern objects) (verified for Helike, reused)"
+ },
+ "g_365": {
+  "status": "VERIFIED",
+  "note": "map/graphic: end frame checked at full size, label-box check clean, coordinates from coords.json (verified for Helike, reused)"
+ },
+ "g_alexandria": {
+  "status": "VERIFIED",
+  "note": "map/graphic: end frame checked at full size, label-box check clean, coordinates from coords.json (verified for Helike, reused)"
+ },
+ "c_dig": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec. near-static, fine"
+ },
+ "c_tunnel": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec."
+ },
+ "c_mule": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec."
+ },
+ "c_army": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec."
+ },
+ "c_wading": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec."
+ },
+ "c_croc": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec."
+ },
+ "c_carriage": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec. a modern flag appears at 3.4 s: use 0-3.2 s only",
+  "trim_out": 3.2
+ },
+ "c_crown": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec."
+ },
+ "c_touch": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec."
+ },
+ "c_vault": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec."
+ },
+ "c_babylon": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec."
+ },
+ "c_fire": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec."
+ }
+}

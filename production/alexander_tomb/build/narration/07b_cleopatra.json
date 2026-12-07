@@ -1,0 +1,153 @@
+{
+ "id": "07b_cleopatra",
+ "title": "CHAPTER 7B: THE LAST OF THE PTOLEMIES",
+ "paras": [
+  {
+   "wav": "build/narration/07b_cleopatra/00.wav",
+   "dur": 11.703,
+   "sentences": [
+    {
+     "text": "The last ruler of Ptolemy's dynasty was its most famous.",
+     "start": 0.0,
+     "end": 3.91
+    },
+    {
+     "text": "Cleopatra the Seventh came to the throne in the year 51 before Christ, at the age of about eighteen.",
+     "start": 4.29,
+     "end": 11.703
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07b_cleopatra/01.wav",
+   "dur": 21.351,
+   "sentences": [
+    {
+     "text": "She was a Macedonian Greek, like Alexander, a descendant of the general who had stolen his body.",
+     "start": 0.0,
+     "end": 6.611
+    },
+    {
+     "text": "But unlike every Ptolemy before her, she learned to speak Egyptian.",
+     "start": 6.991,
+     "end": 11.174
+    },
+    {
+     "text": "She presented herself to her people as a living goddess.",
+     "start": 11.554,
+     "end": 15.077
+    },
+    {
+     "text": "And she grew up in a palace a short walk from the tomb of the man who had made her family kings.",
+     "start": 15.457,
+     "end": 21.351
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07b_cleopatra/02.wav",
+   "dur": 21.088,
+   "sentences": [
+    {
+     "text": "Her dynasty owed everything to Alexander.",
+     "start": 0.0,
+     "end": 2.87
+    },
+    {
+     "text": "Its kings had put his face on their coins, wearing the horns of the god Ammon and the scalp of an elephant.",
+     "start": 3.25,
+     "end": 10.055
+    },
+    {
+     "text": "They had called themselves his heirs.",
+     "start": 10.435,
+     "end": 12.43
+    },
+    {
+     "text": "They had held his body for almost three hundred years, and for almost three hundred years it had been their proof that they had the right to rule.",
+     "start": 12.81,
+     "end": 21.088
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07b_cleopatra/03.wav",
+   "dur": 12.446,
+   "sentences": [
+    {
+     "text": "But by Cleopatra's time, the real power in the Mediterranean was Rome.",
+     "start": 0.0,
+     "end": 4.884
+    },
+    {
+     "text": "To keep her kingdom, she needed Roman protectors.",
+     "start": 5.264,
+     "end": 8.503
+    },
+    {
+     "text": "First Julius Caesar.",
+     "start": 8.883,
+     "end": 10.466
+    },
+    {
+     "text": "Then Mark Antony.",
+     "start": 10.846,
+     "end": 12.446
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07b_cleopatra/04.wav",
+   "dur": 26.577,
+   "sentences": [
+    {
+     "text": "When Antony and Cleopatra were defeated by Octavian at the sea battle of Actium, in the year 31 before Christ, they fled back to Alexandria.",
+     "start": 0.0,
+     "end": 10.791
+    },
+    {
+     "text": "A year later, as Octavian's army closed in, Antony killed himself.",
+     "start": 11.171,
+     "end": 16.028
+    },
+    {
+     "text": "Cleopatra died soon after, by her own hand, in her mausoleum near the royal palaces.",
+     "start": 16.408,
+     "end": 22.782
+    },
+    {
+     "text": "The ancient writers say she was buried beside Antony.",
+     "start": 23.163,
+     "end": 26.577
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07b_cleopatra/05.wav",
+   "dur": 2.644,
+   "sentences": [
+    {
+     "text": "Her tomb, too, has never been found.",
+     "start": 0.0,
+     "end": 2.644
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07b_cleopatra/06.wav",
+   "dur": 13.976,
+   "sentences": [
+    {
+     "text": "Alexander's body had come to Egypt as the prize of a Macedonian general.",
+     "start": 0.0,
+     "end": 5.46
+    },
+    {
+     "text": "Now Egypt itself was the prize, and the man who had won it was standing in Alexandria, asking to see the founder of the city.",
+     "start": 5.84,
+     "end": 13.976
+    }
+   ]
+  }
+ ]
+}

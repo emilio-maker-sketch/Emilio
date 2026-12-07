@@ -1,1 +1,123 @@
-{}
+{
+ "365": {
+  "type": "map",
+  "dur": 11,
+  "bounds": [
+   12,
+   36,
+   29.5,
+   40
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 24.0,
+    "lat": 34.75,
+    "z": 1.0
+   },
+   {
+    "t": 11.0,
+    "lon": 24.0,
+    "lat": 34.75,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "21 JULY, AD 365",
+   "title": "THE GREAT WAVE",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Alexandria",
+    "lon": 29.892,
+    "lat": 31.198,
+    "style": "major",
+    "t": 0.3
+   },
+   {
+    "text": "Cyrene",
+    "lon": 21.863,
+    "lat": 32.822,
+    "style": "minor",
+    "t": 0.55
+   },
+   {
+    "text": "Ptolemais",
+    "lon": 20.953,
+    "lat": 32.707,
+    "style": "minor",
+    "t": 0.8,
+    "off": [
+     -40,
+     40
+    ]
+   },
+   {
+    "text": "Kourion",
+    "lon": 32.888,
+    "lat": 34.664,
+    "style": "minor",
+    "t": 1.05,
+    "off": [
+     -40,
+     -60
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Epicentre near Crete"
+ },
+ "alexandria": {
+  "type": "map",
+  "dur": 9,
+  "bounds": [
+   29.86,
+   29.93,
+   31.19,
+   31.225
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 29.895,
+    "lat": 31.207500000000003,
+    "z": 1.0
+   },
+   {
+    "t": 9.0,
+    "lon": 29.895,
+    "lat": 31.207500000000003,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "ALEXANDRIA",
+   "title": "THE GREAT HARBOUR",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Pharos",
+    "lon": 29.886,
+    "lat": 31.215,
+    "style": "minor",
+    "t": 0.3,
+    "off": [
+     40,
+     50
+    ]
+   },
+   {
+    "text": "Antirhodos",
+    "lon": 29.894,
+    "lat": 31.206,
+    "style": "major",
+    "t": 0.55
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Positions approximate",
+  "zmax": 13
+ }
+}

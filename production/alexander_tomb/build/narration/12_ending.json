@@ -1,0 +1,148 @@
+{
+ "id": "12_ending",
+ "title": "CHAPTER 12: WHERE IS ALEXANDER?",
+ "paras": [
+  {
+   "wav": "build/narration/12_ending/00.wav",
+   "dur": 1.707,
+   "sentences": [
+    {
+     "text": "So where is Alexander?",
+     "start": 0.0,
+     "end": 1.707
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_ending/01.wav",
+   "dur": 25.538,
+   "sentences": [
+    {
+     "text": "Perhaps his body was destroyed when the royal quarter was burned in the wars of the third century.",
+     "start": 0.0,
+     "end": 6.096
+    },
+    {
+     "text": "Perhaps it was lost to the wave of 365, or broken up when the old shrines were closed.",
+     "start": 6.476,
+     "end": 13.319
+    },
+    {
+     "text": "Perhaps someone hid it, to save it, and took the secret with them.",
+     "start": 13.699,
+     "end": 17.615
+    },
+    {
+     "text": "Perhaps it still lies, untouched, under the streets of a city of five million people, a few metres from the traffic.",
+     "start": 17.995,
+     "end": 25.538
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_ending/02.wav",
+   "dur": 3.638,
+   "sentences": [
+    {
+     "text": "We do not know.",
+     "start": 0.0,
+     "end": 1.055
+    },
+    {
+     "text": "What we do know is how it got there.",
+     "start": 1.435,
+     "end": 3.638
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_ending/03.wav",
+   "dur": 26.599,
+   "sentences": [
+    {
+     "text": "A dead king, carried across the desert in a golden temple pulled by sixty-four mules.",
+     "start": 0.0,
+     "end": 5.898
+    },
+    {
+     "text": "Snatched on the road by his oldest friend.",
+     "start": 6.278,
+     "end": 8.861
+    },
+    {
+     "text": "Fought over in a war that drowned an army in the Nile.",
+     "start": 9.241,
+     "end": 12.424
+    },
+    {
+     "text": "Robbed of his gold by his own successors.",
+     "start": 12.804,
+     "end": 15.574
+    },
+    {
+     "text": "Crowned by Augustus, and broken by his touch.",
+     "start": 15.954,
+     "end": 19.142
+    },
+    {
+     "text": "Stripped of his armour by Caligula.",
+     "start": 19.522,
+     "end": 21.944
+    },
+    {
+     "text": "Locked away by Severus.",
+     "start": 22.324,
+     "end": 24.247
+    },
+    {
+     "text": "And then, slowly, forgotten.",
+     "start": 24.627,
+     "end": 26.599
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_ending/04.wav",
+   "dur": 13.892,
+   "sentences": [
+    {
+     "text": "Alexander spent his life trying to become something more than a man.",
+     "start": 0.0,
+     "end": 4.11
+    },
+    {
+     "text": "He wanted to be remembered forever, and in a way, he was.",
+     "start": 4.49,
+     "end": 8.002
+    },
+    {
+     "text": "Two thousand years later, his name is still known in every corner of the world he conquered.",
+     "start": 8.382,
+     "end": 13.892
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_ending/05.wav",
+   "dur": 4.95,
+   "sentences": [
+    {
+     "text": "But the one place he was meant to rest forever is the one place no one can find.",
+     "start": 0.0,
+     "end": 4.95
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_ending/06.wav",
+   "dur": 6.111,
+   "sentences": [
+    {
+     "text": "Somewhere under Alexandria, the greatest king of the ancient world is still waiting to be found.",
+     "start": 0.0,
+     "end": 6.111
+    }
+   ]
+  }
+ ]
+}

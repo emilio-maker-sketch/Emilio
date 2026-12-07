@@ -1,0 +1,149 @@
+{
+ "id": "05_memphis",
+ "title": "CHAPTER 5: THE FIRST TOMB",
+ "paras": [
+  {
+   "wav": "build/narration/05_memphis/00.wav",
+   "dur": 2.149,
+   "sentences": [
+    {
+     "text": "Where did Ptolemy put the body?",
+     "start": 0.0,
+     "end": 2.149
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_memphis/01.wav",
+   "dur": 17.759,
+   "sentences": [
+    {
+     "text": "Here the ancient writers disagree again.",
+     "start": 0.0,
+     "end": 2.786
+    },
+    {
+     "text": "Diodorus says that he took it straight to Alexandria, the new city on the coast, and built a sacred precinct for it there, worthy of Alexander's glory, honouring him with sacrifices and games like those offered to a demigod.",
+     "start": 3.166,
+     "end": 17.759
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_memphis/02.wav",
+   "dur": 14.364,
+   "sentences": [
+    {
+     "text": "Pausanias tells a different story.",
+     "start": 0.0,
+     "end": 2.372
+    },
+    {
+     "text": "He says that Ptolemy buried the body first at Memphis, with Macedonian rites, and that it was only later, under the next king, that the body was brought down from Memphis to Alexandria.",
+     "start": 2.752,
+     "end": 14.364
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_memphis/03.wav",
+   "dur": 19.513,
+   "sentences": [
+    {
+     "text": "Most historians today accept that Memphis came first.",
+     "start": 0.0,
+     "end": 3.9
+    },
+    {
+     "text": "It made sense.",
+     "start": 4.28,
+     "end": 5.259
+    },
+    {
+     "text": "Memphis was the ancient royal city of Egypt, the home of the pharaohs for most of three thousand years, with its great temples and its sacred bull.",
+     "start": 5.639,
+     "end": 15.463
+    },
+    {
+     "text": "Alexandria, in those years, was still a building site.",
+     "start": 15.843,
+     "end": 19.513
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_memphis/04.wav",
+   "dur": 20.475,
+   "sentences": [
+    {
+     "text": "Alexander himself had chosen the spot for Alexandria, ten years earlier, on a strip of land between the sea and a lake.",
+     "start": 0.0,
+     "end": 7.713
+    },
+    {
+     "text": "The ancient writers say he marked out the plan of the city on the ground himself.",
+     "start": 8.093,
+     "end": 13.31
+    },
+    {
+     "text": "He never saw a single building finished.",
+     "start": 13.69,
+     "end": 16.209
+    },
+    {
+     "text": "He left Egypt a few months later and never came back alive.",
+     "start": 16.589,
+     "end": 20.475
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_memphis/05.wav",
+   "dur": 11.396,
+   "sentences": [
+    {
+     "text": "Under Ptolemy, the city began to rise.",
+     "start": 0.0,
+     "end": 3.015
+    },
+    {
+     "text": "And under his son, Ptolemy the Second, who married his own sister in the Egyptian manner, the body of its founder came home.",
+     "start": 3.395,
+     "end": 11.396
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_memphis/06.wav",
+   "dur": 23.209,
+   "sentences": [
+    {
+     "text": "Alexandria was becoming the most extraordinary city of its age.",
+     "start": 0.0,
+     "end": 4.504
+    },
+    {
+     "text": "In its harbour stood the Pharos, a lighthouse more than a hundred metres tall, one of the Seven Wonders of the World.",
+     "start": 4.884,
+     "end": 12.145
+    },
+    {
+     "text": "In its royal quarter stood the Museum and the great Library, where scholars from across the Greek world were paid to study, write and collect every book they could find.",
+     "start": 12.525,
+     "end": 23.209
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_memphis/07.wav",
+   "dur": 6.594,
+   "sentences": [
+    {
+     "text": "And somewhere among the palaces of that royal quarter, the dead king who had founded it all was laid to rest.",
+     "start": 0.0,
+     "end": 6.594
+    }
+   ]
+  }
+ ]
+}
