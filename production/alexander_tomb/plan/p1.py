@@ -1,0 +1,40 @@
+PLAN = {}
+PLAN['00_cold_open'] = [
+ ["P ref_shallalat ; lt=Shallalat Gardens|Alexandria, Egypt", "C c_dig ; at=In November 2026 ; stamp=ALEXANDRIA|NOVEMBER 2026", "G x_blocks_cu ; at=Massive limestone blocks", "C c_tunnel ; at=And running away beneath it"],
+ ["P ref_alex_istanbul", "D 0.28,0.1,0.72,0.6 ; at=Egypt's own experts", "D 0.1,0.05,0.9,0.95 ; at=a possible royal tomb", "P ref_kom_dikka ; at=Because Alexander's tomb", "D 0.2,0.2,0.8,0.8 ; at=stranger than any legend"],
+ ["G c_purple_robe2 ; crop=0,0,1,0.82", "C c_spices ; at=packed in spices", "C c_carriage ; at=placed inside a golden temple", "C c_mule ; at=pulled by sixty-four mules", "G c_crowd_gate2 ; at=Whole cities"],
+ ["C c_army", "G h_ptolemy ; at=One of Alexander's own generals", "M funeral_road ; at=carried the body off to Egypt", "C c_wading ; at=and lost his army in the Nile", "C c_croc ; at=to the crocodiles", "G h_tent_night2 ; at=His own officers"],
+ ["G a_alex_aerial2", "G a_gold_pry2 ; at=Kings stripped", "G r_augustus_vault ; at=Roman rulers", "C c_crown ; at=One placed a golden crown", "C c_touch ; at=reached out to touch it", "G r_caligula ; at=Another took the armour", "G r_doors2 ; at=A third locked the doors"],
+ ["C c_vault", "G s_preacher ; at=a preacher could stand", "P ref_chrysostom ; at=where is the tomb ; q=where is the tomb of Alexander? Show it me and tell me the day on which he died.|John Chrysostom, Homily 26 on 2 Corinthians (translated)"],
+ ["M claims", "P ref_nabi_daniel ; at=In a mosque", "P ref_siwa ; at=in the desert", "P ref_amphipolis_lion ; at=in Greece", "P ref_st_marks ; at=even in a cathedral"],
+ ["P ref_alex_azara", "D 0.25,0.05,0.75,0.55 ; at=Who took it", "P ref_shallalat2 ; at=under a garden in Alexandria"],
+ ["C c_sunset ; lt=They Stole Alexander's Body|Ancient World Files"],
+]
+PLAN['01_babylon'] = [
+ ["C c_babylon ; stamp=BABYLON|JUNE, 323 BC"],
+ ["P ref_alex_mosaic ; lt=Alexander the Great|Alexander Mosaic, Pompeii, c. 100 BC", "D 0.35,0.05,0.8,0.6 ; at=In little more than ten years", "M empire ; at=from the small kingdom"],
+ ["G b_deathbed", "D 0.45,0.4,0.95,0.95 ; at=he could no longer speak"],
+ ["D 0.0,0.05,0.6,0.75", "D 0.3,0.0,0.95,0.7 ; at=His soldiers filed past", "G b_ring ; at=Then, in the second week"],
+ ["P ref_ishtar ; lt=The Ishtar Gate of Babylon|reconstructed in the Pergamon Museum, Berlin", "D 0.2,0.2,0.8,0.8 ; at=His half-brother", "D 0.05,0.4,0.55,0.95 ; at=Around the dead king stood"],
+ ["D 0.2,0.2,0.8,0.8", "P ref_ptolemy1 ; at=Another was Ptolemy ; lt=Ptolemy|later King of Egypt", "D 0.25,0.05,0.75,0.55 ; at=followed him all the way to India"],
+ ["G b_generals2", "D 0.0,0.0,0.6,0.75 ; at=Perdiccas would act as regent", "D 0.5,0.1,1.0,0.8 ; at=of them all. Egypt"],
+ ["G a_sema_vault"],
+ ["P ref_memphis_sphinx ; lt=The Alabaster Sphinx|Memphis, Egypt", "G b_siwa ; at=Then he did something", "D 0.4,0.1,0.95,0.6 ; at=through a sandstorm", "P ref_siwa_oracle ; at=to a remote oasis called Siwa ; lt=Temple of the Oracle of Ammon|Siwa Oasis, Egypt"],
+ ["D 0.2,0.2,0.8,0.8", "P ref_alex_coin ; at=His coins later showed him", "D 0.3,0.15,0.8,0.75 ; at=the curling horns", "D 0.1,0.1,0.9,0.9 ; at=It is one reason"],
+ ["P ref_vergina ; lt=Gold larnax from the royal tombs at Vergina|Macedonia, 4th century BC", "D 0.2,0.15,0.8,0.75 ; at=The man who buried a king", "D 0.3,0.3,0.7,0.7 ; at=Whoever held his body"],
+ ["M destinations", "P ref_siwa2 ; at=well over a thousand kilometres ; lt=Siwa Oasis|Western Desert, Egypt", "D 0.2,0.2,0.8,0.8 ; at=it needed a carriage"],
+]
+PLAN['02_carriage'] = [
+ ["P ref_babylon ; lt=Babylon|the ruins today, Iraq", "D 0.2,0.2,0.8,0.8 ; at=His orders were"],
+ ["D 0.1,0.1,0.9,0.9"],
+ ["G c_carriage_side", "D 0.2,0.1,0.8,0.7 ; at=unlike anything the ancient world"],
+ ["G c_spices", "D 0.3,0.2,0.9,0.8 ; at=The space around the body", "D 0.0,0.0,0.6,0.6 ; at=Over the coffin lay"],
+ ["G c_carriage_wide", "D 0.3,0.0,0.75,0.4 ; at=covered in overlapping scales", "D 0.55,0.0,0.95,0.45 ; at=At each corner", "D 0.1,0.25,0.6,0.85 ; at=The vault rested", "D 0.35,0.2,0.85,0.75 ; at=Between the columns", "D 0.45,0.05,0.95,0.6 ; at=On the first, Alexander sat", "D 0.6,0.3,1.0,0.8 ; at=Along the edges"],
+ ["D 0.05,0.05,0.95,0.95"],
+ ["M count64", "G c_mules_teams2 ; at=They were harnessed", "D 0.2,0.3,0.8,0.9 ; at=they were chosen", "G c_mule_bell ; at=Each mule wore", "D 0.25,0.35,0.6,0.85 ; at=A golden bell", "D 0.45,0.4,0.95,0.95 ; at=Around its neck"],
+ ["D 0.1,0.1,0.9,0.9", "G c_roadmenders2 ; at=And ahead of the procession", "D 0.2,0.3,0.8,0.9 ; at=rebuilding the road"],
+ ["D 0.0,0.0,0.6,0.6", "D 0.4,0.3,1.0,0.9 ; at=And the people of the empire", "D 0.2,0.1,0.8,0.7 ; at=and when it left"],
+ ["G e_carriage_sunset", "D 0.5,0.6,0.85,0.9 ; at=The bells of sixty-four mules", "D 0.55,0.65,0.8,0.85 ; at=The gold catching the sun", "D 0.3,0.6,0.7,0.9 ; at=The soldiers marching"],
+ ["D 0.2,0.2,0.8,0.8", "D 0.1,0.1,0.9,0.9 ; at=It headed north-west"],
+ ["D 0.3,0.3,0.7,0.7"],
+]

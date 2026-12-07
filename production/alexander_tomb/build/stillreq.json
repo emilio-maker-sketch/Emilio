@@ -270,5 +270,261 @@
  {
   "name": "r_doors2",
   "prompt": "Two massive plain bronze doors set in a white limestone wall swinging shut on a dark tomb chamber, the strip of light narrowing, dust in the air, no people, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_split",
+  "prompt": "Several ancient Macedonian armies with banners marching away from each other in different directions across a dusty plain, wide aerial view, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_treasury",
+  "prompt": "A Macedonian ruler counting gold coins beside open treasure chests in an Egyptian palace storeroom, Egyptian scribes writing on papyrus, lamplight, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_perdiccas",
+  "prompt": "A stern bearded Macedonian regent in a bronze cuirass and cloak dictating orders to a scribe inside a war tent, lamplight, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_meeting",
+  "prompt": "Macedonian cavalry meeting a golden funeral procession on a dirt road in the hills of Syria, banners, dust, golden light, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_delta",
+  "prompt": "A golden funeral procession with mules entering the green Nile delta along a dirt road, palm trees, Egyptian farmers watching, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_breakcamp",
+  "prompt": "An ancient Macedonian army breaking camp at dawn, soldiers loading baggage onto mules, tents coming down, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s4_royals",
+  "prompt": "A young royal woman in Persian-Macedonian dress holding an infant, guarded by soldiers inside a large tent, lamplight, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s4_fort",
+  "prompt": "Ancient soldiers with ladders attacking a mud-brick fort on the bank of the Nile, defenders on the walls, dust, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s4_night_march",
+  "prompt": "An ancient army marching by torchlight along the bank of the Nile at night, long column, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s4_elephants",
+  "prompt": "War elephants standing in a line in a wide brown river to break the current while soldiers wade across below them, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s4_assembly",
+  "prompt": "Macedonian soldiers gathered in an assembly in a military camp beside the Nile at dawn, a general addressing them from a platform, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s4_grain",
+  "prompt": "Egyptian ox carts bringing sacks of grain into a Macedonian army camp beside the Nile, soldiers watching, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s5_temple",
+  "prompt": "The towering pylon gate of a great Egyptian temple at Memphis, Egyptian priests in white linen and Greek soldiers at the gate, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s5_apis",
+  "prompt": "A sacred black bull with a white mark on its forehead led by Egyptian priests in white linen in a temple courtyard, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s5_founding",
+  "prompt": "A young clean-shaven Macedonian king marking out the plan of a new city on bare ground by the sea, architects and soldiers watching, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s5_site",
+  "prompt": "A vast building site of a new Greek city beside the sea, stone blocks, wooden scaffolding, workers and oxen, 3rd century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s5_museum",
+  "prompt": "Greek scholars in himatia debating in a colonnaded courtyard with a fountain, papyrus scrolls, 3rd century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s6_palaces",
+  "prompt": "A Hellenistic palace complex of white stone with colonnades and gardens beside the sea, flat roofs, no domes, no towers, 3rd century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s6_tombs",
+  "prompt": "A row of Hellenistic royal burial chambers with carved Doric doorways inside a walled white limestone precinct, no domes, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s6_ptolemy4",
+  "prompt": "A Ptolemaic king with a white diadem and gold-embroidered cloak inspecting the construction of a great limestone monument, 3rd century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s7_riot",
+  "prompt": "An angry crowd rioting in a colonnaded street of a Hellenistic city, torches, 1st century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s7_flee",
+  "prompt": "A Hellenistic king fleeing on horseback through a city gate at night with a few guards, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s7_glass",
+  "prompt": "Close-up of lamplight passing through the translucent lid of an alabaster coffin in a dark vault, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s7b_mausoleum",
+  "prompt": "The interior of a Ptolemaic queen's mausoleum, a stone sarcophagus, gold jewellery and oil lamps, Egyptian and Greek decoration, 1st century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s7b_legions",
+  "prompt": "Roman legionaries marching into a Hellenistic city through a stone gate, 30 BC, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s8_caesar_tomb",
+  "prompt": "A balding Roman general in a red cloak looking down into an open stone coffin in a lamplit vault, 48 BC, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s8_statue",
+  "prompt": "A young Roman official in a toga looking up at a marble statue of Alexander the Great in a temple, 1st century BC, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s9_severus",
+  "prompt": "A bearded Roman emperor on horseback riding beside the Nile with his guards, palm trees, around AD 200, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s9_phalanx",
+  "prompt": "Roman soldiers equipped as a Macedonian phalanx with long pikes parading before an emperor, 3rd century AD, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s10_buried",
+  "prompt": "Ruined ancient columns half buried under sand and the walls of later houses in an old coastal city, 15th century, no people, no text"
+ },
+ {
+  "name": "s10_savants",
+  "prompt": "French scholars in 1798 coats measuring a giant hieroglyph-covered dark stone sarcophagus in a mosque courtyard, 1798, historically accurate, no text"
+ },
+ {
+  "name": "s10_vault",
+  "prompt": "A stone worker holding a lantern looking into a dark underground vault with granite blocks, 1879, historically accurate, no text"
+ },
+ {
+  "name": "s3_ptolemy_egypt",
+  "prompt": "A Macedonian ruler in a Greek cloak standing on a palace terrace overlooking the Nile and distant pyramids, Egyptian officials bowing, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_receive",
+  "prompt": "A Macedonian general on horseback raising his hand in salute as a golden funeral carriage approaches on a desert road, soldiers in formation, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_handover",
+  "prompt": "Macedonian escort officers handing the reins of a golden funeral carriage's mules to another general's soldiers on a dusty road, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_crossing",
+  "prompt": "A golden funeral carriage pulled by mules crossing flat desert ground towards green palm groves on the edge of the Nile valley, escort of cavalry, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_angry",
+  "prompt": "A bearded Macedonian regent in a cuirass sweeping a map off a table in fury inside a war tent, lamplight, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s3_march",
+  "prompt": "A large Macedonian army with a few war elephants marching south across a desert plain, long column, dust, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s4_royals2",
+  "prompt": "A young mother holding a baby and a quiet young man in Macedonian dress riding in a covered wagon escorted by soldiers on a desert road, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s4_fort2",
+  "prompt": "Ancient soldiers attacking a low mud-brick fort with earth ramparts beside the Nile, no towers, no castle, dust, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s4_croc2",
+  "prompt": "Several Nile crocodiles sliding off a sandbank into a wide brown river at dusk, no people, no text"
+ },
+ {
+  "name": "s4_aftermath",
+  "prompt": "Round bronze shields and long spears floating on a wide brown river at dusk, empty water, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s4_tent_kill",
+  "prompt": "Macedonian officers with long spears pushing into a commander's tent at night, lamplight, shadows on the canvas, cinematic film still, natural light, realistic, historically accurate, 4th century BC, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s5_games",
+  "prompt": "Greek athletes racing in a stadium during funeral games, crowd watching, 3rd century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s5_procession",
+  "prompt": "A golden coffin carried in solemn procession along a colonnaded street of a new Greek city, crowds, priests, 3rd century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s6_p4",
+  "prompt": "A Ptolemaic Greek king with a plain white cloth band tied around his head, Greek robes, standing before a great limestone tomb under construction, 3rd century BC, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s11_coins",
+  "prompt": "Small ancient bronze coins and pottery sherds lying in wet earth at the bottom of an excavation, close-up, cinematic film still, realistic, documentary photograph style, daylight, no text, no watermark"
+ },
+ {
+  "name": "s7_king_gold",
+  "prompt": "A Ptolemaic king's face lit by gold reflections, staring down at a gold coffin in a dark vault, torchlight, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s7_alabaster",
+  "prompt": "A plain rectangular translucent alabaster coffin on a stone plinth, warm lamplight glowing through it, dark stone vault, cinematic film still, realistic, historically accurate, Hellenistic period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s7b_octavian",
+  "prompt": "A young Roman commander in a cuirass riding into a Hellenistic city with his guard carrying large oval shields, 30 BC, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s8_augustus_crown",
+  "prompt": "A young Roman ruler in a toga placing a golden laurel crown on a wrapped body in an open stone coffin, officials watching, lamplit vault, 30 BC, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s8_flowers",
+  "prompt": "Hands scattering rose petals over a wrapped ancient body lying in an open stone coffin, lamplight, close-up, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s8_touch_wide",
+  "prompt": "A Roman ruler reaching out to touch the face of an ancient wrapped body in an open stone coffin, officials gasping, lamplit vault, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s9_lock",
+  "prompt": "Roman soldiers sealing a tomb door with a heavy bronze bar and a lead seal, torchlight, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s9_caracalla_tomb",
+  "prompt": "A Roman emperor with a short curly beard laying a purple cloak and gold rings on top of a closed stone sarcophagus in a vault, standing, AD 215, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s9_streets",
+  "prompt": "Roman soldiers sweeping through a colonnaded street at dusk, townspeople fleeing, AD 215, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s9_basilica",
+  "prompt": "The interior of a crowded early Christian basilica lit by oil lamps, a preacher at the ambo, late 4th century, cinematic film still, realistic, historically accurate, Roman period, no text, no watermark, no modern objects"
+ },
+ {
+  "name": "s10_waiter",
+  "prompt": "A middle-aged man in a 1960s shirt digging with a pickaxe by lantern light in a cellar beneath a city street, night, cinematic film still, realistic, documentary photograph style, daylight, no text, no watermark"
+ },
+ {
+  "name": "s11_pumps",
+  "prompt": "Water pumps and hoses draining a deep archaeological trench in a city park, wet mud, archaeologists in boots, cinematic film still, realistic, documentary photograph style, daylight, no text, no watermark"
+ },
+ {
+  "name": "s11_foundation",
+  "prompt": "Aerial view of a large square limestone foundation inside an excavation pit in a city park with palm trees, archaeologists working, daylight, cinematic film still, realistic, documentary photograph style, daylight, no text, no watermark"
+ },
+ {
+  "name": "s11_committee",
+  "prompt": "Officials in suits and archaeologists in hard hats inspecting an excavation trench in a city park, daylight, cinematic film still, realistic, documentary photograph style, daylight, no text, no watermark"
+ },
+ {
+  "name": "s11_inscription",
+  "prompt": "An archaeologist's hand brushing earth from a fragment of marble with carved Greek letters, close-up, cinematic film still, realistic, documentary photograph style, daylight, no text, no watermark"
+ },
+ {
+  "name": "s12_crown_dust",
+  "prompt": "A broken golden laurel crown lying in dust on the floor of an empty stone vault, a shaft of light, no people, no text"
+ },
+ {
+  "name": "s12_night_city",
+  "prompt": "The coastline of a large modern Mediterranean city at night seen from the sea, a long corniche of lights, a medieval fort on the harbour, no text"
  }
 ]

@@ -119,5 +119,888 @@
   "basemap": "satellite",
   "note": "Positions approximate",
   "zmax": 13
+ },
+ "empire": {
+  "type": "map",
+  "dur": 12,
+  "bounds": [
+   10,
+   80,
+   12,
+   52
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 45.0,
+    "lat": 32.0,
+    "z": 1.0
+   },
+   {
+    "t": 12.0,
+    "lon": 45.0,
+    "lat": 32.0,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "336\u2013323 BC",
+   "title": "ALEXANDER'S EMPIRE",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Pella",
+    "lon": 22.52,
+    "lat": 40.76,
+    "style": "minor",
+    "t": 0.3,
+    "off": [
+     50,
+     60
+    ]
+   },
+   {
+    "text": "Alexandria",
+    "lon": 29.92,
+    "lat": 31.2,
+    "style": "minor",
+    "t": 0.8,
+    "off": [
+     40,
+     50
+    ]
+   },
+   {
+    "text": "Siwa",
+    "lon": 25.52,
+    "lat": 29.2,
+    "style": "minor",
+    "t": 1.1,
+    "off": [
+     -40,
+     50
+    ]
+   },
+   {
+    "text": "Babylon",
+    "lon": 44.42,
+    "lat": 32.54,
+    "style": "major",
+    "t": 1.6
+   }
+  ],
+  "basemap": "satellite",
+  "routes": [
+   {
+    "pts": [
+     [
+      22.52,
+      40.76
+     ],
+     [
+      27.0,
+      38.5
+     ],
+     [
+      36.2,
+      36.2
+     ],
+     [
+      35.5,
+      33.3
+     ],
+     [
+      31.5,
+      30.8
+     ],
+     [
+      29.92,
+      31.2
+     ],
+     [
+      25.52,
+      29.2
+     ],
+     [
+      29.92,
+      31.2
+     ],
+     [
+      36.3,
+      33.5
+     ],
+     [
+      43.0,
+      36.4
+     ],
+     [
+      44.42,
+      32.54
+     ],
+     [
+      52.9,
+      29.9
+     ],
+     [
+      66.0,
+      34.5
+     ],
+     [
+      71.0,
+      30.5
+     ],
+     [
+      61.0,
+      26.0
+     ],
+     [
+      52.9,
+      29.9
+     ],
+     [
+      44.42,
+      32.54
+     ]
+    ],
+    "bend": 0.0,
+    "style": "land",
+    "t": 1.0,
+    "len": 8.0
+   }
+  ],
+  "regions": [
+   {
+    "text": "Macedonia",
+    "lon": 22.0,
+    "lat": 41.6,
+    "size": 30
+   },
+   {
+    "text": "Egypt",
+    "lon": 30.5,
+    "lat": 26.5
+   },
+   {
+    "text": "Persia",
+    "lon": 54.0,
+    "lat": 31.5
+   },
+   {
+    "text": "India",
+    "lon": 72.5,
+    "lat": 27.0,
+    "size": 34
+   }
+  ],
+  "note": "Route simplified"
+ },
+ "destinations": {
+  "type": "map",
+  "dur": 10,
+  "bounds": [
+   14,
+   50,
+   22,
+   47
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 32.0,
+    "lat": 34.5,
+    "z": 1.0
+   },
+   {
+    "t": 10.0,
+    "lon": 32.0,
+    "lat": 34.5,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "323 BC",
+   "title": "WHERE SHOULD THE BODY GO?",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Babylon",
+    "lon": 44.42,
+    "lat": 32.54,
+    "style": "major",
+    "t": 0.3
+   },
+   {
+    "text": "Aegae",
+    "lon": 22.32,
+    "lat": 40.48,
+    "style": "minor",
+    "t": 1.0,
+    "off": [
+     50,
+     60
+    ]
+   },
+   {
+    "text": "Siwa (Ammon)",
+    "lon": 25.52,
+    "lat": 29.2,
+    "style": "minor",
+    "t": 1.6,
+    "off": [
+     40,
+     50
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "routes": [
+   {
+    "pts": [
+     [
+      44.42,
+      32.54
+     ],
+     [
+      22.32,
+      40.48
+     ]
+    ],
+    "bend": 0.12,
+    "style": "letters",
+    "t": 1.0,
+    "len": 1.8
+   },
+   {
+    "pts": [
+     [
+      44.42,
+      32.54
+     ],
+     [
+      25.52,
+      29.2
+     ]
+    ],
+    "bend": -0.1,
+    "style": "letters",
+    "t": 1.6,
+    "len": 1.8
+   }
+  ],
+  "note": "The ancient sources disagree"
+ },
+ "funeral_road": {
+  "type": "map",
+  "dur": 11,
+  "bounds": [
+   27,
+   47,
+   27,
+   38
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 37.0,
+    "lat": 32.5,
+    "z": 1.0
+   },
+   {
+    "t": 11.0,
+    "lon": 37.0,
+    "lat": 32.5,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "321 BC",
+   "title": "THE FUNERAL ROAD",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Babylon",
+    "lon": 44.42,
+    "lat": 32.54,
+    "style": "major",
+    "t": 0.3
+   },
+   {
+    "text": "Damascus",
+    "lon": 36.29,
+    "lat": 33.51,
+    "style": "minor",
+    "t": 1.6,
+    "off": [
+     -40,
+     -50
+    ]
+   },
+   {
+    "text": "Memphis",
+    "lon": 31.25,
+    "lat": 29.85,
+    "style": "major",
+    "t": 3.2,
+    "off": [
+     -40,
+     50
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "routes": [
+   {
+    "pts": [
+     [
+      44.42,
+      32.54
+     ],
+     [
+      40.5,
+      34.6
+     ],
+     [
+      38.0,
+      35.0
+     ],
+     [
+      36.29,
+      33.51
+     ]
+    ],
+    "bend": 0.0,
+    "style": "land",
+    "t": 0.8,
+    "len": 2.6
+   },
+   {
+    "pts": [
+     [
+      36.29,
+      33.51
+     ],
+     [
+      34.8,
+      31.6
+     ],
+     [
+      32.6,
+      30.9
+     ],
+     [
+      31.25,
+      29.85
+     ]
+    ],
+    "bend": 0.0,
+    "style": "land",
+    "t": 3.4,
+    "len": 2.6
+   }
+  ],
+  "note": "Route approximate"
+ },
+ "memphis": {
+  "type": "map",
+  "dur": 8,
+  "bounds": [
+   30.4,
+   32.0,
+   29.3,
+   30.4
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 31.2,
+    "lat": 29.85,
+    "z": 1.0
+   },
+   {
+    "t": 8.0,
+    "lon": 31.2,
+    "lat": 29.85,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "321/320 BC",
+   "title": "THE CROSSING NEAR MEMPHIS",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Memphis",
+    "lon": 31.25,
+    "lat": 29.85,
+    "style": "major",
+    "t": 0.3
+   },
+   {
+    "text": "Nile",
+    "lon": 31.24,
+    "lat": 30.05,
+    "style": "minor",
+    "t": 0.8,
+    "off": [
+     40,
+     -50
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Crossing place approximate"
+ },
+ "alex_sites": {
+  "type": "map",
+  "dur": 10,
+  "bounds": [
+   29.885,
+   29.94,
+   31.19,
+   31.215
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 29.9125,
+    "lat": 31.2025,
+    "z": 1.0
+   },
+   {
+    "t": 10.0,
+    "lon": 29.9125,
+    "lat": 31.2025,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "ALEXANDRIA TODAY",
+   "title": "THE HUNT FOR THE TOMB",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Nabi Daniel Mosque",
+    "lon": 29.9046,
+    "lat": 31.1972,
+    "style": "minor",
+    "t": 0.4,
+    "off": [
+     70,
+     -60
+    ]
+   },
+   {
+    "text": "Attarine Mosque",
+    "lon": 29.8996,
+    "lat": 31.1949,
+    "style": "minor",
+    "t": 1.0,
+    "off": [
+     -70,
+     60
+    ]
+   },
+   {
+    "text": "Latin Cemetery",
+    "lon": 29.9229,
+    "lat": 31.2033,
+    "style": "minor",
+    "t": 1.6,
+    "off": [
+     70,
+     -60
+    ]
+   },
+   {
+    "text": "Shallalat Gardens",
+    "lon": 29.9135,
+    "lat": 31.2052,
+    "style": "major",
+    "t": 2.4,
+    "off": [
+     -80,
+     -55
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Positions approximate",
+  "zmax": 14
+ },
+ "claims": {
+  "type": "map",
+  "dur": 10,
+  "bounds": [
+   6,
+   38,
+   24,
+   49
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 22.0,
+    "lat": 36.5,
+    "z": 1.0
+   },
+   {
+    "t": 10.0,
+    "lon": 22.0,
+    "lat": 36.5,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "1798 \u2013 2026",
+   "title": "WHERE IS ALEXANDER?",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Alexandria",
+    "lon": 29.92,
+    "lat": 31.2,
+    "style": "major",
+    "t": 0.3
+   },
+   {
+    "text": "Siwa",
+    "lon": 25.52,
+    "lat": 29.2,
+    "style": "minor",
+    "t": 0.9,
+    "off": [
+     -40,
+     50
+    ]
+   },
+   {
+    "text": "Amphipolis",
+    "lon": 23.85,
+    "lat": 40.82,
+    "style": "minor",
+    "t": 1.5,
+    "off": [
+     40,
+     -50
+    ]
+   },
+   {
+    "text": "Venice",
+    "lon": 12.34,
+    "lat": 45.43,
+    "style": "minor",
+    "t": 2.1,
+    "off": [
+     50,
+     60
+    ]
+   }
+  ],
+  "basemap": "satellite"
+ },
+ "timeline": {
+  "type": "chrono",
+  "dur": 18,
+  "kicker": "Alexander's body",
+  "title": "FROM BABYLON TO OBLIVION",
+  "events": [
+   {
+    "date": "323 BC",
+    "label": "Dies at Babylon",
+    "t": 0.3
+   },
+   {
+    "date": "321 BC",
+    "label": "Taken by Ptolemy",
+    "t": 1.6
+   },
+   {
+    "date": "C. 280 BC",
+    "label": "Moved to Alexandria",
+    "t": 2.9
+   },
+   {
+    "date": "30 BC",
+    "label": "Augustus visits",
+    "t": 4.2
+   },
+   {
+    "date": "C. AD 200",
+    "label": "Tomb sealed",
+    "t": 5.5
+   },
+   {
+    "date": "AD 365",
+    "label": "The great wave",
+    "t": 6.8
+   },
+   {
+    "date": "390S",
+    "label": "Forgotten",
+    "t": 8.1
+   }
+  ]
+ },
+ "count64": {
+  "type": "counter",
+  "dur": 6,
+  "value": 64,
+  "fmt": "{n}",
+  "kicker": "The funeral carriage",
+  "sub": "mules pulled it",
+  "source": "Diodorus, Library 18.27"
+ },
+ "ptolemy_march": {
+  "type": "map",
+  "dur": 9,
+  "bounds": [
+   27,
+   47,
+   27,
+   38
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 37.0,
+    "lat": 32.5,
+    "z": 1.0
+   },
+   {
+    "t": 9.0,
+    "lon": 37.0,
+    "lat": 32.5,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "321 BC",
+   "title": "PTOLEMY MARCHES NORTH",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Memphis",
+    "lon": 31.25,
+    "lat": 29.85,
+    "style": "major",
+    "t": 0.3,
+    "off": [
+     -40,
+     50
+    ]
+   },
+   {
+    "text": "Syria",
+    "lon": 36.8,
+    "lat": 34.6,
+    "style": "minor",
+    "t": 1.8,
+    "off": [
+     40,
+     -50
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "routes": [
+   {
+    "pts": [
+     [
+      31.25,
+      29.85
+     ],
+     [
+      32.6,
+      30.9
+     ],
+     [
+      34.8,
+      31.6
+     ],
+     [
+      36.29,
+      33.51
+     ]
+    ],
+    "bend": 0.0,
+    "style": "land",
+    "t": 0.8,
+    "len": 3.0
+   }
+  ],
+  "note": "Route approximate"
+ },
+ "actium": {
+  "type": "map",
+  "dur": 9,
+  "bounds": [
+   16,
+   36,
+   28,
+   42
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 26.0,
+    "lat": 35.0,
+    "z": 1.0
+   },
+   {
+    "t": 9.0,
+    "lon": 26.0,
+    "lat": 35.0,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "31 BC",
+   "title": "ACTIUM",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Actium",
+    "lon": 20.77,
+    "lat": 38.95,
+    "style": "major",
+    "t": 0.3,
+    "off": [
+     -40,
+     -50
+    ]
+   },
+   {
+    "text": "Alexandria",
+    "lon": 29.92,
+    "lat": 31.2,
+    "style": "major",
+    "t": 1.6,
+    "off": [
+     40,
+     50
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "routes": [
+   {
+    "pts": [
+     [
+      20.77,
+      38.95
+     ],
+     [
+      29.92,
+      31.2
+     ]
+    ],
+    "bend": 0.1,
+    "style": "sea",
+    "t": 1.2,
+    "len": 3.0
+   }
+  ]
+ },
+ "alex_hunt": {
+  "type": "map",
+  "dur": 9,
+  "bounds": [
+   29.885,
+   29.94,
+   31.19,
+   31.215
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 29.9125,
+    "lat": 31.2025,
+    "z": 1.0
+   },
+   {
+    "t": 9.0,
+    "lon": 29.9125,
+    "lat": 31.2025,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "1866",
+   "title": "MAPPING THE ANCIENT CITY",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Nabi Daniel Mosque",
+    "lon": 29.9046,
+    "lat": 31.1972,
+    "style": "major",
+    "t": 0.4,
+    "off": [
+     70,
+     -60
+    ]
+   },
+   {
+    "text": "Attarine Mosque",
+    "lon": 29.8996,
+    "lat": 31.1949,
+    "style": "minor",
+    "t": 1.2,
+    "off": [
+     -70,
+     60
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Positions approximate",
+  "zmax": 14
+ },
+ "count41": {
+  "type": "counter",
+  "dur": 7,
+  "value": 41,
+  "fmt": "{n} \u00d7 37 M",
+  "kicker": "Shallalat Gardens, November 2026",
+  "sub": "the foundations of a square limestone building",
+  "source": "Egyptian Ministry of Tourism and Antiquities, via Live Science"
+ },
+ "sema_dates": {
+  "type": "chrono",
+  "dur": 12,
+  "kicker": "The evidence so far",
+  "title": "WHAT FITS, AND WHAT IS MISSING",
+  "events": [
+   {
+    "date": "221\u2013204 BC",
+    "label": "Reign of Ptolemy IV",
+    "t": 0.3
+   },
+   {
+    "date": "ZENOBIUS",
+    "label": "He built the Sema",
+    "t": 1.8
+   },
+   {
+    "date": "2026",
+    "label": "Coins of his reign",
+    "t": 3.3
+   },
+   {
+    "date": "NOT YET",
+    "label": "Body or inscription",
+    "t": 4.8,
+    "fire": true
+   }
+  ]
  }
 }

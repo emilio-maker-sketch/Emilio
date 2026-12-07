@@ -454,5 +454,265 @@
  "c_fire": {
   "status": "VERIFIED",
   "note": "clip reviewed in motion on frame strips 7 Dec."
+ },
+ "s3_split": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s3_perdiccas": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s3_breakcamp": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s4_night_march": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s4_elephants": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s4_grain": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s5_temple": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s5_apis": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s5_founding": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s5_site": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s5_museum": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s6_tombs": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s7_riot": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s7_flee": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s7b_mausoleum": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "c_sunset": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion 7 Dec"
+ },
+ "s3_treasury": {
+  "status": "REJECTED",
+  "note": "odd cap, wrong costume"
+ },
+ "s3_meeting": {
+  "status": "REJECTED",
+  "note": "medieval striped banners"
+ },
+ "s3_delta": {
+  "status": "REJECTED",
+  "note": "modern clothes"
+ },
+ "s4_royals": {
+  "status": "REJECTED",
+  "note": "medieval crown and leather"
+ },
+ "s4_fort": {
+  "status": "REJECTED",
+  "note": "medieval castle tower"
+ },
+ "s4_assembly": {
+  "status": "REJECTED",
+  "note": "WWI-like uniforms"
+ },
+ "s6_palaces": {
+  "status": "REJECTED",
+  "note": "looks like a modern hotel"
+ },
+ "s6_ptolemy4": {
+  "status": "REJECTED",
+  "note": "Arab headdress, not a diadem"
+ },
+ "s7_glass": {
+  "status": "REJECTED",
+  "note": "modern lamp shade"
+ },
+ "s8_caesar_tomb": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s8_statue": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s9_severus": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s9_phalanx": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s10_buried": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s10_vault": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s7b_legions": {
+  "status": "REJECTED",
+  "note": "round shields (legionaries used oval shields)"
+ },
+ "s10_savants": {
+  "status": "REJECTED",
+  "note": "British-looking red coats; the sarcophagus drawn as an upright slab"
+ },
+ "s3_ptolemy_egypt": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s3_crossing": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s3_march": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s4_fort2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s4_aftermath": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s11_coins": {
+  "status": "REJECTED",
+  "note": "would pass as the actual foundation deposit"
+ },
+ "s7_alabaster": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s8_augustus_crown": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s8_flowers": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s8_touch_wide": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s9_streets": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s3_receive": {
+  "status": "REJECTED",
+  "note": "medieval helmet; carriage design differs"
+ },
+ "s3_handover": {
+  "status": "REJECTED",
+  "note": "stagecoach box, modern-looking figure"
+ },
+ "s3_angry": {
+  "status": "REJECTED",
+  "note": "medieval helmet"
+ },
+ "s4_royals2": {
+  "status": "REJECTED",
+  "note": "Renaissance costume"
+ },
+ "s4_croc2": {
+  "status": "REJECTED",
+  "note": "no crocodile visible"
+ },
+ "s4_tent_kill": {
+  "status": "REJECTED",
+  "note": "modern rifles"
+ },
+ "s5_games": {
+  "status": "REJECTED",
+  "note": "race number bibs"
+ },
+ "s5_procession": {
+  "status": "REJECTED",
+  "note": "Ark-like box, medieval look"
+ },
+ "s6_p4": {
+  "status": "REJECTED",
+  "note": "modern shirt"
+ },
+ "s7_king_gold": {
+  "status": "REJECTED",
+  "note": "giant gold mask, wrong"
+ },
+ "s7b_octavian": {
+  "status": "REJECTED",
+  "note": "round shields"
+ },
+ "s9_lock": {
+  "status": "REJECTED",
+  "note": "modern bar handle"
+ },
+ "s9_caracalla_tomb": {
+  "status": "REJECTED",
+  "note": "body on tomb, wrong action"
+ },
+ "s9_basilica": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s10_waiter": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s11_pumps": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s12_crown_dust": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec"
+ },
+ "s11_foundation": {
+  "status": "REJECTED",
+  "note": "would pass as a real aerial photo of the 2026 dig: misleading"
+ },
+ "s11_committee": {
+  "status": "REJECTED",
+  "note": "invented people standing in for the real committee"
+ },
+ "s11_inscription": {
+  "status": "REJECTED",
+  "note": "fake lettering"
+ },
+ "s12_night_city": {
+  "status": "REJECTED",
+  "note": "invented city standing in for Alexandria"
  }
 }
