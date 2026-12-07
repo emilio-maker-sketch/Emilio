@@ -5,12 +5,15 @@ The earth did not forget Helike. On the twenty-third of August 1817, an earthqua
 
 Witnesses said the 1817 earthquake began with a sudden explosion, like a battery of cannon. The shaking lasted a minute and a half. When the sea went back, the artillery stores that had stood on the shore had vanished, and the beach itself had been swept away.
 > WS | shake | still | ash | | A 19th-century Greek coastal town shaken by an earthquake, the sea surging over the beach, cannon on the shore, 1817 {src: build/gen/s_1817.png} {STAMP: AIGIO | 23 AUGUST 1817}
+> CU | slow push | detail | ash | | crop=0.22,0.18,0.78,0.74 · closer view {at: The shaking lasted}
+> WS | slow push | still | ash | | An empty beach strewn with broken timbers and smashed crates after a great wave, early 19th century {src: build/gen/n_beach_1817.png} {at: When the sea went back}
 
 In 1861, another earthquake shook Aigio. The director of the Athens Observatory, Julius Schmidt, studied it and compared it with the earthquake that might have destroyed Helike. The search had become a scientific question.
 > MS | slow push | photo | neutral | | Photograph of the astronomer Julius Schmidt {src: build/photos/ref_jschmidt.jpg} {LT: Julius Schmidt | director of the Athens Observatory}
 
 Scholars began to hunt for the lost city. For more than a century they argued over where it lay. The Greek archaeologist Spyridon Marinatos, who uncovered the buried town of Akrotiri on Santorini, said that only a third world war could stop the discovery of Helike.
-> MS | slow push | photo | neutral | | Bust of Spyridon Marinatos at Akrotiri {src: build/photos/ref_marinatos.jpg} {LT: Spyridon Marinatos | Greek archaeologist}
+> MS | slow push | still | warm | | Nineteenth-century scholars bending over an old map spread on a desk by lamplight {src: build/gen/n_scholars_map.png}
+> MS | slow push | photo | neutral | | Bust of Spyridon Marinatos at Akrotiri {src: build/photos/ref_marinatos.jpg} {at: The Greek archaeologist} {LT: Spyridon Marinatos | Greek archaeologist}
 > WS | slow push | photo | neutral | | Excavated Bronze Age streets at Akrotiri, Santorini {src: build/photos/ref_akrotiri.jpg} {at: who uncovered} {LT: Akrotiri | Santorini, buried by a volcanic eruption}
 
 Akrotiri had been buried under volcanic ash when the volcano of Thera erupted, sometime in the sixteenth century BC. Marinatos began digging there in 1967, and within hours the first remains of the buried town appeared. The ash had preserved houses three storeys high, with their furniture, drains and wall paintings.
@@ -23,3 +26,4 @@ Everyone believed it was under the sea. In 1967 the American engineer Harold Edg
 
 In 1979 a Greek diver filmed a sunken town on the bottom of the gulf, with walls, roofs and streets. But no one could prove it was Helike.
 > WS | slow push | still | night | | A diver's torch lighting ancient walls and fallen roof tiles on a murky sea floor {src: build/gen/s_diver.png}
+> CU | slow push | detail | night | | crop=0.22,0.18,0.78,0.74 · closer view {at: But no one could}

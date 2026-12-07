@@ -2,10 +2,12 @@
 
 Greece is a land of earthquakes, and the Greeks knew it well. Most believed that earthquakes were the work of Poseidon, striking the earth with his trident.
 > WS | slow push | photo | neutral | | Ancient Greek vase painting of Poseidon with his trident {src: build/photos/ref_poseidon_vase.jpg} {LT: Poseidon with his trident | Greek vase painting}
-> WS | shake | still | warm | | A Greek village shaken by an earthquake, stones falling from a wall, a frightened goat, daylight {src: build/gen/s_quake_village.png} {at: striking the earth}
+> WS | shake | still | warm | | A Greek village shaken by an earthquake, stones falling from a wall, a frightened goat, daylight {src: build/gen/s_quake_village.png} {at: Most believed}
+> CU | slow push | detail | warm | | crop=0.15,0.25,0.75,0.8 · closer view {at: striking the earth with}
 
 But some had begun to look for natural causes. About fifty years before Helike's destruction, in 426 BC, a series of earthquakes struck central Greece. At Orobiae, on the island of Euboea, the sea pulled back from the shore, then returned in a huge wave that swept over much of the town.
 > MAP | static | vid | map | | The Malian Gulf and Euboea, 426 BC {src: build/motion/g_euboea.mp4}
+> WS | slow push | still | warm | | The sea pulling far back from a rocky Greek shore, the sea bed exposed, small boats stranded on the wet sand, 5th century BC {src: build/gen/n_sea_retreat.png} {at: the sea pulled back}
 
 The historian Thucydides was the first person known to explain why.
 > MS | slow push | photo | neutral | | Marble bust of Thucydides {src: build/photos/ref_thucydides.jpg} {LT: Thucydides | Athenian historian}

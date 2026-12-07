@@ -31,8 +31,8 @@ def zprompt(desc, size, refs, grade, B):
 def main():
     B = load_bible(); shots, zreq = [], []
     for ch in chapters():
+        last_img = None   # a detail beat may close in on the last picture of the previous paragraph in the same chapter
         for pi, p in enumerate(ch['paras']):
-            last_img = None
             for si, s in enumerate(p['shots']):
                 for r in s['refs']:
                     if r not in B['refs']: raise SystemExit(f"{ch['id']}:{s['line']} unknown ref @{r}")

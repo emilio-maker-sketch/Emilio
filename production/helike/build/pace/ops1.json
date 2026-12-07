@@ -1,0 +1,350 @@
+[
+[
+"after",
+"00",
+"g_greece373",
+"> WS | slow push | still | dusk | | A Doric temple on a coastal plain at dusk, the calm gulf and mountains beyond, smoke rising from tiled roofs of a Greek town, 4th century BC {src: build/gen/n_temple_shore.png} {at: Its name was Helike}"
+],
+[
+"after",
+"00",
+"c_animals",
+"> CU | slow push | still | dusk | | A snake sliding over a low dry-stone wall beside a country road at dusk, field mice running in the dust {src: build/gen/n_snake_wall.png} {at: streamed out of the city}"
+],
+[
+"before",
+"00",
+"ref_helike_plain",
+"> WS | slow push | still | warm | | Looking down through clear shallow green water at the tops of ancient stone walls on a muddy sea bed, sunlight rays {src: build/gen/n_walls_water.png}"
+],
+[
+"before",
+"00",
+"ref_helike_plain",
+"> EWS | slow push | still | warm | | A flat coastal river plain of olive groves and reeds beside the sea, haze, mountains behind {src: build/gen/n_silt_plain.png} {at: Then the ruins vanished}"
+],
+[
+"after",
+"00",
+"s_co_walls",
+"> WS | slow push | still | warm | | Granite temple pylons of an ancient Egyptian port beside a canal of the Nile, palm trees, quays, 4th century BC {src: build/gen/n_egypt_port.png} {at: an Egyptian port}"
+],
+[
+"after",
+"00",
+"ref_baiae_underwater3",
+"> EWS | slow push | still | warm | | Low round stone houses of a Stone Age fishing village on a sandy coast at morning, nets drying, no people {src: build/gen/n_stone_huts.png} {at: and a village older}"
+],
+[
+"detail",
+"01",
+"s_bronze_town",
+"more than four thousand years old"
+],
+[
+"detail",
+"01",
+"ref_homer",
+"among the cities",
+"0.2,0.08,0.8,0.55"
+],
+[
+"detail",
+"01",
+"ref_artemision",
+"The Greeks called him",
+"0.3,0.08,0.75,0.45"
+],
+[
+"detail",
+"01",
+"ref_panionion",
+"Even there",
+"0.3,0.3,0.9,0.8"
+],
+[
+"detail",
+"02",
+"s_feast",
+"is someone devoted"
+],
+[
+"after",
+"02",
+"ref_herodotus",
+"> MS | slow push | still | warm | | A richly dressed archaic Greek aristocrat reclining on cushions under a canopy, servants with fans, 6th century BC {src: build/gen/n_smindyrides.png} {at: Smindyrides, who outdid}"
+],
+[
+"before",
+"02",
+"s_sybaris_burns",
+"> WS | slow push | still | warm | | Archaic Greek hoplites with round bronze shields marching across a fertile plain, smoke rising from a city in the distance, 6th century BC {src: build/gen/n_kroton_army.png}"
+],
+[
+"at",
+"02",
+"s_sybaris_burns",
+"destroyed it"
+],
+[
+"before",
+"02",
+"ref_sybaris_park",
+"> WS | slow push | still | dusk | | Greek families with ox carts and bundles leaving along a dusty road, smoke behind them, 6th century BC {src: build/gen/n_exiles.png}"
+],
+[
+"before",
+"02",
+"ref_sybaris_park",
+"> EWS | slow push | still | warm | | A new Greek colonial town laid out on a straight grid of streets, fresh stone houses, seen from a hill, 5th century BC {src: build/gen/n_thurii.png} {at: In 444 BC}"
+],
+[
+"before",
+"02",
+"ref_sybaris_park",
+"> WS | slow push | still | warm | | A paved Roman street in a small provincial town, stone houses and a portico, 2nd century BC {src: build/gen/n_copia.png} {at: Later still, the Romans}"
+],
+[
+"at",
+"02",
+"ref_sybaris_park",
+"Parts of these cities"
+],
+[
+"detail",
+"02",
+"s_sybaris_ruins",
+"it would be Helike's turn"
+],
+[
+"detail",
+"03",
+"s_quake_village",
+"striking the earth with",
+"0.15,0.25,0.75,0.8"
+],
+[
+"at",
+"03",
+"s_quake_village",
+"Most believed"
+],
+[
+"after",
+"03",
+"g_euboea",
+"> WS | slow push | still | warm | | The sea pulling far back from a rocky Greek shore, the sea bed exposed, small boats stranded on the wet sand, 5th century BC {src: build/gen/n_sea_retreat.png} {at: the sea pulled back}"
+],
+[
+"after",
+"03",
+"n_sea_retreat",
+"> WS | shake | still | ash | | A great wave sweeping into a small Greek coastal town of stone houses, spray over the roofs {src: build/gen/n_wave_town.png} {at: then returned in a huge wave}"
+],
+[
+"detail",
+"04",
+"s_spartans",
+"Two years later"
+],
+[
+"detail",
+"04",
+"ref_strabo",
+"put the disaster down",
+"0.2,0.05,0.8,0.5"
+],
+[
+"before",
+"04",
+"s_comet",
+"> WS | slow push | still | night | | Pillars of fiery light in the night sky above the tiled roofs of a Greek town, people on a flat roof looking up {src: build/gen/n_flame_sky.png}"
+],
+[
+"at",
+"04",
+"s_comet",
+"a comet had appeared"
+],
+[
+"detail",
+"06_",
+"s_onlookers",
+"Helike was gone"
+],
+[
+"after",
+"06_",
+"ref_aigio",
+"> WS | slow push | still | ash | | A toppled stone altar and broken column drums on a muddy shore, grey waves, overcast morning {src: build/gen/n_empty_altar.png} {at: and Poseidon had lost}"
+],
+[
+"after",
+"06_",
+"s_leuctra",
+"> WS | slow push | still | dusk | | A battlefield plain at evening, abandoned round bronze shields and spears lying in the trampled grass {src: build/gen/n_leuctra_field.png} {at: Greece moved on}"
+],
+[
+"detail",
+"06b",
+"s_council",
+"Aigion, the city"
+],
+[
+"before",
+"06b",
+"ref_acrocorinth",
+"> WS | slow push | still | warm | | Hellenistic Greek soldiers with round shields marching along a coastal road below mountains, 3rd century BC {src: build/gen/n_league_march.png}"
+],
+[
+"before",
+"06b",
+"ref_acrocorinth",
+"> WS | slow push | still | night | | Greek soldiers carrying ladders up a rocky slope towards a fortress wall under a full moon {src: build/gen/n_night_attack.png} {at: in a daring night attack}"
+],
+[
+"at",
+"06b",
+"ref_acrocorinth",
+"and its great hilltop fortress"
+],
+[
+"before",
+"06b",
+"ref_polybius",
+"> WS | slow push | still | warm | | Roman legionaries of the Republic with oval shields marching through the gate of a Greek town, 2nd century BC {src: build/gen/n_romans_greece.png}"
+],
+[
+"at",
+"06b",
+"ref_polybius",
+"among them the historian"
+],
+[
+"before",
+"06b",
+"s_corinth_burns",
+"> WS | slow push | still | warm | | Roman legionaries and Greek soldiers clashing on a dusty plain, 2nd century BC {src: build/gen/n_battle146.png} {at: And in 146 BC}"
+],
+[
+"before",
+"07",
+"ref_eratosthenes",
+"> EWS | slow push | still | warm | | Calm grey water of the Gulf of Corinth at dawn, mountains beyond, a fishing boat far off {src: build/gen/n_calm_gulf.png}"
+],
+[
+"at",
+"07",
+"ref_eratosthenes",
+"the scholar Eratosthenes"
+],
+[
+"before",
+"07",
+"s_walls_under",
+"> WS | slow push | still | warm | | A traveller in a Greek cloak with a walking staff standing on a pebble beach looking out over the water, 2nd century AD {src: build/gen/n_pausanias.png}"
+],
+[
+"at",
+"07",
+"s_walls_under",
+"The walls of Helike"
+],
+[
+"detail",
+"07",
+"ref_plato",
+"Not long after",
+"0.2,0.05,0.8,0.5"
+],
+[
+"after",
+"07",
+"s_solon_priests",
+"> EWS | slow push | still | gold | | Egyptian temple pylons on the bank of the Nile at sunset, palm trees, still water {src: build/gen/n_nile_temple.png} {at: when he visited Egypt}"
+],
+[
+"before",
+"07",
+"s_atlantis_rings",
+"> EWS | slow push | still | gold | | A mythical island seen from the sea at sunrise, a green central hill, white cliffs, ancient style {src: build/gen/n_atlantis_island.png}"
+],
+[
+"at",
+"07",
+"s_atlantis_rings",
+"He built a palace"
+],
+[
+"before",
+"07",
+"s_atlantis_sinks",
+"> EWS | slow push | still | gold | | A mythical island city with gleaming bronze-clad walls and a great circular harbour full of ships seen from above at sunset {src: build/gen/n_atlantis_pride.png}"
+],
+[
+"before",
+"07",
+"s_atlantis_sinks",
+"> WS | slow push | still | warm | | Athenian hoplites in bronze armour holding a shield line on a rocky hillside, ancient Greece {src: build/gen/n_athens_hoplites.png} {at: until Athens stood}"
+],
+[
+"at",
+"07",
+"s_atlantis_sinks",
+"Then came earthquakes"
+],
+[
+"after",
+"07",
+"s_atlantis_sinks",
+"> EWS | slow push | still | ash | | A vast shoal of mud and shallow brown water in the open sea under a grey sky, no land in sight {src: build/gen/n_mud_shoal.png} {at: and left behind}"
+],
+[
+"detail",
+"07",
+"s_plato_shore",
+"But Plato was writing"
+],
+[
+"after",
+"08",
+"g_timeline",
+"> WS | slow push | still | ash | | The sea surging up into the mouth of a river on a Greek coast, foam over the banks, early 19th century {src: build/gen/n_river_surge.png} {at: and the sea rose again}"
+],
+[
+"after",
+"08",
+"n_river_surge",
+"> WS | slow push | still | ash | | Collapsed stone houses in a small Greek town of the early 19th century, rubble in the street, men searching {src: build/gen/n_ruins_1817.png} {at: In Aigio}"
+],
+[
+"detail",
+"08",
+"s_1817",
+"The shaking lasted"
+],
+[
+"after",
+"08",
+"s_1817",
+"> WS | slow push | still | ash | | An empty beach strewn with broken timbers and smashed crates after a great wave, early 19th century {src: build/gen/n_beach_1817.png} {at: When the sea went back}"
+],
+[
+"before",
+"08",
+"ref_marinatos",
+"> MS | slow push | still | warm | | Nineteenth-century scholars bending over an old map spread on a desk by lamplight {src: build/gen/n_scholars_map.png}"
+],
+[
+"at",
+"08",
+"ref_marinatos",
+"The Greek archaeologist"
+],
+[
+"detail",
+"08",
+"s_diver",
+"But no one could"
+]
+]
