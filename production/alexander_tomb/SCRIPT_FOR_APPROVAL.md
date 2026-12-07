@@ -1,18 +1,22 @@
 # COLD OPEN
 
-In November 2026, under a public garden in the middle of Alexandria, archaeologists uncovered the foundations of an enormous building. Massive limestone blocks, laid in a square about forty metres across, sealed inside a wall, with a tunnel running away beneath it.
+Under a public garden in the middle of Alexandria, an archaeologist has spent almost twenty years digging for one man. In November 2026, her team reached the foundations of an enormous building. Massive limestone blocks, laid in a square about forty metres across, sealed inside a wall. And running away beneath it, a tunnel.
 
-Coins buried in its foundations date it to the reign of a Greek king of Egypt called Ptolemy the Fourth. And an ancient writer tells us that Ptolemy the Fourth built one thing in Alexandria that the whole world came to see. A mausoleum, for his ancestors, and for Alexander the Great.
+She believes it is the tomb of Alexander the Great. Egypt's own experts are more careful. They call it a possible royal tomb, and nothing more. Because Alexander's tomb has been lost for more than fifteen hundred years. And the story of how it was lost is stranger than any legend.
 
-The woman who has led the dig for almost twenty years believes she has found it. The tomb of Alexander. Egypt's own experts are more careful. They call it a possible royal tomb, and nothing more.
+When Alexander died, his body did not go quietly to its grave. It was sealed in a coffin of hammered gold, packed in spices, and placed inside a golden temple on wheels, pulled by sixty-four mules wearing golden bells. Whole cities came out to watch it pass.
 
-Because this is not the first time someone has claimed to find it. For more than fifteen hundred years, the grave of the most famous man of the ancient world has been lost.
+Then it was hijacked. One of Alexander's own generals met the funeral with an army, and carried the body off to Egypt. The regent of the empire marched after him to take it back, and lost his army in the Nile, to the current and to the crocodiles. His own officers killed him.
 
-It was not always hidden. For more than five hundred years, the body of Alexander lay in the heart of Alexandria, and the most powerful men on Earth came to look at his face. One Roman ruler crowned him with gold, reached out to touch him, and a piece of his nose broke off. Another took the armour from his coffin. A third locked the doors, so that no one would ever see him again.
+For more than five hundred years after that, the body lay on display in Alexandria. Kings stripped the gold from its coffin. Roman rulers came to look at its face. One placed a golden crown on it, reached out to touch it, and a piece of the nose broke off. Another took the armour from the coffin, and wore it. A third locked the doors, so that no one would ever see Alexander again.
 
-And then, sometime after that, the tomb disappeared so completely that even the people of Alexandria could no longer say where it had been.
+And then the tomb vanished. Within two centuries, a preacher could stand in front of his congregation and ask: tell me, where is the tomb of Alexander? And no one could answer.
 
-This is the story of the most fought-over corpse in history. How Alexander's body was hijacked on its way to burial. How a war was fought over it, how kings robbed it, how emperors worshipped it. And how, at the end, it simply vanished.
+Since then, it has been claimed again and again. In a mosque, in the desert, in Greece, even in a cathedral in Venice. None of them has ever been proved.
+
+So what really happened to the body of Alexander the Great? Who took it, who robbed it, who lost it? And is it lying, at last, under a garden in Alexandria?
+
+This is the story of the most fought-over corpse in history.
 # CHAPTER 1: THE KING IS DEAD
 
 In June of the year 323 before Christ, in the city of Babylon, Alexander of Macedon lay dying.
