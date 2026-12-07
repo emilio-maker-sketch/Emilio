@@ -109,16 +109,16 @@ Runtime 44.2 min · 378 shots · 269/378 cuts on a sentence boundary · 3 shots 
 | 10:10–10:14 | 06-03-1 | The Achaeans had lost their leading city, and Poseidon had lost his fa | still: A toppled stone altar and broken column drums on a muddy sho | pass | pass | pass | pass | Approved |
 | 10:14–10:22 | 06-04-0 | Two years later, in 371 BC, the Spartans were crushed at Leuctra. | still: Theban hoplites in close formation advancing across a plain, | pass | pass | pass | pass | Approved |
 | 10:22–10:27 | 06-04-1 | Greece moved on. | still: A battlefield plain at evening, abandoned round bronze shiel | pass | pass | pass | pass | Approved |
-| 10:32–10:45 | 06-00-0 |  | footage: The revived Achaean League: Dyme, Patrae, Tritaea, Aigion | pass | pass | pass | pass | Approved |
-| 10:45–10:48 | 06-00-1 | A century after the disaster, in 281 BC, four small cities of western  | still: Delegates in Greek cloaks meeting in a stone council hall wi | pass | pass | pass | pass | Approved |
-| 10:48–10:54 | 06-00-2 | Aigion, the city that had taken Helike's land, joined them soon after. | detail: closer view | pass | pass | pass | pass | Approved |
-| 10:54–11:04 | 06-01-0 | Under its leader Aratus, the League grew powerful. | photo: The Acrocorinth fortress above Corinth | pass | pass | pass | pass | Approved |
-| 11:04–11:10 | 06-01-1 | In 243 BC, in a daring night attack, Aratus captured Corinth and its g | detail: closer view | pass | pass | pass | pass | Approved |
-| 11:10–11:19 | 06-02-0 | Soon the League held much of the Peloponnese. | footage: The Achaean League at its height, c. 200 BC | pass | pass | pass | pass | Approved |
-| 11:19–11:31 | 06-03-0 | But a greater power was rising in the west. | photo: Stele relief of Polybius | pass | pass | pass | pass | Approved |
-| 11:31–11:36 | 06-03-1 | And in 146 BC the League went to war with Rome, and lost. | still: Roman legionaries and Greek soldiers clashing on a dusty pla | pass | pass | pass | pass | Approved |
-| 11:36–11:41 | 06-03-2 | That same year the Romans destroyed Corinth. | still: A great Greek city burning at night below a hilltop fortress | pass | pass | pass | pass | Approved |
-| 11:41–11:48 | 06-04-0 | The cities of Achaea had survived the earthquake. | photo: Ruins of the Temple of Apollo at Corinth | pass | pass | pass | pass | Approved |
+| 10:32–10:45 | 06b-00-0 |  | footage: The revived Achaean League: Dyme, Patrae, Tritaea, Aigion | pass | pass | pass | pass | Approved |
+| 10:45–10:48 | 06b-00-1 | A century after the disaster, in 281 BC, four small cities of western  | still: Delegates in Greek cloaks meeting in a stone council hall wi | pass | pass | pass | pass | Approved |
+| 10:48–10:54 | 06b-00-2 | Aigion, the city that had taken Helike's land, joined them soon after. | detail: closer view | pass | pass | pass | pass | Approved |
+| 10:54–11:04 | 06b-01-0 | Under its leader Aratus, the League grew powerful. | photo: The Acrocorinth fortress above Corinth | pass | pass | pass | pass | Approved |
+| 11:04–11:10 | 06b-01-1 | In 243 BC, in a daring night attack, Aratus captured Corinth and its g | detail: closer view | pass | pass | pass | pass | Approved |
+| 11:10–11:19 | 06b-02-0 | Soon the League held much of the Peloponnese. | footage: The Achaean League at its height, c. 200 BC | pass | pass | pass | pass | Approved |
+| 11:19–11:31 | 06b-03-0 | But a greater power was rising in the west. | photo: Stele relief of Polybius | pass | pass | pass | pass | Approved |
+| 11:31–11:36 | 06b-03-1 | And in 146 BC the League went to war with Rome, and lost. | still: Roman legionaries and Greek soldiers clashing on a dusty pla | pass | pass | pass | pass | Approved |
+| 11:36–11:41 | 06b-03-2 | That same year the Romans destroyed Corinth. | still: A great Greek city burning at night below a hilltop fortress | pass | pass | pass | pass | Approved |
+| 11:41–11:48 | 06b-04-0 | The cities of Achaea had survived the earthquake. | photo: Ruins of the Temple of Apollo at Corinth | pass | pass | pass | pass | Approved |
 | 11:52–12:00 | 07-00-0 |  | still: Calm grey water of the Gulf of Corinth at dawn, mountains be | pass | pass | pass | pass | Approved |
 | 12:00–12:04 | 07-00-1 | About a hundred and fifty years later, the scholar Eratosthenes visite | photo: Old engraving portrait of Eratosthenes | pass | pass | pass | pass | Approved |
 | 12:04–12:10 | 07-00-2 | He reported that a bronze statue of Poseidon was still standing in the | footage: A bronze statue of Poseidon standing in shallow green water, | pass | pass | pass | pass | Approved |

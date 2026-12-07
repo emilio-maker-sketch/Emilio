@@ -36,7 +36,7 @@ def main():
             for si, s in enumerate(p['shots']):
                 for r in s['refs']:
                     if r not in B['refs']: raise SystemExit(f"{ch['id']}:{s['line']} unknown ref @{r}")
-                sid = f"{ch['id'][:2]}-{pi:02d}-{si}"
+                sid = f"{ch['id'].split('_')[0]}-{pi:02d}-{si}"
                 d = s['desc']; x = {'id': sid, 'chapter': ch['id'], 'para': pi, 'idx': si, **{k: s[k] for k in ('kind', 'size', 'move', 'grade', 'refs')}}
                 m = LT_RE.search(d)
                 if m: x['lt'] = [m.group(1).strip(), m.group(2).strip()]; d = LT_RE.sub('', d).strip()

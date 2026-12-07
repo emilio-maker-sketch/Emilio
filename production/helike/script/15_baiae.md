@@ -43,7 +43,7 @@ But Baiae was built on the slope of an ancient volcanic crater, in the Phlegraea
 
 In nearby Pozzuoli, the marble columns of a Roman market are drilled with the holes of sea molluscs up to seven metres above the ground. The land had sunk so far that the sea covered them, and then rose again.
 > WS | slow push | photo | neutral | | The columns of the Macellum of Pozzuoli {src: build/photos/ref_macellum.jpg} {LT: The Macellum of Pozzuoli | Roman market}
-> CU | slow push | detail | neutral | | crop=0.35,0.1,0.7,0.6 · closer view {at: drilled with the holes}
+> CU | slow push | detail | neutral | | crop=0.3,0.42,0.62,0.9 · closer view {at: drilled with the holes}
 > WS | slow push | photo | neutral | | The columns of the so-called Temple of Serapis at Pozzuoli {src: build/photos/ref_serapeum.jpg} {at: The land had sunk}
 
 In 1830 the geologist Charles Lyell chose these columns for the frontispiece of his Principles of Geology. They proved, he argued, that the solid ground beneath our feet can slowly sink and rise again. The lesson of Baiae helped to found modern geology.

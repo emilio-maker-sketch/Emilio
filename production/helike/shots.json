@@ -1610,7 +1610,7 @@
   "desc": "A battlefield plain at evening, abandoned round bronze shields and spears lying in the trampled grass"
  },
  {
-  "id": "06-00-0",
+  "id": "06b-00-0",
   "chapter": "06b_league",
   "para": 0,
   "idx": 0,
@@ -1623,7 +1623,7 @@
   "desc": "The revived Achaean League: Dyme, Patrae, Tritaea, Aigion"
  },
  {
-  "id": "06-00-1",
+  "id": "06b-00-1",
   "chapter": "06b_league",
   "para": 0,
   "idx": 1,
@@ -1637,7 +1637,7 @@
   "desc": "Delegates in Greek cloaks meeting in a stone council hall with columns, voting with pebbles, 3rd century BC"
  },
  {
-  "id": "06-00-2",
+  "id": "06b-00-2",
   "chapter": "06b_league",
   "para": 0,
   "idx": 2,
@@ -1653,11 +1653,11 @@
    0.78,
    0.74
   ],
-  "parent": "06-00-1",
+  "parent": "06b-00-1",
   "desc": "closer view"
  },
  {
-  "id": "06-01-0",
+  "id": "06b-01-0",
   "chapter": "06b_league",
   "para": 1,
   "idx": 0,
@@ -1675,7 +1675,7 @@
   "desc": "The Acrocorinth fortress above Corinth"
  },
  {
-  "id": "06-01-1",
+  "id": "06b-01-1",
   "chapter": "06b_league",
   "para": 1,
   "idx": 1,
@@ -1691,11 +1691,11 @@
    0.78,
    0.74
   ],
-  "parent": "06-01-0",
+  "parent": "06b-01-0",
   "desc": "closer view"
  },
  {
-  "id": "06-02-0",
+  "id": "06b-02-0",
   "chapter": "06b_league",
   "para": 2,
   "idx": 0,
@@ -1708,7 +1708,7 @@
   "desc": "The Achaean League at its height, c. 200 BC"
  },
  {
-  "id": "06-03-0",
+  "id": "06b-03-0",
   "chapter": "06b_league",
   "para": 3,
   "idx": 0,
@@ -1726,7 +1726,7 @@
   "desc": "Stele relief of Polybius"
  },
  {
-  "id": "06-03-1",
+  "id": "06b-03-1",
   "chapter": "06b_league",
   "para": 3,
   "idx": 1,
@@ -1740,7 +1740,7 @@
   "desc": "Roman legionaries and Greek soldiers clashing on a dusty plain, 2nd century BC"
  },
  {
-  "id": "06-03-2",
+  "id": "06b-03-2",
   "chapter": "06b_league",
   "para": 3,
   "idx": 2,
@@ -1758,7 +1758,7 @@
   "desc": "A great Greek city burning at night below a hilltop fortress, Roman soldiers in the streets, 146 BC"
  },
  {
-  "id": "06-04-0",
+  "id": "06b-04-0",
   "chapter": "06b_league",
   "para": 4,
   "idx": 0,
@@ -4830,10 +4830,10 @@
   "refs": [],
   "at": "drilled with the holes",
   "crop": [
-   0.35,
-   0.1,
-   0.7,
-   0.6
+   0.3,
+   0.42,
+   0.62,
+   0.9
   ],
   "parent": "15-09-0",
   "desc": "closer view"

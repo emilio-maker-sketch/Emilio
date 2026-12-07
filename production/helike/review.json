@@ -701,7 +701,7 @@
  },
  "ref_herodcoin": {
   "status": "VERIFIED",
-  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description"
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description; white background darkened to charcoal (original kept as orig_*)"
  },
  "ref_herodotus": {
   "status": "VERIFIED",
@@ -729,7 +729,7 @@
  },
  "ref_julian_coin": {
   "status": "VERIFIED",
-  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description; white background darkened to charcoal (original kept as orig_*)",
   "focus": [
    0.3,
    0.5
@@ -841,7 +841,7 @@
  },
  "ref_sybaris_coin": {
   "status": "VERIFIED",
-  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description"
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; matches the shot description; white background darkened to charcoal (original kept as orig_*)"
  },
  "ref_sybaris_park": {
   "status": "VERIFIED",
@@ -1113,7 +1113,7 @@
  },
  "ref_helike_coin": {
   "status": "VERIFIED",
-  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; white background darkened to charcoal (original kept as orig_*)",
   "focus": [
    0.5,
    0.5

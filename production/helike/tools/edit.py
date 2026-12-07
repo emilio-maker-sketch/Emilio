@@ -176,9 +176,9 @@ def plan(_=None):
                 keep.append(s)
             if not keep:
                 if not last_src: raise SystemExit(f'{ch} para {pi}: nothing to show')
-                keep = [{'id': f'{ch[:2]}-{pi:02d}-x', 'chapter': ch, 'para': pi, 'kind': 'still', 'size': 'WS', 'move': 'drift', 'grade': last_src[2],
+                keep = [{'id': f"{ch.split('_')[0]}-{pi:02d}-x", 'chapter': ch, 'para': pi, 'kind': 'still', 'size': 'WS', 'move': 'drift', 'grade': last_src[2],
                          'refs': [], 'desc': '', 'src': last_src[0], 'crop': window(last_src[1], last_src[3], 0.8), 'focus': last_src[3]}]
-                SKIPPED.append((f'{ch[:2]}-{pi:02d}', 'paragraph had no verified picture: reused the previous one, reframed on its subject'))
+                SKIPPED.append((f"{ch.split('_')[0]}-{pi:02d}", 'paragraph had no verified picture: reused the previous one, reframed on its subject'))
             # cut points: proportional, then snapped to sentence boundaries
             for k_, s_ in enumerate(keep):   # a statistic that opens a paragraph sits over that paragraph's own first picture, not the last one
                 if s_['kind'] == 'stat' and k_ == 0:

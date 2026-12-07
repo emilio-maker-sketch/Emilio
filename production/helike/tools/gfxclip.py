@@ -21,7 +21,7 @@ class Counter:
         self.sub = D.rgba_text(spec['sub'], D.F_MED, 34, (225, 228, 238, 255), shadow=4)
         self.src = D.rgba_text('SOURCE: ' + spec['source'], D.F_MED, 20, (170, 176, 200, 255))
     def frame(self, t, dur):
-        a = self.bg.copy(); k = D.sstep((t - 0.2) / 1.6); st = 1000 if self.s['value'] >= 20000 else 10; n = self.s['value'] if k >= 0.999 else int(round(self.s['value'] * k / st)) * st
+        a = self.bg.copy(); k = D.sstep((t - 0.2) / 1.6); st = 1000 if self.s['value'] >= 20000 else 10 if self.s['value'] >= 200 else 1; n = self.s['value'] if k >= 0.999 else int(round(self.s['value'] * k / st)) * st
         txt = self.s['fmt'].format(n=f'{n:,}'); num = D.rgba_text(txt, D.F_BLACK, 190, (255, 255, 255, 255), shadow=12)
         a = D.paste(a, self.kick, W / 2 - self.kick.shape[1] / 2, H * 0.30, D.sstep(t / 0.4))
         a = D.paste(a, num, W / 2 - num.shape[1] / 2, H * 0.36, D.sstep(t / 0.3))

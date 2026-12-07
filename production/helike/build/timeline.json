@@ -3198,7 +3198,7 @@
    ],
    "clip": "/home/user/Emilio/production/helike/build/motion/g_count12.mp4",
    "tone": "explain",
-   "anchored": true,
+   "anchored": false,
    "lb": 0
   },
   {
@@ -3322,7 +3322,7 @@
     0.0
    ],
    "tone": "mystery",
-   "anchored": true,
+   "anchored": false,
    "lb": 0
   },
   {
@@ -3430,7 +3430,7 @@
    "line2": "THE LEAGUE WITHOUT HELIKE",
    "chapter": "06b_league",
    "bg": {
-    "id": "06-03-1",
+    "id": "06b-03-1",
     "grade": "warm",
     "desc": "Roman legionaries and Greek soldiers clashing on a dusty plain, 2nd century BC",
     "clip": null,
@@ -3440,8 +3440,8 @@
   },
   {
    "type": "shot",
-   "id": "06-00-0",
-   "sid": "06-00-0",
+   "id": "06b-00-0",
+   "sid": "06b-00-0",
    "chapter": "06b_league",
    "para": 0,
    "start": 632.277,
@@ -3474,8 +3474,8 @@
   },
   {
    "type": "shot",
-   "id": "06-00-1",
-   "sid": "06-00-1",
+   "id": "06b-00-1",
+   "sid": "06b-00-1",
    "chapter": "06b_league",
    "para": 0,
    "start": 645.327,
@@ -3501,8 +3501,8 @@
   },
   {
    "type": "shot",
-   "id": "06-00-2",
-   "sid": "06-00-2",
+   "id": "06b-00-2",
+   "sid": "06b-00-2",
    "chapter": "06b_league",
    "para": 0,
    "start": 648.267,
@@ -3534,8 +3534,8 @@
   },
   {
    "type": "shot",
-   "id": "06-01-0",
-   "sid": "06-01-0",
+   "id": "06b-01-0",
+   "sid": "06b-01-0",
    "chapter": "06b_league",
    "para": 1,
    "start": 654.914,
@@ -3571,8 +3571,8 @@
   },
   {
    "type": "shot",
-   "id": "06-01-1",
-   "sid": "06-01-1",
+   "id": "06b-01-1",
+   "sid": "06b-01-1",
    "chapter": "06b_league",
    "para": 1,
    "start": 664.645,
@@ -3604,8 +3604,8 @@
   },
   {
    "type": "shot",
-   "id": "06-02-0",
-   "sid": "06-02-0",
+   "id": "06b-02-0",
+   "sid": "06b-02-0",
    "chapter": "06b_league",
    "para": 2,
    "start": 670.505,
@@ -3638,8 +3638,8 @@
   },
   {
    "type": "shot",
-   "id": "06-03-0",
-   "sid": "06-03-0",
+   "id": "06b-03-0",
+   "sid": "06b-03-0",
    "chapter": "06b_league",
    "para": 3,
    "start": 679.022,
@@ -3675,8 +3675,8 @@
   },
   {
    "type": "shot",
-   "id": "06-03-1",
-   "sid": "06-03-1",
+   "id": "06b-03-1",
+   "sid": "06b-03-1",
    "chapter": "06b_league",
    "para": 3,
    "start": 691.046,
@@ -3702,8 +3702,8 @@
   },
   {
    "type": "shot",
-   "id": "06-03-2",
-   "sid": "06-03-2",
+   "id": "06b-03-2",
+   "sid": "06b-03-2",
    "chapter": "06b_league",
    "para": 3,
    "start": 696.705,
@@ -3733,8 +3733,8 @@
   },
   {
    "type": "shot",
-   "id": "06-04-0",
-   "sid": "06-04-0",
+   "id": "06b-04-0",
+   "sid": "06b-04-0",
    "chapter": "06b_league",
    "para": 4,
    "start": 701.249,
@@ -9897,14 +9897,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/helike/build/photos/ref_macellum.jpg",
    "crop": [
-    0.35,
-    0.1,
-    0.7,
-    0.6
+    0.3,
+    0.42,
+    0.62,
+    0.9
    ],
    "focus": [
-    0.5249999999999999,
-    0.35
+    0.45999999999999996,
+    0.66
    ],
    "move": "dolly_in",
    "tr": [

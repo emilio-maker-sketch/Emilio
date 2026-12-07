@@ -147,7 +147,7 @@ def direct(data):
             if not n or o['para'] >= len(n['paras']) or o['para'] >= len(vs): continue
             ta = E.word_time(n['paras'][o['para']], o['at'])
             if ta is None: raise SystemExit(f"overlay anchor {o['at']!r} is not in the narration")
-            out.append(dict(o, type='overlay', id=f"ov-{o['chapter'][:2]}-{o['para']}-{o['kind']}", start=round(vs[o['para']]['start'] + ta - 0.1, 3)))
+            out.append(dict(o, type='overlay', id=f"ov-{o['chapter'].split('_')[0]}-{o['para']}-{o['kind']}", start=round(vs[o['para']]['start'] + ta - 0.1, 3)))
         for x in shots:                          # graphics timed to the words: each "at" phrase -> seconds from the shot's start
             spec = DOCGFX.get(x.get('gfx') or x['sid'])
             if not spec: continue

@@ -240,15 +240,22 @@ class Stamp:
         return a
 
 class QuoteCard:
-    """A short quotation over the picture: large serif-free white text, centred low, with its source line."""
+    """A quotation over the picture: white text centred low, wrapped to at most ~40 characters a line, with its source line."""
     def __init__(self, q, src):
-        self.q = rgba_text(q, F_BOLD, 64, (255, 255, 255, 255), shadow=10); self.s = rgba_text(src.upper(), F_SEMI, 24, ACCENT + (255,), track=0.18, shadow=5)
+        import textwrap
+        size = 64 if len(q) <= 60 else 52 if len(q) <= 130 else 44
+        lines = textwrap.wrap(q, 40 if size == 64 else 52 if size == 52 else 60)
+        self.lines = [rgba_text(l, F_BOLD, size, (255, 255, 255, 255), shadow=10) for l in lines]
+        self.s = rgba_text(src.upper(), F_SEMI, 24, ACCENT + (255,), track=0.18, shadow=5)
+        self.lh = int(size * 1.22)
     def draw(self, a, t, dur):
         if t < 0.4: return a
-        k = min(sstep((t - 0.4) / 0.7), sstep((dur - t) / 0.5)); y = H * 0.62
-        yy = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]; a *= (1 - 0.45 * k * np.clip((yy - 0.4) / 0.6, 0, 1))
-        a = paste(a, self.q, W / 2 - self.q.shape[1] / 2, y + 16 * (1 - k), k)
-        a = paste(a, self.s, W / 2 - self.s.shape[1] / 2, y + self.q.shape[0] + 18, k)
+        k = min(sstep((t - 0.4) / 0.7), sstep((dur - t) / 0.5)); n = len(self.lines)
+        y = min(H * 0.62, H - 90 - self.s.shape[0] - n * self.lh)
+        yy = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]; a *= (1 - 0.5 * k * np.clip((yy - (y / H - 0.15)) / 0.6, 0, 1))
+        for i, l in enumerate(self.lines):
+            a = paste(a, l, W / 2 - l.shape[1] / 2, y + i * self.lh + 16 * (1 - k), k)
+        a = paste(a, self.s, W / 2 - self.s.shape[1] / 2, y + n * self.lh + 14, k)
         return a
 
 class Watermark:
