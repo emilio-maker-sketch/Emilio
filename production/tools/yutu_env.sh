@@ -1,4 +1,6 @@
 # Source this before running yutu:  . production/tools/yutu_env.sh
+# Check it works:  yutu channel list --for mine   (this yutu version has no --mine flag)
+# The app is in Testing, so the refresh token expires 7 days after it was made (renew in the OAuth Playground).
 # Builds yutu's credential and token from three environment variables set in the
 # cloud environment's settings (never in the repo or the chat):
 #   YT_CLIENT_ID, YT_CLIENT_SECRET  - OAuth client (Web application) from Google Cloud

@@ -85,3 +85,9 @@ Do not judge a video on CTR alone. Read impressions, traffic source, retention a
 | Evergreen | judgement, plus the growth % if vidIQ gives one |
 | Fits Ancient World Files | judgement |
 Overall = mean. Data factors are listed first so the evidence is visible.
+
+## yutu (YouTube Data and Analytics API, free)
+- Credentials: environment variables `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (set in the cloud environment, never in the repo or chat).
+- Use: `. production/tools/yutu_env.sh && yutu channel list --for mine`.
+- The Google app is in Testing: the refresh token expires 7 days after it is made. When calls fail with `invalid_grant`, the owner renews it in the OAuth Playground and replaces `YT_REFRESH_TOKEN`.
+- Use yutu instead of vidIQ for our own channel's analytics, uploads and metadata fixes. Uploads go up private or scheduled; nothing goes public without the owner's OK.
