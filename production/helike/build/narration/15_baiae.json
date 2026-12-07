@@ -1,0 +1,296 @@
+{
+ "id": "15_baiae",
+ "title": "CHAPTER 16: BAIAE",
+ "paras": [
+  {
+   "wav": "build/narration/15_baiae/00.wav",
+   "dur": 8.08,
+   "sentences": [
+    {
+     "text": "On the Bay of Naples there was a town where Rome's rich and powerful went to enjoy themselves.",
+     "start": 0.0,
+     "end": 6.032
+    },
+    {
+     "text": "Its name was Baiae.",
+     "start": 6.412,
+     "end": 8.08
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/01.wav",
+   "dur": 23.16,
+   "sentences": [
+    {
+     "text": "From about a hundred years before Christ, the great men of Rome built villas there.",
+     "start": 0.0,
+     "end": 4.994
+    },
+    {
+     "text": "Marius, Lucullus and Pompey all came here, and Julius Caesar had a villa.",
+     "start": 5.374,
+     "end": 10.349
+    },
+    {
+     "text": "Later, emperors built palaces, each trying to outdo the last.",
+     "start": 10.729,
+     "end": 14.744
+    },
+    {
+     "text": "Nero had a villa there.",
+     "start": 15.124,
+     "end": 16.755
+    },
+    {
+     "text": "The emperor Hadrian died at his villa in Baiae in AD 138.",
+     "start": 17.135,
+     "end": 23.16
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/02.wav",
+   "dur": 10.855,
+   "sentences": [
+    {
+     "text": "From 36 BC, the nearby Portus Julius was the base of Rome's western fleet, until its lake harbour silted up and the fleet moved to Cape Misenum.",
+     "start": 0.0,
+     "end": 10.855
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/03.wav",
+   "dur": 13.415,
+   "sentences": [
+    {
+     "text": "Hot springs fed its famous baths.",
+     "start": 0.0,
+     "end": 2.257
+    },
+    {
+     "text": "Roman doctors sent patients there to be healed.",
+     "start": 2.637,
+     "end": 5.759
+    },
+    {
+     "text": "The great domed halls that still stand today, called temples by later visitors, were really parts of these baths.",
+     "start": 6.139,
+     "end": 13.415
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/04.wav",
+   "dur": 13.479,
+   "sentences": [
+    {
+     "text": "The largest, the so-called Temple of Diana, has been linked to the emperor Alexander Severus, who may have built it in honour of his mother.",
+     "start": 0.0,
+     "end": 8.931
+    },
+    {
+     "text": "Its giant dome once gathered the vapours rising from the ground.",
+     "start": 9.311,
+     "end": 13.48
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/05.wav",
+   "dur": 10.129,
+   "sentences": [
+    {
+     "text": "Baiae was also notorious.",
+     "start": 0.0,
+     "end": 2.141
+    },
+    {
+     "text": "The philosopher Seneca called it \"a harbour of vice\".",
+     "start": 2.521,
+     "end": 6.03
+    },
+    {
+     "text": "People spoke of beach parties and long drinking sessions.",
+     "start": 6.41,
+     "end": 10.129
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/06.wav",
+   "dur": 16.058,
+   "sentences": [
+    {
+     "text": "Baiae was also a place of art.",
+     "start": 0.0,
+     "end": 2.218
+    },
+    {
+     "text": "In the cellar of one bath house, archaeologists found a hoard of plaster casts of famous Greek statues.",
+     "start": 2.598,
+     "end": 9.556
+    },
+    {
+     "text": "It seems a workshop here mass-produced copies of Greek masterpieces for the villas of Italy.",
+     "start": 9.936,
+     "end": 16.058
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/07.wav",
+   "dur": 13.947,
+   "sentences": [
+    {
+     "text": "It was here, the historian Suetonius wrote, that the emperor Caligula built a bridge of ships, about three miles long, across the bay to Puteoli, and rode across it on horseback in a golden cloak.",
+     "start": 0.0,
+     "end": 13.947
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/08.wav",
+   "dur": 15.06,
+   "sentences": [
+    {
+     "text": "But Baiae was built on the slope of an ancient volcanic crater, in the Phlegraean Fields.",
+     "start": 0.0,
+     "end": 6.065
+    },
+    {
+     "text": "The ground here rises and falls, slowly, over years and centuries.",
+     "start": 6.445,
+     "end": 10.963
+    },
+    {
+     "text": "The Greek word for it is bradyseism, \"slow movement\".",
+     "start": 11.343,
+     "end": 15.06
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/09.wav",
+   "dur": 14.397,
+   "sentences": [
+    {
+     "text": "In nearby Pozzuoli, the marble columns of a Roman market are drilled with the holes of sea molluscs up to seven metres above the ground.",
+     "start": 0.0,
+     "end": 9.102
+    },
+    {
+     "text": "The land had sunk so far that the sea covered them, and then rose again.",
+     "start": 9.482,
+     "end": 14.397
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/10.wav",
+   "dur": 18.623,
+   "sentences": [
+    {
+     "text": "In 1830 the geologist Charles Lyell chose these columns for the frontispiece of his Principles of Geology.",
+     "start": 0.0,
+     "end": 7.951
+    },
+    {
+     "text": "They proved, he argued, that the solid ground beneath our feet can slowly sink and rise again.",
+     "start": 8.331,
+     "end": 14.767
+    },
+    {
+     "text": "The lesson of Baiae helped to found modern geology.",
+     "start": 15.146,
+     "end": 18.623
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/11.wav",
+   "dur": 12.366,
+   "sentences": [
+    {
+     "text": "Between the third and fifth centuries AD, and again a century later, the shore of Baiae sank.",
+     "start": 0.0,
+     "end": 6.47
+    },
+    {
+     "text": "By the eighth century, the lower town, with its villas and its harbour, lay under the sea.",
+     "start": 6.85,
+     "end": 12.366
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/12.wav",
+   "dur": 23.935,
+   "sentences": [
+    {
+     "text": "Even after the lower town had gone, Baiae was not forgotten.",
+     "start": 0.0,
+     "end": 4.033
+    },
+    {
+     "text": "In the sixth century, the Ostrogothic king Athalaric still praised its bay, its oysters and its healing waters.",
+     "start": 4.413,
+     "end": 11.817
+    },
+    {
+     "text": "The town was sacked by raiders, and by 1500 it had been abandoned because of malaria.",
+     "start": 12.197,
+     "end": 18.385
+    },
+    {
+     "text": "In the sixteenth century a Spanish viceroy built a castle on the headland above it.",
+     "start": 18.765,
+     "end": 23.935
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/13.wav",
+   "dur": 21.223,
+   "sentences": [
+    {
+     "text": "And the ground is still moving.",
+     "start": 0.0,
+     "end": 1.895
+    },
+    {
+     "text": "Between 1968 and 1972 the land around Pozzuoli rose by 1.7 metres.",
+     "start": 2.275,
+     "end": 10.17
+    },
+    {
+     "text": "Between 1982 and 1984 it rose another 1.8 metres, with swarms of small earthquakes, and thirty thousand people were evacuated.",
+     "start": 10.55,
+     "end": 21.223
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_baiae/14.wav",
+   "dur": 19.354,
+   "sentences": [
+    {
+     "text": "Today it is an underwater archaeological park.",
+     "start": 0.0,
+     "end": 3.296
+    },
+    {
+     "text": "Divers swim over mosaic floors, the walls of villas, and statues still lying where they fell.",
+     "start": 3.676,
+     "end": 9.988
+    },
+    {
+     "text": "In 2023 archaeologists found the remains of another sunken villa, with marble floors and an ornate mosaic.",
+     "start": 10.368,
+     "end": 19.354
+    }
+   ]
+  }
+ ]
+}

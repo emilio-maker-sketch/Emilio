@@ -1,0 +1,153 @@
+{
+ "id": "08_search",
+ "title": "CHAPTER 9: THE SEARCH",
+ "paras": [
+  {
+   "wav": "build/narration/08_search/00.wav",
+   "dur": 16.34,
+   "sentences": [
+    {
+     "text": "The earth did not forget Helike.",
+     "start": 0.0,
+     "end": 2.178
+    },
+    {
+     "text": "On the twenty-third of August 1817, an earthquake struck the same coast and the sea rose again at the river mouths.",
+     "start": 2.558,
+     "end": 10.74
+    },
+    {
+     "text": "In Aigio, sixty-five people died and two thirds of the town was ruined.",
+     "start": 11.12,
+     "end": 16.34
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_search/01.wav",
+   "dur": 17.907,
+   "sentences": [
+    {
+     "text": "Witnesses said the 1817 earthquake began with a sudden explosion, like a battery of cannon.",
+     "start": 0.0,
+     "end": 6.989
+    },
+    {
+     "text": "The shaking lasted a minute and a half.",
+     "start": 7.369,
+     "end": 10.094
+    },
+    {
+     "text": "When the sea went back, the artillery stores that had stood on the shore had vanished, and the beach itself had been swept away.",
+     "start": 10.474,
+     "end": 17.907
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_search/02.wav",
+   "dur": 16.088,
+   "sentences": [
+    {
+     "text": "In 1861, another earthquake shook Aigio.",
+     "start": 0.0,
+     "end": 3.774
+    },
+    {
+     "text": "The director of the Athens Observatory, Julius Schmidt, studied it and compared it with the earthquake that might have destroyed Helike.",
+     "start": 4.154,
+     "end": 13.05
+    },
+    {
+     "text": "The search had become a scientific question.",
+     "start": 13.43,
+     "end": 16.088
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_search/03.wav",
+   "dur": 19.387,
+   "sentences": [
+    {
+     "text": "Scholars began to hunt for the lost city.",
+     "start": 0.0,
+     "end": 2.53
+    },
+    {
+     "text": "For more than a century they argued over where it lay.",
+     "start": 2.91,
+     "end": 6.29
+    },
+    {
+     "text": "The Greek archaeologist Spyridon Marinatos, who uncovered the buried town of Akrotiri on Santorini, said that only a third world war could stop the discovery of Helike.",
+     "start": 6.67,
+     "end": 19.387
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_search/04.wav",
+   "dur": 23.704,
+   "sentences": [
+    {
+     "text": "Akrotiri had been buried under volcanic ash when the volcano of Thera erupted, sometime in the sixteenth century BC.",
+     "start": 0.0,
+     "end": 8.85
+    },
+    {
+     "text": "Marinatos began digging there in 1967, and within hours the first remains of the buried town appeared.",
+     "start": 9.23,
+     "end": 17.105
+    },
+    {
+     "text": "The ash had preserved houses three storeys high, with their furniture, drains and wall paintings.",
+     "start": 17.485,
+     "end": 23.704
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_search/05.wav",
+   "dur": 21.021,
+   "sentences": [
+    {
+     "text": "Everyone believed it was under the sea.",
+     "start": 0.0,
+     "end": 2.505
+    },
+    {
+     "text": "In 1967 the American engineer Harold Edgerton built special sonar to scan the floor of the gulf, but he was refused permission to search.",
+     "start": 2.885,
+     "end": 13.492
+    },
+    {
+     "text": "Jacques Cousteau came in 1967 and again in 1976.",
+     "start": 13.872,
+     "end": 19.57
+    },
+    {
+     "text": "He found nothing.",
+     "start": 19.95,
+     "end": 21.021
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_search/06.wav",
+   "dur": 11.084,
+   "sentences": [
+    {
+     "text": "In 1979 a Greek diver filmed a sunken town on the bottom of the gulf, with walls, roofs and streets.",
+     "start": 0.0,
+     "end": 8.146
+    },
+    {
+     "text": "But no one could prove it was Helike.",
+     "start": 8.526,
+     "end": 11.084
+    }
+   ]
+  }
+ ]
+}

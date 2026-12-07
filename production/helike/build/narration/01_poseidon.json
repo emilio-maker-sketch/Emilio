@@ -1,0 +1,107 @@
+{
+ "id": "01_poseidon",
+ "title": "CHAPTER 1: THE CITY OF POSEIDON",
+ "paras": [
+  {
+   "wav": "build/narration/01_poseidon/00.wav",
+   "dur": 18.428,
+   "sentences": [
+    {
+     "text": "Helike was old, far older than classical Greece.",
+     "start": 0.0,
+     "end": 3.795
+    },
+    {
+     "text": "Beneath it, archaeologists have found a town of the Early Bronze Age, more than four thousand years old, with cobbled streets and large rectangular buildings.",
+     "start": 4.175,
+     "end": 14.287
+    },
+    {
+     "text": "Above that lie walls and pottery from the age of Mycenae.",
+     "start": 14.667,
+     "end": 18.428
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_poseidon/01.wav",
+   "dur": 6.794,
+   "sentences": [
+    {
+     "text": "The poet Homer names Helike in the Iliad, among the cities that followed King Agamemnon to Troy.",
+     "start": 0.0,
+     "end": 6.794
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_poseidon/02.wav",
+   "dur": 17.087,
+   "sentences": [
+    {
+     "text": "By the fourth century before Christ, Helike was the leading city of Achaea, the head of a league of twelve towns along the coast.",
+     "start": 0.0,
+     "end": 8.411
+    },
+    {
+     "text": "Its pride was the sanctuary of Poseidon Helikonios, Poseidon of Helike, and it was here that the Achaean League met.",
+     "start": 8.791,
+     "end": 17.087
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_poseidon/03.wav",
+   "dur": 12.317,
+   "sentences": [
+    {
+     "text": "Poseidon ruled the sea, horses and earthquakes.",
+     "start": 0.0,
+     "end": 3.173
+    },
+    {
+     "text": "The Greeks called him the Earth-shaker.",
+     "start": 3.553,
+     "end": 5.73
+    },
+    {
+     "text": "At Helike he was especially honoured, and Greeks travelled there to seek his blessing and to trade.",
+     "start": 6.11,
+     "end": 12.317
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_poseidon/04.wav",
+   "dur": 4.236,
+   "sentences": [
+    {
+     "text": "The city struck its own coins.",
+     "start": 0.0,
+     "end": 2.049
+    },
+    {
+     "text": "Only a few have survived.",
+     "start": 2.429,
+     "end": 4.236
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_poseidon/05.wav",
+   "dur": 13.126,
+   "sentences": [
+    {
+     "text": "Across the Aegean, the Ionian Greeks of Asia Minor also worshipped this Poseidon, at a sanctuary on Mount Mycale called the Panionion.",
+     "start": 0.0,
+     "end": 9.507
+    },
+    {
+     "text": "Even there, the god was named after Helike.",
+     "start": 9.887,
+     "end": 13.126
+    }
+   ]
+  }
+ ]
+}

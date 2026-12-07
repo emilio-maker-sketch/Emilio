@@ -1,0 +1,70 @@
+{
+ "id": "18_olous",
+ "title": "CHAPTER 19: OLOUS",
+ "paras": [
+  {
+   "wav": "build/narration/18_olous/00.wav",
+   "dur": 17.858,
+   "sentences": [
+    {
+     "text": "On the north coast of Crete lies the town of Elounda.",
+     "start": 0.0,
+     "end": 3.693
+    },
+    {
+     "text": "In ancient times, there was a city here called Olous, with a harbour and a temple of the goddess Britomartis.",
+     "start": 4.073,
+     "end": 11.368
+    },
+    {
+     "text": "Legend said that her wooden statue had been made by Daedalus, the mythical craftsman of Crete.",
+     "start": 11.748,
+     "end": 17.858
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/18_olous/01.wav",
+   "dur": 7.136,
+   "sentences": [
+    {
+     "text": "Olous quarrelled for years with the hill town of Lato over their borders, until the two cities signed a treaty.",
+     "start": 0.0,
+     "end": 7.136
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/18_olous/02.wav",
+   "dur": 13.126,
+   "sentences": [
+    {
+     "text": "Inscriptions found in the ruins link Olous with the great cities of Knossos and Rhodes.",
+     "start": 0.0,
+     "end": 6.116
+    },
+    {
+     "text": "The city even honoured an admiral of the Ptolemies of Egypt, Callicrates, with its citizenship.",
+     "start": 6.496,
+     "end": 13.126
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/18_olous/03.wav",
+   "dur": 8.225,
+   "sentences": [
+    {
+     "text": "Today Olous lies under the sea.",
+     "start": 0.0,
+     "end": 2.376
+    },
+    {
+     "text": "Swimmers in Elounda Bay can still see the bases of its walls on the sandy bottom.",
+     "start": 2.756,
+     "end": 8.225
+    }
+   ]
+  }
+ ]
+}

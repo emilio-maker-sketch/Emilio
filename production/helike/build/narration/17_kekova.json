@@ -1,0 +1,107 @@
+{
+ "id": "17_kekova",
+ "title": "CHAPTER 18: THE SUNKEN CITY OF KEKOVA",
+ "paras": [
+  {
+   "wav": "build/narration/17_kekova/00.wav",
+   "dur": 12.1,
+   "sentences": [
+    {
+     "text": "Off the coast of Lycia, in southern Turkey, lies a long, narrow island of rock.",
+     "start": 0.0,
+     "end": 5.632
+    },
+    {
+     "text": "Today it is called Kekova.",
+     "start": 6.012,
+     "end": 8.122
+    },
+    {
+     "text": "The ancients knew it as Dolichiste, the \"long island\".",
+     "start": 8.502,
+     "end": 12.1
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/17_kekova/01.wav",
+   "dur": 7.184,
+   "sentences": [
+    {
+     "text": "There was no constant source of fresh water on the island, so every house had its own cistern cut into the rock.",
+     "start": 0.0,
+     "end": 7.184
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/17_kekova/02.wav",
+   "dur": 16.304,
+   "sentences": [
+    {
+     "text": "In the second century AD, an earthquake struck.",
+     "start": 0.0,
+     "end": 3.15
+    },
+    {
+     "text": "Part of the town on the island's northern shore slid into the sea.",
+     "start": 3.53,
+     "end": 7.894
+    },
+    {
+     "text": "It was rebuilt, and still flourished under the Byzantine Empire, until raids from the sea finally drove its people away.",
+     "start": 8.274,
+     "end": 16.304
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/17_kekova/03.wav",
+   "dur": 13.568,
+   "sentences": [
+    {
+     "text": "Today stairs and the walls of houses run straight down into the clear water.",
+     "start": 0.0,
+     "end": 4.785
+    },
+    {
+     "text": "Across the bay stands the village of Kalek\u00f6y, the ancient Simena, with a castle above it and Lycian tombs half in the sea.",
+     "start": 5.165,
+     "end": 13.568
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/17_kekova/04.wav",
+   "dur": 7.75,
+   "sentences": [
+    {
+     "text": "To protect it, swimming and diving over the sunken city are forbidden.",
+     "start": 0.0,
+     "end": 4.523
+    },
+    {
+     "text": "Visitors can only look down on it from boats.",
+     "start": 4.903,
+     "end": 7.75
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/17_kekova/05.wav",
+   "dur": 15.022,
+   "sentences": [
+    {
+     "text": "And the sea here still has secrets.",
+     "start": 0.0,
+     "end": 2.256
+    },
+    {
+     "text": "In 2026, divers off Kekova found the wreck of a ship from the Early Bronze Age, about 4,700 years old, the oldest known shipwreck in the world.",
+     "start": 2.636,
+     "end": 15.022
+    }
+   ]
+  }
+ ]
+}

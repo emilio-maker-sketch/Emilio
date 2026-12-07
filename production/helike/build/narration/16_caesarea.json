@@ -1,0 +1,139 @@
+{
+ "id": "16_caesarea",
+ "title": "CHAPTER 17: HEROD'S HARBOUR",
+ "paras": [
+  {
+   "wav": "build/narration/16_caesarea/00.wav",
+   "dur": 8.322,
+   "sentences": [
+    {
+     "text": "The volcanic ash of Baiae's coast built one of the greatest harbours of the ancient world, far away on the coast of Judea.",
+     "start": 0.0,
+     "end": 8.322
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/16_caesarea/01.wav",
+   "dur": 14.619,
+   "sentences": [
+    {
+     "text": "In 22 BC, King Herod the Great began a new port city there, and named it Caesarea in honour of the emperor Augustus.",
+     "start": 0.0,
+     "end": 8.821
+    },
+    {
+     "text": "The coast had no natural harbour, so Herod decided to build one in the open sea.",
+     "start": 9.201,
+     "end": 14.619
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/16_caesarea/02.wav",
+   "dur": 13.221,
+   "sentences": [
+    {
+     "text": "Before Herod, the place had been a small Phoenician trading station called Straton's Tower.",
+     "start": 0.0,
+     "end": 5.631
+    },
+    {
+     "text": "Herod turned it into a city with a temple to Rome and Augustus, markets, baths, broad streets and a theatre.",
+     "start": 6.011,
+     "end": 13.221
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/16_caesarea/03.wav",
+   "dur": 13.234,
+   "sentences": [
+    {
+     "text": "Herod built his palace on a rocky point jutting into the sea, with a decorative pool surrounded by colonnades.",
+     "start": 0.0,
+     "end": 7.298
+    },
+    {
+     "text": "Every five years the city held great games, with athletics, gladiators and theatre.",
+     "start": 7.678,
+     "end": 13.234
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/16_caesarea/04.wav",
+   "dur": 17.942,
+   "sentences": [
+    {
+     "text": "His engineers used a Roman secret: concrete made with pozzolana, volcanic ash that sets hard even under water.",
+     "start": 0.0,
+     "end": 8.333
+    },
+    {
+     "text": "Herod shipped more than twenty-four thousand cubic metres of it from Puteoli, next to Baiae.",
+     "start": 8.713,
+     "end": 14.794
+    },
+    {
+     "text": "That would have taken at least forty-four shiploads.",
+     "start": 15.174,
+     "end": 17.942
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/16_caesarea/05.wav",
+   "dur": 14.171,
+   "sentences": [
+    {
+     "text": "They built great wooden boxes, floated them out to sea, and sank them with concrete to make the breakwaters.",
+     "start": 0.0,
+     "end": 6.72
+    },
+    {
+     "text": "When the harbour of Sebastos was finished, it was the largest artificial harbour ever built in the open sea.",
+     "start": 7.1,
+     "end": 14.171
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/16_caesarea/06.wav",
+   "dur": 16.598,
+   "sentences": [
+    {
+     "text": "But it had a hidden weakness.",
+     "start": 0.0,
+     "end": 1.666
+    },
+    {
+     "text": "The concrete was not as strong as in Italy, and the harbour stood on top of a fault.",
+     "start": 2.046,
+     "end": 7.078
+    },
+    {
+     "text": "Earthquakes slowly shook the breakwaters, and they tilted and sank into the sea.",
+     "start": 7.458,
+     "end": 12.695
+    },
+    {
+     "text": "By the sixth century the harbour could no longer be used.",
+     "start": 13.075,
+     "end": 16.598
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/16_caesarea/07.wav",
+   "dur": 6.687,
+   "sentences": [
+    {
+     "text": "Today Herod's breakwaters lie more than five metres under the water, where divers can swim along them.",
+     "start": 0.0,
+     "end": 6.687
+    }
+   ]
+  }
+ ]
+}

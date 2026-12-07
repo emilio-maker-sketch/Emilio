@@ -104,3 +104,12 @@ production/antioch/build/prep/
 production/antioch/build/clips_orig/
 production/antioch/build/*.mp4
 production/antioch/build/gen_rejected/
+production/helike/build/*.log
+production/helike/build/gen/
+production/helike/build/flatmaps/
+production/helike/build/motion/
+production/helike/build/narration/*/
+production/helike/build/photos/*.jpg
+production/helike/build/prep/
+production/helike/build/parts/
+production/helike/build/audio/

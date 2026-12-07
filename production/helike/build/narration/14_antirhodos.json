@@ -1,0 +1,113 @@
+{
+ "id": "14_antirhodos",
+ "title": "CHAPTER 15: CLEOPATRA'S ISLAND",
+ "paras": [
+  {
+   "wav": "build/narration/14_antirhodos/00.wav",
+   "dur": 13.212,
+   "sentences": [
+    {
+     "text": "Alexandria itself lost a part of its past to the sea.",
+     "start": 0.0,
+     "end": 3.73
+    },
+    {
+     "text": "In the eastern harbour of the city, the Great Harbour of the Ptolemies, there was once a small island called Antirhodos, with a royal palace.",
+     "start": 4.11,
+     "end": 13.212
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/14_antirhodos/01.wav",
+   "dur": 10.683,
+   "sentences": [
+    {
+     "text": "The geographer Strabo described a royal house there in 27 BC.",
+     "start": 0.0,
+     "end": 5.205
+    },
+    {
+     "text": "Its name meant \"counter-Rhodes\", a rival to the famous island of Rhodes.",
+     "start": 5.585,
+     "end": 10.683
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/14_antirhodos/02.wav",
+   "dur": 15.452,
+   "sentences": [
+    {
+     "text": "The island probably sank in the fourth century AD, struck by earthquakes and by the tsunami of 365.",
+     "start": 0.0,
+     "end": 8.444
+    },
+    {
+     "text": "Today it lies about five metres under the water, just off the seafront of modern Alexandria.",
+     "start": 8.824,
+     "end": 15.452
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/14_antirhodos/03.wav",
+   "dur": 13.355,
+   "sentences": [
+    {
+     "text": "In 1996, Franck Goddio's divers found it.",
+     "start": 0.0,
+     "end": 3.982
+    },
+    {
+     "text": "They uncovered the remains of a marble-floored palace of the third century BC, believed to have been the royal quarters of Cleopatra.",
+     "start": 4.362,
+     "end": 13.355
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/14_antirhodos/04.wav",
+   "dur": 12.936,
+   "sentences": [
+    {
+     "text": "Nearby they found a small temple of Isis, with a granite statue of a priest carrying a jar topped with the image of Osiris, and a pair of sphinxes, one with the face of Cleopatra's father.",
+     "start": 0.0,
+     "end": 12.936
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/14_antirhodos/05.wav",
+   "dur": 13.051,
+   "sentences": [
+    {
+     "text": "They found a colossal stone head thought to be of Caesarion, the son of Cleopatra and Julius Caesar.",
+     "start": 0.0,
+     "end": 6.849
+    },
+    {
+     "text": "And opposite the island, they located the site of the palace that Mark Antony never finished.",
+     "start": 7.229,
+     "end": 13.051
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/14_antirhodos/06.wav",
+   "dur": 10.562,
+   "sentences": [
+    {
+     "text": "The finds on the island seem to end with the Ptolemies.",
+     "start": 0.0,
+     "end": 3.808
+    },
+    {
+     "text": "The palace may have been abandoned soon after Cleopatra died, and Egypt became a province of Rome.",
+     "start": 4.188,
+     "end": 10.562
+    }
+   ]
+  }
+ ]
+}

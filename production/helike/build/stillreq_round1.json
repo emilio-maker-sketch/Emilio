@@ -1,0 +1,484 @@
+[
+ {
+  "name": "cs_helike_dusk",
+  "clip": "c_helike_dusk",
+  "motion": "Aerial dusk glide over a classical Greek city on a coastal plain beside a calm gulf, mountains behind, smoke from roofs, 4th century BC",
+  "prompt": "Aerial dusk glide over a classical Greek city on a coastal plain beside a calm gulf, mountains behind, smoke from roofs, 4th century BC. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "cs_animals",
+  "clip": "c_animals",
+  "motion": "Mice, snakes and lizards streaming along a dusty country road away from a Greek town at dusk, low angle",
+  "prompt": "Mice, snakes and lizards streaming along a dusty country road away from a Greek town at dusk, low angle. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_people_watch",
+  "prompt": "Townspeople in Greek tunics and cloaks standing at a city gate watching animals cross the road, puzzled. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "cs_helike_night",
+  "clip": "c_helike_night",
+  "motion": "The sleeping Greek city at night beside the black water of the gulf, a few lamps in windows",
+  "prompt": "The sleeping Greek city at night beside the black water of the gulf, a few lamps in windows. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "cs_quake_street",
+  "clip": "c_quake_street",
+  "motion": "Stone and mud-brick houses cracking and collapsing in a narrow street at night, roof tiles falling",
+  "prompt": "Stone and mud-brick houses cracking and collapsing in a narrow street at night, roof tiles falling. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "cs_wave_city",
+  "clip": "c_wave_city",
+  "motion": "A huge dark wave surging across a coastal plain into a Greek city at night",
+  "prompt": "A huge dark wave surging across a coastal plain into a Greek city at night. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "cs_dawn_water",
+  "clip": "c_dawn_water",
+  "motion": "Grey dawn over flat still water, the tops of a few broken columns and walls showing above the surface, mountains behind",
+  "prompt": "Grey dawn over flat still water, the tops of a few broken columns and walls showing above the surface, mountains behind. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_floating",
+  "prompt": "A broken roof beam and a clay water jar floating in still grey water at dawn. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "cs_roman_boat",
+  "clip": "c_roman_boat",
+  "motion": "A Roman rowing boat gliding over clear water, passengers looking down at sunken ruins",
+  "prompt": "A Roman rowing boat gliding over clear water, passengers looking down at sunken ruins. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_gulf_dusk",
+  "prompt": "The calm Gulf of Corinth at dusk seen from the shore, mountains across the water. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_bronze_town",
+  "prompt": "An Early Bronze Age town of large rectangular mud-brick buildings and cobbled lanes on a coastal plain, c. 2500 BC. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_cobbles",
+  "prompt": "A cobbled lane between mud-brick walls, a clay jar beside a doorway, Bronze Age Greece. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_ships_troy",
+  "prompt": "Bronze Age Greek warships drawn up on a beach at dawn, warriors loading shields. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_temple",
+  "prompt": "A Doric temple of Poseidon in a walled sanctuary near the shore, a large bronze statue of the god before it, 4th century BC. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_pilgrims",
+  "prompt": "Pilgrims and traders with offerings crowding a sanctuary gate, stalls outside, 4th century BC. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_colonists",
+  "prompt": "Greek colonists unloading a ship on a wide fertile plain by a river mouth in southern Italy, 8th century BC. Setting: Greek colony in southern Italy, 6th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_sybaris",
+  "prompt": "A rich archaic Greek city on a fertile plain, temples, a harbour full of ships, fields of grain, 6th century BC. Setting: Greek colony in southern Italy, 6th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_feast",
+  "prompt": "A lavish Greek banquet on couches, garlands, servants pouring wine, lamplight, 6th century BC. Setting: Greek colony in southern Italy, 6th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_penteconter",
+  "prompt": "A long Greek warship with fifty oars rowing across a blue sea, a richly dressed man on deck, 6th century BC. Setting: Greek colony in southern Italy, 6th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_sybaris_burns",
+  "prompt": "An archaic Greek city burning at night, soldiers with spears in the streets. Setting: Greek colony in southern Italy, 6th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_sybaris_ruins",
+  "prompt": "Ruined walls on an overgrown plain in southern Italy at dusk. Setting: Greek colony in southern Italy, 6th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_quake_village",
+  "prompt": "A Greek village shaken by an earthquake, stones falling from a wall, a frightened goat, daylight. Setting: ancient Greece, 5th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_sea_recedes",
+  "prompt": "The sea drawing back from a Greek harbour town, boats lying on the exposed sea bed, people staring. Setting: ancient Greece, 5th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_papyrus",
+  "prompt": "A hand writing in Greek on a papyrus roll with a reed pen, the letters blurred. Setting: ancient Greece, 5th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_temple_evening",
+  "prompt": "The temple of Poseidon at Helike in golden evening light, worshippers with offerings on the steps. Setting: ancient Greece, 5th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_spartans",
+  "prompt": "Spartan hoplites with red cloaks and round bronze shields marching on a road, 4th century BC. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_triremes",
+  "prompt": "Ten Greek triremes riding at anchor in a small harbour at dusk, oars shipped. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_envoys",
+  "prompt": "Envoys in travelling cloaks standing before the elders of a Greek city in a colonnaded hall, an argument. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_poseidon_face",
+  "prompt": "The bronze face of a statue of Poseidon in a temple, lit by a lamp. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_envoys_killed",
+  "prompt": "Shadowy figures attacking travellers on a road at night, seen from a distance. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_beetles",
+  "prompt": "Beetles and a centipede crossing a cobbled threshold, a sandal stepping back. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_snake_road",
+  "prompt": "A snake sliding past a stone boundary marker at the roadside in the evening light. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_road_keryneia",
+  "prompt": "A country road leading away from a Greek town into the hills at dusk, the dust of many small animals on it. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_comet",
+  "prompt": "A comet with a long pale tail over a Greek coastal city at night, people on rooftops looking up. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_lamp_window",
+  "prompt": "An oil lamp burning in the window of a Greek house at night. Setting: ancient Greece, 4th century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_city_sleep",
+  "prompt": "The Greek city asleep under a winter night sky, the temple pale in the moonlight, black water of the gulf beyond. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_child_sleep",
+  "prompt": "A sleeping child under a wool blanket in a dark room. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_family_flee",
+  "prompt": "A family stumbling out of a doorway into a dusty street at night, a man holding a child. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_temple_fall",
+  "prompt": "The columns of a Doric temple cracking and its roof beginning to fall, dust in moonlight. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_liquefy",
+  "prompt": "Seen from above, a coastal plain at night with water welling up through the ground between collapsing houses. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_mud_up",
+  "prompt": "Muddy water bubbling up through the cracks of a stone-paved street at night. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_water_street",
+  "prompt": "Dark water rushing between columns and doorways at night, carrying timbers. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_ships_wave",
+  "prompt": "Greek triremes tossed and overturned by a huge wave in a harbour at night. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_boura",
+  "prompt": "A small Greek hill town on a ridge above a dark flooded plain at night, its houses in ruins, fires burning. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_onlookers",
+  "prompt": "People from a neighbouring town standing on a hillside at dawn, staring down at a flooded plain. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_pediment_water",
+  "prompt": "The pediment of a temple sticking out of still water, a seabird standing on it. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_sandal",
+  "prompt": "A single sandal and a child's clay toy horse on wet sand at the water's edge at dawn. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_search",
+  "prompt": "Hundreds of men in small boats and wading in shallow water at a flooded plain, searching, grey morning. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_empty_net",
+  "prompt": "Men pulling an empty fishing net out of murky water from a boat. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_leuctra",
+  "prompt": "Theban hoplites in close formation advancing across a plain, dust, 4th century BC. Setting: ancient Greece, 373 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_council",
+  "prompt": "Delegates in Greek cloaks meeting in a stone council hall with columns, voting with pebbles, 3rd century BC. Setting: Hellenistic Greece, 3rd\u20132nd century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_acrocorinth_night",
+  "prompt": "Soldiers with ladders climbing the walls of a hilltop fortress at night, moonlight. Setting: Hellenistic Greece, 3rd\u20132nd century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_corinth_burns",
+  "prompt": "A great Greek city burning at night below a hilltop fortress, Roman soldiers in the streets, 146 BC. Setting: Hellenistic Greece, 3rd\u20132nd century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "cs_statue_water",
+  "clip": "c_statue_water",
+  "motion": "A bronze statue of Poseidon standing in shallow green water, sunlight rippling over it, a fishing net snagged on its arm",
+  "prompt": "A bronze statue of Poseidon standing in shallow green water, sunlight rippling over it, a fishing net snagged on its arm. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_fishermen",
+  "prompt": "Two fishermen in a small wooden boat struggling to pull a snagged net, 3rd century BC. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_walls_under",
+  "prompt": "Looking down through clear water at the worn stone walls of a sunken city, weeds and fish. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_roman_boat",
+  "prompt": "A Roman rowing boat on clear calm water, passengers leaning over the side to look at ruined walls on the bottom. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_atlantis",
+  "prompt": "An imagined island city sinking into a stormy sea at night, waves breaking over its walls. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_atlantis_rings",
+  "prompt": "An imagined island city of concentric rings of water and land around a central hill with a palace and a temple of Poseidon, ships in the canals. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_atlantis_sinks",
+  "prompt": "Huge waves and earthquake destroying the ringed island city at night, the sea pouring into its canals. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_plato_shore",
+  "prompt": "A Greek philosopher in a himation standing at a seashore at dusk, looking out at the water. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_delta",
+  "prompt": "A river delta of mud and sand spreading into a gulf, reeds growing over shallow water, a calm summer day. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_reeds",
+  "prompt": "Reeds and marsh grass growing over a shallow lagoon, only the tip of a carved stone showing. Setting: ancient Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_1817",
+  "prompt": "A 19th-century Greek coastal town shaken by an earthquake, the sea surging over the beach, cannon on the shore, 1817. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_research_ship",
+  "prompt": "A research ship with divers on the calm Gulf of Corinth, 1970s. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_diver",
+  "prompt": "A diver's torch lighting ancient walls and fallen roof tiles on a murky sea floor. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_researchers",
+  "prompt": "Two researchers studying old maps and books at a table in a field tent, the gulf visible outside. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_poros",
+  "prompt": "An open old book of Greek text with one word underlined in pencil, the letters out of focus. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_layers",
+  "prompt": "Cut-away view of layers of river silt and sand covering ancient walls under an olive grove. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_destruction_layer",
+  "prompt": "Archaeologists brushing earth off broken roof tiles and cobblestones in a trench. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_plain_morning",
+  "prompt": "Olive groves on a coastal plain beside the Gulf of Corinth on a summer morning, mountains behind. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_rebuild",
+  "prompt": "Villagers rebuilding stone houses on a coastal plain in Roman times, mountains behind. Setting: Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_pavlopetri_town",
+  "prompt": "A Bronze Age Greek coastal town with stone houses, streets and a harbour, 2000 BC. Setting: Bronze Age Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_pithoi",
+  "prompt": "Large clay storage jars, pithoi, lined up in a Bronze Age storeroom. Setting: Bronze Age Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_loom",
+  "prompt": "Clay loom weights hanging from the threads of an upright loom, a woman weaving, Bronze Age. Setting: Bronze Age Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_pavlopetri_flood",
+  "prompt": "Sea water flooding the streets of an abandoned Bronze Age stone town at dusk. Setting: Bronze Age Greece. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_divers_survey",
+  "prompt": "Divers with measuring tapes and a camera survey stone walls on a sandy sea bed in clear shallow water. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_robot_survey",
+  "prompt": "A small underwater survey robot gliding over stone walls on a sandy sea bed in clear water. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_heracleion_city",
+  "prompt": "An ancient Egyptian port city on islands among canals at the mouth of the Nile, a great temple at its centre, ships at the quays, 4th century BC. Setting: Ptolemaic Egypt. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_heracleion_quay",
+  "prompt": "Egyptian and Greek merchant ships unloading at a stone quay, scribes recording the cargo, 4th century BC. Setting: Ptolemaic Egypt. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_greek_guards",
+  "prompt": "Greek mercenaries in bronze helmets standing guard at an Egyptian temple gateway beside a canal, 6th century BC. Setting: Ptolemaic Egypt. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_osiris_procession",
+  "prompt": "A torch-lit procession of Egyptian priests carrying a sacred boat with a statue of Osiris along a canal at night. Setting: Ptolemaic Egypt. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_heracleion_collapse",
+  "prompt": "Egyptian temple walls collapsing into water as the ground turns to mud, people fleeing in boats. Setting: Ptolemaic Egypt. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_heracleion_sinking",
+  "prompt": "An abandoned flooded Egyptian city, temple pylons half under the sea, grey sky. Setting: Ptolemaic Egypt. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_canopus_grave",
+  "prompt": "A Greek helmsman's grave mound on a sandy Egyptian shore at dusk, a ship drawn up nearby. Setting: Ptolemaic Egypt. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_365_dawn",
+  "prompt": "The Mediterranean at sunrise seen from a Roman harbour town, calm water, ships at anchor, AD 365. Setting: late Roman Mediterranean, AD 365. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_365_recede",
+  "prompt": "A Roman harbour with the sea drawn far back, ships lying tilted on the wet sea floor, fish flapping in the mud. Setting: late Roman Mediterranean, AD 365. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_365_fish",
+  "prompt": "Townspeople in late Roman tunics walking out across an exposed sea floor collecting fish in baskets, stranded ships around them. Setting: late Roman Mediterranean, AD 365. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "cs_365_wave",
+  "clip": "c_365_wave",
+  "motion": "A towering wave rolling towards a Roman harbour town in morning light, people running",
+  "prompt": "A towering wave rolling towards a Roman harbour town in morning light, people running. Setting: late Roman Mediterranean, AD 365. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_365_ship_roof",
+  "prompt": "A large Roman merchant ship stranded on the flat roofs of houses in a city after a flood, debris everywhere. Setting: late Roman Mediterranean, AD 365. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_365_ship_inland",
+  "prompt": "A beached Roman ship far inland in a field, its hull broken open. Setting: late Roman Mediterranean, AD 365. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_365_memorial",
+  "prompt": "People holding lamps in a solemn procession along the harbour of a late Roman city at dusk. Setting: late Roman Mediterranean, AD 365. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_antirhodos",
+  "prompt": "A small paved island with a marble palace and a temple in the harbour of Ptolemaic Alexandria, the lighthouse of Pharos in the distance, 1st century BC. Setting: Ptolemaic Alexandria, 1st century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_alex_divers",
+  "prompt": "Divers with lamps examining a fallen marble floor and column on the murky sea bed of a harbour. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_antirhodos_empty",
+  "prompt": "An empty marble palace terrace on a small island at dusk, a Roman warship passing in the harbour. Setting: Ptolemaic Alexandria, 1st century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_baiae_resort",
+  "prompt": "A luxurious Roman seaside resort town on the slope of a bay, villas with porticoes, bath buildings with domes, pleasure boats, 1st century AD. Setting: Roman Italy, 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_baiae_villa",
+  "prompt": "A Roman seaside villa with porticoes over the water, servants and guests on a terrace, 1st century AD. Setting: Roman Italy, 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_portus_julius",
+  "prompt": "Roman warships moored in a lake harbour lined with warehouses, 1st century BC. Setting: Roman Italy, 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_baiae_party",
+  "prompt": "A Roman party on a boat on a moonlit bay, lamps, music, guests reclining, 1st century AD. Setting: Roman Italy, 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_caligula_bridge",
+  "prompt": "A long pontoon bridge of ships lashed together across a bay, a rider in a golden cloak crossing it, crowds on the shore. Setting: Roman Italy, 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_baiae_sinking",
+  "prompt": "Seawater slowly creeping over the marble floors and steps of an abandoned Roman villa on a grey day. Setting: Roman Italy, 1st century AD. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_caesarea_harbour",
+  "prompt": "A great artificial Roman harbour with long breakwaters, towers and warehouses on a straight sandy coast, a temple on a hill, 10 BC. Setting: Roman Judea, 1st century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_caesarea_build",
+  "prompt": "Roman workers on rafts pouring concrete into huge wooden boxes floating in the sea, a crane beside them. Setting: Roman Judea, 1st century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_caisson",
+  "prompt": "A huge wooden caisson sinking into the sea as concrete is poured in, workers on a raft. Setting: Roman Judea, 1st century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_breakwater_sinks",
+  "prompt": "Broken Roman breakwater blocks tilting into a stormy sea, waves breaking over them. Setting: Roman Judea, 1st century BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_kekova_cistern",
+  "prompt": "A stone house on a rocky island with a cistern cut into the rock, a woman drawing water, Roman era. Setting: Roman Lycia, Turkey. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_bronze_wreck",
+  "prompt": "Divers examining rows of clay jars from an ancient shipwreck on a rocky sea bed, sunlight from above. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_olous_inscription",
+  "prompt": "A Greek inscription carved on a worn marble slab lying on a sandy sea bed, letters blurred. Setting: Hellenistic Crete. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_atlit_village",
+  "prompt": "A Neolithic coastal village of stone and mud-brick houses, people drying fish, goats nearby, 6000 BC. Setting: Neolithic Levant, 6000 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_atlit_well",
+  "prompt": "A circular dry-stone well in a Neolithic village, a woman drawing water with a leather bag. Setting: Neolithic Levant, 6000 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_atlit_fishing",
+  "prompt": "Neolithic fishermen hauling a net from the sea at dawn, a reed boat beside them. Setting: Neolithic Levant, 6000 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_atlit_leave",
+  "prompt": "Villagers of the Neolithic period carrying baskets and leading goats away from a coastal village at dusk, the sea close behind. Setting: Neolithic Levant, 6000 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_atlit_sea",
+  "prompt": "Calm sea over a submerged coastal plain at dusk, the line of the modern shore far behind. Setting: Neolithic Levant, 6000 BC. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_med_coast",
+  "prompt": "The Mediterranean coast at dusk seen from a high cliff, waves breaking far below, an ancient ruin on the headland. Photorealistic documentary photograph, natural light. No text or lettering."
+ },
+ {
+  "name": "s_animals_road",
+  "prompt": "Animals crossing a road out of a Greek town at dusk, the city gate behind. Setting: ancient Mediterranean. Photorealistic cinematic film still, natural light, historically accurate clothing and architecture for the period. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no spires, no modern buildings, no modern clothing, no fantasy armour, no modern objects."
+ },
+ {
+  "name": "s_final_dusk",
+  "prompt": "The calm Gulf of Corinth at dusk, olive trees in the foreground, mountains across the water. Photorealistic documentary photograph, natural light. No text or lettering."
+ }
+]

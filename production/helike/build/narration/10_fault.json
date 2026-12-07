@@ -1,0 +1,100 @@
+{
+ "id": "10_fault",
+ "title": "CHAPTER 11: THE FAULT",
+ "paras": [
+  {
+   "wav": "build/narration/10_fault/00.wav",
+   "dur": 19.285,
+   "sentences": [
+    {
+     "text": "The fault that destroyed Helike has never stopped moving.",
+     "start": 0.0,
+     "end": 3.829
+    },
+    {
+     "text": "It struck again in 1861 and in 1888.",
+     "start": 4.209,
+     "end": 8.318
+    },
+    {
+     "text": "On the fifteenth of June 1995, an earthquake of magnitude 6.4 hit Aigio.",
+     "start": 8.698,
+     "end": 15.519
+    },
+    {
+     "text": "Two buildings collapsed, and twenty-six people died.",
+     "start": 15.899,
+     "end": 19.285
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_fault/01.wav",
+   "dur": 19.454,
+   "sentences": [
+    {
+     "text": "In 2025, a study of the rocks and the ruins together revealed the fault's long history.",
+     "start": 0.0,
+     "end": 7.012
+    },
+    {
+     "text": "Major earthquakes struck here roughly every three hundred years.",
+     "start": 7.392,
+     "end": 11.623
+    },
+    {
+     "text": "And every time, the survivors came back, and rebuilt, and changed the way they lived to survive on a shifting land.",
+     "start": 12.003,
+     "end": 19.454
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_fault/02.wav",
+   "dur": 9.908,
+   "sentences": [
+    {
+     "text": "Today the World Monuments Fund has listed Helike among the most endangered sites on Earth.",
+     "start": 0.0,
+     "end": 6.322
+    },
+    {
+     "text": "What is left of it lies under farms and roads.",
+     "start": 6.702,
+     "end": 9.908
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_fault/03.wav",
+   "dur": 18.176,
+   "sentences": [
+    {
+     "text": "Helike was a Greek tragedy.",
+     "start": 0.0,
+     "end": 2.307
+    },
+    {
+     "text": "But it was not the only city the sea has taken.",
+     "start": 2.687,
+     "end": 5.412
+    },
+    {
+     "text": "All around the Mediterranean, divers and archaeologists have found towns and cities lying beneath the water.",
+     "start": 5.792,
+     "end": 13.08
+    },
+    {
+     "text": "Some sank in a single night.",
+     "start": 13.46,
+     "end": 15.559
+    },
+    {
+     "text": "Others slipped away over centuries.",
+     "start": 15.939,
+     "end": 18.176
+    }
+   ]
+  }
+ ]
+}

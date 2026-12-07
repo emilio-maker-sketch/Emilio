@@ -1,0 +1,130 @@
+[
+ {
+  "name": "cs_helike_dusk",
+  "prompt": "Aerial view at dusk of a small classical Greek city of low tiled houses and one Doric temple on a coastal plain beside a calm gulf, mountains behind, smoke from hearths, empty clear sky, 4th century BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects.",
+  "clip": "c_helike_dusk",
+  "motion": "Aerial dusk glide over a classical Greek city on a coastal plain beside a calm gulf, mountains behind, smoke from roofs, 4th century BC"
+ },
+ {
+  "name": "cs_animals",
+  "prompt": "Low-angle view of a dusty country road leading away from an ancient Greek town at dusk, a few small field mice and a little grass snake crossing it, olive trees. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects.",
+  "clip": "c_animals",
+  "motion": "Mice, snakes and lizards streaming along a dusty country road away from a Greek town at dusk, low angle"
+ },
+ {
+  "name": "cs_helike_night",
+  "prompt": "An ancient Greek coastal town of low tiled houses and a Doric temple at night beside the black water of a gulf, a few warm lights in windows, mountains behind, 4th century BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects.",
+  "clip": "c_helike_night",
+  "motion": "The sleeping Greek city at night beside the black water of the gulf, a few lamps in windows"
+ },
+ {
+  "name": "cs_roman_boat",
+  "prompt": "A small Roman wooden rowing boat with four passengers in tunics on clear calm shallow water, the passengers leaning over the side to look at ruined stone walls on the sandy bottom, 2nd century AD. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects.",
+  "clip": "c_roman_boat",
+  "motion": "A Roman rowing boat gliding over clear water, passengers looking down at sunken ruins"
+ },
+ {
+  "name": "s_bronze_town",
+  "prompt": "An Early Bronze Age village of a few large rectangular mud-brick houses with flat roofs and cobbled lanes on a coastal plain, people in simple wool garments, c. 2500 BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_cobbles",
+  "prompt": "Close view of a narrow cobbled lane between mud-brick walls, a clay jar beside a wooden doorway, warm light, Early Bronze Age Greece, no people. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_ships_troy",
+  "prompt": "Bronze Age Greek black ships with curved sterns drawn up on a sandy beach at dawn, warriors with large round shields and bronze helmets loading them, c. 1200 BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_sybaris",
+  "prompt": "A rich archaic Greek city on a fertile plain with two Doric temples, red-tiled houses and a harbour with Greek ships, fields of grain, 6th century BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_feast",
+  "prompt": "A lavish Greek symposium: men reclining on couches with garlands, a servant pouring wine from a clay jug, clay oil lamps, painted walls, 6th century BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_sea_recedes",
+  "prompt": "An ancient Greek harbour town of low tiled houses where the sea has drawn far back, wooden boats lying on the wet exposed sea bed, people staring, 5th century BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_triremes",
+  "prompt": "Ten ancient Greek triremes with bronze rams and painted eyes riding at anchor in a small harbour at dusk, oars shipped, a small town of tiled houses on the shore, 4th century BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_ships_wave",
+  "prompt": "Ancient Greek triremes with bronze rams tossed and overturned by a huge dark wave in a harbour at night, 373 BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_atlantis_sinks",
+  "prompt": "An imagined ancient island city of concentric rings of land and water being destroyed at night, huge waves pouring into its circular canals, temples collapsing. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_researchers",
+  "prompt": "Old maps, notebooks and books spread on a folding table in a field tent, no people, olive trees and a calm gulf outside, daylight. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_poros",
+  "prompt": "A calm coastal lagoon behind a strip of sand, reeds at its edge, the sea beyond, morning light, no buildings, no people. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_rebuild",
+  "prompt": "Villagers in Roman-era tunics rebuilding rectangular stone houses with tiled roofs on a coastal plain, wooden scaffolding, mountains behind, 2nd century AD. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_loom",
+  "prompt": "A Bronze Age woman weaving at an upright warp-weighted wooden loom, small round clay loom weights hanging from the threads at the bottom, daylight. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_heracleion_sinking",
+  "prompt": "An abandoned ancient Egyptian harbour town flooded by the sea, Egyptian temple pylons and statues half under the water, grey sky, palm trees. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_365_dawn",
+  "prompt": "Calm Mediterranean sea at sunrise seen from a late Roman harbour town with tiled roofs and colonnades, Roman merchant ships with square sails at anchor, AD 365. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_antirhodos",
+  "prompt": "A small paved island with a marble palace with columns and a small Egyptian-style temple in the ancient harbour of Alexandria, a tall square ancient lighthouse in the distance, 1st century BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_antirhodos_empty",
+  "prompt": "An empty marble palace terrace with columns on a small island at dusk, a Roman warship with oars passing in the harbour, 30 BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_baiae_resort",
+  "prompt": "A luxurious Roman seaside resort town on the slope of a bay: villas with porticoes, large bath buildings, a Roman pleasure galley with oars on the water, 1st century AD. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_portus_julius",
+  "prompt": "Roman warships with oars and bronze rams moored in a calm lake harbour lined with stone warehouses, 1st century BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_baiae_party",
+  "prompt": "A Roman party on a decorated galley on a moonlit bay, clay oil lamps, a musician with a lyre, guests reclining on couches, 1st century AD. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_caesarea_harbour",
+  "prompt": "A great artificial Roman harbour with two long curved stone breakwaters and warehouses on a straight sandy coast, a white temple on a low hill, ships inside, 10 BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_breakwater_sinks",
+  "prompt": "Broken ancient Roman concrete breakwater blocks tilting into a stormy sea, waves breaking over them, grey sky, no buildings. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_olous_inscription",
+  "prompt": "A worn marble slab lying on a sandy sea bed in shallow clear water, its surface weathered smooth, small fish around. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_atlit_fishing",
+  "prompt": "Neolithic fishermen in simple woven tunics hauling a fibre net from the sea at dawn, a reed boat beside them, 6000 BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_solon_priests",
+  "prompt": "An elderly Greek traveller in a himation listening to shaven-headed Egyptian priests in white linen in the shade of an Egyptian temple colonnade, 6th century BC. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ },
+ {
+  "name": "s_thonis_watch",
+  "prompt": "A Bronze Age Greek ship being stopped at the mouth of the Nile by Egyptian guards in a papyrus patrol boat, an Egyptian temple on the shore. Photorealistic cinematic film still, historically accurate. Strictly no text or lettering, no glass, no lanterns, no candles, no domes, no towers, no castles, no modern buildings, no modern clothing, no fantasy armour, no dragon prows, no modern objects."
+ }
+]

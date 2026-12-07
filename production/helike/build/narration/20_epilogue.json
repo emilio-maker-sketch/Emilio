@@ -1,0 +1,112 @@
+{
+ "id": "20_epilogue",
+ "title": "CHAPTER 21: THE SEA REMEMBERS",
+ "paras": [
+  {
+   "wav": "build/narration/20_epilogue/00.wav",
+   "dur": 15.299,
+   "sentences": [
+    {
+     "text": "Pavlopetri, Thonis-Heracleion, Baiae, Olous and Atlit Yam each sank in their own way: slowly, as the sea rose; suddenly, as the ground turned to liquid; or gradually, as the land itself breathed in and out.",
+     "start": 0.0,
+     "end": 15.299
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/20_epilogue/01.wav",
+   "dur": 23.405,
+   "sentences": [
+    {
+     "text": "Some of them we can now visit.",
+     "start": 0.0,
+     "end": 2.025
+    },
+    {
+     "text": "Divers swim over the villas of Baiae and the breakwaters of Herod.",
+     "start": 2.405,
+     "end": 6.874
+    },
+    {
+     "text": "Boats drift above the stairs of Kekova.",
+     "start": 7.254,
+     "end": 10.226
+    },
+    {
+     "text": "The statues of Thonis-Heracleion have travelled to museums around the world.",
+     "start": 10.606,
+     "end": 15.58
+    },
+    {
+     "text": "Others, like Pavlopetri and Atlit Yam, can be seen only by scientists, and their greatest threat now is us.",
+     "start": 15.96,
+     "end": 23.405
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/20_epilogue/02.wav",
+   "dur": 13.358,
+   "sentences": [
+    {
+     "text": "All of them are reminders that the Mediterranean, the sea at the heart of the ancient world, sits on a restless earth.",
+     "start": 0.0,
+     "end": 7.501
+    },
+    {
+     "text": "Its coasts rise and sink.",
+     "start": 7.881,
+     "end": 9.743
+    },
+    {
+     "text": "Its faults slip.",
+     "start": 10.123,
+     "end": 11.286
+    },
+    {
+     "text": "Its waves can return.",
+     "start": 11.666,
+     "end": 13.358
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/20_epilogue/03.wav",
+   "dur": 7.831,
+   "sentences": [
+    {
+     "text": "But only Helike, the ancient writers tell us, vanished in a single night, with all its people, at the height of its glory.",
+     "start": 0.0,
+     "end": 7.831
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/20_epilogue/04.wav",
+   "dur": 9.324,
+   "sentences": [
+    {
+     "text": "It was a city sacred to the Earth-shaker, built on a fault that still moves today.",
+     "start": 0.0,
+     "end": 5.287
+    },
+    {
+     "text": "Its people saw the animals leave, and did not understand.",
+     "start": 5.667,
+     "end": 9.324
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/20_epilogue/05.wav",
+   "dur": 11.22,
+   "sentences": [
+    {
+     "text": "Somewhere beneath the olive trees of the plain lie its streets, the ruins of the temple of Poseidon, and the people of Helike, who went to sleep one winter night, and never woke.",
+     "start": 0.0,
+     "end": 11.22
+    }
+   ]
+  }
+ ]
+}

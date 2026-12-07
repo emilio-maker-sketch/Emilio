@@ -1,0 +1,240 @@
+{
+ "id": "12_heracleion",
+ "title": "CHAPTER 13: THONIS-HERACLEION",
+ "paras": [
+  {
+   "wav": "build/narration/12_heracleion/00.wav",
+   "dur": 10.685,
+   "sentences": [
+    {
+     "text": "On the coast of Egypt, at the old western mouth of the Nile, there was once a great port.",
+     "start": 0.0,
+     "end": 5.704
+    },
+    {
+     "text": "The Egyptians called it Thonis.",
+     "start": 6.084,
+     "end": 8.172
+    },
+    {
+     "text": "The Greeks called it Heracleion.",
+     "start": 8.552,
+     "end": 10.685
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/01.wav",
+   "dur": 18.876,
+   "sentences": [
+    {
+     "text": "It was built on islands in the Nile delta, around a great temple, and criss-crossed by canals, harbours and anchorages.",
+     "start": 0.0,
+     "end": 8.104
+    },
+    {
+     "text": "In the last centuries of the pharaohs, before Alexandria rose, it was Egypt's main port for international trade, where taxes were collected on the goods that came in.",
+     "start": 8.484,
+     "end": 18.876
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/02.wav",
+   "dur": 14.902,
+   "sentences": [
+    {
+     "text": "It had a sister city, Naucratis, further up the Nile, where Greek traders were allowed to settle.",
+     "start": 0.0,
+     "end": 6.378
+    },
+    {
+     "text": "New finds suggest that Greeks were already putting down roots in Thonis itself, and that Greek soldiers were hired to defend it.",
+     "start": 6.758,
+     "end": 14.902
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/03.wav",
+   "dur": 16.018,
+   "sentences": [
+    {
+     "text": "The city had a great temple of Amun, and was famous for healing.",
+     "start": 0.0,
+     "end": 3.8
+    },
+    {
+     "text": "Every year, in the month of Khoiak, a statue of Osiris was carried in a sacred boat along the canal from Heracleion to his shrine in the nearby town of Canopus.",
+     "start": 4.18,
+     "end": 16.018
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/04.wav",
+   "dur": 18.568,
+   "sentences": [
+    {
+     "text": "A decree of the priests issued at Canopus in 239 BC, written in hieroglyphs, in Egyptian demotic and in Greek, became one of the keys to reading Egyptian writing, second only to the Rosetta Stone.",
+     "start": 0.0,
+     "end": 15.82
+    },
+    {
+     "text": "It describes this very procession.",
+     "start": 16.2,
+     "end": 18.568
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/05.wav",
+   "dur": 8.677,
+   "sentences": [
+    {
+     "text": "The Greeks wove the place into their legends.",
+     "start": 0.0,
+     "end": 2.94
+    },
+    {
+     "text": "Herodotus wrote that Paris and Helen of Troy landed here on their flight from Sparta.",
+     "start": 3.32,
+     "end": 8.677
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/06.wav",
+   "dur": 17.916,
+   "sentences": [
+    {
+     "text": "According to Herodotus, some of Paris's servants fled to a temple of Heracles on the coast and told the priests how Paris had stolen Helen from her husband.",
+     "start": 0.0,
+     "end": 9.819
+    },
+    {
+     "text": "The watchman of the river mouth, named Thonis, seized Paris and his ships and sent them up the Nile to be judged by the king.",
+     "start": 10.199,
+     "end": 17.916
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/07.wav",
+   "dur": 22.058,
+   "sentences": [
+    {
+     "text": "But the land was weak.",
+     "start": 0.0,
+     "end": 1.696
+    },
+    {
+     "text": "Around 101 BC, probably after a great flood, the soaked clay beneath the central island turned to liquid, and buildings collapsed into the water.",
+     "start": 2.076,
+     "end": 12.523
+    },
+    {
+     "text": "Earthquakes and floods kept coming.",
+     "start": 12.903,
+     "end": 15.248
+    },
+    {
+     "text": "By the end of the eighth century AD, what was left of Thonis-Heracleion had sunk beneath the sea.",
+     "start": 15.628,
+     "end": 22.058
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/08.wav",
+   "dur": 11.035,
+   "sentences": [
+    {
+     "text": "For twelve hundred years it lay hidden under sand on the floor of Abu Qir Bay.",
+     "start": 0.0,
+     "end": 5.587
+    },
+    {
+     "text": "Historians were not even sure that Thonis and Heracleion were the same place.",
+     "start": 5.967,
+     "end": 11.035
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/09.wav",
+   "dur": 10.606,
+   "sentences": [
+    {
+     "text": "Then, in 2000, after a five-year search with sonar and magnetometers, the French underwater archaeologist Franck Goddio and his team found the city.",
+     "start": 0.0,
+     "end": 10.606
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/10.wav",
+   "dur": 11.482,
+   "sentences": [
+    {
+     "text": "They found the stele of Nectanebo I, ordering that it be set up in the city of Thonis.",
+     "start": 0.0,
+     "end": 5.785
+    },
+    {
+     "text": "It had been found in the temple of Heracleion.",
+     "start": 6.165,
+     "end": 9.111
+    },
+    {
+     "text": "The two names were one city.",
+     "start": 9.491,
+     "end": 11.482
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/11.wav",
+   "dur": 8.708,
+   "sentences": [
+    {
+     "text": "They raised colossal granite statues of a king and a queen, and of Hapi, the god of the Nile flood, more than five metres tall.",
+     "start": 0.0,
+     "end": 8.708
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/12.wav",
+   "dur": 16.369,
+   "sentences": [
+    {
+     "text": "Nearby lay Canopus, another sunken port.",
+     "start": 0.0,
+     "end": 3.273
+    },
+    {
+     "text": "Its name lives on in the \"canopic jars\" of Egyptian mummies, named by early Egyptologists after a mistaken link with a god worshipped there in the form of a jar with a human head.",
+     "start": 3.653,
+     "end": 16.369
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_heracleion/13.wav",
+   "dur": 12.97,
+   "sentences": [
+    {
+     "text": "The Greeks had their own story about Canopus.",
+     "start": 0.0,
+     "end": 3.322
+    },
+    {
+     "text": "They said it was named after the helmsman of King Menelaus, who died there of a snake bite on the way home from Troy, and was buried on the shore.",
+     "start": 3.702,
+     "end": 12.97
+    }
+   ]
+  }
+ ]
+}

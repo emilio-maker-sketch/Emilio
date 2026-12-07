@@ -1,0 +1,128 @@
+{
+ "id": "04_warnings",
+ "title": "CHAPTER 4: THE WARNINGS",
+ "paras": [
+  {
+   "wav": "build/narration/04_warnings/00.wav",
+   "dur": 16.702,
+   "sentences": [
+    {
+     "text": "In 373 BC Greece was a world of rival cities.",
+     "start": 0.0,
+     "end": 5.108
+    },
+    {
+     "text": "Sparta was the strongest power on land, and Thebes was rising to challenge it.",
+     "start": 5.488,
+     "end": 10.612
+    },
+    {
+     "text": "Two years later, at the battle of Leuctra, the Thebans would break Spartan power for ever.",
+     "start": 10.992,
+     "end": 16.702
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_warnings/01.wav",
+   "dur": 4.726,
+   "sentences": [
+    {
+     "text": "That winter, ten Spartan warships lay at anchor in Helike's harbour.",
+     "start": 0.0,
+     "end": 4.726
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_warnings/02.wav",
+   "dur": 20.176,
+   "sentences": [
+    {
+     "text": "Later writers remembered a quarrel.",
+     "start": 0.0,
+     "end": 2.524
+    },
+    {
+     "text": "The Ionians of Asia Minor had asked Helike for its statue of Poseidon, or at least for a model of it, for their own sanctuary.",
+     "start": 2.904,
+     "end": 11.764
+    },
+    {
+     "text": "Helike refused.",
+     "start": 12.144,
+     "end": 13.675
+    },
+    {
+     "text": "Some said the people of Helike and of its neighbour Boura even killed the Ionian envoys.",
+     "start": 14.055,
+     "end": 20.176
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_warnings/03.wav",
+   "dur": 9.623,
+   "sentences": [
+    {
+     "text": "To the ancients, what followed was Poseidon's revenge.",
+     "start": 0.0,
+     "end": 3.471
+    },
+    {
+     "text": "Strabo, writing nearly four centuries later, put the disaster down to the anger of the god.",
+     "start": 3.851,
+     "end": 9.623
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_warnings/04.wav",
+   "dur": 13.654,
+   "sentences": [
+    {
+     "text": "Then came the signs.",
+     "start": 0.0,
+     "end": 1.452
+    },
+    {
+     "text": "Five days before the end, the creatures of the city fled.",
+     "start": 1.832,
+     "end": 5.556
+    },
+    {
+     "text": "Mice and weasels, snakes, centipedes and beetles all went the same way, along the road to the town of Keryneia.",
+     "start": 5.936,
+     "end": 13.654
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_warnings/05.wav",
+   "dur": 8.189,
+   "sentences": [
+    {
+     "text": "Huge columns of flame were reported in the sky.",
+     "start": 0.0,
+     "end": 3.455
+    },
+    {
+     "text": "The Roman writer Seneca later wrote that a comet had appeared.",
+     "start": 3.835,
+     "end": 8.189
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_warnings/06.wav",
+   "dur": 1.133,
+   "sentences": [
+    {
+     "text": "Nobody left.",
+     "start": 0.0,
+     "end": 1.133
+    }
+   ]
+  }
+ ]
+}

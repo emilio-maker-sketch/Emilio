@@ -1,0 +1,112 @@
+{
+ "id": "09_lagoon",
+ "title": "CHAPTER 10: THE LAGOON",
+ "paras": [
+  {
+   "wav": "build/narration/09_lagoon/00.wav",
+   "dur": 17.22,
+   "sentences": [
+    {
+     "text": "In 1988 the Greek archaeologist Dora Katsonopoulou and the American scientist Steven Soter began the Helike Project.",
+     "start": 0.0,
+     "end": 9.685
+    },
+    {
+     "text": "They went back to a single word in the ancient texts.",
+     "start": 10.065,
+     "end": 13.261
+    },
+    {
+     "text": "Helike, the writers said, had sunk into a \"poros\".",
+     "start": 13.641,
+     "end": 17.22
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_lagoon/01.wav",
+   "dur": 19.919,
+   "sentences": [
+    {
+     "text": "Everyone had taken that to mean the open sea.",
+     "start": 0.0,
+     "end": 3.114
+    },
+    {
+     "text": "But the word could also mean a lagoon, a body of water on land.",
+     "start": 3.494,
+     "end": 7.667
+    },
+    {
+     "text": "What if the earthquake had dropped the city into a coastal lagoon, and the rivers had then filled that lagoon with mud?",
+     "start": 8.047,
+     "end": 14.977
+    },
+    {
+     "text": "Helike would not be under the sea at all.",
+     "start": 15.357,
+     "end": 17.757
+    },
+    {
+     "text": "It would be under the fields.",
+     "start": 18.137,
+     "end": 19.919
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_lagoon/02.wav",
+   "dur": 12.9,
+   "sentences": [
+    {
+     "text": "They searched the plain with instruments that can detect walls beneath the ground.",
+     "start": 0.0,
+     "end": 4.811
+    },
+    {
+     "text": "In 1994 they uncovered a large Roman building, and a well-preserved town of the Early Bronze Age.",
+     "start": 5.191,
+     "end": 12.9
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_lagoon/03.wav",
+   "dur": 9.784,
+   "sentences": [
+    {
+     "text": "And in 2001, near the village of Rizomylos, they found it: the remains of Helike, buried in the mud of an ancient lagoon.",
+     "start": 0.0,
+     "end": 9.784
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_lagoon/04.wav",
+   "dur": 10.818,
+   "sentences": [
+    {
+     "text": "In 2012 the diggers reached the layer of the disaster itself: cobblestones, broken roof tiles and pottery, lying where the earthquake had left them.",
+     "start": 0.0,
+     "end": 10.818
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_lagoon/05.wav",
+   "dur": 6.636,
+   "sentences": [
+    {
+     "text": "The city had not been swallowed by the deep sea.",
+     "start": 0.0,
+     "end": 2.637
+    },
+    {
+     "text": "It had sunk into a lagoon, and been buried by the land.",
+     "start": 3.017,
+     "end": 6.636
+    }
+   ]
+  }
+ ]
+}

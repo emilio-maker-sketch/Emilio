@@ -1,0 +1,96 @@
+{
+ "id": "03_earthshaker",
+ "title": "CHAPTER 3: THE EARTH-SHAKER",
+ "paras": [
+  {
+   "wav": "build/narration/03_earthshaker/00.wav",
+   "dur": 9.662,
+   "sentences": [
+    {
+     "text": "Greece is a land of earthquakes, and the Greeks knew it well.",
+     "start": 0.0,
+     "end": 3.812
+    },
+    {
+     "text": "Most believed that earthquakes were the work of Poseidon, striking the earth with his trident.",
+     "start": 4.192,
+     "end": 9.662
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_earthshaker/01.wav",
+   "dur": 21.687,
+   "sentences": [
+    {
+     "text": "But some had begun to look for natural causes.",
+     "start": 0.0,
+     "end": 2.726
+    },
+    {
+     "text": "About fifty years before Helike's destruction, in 426 BC, a series of earthquakes struck central Greece.",
+     "start": 3.106,
+     "end": 11.885
+    },
+    {
+     "text": "At Orobiae, on the island of Euboea, the sea pulled back from the shore, then returned in a huge wave that swept over much of the town.",
+     "start": 12.265,
+     "end": 21.687
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_earthshaker/02.wav",
+   "dur": 5.025,
+   "sentences": [
+    {
+     "text": "The historian Thucydides was the first person known to explain why.",
+     "start": 0.0,
+     "end": 5.025
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_earthshaker/03.wav",
+   "dur": 16.154,
+   "sentences": [
+    {
+     "text": "He was right.",
+     "start": 0.0,
+     "end": 0.971
+    },
+    {
+     "text": "A strong earthquake beneath or beside the sea can shift a vast mass of water.",
+     "start": 1.351,
+     "end": 6.59
+    },
+    {
+     "text": "The sea may first pull back, then return as a wall of water, far more powerful than any normal wave.",
+     "start": 6.97,
+     "end": 13.68
+    },
+    {
+     "text": "Today we call it a tsunami.",
+     "start": 14.06,
+     "end": 16.154
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_earthshaker/04.wav",
+   "dur": 6.235,
+   "sentences": [
+    {
+     "text": "Thucydides was writing in Athens.",
+     "start": 0.0,
+     "end": 2.781
+    },
+    {
+     "text": "In Helike, people still trusted their god.",
+     "start": 3.161,
+     "end": 6.235
+    }
+   ]
+  }
+ ]
+}

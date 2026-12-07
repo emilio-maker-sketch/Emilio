@@ -1,0 +1,175 @@
+{
+ "id": "11_pavlopetri",
+ "title": "CHAPTER 12: PAVLOPETRI",
+ "paras": [
+  {
+   "wav": "build/narration/11_pavlopetri/00.wav",
+   "dur": 16.552,
+   "sentences": [
+    {
+     "text": "At the southern tip of the Peloponnese, in the shallow water of Vatika Bay, lie the streets of a town that is around five thousand years old.",
+     "start": 0.0,
+     "end": 9.638
+    },
+    {
+     "text": "It is often called the oldest submerged town known in the world.",
+     "start": 10.018,
+     "end": 14.102
+    },
+    {
+     "text": "Its name is Pavlopetri.",
+     "start": 14.482,
+     "end": 16.552
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_pavlopetri/01.wav",
+   "dur": 14.578,
+   "sentences": [
+    {
+     "text": "A geologist first noticed walls under the water here in 1904.",
+     "start": 0.0,
+     "end": 5.078
+    },
+    {
+     "text": "In 1967 the marine scientist Nicholas Flemming rediscovered the site, and the next year a team from Cambridge mapped it.",
+     "start": 5.458,
+     "end": 14.578
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_pavlopetri/02.wav",
+   "dur": 15.207,
+   "sentences": [
+    {
+     "text": "When people lived here, the island of Elafonisos, across the water, was joined to the mainland.",
+     "start": 0.0,
+     "end": 6.55
+    },
+    {
+     "text": "The traveller Pausanias knew it as a headland called the Donkey's Jaw.",
+     "start": 6.93,
+     "end": 11.664
+    },
+    {
+     "text": "The land that linked it ran through Pavlopetri.",
+     "start": 12.044,
+     "end": 15.207
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_pavlopetri/03.wav",
+   "dur": 16.519,
+   "sentences": [
+    {
+     "text": "What they found was extraordinary.",
+     "start": 0.0,
+     "end": 2.02
+    },
+    {
+     "text": "Pavlopetri is almost a complete town plan, with streets, buildings and tombs, lying in a few metres of water.",
+     "start": 2.4,
+     "end": 10.363
+    },
+    {
+     "text": "People lived here from about 3500 BC, through the age of Mycenae.",
+     "start": 10.743,
+     "end": 16.519
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_pavlopetri/04.wav",
+   "dur": 9.871,
+   "sentences": [
+    {
+     "text": "It was a busy place.",
+     "start": 0.0,
+     "end": 1.496
+    },
+    {
+     "text": "Large storage jars from Crete show it traded across the sea.",
+     "start": 1.876,
+     "end": 5.917
+    },
+    {
+     "text": "Many loom weights show it was a centre for weaving cloth.",
+     "start": 6.297,
+     "end": 9.871
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_pavlopetri/05.wav",
+   "dur": 11.558,
+   "sentences": [
+    {
+     "text": "Around 1000 BC, the first of three earthquakes lowered the town towards the sea.",
+     "start": 0.0,
+     "end": 5.563
+    },
+    {
+     "text": "As the sea level slowly rose, the water closed over it, and it never came back up.",
+     "start": 5.943,
+     "end": 11.558
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_pavlopetri/06.wav",
+   "dur": 14.769,
+   "sentences": [
+    {
+     "text": "Because it sank, Pavlopetri was never built over or ploughed.",
+     "start": 0.0,
+     "end": 4.313
+    },
+    {
+     "text": "Its streets lie much as they were.",
+     "start": 4.693,
+     "end": 6.953
+    },
+    {
+     "text": "In 2009 it became the first submerged town to be surveyed digitally in three dimensions.",
+     "start": 7.333,
+     "end": 14.769
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_pavlopetri/07.wav",
+   "dur": 20.963,
+   "sentences": [
+    {
+     "text": "The team from the University of Nottingham worked with engineers from Australia, who built robots to survey the site.",
+     "start": 0.0,
+     "end": 7.346
+    },
+    {
+     "text": "They found that when Pavlopetri was built, it stood two or three metres above the sea.",
+     "start": 7.726,
+     "end": 13.06
+    },
+    {
+     "text": "By about 1200 BC, as the sea rose, it was only a metre above the water, and in danger of flooding.",
+     "start": 13.44,
+     "end": 20.963
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_pavlopetri/08.wav",
+   "dur": 5.621,
+   "sentences": [
+    {
+     "text": "Today its greatest danger is not the sea, but boat anchors and souvenir hunters.",
+     "start": 0.0,
+     "end": 5.621
+    }
+   ]
+  }
+ ]
+}

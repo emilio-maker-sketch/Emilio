@@ -1,0 +1,96 @@
+{
+ "id": "06_morning",
+ "title": "CHAPTER 6: THE MORNING",
+ "paras": [
+  {
+   "wav": "build/narration/06_morning/00.wav",
+   "dur": 14.753,
+   "sentences": [
+    {
+     "text": "When daylight came, the people of the neighbouring towns looked down on a sight no one had ever seen.",
+     "start": 0.0,
+     "end": 6.054
+    },
+    {
+     "text": "Helike was gone.",
+     "start": 6.434,
+     "end": 7.93
+    },
+    {
+     "text": "Where the city had stood there was a sheet of water, with the broken tops of a few buildings showing above it.",
+     "start": 8.31,
+     "end": 14.753
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_morning/01.wav",
+   "dur": 10.184,
+   "sentences": [
+    {
+     "text": "According to Strabo, the city had sunk together with twelve stadia of the land below it, more than two kilometres.",
+     "start": 0.0,
+     "end": 7.244
+    },
+    {
+     "text": "Every person in Helike had died.",
+     "start": 7.624,
+     "end": 10.184
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_morning/02.wav",
+   "dur": 4.588,
+   "sentences": [
+    {
+     "text": "Two thousand men were sent to recover the bodies.",
+     "start": 0.0,
+     "end": 3.163
+    },
+    {
+     "text": "They found none.",
+     "start": 3.543,
+     "end": 4.588
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_morning/03.wav",
+   "dur": 9.621,
+   "sentences": [
+    {
+     "text": "The neighbouring city of Aigion took over Helike's land.",
+     "start": 0.0,
+     "end": 3.858
+    },
+    {
+     "text": "The Achaeans had lost their leading city, and Poseidon had lost his famous sanctuary.",
+     "start": 4.238,
+     "end": 9.621
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_morning/04.wav",
+   "dur": 10.742,
+   "sentences": [
+    {
+     "text": "Two years later, in 371 BC, the Spartans were crushed at Leuctra.",
+     "start": 0.0,
+     "end": 6.207
+    },
+    {
+     "text": "Greece moved on.",
+     "start": 6.587,
+     "end": 7.813
+    },
+    {
+     "text": "But the drowned city was not forgotten.",
+     "start": 8.193,
+     "end": 10.742
+    }
+   ]
+  }
+ ]
+}

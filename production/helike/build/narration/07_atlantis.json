@@ -1,0 +1,191 @@
+{
+ "id": "07_atlantis",
+ "title": "CHAPTER 8: THE CITY UNDER THE WAVES",
+ "paras": [
+  {
+   "wav": "build/narration/07_atlantis/00.wav",
+   "dur": 18.926,
+   "sentences": [
+    {
+     "text": "For a long time, Helike could still be seen.",
+     "start": 0.0,
+     "end": 3.079
+    },
+    {
+     "text": "About a hundred and fifty years later, the scholar Eratosthenes visited the place.",
+     "start": 3.459,
+     "end": 8.644
+    },
+    {
+     "text": "He reported that a bronze statue of Poseidon was still standing in the water, holding a sea-horse in one hand, and that it was a danger to fishermen's nets.",
+     "start": 9.024,
+     "end": 18.926
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_atlantis/01.wav",
+   "dur": 14.563,
+   "sentences": [
+    {
+     "text": "More than five hundred years after the disaster, the traveller Pausanias came.",
+     "start": 0.0,
+     "end": 5.197
+    },
+    {
+     "text": "The walls of Helike were still visible under the water, he wrote, though no longer so plainly, because the salt water had worn them away.",
+     "start": 5.577,
+     "end": 14.563
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_atlantis/02.wav",
+   "dur": 10.887,
+   "sentences": [
+    {
+     "text": "Roman visitors sailed out in boats to gaze down at the ruins.",
+     "start": 0.0,
+     "end": 4.277
+    },
+    {
+     "text": "Writers from Ovid to Aelian told the story of the city of Poseidon that the sea had taken.",
+     "start": 4.657,
+     "end": 10.887
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_atlantis/03.wav",
+   "dur": 17.795,
+   "sentences": [
+    {
+     "text": "Some historians think it may also have helped to inspire the most famous lost city of all.",
+     "start": 0.0,
+     "end": 5.44
+    },
+    {
+     "text": "Not long after Helike vanished, the philosopher Plato told the story of Atlantis, a mighty island kingdom that was swallowed by the sea \"in a single day and night of misfortune\".",
+     "start": 5.82,
+     "end": 17.795
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_atlantis/04.wav",
+   "dur": 15.129,
+   "sentences": [
+    {
+     "text": "Plato presented the story as old Egyptian history.",
+     "start": 0.0,
+     "end": 3.541
+    },
+    {
+     "text": "The Athenian lawmaker Solon, he wrote, had heard it from Egyptian priests when he visited Egypt two centuries earlier, and the events had happened nine thousand years before that.",
+     "start": 3.921,
+     "end": 15.128
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_atlantis/05.wav",
+   "dur": 19.128,
+   "sentences": [
+    {
+     "text": "In Plato's story, the gods had once divided the world between them, and the island of Atlantis fell to Poseidon.",
+     "start": 0.0,
+     "end": 7.251
+    },
+    {
+     "text": "He built a palace on its central hill and ringed it with circles of water and land.",
+     "start": 7.631,
+     "end": 12.863
+    },
+    {
+     "text": "His son Atlas was its first king, and gave his name to the island and to the ocean around it.",
+     "start": 13.243,
+     "end": 19.128
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_atlantis/06.wav",
+   "dur": 19.405,
+   "sentences": [
+    {
+     "text": "The Atlanteans, Plato wrote, grew proud and greedy, and set out to conquer the Mediterranean, until Athens stood against them.",
+     "start": 0.0,
+     "end": 8.366
+    },
+    {
+     "text": "Then came earthquakes and floods.",
+     "start": 8.746,
+     "end": 11.024
+    },
+    {
+     "text": "In a single terrible day and night the island sank beneath the sea, and left behind a shoal of mud that ships could not cross.",
+     "start": 11.404,
+     "end": 19.405
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_atlantis/07.wav",
+   "dur": 24.397,
+   "sentences": [
+    {
+     "text": "Atlantis is fiction, a story Plato told to make a point about pride and power.",
+     "start": 0.0,
+     "end": 5.707
+    },
+    {
+     "text": "But look at the details: a great city belonging to Poseidon, an earthquake, a night of destruction, a city swallowed by the sea and left under mud.",
+     "start": 6.087,
+     "end": 15.989
+    },
+    {
+     "text": "Plato wrote his Timaeus around 360 BC, only about thirteen years after Helike vanished.",
+     "start": 16.369,
+     "end": 24.397
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_atlantis/08.wav",
+   "dur": 10.355,
+   "sentences": [
+    {
+     "text": "No one can prove the link.",
+     "start": 0.0,
+     "end": 1.789
+    },
+    {
+     "text": "But Plato was writing in a Greece that had just watched a real city of Poseidon disappear beneath the waves in a single night.",
+     "start": 2.169,
+     "end": 10.355
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_atlantis/09.wav",
+   "dur": 13.349,
+   "sentences": [
+    {
+     "text": "Over the centuries, the rivers around Helike carried mud and sand down from the mountains.",
+     "start": 0.0,
+     "end": 6.1
+    },
+    {
+     "text": "Slowly, the sunken walls disappeared from view.",
+     "start": 6.48,
+     "end": 9.642
+    },
+    {
+     "text": "And then even the memory of where they lay was lost.",
+     "start": 10.022,
+     "end": 13.349
+    }
+   ]
+  }
+ ]
+}

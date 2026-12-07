@@ -1,0 +1,133 @@
+{
+ "id": "00_cold_open",
+ "title": "COLD OPEN",
+ "paras": [
+  {
+   "wav": "build/narration/00_cold_open/00.wav",
+   "dur": 14.036,
+   "sentences": [
+    {
+     "text": "In the winter of the year 373 before Christ, on the southern shore of the Gulf of Corinth, stood a city sacred to Poseidon, the god of the sea and of earthquakes.",
+     "start": 0.0,
+     "end": 11.912
+    },
+    {
+     "text": "Its name was Helike.",
+     "start": 12.292,
+     "end": 14.036
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/01.wav",
+   "dur": 14.896,
+   "sentences": [
+    {
+     "text": "Five days before the end, the ancient writers say, the animals left.",
+     "start": 0.0,
+     "end": 4.542
+    },
+    {
+     "text": "Mice, snakes and other creatures streamed out of the city along the road to a neighbouring town.",
+     "start": 4.922,
+     "end": 11.28
+    },
+    {
+     "text": "The people watched them go, and did not understand.",
+     "start": 11.66,
+     "end": 14.896
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/02.wav",
+   "dur": 8.129,
+   "sentences": [
+    {
+     "text": "Then, on a winter night, the ground began to shake.",
+     "start": 0.0,
+     "end": 3.24
+    },
+    {
+     "text": "Houses split and fell.",
+     "start": 3.62,
+     "end": 5.368
+    },
+    {
+     "text": "And out of the dark, the sea came in.",
+     "start": 5.748,
+     "end": 8.129
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/03.wav",
+   "dur": 9.244,
+   "sentences": [
+    {
+     "text": "By morning, Helike was gone.",
+     "start": 0.0,
+     "end": 2.098
+    },
+    {
+     "text": "Where the city had stood, there was only water.",
+     "start": 2.478,
+     "end": 5.356
+    },
+    {
+     "text": "Not one person, the ancient writers say, survived.",
+     "start": 5.736,
+     "end": 9.244
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/04.wav",
+   "dur": 15.955,
+   "sentences": [
+    {
+     "text": "For centuries, travellers sailed out to look down at its walls beneath the waves.",
+     "start": 0.0,
+     "end": 4.823
+    },
+    {
+     "text": "Then the ruins vanished from sight, and for more than two thousand years nobody could find Helike.",
+     "start": 5.203,
+     "end": 11.481
+    },
+    {
+     "text": "When archaeologists finally did, it was not under the sea at all.",
+     "start": 11.861,
+     "end": 15.955
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/05.wav",
+   "dur": 16.214,
+   "sentences": [
+    {
+     "text": "Helike was not the only city the sea has taken.",
+     "start": 0.0,
+     "end": 3.494
+    },
+    {
+     "text": "Around the Mediterranean, the water hides a town of the Bronze Age, an Egyptian port full of giant statues, a Roman playground of emperors, and a village older than the pyramids.",
+     "start": 3.873,
+     "end": 16.214
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/06.wav",
+   "dur": 7.714,
+   "sentences": [
+    {
+     "text": "This is the story of Helike, the Greek city that vanished in a single night, and of the other cities the sea swallowed.",
+     "start": 0.0,
+     "end": 7.714
+    }
+   ]
+  }
+ ]
+}

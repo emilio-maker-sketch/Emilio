@@ -1,0 +1,101 @@
+{
+ "id": "06b_league",
+ "title": "CHAPTER 7: THE LEAGUE WITHOUT HELIKE",
+ "paras": [
+  {
+   "wav": "build/narration/06b_league/00.wav",
+   "dur": 19.737,
+   "sentences": [
+    {
+     "text": "Helike was gone, but the Achaeans were not.",
+     "start": 0.0,
+     "end": 3.255
+    },
+    {
+     "text": "A century after the disaster, in 281 BC, four small cities of western Achaea came together to revive the Achaean League.",
+     "start": 3.635,
+     "end": 14.23
+    },
+    {
+     "text": "Aigion, the city that had taken Helike's land, joined them soon after.",
+     "start": 14.61,
+     "end": 19.737
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06b_league/01.wav",
+   "dur": 13.591,
+   "sentences": [
+    {
+     "text": "Under its leader Aratus, the League grew powerful.",
+     "start": 0.0,
+     "end": 3.355
+    },
+    {
+     "text": "In 243 BC, in a daring night attack, Aratus captured Corinth and its great hilltop fortress, the Acrocorinth.",
+     "start": 3.735,
+     "end": 13.591
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06b_league/02.wav",
+   "dur": 6.517,
+   "sentences": [
+    {
+     "text": "Soon the League held much of the Peloponnese.",
+     "start": 0.0,
+     "end": 2.817
+    },
+    {
+     "text": "For a time it was the greatest power in southern Greece.",
+     "start": 3.197,
+     "end": 6.517
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06b_league/03.wav",
+   "dur": 20.227,
+   "sentences": [
+    {
+     "text": "But a greater power was rising in the west.",
+     "start": 0.0,
+     "end": 2.916
+    },
+    {
+     "text": "Rome took Achaean hostages, among them the historian Polybius, who went on to write the story of Rome's rise.",
+     "start": 3.296,
+     "end": 11.164
+    },
+    {
+     "text": "And in 146 BC the League went to war with Rome, and lost.",
+     "start": 11.544,
+     "end": 16.823
+    },
+    {
+     "text": "That same year the Romans destroyed Corinth.",
+     "start": 17.203,
+     "end": 20.227
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06b_league/04.wav",
+   "dur": 5.145,
+   "sentences": [
+    {
+     "text": "The cities of Achaea had survived the earthquake.",
+     "start": 0.0,
+     "end": 3.139
+    },
+    {
+     "text": "They did not survive Rome.",
+     "start": 3.519,
+     "end": 5.145
+    }
+   ]
+  }
+ ]
+}
