@@ -433,7 +433,7 @@ def video(chs):
         r = subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', t[3]], capture_output=True, text=True)
         return r.stdout.strip().isdigit() and int(r.stdout.strip()) == t[2] - t[1]
     todo = [t for t in tasks if not done(t)]; print('segments to render:', len(todo), 'of', len(tasks), flush=True)
-    with ProcessPoolExecutor(max_workers=4) as ex:
+    with ProcessPoolExecutor(max_workers=int(os.environ.get("RENDER_WORKERS", "4"))) as ex:
         for r in ex.map(render_segment, todo): print('segment', os.path.basename(r), flush=True)
     for ch, parts in joins.items():
         lst = os.path.join(E.PARTS, ch + '.segs.txt'); open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
