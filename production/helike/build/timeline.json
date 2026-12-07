@@ -379,7 +379,7 @@
    "chapter": "00_cold_open",
    "para": 4,
    "start": 59.988,
-   "dur": 6.658,
+   "dur": 2.306,
    "kind": "still",
    "size": "EWS",
    "grade": "warm",
@@ -391,6 +391,37 @@
     0.45
    ],
    "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-04-2",
+   "sid": "00-04-2",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 62.294,
+   "dur": 4.352,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The harbour of Aigio on the Gulf of Corinth today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_helike_plain.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Gulf of Corinth",
+    "Aigio, Greece, today"
+   ],
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -417,7 +448,7 @@
     0.5,
     0.45
    ],
-   "move": "arc",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -433,7 +464,7 @@
    "chapter": "00_cold_open",
    "para": 5,
    "start": 72.26,
-   "dur": 9.068,
+   "dur": 4.353,
    "kind": "still",
    "size": "WS",
    "grade": "neutral",
@@ -465,14 +496,20 @@
    "sid": "00-05-1",
    "chapter": "00_cold_open",
    "para": 5,
-   "start": 81.328,
-   "dur": 4.992,
-   "kind": "still",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "Granite temple pylons of an ancient Egyptian port beside a canal of the Nile, palm trees, quays, 4th century BC",
+   "start": 76.613,
+   "dur": 4.715,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/gen/n_egypt_port.png",
+   "src": "/home/user/Emilio/production/helike/build/gen/s_co_walls.png",
+   "crop": [
+    0.22,
+    0.17,
+    0.78,
+    0.73
+   ],
    "focus": [
     0.5,
     0.45
@@ -488,8 +525,62 @@
   },
   {
    "type": "shot",
+   "id": "00-05-2",
+   "sid": "00-05-2",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 81.328,
+   "dur": 2.773,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "Granite temple pylons of an ancient Egyptian port beside a canal of the Nile, palm trees, quays, 4th century BC",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/gen/n_egypt_port.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
    "id": "00-05-3",
    "sid": "00-05-3",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 84.101,
+   "dur": 2.219,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "A submerged Roman street at Baiae",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_baiae_underwater3.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-05-4",
+   "sid": "00-05-4",
    "chapter": "00_cold_open",
    "para": 5,
    "start": 86.319,
@@ -963,29 +1054,27 @@
   },
   {
    "type": "shot",
-   "id": "01-04-x",
-   "sid": "01-04-x",
+   "id": "01-04-0",
+   "sid": "01-04-0",
    "chapter": "01_poseidon",
    "para": 4,
    "start": 175.814,
    "dur": 6.236,
-   "kind": "still",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "",
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Silver coin attributed to Helike",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/gen/s_pilgrims.png",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_helike_coin.jpg",
    "focus": [
     0.5,
-    0.45
+    0.5
    ],
-   "move": "track",
+   "lt": [
+    "Silver coin attributed to Helike",
+    "Biblioth\u00e8que nationale de France"
+   ],
+   "move": "reveal",
    "tr": [
     "cut",
     0.0
@@ -1502,7 +1591,7 @@
    "chapter": "02_sybaris",
    "para": 5,
    "start": 281.27,
-   "dur": 14.558,
+   "dur": 9.44,
    "kind": "detail",
    "size": "CU",
    "grade": "dusk",
@@ -1519,7 +1608,7 @@
     0.5,
     0.45999999999999996
    ],
-   "move": "explore",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -1534,8 +1623,8 @@
    "sid": "02-05-2",
    "chapter": "02_sybaris",
    "para": 5,
-   "start": 295.828,
-   "dur": 4.444,
+   "start": 290.71,
+   "dur": 5.118,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -1549,6 +1638,39 @@
    "lt": [
     "Sybaris",
     "archaeological park, Calabria"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-05-3",
+   "sid": "02-05-3",
+   "chapter": "02_sybaris",
+   "para": 5,
+   "start": 295.828,
+   "dur": 4.444,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_sybaris_park.jpg",
+   "crop": [
+    0.22,
+    0.17,
+    0.78,
+    0.73
+   ],
+   "focus": [
+    0.5,
+    0.45
    ],
    "move": "dolly_in",
    "tr": [
@@ -1643,12 +1765,49 @@
   },
   {
    "type": "shot",
+   "id": "03-00-0",
+   "sid": "03-00-0",
+   "chapter": "03_earthshaker",
+   "para": 0,
+   "start": 313.937,
+   "dur": 5.572,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Ancient Greek vase painting of Poseidon with his trident",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_poseidon_vase.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "lt": [
+    "Poseidon with his trident",
+    "Greek vase painting"
+   ],
+   "move": "rack",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 315.437,
+   "wav": "/home/user/Emilio/production/helike/build/narration/03_earthshaker/00.wav",
+   "chapter": "03_earthshaker"
+  },
+  {
+   "type": "shot",
    "id": "03-00-1",
    "sid": "03-00-1",
    "chapter": "03_earthshaker",
    "para": 0,
-   "start": 313.937,
-   "dur": 8.947,
+   "start": 319.509,
+   "dur": 3.375,
    "kind": "still",
    "size": "WS",
    "grade": "warm",
@@ -1660,20 +1819,14 @@
     0.45
    ],
    "shake": true,
-   "move": "track",
+   "move": "dolly_in",
    "tr": [
-    "dissolve",
-    0.8
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": true,
    "lb": 0
-  },
-  {
-   "type": "voice",
-   "start": 315.437,
-   "wav": "/home/user/Emilio/production/helike/build/narration/03_earthshaker/00.wav",
-   "chapter": "03_earthshaker"
   },
   {
    "type": "shot",
@@ -1699,7 +1852,7 @@
     0.45,
     0.525
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -1776,7 +1929,7 @@
    "chapter": "03_earthshaker",
    "para": 2,
    "start": 350.186,
-   "dur": 7.025,
+   "dur": 3.513,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -1808,27 +1961,56 @@
   },
   {
    "type": "shot",
-   "id": "03-03-x",
-   "sid": "03-03-x",
+   "id": "03-02-1",
+   "sid": "03-02-1",
    "chapter": "03_earthshaker",
-   "para": 3,
-   "start": 357.211,
-   "dur": 18.154,
-   "kind": "still",
-   "size": "WS",
+   "para": 2,
+   "start": 353.699,
+   "dur": 3.513,
+   "kind": "photo",
+   "size": "CU",
    "grade": "neutral",
-   "desc": "",
+   "desc": "An ancient papyrus fragment of Thucydides's History",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/photos/ref_thucydides.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.0,
-    0.9,
-    0.8
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_thuc_papyrus.jpg",
+   "quote": [
+    "\"At the point where its shock has been the most violent the sea is driven back, and suddenly recoiling with redoubled force, causes the inundation.\"",
+    "Thucydides, History of the Peloponnesian War 3.89 (translated)"
    ],
    "focus": [
     0.5,
     0.4
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-03-0",
+   "sid": "03-03-0",
+   "chapter": "03_earthshaker",
+   "para": 3,
+   "start": 357.211,
+   "dur": 14.54,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "A tsunami striking the coast of Thailand in 2004",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_tsunami2004.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "lt": [
+    "A tsunami",
+    "Thailand, 2004"
    ],
    "move": "explore",
    "tr": [
@@ -1844,6 +2026,39 @@
    "start": 357.811,
    "wav": "/home/user/Emilio/production/helike/build/narration/03_earthshaker/03.wav",
    "chapter": "03_earthshaker"
+  },
+  {
+   "type": "shot",
+   "id": "03-03-1",
+   "sid": "03-03-1",
+   "chapter": "03_earthshaker",
+   "para": 3,
+   "start": 371.751,
+   "dur": 3.614,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_tsunami2004.jpg",
+   "crop": [
+    0.15,
+    0.1,
+    0.75,
+    0.65
+   ],
+   "focus": [
+    0.45,
+    0.375
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -2309,7 +2524,7 @@
    "chapter": "04_warnings",
    "para": 5,
    "start": 471.175,
-   "dur": 2.995,
+   "dur": 1.6,
    "kind": "still",
    "size": "EWS",
    "grade": "night",
@@ -2321,6 +2536,37 @@
     0.45
    ],
    "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-05-2",
+   "sid": "04-05-2",
+   "chapter": "04_warnings",
+   "para": 5,
+   "start": 472.775,
+   "dur": 1.395,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Marble bust of Seneca",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_seneca.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "lt": [
+    "Seneca",
+    "Roman writer, 1st century AD"
+   ],
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -3545,7 +3791,7 @@
    "chapter": "07_atlantis",
    "para": 0,
    "start": 712.994,
-   "dur": 11.483,
+   "dur": 7.305,
    "kind": "still",
    "size": "EWS",
    "grade": "warm",
@@ -3570,6 +3816,37 @@
    "start": 714.494,
    "wav": "/home/user/Emilio/production/helike/build/narration/07_atlantis/00.wav",
    "chapter": "07_atlantis"
+  },
+  {
+   "type": "shot",
+   "id": "07-00-1",
+   "sid": "07-00-1",
+   "chapter": "07_atlantis",
+   "para": 0,
+   "start": 720.299,
+   "dur": 4.178,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Old engraving portrait of Eratosthenes",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_eratosthenes.jpg",
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "lt": [
+    "Eratosthenes",
+    "later engraving"
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -3961,7 +4238,7 @@
    "chapter": "07_atlantis",
    "para": 5,
    "start": 811.7,
-   "dur": 10.622,
+   "dur": 3.217,
    "kind": "detail",
    "size": "CU",
    "grade": "gold",
@@ -3979,6 +4256,37 @@
     0.45999999999999996
    ],
    "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-05-2",
+   "sid": "07-05-2",
+   "chapter": "07_atlantis",
+   "para": 5,
+   "start": 814.917,
+   "dur": 7.405,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Farnese Atlas, a Roman statue of the Titan Atlas holding the heavens",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_farnese_atlas.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "lt": [
+    "Atlas",
+    "the Farnese Atlas, Naples"
+   ],
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -4104,29 +4412,23 @@
   },
   {
    "type": "shot",
-   "id": "07-07-x",
-   "sid": "07-07-x",
+   "id": "07-07-0",
+   "sid": "07-07-0",
    "chapter": "07_atlantis",
    "para": 7,
    "start": 843.727,
-   "dur": 26.397,
+   "dur": 6.567,
    "kind": "still",
    "size": "WS",
-   "grade": "ash",
-   "desc": "",
+   "grade": "warm",
+   "desc": "A Greek philosopher writing on a papyrus scroll in a sunlit courtyard",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/gen/n_mud_shoal.png",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/gen/n_plato_writing.png",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "crane",
    "tr": [
     "cut",
     0.0
@@ -4140,6 +4442,64 @@
    "start": 844.327,
    "wav": "/home/user/Emilio/production/helike/build/narration/07_atlantis/07.wav",
    "chapter": "07_atlantis"
+  },
+  {
+   "type": "shot",
+   "id": "07-07-1",
+   "sid": "07-07-1",
+   "chapter": "07_atlantis",
+   "para": 7,
+   "start": 850.294,
+   "dur": 10.282,
+   "kind": "still",
+   "size": "EWS",
+   "grade": "night",
+   "desc": "A broken column top showing above a dark sea at night",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/gen/n_sea_night.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-07-2",
+   "sid": "07-07-2",
+   "chapter": "07_atlantis",
+   "para": 7,
+   "start": 860.576,
+   "dur": 9.548,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Medieval manuscript of Plato's Timaeus",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_timaeus_ms.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "lt": [
+    "Plato's Timaeus",
+    "medieval manuscript"
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -4417,29 +4777,27 @@
   },
   {
    "type": "shot",
-   "id": "08-02-x",
-   "sid": "08-02-x",
+   "id": "08-02-0",
+   "sid": "08-02-0",
    "chapter": "08_search",
    "para": 2,
    "start": 941.575,
-   "dur": 18.088,
-   "kind": "still",
+   "dur": 7.25,
+   "kind": "photo",
    "size": "WS",
-   "grade": "ash",
-   "desc": "",
+   "grade": "neutral",
+   "desc": "The National Observatory of Athens on its hill",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/gen/n_beach_1817.png",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_athens_obs.jpg",
    "focus": [
-    0.5,
+    0.4,
     0.45
    ],
-   "move": "explore",
+   "lt": [
+    "National Observatory of Athens",
+    "founded 1842"
+   ],
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -4453,6 +4811,70 @@
    "start": 942.175,
    "wav": "/home/user/Emilio/production/helike/build/narration/08_search/02.wav",
    "chapter": "08_search"
+  },
+  {
+   "type": "shot",
+   "id": "08-02-1",
+   "sid": "08-02-1",
+   "chapter": "08_search",
+   "para": 2,
+   "start": 948.825,
+   "dur": 6.66,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Photograph of the astronomer Julius Schmidt",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_jschmidt.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "lt": [
+    "Julius Schmidt",
+    "director of the Athens Observatory"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-02-2",
+   "sid": "08-02-2",
+   "chapter": "08_search",
+   "para": 2,
+   "start": 955.485,
+   "dur": 4.178,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_jschmidt.jpg",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -4551,29 +4973,27 @@
   },
   {
    "type": "shot",
-   "id": "08-04-x",
-   "sid": "08-04-x",
+   "id": "08-04-0",
+   "sid": "08-04-0",
    "chapter": "08_search",
    "para": 4,
    "start": 981.05,
-   "dur": 25.704,
-   "kind": "still",
-   "size": "WS",
+   "dur": 9.71,
+   "kind": "photo",
+   "size": "EWS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The caldera of Santorini, the volcano of Thera",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/photos/ref_akrotiri.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_santorini.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "explore",
+   "lt": [
+    "Santorini",
+    "the caldera of the Thera volcano, today"
+   ],
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -4590,12 +5010,173 @@
   },
   {
    "type": "shot",
+   "id": "08-04-1",
+   "sid": "08-04-1",
+   "chapter": "08_search",
+   "para": 4,
+   "start": 990.76,
+   "dur": 8.255,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_santorini.jpg",
+   "crop": [
+    0.22,
+    0.17,
+    0.78,
+    0.73
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-04-2",
+   "sid": "08-04-2",
+   "chapter": "08_search",
+   "para": 4,
+   "start": 999.015,
+   "dur": 5.001,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "A two-storey house wall with a window frame preserved in the ash at Akrotiri",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_akrotiri2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-04-3",
+   "sid": "08-04-3",
+   "chapter": "08_search",
+   "para": 4,
+   "start": 1004.016,
+   "dur": 2.738,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Wall painting from Akrotiri",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_akrotiri_fresco.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Fresco from Akrotiri",
+    "Santorini, before 1500 BC"
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-05-0",
+   "sid": "08-05-0",
+   "chapter": "08_search",
+   "para": 5,
+   "start": 1006.754,
+   "dur": 10.875,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Photograph of Harold Edgerton",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_edgerton.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "lt": [
+    "Harold Edgerton",
+    "engineer, MIT"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1007.354,
+   "wav": "/home/user/Emilio/production/helike/build/narration/08_search/05.wav",
+   "chapter": "08_search"
+  },
+  {
+   "type": "shot",
    "id": "08-05-1",
    "sid": "08-05-1",
    "chapter": "08_search",
    "para": 5,
-   "start": 1006.754,
-   "dur": 23.021,
+   "start": 1017.629,
+   "dur": 3.477,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_edgerton.jpg",
+   "crop": [
+    0.2,
+    0.15,
+    0.8,
+    0.65
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-05-2",
+   "sid": "08-05-2",
+   "chapter": "08_search",
+   "para": 5,
+   "start": 1021.106,
+   "dur": 3.561,
    "kind": "still",
    "size": "WS",
    "grade": "warm",
@@ -4606,7 +5187,7 @@
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -4616,10 +5197,35 @@
    "lb": 0
   },
   {
-   "type": "voice",
-   "start": 1007.354,
-   "wav": "/home/user/Emilio/production/helike/build/narration/08_search/05.wav",
-   "chapter": "08_search"
+   "type": "shot",
+   "id": "08-05-3",
+   "sid": "08-05-3",
+   "chapter": "08_search",
+   "para": 5,
+   "start": 1024.667,
+   "dur": 5.108,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Photograph of Jacques Cousteau",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_cousteau.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "lt": [
+    "Jacques Cousteau",
+    "ocean explorer"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -4954,29 +5560,27 @@
   },
   {
    "type": "shot",
-   "id": "09-03-x",
-   "sid": "09-03-x",
+   "id": "09-03-0",
+   "sid": "09-03-0",
    "chapter": "09_lagoon",
    "para": 3,
    "start": 1104.398,
-   "dur": 11.784,
-   "kind": "still",
+   "dur": 5.251,
+   "kind": "photo",
    "size": "WS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The shore at Rizomylos on the Helike plain",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/photos/ref_helike_dig2.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.0,
-    0.9,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_rizomylos.jpg",
    "focus": [
     0.5,
-    0.4
+    0.35
    ],
-   "move": "explore",
+   "stamp": [
+    "RIZOMYLOS",
+    "2001"
+   ],
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -4990,6 +5594,33 @@
    "start": 1104.998,
    "wav": "/home/user/Emilio/production/helike/build/narration/09_lagoon/03.wav",
    "chapter": "09_lagoon"
+  },
+  {
+   "type": "shot",
+   "id": "09-03-1",
+   "sid": "09-03-1",
+   "chapter": "09_lagoon",
+   "para": 3,
+   "start": 1109.649,
+   "dur": 6.533,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "An archaeologist recording finds in a trench at Helike",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_helike_dig3.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -5064,7 +5695,7 @@
    "chapter": "09_lagoon",
    "para": 5,
    "start": 1129.0,
-   "dur": 8.636,
+   "dur": 3.497,
    "kind": "still",
    "size": "EWS",
    "grade": "warm",
@@ -5075,10 +5706,10 @@
     0.5,
     0.45
    ],
-   "move": "dolly_out",
+   "move": "track",
    "tr": [
-    "dissolve",
-    0.9
+    "cut",
+    0.0
    ],
    "tone": "explain",
    "anchored": false,
@@ -5091,6 +5722,39 @@
    "chapter": "09_lagoon"
   },
   {
+   "type": "shot",
+   "id": "09-05-1",
+   "sid": "09-05-1",
+   "chapter": "09_lagoon",
+   "para": 5,
+   "start": 1132.497,
+   "dur": 5.139,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/gen/s_plain_morning.png",
+   "crop": [
+    0.22,
+    0.17,
+    0.78,
+    0.73
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
    "type": "card",
    "start": 1137.6360000000002,
    "dur": 5.0,
@@ -5098,7 +5762,7 @@
    "line2": "THE FAULT",
    "chapter": "10_fault",
    "bg": {
-    "id": "10-01-1",
+    "id": "10-01-2",
     "grade": "warm",
     "desc": "Villagers rebuilding stone houses on a coastal plain in Roman times, mountains behind",
     "clip": null,
@@ -5202,7 +5866,7 @@
    "chapter": "10_fault",
    "para": 1,
    "start": 1164.421,
-   "dur": 12.483,
+   "dur": 7.872,
    "kind": "still",
    "size": "WS",
    "grade": "warm",
@@ -5213,7 +5877,7 @@
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -5232,6 +5896,39 @@
    "type": "shot",
    "id": "10-01-1",
    "sid": "10-01-1",
+   "chapter": "10_fault",
+   "para": 1,
+   "start": 1172.293,
+   "dur": 4.611,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/gen/n_geologist.png",
+   "crop": [
+    0.22,
+    0.17,
+    0.78,
+    0.73
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-01-2",
+   "sid": "10-01-2",
    "chapter": "10_fault",
    "para": 1,
    "start": 1176.904,
@@ -5257,8 +5954,8 @@
   },
   {
    "type": "shot",
-   "id": "10-01-2",
-   "sid": "10-01-2",
+   "id": "10-01-3",
+   "sid": "10-01-3",
    "chapter": "10_fault",
    "para": 1,
    "start": 1180.403,
@@ -5290,12 +5987,45 @@
   },
   {
    "type": "shot",
+   "id": "10-02-0",
+   "sid": "10-02-0",
+   "chapter": "10_fault",
+   "para": 2,
+   "start": 1185.875,
+   "dur": 7.182,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The shore of the Helike plain at Rizomylos today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_helike_plain2.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1186.475,
+   "wav": "/home/user/Emilio/production/helike/build/narration/10_fault/02.wav",
+   "chapter": "10_fault"
+  },
+  {
+   "type": "shot",
    "id": "10-02-1",
    "sid": "10-02-1",
    "chapter": "10_fault",
    "para": 2,
-   "start": 1185.875,
-   "dur": 11.908,
+   "start": 1193.057,
+   "dur": 4.726,
    "kind": "still",
    "size": "WS",
    "grade": "warm",
@@ -5306,7 +6036,7 @@
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -5314,12 +6044,6 @@
    "tone": "explain",
    "anchored": true,
    "lb": 0
-  },
-  {
-   "type": "voice",
-   "start": 1186.475,
-   "wav": "/home/user/Emilio/production/helike/build/narration/10_fault/02.wav",
-   "chapter": "10_fault"
   },
   {
    "type": "shot",
@@ -6215,7 +6939,7 @@
    "chapter": "12_heracleion",
    "para": 3,
    "start": 1427.72,
-   "dur": 13.358,
+   "dur": 8.583,
    "kind": "still",
    "size": "WS",
    "grade": "night",
@@ -6226,7 +6950,38 @@
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-03-2",
+   "sid": "12-03-2",
+   "chapter": "12_heracleion",
+   "para": 3,
+   "start": 1436.303,
+   "dur": 4.775,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Bronze statuette of Osiris, Late Period",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_osiris.jpg",
+   "focus": [
+    0.5,
+    0.22
+   ],
+   "lt": [
+    "Osiris",
+    "bronze statuette, Late Period, Walters Art Museum"
+   ],
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -6279,7 +7034,7 @@
    "chapter": "12_heracleion",
    "para": 4,
    "start": 1445.836,
-   "dur": 15.81,
+   "dur": 8.879,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -6296,7 +7051,7 @@
     0.515,
     0.24000000000000002
    ],
-   "move": "explore",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -6307,29 +7062,58 @@
   },
   {
    "type": "shot",
-   "id": "12-05-x",
-   "sid": "12-05-x",
+   "id": "12-04-2",
+   "sid": "12-04-2",
+   "chapter": "12_heracleion",
+   "para": 4,
+   "start": 1454.714,
+   "dur": 6.932,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Rosetta Stone in the British Museum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_rosetta.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Rosetta Stone",
+    "British Museum"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-05-0",
+   "sid": "12-05-0",
    "chapter": "12_heracleion",
    "para": 5,
    "start": 1461.646,
-   "dur": 10.677,
-   "kind": "still",
-   "size": "WS",
+   "dur": 3.8,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Ancient vase painting of Paris and Helen",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/photos/ref_canopus_decree.jpg",
-   "crop": [
-    0.15000000000000002,
-    0,
-    0.9500000000000001,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_paris_helen.jpg",
    "focus": [
-    0.55,
-    0.3
+    0.6,
+    0.6
    ],
-   "move": "track",
+   "lt": [
+    "Paris and Helen",
+    "Greek vase painting"
+   ],
+   "move": "rack",
    "tr": [
     "cut",
     0.0
@@ -6343,6 +7127,39 @@
    "start": 1462.246,
    "wav": "/home/user/Emilio/production/helike/build/narration/12_heracleion/05.wav",
    "chapter": "12_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "12-05-1",
+   "sid": "12-05-1",
+   "chapter": "12_heracleion",
+   "para": 5,
+   "start": 1465.446,
+   "dur": 6.877,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_paris_helen.jpg",
+   "crop": [
+    0.32,
+    0.32,
+    0.88,
+    0.88
+   ],
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -6708,27 +7525,25 @@
   },
   {
    "type": "shot",
-   "id": "12-11-x",
-   "sid": "12-11-x",
+   "id": "12-11-0",
+   "sid": "12-11-0",
    "chapter": "12_heracleion",
    "para": 11,
    "start": 1555.42,
    "dur": 10.708,
-   "kind": "still",
+   "kind": "photo",
    "size": "WS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The entrance of the 2016 Paris exhibition of finds from Thonis-Heracleion, with large photographs of the statues",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/gen/s_divers_slab.png",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_heracleion_museum.jpg",
    "focus": [
-    0.5,
-    0.45
+    0.3,
+    0.5
+   ],
+   "lt": [
+    "Finds from Thonis-Heracleion",
+    "exhibition, Paris, 2016"
    ],
    "move": "track",
    "tr": [
@@ -6752,7 +7567,7 @@
    "chapter": "12_heracleion",
    "para": 12,
    "start": 1566.128,
-   "dur": 18.369,
+   "dur": 4.133,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -6767,7 +7582,7 @@
     "Canopic jars",
     "ancient Egypt"
    ],
-   "move": "explore",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -6781,6 +7596,70 @@
    "start": 1566.728,
    "wav": "/home/user/Emilio/production/helike/build/narration/12_heracleion/12.wav",
    "chapter": "12_heracleion"
+  },
+  {
+   "type": "shot",
+   "id": "12-12-1",
+   "sid": "12-12-1",
+   "chapter": "12_heracleion",
+   "para": 12,
+   "start": 1570.261,
+   "dur": 9.945,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_canopic.jpg",
+   "crop": [
+    0.22,
+    0.27,
+    0.78,
+    0.83
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-12-2",
+   "sid": "12-12-2",
+   "chapter": "12_heracleion",
+   "para": 12,
+   "start": 1580.206,
+   "dur": 4.291,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Osiris-Canopus: a jar with a human head",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_osiris_canopus.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "lt": [
+    "Osiris-Canopus",
+    "Roman period, Egypt"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -7067,7 +7946,7 @@
    "chapter": "13_dayofhorror",
    "para": 3,
    "start": 1650.559,
-   "dur": 14.631,
+   "dur": 6.307,
    "kind": "still",
    "size": "EWS",
    "grade": "dawn",
@@ -7079,7 +7958,7 @@
     0.45
    ],
    "shake": true,
-   "move": "explore",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -7093,6 +7972,37 @@
    "start": 1651.159,
    "wav": "/home/user/Emilio/production/helike/build/narration/13_dayofhorror/03.wav",
    "chapter": "13_dayofhorror"
+  },
+  {
+   "type": "shot",
+   "id": "13-03-1",
+   "sid": "13-03-1",
+   "chapter": "13_dayofhorror",
+   "para": 3,
+   "start": 1656.866,
+   "dur": 8.324,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The Palazzo delle Colonne at Ptolemais, Libya",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_ptolemais.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Ptolemais",
+    "Libya"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -7116,7 +8026,7 @@
     "Cyrene",
     "Libya"
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -7795,7 +8705,7 @@
    "chapter": "14_antirhodos",
    "para": 2,
    "start": 1806.616,
-   "dur": 17.452,
+   "dur": 9.304,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -7810,7 +8720,7 @@
     "The Eastern Harbour",
     "Alexandria, today"
    ],
-   "move": "explore",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -7824,6 +8734,70 @@
    "start": 1807.216,
    "wav": "/home/user/Emilio/production/helike/build/narration/14_antirhodos/02.wav",
    "chapter": "14_antirhodos"
+  },
+  {
+   "type": "shot",
+   "id": "14-02-1",
+   "sid": "14-02-1",
+   "chapter": "14_antirhodos",
+   "para": 2,
+   "start": 1815.92,
+   "dur": 3.53,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_alex_harbour.jpg",
+   "crop": [
+    0.22,
+    0.17,
+    0.78,
+    0.73
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "14-02-2",
+   "sid": "14-02-2",
+   "chapter": "14_antirhodos",
+   "para": 2,
+   "start": 1819.45,
+   "dur": 4.618,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The Citadel of Qaitbay on the seafront of Alexandria's Eastern Harbour",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_qaitbay.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "lt": [
+    "Alexandria",
+    "the Eastern Harbour today"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -8069,7 +9043,7 @@
    "chapter": "14_antirhodos",
    "para": 6,
    "start": 1869.41,
-   "dur": 12.562,
+   "dur": 4.668,
    "kind": "still",
    "size": "WS",
    "grade": "dusk",
@@ -8080,10 +9054,10 @@
     0.5,
     0.45
    ],
-   "move": "dolly_out",
+   "move": "crane",
    "tr": [
-    "dissolve",
-    0.9
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -8096,6 +9070,39 @@
    "chapter": "14_antirhodos"
   },
   {
+   "type": "shot",
+   "id": "14-06-1",
+   "sid": "14-06-1",
+   "chapter": "14_antirhodos",
+   "para": 6,
+   "start": 1874.078,
+   "dur": 7.894,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "dusk",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/gen/s_antirhodos_empty.png",
+   "crop": [
+    0.22,
+    0.17,
+    0.78,
+    0.73
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
    "type": "card",
    "start": 1881.9719999999995,
    "dur": 5.0,
@@ -8103,12 +9110,12 @@
    "line2": "BAIAE",
    "chapter": "15_baiae",
    "bg": {
-    "id": "15-02-x",
-    "grade": "neutral",
-    "desc": "",
+    "id": "15-05-0",
+    "grade": "night",
+    "desc": "A Roman party on a boat on a moonlit bay, lamps, music, guests reclining, 1st century AD",
     "clip": null,
-    "clip_from": 1922.712,
-    "clip_dur": 13.955
+    "clip_from": 1966.461,
+    "clip_dur": 7.99
    }
   },
   {
@@ -8147,12 +9154,80 @@
   },
   {
    "type": "shot",
+   "id": "15-01-0",
+   "sid": "15-01-0",
+   "chapter": "15_baiae",
+   "para": 1,
+   "start": 1897.552,
+   "dur": 8.784,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Marble bust of Pompey the Great",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_pompey.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "lt": [
+    "Pompey the Great",
+    "Roman general, 106\u201348 BC"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1898.152,
+   "wav": "/home/user/Emilio/production/helike/build/narration/15_baiae/01.wav",
+   "chapter": "15_baiae"
+  },
+  {
+   "type": "shot",
+   "id": "15-01-1",
+   "sid": "15-01-1",
+   "chapter": "15_baiae",
+   "para": 1,
+   "start": 1906.336,
+   "dur": 2.425,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "The Tusculum portrait of Julius Caesar",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_caesar_bust.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "lt": [
+    "Julius Caesar",
+    "the Tusculum portrait"
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
    "id": "15-01-2",
    "sid": "15-01-2",
    "chapter": "15_baiae",
    "para": 1,
-   "start": 1897.552,
-   "dur": 17.615,
+   "start": 1908.761,
+   "dur": 4.395,
    "kind": "still",
    "size": "WS",
    "grade": "warm",
@@ -8163,7 +9238,7 @@
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -8173,10 +9248,35 @@
    "lb": 0
   },
   {
-   "type": "voice",
-   "start": 1898.152,
-   "wav": "/home/user/Emilio/production/helike/build/narration/15_baiae/01.wav",
-   "chapter": "15_baiae"
+   "type": "shot",
+   "id": "15-01-3",
+   "sid": "15-01-3",
+   "chapter": "15_baiae",
+   "para": 1,
+   "start": 1913.156,
+   "dur": 2.011,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Marble bust of Nero",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_nero.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "lt": [
+    "Nero",
+    "emperor, AD 54\u201368"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -8211,35 +9311,33 @@
   },
   {
    "type": "shot",
-   "id": "15-02-x",
-   "sid": "15-02-x",
+   "id": "15-02-0",
+   "sid": "15-02-0",
    "chapter": "15_baiae",
    "para": 2,
    "start": 1922.712,
-   "dur": 12.855,
-   "kind": "still",
+   "dur": 6.134,
+   "kind": "photo",
    "size": "WS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Underwater remains of Portus Julius near Pozzuoli",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/photos/ref_hadrian.jpg",
-   "crop": [
-    0.09999999999999998,
-    0,
-    0.9,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_portus_julius.jpg",
    "focus": [
     0.5,
-    0.3
+    0.45
    ],
-   "move": "explore",
+   "lt": [
+    "Portus Julius",
+    "underwater remains, Pozzuoli"
+   ],
+   "move": "crane",
    "tr": [
     "cut",
     0.0
    ],
    "tone": "wonder",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -8250,12 +9348,43 @@
   },
   {
    "type": "shot",
-   "id": "15-03-1",
-   "sid": "15-03-1",
+   "id": "15-02-1",
+   "sid": "15-02-1",
+   "chapter": "15_baiae",
+   "para": 2,
+   "start": 1928.846,
+   "dur": 6.721,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The Lucrine Lake near Pozzuoli",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_lucrino.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Lake Lucrino",
+    "Phlegraean Fields"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "15-03-0",
+   "sid": "15-03-0",
    "chapter": "15_baiae",
    "para": 3,
    "start": 1935.567,
-   "dur": 9.581,
+   "dur": 3.117,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -8276,7 +9405,7 @@
     0.0
    ],
    "tone": "wonder",
-   "anchored": true,
+   "anchored": false,
    "lb": 0
   },
   {
@@ -8284,6 +9413,39 @@
    "start": 1936.167,
    "wav": "/home/user/Emilio/production/helike/build/narration/15_baiae/03.wav",
    "chapter": "15_baiae"
+  },
+  {
+   "type": "shot",
+   "id": "15-03-1",
+   "sid": "15-03-1",
+   "chapter": "15_baiae",
+   "para": 3,
+   "start": 1938.684,
+   "dur": 6.464,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_baiae_mercury.jpg",
+   "crop": [
+    0.22,
+    0.18,
+    0.78,
+    0.74
+   ],
+   "focus": [
+    0.5,
+    0.45999999999999996
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -8303,7 +9465,7 @@
     0.5,
     0.45
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -8314,35 +9476,33 @@
   },
   {
    "type": "shot",
-   "id": "15-04-x",
-   "sid": "15-04-x",
+   "id": "15-04-1",
+   "sid": "15-04-1",
    "chapter": "15_baiae",
    "para": 4,
    "start": 1950.982,
-   "dur": 15.479,
-   "kind": "still",
-   "size": "WS",
+   "dur": 9.791,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "Marble bust of Alexander Severus",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/photos/ref_baiae_diana.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_severus.jpg",
    "focus": [
     0.5,
-    0.45
+    0.35
    ],
-   "move": "explore",
+   "lt": [
+    "Alexander Severus",
+    "emperor, AD 222\u2013235"
+   ],
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
    ],
    "tone": "wonder",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -8350,6 +9510,39 @@
    "start": 1951.582,
    "wav": "/home/user/Emilio/production/helike/build/narration/15_baiae/04.wav",
    "chapter": "15_baiae"
+  },
+  {
+   "type": "shot",
+   "id": "15-04-2",
+   "sid": "15-04-2",
+   "chapter": "15_baiae",
+   "para": 4,
+   "start": 1960.773,
+   "dur": 5.688,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_severus.jpg",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -8423,29 +9616,23 @@
   },
   {
    "type": "shot",
-   "id": "15-06-x",
-   "sid": "15-06-x",
+   "id": "15-06-0",
+   "sid": "15-06-0",
    "chapter": "15_baiae",
    "para": 6,
    "start": 1978.59,
-   "dur": 18.058,
+   "dur": 10.416,
    "kind": "still",
    "size": "WS",
-   "grade": "night",
-   "desc": "",
+   "grade": "warm",
+   "desc": "Fragments of plaster casts of Greek statues on a workbench in a Roman cellar",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/gen/s_baiae_party.png",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/gen/n_casts_workshop.png",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -8459,6 +9646,39 @@
    "start": 1979.19,
    "wav": "/home/user/Emilio/production/helike/build/narration/15_baiae/06.wav",
    "chapter": "15_baiae"
+  },
+  {
+   "type": "shot",
+   "id": "15-06-1",
+   "sid": "15-06-1",
+   "chapter": "15_baiae",
+   "para": 6,
+   "start": 1989.006,
+   "dur": 7.642,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/gen/n_casts_workshop.png",
+   "crop": [
+    0.22,
+    0.18,
+    0.78,
+    0.74
+   ],
+   "focus": [
+    0.5,
+    0.45999999999999996
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -8671,7 +9891,7 @@
    "chapter": "15_baiae",
    "para": 9,
    "start": 2034.218,
-   "dur": 11.834,
+   "dur": 5.399,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -8688,7 +9908,7 @@
     0.5249999999999999,
     0.35
    ],
-   "move": "explore",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -8699,29 +9919,54 @@
   },
   {
    "type": "shot",
-   "id": "15-10-x",
-   "sid": "15-10-x",
+   "id": "15-09-2",
+   "sid": "15-09-2",
    "chapter": "15_baiae",
-   "para": 10,
-   "start": 2046.052,
-   "dur": 20.623,
-   "kind": "still",
+   "para": 9,
+   "start": 2039.617,
+   "dur": 6.435,
+   "kind": "photo",
    "size": "WS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The columns of the so-called Temple of Serapis at Pozzuoli",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/photos/ref_macellum.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_serapeum.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "15-10-0",
+   "sid": "15-10-0",
+   "chapter": "15_baiae",
+   "para": 10,
+   "start": 2046.052,
+   "dur": 3.18,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Portrait of the geologist Charles Lyell",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_lyell.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "lt": [
+    "Charles Lyell",
+    "geologist, 1797\u20131875"
+   ],
+   "move": "rack",
    "tr": [
     "cut",
     0.0
@@ -8735,6 +9980,70 @@
    "start": 2046.652,
    "wav": "/home/user/Emilio/production/helike/build/narration/15_baiae/10.wav",
    "chapter": "15_baiae"
+  },
+  {
+   "type": "shot",
+   "id": "15-10-1",
+   "sid": "15-10-1",
+   "chapter": "15_baiae",
+   "para": 10,
+   "start": 2049.232,
+   "dur": 12.446,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Frontispiece of Lyell's Principles of Geology showing the columns of the \"Temple of Serapis\" at Pozzuoli",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_lyell_frontis.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Lyell, Principles of Geology",
+    "frontispiece, 1830"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "15-10-2",
+   "sid": "15-10-2",
+   "chapter": "15_baiae",
+   "para": 10,
+   "start": 2061.678,
+   "dur": 4.997,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_lyell_frontis.jpg",
+   "crop": [
+    0.22,
+    0.18,
+    0.78,
+    0.74
+   ],
+   "focus": [
+    0.5,
+    0.45999999999999996
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -8804,27 +10113,25 @@
   },
   {
    "type": "shot",
-   "id": "15-12-x",
-   "sid": "15-12-x",
+   "id": "15-12-0",
+   "sid": "15-12-0",
    "chapter": "15_baiae",
    "para": 12,
    "start": 2081.041,
-   "dur": 25.935,
-   "kind": "still",
+   "dur": 19.245,
+   "kind": "photo",
    "size": "WS",
-   "grade": "ash",
-   "desc": "",
+   "grade": "neutral",
+   "desc": "The Aragonese Castle of Baia on its headland",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/gen/s_baiae_sinking.png",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_baia_castle.jpg",
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Castle of Baia",
+    "16th century"
    ],
    "move": "explore",
    "tr": [
@@ -8843,12 +10150,115 @@
   },
   {
    "type": "shot",
+   "id": "15-12-1",
+   "sid": "15-12-1",
+   "chapter": "15_baiae",
+   "para": 12,
+   "start": 2100.286,
+   "dur": 6.69,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_baia_castle.jpg",
+   "crop": [
+    0.15,
+    0.15,
+    0.75,
+    0.7
+   ],
+   "focus": [
+    0.45,
+    0.425
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "15-13-0",
+   "sid": "15-13-0",
+   "chapter": "15_baiae",
+   "para": 13,
+   "start": 2106.976,
+   "dur": 11.03,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The harbour of Pozzuoli today",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_pozzuoli.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Pozzuoli",
+    "Phlegraean Fields, today"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2107.576,
+   "wav": "/home/user/Emilio/production/helike/build/narration/15_baiae/13.wav",
+   "chapter": "15_baiae"
+  },
+  {
+   "type": "shot",
+   "id": "15-13-1",
+   "sid": "15-13-1",
+   "chapter": "15_baiae",
+   "para": 13,
+   "start": 2118.006,
+   "dur": 7.115,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_pozzuoli.jpg",
+   "crop": [
+    0.22,
+    0.18,
+    0.78,
+    0.74
+   ],
+   "focus": [
+    0.5,
+    0.45999999999999996
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
    "id": "15-13-2",
    "sid": "15-13-2",
    "chapter": "15_baiae",
    "para": 13,
-   "start": 2106.976,
-   "dur": 23.223,
+   "start": 2125.121,
+   "dur": 5.078,
    "kind": "footage",
    "size": "GFX",
    "grade": "map",
@@ -8868,12 +10278,6 @@
    "tone": "explain",
    "anchored": true,
    "lb": 0
-  },
-  {
-   "type": "voice",
-   "start": 2107.576,
-   "wav": "/home/user/Emilio/production/helike/build/narration/15_baiae/13.wav",
-   "chapter": "15_baiae"
   },
   {
    "type": "shot",
@@ -8947,12 +10351,12 @@
    "line2": "HEROD'S HARBOUR",
    "chapter": "16_caesarea",
    "bg": {
-    "id": "16-02-x",
-    "grade": "neutral",
-    "desc": "",
+    "id": "16-04-0",
+    "grade": "warm",
+    "desc": "Roman workers on rafts pouring concrete into huge wooden boxes floating in the sea, a crane beside them",
     "clip": null,
-    "clip_from": 2183.994,
-    "clip_dur": 16.321
+    "clip_from": 2214.449,
+    "clip_dur": 10.293
    }
   },
   {
@@ -8996,7 +10400,7 @@
    "chapter": "16_caesarea",
    "para": 1,
    "start": 2167.375,
-   "dur": 16.619,
+   "dur": 6.716,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -9011,7 +10415,7 @@
     "Herod the Great",
     "king of Judea"
    ],
-   "move": "explore",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -9028,29 +10432,89 @@
   },
   {
    "type": "shot",
-   "id": "16-02-x",
-   "sid": "16-02-x",
+   "id": "16-01-1",
+   "sid": "16-01-1",
    "chapter": "16_caesarea",
-   "para": 2,
-   "start": 2183.994,
-   "dur": 15.221,
-   "kind": "still",
-   "size": "WS",
+   "para": 1,
+   "start": 2174.091,
+   "dur": 5.268,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "",
+   "desc": "The Augustus of Prima Porta",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/photos/ref_herodcoin.jpg",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_augustus.jpg",
+   "focus": [
+    0.45,
+    0.25
    ],
+   "lt": [
+    "Augustus",
+    "first Roman emperor"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "16-01-2",
+   "sid": "16-01-2",
+   "chapter": "16_caesarea",
+   "para": 1,
+   "start": 2179.359,
+   "dur": 4.635,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "neutral",
+   "desc": "Aerial view of the ancient harbour of Caesarea Maritima",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_caesarea_aerial.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "explore",
+   "lt": [
+    "Caesarea Maritima",
+    "the harbour from the air"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "16-02-0",
+   "sid": "16-02-0",
+   "chapter": "16_caesarea",
+   "para": 2,
+   "start": 2183.994,
+   "dur": 6.491,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The Roman aqueduct of Caesarea on the beach",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_caesarea_aqueduct.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Caesarea",
+    "the Roman aqueduct"
+   ],
+   "move": "crane",
    "tr": [
     "cut",
     0.0
@@ -9067,12 +10531,76 @@
   },
   {
    "type": "shot",
+   "id": "16-02-1",
+   "sid": "16-02-1",
+   "chapter": "16_caesarea",
+   "para": 2,
+   "start": 2190.485,
+   "dur": 6.275,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_caesarea_aqueduct.jpg",
+   "crop": [
+    0.22,
+    0.17,
+    0.78,
+    0.73
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "16-02-2",
+   "sid": "16-02-2",
+   "chapter": "16_caesarea",
+   "para": 2,
+   "start": 2196.76,
+   "dur": 2.455,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The Roman theatre of Caesarea Maritima",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_caesarea_theatre.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Theatre of Caesarea",
+    "Israel"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
    "id": "16-03-0",
    "sid": "16-03-0",
    "chapter": "16_caesarea",
    "para": 3,
    "start": 2199.215,
-   "dur": 15.234,
+   "dur": 8.158,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -9087,7 +10615,7 @@
     "Herod's palace",
     "Caesarea Maritima"
    ],
-   "move": "explore",
+   "move": "crane",
    "tr": [
     "cut",
     0.0
@@ -9101,6 +10629,37 @@
    "start": 2199.815,
    "wav": "/home/user/Emilio/production/helike/build/narration/16_caesarea/03.wav",
    "chapter": "16_caesarea"
+  },
+  {
+   "type": "shot",
+   "id": "16-03-1",
+   "sid": "16-03-1",
+   "chapter": "16_caesarea",
+   "para": 3,
+   "start": 2207.373,
+   "dur": 7.076,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The hippodrome of Caesarea Maritima",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_caesarea_hippodrome.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The hippodrome",
+    "Caesarea Maritima"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -9541,12 +11100,45 @@
   },
   {
    "type": "shot",
+   "id": "17-03-0",
+   "sid": "17-03-0",
+   "chapter": "17_kekova",
+   "para": 3,
+   "start": 2324.935,
+   "dur": 5.645,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Stairs and house walls of the sunken city running into the water at Kekova",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_kekova_sunken.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2325.535,
+   "wav": "/home/user/Emilio/production/helike/build/narration/17_kekova/03.wav",
+   "chapter": "17_kekova"
+  },
+  {
+   "type": "shot",
    "id": "17-03-1",
    "sid": "17-03-1",
    "chapter": "17_kekova",
    "para": 3,
-   "start": 2324.935,
-   "dur": 15.568,
+   "start": 2330.58,
+   "dur": 6.13,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -9561,7 +11153,7 @@
     "Kalek\u00f6y, ancient Simena",
     "Turkey"
    ],
-   "move": "explore",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -9571,10 +11163,31 @@
    "lb": 0
   },
   {
-   "type": "voice",
-   "start": 2325.535,
-   "wav": "/home/user/Emilio/production/helike/build/narration/17_kekova/03.wav",
-   "chapter": "17_kekova"
+   "type": "shot",
+   "id": "17-03-2",
+   "sid": "17-03-2",
+   "chapter": "17_kekova",
+   "para": 3,
+   "start": 2336.71,
+   "dur": 3.793,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "A Lycian sarcophagus standing in the shallow water at Kekova",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_lycian_tomb.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -9583,7 +11196,7 @@
    "chapter": "17_kekova",
    "para": 4,
    "start": 2340.503,
-   "dur": 9.75,
+   "dur": 5.383,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -9608,6 +11221,39 @@
    "start": 2341.103,
    "wav": "/home/user/Emilio/production/helike/build/narration/17_kekova/04.wav",
    "chapter": "17_kekova"
+  },
+  {
+   "type": "shot",
+   "id": "17-04-1",
+   "sid": "17-04-1",
+   "chapter": "17_kekova",
+   "para": 4,
+   "start": 2345.886,
+   "dur": 4.367,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_kekova_boat.jpg",
+   "crop": [
+    0.22,
+    0.17,
+    0.78,
+    0.73
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -9681,7 +11327,15 @@
    "dur": 5.0,
    "line1": "CHAPTER 19",
    "line2": "OLOUS",
-   "chapter": "18_olous"
+   "chapter": "18_olous",
+   "bg": {
+    "id": "18-02-0",
+    "grade": "neutral",
+    "desc": "Hellenistic inscription of the people of Olous, Archaeological Museum of Agios Nikolaos",
+    "clip": null,
+    "clip_from": 2401.769,
+    "clip_dur": 8.076
+   }
   },
   {
    "type": "shot",
@@ -9690,7 +11344,7 @@
    "chapter": "18_olous",
    "para": 0,
    "start": 2371.875,
-   "dur": 20.758,
+   "dur": 5.313,
    "kind": "footage",
    "size": "MAP",
    "grade": "map",
@@ -9719,34 +11373,95 @@
   },
   {
    "type": "shot",
-   "id": "18-01-x",
-   "sid": "18-01-x",
+   "id": "18-00-1",
+   "sid": "18-00-1",
    "chapter": "18_olous",
-   "para": 1,
-   "start": 2392.633,
-   "dur": 9.136,
-   "kind": "footage",
+   "para": 0,
+   "start": 2377.188,
+   "dur": 7.815,
+   "kind": "photo",
    "size": "WS",
-   "grade": "map",
-   "desc": "",
+   "grade": "neutral",
+   "desc": "Elounda Bay, Crete",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/motion/g_crete.mp4",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_elounda.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "footage",
+   "lt": [
+    "Elounda Bay",
+    "Crete, Greece"
+   ],
+   "move": "track",
    "tr": [
     "cut",
     0.0
    ],
-   "clip": "/home/user/Emilio/production/helike/build/motion/g_crete.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "18-00-2",
+   "sid": "18-00-2",
+   "chapter": "18_olous",
+   "para": 0,
+   "start": 2385.003,
+   "dur": 7.63,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_elounda.jpg",
+   "crop": [
+    0.22,
+    0.18,
+    0.78,
+    0.74
+   ],
+   "focus": [
+    0.5,
+    0.45999999999999996
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "18-01-0",
+   "sid": "18-01-0",
+   "chapter": "18_olous",
+   "para": 1,
+   "start": 2392.633,
+   "dur": 5.237,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "Ruins of the ancient city of Lato, Crete",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_lato.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Lato",
+    "ancient city, Crete"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
    "tone": "explain",
    "anchored": false,
    "lb": 0
@@ -9759,34 +11474,64 @@
   },
   {
    "type": "shot",
-   "id": "18-02-x",
-   "sid": "18-02-x",
+   "id": "18-01-1",
+   "sid": "18-01-1",
    "chapter": "18_olous",
-   "para": 2,
-   "start": 2401.769,
-   "dur": 15.126,
-   "kind": "footage",
-   "size": "WS",
-   "grade": "map",
-   "desc": "",
+   "para": 1,
+   "start": 2397.87,
+   "dur": 3.899,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/motion/g_crete.mp4",
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_lato.jpg",
    "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
+    0.22,
+    0.18,
+    0.78,
+    0.74
    ],
    "focus": [
     0.5,
-    0.45
+    0.45999999999999996
    ],
-   "move": "footage",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
    ],
-   "clip": "/home/user/Emilio/production/helike/build/motion/g_crete.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "18-02-0",
+   "sid": "18-02-0",
+   "chapter": "18_olous",
+   "para": 2,
+   "start": 2401.769,
+   "dur": 6.976,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "Hellenistic inscription of the people of Olous, Archaeological Museum of Agios Nikolaos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_olous_inscr.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Decree of the Olountians",
+    "Hellenistic, Agios Nikolaos Museum"
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
    "tone": "discovery",
    "anchored": false,
    "lb": 0
@@ -9799,34 +11544,64 @@
   },
   {
    "type": "shot",
-   "id": "18-03-x",
-   "sid": "18-03-x",
+   "id": "18-02-1",
+   "sid": "18-02-1",
+   "chapter": "18_olous",
+   "para": 2,
+   "start": 2408.745,
+   "dur": 8.15,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_olous_inscr.jpg",
+   "crop": [
+    0.22,
+    0.18,
+    0.78,
+    0.74
+   ],
+   "focus": [
+    0.5,
+    0.45999999999999996
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "18-03-0",
+   "sid": "18-03-0",
    "chapter": "18_olous",
    "para": 3,
    "start": 2416.895,
-   "dur": 10.225,
-   "kind": "footage",
+   "dur": 3.236,
+   "kind": "photo",
    "size": "WS",
-   "grade": "map",
-   "desc": "",
+   "grade": "neutral",
+   "desc": "The shallows at Elounda where the sunken city of Olous lies",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/motion/g_crete.mp4",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_olous_walls.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "footage",
-   "tr": [
-    "dissolve",
-    0.9
+   "lt": [
+    "Olous",
+    "site of the sunken city, Elounda"
    ],
-   "clip": "/home/user/Emilio/production/helike/build/motion/g_crete.mp4",
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
    "tone": "explain",
    "anchored": false,
    "lb": 0
@@ -9836,6 +11611,37 @@
    "start": 2417.495,
    "wav": "/home/user/Emilio/production/helike/build/narration/18_olous/03.wav",
    "chapter": "18_olous"
+  },
+  {
+   "type": "shot",
+   "id": "18-03-1",
+   "sid": "18-03-1",
+   "chapter": "18_olous",
+   "para": 3,
+   "start": 2420.131,
+   "dur": 6.989,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "neutral",
+   "desc": "Elounda Bay and the Spinalonga peninsula, Crete",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_spinalonga.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Elounda Bay",
+    "Crete, today"
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "card",
@@ -9860,7 +11666,7 @@
    "chapter": "19_atlit",
    "para": 0,
    "start": 2431.72,
-   "dur": 18.042,
+   "dur": 8.4,
    "kind": "footage",
    "size": "MAP",
    "grade": "map",
@@ -9886,6 +11692,37 @@
    "start": 2433.22,
    "wav": "/home/user/Emilio/production/helike/build/narration/19_atlit/00.wav",
    "chapter": "19_atlit"
+  },
+  {
+   "type": "shot",
+   "id": "19-00-1",
+   "sid": "19-00-1",
+   "chapter": "19_atlit",
+   "para": 0,
+   "start": 2440.12,
+   "dur": 9.642,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The coast at Atlit, Israel",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_atlit.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Atlit",
+    "Carmel coast, Israel"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -10087,29 +11924,27 @@
   },
   {
    "type": "shot",
-   "id": "19-04-x",
-   "sid": "19-04-x",
+   "id": "19-04-0",
+   "sid": "19-04-0",
    "chapter": "19_atlit",
    "para": 4,
    "start": 2492.682,
-   "dur": 12.487,
-   "kind": "still",
+   "dur": 8.028,
+   "kind": "photo",
    "size": "WS",
-   "grade": "warm",
-   "desc": "",
+   "grade": "neutral",
+   "desc": "Stone semicircle at Atlit Yam on the sea bed",
    "beat": 0,
-   "src": "/home/user/Emilio/production/helike/build/gen/s_atlit_fishing.png",
-   "crop": [
-    0.09999999999999998,
-    0.04999999999999999,
-    0.9,
-    0.8500000000000001
-   ],
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_atlit_stones.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "explore",
+   "lt": [
+    "Atlit Yam",
+    "standing stones on the sea bed"
+   ],
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -10123,6 +11958,39 @@
    "start": 2493.282,
    "wav": "/home/user/Emilio/production/helike/build/narration/19_atlit/04.wav",
    "chapter": "19_atlit"
+  },
+  {
+   "type": "shot",
+   "id": "19-04-1",
+   "sid": "19-04-1",
+   "chapter": "19_atlit",
+   "para": 4,
+   "start": 2500.71,
+   "dur": 4.459,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_atlit_stones.jpg",
+   "crop": [
+    0.22,
+    0.17,
+    0.78,
+    0.73
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -10197,7 +12065,44 @@
    "chapter": "19_atlit",
    "para": 6,
    "start": 2529.841,
-   "dur": 18.393,
+   "dur": 10.879,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The Valle del Bove on the eastern flank of Mount Etna",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_etna.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Mount Etna",
+    "the Valle del Bove, eastern flank"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 2530.441,
+   "wav": "/home/user/Emilio/production/helike/build/narration/19_atlit/06.wav",
+   "chapter": "19_atlit"
+  },
+  {
+   "type": "shot",
+   "id": "19-06-1",
+   "sid": "19-06-1",
+   "chapter": "19_atlit",
+   "para": 6,
+   "start": 2540.72,
+   "dur": 7.514,
    "kind": "footage",
    "size": "MAP",
    "grade": "map",
@@ -10215,14 +12120,8 @@
    ],
    "clip": "/home/user/Emilio/production/helike/build/motion/g_etna.mp4",
    "tone": "tension",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
-  },
-  {
-   "type": "voice",
-   "start": 2530.441,
-   "wav": "/home/user/Emilio/production/helike/build/narration/19_atlit/06.wav",
-   "chapter": "19_atlit"
   },
   {
    "type": "shot",
@@ -10314,7 +12213,7 @@
    "chapter": "20_epilogue",
    "para": 1,
    "start": 2578.012,
-   "dur": 25.405,
+   "dur": 7.734,
    "kind": "photo",
    "size": "WS",
    "grade": "neutral",
@@ -10325,7 +12224,7 @@
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -10339,6 +12238,66 @@
    "start": 2578.612,
    "wav": "/home/user/Emilio/production/helike/build/narration/20_epilogue/01.wav",
    "chapter": "20_epilogue"
+  },
+  {
+   "type": "shot",
+   "id": "20-01-1",
+   "sid": "20-01-1",
+   "chapter": "20_epilogue",
+   "para": 1,
+   "start": 2585.746,
+   "dur": 8.706,
+   "kind": "photo",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "The bay of Kekova seen from Simena castle",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_simena_view.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "20-01-2",
+   "sid": "20-01-2",
+   "chapter": "20_epilogue",
+   "para": 1,
+   "start": 2594.452,
+   "dur": 8.965,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_simena_view.jpg",
+   "crop": [
+    0.22,
+    0.18,
+    0.78,
+    0.74
+   ],
+   "focus": [
+    0.5,
+    0.45999999999999996
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -10513,7 +12472,7 @@
    "chapter": "20_epilogue",
    "para": 5,
    "start": 2639.93,
-   "dur": 13.22,
+   "dur": 6.846,
    "kind": "still",
    "size": "EWS",
    "grade": "dusk",
@@ -10524,10 +12483,10 @@
     0.5,
     0.45
    ],
-   "move": "dolly_out",
+   "move": "crane",
    "tr": [
-    "dissolve",
-    0.9
+    "cut",
+    0.0
    ],
    "tone": "wonder",
    "anchored": false,
@@ -10538,6 +12497,33 @@
    "start": 2640.53,
    "wav": "/home/user/Emilio/production/helike/build/narration/20_epilogue/05.wav",
    "chapter": "20_epilogue"
+  },
+  {
+   "type": "shot",
+   "id": "20-05-1",
+   "sid": "20-05-1",
+   "chapter": "20_epilogue",
+   "para": 5,
+   "start": 2646.776,
+   "dur": 6.374,
+   "kind": "photo",
+   "size": "EWS",
+   "grade": "neutral",
+   "desc": "Sunset over the Gulf of Corinth at Psathopyrgos",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/helike/build/photos/ref_gulf_sunset.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
   }
  ],
  "engine": 2

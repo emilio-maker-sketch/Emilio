@@ -10,6 +10,7 @@ The geographer Strabo described a royal house there in 27 BC. Its name meant "co
 
 The island probably sank in the fourth century AD, struck by earthquakes and by the tsunami of 365. Today it lies about five metres under the water, just off the seafront of modern Alexandria.
 > WS | slow push | photo | neutral | | The Eastern Harbour of Alexandria today {src: build/photos/ref_alex_harbour.jpg} {LT: The Eastern Harbour | Alexandria, today}
+> CU | slow push | detail | neutral | | crop=0.22,0.17,0.78,0.73 · closer view {at: Today it lies}
 > WS | slow push | photo | neutral | | The Citadel of Qaitbay on the seafront of Alexandria's Eastern Harbour {src: build/photos/ref_qaitbay.jpg} {at: just off the seafront} {LT: Alexandria | the Eastern Harbour today}
 
 In 1996, Franck Goddio's divers found it. They uncovered the remains of a marble-floored palace of the third century BC, believed to have been the royal quarters of Cleopatra.
@@ -27,3 +28,4 @@ They found a colossal stone head thought to be of Caesarion, the son of Cleopatr
 
 The finds on the island seem to end with the Ptolemies. The palace may have been abandoned soon after Cleopatra died, and Egypt became a province of Rome.
 > WS | slow push | still | dusk | | An empty marble palace terrace on a small island at dusk, a Roman warship passing in the harbour {src: build/gen/s_antirhodos_empty.png}
+> CU | slow push | detail | dusk | | crop=0.22,0.17,0.78,0.73 · closer view {at: The palace may}

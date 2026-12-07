@@ -35,7 +35,9 @@ The Atlanteans, Plato wrote, grew proud and greedy, and set out to conquer the M
 > EWS | slow push | still | ash | | A vast shoal of mud and shallow brown water in the open sea under a grey sky, no land in sight {src: build/gen/n_mud_shoal.png} {at: and left behind}
 
 Atlantis is fiction, a story Plato told to make a point about pride and power. But look at the details: a great city belonging to Poseidon, an earthquake, a night of destruction, a city swallowed by the sea and left under mud. Plato wrote his Timaeus around 360 BC, only about thirteen years after Helike vanished.
-> WS | slow push | photo | neutral | | Medieval manuscript of Plato's Timaeus {src: build/photos/ref_timaeus_ms.jpg} {LT: Plato's Timaeus | medieval manuscript}
+> WS | slow push | still | warm | | A Greek philosopher writing on a papyrus scroll in a sunlit courtyard {src: build/gen/n_plato_writing.png}
+> EWS | slow push | still | night | | A broken column top showing above a dark sea at night {src: build/gen/n_sea_night.png} {at: But look at the details}
+> WS | slow push | photo | neutral | | Medieval manuscript of Plato's Timaeus {src: build/photos/ref_timaeus_ms.jpg} {at: Plato wrote his Timaeus} {LT: Plato's Timaeus | medieval manuscript}
 
 No one can prove the link. But Plato was writing in a Greece that had just watched a real city of Poseidon disappear beneath the waves in a single night.
 > WS | slow push | still | warm | | A Greek philosopher in a himation standing at a seashore at dusk, looking out at the water {src: build/gen/s_plato_shore.png}

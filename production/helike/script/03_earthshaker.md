@@ -15,6 +15,7 @@ The historian Thucydides was the first person known to explain why.
 
 He was right. A strong earthquake beneath or beside the sea can shift a vast mass of water. The sea may first pull back, then return as a wall of water, far more powerful than any normal wave. Today we call it a tsunami.
 > WS | slow push | photo | neutral | | A tsunami striking the coast of Thailand in 2004 {src: build/photos/ref_tsunami2004.jpg} {LT: A tsunami | Thailand, 2004}
+> CU | slow push | detail | neutral | | crop=0.15,0.1,0.75,0.65 · closer view {at: The sea may first}
 
 Thucydides was writing in Athens. In Helike, people still trusted their god.
 > EWS | slow push | still | gold | | The temple of Poseidon at Helike in golden evening light, worshippers with offerings on the steps {src: build/gen/s_temple_evening.png}

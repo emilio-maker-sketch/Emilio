@@ -1006,5 +1006,377 @@
  "n_atlantis_pride": {
   "status": "VERIFIED",
   "note": "Soul Cinema still made 7 Dec for pacing; checked by eye on labelled sheet (anachronism pass: domes, towers, modern clothing, poles, shields); 26 rejects moved to build/gen/rejected"
+ },
+ "ref_akrotiri_fresco": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_atlit": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_atlit_castle": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_atlit_stones": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_augustus": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.45,
+   0.25
+  ]
+ },
+ "ref_baia_castle": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_baia_floor": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_baia_road": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_baiae_underwater3": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_caesar_bust": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ "ref_caesarea_aerial": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; cropped to remove the photographer watermark (original kept)"
+ },
+ "ref_caesarea_aqueduct": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_caesarea_hippodrome": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_caesarea_theatre": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_cousteau": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ "ref_edgerton": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ "ref_elounda": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_eratosthenes": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.38
+  ]
+ },
+ "ref_farnese_atlas": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ "ref_gulf_sunset": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_helike_coin": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "ref_helike_dig3": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ "ref_helike_plain": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_helike_plain2": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ "ref_heracleion_museum": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; shows the exhibition entrance with photographs of the statues, described as such",
+  "focus": [
+   0.3,
+   0.5
+  ]
+ },
+ "ref_jschmidt": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; LOW RES (726 px)",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ "ref_kekova_sunken": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_kekova_sunken2": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_lato": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_lucrino": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_lycian_tomb": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_lyell": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ "ref_lyell_frontis": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.45
+  ]
+ },
+ "ref_nero": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ "ref_olous_inscr": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_olous_walls": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_osiris_canopus": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec; cropped to remove the colour chart and museum label (original kept)",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "ref_paris_helen": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.6,
+   0.6
+  ]
+ },
+ "ref_pompey": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ "ref_portus_julius": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_poseidon_vase": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.55,
+   0.5
+  ]
+ },
+ "ref_pozzuoli": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_ptolemais": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_qaitbay": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ "ref_rizomylos": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ "ref_rosetta": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.45
+  ]
+ },
+ "ref_seneca": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ "ref_serapeum": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_severus": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ "ref_simena_view": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_spinalonga": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec"
+ },
+ "ref_thuc_papyrus": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ "ref_timaeus_ms": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ "ref_tsunami2004": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye on labelled sheet 7 Dec",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ "n_plato_writing": {
+  "status": "VERIFIED",
+  "note": "Soul Cinema still 7 Dec, checked by eye (no lettering, period clothing)"
+ },
+ "n_sea_night": {
+  "status": "VERIFIED",
+  "note": "Soul Cinema still 7 Dec, checked by eye (no lettering, period clothing)"
+ },
+ "n_casts_workshop": {
+  "status": "VERIFIED",
+  "note": "Soul Cinema still 7 Dec, checked by eye (no lettering, period clothing)"
+ },
+ "ref_etna": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye 7 Dec"
+ },
+ "ref_santorini": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye 7 Dec"
+ },
+ "ref_akrotiri2": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye 7 Dec",
+  "focus": [
+   0.5,
+   0.45
+  ]
+ },
+ "ref_athens_obs": {
+  "status": "VERIFIED",
+  "note": "Commons photo, title and content checked by eye 7 Dec",
+  "focus": [
+   0.4,
+   0.45
+  ]
+ },
+ "ref_osiris": {
+  "status": "VERIFIED",
+  "note": "Commons photo (Walters Art Museum 54551), checked by eye 7 Dec",
+  "focus": [
+   0.5,
+   0.22
+  ]
+ },
+ "ref_aboukir1798": {
+  "status": "VERIFIED",
+  "note": "1798 chart of Aboukir Bay (Royal Collection RCIN 735068), cropped to the bay and the coast; checked by eye",
+  "focus": [
+   0.4,
+   0.6
+  ]
  }
 }

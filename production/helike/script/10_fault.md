@@ -7,6 +7,7 @@ The fault that destroyed Helike has never stopped moving. It struck again in 186
 
 In 2025, a study of the rocks and the ruins together revealed the fault's long history. Major earthquakes struck here roughly every three hundred years. And every time, the survivors came back, and rebuilt, and changed the way they lived to survive on a shifting land.
 > WS | slow push | still | warm | | A geologist with a hammer and notebook examining tilted layers of rock in a cliff cut, Greek hillside {src: build/gen/n_geologist.png}
+> CU | slow push | detail | warm | | crop=0.22,0.17,0.78,0.73 · closer view {at: Major earthquakes struck}
 > WS | slow push | still | warm | | Villagers rebuilding stone houses on a coastal plain in Roman times, mountains behind {src: build/gen/s_rebuild.png} {at: And every time}
 > CU | slow push | detail | warm | | crop=0.22,0.18,0.78,0.74 · closer view {at: and changed the way}
 

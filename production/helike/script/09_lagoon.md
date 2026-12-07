@@ -16,7 +16,7 @@ They searched the plain with instruments that can detect walls beneath the groun
 
 And in 2001, near the village of Rizomylos, they found it: the remains of Helike, buried in the mud of an ancient lagoon.
 > WS | slow push | photo | neutral | | The shore at Rizomylos on the Helike plain {src: build/photos/ref_rizomylos.jpg} {STAMP: RIZOMYLOS | 2001}
-> WS | slow push | photo | neutral | | Excavated ancient walls at Helike {src: build/photos/ref_helike_dig3.jpg} {at: the remains of Helike}
+> WS | slow push | photo | neutral | | An archaeologist recording finds in a trench at Helike {src: build/photos/ref_helike_dig3.jpg} {at: the remains of Helike}
 
 In 2012 the diggers reached the layer of the disaster itself: cobblestones, broken roof tiles and pottery, lying where the earthquake had left them.
 > CU | slow push | still | warm | | Archaeologists brushing earth off broken roof tiles and cobblestones in a trench {src: build/gen/s_destruction_layer.png}
@@ -24,3 +24,4 @@ In 2012 the diggers reached the layer of the disaster itself: cobblestones, brok
 
 The city had not been swallowed by the deep sea. It had sunk into a lagoon, and been buried by the land.
 > EWS | slow push | still | warm | | Olive groves on a coastal plain beside the Gulf of Corinth on a summer morning, mountains behind {src: build/gen/s_plain_morning.png}
+> CU | slow push | detail | warm | | crop=0.22,0.17,0.78,0.73 · closer view {at: It had sunk}

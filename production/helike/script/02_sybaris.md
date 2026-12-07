@@ -24,7 +24,8 @@ But wealth did not save Sybaris. Around 510 BC, its neighbour Kroton, another Ac
 Its people were driven out, but the site was not forgotten. In 444 BC a new colony, led by Athens, was built partly on top of the old city and named Thurii. Later still, the Romans built the town of Copia on the same street plan. Parts of these cities can still be seen today.
 > WS | slow push | still | dusk | | Greek families with ox carts and bundles leaving along a dusty road, smoke behind them, 6th century BC {src: build/gen/n_exiles.png}
 > CU | slow push | detail | dusk | | crop=0.22,0.18,0.78,0.74 · closer view {at: In 444 BC}
-> WS | slow push | photo | neutral | | The archaeological park of Sybaris, Calabria {src: build/photos/ref_sybaris_park.jpg} {at: Parts of these cities} {LT: Sybaris | archaeological park, Calabria}
+> WS | slow push | photo | neutral | | The archaeological park of Sybaris, Calabria {src: build/photos/ref_sybaris_park.jpg} {at: Later still, the Romans} {LT: Sybaris | archaeological park, Calabria}
+> CU | slow push | detail | neutral | | crop=0.22,0.17,0.78,0.73 · closer view {at: Parts of these}
 
 Helike's daughter city had fallen. A century and a half later, it would be Helike's turn.
 > EWS | slow push | still | dusk | | Ruined walls on an overgrown plain in southern Italy at dusk {src: build/gen/s_sybaris_ruins.png}

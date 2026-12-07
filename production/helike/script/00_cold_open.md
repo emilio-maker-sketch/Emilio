@@ -27,6 +27,7 @@ For centuries, travellers sailed out to look down at its walls beneath the waves
 
 Helike was not the only city the sea has taken. Around the Mediterranean, the water hides a town of the Bronze Age, an Egyptian port full of giant statues, a Roman playground of emperors, and a village older than the pyramids.
 > WS | slow push | still | neutral | | Seen from above, clear shallow water over the outlines of ancient stone walls and rooms on a sandy sea bed {src: build/gen/s_co_walls.png}
+> CU | slow push | detail | neutral | | crop=0.22,0.17,0.78,0.73 · closer view {at: Around the Mediterranean}
 > WS | slow push | still | warm | | Granite temple pylons of an ancient Egyptian port beside a canal of the Nile, palm trees, quays, 4th century BC {src: build/gen/n_egypt_port.png} {at: an Egyptian port}
 > WS | slow push | photo | neutral | | A submerged Roman street at Baiae {src: build/photos/ref_baiae_underwater3.jpg} {at: a Roman playground}
 > EWS | slow push | still | warm | | Low round stone houses of a Stone Age fishing village on a sandy coast at morning, nets drying, no people {src: build/gen/n_stone_huts.png} {at: and a village older}

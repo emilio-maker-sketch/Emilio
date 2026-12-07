@@ -18,13 +18,15 @@ The skeletons tell of a hard life. Many show bony growths in the ear that are co
 
 Near a freshwater spring they found a semicircle of seven great standing stones, carved with cup-shaped hollows. They may have been used in a ritual of water.
 > WS | slow push | photo | neutral | | Stone semicircle at Atlit Yam on the sea bed {src: build/photos/ref_atlit_stones.jpg} {LT: Atlit Yam | standing stones on the sea bed}
+> CU | slow push | detail | neutral | | crop=0.22,0.17,0.78,0.73 · closer view {at: They may have}
 
 As the sea rose after the Ice Age, salt water seeped into the well. The upper layers of the well were filled with rubbish, as if it had stopped giving fresh water. Ehud Galili believes this forced the people to leave. Piles of fish, apparently ready for trade or storage, have suggested to some that the village was abandoned suddenly.
 > WS | slow push | still | dusk | | Villagers of the Neolithic period carrying baskets and leading goats away from a coastal village at dusk, the sea close behind {src: build/gen/s_atlit_leave.png}
 > CU | slow push | detail | dusk | | crop=0.22,0.18,0.78,0.74 · closer view {at: Ehud Galili believes}
 
 One Italian study has even suggested another cause: a collapse of the side of the volcano Etna, in Sicily, about eight and a half thousand years ago, which may have sent a tsunami across the Mediterranean. It remains only a theory.
-> MAP | static | vid | map | | From Etna to the coast of Israel: the theory of an ancient tsunami {src: build/motion/g_etna.mp4}
+> WS | slow push | photo | neutral | | The Valle del Bove on the eastern flank of Mount Etna {src: build/photos/ref_etna.jpg} {LT: Mount Etna | the Valle del Bove, eastern flank}
+> MAP | static | vid | map | | From Etna to the coast of Israel: the theory of an ancient tsunami {src: build/motion/g_etna.mp4} {at: which may have sent}
 
 By around seven thousand years ago, the sea had closed over the village completely.
 > EWS | slow push | still | dusk | | Calm sea over a submerged coastal plain at dusk, the line of the modern shore far behind {src: build/gen/s_atlit_sea.png}

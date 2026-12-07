@@ -234,6 +234,26 @@
   "chapter": "00_cold_open",
   "para": 5,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Around the Mediterranean",
+  "crop": [
+   0.22,
+   0.17,
+   0.78,
+   0.73
+  ],
+  "parent": "00-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-05-2",
+  "chapter": "00_cold_open",
+  "para": 5,
+  "idx": 2,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
@@ -244,10 +264,10 @@
   "desc": "Granite temple pylons of an ancient Egyptian port beside a canal of the Nile, palm trees, quays, 4th century BC"
  },
  {
-  "id": "00-05-2",
+  "id": "00-05-3",
   "chapter": "00_cold_open",
   "para": 5,
-  "idx": 2,
+  "idx": 3,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -258,10 +278,10 @@
   "desc": "A submerged Roman street at Baiae"
  },
  {
-  "id": "00-05-3",
+  "id": "00-05-4",
   "chapter": "00_cold_open",
   "para": 5,
-  "idx": 3,
+  "idx": 4,
   "kind": "still",
   "size": "EWS",
   "move": "slow push",
@@ -768,9 +788,29 @@
    "Sybaris",
    "archaeological park, Calabria"
   ],
-  "at": "Parts of these cities",
+  "at": "Later still, the Romans",
   "src": "build/photos/ref_sybaris_park.jpg",
   "desc": "The archaeological park of Sybaris, Calabria"
+ },
+ {
+  "id": "02-05-3",
+  "chapter": "02_sybaris",
+  "para": 5,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Parts of these",
+  "crop": [
+   0.22,
+   0.17,
+   0.78,
+   0.73
+  ],
+  "parent": "02-05-2",
+  "desc": "closer view"
  },
  {
   "id": "02-06-0",
@@ -933,6 +973,26 @@
   ],
   "src": "build/photos/ref_tsunami2004.jpg",
   "desc": "A tsunami striking the coast of Thailand in 2004"
+ },
+ {
+  "id": "03-03-1",
+  "chapter": "03_earthshaker",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Today we call it",
+  "crop": [
+   0.15,
+   0.1,
+   0.75,
+   0.65
+  ],
+  "parent": "03-03-0",
+  "desc": "closer view"
  },
  {
   "id": "03-04-0",
@@ -2035,6 +2095,33 @@
   "chapter": "07_atlantis",
   "para": 7,
   "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/n_plato_writing.png",
+  "desc": "A Greek philosopher writing on a papyrus scroll in a sunlit courtyard"
+ },
+ {
+  "id": "07-07-1",
+  "chapter": "07_atlantis",
+  "para": 7,
+  "idx": 1,
+  "kind": "still",
+  "size": "EWS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "But look at the details",
+  "src": "build/gen/n_sea_night.png",
+  "desc": "A broken column top showing above a dark sea at night"
+ },
+ {
+  "id": "07-07-2",
+  "chapter": "07_atlantis",
+  "para": 7,
+  "idx": 2,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -2044,6 +2131,7 @@
    "Plato's Timaeus",
    "medieval manuscript"
   ],
+  "at": "Plato wrote his Timaeus",
   "src": "build/photos/ref_timaeus_ms.jpg",
   "desc": "Medieval manuscript of Plato's Timaeus"
  },
@@ -2178,6 +2266,23 @@
   "para": 2,
   "idx": 0,
   "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "National Observatory of Athens",
+   "founded 1842"
+  ],
+  "src": "build/photos/ref_athens_obs.jpg",
+  "desc": "The National Observatory of Athens on its hill"
+ },
+ {
+  "id": "08-02-1",
+  "chapter": "08_search",
+  "para": 2,
+  "idx": 1,
+  "kind": "photo",
   "size": "MS",
   "move": "slow push",
   "grade": "neutral",
@@ -2186,8 +2291,29 @@
    "Julius Schmidt",
    "director of the Athens Observatory"
   ],
+  "at": "Julius Schmidt, studied",
   "src": "build/photos/ref_jschmidt.jpg",
   "desc": "Photograph of the astronomer Julius Schmidt"
+ },
+ {
+  "id": "08-02-2",
+  "chapter": "08_search",
+  "para": 2,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The search had become",
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.6
+  ],
+  "parent": "08-02-1",
+  "desc": "closer view"
  },
  {
   "id": "08-03-0",
@@ -2244,6 +2370,57 @@
   "para": 4,
   "idx": 0,
   "kind": "photo",
+  "size": "EWS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Santorini",
+   "the caldera of the Thera volcano, today"
+  ],
+  "src": "build/photos/ref_santorini.jpg",
+  "desc": "The caldera of Santorini, the volcano of Thera"
+ },
+ {
+  "id": "08-04-1",
+  "chapter": "08_search",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Marinatos began digging",
+  "crop": [
+   0.22,
+   0.17,
+   0.78,
+   0.73
+  ],
+  "parent": "08-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-04-2",
+  "chapter": "08_search",
+  "para": 4,
+  "idx": 2,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The ash had preserved",
+  "src": "build/photos/ref_akrotiri2.jpg",
+  "desc": "A two-storey house wall with a window frame preserved in the ash at Akrotiri"
+ },
+ {
+  "id": "08-04-3",
+  "chapter": "08_search",
+  "para": 4,
+  "idx": 3,
+  "kind": "photo",
   "size": "WS",
   "move": "slow push",
   "grade": "neutral",
@@ -2252,6 +2429,7 @@
    "Fresco from Akrotiri",
    "Santorini, before 1500 BC"
   ],
+  "at": "and wall paintings",
   "src": "build/photos/ref_akrotiri_fresco.jpg",
   "desc": "Wall painting from Akrotiri"
  },
@@ -2277,6 +2455,26 @@
   "chapter": "08_search",
   "para": 5,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "but he was refused",
+  "crop": [
+   0.2,
+   0.15,
+   0.8,
+   0.65
+  ],
+  "parent": "08-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-05-2",
+  "chapter": "08_search",
+  "para": 5,
+  "idx": 2,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
@@ -2287,10 +2485,10 @@
   "desc": "A research ship with divers on the calm Gulf of Corinth, 1970s"
  },
  {
-  "id": "08-05-2",
+  "id": "08-05-3",
   "chapter": "08_search",
   "para": 5,
-  "idx": 2,
+  "idx": 3,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -2489,7 +2687,7 @@
   "refs": [],
   "at": "the remains of Helike",
   "src": "build/photos/ref_helike_dig3.jpg",
-  "desc": "Excavated ancient walls at Helike"
+  "desc": "An archaeologist recording finds in a trench at Helike"
  },
  {
   "id": "09-04-0",
@@ -2536,6 +2734,26 @@
   "refs": [],
   "src": "build/gen/s_plain_morning.png",
   "desc": "Olive groves on a coastal plain beside the Gulf of Corinth on a summer morning, mountains behind"
+ },
+ {
+  "id": "09-05-1",
+  "chapter": "09_lagoon",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "It had sunk",
+  "crop": [
+   0.22,
+   0.17,
+   0.78,
+   0.73
+  ],
+  "parent": "09-05-0",
+  "desc": "closer view"
  },
  {
   "id": "10-00-0",
@@ -2596,6 +2814,26 @@
   "chapter": "10_fault",
   "para": 1,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Major earthquakes struck",
+  "crop": [
+   0.22,
+   0.17,
+   0.78,
+   0.73
+  ],
+  "parent": "10-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-01-2",
+  "chapter": "10_fault",
+  "para": 1,
+  "idx": 2,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
@@ -2606,10 +2844,10 @@
   "desc": "Villagers rebuilding stone houses on a coastal plain in Roman times, mountains behind"
  },
  {
-  "id": "10-01-2",
+  "id": "10-01-3",
   "chapter": "10_fault",
   "para": 1,
-  "idx": 2,
+  "idx": 3,
   "kind": "detail",
   "size": "CU",
   "move": "slow push",
@@ -2622,7 +2860,7 @@
    0.78,
    0.74
   ],
-  "parent": "10-01-1",
+  "parent": "10-01-2",
   "desc": "closer view"
  },
  {
@@ -3070,6 +3308,24 @@
   "desc": "A torch-lit procession of Egyptian priests carrying a sacred boat with a statue of Osiris along a canal at night"
  },
  {
+  "id": "12-03-2",
+  "chapter": "12_heracleion",
+  "para": 3,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Osiris",
+   "bronze statuette, Late Period, Walters Art Museum"
+  ],
+  "at": "to his shrine",
+  "src": "build/photos/ref_osiris.jpg",
+  "desc": "Bronze statuette of Osiris, Late Period"
+ },
+ {
   "id": "12-04-0",
   "chapter": "12_heracleion",
   "para": 4,
@@ -3140,6 +3396,26 @@
   ],
   "src": "build/photos/ref_paris_helen.jpg",
   "desc": "Ancient vase painting of Paris and Helen"
+ },
+ {
+  "id": "12-05-1",
+  "chapter": "12_heracleion",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Herodotus wrote that",
+  "crop": [
+   0.32,
+   0.32,
+   0.88,
+   0.88
+  ],
+  "parent": "12-05-0",
+  "desc": "closer view"
  },
  {
   "id": "12-06-0",
@@ -3260,17 +3536,19 @@
   "chapter": "12_heracleion",
   "para": 8,
   "idx": 0,
-  "kind": "photo",
-  "size": "WS",
+  "kind": "detail",
+  "size": "CU",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "ash",
   "refs": [],
-  "lt": [
-   "Abu Qir Bay",
-   "Egypt, today"
+  "crop": [
+   0.15,
+   0.2,
+   0.75,
+   0.75
   ],
-  "src": "build/photos/ref_abuqir.jpg",
-  "desc": "Abu Qir Bay, Egypt"
+  "parent": "12-07-3",
+  "desc": "closer view"
  },
  {
   "id": "12-09-0",
@@ -3353,11 +3631,11 @@
   "grade": "neutral",
   "refs": [],
   "lt": [
-   "Osiris, Sunken Mysteries of Egypt",
-   "Institut du Monde Arabe, Paris, 2016"
+   "Finds from Thonis-Heracleion",
+   "exhibition, Paris, 2016"
   ],
   "src": "build/photos/ref_heracleion_museum.jpg",
-  "desc": "Colossal statues raised from Thonis-Heracleion, shown at the exhibition \"Osiris, Sunken Mysteries of Egypt\", Paris, 2016"
+  "desc": "The entrance of the 2016 Paris exhibition of finds from Thonis-Heracleion, with large photographs of the statues"
  },
  {
   "id": "12-12-0",
@@ -3381,6 +3659,26 @@
   "chapter": "12_heracleion",
   "para": 12,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Its name lives",
+  "crop": [
+   0.22,
+   0.27,
+   0.78,
+   0.83
+  ],
+  "parent": "12-12-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-12-2",
+  "chapter": "12_heracleion",
+  "para": 12,
+  "idx": 2,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -3914,6 +4212,26 @@
   "chapter": "14_antirhodos",
   "para": 2,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Today it lies",
+  "crop": [
+   0.22,
+   0.17,
+   0.78,
+   0.73
+  ],
+  "parent": "14-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "14-02-2",
+  "chapter": "14_antirhodos",
+  "para": 2,
+  "idx": 2,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -4066,6 +4384,26 @@
   "desc": "An empty marble palace terrace on a small island at dusk, a Roman warship passing in the harbour"
  },
  {
+  "id": "14-06-1",
+  "chapter": "14_antirhodos",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "dusk",
+  "refs": [],
+  "at": "The palace may",
+  "crop": [
+   0.22,
+   0.17,
+   0.78,
+   0.73
+  ],
+  "parent": "14-06-0",
+  "desc": "closer view"
+ },
+ {
   "id": "15-00-0",
   "chapter": "15_baiae",
   "para": 0,
@@ -4169,19 +4507,6 @@
   "para": 2,
   "idx": 0,
   "kind": "photo",
-  "size": "EWS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "src": "build/photos/ref_miseno.jpg",
-  "desc": "Cape Misenum and the Lake of Miseno"
- },
- {
-  "id": "15-02-1",
-  "chapter": "15_baiae",
-  "para": 2,
-  "idx": 1,
-  "kind": "photo",
   "size": "WS",
   "move": "slow push",
   "grade": "neutral",
@@ -4195,10 +4520,10 @@
   "desc": "Underwater remains of Portus Julius near Pozzuoli"
  },
  {
-  "id": "15-02-2",
+  "id": "15-02-1",
   "chapter": "15_baiae",
   "para": 2,
-  "idx": 2,
+  "idx": 1,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -4223,29 +4548,31 @@
   "grade": "neutral",
   "refs": [],
   "lt": [
-   "Baths of Baiae",
-   "archaeological park"
+   "The \"Temple of Mercury\"",
+   "a Roman bath hall, Baiae"
   ],
-  "src": "build/photos/ref_baia_floor.jpg",
-  "desc": "The floor of a Roman bath hall in the archaeological park of Baiae"
+  "src": "build/photos/ref_baiae_mercury.jpg",
+  "desc": "The so-called Temple of Mercury at Baiae, a domed Roman bath hall"
  },
  {
   "id": "15-03-1",
   "chapter": "15_baiae",
   "para": 3,
   "idx": 1,
-  "kind": "photo",
-  "size": "WS",
+  "kind": "detail",
+  "size": "CU",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "lt": [
-   "The \"Temple of Mercury\"",
-   "a Roman bath hall, Baiae"
+  "at": "Roman doctors sent",
+  "crop": [
+   0.22,
+   0.18,
+   0.78,
+   0.74
   ],
-  "at": "The great domed halls",
-  "src": "build/photos/ref_baiae_mercury.jpg",
-  "desc": "The so-called Temple of Mercury at Baiae, a domed Roman bath hall"
+  "parent": "15-03-0",
+  "desc": "closer view"
  },
  {
   "id": "15-03-2",
@@ -4299,6 +4626,26 @@
   "desc": "Marble bust of Alexander Severus"
  },
  {
+  "id": "15-04-2",
+  "chapter": "15_baiae",
+  "para": 4,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Its giant dome",
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.6
+  ],
+  "parent": "15-04-1",
+  "desc": "closer view"
+ },
+ {
   "id": "15-05-0",
   "chapter": "15_baiae",
   "para": 5,
@@ -4340,17 +4687,13 @@
   "chapter": "15_baiae",
   "para": 6,
   "idx": 0,
-  "kind": "photo",
-  "size": "MS",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "warm",
   "refs": [],
-  "lt": [
-   "Plaster casts from Baiae",
-   "Museum of the Phlegraean Fields"
-  ],
-  "src": "build/photos/ref_baiae_casts.jpg",
-  "desc": "Plaster casts of Greek sculpture from Baiae, archaeological museum"
+  "src": "build/gen/n_casts_workshop.png",
+  "desc": "Fragments of plaster casts of Greek statues on a workbench in a Roman cellar"
  },
  {
   "id": "15-06-1",
@@ -4609,26 +4952,32 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "src": "build/photos/ref_baia_road.jpg",
-  "desc": "The remains of a Roman road in the archaeological park of Baiae"
+  "lt": [
+   "Castle of Baia",
+   "16th century"
+  ],
+  "src": "build/photos/ref_baia_castle.jpg",
+  "desc": "The Aragonese Castle of Baia on its headland"
  },
  {
   "id": "15-12-1",
   "chapter": "15_baiae",
   "para": 12,
   "idx": 1,
-  "kind": "photo",
-  "size": "WS",
+  "kind": "detail",
+  "size": "CU",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "lt": [
-   "Castle of Baia",
-   "16th century"
-  ],
   "at": "In the sixteenth century",
-  "src": "build/photos/ref_baia_castle.jpg",
-  "desc": "The Aragonese Castle of Baia on its headland"
+  "crop": [
+   0.15,
+   0.15,
+   0.75,
+   0.7
+  ],
+  "parent": "15-12-0",
+  "desc": "closer view"
  },
  {
   "id": "15-13-0",
@@ -4800,6 +5149,26 @@
   "chapter": "16_caesarea",
   "para": 2,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Herod turned it",
+  "crop": [
+   0.22,
+   0.17,
+   0.78,
+   0.73
+  ],
+  "parent": "16-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "16-02-2",
+  "chapter": "16_caesarea",
+  "para": 2,
+  "idx": 2,
   "kind": "photo",
   "size": "WS",
   "move": "slow push",
@@ -5059,7 +5428,7 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "src": "build/photos/ref_kekova_sunken2.jpg",
+  "src": "build/photos/ref_kekova_sunken.jpg",
   "desc": "Stairs and house walls of the sunken city running into the water at Kekova"
  },
  {
@@ -5106,6 +5475,26 @@
   "refs": [],
   "src": "build/photos/ref_kekova_boat.jpg",
   "desc": "A tourist boat over the sunken ruins at Kekova"
+ },
+ {
+  "id": "17-04-1",
+  "chapter": "17_kekova",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Visitors can only",
+  "crop": [
+   0.22,
+   0.17,
+   0.78,
+   0.73
+  ],
+  "parent": "17-04-0",
+  "desc": "closer view"
  },
  {
   "id": "17-05-0",
@@ -5447,6 +5836,26 @@
   "desc": "Stone semicircle at Atlit Yam on the sea bed"
  },
  {
+  "id": "19-04-1",
+  "chapter": "19_atlit",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "They may have",
+  "crop": [
+   0.22,
+   0.17,
+   0.78,
+   0.73
+  ],
+  "parent": "19-04-0",
+  "desc": "closer view"
+ },
+ {
   "id": "19-05-0",
   "chapter": "19_atlit",
   "para": 5,
@@ -5484,11 +5893,29 @@
   "chapter": "19_atlit",
   "para": 6,
   "idx": 0,
+  "kind": "photo",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Mount Etna",
+   "the Valle del Bove, eastern flank"
+  ],
+  "src": "build/photos/ref_etna.jpg",
+  "desc": "The Valle del Bove on the eastern flank of Mount Etna"
+ },
+ {
+  "id": "19-06-1",
+  "chapter": "19_atlit",
+  "para": 6,
+  "idx": 1,
   "kind": "vid",
   "size": "MAP",
   "move": "static",
   "grade": "map",
   "refs": [],
+  "at": "which may have sent",
   "src": "build/motion/g_etna.mp4",
   "desc": "From Etna to the coast of Israel: the theory of an ancient tsunami"
  },
@@ -5542,8 +5969,28 @@
   "grade": "neutral",
   "refs": [],
   "at": "Boats drift above",
-  "src": "build/photos/ref_kekova_sunken.jpg",
-  "desc": "Ruins of the sunken city at Kekova seen through clear water"
+  "src": "build/photos/ref_simena_view.jpg",
+  "desc": "The bay of Kekova seen from Simena castle"
+ },
+ {
+  "id": "20-01-2",
+  "chapter": "20_epilogue",
+  "para": 1,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Others, like Pavlopetri",
+  "crop": [
+   0.22,
+   0.18,
+   0.78,
+   0.74
+  ],
+  "parent": "20-01-1",
+  "desc": "closer view"
  },
  {
   "id": "20-02-0",

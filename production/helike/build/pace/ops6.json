@@ -1,0 +1,18 @@
+[
+ ["at","02","ref_sybaris_park","Later still, the Romans"],
+ ["detail","03","ref_tsunami2004","Today we call it","0.15,0.1,0.75,0.65"],
+ ["before","07","ref_timaeus_ms","> WS | slow push | still | warm | | A Greek philosopher writing on a papyrus scroll in a sunlit courtyard {src: build/gen/n_plato_writing.png}"],
+ ["before","07","ref_timaeus_ms","> EWS | slow push | still | night | | A broken column top showing above a dark sea at night {src: build/gen/n_sea_night.png} {at: But look at the details}"],
+ ["at","07","ref_timaeus_ms","Plato wrote his Timaeus"],
+ ["before","08","ref_jschmidt","> WS | slow push | photo | neutral | | The National Observatory of Athens on its hill {src: build/photos/ref_athens_obs.jpg} {LT: National Observatory of Athens | founded 1842}"],
+ ["at","08","ref_jschmidt","Julius Schmidt, studied"],
+ ["detail","08","ref_jschmidt","The search had become","0.2,0.1,0.8,0.6"],
+ ["before","08","ref_akrotiri_fresco","> EWS | slow push | photo | neutral | | The caldera of Santorini, the volcano of Thera {src: build/photos/ref_santorini.jpg} {LT: Santorini | the caldera of the Thera volcano, today}"],
+ ["before","08","ref_akrotiri_fresco","> WS | slow push | photo | neutral | | A two-storey house wall with a window frame preserved in the ash at Akrotiri {src: build/photos/ref_akrotiri2.jpg} {at: The ash had preserved}"],
+ ["at","08","ref_akrotiri_fresco","and wall paintings"],
+ ["detail","08","ref_edgerton","but he was refused","0.2,0.15,0.8,0.65"],
+ ["detail","15","ref_severus","Its giant dome","0.2,0.1,0.8,0.6"],
+ ["before","19","g_etna","> WS | slow push | photo | neutral | | The Valle del Bove on the eastern flank of Mount Etna {src: build/photos/ref_etna.jpg} {LT: Mount Etna | the Valle del Bove, eastern flank}"],
+ ["at","19","g_etna","which may have sent"],
+ ["detail","20","ref_simena_view","Others, like Pavlopetri"]
+]

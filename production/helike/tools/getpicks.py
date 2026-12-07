@@ -18,7 +18,7 @@ for k, t in P.items():
     n = t[5:].replace(' ', '_'); h = hashlib.md5(n.encode()).hexdigest(); q = urllib.parse.quote(n); w0 = (M.get(t) or {}).get('w') or 99999
     data = None
     for w in (1280, 960):
-        if w0 <= w: continue
+        pass
         ext = '.jpg' if n.lower().endswith(('.tif', '.tiff')) else ('.png' if False else '')
         data = get(f'https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{w}px-{q}{ext}')
         if data: break

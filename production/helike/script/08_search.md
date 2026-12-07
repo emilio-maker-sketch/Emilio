@@ -9,7 +9,9 @@ Witnesses said the 1817 earthquake began with a sudden explosion, like a battery
 > WS | slow push | still | ash | | An empty beach strewn with broken timbers and smashed crates after a great wave, early 19th century {src: build/gen/n_beach_1817.png} {at: When the sea went back}
 
 In 1861, another earthquake shook Aigio. The director of the Athens Observatory, Julius Schmidt, studied it and compared it with the earthquake that might have destroyed Helike. The search had become a scientific question.
-> MS | slow push | photo | neutral | | Photograph of the astronomer Julius Schmidt {src: build/photos/ref_jschmidt.jpg} {LT: Julius Schmidt | director of the Athens Observatory}
+> WS | slow push | photo | neutral | | The National Observatory of Athens on its hill {src: build/photos/ref_athens_obs.jpg} {LT: National Observatory of Athens | founded 1842}
+> MS | slow push | photo | neutral | | Photograph of the astronomer Julius Schmidt {src: build/photos/ref_jschmidt.jpg} {at: Julius Schmidt, studied} {LT: Julius Schmidt | director of the Athens Observatory}
+> CU | slow push | detail | neutral | | crop=0.2,0.1,0.8,0.6 · closer view {at: The search had become}
 
 Scholars began to hunt for the lost city. For more than a century they argued over where it lay. The Greek archaeologist Spyridon Marinatos, who uncovered the buried town of Akrotiri on Santorini, said that only a third world war could stop the discovery of Helike.
 > MS | slow push | still | warm | | Nineteenth-century scholars bending over an old map spread on a desk by lamplight {src: build/gen/n_scholars_map.png}
@@ -17,10 +19,14 @@ Scholars began to hunt for the lost city. For more than a century they argued ov
 > WS | slow push | photo | neutral | | Excavated Bronze Age streets at Akrotiri, Santorini {src: build/photos/ref_akrotiri.jpg} {at: who uncovered} {LT: Akrotiri | Santorini, buried by a volcanic eruption}
 
 Akrotiri had been buried under volcanic ash when the volcano of Thera erupted, sometime in the sixteenth century BC. Marinatos began digging there in 1967, and within hours the first remains of the buried town appeared. The ash had preserved houses three storeys high, with their furniture, drains and wall paintings.
-> WS | slow push | photo | neutral | | Wall painting from Akrotiri {src: build/photos/ref_akrotiri_fresco.jpg} {LT: Fresco from Akrotiri | Santorini, before 1500 BC}
+> EWS | slow push | photo | neutral | | The caldera of Santorini, the volcano of Thera {src: build/photos/ref_santorini.jpg} {LT: Santorini | the caldera of the Thera volcano, today}
+> CU | slow push | detail | neutral | | crop=0.22,0.17,0.78,0.73 · closer view {at: Marinatos began digging}
+> WS | slow push | photo | neutral | | A two-storey house wall with a window frame preserved in the ash at Akrotiri {src: build/photos/ref_akrotiri2.jpg} {at: The ash had preserved}
+> WS | slow push | photo | neutral | | Wall painting from Akrotiri {src: build/photos/ref_akrotiri_fresco.jpg} {at: and wall paintings} {LT: Fresco from Akrotiri | Santorini, before 1500 BC}
 
 Everyone believed it was under the sea. In 1967 the American engineer Harold Edgerton built special sonar to scan the floor of the gulf, but he was refused permission to search. Jacques Cousteau came in 1967 and again in 1976. He found nothing.
 > MS | slow push | photo | neutral | | Photograph of Harold Edgerton {src: build/photos/ref_edgerton.jpg} {LT: Harold Edgerton | engineer, MIT}
+> CU | slow push | detail | neutral | | crop=0.2,0.15,0.8,0.65 · closer view {at: but he was refused}
 > WS | slow push | still | warm | | A research ship with divers on the calm Gulf of Corinth, 1970s {src: build/gen/s_research_ship.png} {at: Jacques Cousteau came}
 > MS | slow push | photo | neutral | | Photograph of Jacques Cousteau {src: build/photos/ref_cousteau.jpg} {at: and again in 1976} {LT: Jacques Cousteau | ocean explorer}
 

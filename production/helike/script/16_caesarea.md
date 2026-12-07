@@ -10,6 +10,7 @@ In 22 BC, King Herod the Great began a new port city there, and named it Caesare
 
 Before Herod, the place had been a small Phoenician trading station called Straton's Tower. Herod turned it into a city with a temple to Rome and Augustus, markets, baths, broad streets and a theatre.
 > WS | slow push | photo | neutral | | The Roman aqueduct of Caesarea on the beach {src: build/photos/ref_caesarea_aqueduct.jpg} {LT: Caesarea | the Roman aqueduct}
+> CU | slow push | detail | neutral | | crop=0.22,0.17,0.78,0.73 · closer view {at: Herod turned it}
 > WS | slow push | photo | neutral | | The Roman theatre of Caesarea Maritima {src: build/photos/ref_caesarea_theatre.jpg} {at: and a theatre} {LT: Theatre of Caesarea | Israel}
 
 Herod built his palace on a rocky point jutting into the sea, with a decorative pool surrounded by colonnades. Every five years the city held great games, with athletics, gladiators and theatre.

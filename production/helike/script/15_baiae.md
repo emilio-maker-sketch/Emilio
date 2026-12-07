@@ -11,25 +11,25 @@ From about a hundred years before Christ, the great men of Rome built villas the
 > MS | slow push | photo | neutral | | Marble bust of Hadrian {src: build/photos/ref_hadrian.jpg} {at: The emperor Hadrian} {LT: Hadrian | emperor, AD 117–138}
 
 From 36 BC, the nearby Portus Julius was the base of Rome's western fleet, until its lake harbour silted up and the fleet moved to Cape Misenum.
-> EWS | slow push | photo | neutral | | Cape Misenum and the Lake of Miseno {src: build/photos/ref_miseno.jpg}
 > WS | slow push | photo | neutral | | Underwater remains of Portus Julius near Pozzuoli {src: build/photos/ref_portus_julius.jpg} {at: From 36 BC} {LT: Portus Julius | underwater remains, Pozzuoli}
 > WS | slow push | photo | neutral | | The Lucrine Lake near Pozzuoli {src: build/photos/ref_lucrino.jpg} {at: until its lake harbour} {LT: Lake Lucrino | Phlegraean Fields}
 
 Hot springs fed its famous baths. Roman doctors sent patients there to be healed. The great domed halls that still stand today, called temples by later visitors, were really parts of these baths.
-> WS | slow push | photo | neutral | | The floor of a Roman bath hall in the archaeological park of Baiae {src: build/photos/ref_baia_floor.jpg} {LT: Baths of Baiae | archaeological park}
-> WS | slow push | photo | neutral | | The so-called Temple of Mercury at Baiae, a domed Roman bath hall {src: build/photos/ref_baiae_mercury.jpg} {at: The great domed halls} {LT: The "Temple of Mercury" | a Roman bath hall, Baiae}
+> WS | slow push | photo | neutral | | The so-called Temple of Mercury at Baiae, a domed Roman bath hall {src: build/photos/ref_baiae_mercury.jpg} {LT: The "Temple of Mercury" | a Roman bath hall, Baiae}
+> CU | slow push | detail | neutral | | crop=0.22,0.18,0.78,0.74 · closer view {at: Roman doctors sent}
 > WS | slow push | photo | neutral | | The half-collapsed dome of the so-called Temple of Diana at Baiae {src: build/photos/ref_baiae_diana.jpg} {at: called temples by later visitors}
 
 The largest, the so-called Temple of Diana, has been linked to the emperor Alexander Severus, who may have built it in honour of his mother. Its giant dome once gathered the vapours rising from the ground.
 > CU | slow push | detail | neutral | | crop=0.2,0.1,0.8,0.7 · closer view
 > MS | slow push | photo | neutral | | Marble bust of Alexander Severus {src: build/photos/ref_severus.jpg} {at: linked to the emperor} {LT: Alexander Severus | emperor, AD 222–235}
+> CU | slow push | detail | neutral | | crop=0.2,0.1,0.8,0.6 · closer view {at: Its giant dome}
 
 Baiae was also notorious. The philosopher Seneca called it "a harbour of vice". People spoke of beach parties and long drinking sessions.
 > WS | slow push | still | night | | A Roman party on a boat on a moonlit bay, lamps, music, guests reclining, 1st century AD {src: build/gen/s_baiae_party.png} {QUOTE: "a harbour of vice" | Seneca, Moral Letters 51 (translated)}
 > CU | slow push | detail | night | | crop=0.22,0.18,0.78,0.74 · closer view {at: People spoke of}
 
 Baiae was also a place of art. In the cellar of one bath house, archaeologists found a hoard of plaster casts of famous Greek statues. It seems a workshop here mass-produced copies of Greek masterpieces for the villas of Italy.
-> MS | slow push | photo | neutral | | Plaster casts of Greek sculpture from Baiae, archaeological museum {src: build/photos/ref_baiae_casts.jpg} {LT: Plaster casts from Baiae | Museum of the Phlegraean Fields}
+> WS | slow push | still | warm | | Fragments of plaster casts of Greek statues on a workbench in a Roman cellar {src: build/gen/n_casts_workshop.png}
 > CU | slow push | detail | neutral | | crop=0.22,0.18,0.78,0.74 · closer view {at: It seems a workshop}
 
 It was here, the historian Suetonius wrote, that the emperor Caligula built a bridge of ships, about three miles long, across the bay to Puteoli, and rode across it on horseback in a golden cloak.
@@ -56,8 +56,8 @@ Between the third and fifth centuries AD, and again a century later, the shore o
 > CU | slow push | detail | ash | | crop=0.22,0.18,0.78,0.74 · closer view {at: By the eighth century}
 
 Even after the lower town had gone, Baiae was not forgotten. In the sixth century, the Ostrogothic king Athalaric still praised its bay, its oysters and its healing waters. The town was sacked by raiders, and by 1500 it had been abandoned because of malaria. In the sixteenth century a Spanish viceroy built a castle on the headland above it.
-> WS | slow push | photo | neutral | | The remains of a Roman road in the archaeological park of Baiae {src: build/photos/ref_baia_road.jpg}
-> WS | slow push | photo | neutral | | The Aragonese Castle of Baia on its headland {src: build/photos/ref_baia_castle.jpg} {at: In the sixteenth century} {LT: Castle of Baia | 16th century}
+> WS | slow push | photo | neutral | | The Aragonese Castle of Baia on its headland {src: build/photos/ref_baia_castle.jpg} {LT: Castle of Baia | 16th century}
+> CU | slow push | detail | neutral | | crop=0.15,0.15,0.75,0.7 · closer view {at: The town was sacked}
 
 And the ground is still moving. Between 1968 and 1972 the land around Pozzuoli rose by 1.7 metres. Between 1982 and 1984 it rose another 1.8 metres, with swarms of small earthquakes, and thirty thousand people were evacuated.
 > WS | slow push | photo | neutral | | The harbour of Pozzuoli today {src: build/photos/ref_pozzuoli.jpg} {LT: Pozzuoli | Phlegraean Fields, today}
