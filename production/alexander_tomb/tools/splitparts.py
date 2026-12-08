@@ -1,6 +1,6 @@
 """Rebuild build/parts/<chapter>.mp4 for unchanged chapters by cutting them frame-exactly out of build/full.mp4."""
 import json, os, subprocess, sys
-FPS = 25; d = json.load(open('build/timeline.json')); skip = set(sys.argv[1:])
+FPS = 30; d = json.load(open('build/timeline.json')); skip = set(sys.argv[1:])
 order = sorted({x['chapter'] for x in d['items'] if 'chapter' in x}); os.makedirs('build/parts', exist_ok=True)
 for ch in order:
     its = [x for x in d['items'] if x.get('chapter') == ch and x['type'] in ('shot', 'card', 'title')]; t0 = min(x['start'] for x in its)
