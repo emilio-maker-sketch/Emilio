@@ -1,0 +1,4427 @@
+[
+ {
+  "id": "00-00-0",
+  "chapter": "00_cold_open",
+  "para": 0,
+  "idx": 0,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "night",
+  "refs": [],
+  "src": "build/motion/c_chamber.mp4",
+  "desc": "c_chamber"
+ },
+ {
+  "id": "00-00-1",
+  "chapter": "00_cold_open",
+  "para": 0,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "there is a room",
+  "src": "build/gen/h_chamber_dark.png",
+  "desc": "h_chamber_dark"
+ },
+ {
+  "id": "00-01-0",
+  "chapter": "00_cold_open",
+  "para": 1,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/h_beam_cu.png",
+  "desc": "h_beam_cu"
+ },
+ {
+  "id": "00-01-1",
+  "chapter": "00_cold_open",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "A single block of limestone",
+  "crop": [
+   0.0,
+   0.2,
+   0.6,
+   0.8
+  ],
+  "parent": "00-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-01-2",
+  "chapter": "00_cold_open",
+  "para": 1,
+  "idx": 2,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "estimated at around eighty tonnes",
+  "src": "build/motion/g_count80.mp4",
+  "desc": "count80"
+ },
+ {
+  "id": "00-02-0",
+  "chapter": "00_cold_open",
+  "para": 2,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/h_basalt.png",
+  "desc": "h_basalt"
+ },
+ {
+  "id": "00-02-1",
+  "chapter": "00_cold_open",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "is the stone coffin of a king",
+  "crop": [
+   0.25,
+   0.3,
+   0.85,
+   0.95
+  ],
+  "parent": "00-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-03-0",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/h_explorer_note.png",
+  "desc": "h_explorer_note"
+ },
+ {
+  "id": "00-03-1",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "They stood in the chamber next door",
+  "crop": [
+   0.35,
+   0.3,
+   0.85,
+   0.9
+  ],
+  "parent": "00-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-03-2",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "looked at the broken stone",
+  "crop": [
+   0.1,
+   0.45,
+   0.6,
+   0.95
+  ],
+  "parent": "00-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-03-3",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "They were wrong",
+  "crop": [
+   0.5,
+   0.1,
+   1.0,
+   0.7
+  ],
+  "parent": "00-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-04-0",
+  "chapter": "00_cold_open",
+  "para": 4,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "stamp": [
+   "ABUSIR, EGYPT",
+   "NOVEMBER 2026"
+  ],
+  "src": "build/photos/ref_abusir1.jpg",
+  "desc": "ref_abusir1"
+ },
+ {
+  "id": "00-04-1",
+  "chapter": "00_cold_open",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "The real burial chamber of Pharaoh Sahura",
+  "crop": [
+   0.5,
+   0.3,
+   0.95,
+   0.8
+  ],
+  "parent": "00-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-04-2",
+  "chapter": "00_cold_open",
+  "para": 4,
+  "idx": 2,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "had been hidden the whole time",
+  "src": "build/gen/h_chamber_recon2.png",
+  "desc": "h_chamber_recon2"
+ },
+ {
+  "id": "00-04-3",
+  "chapter": "00_cold_open",
+  "para": 4,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "behind the wall everyone thought",
+  "crop": [
+   0.25,
+   0.35,
+   0.75,
+   0.95
+  ],
+  "parent": "00-04-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-05-0",
+  "chapter": "00_cold_open",
+  "para": 5,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "the first recorded expedition",
+  "src": "build/photos/ref_ships1.jpg",
+  "desc": "ref_ships1"
+ },
+ {
+  "id": "00-05-1",
+  "chapter": "00_cold_open",
+  "para": 5,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "the pyramid that fell apart",
+  "src": "build/gen/h_ruin_mound.png",
+  "desc": "h_ruin_mound"
+ },
+ {
+  "id": "00-05-2",
+  "chapter": "00_cold_open",
+  "para": 5,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "and the room that waited",
+  "crop": [
+   0.2,
+   0.3,
+   0.8,
+   0.9
+  ],
+  "parent": "00-05-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-00-0",
+  "chapter": "01_punt",
+  "para": 0,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Abusir",
+   "pyramids of the Fifth Dynasty"
+  ],
+  "src": "build/photos/ref_abusir3.jpg",
+  "desc": "ref_abusir3"
+ },
+ {
+  "id": "01-01-0",
+  "chapter": "01_punt",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Great Pyramid of Khufu",
+   "Giza"
+  ],
+  "at": "Khufu's Great Pyramid",
+  "src": "build/photos/ref_giza.jpg",
+  "desc": "ref_giza"
+ },
+ {
+  "id": "01-01-1",
+  "chapter": "01_punt",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "The kings who came after him",
+  "crop": [
+   0.3,
+   0.0,
+   0.75,
+   0.6
+  ],
+  "parent": "01-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-01-2",
+  "chapter": "01_punt",
+  "para": 1,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "and they built differently",
+  "src": "build/photos/ref_abusir_pyrs.jpg",
+  "desc": "ref_abusir_pyrs"
+ },
+ {
+  "id": "01-02-0",
+  "chapter": "01_punt",
+  "para": 2,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "King Sahura with a nome god",
+   "Metropolitan Museum of Art, New York"
+  ],
+  "src": "build/photos/ref_sahure_statue.jpg",
+  "desc": "ref_sahure_statue"
+ },
+ {
+  "id": "01-02-1",
+  "chapter": "01_punt",
+  "para": 2,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Userkaf",
+   "Egyptian Museum, Cairo"
+  ],
+  "at": "He came to the throne after Userkaf",
+  "src": "build/photos/ref_userkaf.jpg",
+  "desc": "ref_userkaf"
+ },
+ {
+  "id": "01-02-2",
+  "chapter": "01_punt",
+  "para": 2,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "he reigned for about twelve",
+  "crop": [
+   0.3,
+   0.1,
+   0.7,
+   0.55
+  ],
+  "parent": "01-02-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-03-0",
+  "chapter": "01_punt",
+  "para": 3,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/photos/ref_sahure_face.jpg",
+  "desc": "ref_sahure_face"
+ },
+ {
+  "id": "01-03-1",
+  "chapter": "01_punt",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "because of what he chose to record",
+  "crop": [
+   0.25,
+   0.15,
+   0.75,
+   0.75
+  ],
+  "parent": "01-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-04-0",
+  "chapter": "01_punt",
+  "para": 4,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Palermo Stone",
+   "royal annals of the Old Kingdom"
+  ],
+  "at": "A fragment of those annals",
+  "src": "build/photos/ref_palermo.jpg",
+  "desc": "ref_palermo"
+ },
+ {
+  "id": "01-04-1",
+  "chapter": "01_punt",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "It is called the Palermo Stone",
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.6
+  ],
+  "parent": "01-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-05-0",
+  "chapter": "01_punt",
+  "para": 5,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Palermo Stone",
+   "Regional Archaeological Museum, Palermo"
+  ],
+  "src": "build/photos/ref_palermo2.jpg",
+  "desc": "ref_palermo2"
+ },
+ {
+  "id": "01-05-1",
+  "chapter": "01_punt",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "Other fragments",
+  "crop": [
+   0.2,
+   0.15,
+   0.8,
+   0.7
+  ],
+  "parent": "01-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-05-2",
+  "chapter": "01_punt",
+  "para": 5,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "the height of the Nile flood",
+  "crop": [
+   0.15,
+   0.4,
+   0.85,
+   0.95
+  ],
+  "parent": "01-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-06-0",
+  "chapter": "01_punt",
+  "para": 6,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_chrono.mp4",
+  "desc": "chrono"
+ },
+ {
+  "id": "01-07-0",
+  "chapter": "01_punt",
+  "para": 7,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_punt.mp4",
+  "desc": "punt"
+ },
+ {
+  "id": "01-07-1",
+  "chapter": "01_punt",
+  "para": 7,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Red Sea coast of Eritrea",
+   "seen from the International Space Station"
+  ],
+  "at": "Most scholars place it",
+  "src": "build/photos/ref_eritrea.jpg",
+  "desc": "ref_eritrea"
+ },
+ {
+  "id": "01-07-2",
+  "chapter": "01_punt",
+  "para": 7,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "a land of wealth and perfume",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "01-07-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-08-0",
+  "chapter": "01_punt",
+  "para": 8,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Relief from Sahura's temple",
+   "Neues Museum, Berlin"
+  ],
+  "src": "build/photos/ref_ships2.jpg",
+  "desc": "ref_ships2"
+ },
+ {
+  "id": "01-08-1",
+  "chapter": "01_punt",
+  "para": 8,
+  "idx": 1,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "eighty thousand measures",
+  "src": "build/motion/g_count_myrrh.mp4",
+  "desc": "count_myrrh"
+ },
+ {
+  "id": "01-09-0",
+  "chapter": "01_punt",
+  "para": 9,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Relief from Sahura's temple",
+   "Neues Museum, Berlin"
+  ],
+  "src": "build/photos/ref_ships3.jpg",
+  "desc": "ref_ships3"
+ },
+ {
+  "id": "01-10-0",
+  "chapter": "01_punt",
+  "para": 10,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Temple of Hatshepsut",
+   "Deir el-Bahari"
+  ],
+  "src": "build/photos/ref_hatshepsut.jpg",
+  "desc": "ref_hatshepsut"
+ },
+ {
+  "id": "01-10-1",
+  "chapter": "01_punt",
+  "para": 10,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Incense trees from Punt",
+   "relief, temple of Hatshepsut"
+  ],
+  "at": "carved it on the walls",
+  "src": "build/photos/ref_punt_trees.jpg",
+  "desc": "ref_punt_trees"
+ },
+ {
+  "id": "01-10-2",
+  "chapter": "01_punt",
+  "para": 10,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Her ships",
+  "src": "build/photos/ref_punt2.jpg",
+  "desc": "ref_punt2"
+ },
+ {
+  "id": "01-10-3",
+  "chapter": "01_punt",
+  "para": 10,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "some of the best known images",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "01-10-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-11-0",
+  "chapter": "01_punt",
+  "para": 11,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.1,
+   0.6,
+   0.6
+  ],
+  "parent": "01-10-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-11-1",
+  "chapter": "01_punt",
+  "para": 11,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "He was there first",
+  "crop": [
+   0.4,
+   0.3,
+   0.95,
+   0.9
+  ],
+  "parent": "01-10-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-12-0",
+  "chapter": "01_punt",
+  "para": 12,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "src": "build/gen/h_myrrh.png",
+  "desc": "h_myrrh"
+ },
+ {
+  "id": "01-12-1",
+  "chapter": "01_punt",
+  "para": 12,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "used in the preparation of the dead",
+  "crop": [
+   0.3,
+   0.35,
+   0.8,
+   0.9
+  ],
+  "parent": "01-12-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-12-2",
+  "chapter": "01_punt",
+  "para": 12,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Relief from Sahura's mortuary temple",
+   "Neues Museum, Berlin"
+  ],
+  "at": "on the walls of Sahura's temple",
+  "src": "build/photos/ref_relief_deities.jpg",
+  "desc": "ref_relief_deities"
+ },
+ {
+  "id": "01-12-3",
+  "chapter": "01_punt",
+  "para": 12,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "in his palace garden",
+  "crop": [
+   0.0,
+   0.2,
+   0.5,
+   0.9
+  ],
+  "parent": "01-12-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-13-0",
+  "chapter": "01_punt",
+  "para": 13,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Relief from Sahura's temple",
+   "Neues Museum, Berlin"
+  ],
+  "src": "build/photos/ref_captives_relief.jpg",
+  "desc": "ref_captives_relief"
+ },
+ {
+  "id": "01-13-1",
+  "chapter": "01_punt",
+  "para": 13,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "and of a war against the Libyans",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "01-13-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-14-0",
+  "chapter": "01_punt",
+  "para": 14,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "src": "build/gen/h_pyramid_new2.png",
+  "desc": "h_pyramid_new2"
+ },
+ {
+  "id": "02-00-0",
+  "chapter": "02_sun_kings",
+  "para": 0,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/photos/ref_abusir4.jpg",
+  "desc": "ref_abusir4"
+ },
+ {
+  "id": "02-01-0",
+  "chapter": "02_sun_kings",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Sun temple of Nyuserra",
+   "Abu Gurab, Fifth Dynasty"
+  ],
+  "src": "build/photos/ref_sun_temple.jpg",
+  "desc": "ref_sun_temple"
+ },
+ {
+  "id": "02-01-1",
+  "chapter": "02_sun_kings",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "now he stood at the centre",
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.7
+  ],
+  "parent": "02-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-02-0",
+  "chapter": "02_sun_kings",
+  "para": 2,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "King Neferirkara",
+   "added to a relief in Sahura's temple"
+  ],
+  "src": "build/photos/ref_neferirkara_relief.jpg",
+  "desc": "ref_neferirkara_relief"
+ },
+ {
+  "id": "02-02-1",
+  "chapter": "02_sun_kings",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "Sahura's own name means",
+  "crop": [
+   0.1,
+   0.0,
+   0.9,
+   0.5
+  ],
+  "parent": "02-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-02-2",
+  "chapter": "02_sun_kings",
+  "para": 2,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "His successors",
+  "crop": [
+   0.0,
+   0.3,
+   0.7,
+   0.9
+  ],
+  "parent": "02-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-02-3",
+  "chapter": "02_sun_kings",
+  "para": 2,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "Again and again",
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.6
+  ],
+  "parent": "02-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-03-0",
+  "chapter": "02_sun_kings",
+  "para": 3,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Sun temple of Userkaf",
+   "modern 3D reconstruction"
+  ],
+  "at": "And these kings built something new",
+  "src": "build/photos/ref_userkaf_sun.jpg",
+  "desc": "ref_userkaf_sun"
+ },
+ {
+  "id": "02-03-1",
+  "chapter": "02_sun_kings",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "open courts in the desert",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "02-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-03-2",
+  "chapter": "02_sun_kings",
+  "para": 3,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "Userkaf, the founder of the dynasty, built the first",
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "02-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-04-0",
+  "chapter": "02_sun_kings",
+  "para": 4,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/photos/ref_relief_deities2.jpg",
+  "desc": "ref_relief_deities2"
+ },
+ {
+  "id": "02-04-1",
+  "chapter": "02_sun_kings",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "and after death joining the sun",
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.7
+  ],
+  "parent": "02-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-05-0",
+  "chapter": "02_sun_kings",
+  "para": 5,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "This was a different kind of kingship",
+  "src": "build/photos/ref_khufu_side.jpg",
+  "desc": "ref_khufu_side"
+ },
+ {
+  "id": "02-05-1",
+  "chapter": "02_sun_kings",
+  "para": 5,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Basalt paving of Sahura's temple",
+   "Abusir, today"
+  ],
+  "at": "But the temples beside them",
+  "src": "build/photos/ref_temple1.jpg",
+  "desc": "ref_temple1"
+ },
+ {
+  "id": "02-05-2",
+  "chapter": "02_sun_kings",
+  "para": 5,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "More of the kingdom's wealth",
+  "crop": [
+   0.2,
+   0.3,
+   0.8,
+   0.9
+  ],
+  "parent": "02-05-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-05-3",
+  "chapter": "02_sun_kings",
+  "para": 5,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "that would keep the king's cult alive",
+  "crop": [
+   0.0,
+   0.2,
+   0.6,
+   0.8
+  ],
+  "parent": "02-05-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-06-0",
+  "chapter": "02_sun_kings",
+  "para": 6,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The pyramid of Sahura",
+   "Abusir"
+  ],
+  "src": "build/photos/ref_sahure_pyr2.jpg",
+  "desc": "ref_sahure_pyr2"
+ },
+ {
+  "id": "02-06-1",
+  "chapter": "02_sun_kings",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "And it would set the pattern",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "02-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-00-0",
+  "chapter": "03_abusir",
+  "para": 0,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_abusir.mp4",
+  "desc": "abusir"
+ },
+ {
+  "id": "03-00-1",
+  "chapter": "03_abusir",
+  "para": 0,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "a desert ridge",
+  "src": "build/photos/ref_abusir5.jpg",
+  "desc": "ref_abusir5"
+ },
+ {
+  "id": "03-01-0",
+  "chapter": "03_abusir",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Abusir",
+   "map by Karl Richard Lepsius, 1840s"
+  ],
+  "src": "build/photos/ref_lepsius_map.jpg",
+  "desc": "ref_lepsius_map"
+ },
+ {
+  "id": "03-01-1",
+  "chapter": "03_abusir",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "No one knows for certain",
+  "crop": [
+   0.4,
+   0.3,
+   0.9,
+   0.8
+  ],
+  "parent": "03-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-01-2",
+  "chapter": "03_abusir",
+  "para": 1,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "One possibility is that it lay close",
+  "crop": [
+   0.0,
+   0.0,
+   0.5,
+   0.5
+  ],
+  "parent": "03-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-01-3",
+  "chapter": "03_abusir",
+  "para": 1,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "tying the new king's tomb",
+  "crop": [
+   0.3,
+   0.4,
+   0.8,
+   0.95
+  ],
+  "parent": "03-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-01-4",
+  "chapter": "03_abusir",
+  "para": 1,
+  "idx": 4,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "After him, other kings",
+  "crop": [
+   0.2,
+   0.2,
+   0.7,
+   0.7
+  ],
+  "parent": "03-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-02-0",
+  "chapter": "03_abusir",
+  "para": 2,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The pyramid was not a giant",
+  "src": "build/photos/ref_sahure_pyr.jpg",
+  "desc": "ref_sahure_pyr"
+ },
+ {
+  "id": "03-02-1",
+  "chapter": "03_abusir",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "and it rose to around",
+  "crop": [
+   0.25,
+   0.0,
+   0.85,
+   0.6
+  ],
+  "parent": "03-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-02-2",
+  "chapter": "03_abusir",
+  "para": 2,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The Great Pyramid had been",
+  "src": "build/photos/ref_great_pyramid.jpg",
+  "desc": "ref_great_pyramid"
+ },
+ {
+  "id": "03-03-0",
+  "chapter": "03_abusir",
+  "para": 3,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Inside, the core was built",
+  "src": "build/gen/h_stripping.png",
+  "desc": "h_stripping"
+ },
+ {
+  "id": "03-03-1",
+  "chapter": "03_abusir",
+  "para": 3,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Casing stone from the Great Pyramid",
+   "British Museum"
+  ],
+  "at": "a smooth outer casing",
+  "src": "build/photos/ref_casing.jpg",
+  "desc": "ref_casing"
+ },
+ {
+  "id": "03-04-0",
+  "chapter": "03_abusir",
+  "para": 4,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/h_pyramid_new.png",
+  "desc": "h_pyramid_new  {crop: 0.15,0.25,0.95,0.95}"
+ },
+ {
+  "id": "03-05-0",
+  "chapter": "03_abusir",
+  "para": 5,
+  "idx": 0,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/motion/c_pyramid.mp4",
+  "desc": "c_pyramid"
+ },
+ {
+  "id": "03-06-0",
+  "chapter": "03_abusir",
+  "para": 6,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The pyramid field of Abusir",
+   "plan by Ludwig Borchardt"
+  ],
+  "src": "build/photos/ref_borchardt_map.jpg",
+  "desc": "ref_borchardt_map"
+ },
+ {
+  "id": "03-06-1",
+  "chapter": "03_abusir",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "From there a covered causeway",
+  "crop": [
+   0.1,
+   0.3,
+   0.6,
+   0.8
+  ],
+  "parent": "03-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-06-2",
+  "chapter": "03_abusir",
+  "para": 6,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The causeway of Sahura",
+   "Abusir, today"
+  ],
+  "at": "climbed up to the desert",
+  "src": "build/photos/ref_causeway.jpg",
+  "desc": "ref_causeway"
+ },
+ {
+  "id": "03-06-3",
+  "chapter": "03_abusir",
+  "para": 6,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "At the top, against the east face",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "03-06-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-07-0",
+  "chapter": "03_abusir",
+  "para": 7,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/photos/ref_temple2.jpg",
+  "desc": "ref_temple2"
+ },
+ {
+  "id": "03-08-0",
+  "chapter": "03_abusir",
+  "para": 8,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/h_causeway_in.png",
+  "desc": "h_causeway_in"
+ },
+ {
+  "id": "03-08-1",
+  "chapter": "03_abusir",
+  "para": 8,
+  "idx": 1,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "an estimated ten thousand",
+  "src": "build/motion/g_count_relief.mp4",
+  "desc": "count_relief"
+ },
+ {
+  "id": "03-09-0",
+  "chapter": "03_abusir",
+  "para": 9,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The king hunting",
+   "relief from Sahura's temple, Neues Museum, Berlin"
+  ],
+  "src": "build/photos/ref_hunt_relief.jpg",
+  "desc": "ref_hunt_relief"
+ },
+ {
+  "id": "03-09-1",
+  "chapter": "03_abusir",
+  "para": 9,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "defeating his enemies",
+  "crop": [
+   0.0,
+   0.1,
+   0.5,
+   0.8
+  ],
+  "parent": "03-09-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-09-2",
+  "chapter": "03_abusir",
+  "para": 9,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "They showed gods",
+  "src": "build/photos/ref_ships4.jpg",
+  "desc": "ref_ships4"
+ },
+ {
+  "id": "03-09-3",
+  "chapter": "03_abusir",
+  "para": 9,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "They showed great ships",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "03-09-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-10-0",
+  "chapter": "03_abusir",
+  "para": 10,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.5,
+   0.1,
+   1.0,
+   0.8
+  ],
+  "parent": "03-09-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-10-1",
+  "chapter": "03_abusir",
+  "para": 10,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Today, only around",
+  "crop": [
+   0.1,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "03-09-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-11-0",
+  "chapter": "03_abusir",
+  "para": 11,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "03-09-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-12-0",
+  "chapter": "03_abusir",
+  "para": 12,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "03-09-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-12-1",
+  "chapter": "03_abusir",
+  "para": 12,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "On their decks",
+  "crop": [
+   0.4,
+   0.0,
+   1.0,
+   0.6
+  ],
+  "parent": "03-09-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-12-2",
+  "chapter": "03_abusir",
+  "para": 12,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Other scenes show captured animals",
+  "crop": [
+   0.2,
+   0.4,
+   0.8,
+   1.0
+  ],
+  "parent": "03-09-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-13-0",
+  "chapter": "03_abusir",
+  "para": 13,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Granite blocks",
+   "mortuary temple of Sahura"
+  ],
+  "src": "build/photos/ref_temple3.jpg",
+  "desc": "ref_temple3"
+ },
+ {
+  "id": "03-13-1",
+  "chapter": "03_abusir",
+  "para": 13,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Sahura's mortuary temple",
+   "reconstruction by Ludwig Borchardt"
+  ],
+  "at": "Its open courtyard",
+  "src": "build/photos/ref_temple_relief_block.jpg",
+  "desc": "ref_temple_relief_block"
+ },
+ {
+  "id": "03-13-2",
+  "chapter": "03_abusir",
+  "para": 13,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Granite palm column from Sahura's temple",
+   "Metropolitan Museum of Art"
+  ],
+  "at": "granite columns",
+  "src": "build/photos/ref_palm_column.jpg",
+  "desc": "ref_palm_column"
+ },
+ {
+  "id": "03-13-3",
+  "chapter": "03_abusir",
+  "para": 13,
+  "idx": 3,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Ceiling block with stars",
+   "causeway of Sahura"
+  ],
+  "at": "The roof was painted with stars",
+  "src": "build/photos/ref_star_block.jpg",
+  "desc": "ref_star_block"
+ },
+ {
+  "id": "03-14-0",
+  "chapter": "03_abusir",
+  "para": 14,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/photos/ref_columns_site.jpg",
+  "desc": "ref_columns_site"
+ },
+ {
+  "id": "03-14-1",
+  "chapter": "03_abusir",
+  "para": 14,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "where visitors can still see",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "03-14-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-15-0",
+  "chapter": "03_abusir",
+  "para": 15,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.0,
+   0.8,
+   0.5
+  ],
+  "parent": "03-14-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-00-0",
+  "chapter": "04_ruin",
+  "para": 0,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Step Pyramid of Djoser",
+   "Saqqara, Third Dynasty"
+  ],
+  "src": "build/photos/ref_djoser.jpg",
+  "desc": "ref_djoser"
+ },
+ {
+  "id": "04-01-0",
+  "chapter": "04_ruin",
+  "para": 1,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.1,
+   0.9,
+   0.9
+  ],
+  "parent": "04-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-01-1",
+  "chapter": "04_ruin",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "The later pyramids at Abusir",
+  "crop": [
+   0.3,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "04-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-02-0",
+  "chapter": "04_ruin",
+  "para": 2,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.4,
+   0.2,
+   0.95,
+   0.8
+  ],
+  "parent": "04-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-03-0",
+  "chapter": "04_ruin",
+  "para": 3,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "04-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-03-1",
+  "chapter": "04_ruin",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "The reliefs were broken up",
+  "crop": [
+   0.5,
+   0.4,
+   1.0,
+   1.0
+  ],
+  "parent": "04-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-04-0",
+  "chapter": "04_ruin",
+  "para": 4,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Sekhmet",
+   "lioness goddess"
+  ],
+  "src": "build/photos/ref_sekhmet.jpg",
+  "desc": "ref_sekhmet"
+ },
+ {
+  "id": "04-05-0",
+  "chapter": "04_ruin",
+  "para": 5,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.0,
+   0.8,
+   0.6
+  ],
+  "parent": "04-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-05-1",
+  "chapter": "04_ruin",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "in the New Kingdom",
+  "crop": [
+   0.1,
+   0.3,
+   0.7,
+   0.9
+  ],
+  "parent": "04-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-05-2",
+  "chapter": "04_ruin",
+  "para": 5,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "But now they came",
+  "crop": [
+   0.3,
+   0.1,
+   0.9,
+   0.7
+  ],
+  "parent": "04-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-05-3",
+  "chapter": "04_ruin",
+  "para": 5,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "A cult of the goddess",
+  "crop": [
+   0.2,
+   0.3,
+   0.8,
+   0.95
+  ],
+  "parent": "04-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-05-4",
+  "chapter": "04_ruin",
+  "para": 5,
+  "idx": 4,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Visitors left inscriptions",
+  "crop": [
+   0.1,
+   0.1,
+   0.9,
+   0.9
+  ],
+  "parent": "04-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-06-0",
+  "chapter": "04_ruin",
+  "para": 6,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/h_robbers.png",
+  "desc": "h_robbers"
+ },
+ {
+  "id": "04-06-1",
+  "chapter": "04_ruin",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "were taken long ago",
+  "crop": [
+   0.2,
+   0.4,
+   0.8,
+   1.0
+  ],
+  "parent": "04-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-07-0",
+  "chapter": "04_ruin",
+  "para": 7,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "By the time European travellers",
+  "src": "build/gen/h_dig_1907.png",
+  "desc": "h_dig_1907  {crop: 0.0,0.0,1.0,0.75}"
+ },
+ {
+  "id": "04-07-1",
+  "chapter": "04_ruin",
+  "para": 7,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Its passages were blocked",
+  "src": "build/photos/ref_abusir2.jpg",
+  "desc": "ref_abusir2"
+ },
+ {
+  "id": "04-08-0",
+  "chapter": "04_ruin",
+  "para": 8,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A descending passage",
+   "pyramid of Menkaura, Giza"
+  ],
+  "src": "build/photos/ref_passage.jpg",
+  "desc": "ref_passage"
+ },
+ {
+  "id": "04-08-1",
+  "chapter": "04_ruin",
+  "para": 8,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "everyone who went inside",
+  "crop": [
+   0.3,
+   0.3,
+   0.7,
+   0.7
+  ],
+  "parent": "04-08-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-00-0",
+  "chapter": "05_explorers",
+  "para": 0,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The pyramids of Lisht",
+   "drawing by J. S. Perring"
+  ],
+  "src": "build/photos/ref_perring_lisht.jpg",
+  "desc": "ref_perring_lisht"
+ },
+ {
+  "id": "05-01-0",
+  "chapter": "05_explorers",
+  "para": 1,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.0,
+   0.6,
+   0.6
+  ],
+  "parent": "05-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-01-1",
+  "chapter": "05_explorers",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Together they blasted",
+  "crop": [
+   0.3,
+   0.5,
+   1.0,
+   1.0
+  ],
+  "parent": "05-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-01-2",
+  "chapter": "05_explorers",
+  "para": 1,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Perring was the surveyor",
+  "crop": [
+   0.4,
+   0.0,
+   1.0,
+   0.5
+  ],
+  "parent": "05-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-02-0",
+  "chapter": "05_explorers",
+  "para": 2,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Abusir",
+   "plan by Ludwig Borchardt, 1907"
+  ],
+  "at": "including Abusir",
+  "src": "build/photos/ref_abusir_map07.jpg",
+  "desc": "ref_abusir_map07"
+ },
+ {
+  "id": "05-03-0",
+  "chapter": "05_explorers",
+  "para": 3,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/h_explorer.png",
+  "desc": "h_explorer"
+ },
+ {
+  "id": "05-03-1",
+  "chapter": "05_explorers",
+  "para": 3,
+  "idx": 1,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "neutral",
+  "refs": [],
+  "at": "he followed the passage down",
+  "src": "build/motion/c_explorer.mp4",
+  "desc": "c_explorer"
+ },
+ {
+  "id": "05-04-0",
+  "chapter": "05_explorers",
+  "para": 4,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/h_explorers2.png",
+  "desc": "h_explorers2"
+ },
+ {
+  "id": "05-04-1",
+  "chapter": "05_explorers",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Perring found pieces of black basalt",
+  "crop": [
+   0.2,
+   0.4,
+   0.8,
+   1.0
+  ],
+  "parent": "05-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-05-0",
+  "chapter": "05_explorers",
+  "para": 5,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.4,
+   0.1,
+   0.95,
+   0.7
+  ],
+  "parent": "05-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-05-1",
+  "chapter": "05_explorers",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "And so the room",
+  "crop": [
+   0.1,
+   0.2,
+   0.7,
+   0.8
+  ],
+  "parent": "05-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-06-0",
+  "chapter": "05_explorers",
+  "para": 6,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.2,
+   0.9,
+   0.8
+  ],
+  "parent": "05-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-06-1",
+  "chapter": "05_explorers",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "storage chambers",
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "05-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-07-0",
+  "chapter": "05_explorers",
+  "para": 7,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Karl Richard Lepsius",
+   "Prussian expedition to Egypt, 1842–1845"
+  ],
+  "src": "build/photos/ref_lepsius.jpg",
+  "desc": "ref_lepsius"
+ },
+ {
+  "id": "05-07-1",
+  "chapter": "05_explorers",
+  "para": 7,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Lepsius mapped the pyramids",
+  "crop": [
+   0.25,
+   0.1,
+   0.75,
+   0.6
+  ],
+  "parent": "05-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-07-2",
+  "chapter": "05_explorers",
+  "para": 7,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "pyramid eighteen",
+  "crop": [
+   0.1,
+   0.1,
+   0.9,
+   0.9
+  ],
+  "parent": "05-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-08-0",
+  "chapter": "05_explorers",
+  "para": 8,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.0,
+   0.8,
+   0.6
+  ],
+  "parent": "05-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-09-0",
+  "chapter": "05_explorers",
+  "para": 9,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.25,
+   0.6,
+   0.85
+  ],
+  "parent": "05-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-09-1",
+  "chapter": "05_explorers",
+  "para": 9,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "He uncovered the temples",
+  "crop": [
+   0.4,
+   0.2,
+   0.95,
+   0.8
+  ],
+  "parent": "05-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-09-2",
+  "chapter": "05_explorers",
+  "para": 9,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "he published it all",
+  "crop": [
+   0.0,
+   0.0,
+   0.6,
+   0.6
+  ],
+  "parent": "05-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-10-0",
+  "chapter": "05_explorers",
+  "para": 10,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.3,
+   0.9,
+   0.9
+  ],
+  "parent": "05-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-10-1",
+  "chapter": "05_explorers",
+  "para": 10,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Inside a Fifth Dynasty pyramid",
+   "Nyuserra's burial chamber, Abusir (Borchardt, 1907)"
+  ],
+  "at": "But inside the pyramid",
+  "src": "build/photos/ref_gable1.jpg",
+  "desc": "ref_gable1"
+ },
+ {
+  "id": "05-10-2",
+  "chapter": "05_explorers",
+  "para": 10,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The room with the basalt fragments",
+  "crop": [
+   0.1,
+   0.1,
+   0.7,
+   0.7
+  ],
+  "parent": "05-10-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-11-0",
+  "chapter": "05_explorers",
+  "para": 11,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.3,
+   0.9,
+   0.9
+  ],
+  "parent": "05-10-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-00-0",
+  "chapter": "06_rescue",
+  "para": 0,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "05-10-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-01-0",
+  "chapter": "06_rescue",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Collapsed ceiling slabs",
+   "Nyuserra's pyramid, Abusir (Borchardt, 1907)"
+  ],
+  "src": "build/photos/ref_gable2.jpg",
+  "desc": "ref_gable2"
+ },
+ {
+  "id": "06-01-1",
+  "chapter": "06_rescue",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "If nothing was done",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "06-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-02-0",
+  "chapter": "06_rescue",
+  "para": 2,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "A joint Egyptian and German mission",
+  "src": "build/gen/h_conserv.png",
+  "desc": "h_conserv"
+ },
+ {
+  "id": "06-02-1",
+  "chapter": "06_rescue",
+  "para": 2,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "University of Würzburg",
+   "Germany"
+  ],
+  "at": "University of Würzburg",
+  "src": "build/photos/ref_wurzburg.jpg",
+  "desc": "ref_wurzburg"
+ },
+ {
+  "id": "06-03-0",
+  "chapter": "06_rescue",
+  "para": 3,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.2,
+   0.6,
+   0.9
+  ],
+  "parent": "06-02-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-03-1",
+  "chapter": "06_rescue",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "They cleared rubble",
+  "crop": [
+   0.4,
+   0.1,
+   1.0,
+   0.8
+  ],
+  "parent": "06-02-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-04-0",
+  "chapter": "06_rescue",
+  "para": 4,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.3,
+   0.8,
+   0.9
+  ],
+  "parent": "06-02-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-04-1",
+  "chapter": "06_rescue",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The aim was not to find treasure",
+  "crop": [
+   0.1,
+   0.1,
+   0.9,
+   0.9
+  ],
+  "parent": "06-02-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-05-0",
+  "chapter": "06_rescue",
+  "para": 5,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.2,
+   0.8,
+   0.7
+  ],
+  "parent": "06-02-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-06-0",
+  "chapter": "06_rescue",
+  "para": 6,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "there was a low passage",
+  "src": "build/gen/h_magazines2.png",
+  "desc": "h_magazines2"
+ },
+ {
+  "id": "06-07-0",
+  "chapter": "06_rescue",
+  "para": 7,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.3,
+   0.9,
+   0.9
+  ],
+  "parent": "06-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-08-0",
+  "chapter": "06_rescue",
+  "para": 8,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_count8.mp4",
+  "desc": "count8"
+ },
+ {
+  "id": "06-08-1",
+  "chapter": "06_rescue",
+  "para": 8,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "They were badly damaged",
+  "src": "build/gen/h_magazines.png",
+  "desc": "h_magazines"
+ },
+ {
+  "id": "06-08-2",
+  "chapter": "06_rescue",
+  "para": 8,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "But parts of the original walls",
+  "crop": [
+   0.4,
+   0.0,
+   1.0,
+   0.6
+  ],
+  "parent": "06-08-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-09-0",
+  "chapter": "06_rescue",
+  "para": 9,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Canopic jars",
+   "Middle Kingdom"
+  ],
+  "src": "build/photos/ref_canopic_jars.jpg",
+  "desc": "ref_canopic_jars"
+ },
+ {
+  "id": "06-10-0",
+  "chapter": "06_rescue",
+  "para": 10,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/h_scanner2.png",
+  "desc": "h_scanner2"
+ },
+ {
+  "id": "06-10-1",
+  "chapter": "06_rescue",
+  "para": 10,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "building a three-dimensional model",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "06-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-11-0",
+  "chapter": "06_rescue",
+  "para": 11,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.1,
+   0.7,
+   0.7
+  ],
+  "parent": "06-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-12-0",
+  "chapter": "06_rescue",
+  "para": 12,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.3,
+   0.9,
+   0.9
+  ],
+  "parent": "06-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-00-0",
+  "chapter": "07_wrong_room",
+  "para": 0,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/h_chamber_dark2.png",
+  "desc": "h_chamber_dark2"
+ },
+ {
+  "id": "07-00-1",
+  "chapter": "07_wrong_room",
+  "para": 0,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "Khaled looked again",
+  "crop": [
+   0.3,
+   0.2,
+   0.9,
+   0.8
+  ],
+  "parent": "07-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-01-0",
+  "chapter": "07_wrong_room",
+  "para": 1,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.3,
+   0.8,
+   0.8
+  ],
+  "parent": "07-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-02-0",
+  "chapter": "07_wrong_room",
+  "para": 2,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.2,
+   0.6,
+   0.9
+  ],
+  "parent": "07-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-03-0",
+  "chapter": "07_wrong_room",
+  "para": 3,
+  "idx": 0,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "night",
+  "refs": [],
+  "src": "build/motion/c_recon.mp4",
+  "desc": "c_recon"
+ },
+ {
+  "id": "07-04-0",
+  "chapter": "07_wrong_room",
+  "para": 4,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A royal burial chamber",
+   "pyramid of Unas, Saqqara, late Fifth Dynasty"
+  ],
+  "src": "build/photos/ref_unas_chamber.jpg",
+  "desc": "ref_unas_chamber"
+ },
+ {
+  "id": "07-04-1",
+  "chapter": "07_wrong_room",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "It was the antechamber",
+  "crop": [
+   0.2,
+   0.3,
+   0.8,
+   0.9
+  ],
+  "parent": "07-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-05-0",
+  "chapter": "07_wrong_room",
+  "para": 5,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.3,
+   0.8,
+   0.9
+  ],
+  "parent": "07-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-05-1",
+  "chapter": "07_wrong_room",
+  "para": 5,
+  "idx": 1,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "It measures about",
+  "src": "build/motion/g_count_cubits.mp4",
+  "desc": "count_cubits"
+ },
+ {
+  "id": "07-06-0",
+  "chapter": "07_wrong_room",
+  "para": 6,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/photos/ref_unas_wall.jpg",
+  "desc": "ref_unas_wall"
+ },
+ {
+  "id": "07-06-1",
+  "chapter": "07_wrong_room",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "set in three layers",
+  "crop": [
+   0.2,
+   0.0,
+   0.8,
+   0.5
+  ],
+  "parent": "07-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-07-0",
+  "chapter": "07_wrong_room",
+  "para": 7,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.0,
+   0.9,
+   0.6
+  ],
+  "parent": "07-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-08-0",
+  "chapter": "07_wrong_room",
+  "para": 8,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.3,
+   0.7,
+   0.9
+  ],
+  "parent": "07-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-08-1",
+  "chapter": "07_wrong_room",
+  "para": 8,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "It is about nine metres long",
+  "crop": [
+   0.4,
+   0.0,
+   1.0,
+   0.6
+  ],
+  "parent": "07-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-09-0",
+  "chapter": "07_wrong_room",
+  "para": 9,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.4,
+   0.5,
+   0.95
+  ],
+  "parent": "07-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-09-1",
+  "chapter": "07_wrong_room",
+  "para": 9,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "and stretches of the original floor",
+  "crop": [
+   0.5,
+   0.3,
+   1.0,
+   0.9
+  ],
+  "parent": "07-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-10-0",
+  "chapter": "07_wrong_room",
+  "para": 10,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A canopic chest",
+   "Middle Kingdom example"
+  ],
+  "src": "build/photos/ref_canopic_chest.jpg",
+  "desc": "ref_canopic_chest"
+ },
+ {
+  "id": "07-10-1",
+  "chapter": "07_wrong_room",
+  "para": 10,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "the box that held",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "07-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-11-0",
+  "chapter": "07_wrong_room",
+  "para": 11,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "07-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-11-1",
+  "chapter": "07_wrong_room",
+  "para": 11,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "Broken, but enough",
+  "crop": [
+   0.4,
+   0.2,
+   0.9,
+   0.8
+  ],
+  "parent": "07-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-12-0",
+  "chapter": "07_wrong_room",
+  "para": 12,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.7
+  ],
+  "parent": "07-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-13-0",
+  "chapter": "07_wrong_room",
+  "para": 13,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The pyramid complex of Sahura",
+   "plan"
+  ],
+  "stamp": [
+   "JOURNAL OF EGYPTIAN ARCHAEOLOGY",
+   "NOVEMBER 2026"
+  ],
+  "src": "build/photos/ref_complex_plan.jpg",
+  "desc": "ref_complex_plan"
+ },
+ {
+  "id": "07-13-1",
+  "chapter": "07_wrong_room",
+  "para": 13,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "The real burial chamber of Pharaoh Sahura had been identified",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "07-13-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-00-0",
+  "chapter": "08_meaning",
+  "para": 0,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/h_night_pyr.png",
+  "desc": "h_night_pyr"
+ },
+ {
+  "id": "08-01-0",
+  "chapter": "08_meaning",
+  "para": 1,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/h_embalm.png",
+  "desc": "h_embalm"
+ },
+ {
+  "id": "08-01-1",
+  "chapter": "08_meaning",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "placed in four containers",
+  "crop": [
+   0.3,
+   0.3,
+   0.9,
+   0.9
+  ],
+  "parent": "08-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-01-2",
+  "chapter": "08_meaning",
+  "para": 1,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The body itself",
+  "crop": [
+   0.0,
+   0.0,
+   0.6,
+   0.6
+  ],
+  "parent": "08-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-02-0",
+  "chapter": "08_meaning",
+  "para": 2,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Then the funeral procession",
+  "src": "build/gen/h_causeway2.png",
+  "desc": "h_causeway2"
+ },
+ {
+  "id": "08-02-1",
+  "chapter": "08_meaning",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The coffin was taken down",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "08-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-02-2",
+  "chapter": "08_meaning",
+  "para": 2,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The burial goods were placed",
+  "crop": [
+   0.3,
+   0.3,
+   0.9,
+   0.9
+  ],
+  "parent": "08-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-02-3",
+  "chapter": "08_meaning",
+  "para": 2,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "And then the passages were sealed",
+  "crop": [
+   0.0,
+   0.2,
+   0.6,
+   0.8
+  ],
+  "parent": "08-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-03-0",
+  "chapter": "08_meaning",
+  "para": 3,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.7
+  ],
+  "parent": "08-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-03-1",
+  "chapter": "08_meaning",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "If you have the wrong room",
+  "crop": [
+   0.1,
+   0.3,
+   0.7,
+   0.9
+  ],
+  "parent": "08-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-04-0",
+  "chapter": "08_meaning",
+  "para": 4,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.3,
+   0.7,
+   0.7
+  ],
+  "parent": "08-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-05-0",
+  "chapter": "08_meaning",
+  "para": 5,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.1,
+   0.7,
+   0.7
+  ],
+  "parent": "08-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-05-1",
+  "chapter": "08_meaning",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The burial was robbed",
+  "crop": [
+   0.3,
+   0.3,
+   0.9,
+   0.9
+  ],
+  "parent": "08-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-06-0",
+  "chapter": "08_meaning",
+  "para": 6,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "08-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-07-0",
+  "chapter": "08_meaning",
+  "para": 7,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Pyramid of Unas",
+   "Saqqara, late Fifth Dynasty"
+  ],
+  "at": "The burial chambers of the Fifth Dynasty",
+  "src": "build/photos/ref_unas_pyr.jpg",
+  "desc": "ref_unas_pyr"
+ },
+ {
+  "id": "08-07-1",
+  "chapter": "08_meaning",
+  "para": 7,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "That makes it hard",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "08-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-08-0",
+  "chapter": "08_meaning",
+  "para": 8,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.3,
+   0.7,
+   0.9
+  ],
+  "parent": "08-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-08-1",
+  "chapter": "08_meaning",
+  "para": 8,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "is a rare clear look",
+  "crop": [
+   0.3,
+   0.0,
+   0.9,
+   0.6
+  ],
+  "parent": "08-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-09-0",
+  "chapter": "08_meaning",
+  "para": 9,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.0,
+   0.6,
+   0.6
+  ],
+  "parent": "08-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-09-1",
+  "chapter": "08_meaning",
+  "para": 9,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "He argues that its size",
+  "crop": [
+   0.4,
+   0.4,
+   1.0,
+   1.0
+  ],
+  "parent": "08-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-10-0",
+  "chapter": "08_meaning",
+  "para": 10,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "08-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-11-0",
+  "chapter": "08_meaning",
+  "para": 11,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Pyramid of Userkaf",
+   "Saqqara"
+  ],
+  "src": "build/photos/ref_userkaf_pyr.jpg",
+  "desc": "ref_userkaf_pyr"
+ },
+ {
+  "id": "08-11-1",
+  "chapter": "08_meaning",
+  "para": 11,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "many of them just as ruined",
+  "crop": [
+   0.1,
+   0.2,
+   0.7,
+   0.8
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-11-2",
+  "chapter": "08_meaning",
+  "para": 11,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Each one will have to be measured",
+  "crop": [
+   0.4,
+   0.3,
+   0.95,
+   0.85
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-11-3",
+  "chapter": "08_meaning",
+  "para": 11,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "how unusual Sahura's chamber really was",
+  "crop": [
+   0.2,
+   0.4,
+   0.8,
+   1.0
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-12-0",
+  "chapter": "08_meaning",
+  "para": 12,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-12-1",
+  "chapter": "08_meaning",
+  "para": 12,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Fitted back together",
+  "crop": [
+   0.4,
+   0.2,
+   1.0,
+   0.8
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-12-2",
+  "chapter": "08_meaning",
+  "para": 12,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "and how it was carried",
+  "crop": [
+   0.2,
+   0.0,
+   0.8,
+   0.6
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-13-0",
+  "chapter": "08_meaning",
+  "para": 13,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.3,
+   0.8,
+   0.8
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-14-0",
+  "chapter": "08_meaning",
+  "para": 14,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.1,
+   0.7,
+   0.7
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-14-1",
+  "chapter": "08_meaning",
+  "para": 14,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "what else might the old plans",
+  "crop": [
+   0.3,
+   0.3,
+   0.9,
+   0.9
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-15-0",
+  "chapter": "08_meaning",
+  "para": 15,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-15-1",
+  "chapter": "08_meaning",
+  "para": 15,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Their work was remarkable",
+  "crop": [
+   0.0,
+   0.4,
+   0.6,
+   1.0
+  ],
+  "parent": "08-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-16-0",
+  "chapter": "08_meaning",
+  "para": 16,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "An Abusir papyrus",
+   "Cleveland Museum of Art"
+  ],
+  "src": "build/photos/ref_papyri.jpg",
+  "desc": "ref_papyri"
+ },
+ {
+  "id": "08-16-1",
+  "chapter": "08_meaning",
+  "para": 16,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "They are the administrative records",
+  "crop": [
+   0.1,
+   0.2,
+   0.6,
+   0.8
+  ],
+  "parent": "08-16-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-16-2",
+  "chapter": "08_meaning",
+  "para": 16,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "duty rosters",
+  "crop": [
+   0.4,
+   0.2,
+   0.95,
+   0.8
+  ],
+  "parent": "08-16-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-16-3",
+  "chapter": "08_meaning",
+  "para": 16,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "They are among the oldest",
+  "crop": [
+   0.2,
+   0.3,
+   0.8,
+   0.9
+  ],
+  "parent": "08-16-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-16-4",
+  "chapter": "08_meaning",
+  "para": 16,
+  "idx": 4,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "and they show how these royal cults",
+  "crop": [
+   0.0,
+   0.0,
+   0.6,
+   0.6
+  ],
+  "parent": "08-16-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-17-0",
+  "chapter": "08_meaning",
+  "para": 17,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.2,
+   0.9,
+   0.8
+  ],
+  "parent": "08-16-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-17-1",
+  "chapter": "08_meaning",
+  "para": 17,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "uncovering tombs of officials",
+  "crop": [
+   0.1,
+   0.3,
+   0.7,
+   0.9
+  ],
+  "parent": "08-16-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-18-0",
+  "chapter": "08_meaning",
+  "para": 18,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "08-16-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-00-0",
+  "chapter": "09_ending",
+  "para": 0,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "src": "build/gen/h_pyramid_new3.png",
+  "desc": "h_pyramid_new3"
+ },
+ {
+  "id": "09-00-1",
+  "chapter": "09_ending",
+  "para": 0,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "was laid to rest",
+  "crop": [
+   0.3,
+   0.3,
+   0.8,
+   0.8
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-01-0",
+  "chapter": "09_ending",
+  "para": 1,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.1,
+   0.7,
+   0.7
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-01-1",
+  "chapter": "09_ending",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "His pyramid slowly crumbled",
+  "crop": [
+   0.3,
+   0.3,
+   0.9,
+   0.9
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-02-0",
+  "chapter": "09_ending",
+  "para": 2,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-03-0",
+  "chapter": "09_ending",
+  "para": 3,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.3,
+   0.7,
+   0.9
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-03-1",
+  "chapter": "09_ending",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "and found the place",
+  "crop": [
+   0.3,
+   0.1,
+   0.9,
+   0.7
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-04-0",
+  "chapter": "09_ending",
+  "para": 4,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.0,
+   0.8,
+   0.6
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-05-0",
+  "chapter": "09_ending",
+  "para": 5,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.2,
+   0.6,
+   0.8
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-05-1",
+  "chapter": "09_ending",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "His temple walls",
+  "crop": [
+   0.4,
+   0.2,
+   1.0,
+   0.8
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-05-2",
+  "chapter": "09_ending",
+  "para": 5,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "And now, four and a half thousand years",
+  "crop": [
+   0.2,
+   0.3,
+   0.8,
+   0.9
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-06-0",
+  "chapter": "09_ending",
+  "para": 6,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.3,
+   0.8,
+   0.8
+  ],
+  "parent": "09-00-0",
+  "desc": "closer view"
+ }
+]

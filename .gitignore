@@ -142,3 +142,5 @@ production/sahura/build/audio/
 production/sahura/build/ct/
 production/sahura/build/cs/
 production/sahura/build/strip_*.jpg
+production/sahura/build/music
+production/sahura/build/sfx

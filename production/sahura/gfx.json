@@ -1,25 +1,25 @@
 {
  "abusir": {
   "type": "map",
-  "dur": 6,
+  "dur": 10.5,
   "bounds": [
-   31.02,
-   31.38,
-   29.78,
-   30.06
+   30.95,
+   31.45,
+   29.7,
+   30.1
   ],
   "cam": [
    {
     "t": 0,
-    "lon": 31.18,
-    "lat": 29.93,
-    "z": 1.0
+    "lon": 31.19,
+    "lat": 29.9,
+    "z": 0.95
    },
    {
     "t": 6,
     "lon": 31.2,
-    "lat": 29.9,
-    "z": 1.12
+    "lat": 29.89,
+    "z": 1.05
    }
   ],
   "header": {
@@ -33,7 +33,11 @@
     "lon": 31.134,
     "lat": 29.979,
     "style": "minor",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     70,
+     50
+    ]
    },
    {
     "text": "Abusir",
@@ -70,25 +74,25 @@
  },
  "punt": {
   "type": "map",
-  "dur": 6,
+  "dur": 4.2,
   "bounds": [
-   27.0,
-   48.0,
-   8.0,
-   33.0
+   18.0,
+   56.0,
+   2.0,
+   40.0
   ],
   "cam": [
    {
     "t": 0,
-    "lon": 36.0,
-    "lat": 22.0,
-    "z": 1.0
+    "lon": 29.5,
+    "lat": 23.5,
+    "z": 1.3
    },
    {
     "t": 6,
-    "lon": 37.0,
-    "lat": 20.0,
-    "z": 1.1
+    "lon": 38.5,
+    "lat": 17.0,
+    "z": 1.3
    }
   ],
   "header": {
@@ -102,7 +106,11 @@
     "lon": 31.203,
     "lat": 29.896,
     "style": "major",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     60,
+     40
+    ]
    },
    {
     "text": "Red Sea",
@@ -124,38 +132,38 @@
  },
  "chrono": {
   "type": "chrono",
-  "dur": 10,
+  "dur": 8.9,
   "kicker": "Sahura's pyramid",
   "title": "4,500 YEARS IN THE DARK",
   "events": [
    {
     "date": "C. 2560 BC",
-    "label": "Khufu's Great Pyramid",
+    "label": "Great Pyramid",
     "t": 0.3
    },
    {
     "date": "EARLY 25TH C. BC",
-    "label": "Sahura builds at Abusir",
+    "label": "Sahura at Abusir",
     "t": 1.6
    },
    {
     "date": "1830S",
-    "label": "Perring names the wrong room",
+    "label": "Perring's wrong room",
     "t": 2.9
    },
    {
     "date": "1907\u20131908",
-    "label": "Borchardt excavates",
+    "label": "Borchardt digs",
     "t": 4.2
    },
    {
     "date": "2023",
-    "label": "Eight hidden storerooms",
+    "label": "Eight storerooms",
     "t": 5.5
    },
    {
     "date": "2026",
-    "label": "The real burial chamber",
+    "label": "The real chamber",
     "t": 6.8,
     "fire": true
    }
@@ -163,7 +171,7 @@
  },
  "count80": {
   "type": "counter",
-  "dur": 6,
+  "dur": 8.0,
   "value": 80,
   "fmt": "{n} TONNES",
   "kicker": "The fallen ceiling beam",
@@ -172,7 +180,7 @@
  },
  "count_myrrh": {
   "type": "counter",
-  "dur": 6,
+  "dur": 4.4,
   "value": 80000,
   "fmt": "{n}",
   "kicker": "Palermo Stone, Sahura's last year",
@@ -181,7 +189,7 @@
  },
  "count_relief": {
   "type": "counter",
-  "dur": 6,
+  "dur": 5.2,
   "value": 10000,
   "fmt": "{n} M\u00b2",
   "kicker": "Sahura's temple reliefs",
@@ -190,7 +198,7 @@
  },
  "count8": {
   "type": "counter",
-  "dur": 6,
+  "dur": 9.9,
   "value": 8,
   "fmt": "{n}",
   "kicker": "September 2023",
@@ -199,7 +207,7 @@
  },
  "count_cubits": {
   "type": "counter",
-  "dur": 6,
+  "dur": 13.2,
   "value": 17,
   "fmt": "{n} \u00d7 7 CUBITS",
   "kicker": "The real burial chamber",
