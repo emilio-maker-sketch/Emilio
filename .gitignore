@@ -126,3 +126,4 @@ production/alexander_tomb/build/sfx/
 production/alexander_tomb/build/narration/*.wav
 production/alexander_tomb/build/narration/*/
 production/alexander_tomb/build/*.done
+production/alexander_tomb/build/audio/
