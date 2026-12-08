@@ -1,4 +1,4 @@
-# CHAPTER 7B: THE LAST OF THE PTOLEMIES
+# CHAPTER 8: THE LAST OF THE PTOLEMIES
 
 The last ruler of Ptolemy's dynasty was its most famous. Cleopatra the Seventh came to the throne in the year 51 before Christ, at the age of about eighteen.
 > MS | slow push | photo | neutral | | ref_cleopatra {src: build/photos/ref_cleopatra.jpg} {LT: Cleopatra VII|portrait bust, Altes Museum, Berlin}

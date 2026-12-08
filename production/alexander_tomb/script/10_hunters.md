@@ -1,4 +1,4 @@
-# CHAPTER 10: THE HUNTERS
+# CHAPTER 11: THE HUNTERS
 
 For more than a thousand years after that, almost nothing.
 > WS | slow push | still | neutral | | s10_buried {src: build/gen/s10_buried.png}

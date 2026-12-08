@@ -1,4 +1,4 @@
-# CHAPTER 9: SEALED
+# CHAPTER 10: SEALED
 
 Around the year 200, the emperor Septimius Severus travelled through Egypt.
 > WS | slow push | still | night | | s9_severus {src: build/gen/s9_severus.png}

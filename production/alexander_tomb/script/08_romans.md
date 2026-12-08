@@ -1,4 +1,4 @@
-# CHAPTER 8: THE EMPERORS COME TO LOOK
+# CHAPTER 9: THE EMPERORS COME TO LOOK
 
 In the year 48 before Christ, a Roman general sailed into the harbour of Alexandria, chasing his enemy across the Mediterranean. His name was Julius Caesar.
 > MS | slow push | photo | neutral | | ref_caesar_bust {src: build/photos/ref_caesar_bust.jpg} {LT: Julius Caesar|the Tusculum portrait, Turin}
