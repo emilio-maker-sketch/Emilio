@@ -161,6 +161,7 @@ def plan(_=None):
                     s['gfx'] = os.path.basename(s.pop('src'))
                 elif s['kind'] == 'detail':
                     par = next((x for x in keep if x['id'] == s['parent']), None)
+                    if not par and last_src: par = {'src': last_src[0], 'crop': last_src[1]}   # a closer view of the last picture shown (previous paragraph)
                     if not par: continue
                     c0 = par.get('crop') or [0, 0, 1, 1]; c = s['crop']
                     s['src'] = par['src']; s['crop'] = [c0[0] + c[0] * (c0[2] - c0[0]), c0[1] + c[1] * (c0[3] - c0[1]), c0[0] + c[2] * (c0[2] - c0[0]), c0[1] + c[3] * (c0[3] - c0[1])]

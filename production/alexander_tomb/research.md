@@ -48,7 +48,7 @@ Translations are the Loeb editions on LacusCurtius (penelope.uchicago.edu), Jone
 | 24 | Caligula sometimes wore "the breastplate of Alexander the Great, which he had taken from his sarcophagus". | Suetonius, Caligula 52 | V |
 | 25 | Septimius Severus "locked up the tomb of Alexander... in order that no one in future should either view Alexander's body". | Cassius Dio 76.13.2 | V |
 | 26 | The date of Severus's visit to Egypt: AD 199–200. | standard chronology | R |
-| 27 | Caracalla visited the tomb in AD 215 and laid on it his purple cloak, jewelled rings and belt. | Herodian 4.8.9 | **R: the text did not load; check before narration is recorded** |
+| 27 | Caracalla visited the tomb in AD 215 and laid on it his purple cloak, jewelled rings and belt. | Herodian 4.8.9 (18th-century English translation, archive.org: "went to the Tomb of Alexander, where he offer'd up his Purple Robes, and Rings set with Stones of great Price, and whatever else he had about him... and laid them upon the Tomb"; the belt is in the Greek and the Loeb translation) | V (cloak and rings verified; belt per Loeb, not read this session) |
 
 ## The disappearance
 | # | Claim | Source | Status |

@@ -36,7 +36,7 @@ PLAN['06_sema'] = [
  ["D 0.1,0.1,0.9,0.9", "D 0.25,0.15,0.75,0.65 ; at=The Sema, he writes ; q=The Sema also, as it is called, is a part of the royal palaces.|Strabo, Geography 17.1.8 (translated)"],
  ["G s6_tombs", "D 0.0,0.0,0.65,0.8 ; at=with the founder of the city", "D 0.35,0.1,1.0,0.9 ; at=and the kings of his new dynasty"],
  ["D 0.1,0.1,0.9,0.9", "D 0.5,0.0,1.0,0.6 ; at=placed in it the bodies"],
- ["P ref_shallalat3 ; lt=Shallalat Gardens|Alexandria, Egypt"],
+ ["G x_dig_trench", "D 0.2,0.3,0.8,0.9 ; at=That is exactly the date"],
  ["P ref_mausoleum ; lt=The Mausoleum at Halicarnassus|a modern model", "D 0.25,0.0,0.75,0.55 ; at=rising above the royal quarter", "D 0.1,0.3,0.9,1.0 ; at=But that is an informed guess"],
  ["P ref_alex_bust2", "D 0.25,0.05,0.75,0.6 ; at=in a coffin of gold"],
 ]

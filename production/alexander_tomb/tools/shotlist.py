@@ -30,8 +30,9 @@ def zprompt(desc, size, refs, grade, B):
 
 def main():
     B = load_bible(); shots, zreq = [], []
+    last_img = None
     for ch in chapters():
-        last_img = None   # a detail beat may close in on the last picture of the previous paragraph in the same chapter
+        pass   # a detail beat may close in on the last picture of the previous paragraph in the same chapter
         for pi, p in enumerate(ch['paras']):
             for si, s in enumerate(p['shots']):
                 for r in s['refs']:

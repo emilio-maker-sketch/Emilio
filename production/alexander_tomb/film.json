@@ -1,15 +1,18 @@
 {
  "title": [
-  "HELIKE",
-  "The Real Atlantis and the Cities the Sea Swallowed"
+  "THEY STOLE ALEXANDER'S BODY",
+  "The Lost Tomb of Alexander the Great"
  ],
  "end_card": [
-  "HELIKE",
-  "Script, narration and edit: Ancient World Files"
+  "THE LOST TOMB OF ALEXANDER",
+  "Script, narration and edit: Ancient World Files",
+  "Sources: Diodorus, Strabo, Pausanias, Suetonius, Cassius Dio, Herodian, Ammianus Marcellinus, John Chrysostom",
+  "Photographs: Wikimedia Commons (credits in the description and pinned comment)",
+  "Music: Kevin MacLeod (incompetech.com), CC BY 4.0"
  ],
  "engine": 2,
  "style": "doc",
  "card_dur": 5.0,
- "chapter_lead": 1.5,
+ "chapter_lead": 5.0,
  "title_bg": ""
 }

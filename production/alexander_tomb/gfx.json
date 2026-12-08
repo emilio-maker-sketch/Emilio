@@ -1,7 +1,7 @@
 {
  "365": {
   "type": "map",
-  "dur": 11,
+  "dur": 7.5,
   "bounds": [
    12,
    36,
@@ -16,7 +16,7 @@
     "z": 1.0
    },
    {
-    "t": 11.0,
+    "t": 7.5,
     "lon": 24.0,
     "lat": 34.75,
     "z": 1.08
@@ -70,7 +70,7 @@
  },
  "alexandria": {
   "type": "map",
-  "dur": 9,
+  "dur": 12.0,
   "bounds": [
    29.86,
    29.93,
@@ -85,7 +85,7 @@
     "z": 1.0
    },
    {
-    "t": 9.0,
+    "t": 12.0,
     "lon": 29.895,
     "lat": 31.207500000000003,
     "z": 1.08
@@ -122,24 +122,24 @@
  },
  "empire": {
   "type": "map",
-  "dur": 12,
+  "dur": 18.1,
   "bounds": [
+   8,
+   82,
    10,
-   80,
-   12,
-   52
+   56
   ],
   "cam": [
    {
     "t": 0.0,
     "lon": 45.0,
-    "lat": 32.0,
+    "lat": 33.0,
     "z": 1.0
    },
    {
-    "t": 12.0,
+    "t": 18.1,
     "lon": 45.0,
-    "lat": 32.0,
+    "lat": 33.0,
     "z": 1.08
    }
   ],
@@ -156,8 +156,8 @@
     "style": "minor",
     "t": 0.3,
     "off": [
-     50,
-     60
+     60,
+     70
     ]
    },
    {
@@ -297,24 +297,24 @@
  },
  "destinations": {
   "type": "map",
-  "dur": 10,
+  "dur": 22.6,
   "bounds": [
    14,
-   50,
+   52,
    22,
-   47
+   49
   ],
   "cam": [
    {
     "t": 0.0,
-    "lon": 32.0,
-    "lat": 34.5,
+    "lon": 33.0,
+    "lat": 35.5,
     "z": 1.0
    },
    {
-    "t": 10.0,
-    "lon": 32.0,
-    "lat": 34.5,
+    "t": 22.6,
+    "lon": 33.0,
+    "lat": 35.5,
     "z": 1.08
    }
   ],
@@ -329,7 +329,11 @@
     "lon": 44.42,
     "lat": 32.54,
     "style": "major",
-    "t": 0.3
+    "t": 0.3,
+    "off": [
+     -70,
+     -60
+    ]
    },
    {
     "text": "Aegae",
@@ -338,8 +342,8 @@
     "style": "minor",
     "t": 1.0,
     "off": [
-     50,
-     60
+     60,
+     70
     ]
    },
    {
@@ -393,7 +397,7 @@
  },
  "funeral_road": {
   "type": "map",
-  "dur": 11,
+  "dur": 6.4,
   "bounds": [
    27,
    47,
@@ -408,7 +412,7 @@
     "z": 1.0
    },
    {
-    "t": 11.0,
+    "t": 6.4,
     "lon": 37.0,
     "lat": 32.5,
     "z": 1.08
@@ -505,24 +509,24 @@
  },
  "memphis": {
   "type": "map",
-  "dur": 8,
+  "dur": 5.6,
   "bounds": [
    30.4,
    32.0,
    29.3,
-   30.4
+   30.7
   ],
   "cam": [
    {
     "t": 0.0,
     "lon": 31.2,
-    "lat": 29.85,
+    "lat": 30.0,
     "z": 1.0
    },
    {
-    "t": 8.0,
+    "t": 5.6,
     "lon": 31.2,
-    "lat": 29.85,
+    "lat": 30.0,
     "z": 1.08
    }
   ],
@@ -602,7 +606,7 @@
     "t": 1.0,
     "off": [
      -70,
-     60
+     -60
     ]
    },
    {
@@ -630,28 +634,28 @@
   ],
   "basemap": "satellite",
   "note": "Positions approximate",
-  "zmax": 14
+  "zmax": 13
  },
  "claims": {
   "type": "map",
-  "dur": 10,
+  "dur": 4.3,
   "bounds": [
-   6,
-   38,
+   4,
+   40,
    24,
-   49
+   53
   ],
   "cam": [
    {
     "t": 0.0,
     "lon": 22.0,
-    "lat": 36.5,
+    "lat": 38.5,
     "z": 1.0
    },
    {
-    "t": 10.0,
+    "t": 4.3,
     "lon": 22.0,
-    "lat": 36.5,
+    "lat": 38.5,
     "z": 1.08
    }
   ],
@@ -697,8 +701,8 @@
     "style": "minor",
     "t": 2.1,
     "off": [
-     50,
-     60
+     60,
+     70
     ]
    }
   ],
@@ -706,7 +710,7 @@
  },
  "timeline": {
   "type": "chrono",
-  "dur": 18,
+  "dur": 10.0,
   "kicker": "Alexander's body",
   "title": "FROM BABYLON TO OBLIVION",
   "events": [
@@ -749,7 +753,7 @@
  },
  "count64": {
   "type": "counter",
-  "dur": 6,
+  "dur": 5.3,
   "value": 64,
   "fmt": "{n}",
   "kicker": "The funeral carriage",
@@ -839,24 +843,24 @@
  },
  "actium": {
   "type": "map",
-  "dur": 9,
+  "dur": 17.2,
   "bounds": [
-   16,
-   36,
-   28,
-   42
+   15,
+   37,
+   27,
+   45
   ],
   "cam": [
    {
     "t": 0.0,
     "lon": 26.0,
-    "lat": 35.0,
+    "lat": 36.0,
     "z": 1.0
    },
    {
-    "t": 9.0,
+    "t": 17.2,
     "lon": 26.0,
-    "lat": 35.0,
+    "lat": 36.0,
     "z": 1.08
    }
   ],
@@ -873,8 +877,8 @@
     "style": "major",
     "t": 0.3,
     "off": [
-     -40,
-     -50
+     60,
+     70
     ]
    },
    {
@@ -911,7 +915,7 @@
  },
  "alex_hunt": {
   "type": "map",
-  "dur": 9,
+  "dur": 10.5,
   "bounds": [
    29.885,
    29.94,
@@ -926,7 +930,7 @@
     "z": 1.0
    },
    {
-    "t": 9.0,
+    "t": 10.5,
     "lon": 29.9125,
     "lat": 31.2025,
     "z": 1.08
@@ -963,11 +967,11 @@
   ],
   "basemap": "satellite",
   "note": "Positions approximate",
-  "zmax": 14
+  "zmax": 13
  },
  "count41": {
   "type": "counter",
-  "dur": 7,
+  "dur": 21.9,
   "value": 41,
   "fmt": "{n} \u00d7 37 M",
   "kicker": "Shallalat Gardens, November 2026",
@@ -976,7 +980,7 @@
  },
  "sema_dates": {
   "type": "chrono",
-  "dur": 12,
+  "dur": 20.2,
   "kicker": "The evidence so far",
   "title": "WHAT FITS, AND WHAT IS MISSING",
   "events": [
@@ -1002,5 +1006,50 @@
     "fire": true
    }
   ]
+ },
+ "alabaster": {
+  "type": "map",
+  "dur": 17.0,
+  "bounds": [
+   29.885,
+   29.94,
+   31.19,
+   31.215
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 29.9125,
+    "lat": 31.2025,
+    "z": 1.0
+   },
+   {
+    "t": 17.0,
+    "lon": 29.9125,
+    "lat": 31.2025,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "1907",
+   "title": "THE ALABASTER TOMB",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Latin Cemetery",
+    "lon": 29.9229,
+    "lat": 31.2033,
+    "style": "major",
+    "t": 0.4,
+    "off": [
+     70,
+     -60
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Position approximate",
+  "zmax": 13
  }
 }

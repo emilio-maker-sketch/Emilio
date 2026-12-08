@@ -400,11 +400,11 @@
  },
  "g_365": {
   "status": "VERIFIED",
-  "note": "map/graphic: end frame checked at full size, label-box check clean, coordinates from coords.json (verified for Helike, reused)"
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
  },
  "g_alexandria": {
   "status": "VERIFIED",
-  "note": "map/graphic: end frame checked at full size, label-box check clean, coordinates from coords.json (verified for Helike, reused)"
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
  },
  "c_dig": {
   "status": "VERIFIED",
@@ -714,5 +714,241 @@
  "s12_night_city": {
   "status": "REJECTED",
   "note": "invented city standing in for Alexandria"
+ },
+ "ref_alex_istanbul": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_alex_mosaic": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_alex_mosaic2": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_alex_coin": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_ptolemy_coin": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_ptolemy1": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_ishtar": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_babylon": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_siwa_oracle": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_siwa": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_siwa2": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_memphis": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_alex_view": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_shallalat": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_shallalat2": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_pharos": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_library": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_caracalla": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_antony": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_chrysostom": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_mausoleum": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_nectanebo": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_attarine": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_nabi_daniel": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_schliemann": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_champollion": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_clarke": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_amphipolis_lion": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_st_mark_lunette": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_st_marks": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_kom_dikka": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_alabaster_tomb": {
+  "status": "REJECTED",
+  "note": "a 1946 gravestone, not the Alabaster Tomb"
+ },
+ "ref_alex_azara": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_attarine_clarke": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_bonaparte": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_amphipolis2": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_shallalat4": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_alex_bust2": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_alex_bust3": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_nabi_daniel2": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; the crypt beneath the mosque"
+ },
+ "ref_siwa3": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_alex_bust4": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_vergina": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_falaki": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "ref_alex_corniche": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec"
+ },
+ "g_empire": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_destinations": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_funeral_road": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_memphis": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_alex_sites": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_claims": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_timeline": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_count64": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_ptolemy_march": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_actium": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_alex_hunt": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_count41": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_sema_dates": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "g_alabaster": {
+  "status": "VERIFIED",
+  "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
  }
 }

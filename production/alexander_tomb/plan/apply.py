@@ -2,8 +2,10 @@
 import os, re, json, glob, sys
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
 PLAN={}
-for f in sorted(glob.glob('plan/p*.py')):
+for f in sorted(glob.glob('plan/p[0-8].py')):
     ns={}; exec(open(f).read(),ns); PLAN.update(ns['PLAN'])
+ns={}; exec(open('plan/p9_extra.py').read(),ns)
+for (c,p),xs in ns['EXTRA'].items(): PLAN[c][p]=PLAN[c][p]+xs
 GRADE={'00':'gold','01':'night','02':'gold','03':'warm','04':'warm','05':'warm','06':'neutral','07':'gold','07b':'warm','08':'neutral','09':'night','10':'neutral','11':'neutral','12':'dusk'}
 rv=json.load(open('review.json')); errs=[]; used={}
 def path(kind,name):
@@ -22,7 +24,13 @@ for ch,paras in PLAN.items():
         res.append(l)
         if i in pidx:
             k=pidx.index(i); text=l
+            pos=[];last=0
             for shot in paras[k]:
+                m=re.search(r'at=([^;]+)',shot); a=m.group(1).strip() if m else None
+                if a and a in text: last=text.index(a)
+                pos.append(last if a else (last if pos else -1))
+            order=sorted(range(len(paras[k])),key=lambda j:(pos[j],j))
+            for shot in [paras[k][j] for j in order]:
                 parts=[x.strip() for x in shot.split(' ; ')]
                 kind,_,name=parts[0].partition(' '); opts=dict(p.split('=',1) for p in parts[1:])
                 at=opts.get('at')

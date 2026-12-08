@@ -1,0 +1,21 @@
+# extra closer views to break long holds (appended; apply.py orders shots by their anchor in the narration)
+EXTRA = {
+ ('01_babylon',0): ["G b_babylon_night ; at=Alexander of Macedon lay dying"],
+ ('01_babylon',8): ["D 0.0,0.2,0.6,0.9 ; at=welcomed him as a liberator", "D 0.4,0.1,1.0,0.8 ; at=He was accepted as their pharaoh"],
+ ('03_hijack',4): ["D 0.3,0.3,0.9,0.9 ; at=and decided not to send it"],
+ ('05_memphis',3): ["D 0.0,0.3,0.6,0.9 ; at=the home of the pharaohs"],
+ ('06_sema',3): ["D 0.2,0.4,0.8,1.0 ; at=built a new mausoleum"],
+ ('06_sema',4): ["D 0.0,0.0,0.6,0.6 ; at=Which is why the discovery"],
+ ('06_sema',5): ["D 0.1,0.45,0.9,1.0 ; at=No drawing of it survives"],
+ ('07_gold',0): ["D 0.25,0.0,0.85,0.6 ; at=In that time it grew rich"],
+ ('07b_cleopatra',0): ["D 0.3,0.1,0.7,0.5 ; at=Cleopatra the Seventh came"],
+ ('08_romans',0): ["D 0.3,0.1,0.7,0.5 ; at=chasing his enemy"],
+ ('09_sealed',1): ["D 0.0,0.3,0.6,0.9 ; at=Cassius Dio, who knew him"],
+ ('09_sealed',7): ["D 0.0,0.0,0.6,0.6 ; at=Around the year 272", "D 0.2,0.2,0.8,0.8 ; at=The quarter where the Sema"],
+ ('10_hunters',7): ["D 0.3,0.25,0.7,0.65 ; at=for a biography of Julius Caesar"],
+ ('10_hunters',9): ["D 0.2,0.3,0.8,0.9 ; at=It has never been proved"],
+ ('10_hunters',10): ["D 0.3,0.0,0.9,0.6 ; at=He never found it"],
+ ('10_hunters',11): ["D 0.2,0.4,0.8,1.0 ; at=Experts who went to see it", "D 0.2,0.1,0.8,0.6 ; at=It was not"],
+ ('11_shallalat',1): ["D 0.0,0.3,0.6,0.9 ; at=metre by metre"],
+ ('11_shallalat',6): ["D 0.1,0.3,0.6,0.9 ; at=They called this", "D 0.5,0.2,1.0,0.8 ; at=They did not mention"],
+}
