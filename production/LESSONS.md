@@ -1,6 +1,20 @@
 # Lessons log (read before every film; newest first)
 
-## Helike (Dec 2026, in production)
+## Alexander's Tomb (Dec 2026)
+- **Pass 4 catches what QC tools miss.** `qc.py` and `placecheck.py` were clean, but the frame sheets showed:
+  - closer views ("D" crops) framed on empty or black sky (02 carriage sunset, 06 Sema, 12 corniche);
+  - one chapter (11) built almost entirely from crops of one photo, which final_check flagged as a freeze.
+
+  Before rendering, check every "D" crop against its source picture. Never chain more than three crops of one photo.
+- **Detail crops on AI stills:** place them on the subject (carriage, mules, people), never on the top half of a sunset or night sky.
+- **Partial re-renders:** `tools/splitparts.py` trims unchanged chapters frame-exactly out of the previous full render. Use it to re-render only the chapters that changed. Do not delete `build/parts` before the final render is accepted.
+- **Before starting a long background render,** finish the whole Pass 4 review and collect every fix, so it only renders once.
+- **Higgsfield split:** 132 stills (15.84 credits) plus 14 Hailuo clips (84 credits) made a 100-credit film. Clips go in the opening and at the key moments; stills and Commons photos cover the rest.
+- **Opening:** the first 3 minutes have 41 shots (median 3.9 s), against 6.1 s for the whole film. Front-load the clips and maps.
+- **Chapter numbering:** a sub-chapter file (07b) printed "CHAPTER 7B" on its card. Number chapters in the script, not from file names.
+- **Git:** never commit `build/audio` wavs (1.4 GB push failure). Ignore build scratch per film from the start.
+
+## Helike (Dec 2026)
 - **Commons search:**
   - Multi-word queries often return nothing or junk ("Helike" matches the plant Heracleum).
   - Run several rounds: specific, then broad, then exhibition or museum names.

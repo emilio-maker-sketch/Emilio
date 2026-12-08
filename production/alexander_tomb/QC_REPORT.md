@@ -1,13 +1,14 @@
 # Scene-by-scene QC report
 
-Runtime 40.3 min · 360 shots · 264/360 cuts on a sentence boundary · 0 shots failing
+Runtime 40.3 min · 365 shots · 268/365 cuts on a sentence boundary · 0 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
-| 00:00–00:08 | 00-00-0 | Under a public garden in the middle of Alexandria, an archaeologist ha | photo: ref_shallalat | pass | pass | pass | pass | Approved |
-| 00:08–00:14 | 00-00-1 | In November 2026, her team reached the foundations of an enormous buil | footage: c_dig | pass | pass | pass | pass | Approved |
-| 00:14–00:21 | 00-00-2 | Massive limestone blocks, laid in a square about forty metres across,  | still: x_blocks_cu | pass | pass | pass | pass | Approved |
-| 00:21–00:25 | 00-00-3 | And running away beneath it, a tunnel. | footage: c_tunnel | pass | pass | pass | pass | Approved |
+| 00:00–00:03 | 00-00-0 | Under a public garden in the middle of Alexandria, an archaeologist ha | photo: ref_shallalat | pass | pass | pass | pass | Approved |
+| 00:03–00:08 | 00-00-1 | Under a public garden in the middle of Alexandria, an archaeologist ha | detail: closer view | pass | pass | pass | pass | Approved |
+| 00:08–00:14 | 00-00-2 | In November 2026, her team reached the foundations of an enormous buil | footage: c_dig | pass | pass | pass | pass | Approved |
+| 00:14–00:21 | 00-00-3 | Massive limestone blocks, laid in a square about forty metres across,  | still: x_blocks_cu | pass | pass | pass | pass | Approved |
+| 00:21–00:25 | 00-00-4 | And running away beneath it, a tunnel. | footage: c_tunnel | pass | pass | pass | pass | Approved |
 | 00:25–00:29 | 00-01-0 | She believes it is the tomb of Alexander the Great. | photo: ref_alex_istanbul | pass | pass | pass | pass | Approved |
 | 00:29–00:33 | 00-01-1 | Egypt's own experts are more careful. | detail: closer view | pass | pass | pass | pass | Approved |
 | 00:33–00:36 | 00-01-2 | They call it a possible royal tomb, and nothing more. | detail: closer view | pass | pass | pass | pass | Approved |
@@ -332,24 +333,28 @@ Runtime 40.3 min · 360 shots · 264/360 cuts on a sentence boundary · 0 shots 
 | 35:22–35:30 | 11-01-2 | For about twenty years, a Greek team led by the archaeologist Calliope | detail: closer view | pass | pass | pass | pass | Approved |
 | 35:30–35:38 | 11-01-3 | For about twenty years, a Greek team led by the archaeologist Calliope | detail: closer view | pass | pass | pass | pass | Approved |
 | 35:38–35:50 | 11-02-0 | Digging in Alexandria is one of the hardest jobs in archaeology. | still: s11_pumps | pass | pass | pass | pass | Approved |
-| 35:50–36:03 | 11-02-1 | Groundwater fills the trenches almost as soon as they are opened, and  | detail: closer view | pass | pass | pass | pass | Approved |
-| 36:03–36:12 | 11-02-2 | Since the 1990s, divers in Alexandria's Eastern Harbour have mapped su | still: s_alex_divers | pass | pass | pass | pass | Approved |
-| 36:12–36:19 | 11-02-3 | Since the 1990s, divers in Alexandria's Eastern Harbour have mapped su | detail: closer view | pass | pass | pass | pass | Approved |
+| 35:50–35:55 | 11-02-1 | Groundwater fills the trenches almost as soon as they are opened, and  | detail: closer view | pass | pass | pass | pass | Approved |
+| 35:55–36:03 | 11-02-2 | Groundwater fills the trenches almost as soon as they are opened, and  | detail: closer view | pass | pass | pass | pass | Approved |
+| 36:03–36:12 | 11-02-3 | Since the 1990s, divers in Alexandria's Eastern Harbour have mapped su | still: s_alex_divers | pass | pass | pass | pass | Approved |
+| 36:12–36:19 | 11-02-4 | Since the 1990s, divers in Alexandria's Eastern Harbour have mapped su | detail: closer view | pass | pass | pass | pass | Approved |
 | 36:19–36:30 | 11-03-0 | So when a team finds a large building from the right century, in the r | detail: closer view | pass | pass | pass | pass | Approved |
 | 36:30–36:51 | 11-04-0 | In November 2026, Egypt's Ministry of Tourism and Antiquities announce | footage: count41 | pass | pass | pass | pass | Approved |
 | 36:51–36:55 | 11-04-1 | And a tunnel ran north beneath it. | still: x_tunnel | pass | pass | pass | pass | Approved |
 | 36:55–37:15 | 11-05-0 | In the foundations was a deposit of coins and pottery, the kind of off | footage: sema_dates | pass | pass | pass | pass | Approved |
 | 37:15–37:19 | 11-06-0 | A committee of Egyptian experts inspected the site. | photo: ref_alex_view | pass | pass | pass | pass | Approved |
 | 37:19–37:30 | 11-06-1 | Their conclusion was careful. | detail: closer view | pass | pass | pass | pass | Approved |
-| 37:30–37:31 | 11-06-2 | They called this a preliminary hypothesis. | detail: closer view | pass | pass | pass | pass | Approved |
-| 37:31–37:33 | 11-06-3 | They called this a preliminary hypothesis. | detail: closer view | pass | pass | pass | pass | Approved |
-| 37:33–37:37 | 11-06-4 | They did not mention Alexander at all. | detail: closer view | pass | pass | pass | pass | Approved |
+| 37:30–37:37 | 11-06-2 | They called this a preliminary hypothesis. | detail: closer view | pass | pass | pass | pass | Approved |
 | 37:37–37:45 | 11-07-0 | The excavation's director goes further. | detail: closer view | pass | pass | pass | pass | Approved |
-| 37:45–37:53 | 11-08-0 | It may be. | detail: closer view | pass | pass | pass | pass | Approved |
-| 37:53–38:05 | 11-08-1 | But so far, there is no body. | detail: closer view | pass | pass | pass | pass | Approved |
-| 38:05–38:17 | 11-09-0 | What would it take to be sure? | detail: closer view | pass | pass | pass | pass | Approved |
-| 38:17–38:26 | 11-09-1 | Without them, the building under the garden could be the Sema, or the  | detail: closer view | pass | pass | pass | pass | Approved |
-| 38:26–38:32 | 11-10-0 | After two thousand three hundred years, that is where the search stand | detail: closer view | pass | pass | pass | pass | Approved |
+| 37:45–37:47 | 11-08-0 | It may be. | detail: closer view | pass | pass | pass | pass | Approved |
+| 37:47–37:48 | 11-08-1 | The date fits. | photo: ref_p4_coin | pass | pass | pass | pass | Approved |
+| 37:48–37:50 | 11-08-2 | The place fits. | footage: alex_sites2 | pass | pass | pass | pass | Approved |
+| 37:50–37:53 | 11-08-3 | The size fits a great royal monument. | photo: ref_mausoleum2 | pass | pass | pass | pass | Approved |
+| 37:53–37:59 | 11-08-4 | But so far, there is no body. | photo: ref_kom_theatre | pass | pass | pass | pass | Approved |
+| 37:59–38:05 | 11-08-5 | And the full evidence has not yet been published for other archaeologi | detail: closer view | pass | pass | pass | pass | Approved |
+| 38:05–38:09 | 11-09-0 | What would it take to be sure? | detail: closer view | pass | pass | pass | pass | Approved |
+| 38:09–38:17 | 11-09-1 | So would fragments of a coffin, or of the glass that Strabo described, | detail: closer view | pass | pass | pass | pass | Approved |
+| 38:17–38:26 | 11-09-2 | Without them, the building under the garden could be the Sema, or the  | detail: closer view | pass | pass | pass | pass | Approved |
+| 38:26–38:32 | 11-10-0 | After two thousand three hundred years, that is where the search stand | photo: ref_harbour_sunset | pass | pass | pass | pass | Approved |
 | 38:37–38:45 | 12-00-0 |  | photo: ref_alex_bust3 | pass | pass | pass | pass | Approved |
 | 38:45–38:52 | 12-01-0 | Perhaps his body was destroyed when the royal quarter was burned in th | detail: closer view | pass | pass | pass | pass | Approved |
 | 38:52–38:59 | 12-01-1 | Perhaps it was lost to the wave of 365, or broken up when the old shri | still: s_365_recede | pass | pass | pass | pass | Approved |

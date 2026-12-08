@@ -37,6 +37,7 @@ Fill in `production/PREPRO_TEMPLATE.md` as `production/<film>/PREPRO.md`:
 ## Stage 1b: pacing budget (before any generation)
 - Count the shot lines against the target of about 8–9 shots per minute of film. Run `tools/shotlist.py`, then `edit.py plan`, then `tools/paceview.py <chapters>`.
 - Add shots until no still is held longer than 8 s without a closer view.
+- Check every closer view ("D x0,y0,x1,y1") against its source picture before rendering: it must frame the subject, never empty or black sky. Never chain more than three closer views of one photo (final_check reads it as a freeze).
 - Spend credits only after the count is right. Remember that about 40% of Soul Cinema stills fail review.
 
 ## Stage 2: assets

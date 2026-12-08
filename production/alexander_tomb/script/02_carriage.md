@@ -19,11 +19,11 @@ First, a coffin of hammered gold, made to fit the body. The space around the bod
 Then the carriage itself. Its roof was a vault of gold, covered in overlapping scales set with precious stones. At each corner stood a golden figure of Victory, holding a trophy. The vault rested on a colonnade of gold, with Ionic capitals. Between the columns hung a golden net, made of cords as thick as a finger, and from it hung four long painted panels. On the first, Alexander sat in a chariot, holding a sceptre, surrounded by his guards. Along the edges hung tassels with large bells, so that anyone approaching could hear it from far away.
 > WS | slow push | still | gold | | c_carriage_wide {src: build/gen/c_carriage_wide.png}
 > CU | slow push | detail | gold | | crop=0.3,0.0,0.75,0.4 · closer view {at: covered in overlapping scales}
-> CU | slow push | detail | gold | | crop=0.55,0.0,0.95,0.45 · closer view {at: At each corner}
+> CU | slow push | detail | gold | | crop=0.5,0.05,0.9,0.5 · closer view {at: At each corner}
 > CU | slow push | detail | gold | | crop=0.1,0.25,0.6,0.85 · closer view {at: The vault rested}
 > CU | slow push | detail | gold | | crop=0.35,0.2,0.85,0.75 · closer view {at: Between the columns}
 > CU | slow push | detail | gold | | crop=0.45,0.05,0.95,0.6 · closer view {at: On the first, Alexander sat}
-> CU | slow push | detail | gold | | crop=0.6,0.3,1.0,0.8 · closer view {at: Along the edges}
+> CU | slow push | detail | gold | | crop=0.1,0.3,0.6,0.85 · closer view {at: Along the edges}
 
 It was, in effect, a golden temple on wheels.
 > CU | slow push | detail | gold | | crop=0.05,0.05,0.95,0.95 · closer view
@@ -53,8 +53,8 @@ Imagine the sound of it coming over the plain. The bells of sixty-four mules, ri
 > CU | slow push | detail | gold | | crop=0.3,0.6,0.7,0.9 · closer view {at: The soldiers marching}
 
 Sometime around the year 321 before Christ, the procession finally left Babylon. It headed north-west along the Euphrates, towards Syria.
-> CU | slow push | detail | gold | | crop=0.2,0.2,0.8,0.8 · closer view
-> CU | slow push | detail | gold | | crop=0.1,0.1,0.9,0.9 · closer view {at: It headed north-west}
+> CU | slow push | detail | gold | | crop=0.0,0.5,0.7,1.0 · closer view
+> CU | slow push | detail | gold | | crop=0.3,0.55,1.0,1.0 · closer view {at: It headed north-west}
 
 But somewhere on that road, the funeral turned into a robbery.
-> CU | slow push | detail | gold | | crop=0.3,0.3,0.7,0.7 · closer view
+> CU | slow push | detail | gold | | crop=0.2,0.55,0.8,1.0 · closer view

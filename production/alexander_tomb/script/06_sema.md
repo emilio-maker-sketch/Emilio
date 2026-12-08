@@ -21,7 +21,7 @@ And it seems the tomb was rebuilt at least once. A later Greek writer named Zeno
 Ptolemy the Fourth reigned at the end of the third century before Christ. That is exactly the date given by the coins buried in the foundations of the building found under the garden in 2026. Which is why the discovery caused such excitement.
 > WS | slow push | still | neutral | | x_dig_trench {src: build/gen/x_dig_trench.png}
 > CU | slow push | detail | neutral | | crop=0.2,0.3,0.8,0.9 · closer view {at: That is exactly the date}
-> CU | slow push | detail | neutral | | crop=0.0,0.0,0.6,0.6 · closer view {at: Which is why the discovery}
+> CU | slow push | detail | neutral | | crop=0.2,0.35,0.8,0.95 · closer view {at: Which is why the discovery}
 
 What did the Sema look like? No ancient writer describes the building itself. No drawing of it survives. Historians have imagined a great stepped monument, perhaps something like the famous tomb of Mausolus at Halicarnassus, rising above the royal quarter. But that is an informed guess, not a fact.
 > MS | slow push | photo | neutral | | ref_mausoleum {src: build/photos/ref_mausoleum.jpg} {LT: The Mausoleum at Halicarnassus|a modern model}

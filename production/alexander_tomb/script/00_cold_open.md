@@ -2,6 +2,7 @@
 
 Under a public garden in the middle of Alexandria, an archaeologist has spent almost twenty years digging for one man. In November 2026, her team reached the foundations of an enormous building. Massive limestone blocks, laid in a square about forty metres across, sealed inside a wall. And running away beneath it, a tunnel.
 > MS | slow push | photo | neutral | | ref_shallalat {src: build/photos/ref_shallalat.jpg} {LT: Shallalat Gardens|Alexandria, Egypt}
+> CU | slow push | detail | gold | | crop=0.35,0.2,0.85,0.75 · closer view {at: an archaeologist has spent}
 > WS | static | vid | gold | | c_dig {src: build/motion/c_dig.mp4} {at: In November 2026} {STAMP: ALEXANDRIA|NOVEMBER 2026}
 > WS | slow push | still | gold | | x_blocks_cu {src: build/gen/x_blocks_cu.png} {at: Massive limestone blocks}
 > WS | static | vid | gold | | c_tunnel {src: build/motion/c_tunnel.mp4} {at: And running away beneath it}
@@ -10,7 +11,7 @@ She believes it is the tomb of Alexander the Great. Egypt's own experts are more
 > MS | slow push | photo | neutral | | ref_alex_istanbul {src: build/photos/ref_alex_istanbul.jpg}
 > CU | slow push | detail | gold | | crop=0.28,0.1,0.72,0.6 · closer view {at: Egypt's own experts}
 > CU | slow push | detail | gold | | crop=0.1,0.05,0.9,0.95 · closer view {at: a possible royal tomb}
-> MS | slow push | photo | neutral | | ref_kom_dikka {src: build/photos/ref_kom_dikka.jpg} {at: Because Alexander's tomb}
+> MS | slow push | photo | neutral | | ref_kom_dikka {src: build/photos/ref_kom_dikka.jpg} {at: Because Alexander's tomb} {LT: Alexandria|Egypt, today}
 > CU | slow push | detail | gold | | crop=0.2,0.2,0.8,0.8 · closer view {at: stranger than any legend}
 
 When Alexander died, his body did not go quietly to its grave. It was sealed in a coffin of hammered gold, packed in spices, and placed inside a golden temple on wheels, pulled by sixty-four mules wearing golden bells. Whole cities came out to watch it pass.

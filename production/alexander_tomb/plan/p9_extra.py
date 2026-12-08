@@ -5,7 +5,7 @@ EXTRA = {
  ('03_hijack',4): ["D 0.3,0.3,0.9,0.9 ; at=and decided not to send it"],
  ('05_memphis',3): ["D 0.0,0.3,0.6,0.9 ; at=the home of the pharaohs"],
  ('06_sema',3): ["D 0.2,0.4,0.8,1.0 ; at=built a new mausoleum"],
- ('06_sema',4): ["D 0.0,0.0,0.6,0.6 ; at=Which is why the discovery"],
+ ('06_sema',4): ["D 0.2,0.35,0.8,0.95 ; at=Which is why the discovery"],
  ('06_sema',5): ["D 0.1,0.45,0.9,1.0 ; at=No drawing of it survives"],
  ('07_gold',0): ["D 0.25,0.0,0.85,0.6 ; at=In that time it grew rich"],
  ('07b_cleopatra',0): ["D 0.3,0.1,0.7,0.5 ; at=Cleopatra the Seventh came"],
@@ -17,5 +17,4 @@ EXTRA = {
  ('10_hunters',10): ["D 0.0,0.2,0.6,0.8 ; at=spent decades", "D 0.3,0.0,0.9,0.6 ; at=He never found it"],
  ('10_hunters',11): ["D 0.2,0.4,0.8,1.0 ; at=Experts who went to see it", "D 0.2,0.1,0.8,0.6 ; at=It was not"],
  ('11_shallalat',1): ["D 0.0,0.3,0.6,0.9 ; at=metre by metre"],
- ('11_shallalat',6): ["D 0.2,0.2,0.8,0.8 ; at=Their conclusion was careful", "D 0.1,0.3,0.6,0.9 ; at=They called this", "D 0.5,0.2,1.0,0.8 ; at=They did not mention"],
-}
+ }

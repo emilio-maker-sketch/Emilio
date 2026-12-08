@@ -16,8 +16,8 @@ It is easy to understand why. Every Roman general of that age measured himself a
 
 Eighteen years later, in the year 30 before Christ, another Roman came. Octavian, the young heir of Caesar, had just defeated Mark Antony and Cleopatra. Both of them were dead. Egypt was now his. Soon he would take the name by which history knows him: Augustus.
 > WS | slow push | still | neutral | | s8_augustus_crown {src: build/gen/s8_augustus_crown.png} {crop: 0.1,0.0,0.7,0.9}
-> CU | slow push | detail | neutral | | crop=0.6,0.3,1.0,0.95 · closer view {at: Both of them were dead}
-> CU | slow push | detail | neutral | | crop=0.15,0.1,0.55,0.7 · closer view {at: Soon he would take}
+> CU | slow push | detail | neutral | | crop=0.35,0.2,1.0,0.95 · closer view {at: Both of them were dead}
+> CU | slow push | detail | neutral | | crop=0.0,0.0,0.7,0.8 · closer view {at: Soon he would take}
 
 Augustus had the coffin and the body of Alexander brought out of the shrine so that he could look at them. The historian Suetonius tells us what he did next. He placed a golden crown on the body, and scattered it with flowers.
 > CU | slow push | detail | neutral | | crop=0.3,0.15,0.95,0.9 · closer view
