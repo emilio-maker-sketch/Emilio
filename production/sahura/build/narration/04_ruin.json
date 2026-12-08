@@ -1,0 +1,150 @@
+{
+ "id": "04_ruin",
+ "title": "CHAPTER 4: A RUIN IN THE SAND",
+ "paras": [
+  {
+   "wav": "build/narration/04_ruin/00.wav",
+   "dur": 4.117,
+   "sentences": [
+    {
+     "text": "The pyramids of the Fifth Dynasty were not built like Khufu's.",
+     "start": 0.0,
+     "end": 4.117
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_ruin/01.wav",
+   "dur": 11.788,
+   "sentences": [
+    {
+     "text": "The Great Pyramid is made of huge, carefully fitted blocks right through.",
+     "start": 0.0,
+     "end": 4.464
+    },
+    {
+     "text": "The later pyramids at Abusir had cores of smaller, rougher stone, held together by their casing.",
+     "start": 4.844,
+     "end": 11.788
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_ruin/02.wav",
+   "dur": 4.525,
+   "sentences": [
+    {
+     "text": "Once the fine outer casing was stripped away, the core began to crumble.",
+     "start": 0.0,
+     "end": 4.525
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_ruin/03.wav",
+   "dur": 11.965,
+   "sentences": [
+    {
+     "text": "And it was stripped away.",
+     "start": 0.0,
+     "end": 1.398
+    },
+    {
+     "text": "Over the centuries, the beautiful limestone of the pyramids was a quarry for anyone who needed building stone.",
+     "start": 1.778,
+     "end": 8.907
+    },
+    {
+     "text": "The reliefs were broken up or carried off.",
+     "start": 9.287,
+     "end": 11.965
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_ruin/04.wav",
+   "dur": 4.38,
+   "sentences": [
+    {
+     "text": "But the story of Sahura's temple did not end with the Old Kingdom.",
+     "start": 0.0,
+     "end": 4.38
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_ruin/05.wav",
+   "dur": 28.248,
+   "sentences": [
+    {
+     "text": "More than a thousand years after his death, in the New Kingdom, Egyptians were still coming to his mortuary temple.",
+     "start": 0.0,
+     "end": 7.33
+    },
+    {
+     "text": "But now they came to worship a goddess there: Sekhmet, the lioness, goddess of war and healing.",
+     "start": 7.71,
+     "end": 14.041
+    },
+    {
+     "text": "A cult of the goddess grew up inside the old temple, known as the Sekhmet of Sahura.",
+     "start": 14.421,
+     "end": 20.487
+    },
+    {
+     "text": "Visitors left inscriptions and offerings in the ruined halls of a king who had died a thousand years before them.",
+     "start": 20.867,
+     "end": 28.248
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_ruin/06.wav",
+   "dur": 8.263,
+   "sentences": [
+    {
+     "text": "Thieves broke into the burial rooms in ancient times.",
+     "start": 0.0,
+     "end": 3.415
+    },
+    {
+     "text": "Whatever treasures Sahura was buried with were taken long ago.",
+     "start": 3.795,
+     "end": 8.263
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_ruin/07.wav",
+   "dur": 12.716,
+   "sentences": [
+    {
+     "text": "By the time European travellers arrived, Sahura's pyramid was a rough mound of stone and sand.",
+     "start": 0.0,
+     "end": 6.699
+    },
+    {
+     "text": "Its passages were blocked, and parts of the inner rooms had collapsed under the weight above them.",
+     "start": 7.079,
+     "end": 12.716
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_ruin/08.wav",
+   "dur": 11.242,
+   "sentences": [
+    {
+     "text": "Somewhere in the dark at its heart, among the fallen blocks, lay the remains of the king's coffin.",
+     "start": 0.0,
+     "end": 5.816
+    },
+    {
+     "text": "And for the next two centuries, everyone who went inside would make the same mistake.",
+     "start": 6.196,
+     "end": 11.242
+    }
+   ]
+  }
+ ]
+}

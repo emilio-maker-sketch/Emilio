@@ -1,0 +1,280 @@
+{
+ "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0",
+ "cues": [
+  {
+   "file": "Score L1 - Cold open.mp3",
+   "start": 0,
+   "end": 106.53,
+   "gain": 0.5,
+   "fade_in": 1.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L3 - Dread.mp3",
+   "start": 101.53,
+   "end": 170.29,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Anguish.mp3",
+   "start": 167.79,
+   "end": 297.53,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Echoes of Time v2.mp3",
+   "start": 292.53,
+   "end": 401.63,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Dreams Become Real.mp3",
+   "start": 399.13,
+   "end": 598.57,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Lost Frontier.mp3",
+   "start": 596.07,
+   "end": 728.41,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Dark Times.mp3",
+   "start": 725.91,
+   "end": 841.38,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 5 - Rest.mp3",
+   "start": 836.38,
+   "end": 873.24,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Eternal Hope.mp3",
+   "start": 870.74,
+   "end": 1013.7,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 6 - Air.mp3",
+   "start": 1011.2,
+   "end": 1145.34,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 2 - Turn.mp3",
+   "start": 1142.84,
+   "end": 1270.45,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Bittersweet.mp3",
+   "start": 1267.95,
+   "end": 1403.24,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Unwritten Return.mp3",
+   "start": 1400.74,
+   "end": 1505.03,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note One.mp3",
+   "start": 1500.03,
+   "end": 1588.31,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Lightless Dawn.mp3",
+   "start": 1585.81,
+   "end": 1710.63,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L3 - Dread.mp3",
+   "start": 1705.63,
+   "end": 1769.68,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Two.mp3",
+   "start": 1764.68,
+   "end": 1799.2,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 1 - A Beginning.mp3",
+   "start": 1796.7,
+   "end": 1984.74,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Three.mp3",
+   "start": 1979.74,
+   "end": 2098.45,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L2 - Revelation.mp3",
+   "start": 2095.95,
+   "end": 2315.48,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Four.mp3",
+   "start": 2312.98,
+   "end": 2357.65,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L4 - Finale.mp3",
+   "start": 2352.65,
+   "end": 2418.41,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  }
+ ],
+ "sfx": [
+  {
+   "file": "bells.wav",
+   "start": 59.51,
+   "gain": 0.3
+  },
+  {
+   "file": "march.wav",
+   "start": 67.07,
+   "gain": 0.18,
+   "end": 69.57
+  },
+  {
+   "file": "waves.wav",
+   "start": 79.69,
+   "gain": 0.22,
+   "end": 82.19
+  },
+  {
+   "file": "stone.wav",
+   "start": 103.36,
+   "gain": 0.55
+  },
+  {
+   "file": "thud.wav",
+   "start": 110.2,
+   "gain": 0.5
+  },
+  {
+   "file": "fire.wav",
+   "start": 1700.3,
+   "gain": 0.22,
+   "end": 1703.3
+  },
+  {
+   "file": "impact.wav",
+   "start": 1730.42,
+   "gain": 0.45
+  },
+  {
+   "file": "waves.wav",
+   "start": 1730.02,
+   "gain": 0.3,
+   "end": 1733.02
+  },
+  {
+   "file": "dig.wav",
+   "start": 2020.65,
+   "gain": 0.25,
+   "end": 2022.65
+  },
+  {
+   "file": "dig.wav",
+   "start": 2028.5,
+   "gain": 0.25,
+   "end": 2030.5
+  },
+  {
+   "file": "dig.wav",
+   "start": 2035.09,
+   "gain": 0.25,
+   "end": 2037.09
+  },
+  {
+   "file": "dig.wav",
+   "start": 2036.69,
+   "gain": 0.25,
+   "end": 2038.69
+  }
+ ],
+ "ducks": [
+  [
+   103.26,
+   104.96,
+   0.0
+  ]
+ ]
+}

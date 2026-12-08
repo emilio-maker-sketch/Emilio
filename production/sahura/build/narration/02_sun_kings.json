@@ -1,0 +1,133 @@
+{
+ "id": "02_sun_kings",
+ "title": "CHAPTER 2: THE KINGS OF THE SUN",
+ "paras": [
+  {
+   "wav": "build/narration/02_sun_kings/00.wav",
+   "dur": 5.5,
+   "sentences": [
+    {
+     "text": "To understand Sahura, you have to understand what changed in Egypt in his time.",
+     "start": 0.0,
+     "end": 5.5
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_sun_kings/01.wav",
+   "dur": 9.796,
+   "sentences": [
+    {
+     "text": "The kings of the Fifth Dynasty were devoted to the sun god, Ra.",
+     "start": 0.0,
+     "end": 4.454
+    },
+    {
+     "text": "Ra had always been important, but now he stood at the centre of royal religion.",
+     "start": 4.834,
+     "end": 9.796
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_sun_kings/02.wav",
+   "dur": 17.94,
+   "sentences": [
+    {
+     "text": "You can see it in their names.",
+     "start": 0.0,
+     "end": 1.979
+    },
+    {
+     "text": "Sahura's own name means, roughly, \"he who is close to Ra\".",
+     "start": 2.359,
+     "end": 6.393
+    },
+    {
+     "text": "His successors were called Neferirkara, Shepseskara, Raneferef, Nyuserra.",
+     "start": 6.773,
+     "end": 12.706
+    },
+    {
+     "text": "Again and again, the name of the sun god is part of the name of the king.",
+     "start": 13.086,
+     "end": 17.94
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_sun_kings/03.wav",
+   "dur": 20.579,
+   "sentences": [
+    {
+     "text": "And these kings built something new.",
+     "start": 0.0,
+     "end": 2.269
+    },
+    {
+     "text": "Alongside their pyramids, several of them built sun temples: open courts in the desert, with a great stone obelisk-like monument at their centre, raised towards the sky.",
+     "start": 2.649,
+     "end": 14.496
+    },
+    {
+     "text": "Userkaf, the founder of the dynasty, built the first of them, close to Abusir.",
+     "start": 14.876,
+     "end": 20.579
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_sun_kings/04.wav",
+   "dur": 9.969,
+   "sentences": [
+    {
+     "text": "The king was now presented as the son of Ra, ruling on earth on the sun's behalf, and after death joining the sun on its journey across the sky.",
+     "start": 0.0,
+     "end": 9.969
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_sun_kings/05.wav",
+   "dur": 19.57,
+   "sentences": [
+    {
+     "text": "This was a different kind of kingship from the age of Khufu.",
+     "start": 0.0,
+     "end": 3.515
+    },
+    {
+     "text": "The pyramids became smaller.",
+     "start": 3.895,
+     "end": 5.984
+    },
+    {
+     "text": "But the temples beside them became larger, richer and more lavishly decorated.",
+     "start": 6.364,
+     "end": 11.672
+    },
+    {
+     "text": "More of the kingdom's wealth went into offerings, priests and estates that would keep the king's cult alive for generations.",
+     "start": 12.052,
+     "end": 19.57
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_sun_kings/06.wav",
+   "dur": 10.028,
+   "sentences": [
+    {
+     "text": "Sahura's complex at Abusir was one of the first great examples of this new style.",
+     "start": 0.0,
+     "end": 6.102
+    },
+    {
+     "text": "And it would set the pattern for the kings who came after him.",
+     "start": 6.482,
+     "end": 10.028
+    }
+   ]
+  }
+ ]
+}

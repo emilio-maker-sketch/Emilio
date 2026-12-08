@@ -1,0 +1,203 @@
+{
+ "id": "05_explorers",
+ "title": "CHAPTER 5: THE EXPLORERS",
+ "paras": [
+  {
+   "wav": "build/narration/05_explorers/00.wav",
+   "dur": 6.741,
+   "sentences": [
+    {
+     "text": "In the eighteen-thirties, a British engineer named John Shae Perring was surveying the pyramids of Egypt.",
+     "start": 0.0,
+     "end": 6.741
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/01.wav",
+   "dur": 22.273,
+   "sentences": [
+    {
+     "text": "Perring worked with Colonel Richard Howard Vyse, a British officer who spent huge sums exploring the pyramids at Giza.",
+     "start": 0.0,
+     "end": 7.965
+    },
+    {
+     "text": "Together they blasted and dug their way into monuments that had been sealed for millennia.",
+     "start": 8.345,
+     "end": 13.791
+    },
+    {
+     "text": "Perring was the surveyor, the man with the measuring tape and the notebook, and his careful plans of the pyramids are still used today.",
+     "start": 14.171,
+     "end": 22.273
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/02.wav",
+   "dur": 6.23,
+   "sentences": [
+    {
+     "text": "After Giza, Perring went on to the other pyramid fields to the south, including Abusir.",
+     "start": 0.0,
+     "end": 6.23
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/03.wav",
+   "dur": 10.466,
+   "sentences": [
+    {
+     "text": "Perring worked his way into the pyramids at Abusir, clearing their entrances.",
+     "start": 0.0,
+     "end": 4.839
+    },
+    {
+     "text": "In Sahura's pyramid, he followed the passage down into the heart of the monument.",
+     "start": 5.219,
+     "end": 10.466
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/04.wav",
+   "dur": 12.87,
+   "sentences": [
+    {
+     "text": "The inner rooms were in ruins.",
+     "start": 0.0,
+     "end": 2.033
+    },
+    {
+     "text": "The roof had collapsed.",
+     "start": 2.413,
+     "end": 3.875
+    },
+    {
+     "text": "But in one chamber, Perring found pieces of black basalt, the hard dark stone from which royal sarcophagi were sometimes carved.",
+     "start": 4.255,
+     "end": 12.87
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/05.wav",
+   "dur": 8.632,
+   "sentences": [
+    {
+     "text": "To Perring, it seemed obvious.",
+     "start": 0.0,
+     "end": 2.047
+    },
+    {
+     "text": "The basalt was the king's coffin.",
+     "start": 2.427,
+     "end": 4.695
+    },
+    {
+     "text": "And so the room in which it lay must be the burial chamber.",
+     "start": 5.075,
+     "end": 8.632
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/06.wav",
+   "dur": 11.49,
+   "sentences": [
+    {
+     "text": "Perring also noticed something else.",
+     "start": 0.0,
+     "end": 2.144
+    },
+    {
+     "text": "Patterns in the floor suggested that there might be more rooms, storage chambers, somewhere off the passages.",
+     "start": 2.524,
+     "end": 9.451
+    },
+    {
+     "text": "But he had no way to reach them.",
+     "start": 9.831,
+     "end": 11.49
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/07.wav",
+   "dur": 15.115,
+   "sentences": [
+    {
+     "text": "A few years later, in the eighteen-forties, a Prussian expedition led by Karl Richard Lepsius arrived at Abusir.",
+     "start": 0.0,
+     "end": 8.199
+    },
+    {
+     "text": "Lepsius mapped the pyramids and gave Sahura's a number in his great list: pyramid eighteen.",
+     "start": 8.579,
+     "end": 15.115
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/08.wav",
+   "dur": 5.444,
+   "sentences": [
+    {
+     "text": "Then, at the beginning of the twentieth century, came the most thorough investigation of all.",
+     "start": 0.0,
+     "end": 5.444
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/09.wav",
+   "dur": 15.145,
+   "sentences": [
+    {
+     "text": "The German archaeologist Ludwig Borchardt excavated Sahura's pyramid complex from 1907 to 1908.",
+     "start": 0.0,
+     "end": 8.61
+    },
+    {
+     "text": "He uncovered the temples, the causeway and the reliefs, and he published it all in two great volumes.",
+     "start": 8.99,
+     "end": 15.145
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/10.wav",
+   "dur": 14.971,
+   "sentences": [
+    {
+     "text": "Borchardt's work is still the foundation of what we know about the complex.",
+     "start": 0.0,
+     "end": 4.594
+    },
+    {
+     "text": "But inside the pyramid, he did not overturn the old reading.",
+     "start": 4.974,
+     "end": 8.883
+    },
+    {
+     "text": "The room with the basalt fragments remained, on every plan, the burial chamber of the king.",
+     "start": 9.263,
+     "end": 14.971
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_explorers/11.wav",
+   "dur": 2.53,
+   "sentences": [
+    {
+     "text": "And so it stayed for more than a hundred years.",
+     "start": 0.0,
+     "end": 2.53
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+[
+ {
+  "name": "h_chamber_dark",
+  "prompt": "Inside a dark ruined burial chamber deep within an Egyptian pyramid, a gigantic fallen limestone ceiling beam lying diagonally across one corner, huge sloping gabled roof slabs above, rubble and dust on the floor, pieces of a broken black basalt sarcophagus among the rubble, a single beam of torchlight, no people, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_beam_cu",
+  "prompt": "Close view of a colossal cracked limestone roof beam, nine metres long, hanging at an angle over rubble inside a dark pyramid chamber, dust floating in a narrow light beam, no people, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_basalt",
+  "prompt": "Broken fragments of a polished black basalt sarcophagus half buried in limestone rubble on a stone floor, close view, dim warm torchlight, dust, no people, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_pyramid_new",
+  "prompt": "Aerial view at sunrise of a newly built smooth white limestone pyramid on a low desert ridge, a long covered stone causeway running down to a temple at the edge of green Nile floodplain fields, a mortuary temple against the pyramid's east face, palm groves, no modern buildings, Ancient Egypt Old Kingdom, about 2450 BC, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_pyramid_new2",
+  "prompt": "Ground view of a gleaming white smooth-sided pyramid with a pointed top, a walled mortuary temple at its base, desert sand, clear blue sky, sunlight, no people, Ancient Egypt Old Kingdom, about 2450 BC, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_causeway_in",
+  "prompt": "Interior of a long roofed stone causeway corridor in an ancient Egyptian pyramid complex, walls covered in painted carved reliefs of offering bearers and boats, light falling through narrow roof slits, polished stone floor, no people, Ancient Egypt Old Kingdom, about 2450 BC, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_temple_court",
+  "prompt": "Open courtyard of an ancient Egyptian mortuary temple, floor paved with black basalt, surrounded by red granite columns carved as palm trees, painted relief walls, a white pyramid rising behind, bright sun, no people, Ancient Egypt Old Kingdom, about 2450 BC, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_myrrh",
+  "prompt": "Close-up of glistening amber myrrh resin tears oozing from the papery bark of a small thorny Commiphora tree, desert light, shallow depth of field, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_red_sea",
+  "prompt": "Calm turquoise Red Sea coast at dawn, arid mountains and acacia trees on the shore, empty beach, no boats, no buildings, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_robbers",
+  "prompt": "Ancient tomb robbers with oil lamps breaking into a dark pyramid passage, smashing a black stone coffin with copper chisels, dust, wearing simple linen kilts, faces in shadow, low light, Ancient Egypt Old Kingdom, about 2450 BC, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_stripping",
+  "prompt": "Men in plain medieval-era Egyptian robes levering white casing blocks off the side of a crumbling pyramid with wooden poles, donkeys carrying stone away, desert dust, no modern tools, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_ruin_mound",
+  "prompt": "A crumbling pyramid reduced to a rough mound of rubble and sand under a hazy dawn sky, Abusir desert, no people, no buildings, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_explorer",
+  "prompt": "1830s European explorer in a white linen shirt, waistcoat and trousers crawling through a low rubble-choked pyramid passage holding a candle, rope and measuring tape, dust, deep shadows, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_explorer_note",
+  "prompt": "1830s surveyor kneeling by candlelight in a collapsed pyramid chamber, sketching a plan in a leather notebook, broken black stone pieces beside him, dust, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_dig_1907",
+  "prompt": "Early 1900s archaeological excavation at the foot of a ruined pyramid in Egypt, Egyptian workmen in galabiyas carrying baskets of sand, a European archaeologist in a pith helmet and pale suit with a notebook, stone column fragments, sepia tone, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_conserv",
+  "prompt": "Modern conservation team in hard hats and headlamps inside a narrow ancient pyramid chamber, installing steel support props under cracked limestone ceiling blocks, work lights, dust, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_scanner",
+  "prompt": "Archaeologist in a hard hat holding a handheld 3D laser scanner in a dark rubble-filled stone corridor inside a pyramid, small red indicator light, dust in the air, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_magazines",
+  "prompt": "A row of badly damaged small stone storage rooms inside an ancient pyramid, collapsed ceilings, broken walls, rubble floors, work lights, no people, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_funeral",
+  "prompt": "Ancient Egyptian funeral procession at dusk climbing a long covered causeway toward a white pyramid, priests in white linen carrying a covered shrine, seen from far away, Ancient Egypt Old Kingdom, about 2450 BC, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_gable_build",
+  "prompt": "Ancient Egyptian builders lowering an enormous limestone roof beam with ropes and wooden levers over a deep open pit, forming a gabled ceiling of a burial chamber, ramps of mud brick, sunlight, dust, Ancient Egypt Old Kingdom, about 2450 BC, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_sekhmet_cult",
+  "prompt": "New Kingdom Egyptian visitors leaving bread and flowers before a carved relief of the lioness goddess Sekhmet in the ruins of an older stone temple, warm late light, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_chamber_recon",
+  "prompt": "Reconstruction of an intact royal burial chamber deep inside an Old Kingdom pyramid, walls of smooth fine white limestone, a gabled ceiling of huge sloping limestone beams, a polished black basalt sarcophagus, a square pit cut in the floor, lit by oil lamps, no people, no inscriptions, Ancient Egypt Old Kingdom, about 2450 BC, cinematic documentary photograph, realistic, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_chamber_recon2",
+  "prompt": "retry"
+ },
+ {
+  "name": "h_chamber_recon3",
+  "prompt": "retry"
+ },
+ {
+  "name": "h_temple_court2",
+  "prompt": "retry"
+ },
+ {
+  "name": "h_magazines2",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_scanner2",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_chamber_dark2",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_causeway2",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_pyramid_new3",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_sealing",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_measure",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_frag_table",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_desert_dawn",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_explorers2",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_night_pyr",
+  "prompt": "see generation call"
+ },
+ {
+  "name": "h_embalm",
+  "prompt": "see generation call"
+ }
+]

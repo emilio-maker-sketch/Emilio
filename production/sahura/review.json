@@ -1,0 +1,166 @@
+{
+ "h_chamber_dark": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_beam_cu": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_basalt": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_pyramid_new": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_pyramid_new2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_causeway_in": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_myrrh": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_red_sea": {
+  "status": "REJECTED",
+  "note": "modern buildings on shore"
+ },
+ "h_robbers": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_stripping": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_ruin_mound": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_explorer": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_explorer_note": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_dig_1907": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_conserv": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_magazines": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_chamber_recon2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_magazines2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_scanner2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_chamber_dark2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_causeway2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_pyramid_new3": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_explorers2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_night_pyr": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_embalm": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 8 Dec; disclosed in description"
+ },
+ "h_temple_court": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_funeral": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_gable_build": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_sekhmet_cult": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_scanner": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_chamber_recon": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_chamber_recon3": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_temple_court2": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_sealing": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_measure": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_frag_table": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "h_desert_dawn": {
+  "status": "REJECTED",
+  "note": "8 Dec: anachronism or wrong detail (modern clothes/lamp, wrong columns, wooden beams, surreal, too dark, handwriting)"
+ },
+ "c_chamber": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion on frame strips 8 Dec; no morphing"
+ },
+ "c_pyramid": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion on frame strips 8 Dec; no morphing"
+ },
+ "c_explorer": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion on frame strips 8 Dec; no morphing"
+ },
+ "c_recon": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion on frame strips 8 Dec; no morphing"
+ }
+}

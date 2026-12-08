@@ -1,0 +1,92 @@
+{
+ "id": "00_cold_open",
+ "title": "COLD OPEN",
+ "paras": [
+  {
+   "wav": "build/narration/00_cold_open/00.wav",
+   "dur": 7.883,
+   "sentences": [
+    {
+     "text": "Deep inside a ruined pyramid in Egypt, there is a room that no one had seen properly for more than four thousand years.",
+     "start": 0.0,
+     "end": 7.883
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/01.wav",
+   "dur": 11.271,
+   "sentences": [
+    {
+     "text": "Its ceiling has collapsed.",
+     "start": 0.0,
+     "end": 1.636
+    },
+    {
+     "text": "A single block of limestone, nine metres long and estimated at around eighty tonnes, hangs over one corner, where it fell from the roof.",
+     "start": 2.016,
+     "end": 11.271
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/02.wav",
+   "dur": 4.713,
+   "sentences": [
+    {
+     "text": "And beneath the rubble, lying in pieces, is the stone coffin of a king.",
+     "start": 0.0,
+     "end": 4.713
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/03.wav",
+   "dur": 13.913,
+   "sentences": [
+    {
+     "text": "For almost two hundred years, explorers walked past this room.",
+     "start": 0.0,
+     "end": 3.908
+    },
+    {
+     "text": "They stood in the chamber next door, looked at the broken stone on the floor, and decided that they had found the burial place of the pharaoh.",
+     "start": 4.288,
+     "end": 12.668
+    },
+    {
+     "text": "They were wrong.",
+     "start": 13.047,
+     "end": 13.913
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/04.wav",
+   "dur": 16.527,
+   "sentences": [
+    {
+     "text": "In late 2026, an Egyptian archaeologist published the evidence.",
+     "start": 0.0,
+     "end": 5.725
+    },
+    {
+     "text": "The real burial chamber of Pharaoh Sahura had been hidden the whole time, just a few metres away, behind the wall everyone thought was the end of the tomb.",
+     "start": 6.105,
+     "end": 16.527
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/05.wav",
+   "dur": 11.77,
+   "sentences": [
+    {
+     "text": "This is the story of the king who sent the first recorded expedition to the land of Punt, the pyramid that fell apart, and the room that waited more than four thousand years to be found.",
+     "start": 0.0,
+     "end": 11.77
+    }
+   ]
+  }
+ ]
+}

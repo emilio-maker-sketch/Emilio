@@ -1,0 +1,128 @@
+{
+ "id": "09_ending",
+ "title": "CHAPTER 9: WAITING TO BE FOUND",
+ "paras": [
+  {
+   "wav": "build/narration/09_ending/00.wav",
+   "dur": 10.639,
+   "sentences": [
+    {
+     "text": "More than four thousand four hundred years ago, a king who sent ships to the land of Punt was laid to rest in a stone coffin, in a room cut deep beneath his pyramid.",
+     "start": 0.0,
+     "end": 10.639
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_ending/01.wav",
+   "dur": 9.067,
+   "sentences": [
+    {
+     "text": "His treasures were stolen.",
+     "start": 0.0,
+     "end": 1.85
+    },
+    {
+     "text": "His temple walls were broken up.",
+     "start": 2.23,
+     "end": 4.503
+    },
+    {
+     "text": "His pyramid slowly crumbled into a mound of sand and stone.",
+     "start": 4.883,
+     "end": 9.067
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_ending/02.wav",
+   "dur": 4.285,
+   "sentences": [
+    {
+     "text": "Explorers came, looked into the dark, and wrote down the wrong room.",
+     "start": 0.0,
+     "end": 4.285
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_ending/03.wav",
+   "dur": 10.108,
+   "sentences": [
+    {
+     "text": "And then, in our own time, a team working to save the pyramid from collapse moved the rubble aside, and found the place where Sahura was really buried.",
+     "start": 0.0,
+     "end": 10.108
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_ending/04.wav",
+   "dur": 9.1,
+   "sentences": [
+    {
+     "text": "Sahura was not the greatest builder in Egyptian history.",
+     "start": 0.0,
+     "end": 3.702
+    },
+    {
+     "text": "His pyramid was not the tallest.",
+     "start": 4.082,
+     "end": 6.36
+    },
+    {
+     "text": "Most people have never heard his name.",
+     "start": 6.74,
+     "end": 9.1
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_ending/05.wav",
+   "dur": 17.821,
+   "sentences": [
+    {
+     "text": "But his ships reached Punt.",
+     "start": 0.0,
+     "end": 1.621
+    },
+    {
+     "text": "His temple walls were among the finest of their age.",
+     "start": 2.001,
+     "end": 5.319
+    },
+    {
+     "text": "More than a thousand years after his death, people still came to pray in his temple.",
+     "start": 5.699,
+     "end": 10.884
+    },
+    {
+     "text": "And now, four and a half thousand years after he was buried, he has given archaeology one more surprise.",
+     "start": 11.264,
+     "end": 17.821
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_ending/06.wav",
+   "dur": 6.255,
+   "sentences": [
+    {
+     "text": "It had been there all along.",
+     "start": 0.0,
+     "end": 1.638
+    },
+    {
+     "text": "Just a few metres away.",
+     "start": 2.018,
+     "end": 3.641
+    },
+    {
+     "text": "Waiting for someone to look again.",
+     "start": 4.021,
+     "end": 6.255
+    }
+   ]
+  }
+ ]
+}

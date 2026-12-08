@@ -1,0 +1,210 @@
+{
+ "id": "07_wrong_room",
+ "title": "CHAPTER 7: THE WRONG ROOM",
+ "paras": [
+  {
+   "wav": "build/narration/07_wrong_room/00.wav",
+   "dur": 7.92,
+   "sentences": [
+    {
+     "text": "As the team cleared and measured the inner rooms, Khaled looked again at the chamber that everyone had called the burial chamber.",
+     "start": 0.0,
+     "end": 7.92
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/01.wav",
+   "dur": 1.507,
+   "sentences": [
+    {
+     "text": "Something did not fit.",
+     "start": 0.0,
+     "end": 1.507
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/02.wav",
+   "dur": 6.61,
+   "sentences": [
+    {
+     "text": "To the west of it, beyond the rubble, there was more space.",
+     "start": 0.0,
+     "end": 3.338
+    },
+    {
+     "text": "A larger room, buried under collapsed stone.",
+     "start": 3.718,
+     "end": 6.61
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/03.wav",
+   "dur": 6.563,
+   "sentences": [
+    {
+     "text": "When the team studied it, the evidence was clear.",
+     "start": 0.0,
+     "end": 3.08
+    },
+    {
+     "text": "This was the real burial chamber of Sahura.",
+     "start": 3.46,
+     "end": 6.563
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/04.wav",
+   "dur": 9.531,
+   "sentences": [
+    {
+     "text": "The room that Perring and Borchardt had called the burial chamber was not the king's resting place at all.",
+     "start": 0.0,
+     "end": 6.305
+    },
+    {
+     "text": "It was the antechamber, the room before it.",
+     "start": 6.685,
+     "end": 9.531
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/05.wav",
+   "dur": 15.015,
+   "sentences": [
+    {
+     "text": "The true burial chamber lies directly to the west.",
+     "start": 0.0,
+     "end": 3.576
+    },
+    {
+     "text": "It measures about eight point eight five metres by three point six five metres, roughly seventeen by seven royal cubits, the measure the Egyptians themselves used.",
+     "start": 3.956,
+     "end": 15.015
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/06.wav",
+   "dur": 11.443,
+   "sentences": [
+    {
+     "text": "Its ceiling was built as a gable, two sloping roofs of huge limestone beams, set in three layers, one above the other, to carry the weight of the pyramid away from the room.",
+     "start": 0.0,
+     "end": 11.443
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/07.wav",
+   "dur": 3.278,
+   "sentences": [
+    {
+     "text": "Over the millennia, that ceiling had partly collapsed.",
+     "start": 0.0,
+     "end": 3.278
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/08.wav",
+   "dur": 12.941,
+   "sentences": [
+    {
+     "text": "One beam, from the second layer of the roof, had fallen and hung over the south-western corner of the chamber.",
+     "start": 0.0,
+     "end": 6.814
+    },
+    {
+     "text": "It is about nine metres long.",
+     "start": 7.194,
+     "end": 9.068
+    },
+    {
+     "text": "Its weight is estimated at around eighty tonnes.",
+     "start": 9.448,
+     "end": 12.941
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/09.wav",
+   "dur": 9.744,
+   "sentences": [
+    {
+     "text": "Beneath the rubble, parts of the room survived as the builders had left them: sections of fine limestone wall, and stretches of the original floor.",
+     "start": 0.0,
+     "end": 9.744
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/10.wav",
+   "dur": 7.719,
+   "sentences": [
+    {
+     "text": "There was a pit in the floor, cut to hold the canopic chest, the box that held the king's preserved internal organs.",
+     "start": 0.0,
+     "end": 7.719
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/11.wav",
+   "dur": 10.816,
+   "sentences": [
+    {
+     "text": "And there were the remains of the basalt sarcophagus.",
+     "start": 0.0,
+     "end": 2.97
+    },
+    {
+     "text": "Substantial pieces of it.",
+     "start": 3.35,
+     "end": 5.244
+    },
+    {
+     "text": "Broken, but enough to show that it had been carved from a single massive block of stone.",
+     "start": 5.624,
+     "end": 10.816
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/12.wav",
+   "dur": 9.742,
+   "sentences": [
+    {
+     "text": "The fragments Perring had seen in the 1830s had been part of the story.",
+     "start": 0.0,
+     "end": 6.323
+    },
+    {
+     "text": "But the coffin had stood here, in the room behind.",
+     "start": 6.703,
+     "end": 9.742
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_wrong_room/13.wav",
+   "dur": 16.55,
+   "sentences": [
+    {
+     "text": "Khaled published the findings in the Journal of Egyptian Archaeology at the end of November 2026.",
+     "start": 0.0,
+     "end": 7.949
+    },
+    {
+     "text": "The real burial chamber of Pharaoh Sahura had been identified, after nearly two hundred years in the wrong place on the map.",
+     "start": 8.329,
+     "end": 16.55
+    }
+   ]
+  }
+ ]
+}
