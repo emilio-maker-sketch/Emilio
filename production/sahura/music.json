@@ -4,7 +4,7 @@
   {
    "file": "Score L1 - Cold open.mp3",
    "start": 0,
-   "end": 55.56,
+   "end": 53.85,
    "gain": 0.5,
    "fade_in": 1.0,
    "fade_out": 3.0,
@@ -12,7 +12,7 @@
   },
   {
    "file": "Score L3 - Dread.mp3",
-   "start": 50.56,
+   "start": 48.85,
    "end": 88.08,
    "gain": 0.5,
    "fade_in": 3.0,
@@ -20,8 +20,17 @@
    "offset": 0
   },
   {
-   "file": "Long Note Three.mp3",
+   "file": "Dreams Become Real.mp3",
    "start": 85.58,
+   "end": 212.52,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Eternal Hope.mp3",
+   "start": 207.52,
    "end": 295.48,
    "gain": 0.5,
    "fade_in": 3.0,
@@ -29,7 +38,7 @@
    "offset": 0
   },
   {
-   "file": "Long Note Three.mp3",
+   "file": "Ossuary 6 - Air.mp3",
    "start": 292.98,
    "end": 411.86,
    "gain": 0.5,
@@ -38,7 +47,7 @@
    "offset": 0
   },
   {
-   "file": "Long Note Three.mp3",
+   "file": "Echoes of Time v2.mp3",
    "start": 409.36,
    "end": 633.09,
    "gain": 0.5,
@@ -47,8 +56,17 @@
    "offset": 0
   },
   {
-   "file": "Long Note Three.mp3",
+   "file": "Dark Times.mp3",
    "start": 630.59,
+   "end": 720.06,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 5 - Rest.mp3",
+   "start": 715.06,
    "end": 757.34,
    "gain": 0.5,
    "fade_in": 3.0,
@@ -56,7 +74,7 @@
    "offset": 0
   },
   {
-   "file": "Long Note Three.mp3",
+   "file": "Lost Frontier.mp3",
    "start": 754.84,
    "end": 922.24,
    "gain": 0.5,
@@ -65,8 +83,17 @@
    "offset": 0
   },
   {
-   "file": "Long Note Three.mp3",
+   "file": "Lightless Dawn.mp3",
    "start": 919.74,
+   "end": 1030.77,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note One.mp3",
+   "start": 1025.77,
    "end": 1077.28,
    "gain": 0.5,
    "fade_in": 3.0,
@@ -74,7 +101,7 @@
    "offset": 0
   },
   {
-   "file": "Long Note Three.mp3",
+   "file": "Score L2 - Revelation.mp3",
    "start": 1074.78,
    "end": 1243.66,
    "gain": 0.5,
@@ -83,9 +110,9 @@
    "offset": 0
   },
   {
-   "file": "Long Note Three.mp3",
+   "file": "Ossuary 1 - A Beginning.mp3",
    "start": 1241.16,
-   "end": 1526.01,
+   "end": 1413.07,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
@@ -93,7 +120,25 @@
   },
   {
    "file": "Long Note Three.mp3",
+   "start": 1408.07,
+   "end": 1526.01,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Four.mp3",
    "start": 1523.51,
+   "end": 1562.12,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L4 - Finale.mp3",
+   "start": 1557.12,
    "end": 1613.79,
    "gain": 0.5,
    "fade_in": 3.0,
@@ -101,6 +146,18 @@
    "offset": 0
   }
  ],
- "sfx": [],
+ "sfx": [
+  {
+   "file": "stone.wav",
+   "start": 10.48,
+   "gain": 0.35
+  },
+  {
+   "file": "dig.wav",
+   "start": 999.98,
+   "gain": 0.2,
+   "end": 1001.98
+  }
+ ],
  "ducks": []
 }
