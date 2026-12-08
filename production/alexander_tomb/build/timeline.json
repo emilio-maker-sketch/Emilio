@@ -7138,7 +7138,7 @@
    "type": "card",
    "start": 1267.9509999999998,
    "dur": 5.0,
-   "line1": "CHAPTER 7B",
+   "line1": "CHAPTER 8",
    "line2": "THE LAST OF THE PTOLEMIES",
    "chapter": "07b_cleopatra",
    "bg": {
@@ -7726,7 +7726,7 @@
    "type": "card",
    "start": 1400.7359999999996,
    "dur": 5.0,
-   "line1": "CHAPTER 8",
+   "line1": "CHAPTER 9",
    "line2": "THE EMPERORS COME TO LOOK",
    "chapter": "08_romans",
    "bg": {
@@ -8599,7 +8599,7 @@
    "type": "card",
    "start": 1585.8129999999994,
    "dur": 5.0,
-   "line1": "CHAPTER 9",
+   "line1": "CHAPTER 10",
    "line2": "SEALED",
    "chapter": "09_sealed",
    "bg": {
@@ -9562,7 +9562,7 @@
    "type": "card",
    "start": 1796.7019999999995,
    "dur": 5.0,
-   "line1": "CHAPTER 10",
+   "line1": "CHAPTER 11",
    "line2": "THE HUNTERS",
    "chapter": "10_hunters",
    "bg": {
@@ -10856,7 +10856,7 @@
    "type": "card",
    "start": 2095.9499999999994,
    "dur": 5.0,
-   "line1": "CHAPTER 11",
+   "line1": "CHAPTER 12",
    "line2": "UNDER THE GARDEN",
    "chapter": "11_shallalat",
    "bg": {
@@ -11693,7 +11693,7 @@
    "type": "card",
    "start": 2312.9759999999997,
    "dur": 5.0,
-   "line1": "CHAPTER 12",
+   "line1": "CHAPTER 13",
    "line2": "WHERE IS ALEXANDER?",
    "chapter": "12_ending",
    "bg": {
