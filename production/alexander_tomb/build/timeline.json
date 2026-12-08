@@ -8,7 +8,7 @@
    "chapter": "00_cold_open",
    "para": 0,
    "start": 0.0,
-   "dur": 8.033,
+   "dur": 3.58,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -44,6 +44,39 @@
    "sid": "00-00-1",
    "chapter": "00_cold_open",
    "para": 0,
+   "start": 3.58,
+   "dur": 4.453,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_shallalat.jpg",
+   "crop": [
+    0.35,
+    0.2,
+    0.85,
+    0.75
+   ],
+   "focus": [
+    0.6,
+    0.475
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-00-2",
+   "sid": "00-00-2",
+   "chapter": "00_cold_open",
+   "para": 0,
    "start": 8.033,
    "dur": 6.666,
    "kind": "footage",
@@ -72,8 +105,8 @@
   },
   {
    "type": "shot",
-   "id": "00-00-2",
-   "sid": "00-00-2",
+   "id": "00-00-3",
+   "sid": "00-00-3",
    "chapter": "00_cold_open",
    "para": 0,
    "start": 14.699,
@@ -99,8 +132,8 @@
   },
   {
    "type": "shot",
-   "id": "00-00-3",
-   "sid": "00-00-3",
+   "id": "00-00-4",
+   "sid": "00-00-4",
    "chapter": "00_cold_open",
    "para": 0,
    "start": 21.441,
@@ -241,6 +274,10 @@
    "focus": [
     0.5,
     0.45
+   ],
+   "lt": [
+    "Alexandria",
+    "Egypt, today"
    ],
    "move": "dolly_in",
    "tr": [
@@ -2760,14 +2797,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/gen/c_carriage_wide.png",
    "crop": [
-    0.55,
-    0.0,
-    0.95,
-    0.45
+    0.5,
+    0.05,
+    0.9,
+    0.5
    ],
    "focus": [
-    0.75,
-    0.225
+    0.7,
+    0.275
    ],
    "move": "arc",
    "tr": [
@@ -2892,14 +2929,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/gen/c_carriage_wide.png",
    "crop": [
-    0.6,
+    0.1,
     0.3,
-    1.0,
-    0.8
+    0.6,
+    0.85
    ],
    "focus": [
-    0.8,
-    0.55
+    0.35,
+    0.575
    ],
    "move": "arc",
    "tr": [
@@ -3487,14 +3524,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/gen/e_carriage_sunset.png",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.0,
+    0.5,
+    0.7,
+    1.0
    ],
    "focus": [
-    0.5,
-    0.5
+    0.35,
+    0.75
    ],
    "move": "arc",
    "tr": [
@@ -3526,14 +3563,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/gen/e_carriage_sunset.png",
    "crop": [
-    0.1,
-    0.1,
-    0.9,
-    0.9
+    0.3,
+    0.55,
+    1.0,
+    1.0
    ],
    "focus": [
-    0.5,
-    0.5
+    0.65,
+    0.775
    ],
    "move": "dolly_in",
    "tr": [
@@ -3559,14 +3596,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/gen/e_carriage_sunset.png",
    "crop": [
-    0.3,
-    0.3,
-    0.7,
-    0.7
+    0.2,
+    0.55,
+    0.8,
+    1.0
    ],
    "focus": [
     0.5,
-    0.5
+    0.775
    ],
    "move": "dolly_out",
    "tr": [
@@ -6286,14 +6323,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/gen/x_dig_trench.png",
    "crop": [
-    0.0,
-    0.0,
-    0.6,
-    0.6
+    0.2,
+    0.35,
+    0.8,
+    0.95
    ],
    "focus": [
-    0.3,
-    0.3
+    0.5,
+    0.6499999999999999
    ],
    "move": "dolly_in",
    "tr": [
@@ -8054,14 +8091,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/gen/s8_augustus_crown.png",
    "crop": [
-    0.6,
-    0.3,
+    0.35,
+    0.2,
     1.0,
     0.95
    ],
    "focus": [
-    0.8,
-    0.625
+    0.675,
+    0.575
    ],
    "move": "dolly_in",
    "tr": [
@@ -8087,14 +8124,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/gen/s8_augustus_crown.png",
    "crop": [
-    0.15,
-    0.1,
-    0.55,
-    0.7
+    0.0,
+    0.0,
+    0.7,
+    0.8
    ],
    "focus": [
-    0.35000000000000003,
-    0.39999999999999997
+    0.35,
+    0.4
    ],
    "move": "arc",
    "tr": [
@@ -11078,7 +11115,7 @@
    "chapter": "11_shallalat",
    "para": 2,
    "start": 2150.908,
-   "dur": 12.124,
+   "dur": 4.787,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -11095,7 +11132,7 @@
     0.6,
     0.5
    ],
-   "move": "explore",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -11108,6 +11145,39 @@
    "type": "shot",
    "id": "11-02-2",
    "sid": "11-02-2",
+   "chapter": "11_shallalat",
+   "para": 2,
+   "start": 2155.695,
+   "dur": 7.337,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_tomb/build/gen/s11_pumps.png",
+   "crop": [
+    0.4,
+    0.3,
+    1.0,
+    0.9
+   ],
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-02-3",
+   "sid": "11-02-3",
    "chapter": "11_shallalat",
    "para": 2,
    "start": 2163.032,
@@ -11133,8 +11203,8 @@
   },
   {
    "type": "shot",
-   "id": "11-02-3",
-   "sid": "11-02-3",
+   "id": "11-02-4",
+   "sid": "11-02-4",
    "chapter": "11_shallalat",
    "para": 2,
    "start": 2172.797,
@@ -11350,14 +11420,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.12,
+    0.08,
+    0.92,
+    0.88
    ],
    "focus": [
-    0.5,
-    0.5
+    0.52,
+    0.48
    ],
    "move": "dolly_in",
    "tr": [
@@ -11375,40 +11445,7 @@
    "chapter": "11_shallalat",
    "para": 6,
    "start": 2250.13,
-   "dur": 1.6,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "closer view",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
-   "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "move": "arc",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "explain",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
-   "id": "11-06-3",
-   "sid": "11-06-3",
-   "chapter": "11_shallalat",
-   "para": 6,
-   "start": 2251.73,
-   "dur": 1.836,
+   "dur": 7.553,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -11417,45 +11454,12 @@
    "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
    "crop": [
     0.1,
-    0.3,
-    0.6,
+    0.1,
+    0.9,
     0.9
    ],
    "focus": [
-    0.35,
-    0.6
-   ],
-   "move": "dolly_in",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "explain",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
-   "id": "11-06-4",
-   "sid": "11-06-4",
-   "chapter": "11_shallalat",
-   "para": 6,
-   "start": 2253.566,
-   "dur": 4.117,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "closer view",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
-   "crop": [
     0.5,
-    0.2,
-    1.0,
-    0.8
-   ],
-   "focus": [
-    0.75,
     0.5
    ],
    "move": "arc",
@@ -11482,14 +11486,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
    "crop": [
-    0.4,
-    0.3,
-    0.9,
-    0.8
+    0.05,
+    0.1,
+    0.85,
+    0.9
    ],
    "focus": [
-    0.65,
-    0.55
+    0.45,
+    0.5
    ],
    "move": "reveal",
    "tr": [
@@ -11513,7 +11517,7 @@
    "chapter": "11_shallalat",
    "para": 8,
    "start": 2265.378,
-   "dur": 7.941,
+   "dur": 1.783,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -11521,14 +11525,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
    "crop": [
-    0.0,
-    0.0,
-    0.6,
-    0.6
+    0.15,
+    0.05,
+    0.95,
+    0.85
    ],
    "focus": [
-    0.3,
-    0.3
+    0.5499999999999999,
+    0.45
    ],
    "move": "track",
    "tr": [
@@ -11551,25 +11555,146 @@
    "sid": "11-08-1",
    "chapter": "11_shallalat",
    "para": 8,
+   "start": 2267.161,
+   "dur": 1.6,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_p4_coin",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_p4_coin.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Gold coin of Ptolemy IV",
+    "Metropolitan Museum of Art"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-08-2",
+   "sid": "11-08-2",
+   "chapter": "11_shallalat",
+   "para": 8,
+   "start": 2268.761,
+   "dur": 1.6,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "alex_sites2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_tomb/build/motion/g_alex_sites2.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_tomb/build/motion/g_alex_sites2.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-08-3",
+   "sid": "11-08-3",
+   "chapter": "11_shallalat",
+   "para": 8,
+   "start": 2270.361,
+   "dur": 2.958,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_mausoleum2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_mausoleum2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Mausoleum at Halicarnassus",
+    "a 19th-century restoration"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-08-4",
+   "sid": "11-08-4",
+   "chapter": "11_shallalat",
+   "para": 8,
    "start": 2273.319,
-   "dur": 12.174,
+   "dur": 5.769,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_kom_theatre",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_kom_theatre.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Kom el-Dikka",
+    "Roman remains in central Alexandria"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-08-5",
+   "sid": "11-08-5",
+   "chapter": "11_shallalat",
+   "para": 8,
+   "start": 2279.088,
+   "dur": 6.405,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
+   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_kom_theatre.jpg",
    "crop": [
-    0.3,
-    0.3,
-    1.0,
-    1.0
+    0.1,
+    0.1,
+    0.9,
+    0.9
    ],
    "focus": [
-    0.65,
-    0.65
+    0.5,
+    0.5
    ],
-   "move": "explore",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -11585,24 +11710,24 @@
    "chapter": "11_shallalat",
    "para": 9,
    "start": 2285.493,
-   "dur": 11.892,
+   "dur": 4.437,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
+   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_kom_theatre.jpg",
    "crop": [
-    0.1,
-    0.2,
-    0.7,
-    0.8
+    0.0,
+    0.05,
+    0.8,
+    0.85
    ],
    "focus": [
-    0.39999999999999997,
-    0.5
+    0.4,
+    0.45
    ],
-   "move": "explore",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -11623,6 +11748,39 @@
    "sid": "11-09-1",
    "chapter": "11_shallalat",
    "para": 9,
+   "start": 2289.93,
+   "dur": 7.455,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_kom_theatre.jpg",
+   "crop": [
+    0.2,
+    0.15,
+    1.0,
+    0.95
+   ],
+   "focus": [
+    0.6,
+    0.5499999999999999
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-09-2",
+   "sid": "11-09-2",
+   "chapter": "11_shallalat",
+   "para": 9,
    "start": 2297.385,
    "dur": 9.003,
    "kind": "detail",
@@ -11630,18 +11788,18 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
+   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_kom_theatre.jpg",
    "crop": [
-    0.4,
     0.1,
-    1.0,
-    0.7
+    0.0,
+    0.9,
+    0.8
    ],
    "focus": [
-    0.7,
-    0.39999999999999997
+    0.5,
+    0.4
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -11658,21 +11816,19 @@
    "para": 10,
    "start": 2306.388,
    "dur": 6.588,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "ref_harbour_sunset",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
-   "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_harbour_sunset.jpg",
    "focus": [
     0.5,
-    0.5
+    0.45
+   ],
+   "lt": [
+    "The Eastern Harbour",
+    "Alexandria"
    ],
    "move": "dolly_out",
    "tr": [

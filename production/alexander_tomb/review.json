@@ -950,5 +950,33 @@
  "g_alabaster": {
   "status": "VERIFIED",
   "note": "graphic: end frame checked at full size, labels and geography checked 8 Dec"
+ },
+ "ref_p4_coin": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked 8 Dec"
+ },
+ "ref_harbour_sunset": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked 8 Dec"
+ },
+ "ref_mausoleum2": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked 8 Dec"
+ },
+ "ref_kom_theatre": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked 8 Dec"
+ },
+ "ref_shallalat5": {
+  "status": "REJECTED",
+  "note": "same photo as ref_shallalat2"
+ },
+ "ref_mosaic3": {
+  "status": "REJECTED",
+  "note": "not relevant to the line"
+ },
+ "g_alex_sites2": {
+  "status": "VERIFIED",
+  "note": "graphic checked 8 Dec"
  }
 }

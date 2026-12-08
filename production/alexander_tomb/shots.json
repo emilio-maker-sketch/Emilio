@@ -21,6 +21,26 @@
   "chapter": "00_cold_open",
   "para": 0,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "an archaeologist has spent",
+  "crop": [
+   0.35,
+   0.2,
+   0.85,
+   0.75
+  ],
+  "parent": "00-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-00-2",
+  "chapter": "00_cold_open",
+  "para": 0,
+  "idx": 2,
   "kind": "vid",
   "size": "WS",
   "move": "static",
@@ -35,10 +55,10 @@
   "desc": "c_dig"
  },
  {
-  "id": "00-00-2",
+  "id": "00-00-3",
   "chapter": "00_cold_open",
   "para": 0,
-  "idx": 2,
+  "idx": 3,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
@@ -49,10 +69,10 @@
   "desc": "x_blocks_cu"
  },
  {
-  "id": "00-00-3",
+  "id": "00-00-4",
   "chapter": "00_cold_open",
   "para": 0,
-  "idx": 3,
+  "idx": 4,
   "kind": "vid",
   "size": "WS",
   "move": "static",
@@ -125,6 +145,10 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "lt": [
+   "Alexandria",
+   "Egypt, today"
+  ],
   "at": "Because Alexander's tomb",
   "src": "build/photos/ref_kom_dikka.jpg",
   "desc": "ref_kom_dikka"
@@ -1398,10 +1422,10 @@
   "refs": [],
   "at": "At each corner",
   "crop": [
-   0.55,
-   0.0,
-   0.95,
-   0.45
+   0.5,
+   0.05,
+   0.9,
+   0.5
   ],
   "parent": "02-04-0",
   "desc": "closer view"
@@ -1478,10 +1502,10 @@
   "refs": [],
   "at": "Along the edges",
   "crop": [
-   0.6,
+   0.1,
    0.3,
-   1.0,
-   0.8
+   0.6,
+   0.85
   ],
   "parent": "02-04-0",
   "desc": "closer view"
@@ -1802,10 +1826,10 @@
   "grade": "gold",
   "refs": [],
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.0,
+   0.5,
+   0.7,
+   1.0
   ],
   "parent": "02-09-0",
   "desc": "closer view"
@@ -1822,10 +1846,10 @@
   "refs": [],
   "at": "It headed north-west",
   "crop": [
-   0.1,
-   0.1,
-   0.9,
-   0.9
+   0.3,
+   0.55,
+   1.0,
+   1.0
   ],
   "parent": "02-09-0",
   "desc": "closer view"
@@ -1841,10 +1865,10 @@
   "grade": "gold",
   "refs": [],
   "crop": [
-   0.3,
-   0.3,
-   0.7,
-   0.7
+   0.2,
+   0.55,
+   0.8,
+   1.0
   ],
   "parent": "02-09-0",
   "desc": "closer view"
@@ -3238,10 +3262,10 @@
   "refs": [],
   "at": "Which is why the discovery",
   "crop": [
-   0.0,
-   0.0,
-   0.6,
-   0.6
+   0.2,
+   0.35,
+   0.8,
+   0.95
   ],
   "parent": "06-04-0",
   "desc": "closer view"
@@ -4154,8 +4178,8 @@
   "refs": [],
   "at": "Both of them were dead",
   "crop": [
-   0.6,
-   0.3,
+   0.35,
+   0.2,
    1.0,
    0.95
   ],
@@ -4174,10 +4198,10 @@
   "refs": [],
   "at": "Soon he would take",
   "crop": [
-   0.15,
-   0.1,
-   0.55,
-   0.7
+   0.0,
+   0.0,
+   0.7,
+   0.8
   ],
   "parent": "08-03-0",
   "desc": "closer view"
@@ -5750,6 +5774,26 @@
   "chapter": "11_shallalat",
   "para": 2,
   "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "pumped out day and night",
+  "crop": [
+   0.4,
+   0.3,
+   1.0,
+   0.9
+  ],
+  "parent": "11-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "11-02-3",
+  "chapter": "11_shallalat",
+  "para": 2,
+  "idx": 3,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
@@ -5760,10 +5804,10 @@
   "desc": "s_alex_divers"
  },
  {
-  "id": "11-02-3",
+  "id": "11-02-4",
   "chapter": "11_shallalat",
   "para": 2,
-  "idx": 3,
+  "idx": 4,
   "kind": "detail",
   "size": "CU",
   "move": "slow push",
@@ -5776,7 +5820,7 @@
    0.8,
    0.8
   ],
-  "parent": "11-02-2",
+  "parent": "11-02-3",
   "desc": "closer view"
  },
  {
@@ -5795,7 +5839,7 @@
    0.9,
    0.9
   ],
-  "parent": "11-02-2",
+  "parent": "11-02-3",
   "desc": "closer view"
  },
  {
@@ -5867,10 +5911,10 @@
   "refs": [],
   "at": "Their conclusion was careful",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.12,
+   0.08,
+   0.92,
+   0.88
   ],
   "parent": "11-06-0",
   "desc": "closer view"
@@ -5887,50 +5931,10 @@
   "refs": [],
   "at": "They called this",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
-  ],
-  "parent": "11-06-0",
-  "desc": "closer view"
- },
- {
-  "id": "11-06-3",
-  "chapter": "11_shallalat",
-  "para": 6,
-  "idx": 3,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "They called this",
-  "crop": [
    0.1,
-   0.3,
-   0.6,
+   0.1,
+   0.9,
    0.9
-  ],
-  "parent": "11-06-0",
-  "desc": "closer view"
- },
- {
-  "id": "11-06-4",
-  "chapter": "11_shallalat",
-  "para": 6,
-  "idx": 4,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "They did not mention",
-  "crop": [
-   0.5,
-   0.2,
-   1.0,
-   0.8
   ],
   "parent": "11-06-0",
   "desc": "closer view"
@@ -5946,10 +5950,10 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.4,
-   0.3,
-   0.9,
-   0.8
+   0.05,
+   0.1,
+   0.85,
+   0.9
   ],
   "parent": "11-06-0",
   "desc": "closer view"
@@ -5965,10 +5969,10 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.0,
-   0.0,
-   0.6,
-   0.6
+   0.15,
+   0.05,
+   0.95,
+   0.85
   ],
   "parent": "11-06-0",
   "desc": "closer view"
@@ -5978,19 +5982,87 @@
   "chapter": "11_shallalat",
   "para": 8,
   "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Gold coin of Ptolemy IV",
+   "Metropolitan Museum of Art"
+  ],
+  "at": "The date fits",
+  "src": "build/photos/ref_p4_coin.jpg",
+  "desc": "ref_p4_coin"
+ },
+ {
+  "id": "11-08-2",
+  "chapter": "11_shallalat",
+  "para": 8,
+  "idx": 2,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "The place fits",
+  "src": "build/motion/g_alex_sites2.mp4",
+  "desc": "alex_sites2"
+ },
+ {
+  "id": "11-08-3",
+  "chapter": "11_shallalat",
+  "para": 8,
+  "idx": 3,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Mausoleum at Halicarnassus",
+   "a 19th-century restoration"
+  ],
+  "at": "The size fits",
+  "src": "build/photos/ref_mausoleum2.jpg",
+  "desc": "ref_mausoleum2"
+ },
+ {
+  "id": "11-08-4",
+  "chapter": "11_shallalat",
+  "para": 8,
+  "idx": 4,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Kom el-Dikka",
+   "Roman remains in central Alexandria"
+  ],
+  "at": "But so far",
+  "src": "build/photos/ref_kom_theatre.jpg",
+  "desc": "ref_kom_theatre"
+ },
+ {
+  "id": "11-08-5",
+  "chapter": "11_shallalat",
+  "para": 8,
+  "idx": 5,
   "kind": "detail",
   "size": "CU",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "But so far",
+  "at": "And the full evidence",
   "crop": [
-   0.3,
-   0.3,
-   1.0,
-   1.0
+   0.1,
+   0.1,
+   0.9,
+   0.9
   ],
-  "parent": "11-06-0",
+  "parent": "11-08-4",
   "desc": "closer view"
  },
  {
@@ -6004,12 +6076,12 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.1,
-   0.2,
-   0.7,
-   0.8
+   0.0,
+   0.05,
+   0.8,
+   0.85
   ],
-  "parent": "11-06-0",
+  "parent": "11-08-4",
   "desc": "closer view"
  },
  {
@@ -6022,14 +6094,34 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "at": "So would fragments",
+  "crop": [
+   0.2,
+   0.15,
+   1.0,
+   0.95
+  ],
+  "parent": "11-08-4",
+  "desc": "closer view"
+ },
+ {
+  "id": "11-09-2",
+  "chapter": "11_shallalat",
+  "para": 9,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
   "at": "Without them",
   "crop": [
-   0.4,
    0.1,
-   1.0,
-   0.7
+   0.0,
+   0.9,
+   0.8
   ],
-  "parent": "11-06-0",
+  "parent": "11-08-4",
   "desc": "closer view"
  },
  {
@@ -6037,19 +6129,17 @@
   "chapter": "11_shallalat",
   "para": 10,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "photo",
+  "size": "MS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+  "lt": [
+   "The Eastern Harbour",
+   "Alexandria"
   ],
-  "parent": "11-06-0",
-  "desc": "closer view"
+  "src": "build/photos/ref_harbour_sunset.jpg",
+  "desc": "ref_harbour_sunset"
  },
  {
   "id": "12-00-0",

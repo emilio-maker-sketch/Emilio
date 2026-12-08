@@ -1051,5 +1051,50 @@
   "basemap": "satellite",
   "note": "Position approximate",
   "zmax": 13
+ },
+ "alex_sites2": {
+  "type": "map",
+  "dur": 5.0,
+  "bounds": [
+   29.885,
+   29.94,
+   31.19,
+   31.215
+  ],
+  "cam": [
+   {
+    "t": 0.0,
+    "lon": 29.9125,
+    "lat": 31.2025,
+    "z": 1.0
+   },
+   {
+    "t": 5.0,
+    "lon": 29.9125,
+    "lat": 31.2025,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "THE ROYAL QUARTER",
+   "title": "THE PLACE FITS",
+   "t": 0.0
+  },
+  "places": [
+   {
+    "text": "Shallalat Gardens",
+    "lon": 29.9135,
+    "lat": 31.2052,
+    "style": "major",
+    "t": 2.4,
+    "off": [
+     -80,
+     -55
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Positions approximate",
+  "zmax": 13
  }
 }
