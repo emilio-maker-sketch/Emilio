@@ -12,9 +12,11 @@ nice=lambda w: ' '.join(x if (i and x in SMALL) else '-'.join(p[:1].upper()+p[1:
 titles={k:nice(v) for k,v in titles.items()}
 chap = ["0:00 They Stole Alexander's Body"] + [f"{ts(x['start'])} {titles[x['chapter']]}" for x in t['items'] if x['type'] == 'card']
 used = sorted({re.sub(r'.*/', '', x['src'])[:-4] for x in t['items'] if x['type'] == 'shot' and '/photos/' in (x.get('src') or '')})
-desc = f'''When Alexander the Great died in Babylon in 323 BC, his body did not go quietly to its grave. It was sealed in a coffin of gold, placed in a golden temple on wheels pulled by 64 mules, and then hijacked by one of his own generals. A war was fought over it. Kings robbed its gold. Augustus crowned it, touched it, and broke its nose. Caligula took its armour. Septimius Severus locked it away. And then the tomb of the most famous man of the ancient world vanished.
+desc = f'''Archaeologists may have just found the tomb of Alexander the Great. In November 2026, a Greek mission digging under the Shallalat Gardens in Alexandria uncovered the massive limestone foundations of a 41 by 37 metre building from the reign of Ptolemy IV, the king who built Alexander's mausoleum, with a tunnel running north beneath it. Its excavator believes it is Alexander's tomb. Egypt's own experts call it only a possible royal tomb, and no body or inscription has been found.
 
-In November 2026, archaeologists working under the Shallalat Gardens in Alexandria announced the foundations of a great Ptolemaic building that its excavator believes is Alexander's tomb. Egypt's own experts call it only a possible royal tomb. This is the full story of what happened to Alexander's body, told from the ancient writers who described it, and an honest look at what the new discovery can and cannot tell us.
+To understand why this matters, you have to know what happened to the body. When Alexander the Great died in Babylon in 323 BC, his body did not go quietly to its grave. It was sealed in a coffin of gold, placed in a golden temple on wheels pulled by 64 mules, and then hijacked by one of his own generals. A war was fought over it. Kings robbed its gold. Augustus crowned it, touched it, and broke its nose. Caligula took its armour. Septimius Severus locked it away. And then the tomb of the most famous man of the ancient world vanished.
+
+This is the full story, told from the ancient writers who saw the tomb, and an honest look at what the new discovery can and cannot tell us.
 
 CHAPTERS
 ''' + '\n'.join(chap) + '''
@@ -38,12 +40,20 @@ for k in used:
     lines.append(f"{(c.get('title') or k)[5:]} - {a + ', ' if a else ''}{c.get('lic') or 'see file page'}")
 open(f'{OUT}/pinned_comment.txt', 'w').write('\n'.join(lines) + '\n')
 open(f'{OUT}/titles.txt', 'w').write("""Recommended:
-They Stole Alexander the Great's Body. Then It Vanished.
+They May Have Just Found Alexander the Great's Tomb
 
 A/B partner (YouTube Studio "Test & compare"):
-What Happened to Alexander the Great's Body?
+They Stole His Body. Now They May Have Found His Tomb.
+
+Thumbnails (test both in "Test & compare"):
+thumbnail_dig.jpg (HIS TOMB?) and thumbnail_tunnel.jpg (THE TUNNEL TO ALEXANDER?); thumbnail.jpg (WHERE IS HE?) is the backup
 
 Alternatives:
+Archaeologists Found a Giant Tomb Under a Garden in Alexandria. Is It Alexander's?
+Alexander the Great's Lost Tomb May Have Just Been Found
+After 2,000 Years, Have They Found Alexander the Great's Tomb?
+They Stole Alexander the Great's Body. Then It Vanished.
+What Happened to Alexander the Great's Body?
 The Stolen Corpse of Alexander the Great
 The 2,300-Year Hunt for Alexander the Great's Tomb
 Why No One Can Find Alexander the Great's Tomb
