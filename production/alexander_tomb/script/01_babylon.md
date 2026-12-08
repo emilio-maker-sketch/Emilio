@@ -2,7 +2,7 @@
 
 In June of the year 323 before Christ, in the city of Babylon, Alexander of Macedon lay dying.
 > WS | static | vid | night | | c_babylon {src: build/motion/c_babylon.mp4} {STAMP: BABYLON|JUNE, 323 BC}
-> WS | slow push | still | night | | b_babylon_night {src: build/gen/b_babylon_night.png} {at: Alexander of Macedon lay dying}
+> WS | slow push | still | night | | b_babylon_night {src: build/gen/b_babylon_night.png} {at: in the city of Babylon}
 
 He was thirty-two years old. In little more than ten years he had marched from the small kingdom of Macedonia, in the north of Greece, across the Persian Empire to Egypt, to the deserts of Iran, and to the rivers of India. He had never lost a major battle. He ruled more of the known world than any king before him.
 > MS | slow push | photo | neutral | | ref_alex_mosaic {src: build/photos/ref_alex_mosaic.jpg} {LT: Alexander the Great|Alexander Mosaic, Pompeii, c. 100 BC}

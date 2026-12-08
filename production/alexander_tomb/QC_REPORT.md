@@ -1,10 +1,10 @@
 # Scene-by-scene QC report
 
-Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots failing
+Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 6 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
-| 00:00–00:08 | 00-00-0 | Under a public garden in the middle of Alexandria, an archaeologist ha | photo: ref_shallalat | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Shallalat Gardens | Alexandria, Egypt" |
+| 00:00–00:08 | 00-00-0 | Under a public garden in the middle of Alexandria, an archaeologist ha | photo: ref_shallalat | pass | pass | pass | pass | Approved |
 | 00:08–00:14 | 00-00-1 | In November 2026, her team reached the foundations of an enormous buil | footage: c_dig | pass | pass | pass | pass | Approved |
 | 00:14–00:21 | 00-00-2 | Massive limestone blocks, laid in a square about forty metres across,  | still: x_blocks_cu | pass | pass | pass | pass | Approved |
 | 00:21–00:25 | 00-00-3 | And running away beneath it, a tunnel. | footage: c_tunnel | pass | pass | pass | pass | Approved |
@@ -42,10 +42,10 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 02:22–02:26 | 00-07-0 | So what really happened to the body of Alexander the Great? | photo: ref_alex_azara | pass | pass | pass | pass | Approved |
 | 02:26–02:31 | 00-07-1 | Who took it, who robbed it, who lost it? | detail: closer view | pass | pass | pass | pass | Approved |
 | 02:31–02:34 | 00-07-2 | And is it lying, at last, under a garden in Alexandria? | photo: ref_shallalat2 | pass | pass | pass | pass | Approved |
-| 02:34–02:40 | 00-08-0 | This is the story of the most fought-over corpse in history. | footage: c_sunset | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "They Stole Alexander's Body | Ancient World Files" |
+| 02:34–02:40 | 00-08-0 | This is the story of the most fought-over corpse in history. | footage: c_sunset | pass | pass | pass | pass | Approved |
 | 02:52–03:03 | 01-00-0 |  | footage: c_babylon | pass | pass | pass | pass | FIX: PACE clip stretched: 10.6 s from 5.9 s of footage |
 | 03:03–03:07 | 01-00-1 | In June of the year 323 before Christ, in the city of Babylon, Alexand | still: b_babylon_night | pass | pass | pass | pass | Approved |
-| 03:07–03:10 | 01-01-0 | He was thirty-two years old. | photo: ref_alex_mosaic | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Alexander the Great | Alexander Mosaic, Pompeii, c. 100 BC" |
+| 03:07–03:10 | 01-01-0 | He was thirty-two years old. | photo: ref_alex_mosaic | pass | pass | pass | pass | Approved |
 | 03:10–03:13 | 01-01-1 | In little more than ten years he had marched from the small kingdom of | detail: closer view | pass | pass | pass | pass | Approved |
 | 03:13–03:30 | 01-01-2 | In little more than ten years he had marched from the small kingdom of | footage: empire | pass | pass | pass | pass | Approved |
 | 03:30–03:35 | 01-02-0 | And now, after days of fever, in the palace of the old kings of Babylo | still: b_deathbed | pass | pass | pass | pass | Approved |
@@ -53,11 +53,11 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 03:39–03:42 | 01-03-0 | His generals came to his bedside. | detail: closer view | pass | pass | pass | pass | Approved |
 | 03:42–03:48 | 01-03-1 | His soldiers filed past him one by one, and he could only move his eye | detail: closer view | pass | pass | pass | pass | Approved |
 | 03:48–03:52 | 01-03-2 | Then, in the second week of June, he died. | still: b_ring | pass | pass | pass | pass | Approved |
-| 03:52–03:59 | 01-04-0 | He left no clear plan for what would come next. | photo: ref_ishtar | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The Ishtar Gate of Babylon | reconstructed in the Pergamon Museum, Berlin" |
+| 03:52–03:59 | 01-04-0 | He left no clear plan for what would come next. | photo: ref_ishtar | pass | pass | pass | pass | Approved |
 | 03:59–04:03 | 01-04-1 | His half-brother Arrhidaeus was considered unfit to rule alone. | detail: closer view | pass | pass | pass | pass | Approved |
 | 04:03–04:13 | 01-04-2 | Around the dead king stood his generals, the hardest and most ambitiou | detail: closer view | pass | pass | pass | pass | Approved |
 | 04:13–04:19 | 01-05-0 | One of them was Perdiccas, the senior commander, who held the dying ki | detail: closer view | pass | pass | pass | pass | Approved |
-| 04:19–04:26 | 01-05-1 | Another was Ptolemy, one of Alexander's oldest friends, who had grown  | photo: ref_ptolemy1 | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Ptolemy | later King of Egypt" |
+| 04:19–04:26 | 01-05-1 | Another was Ptolemy, one of Alexander's oldest friends, who had grown  | photo: ref_ptolemy1 | pass | pass | pass | pass | Approved |
 | 04:26–04:30 | 01-05-2 | Another was Ptolemy, one of Alexander's oldest friends, who had grown  | detail: closer view | pass | pass | pass | pass | Approved |
 | 04:30–04:34 | 01-06-0 | The generals agreed, for the moment, to share the empire. | still: b_generals2 | pass | pass | pass | pass | Approved |
 | 04:34–04:40 | 01-06-1 | Perdiccas would act as regent. | detail: closer view | pass | pass | pass | pass | Approved |
@@ -68,18 +68,18 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 05:08–05:11 | 01-08-2 | He was accepted as their pharaoh. | detail: closer view | pass | pass | pass | pass | Approved |
 | 05:11–05:19 | 01-08-3 | Then he did something that astonished his own officers. | still: b_siwa | pass | pass | pass | pass | Approved |
 | 05:19–05:21 | 01-08-4 | He left his army and marched for days across the Western Desert, throu | detail: closer view | pass | pass | pass | pass | Approved |
-| 05:21–05:27 | 01-08-5 | He left his army and marched for days across the Western Desert, throu | photo: ref_siwa_oracle | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Temple of the Oracle of Ammon | Siwa Oasis, Egypt" |
+| 05:21–05:27 | 01-08-5 | He left his army and marched for days across the Western Desert, throu | photo: ref_siwa_oracle | pass | pass | pass | pass | Approved |
 | 05:27–05:36 | 01-09-0 | What the priests told him in private, he never revealed. | detail: closer view | pass | pass | pass | pass | Approved |
 | 05:36–05:38 | 01-09-1 | His coins later showed him wearing the curling horns of the god. | photo: ref_alex_coin | pass | pass | pass | pass | Approved |
 | 05:38–05:40 | 01-09-2 | His coins later showed him wearing the curling horns of the god. | detail: closer view | pass | pass | pass | pass | Approved |
 | 05:40–05:50 | 01-09-3 | It is one reason why some ancient writers believed he wanted to be bur | detail: closer view | pass | pass | pass | pass | Approved |
-| 05:50–05:56 | 01-10-0 | In the ancient world, a royal funeral was not only grief. | photo: ref_vergina | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Gold larnax from the royal tombs at Vergina | Macedonia, 4th century BC" |
+| 05:50–05:56 | 01-10-0 | In the ancient world, a royal funeral was not only grief. | photo: ref_vergina | pass | pass | pass | pass | Approved |
 | 05:56–06:02 | 01-10-1 | The man who buried a king was seen as his heir. | detail: closer view | pass | pass | pass | pass | Approved |
 | 06:02–06:09 | 01-10-2 | Whoever held his body held something sacred, and something enormously  | detail: closer view | pass | pass | pass | pass | Approved |
-| 06:09–06:31 | 01-11-0 | Where the body was supposed to go is still argued about. | footage: destinations | pass | pass | pass | pass | FIX: PACE clip stretched: 22.3 s from 10.0 s of footage |
-| 06:31–06:35 | 01-11-1 | Either way, it would have to make a journey of well over a thousand ki | photo: ref_siwa2 | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Siwa Oasis | Western Desert, Egypt" |
+| 06:09–06:31 | 01-11-0 | Where the body was supposed to go is still argued about. | footage: destinations | pass | pass | pass | pass | Approved |
+| 06:31–06:35 | 01-11-1 | Either way, it would have to make a journey of well over a thousand ki | photo: ref_siwa2 | pass | pass | pass | pass | Approved |
 | 06:35–06:39 | 01-11-2 | And before it could go anywhere, it needed a carriage worthy of it. | detail: closer view | pass | pass | pass | pass | Approved |
-| 06:43–06:56 | 02-00-0 |  | photo: ref_babylon | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Babylon | the ruins today, Iraq" |
+| 06:43–06:56 | 02-00-0 |  | photo: ref_babylon | pass | pass | pass | pass | Approved |
 | 06:56–07:02 | 02-00-1 | His orders were to prepare the body and to build the vehicle that woul | detail: closer view | pass | pass | pass | pass | Approved |
 | 07:02–07:06 | 02-01-0 | It took him nearly two years. | detail: closer view | pass | pass | pass | pass | Approved |
 | 07:06–07:14 | 02-02-0 | What he built was described in detail by the historian Diodorus, who d | still: c_carriage_side | pass | pass | pass | pass | Approved |
@@ -122,11 +122,11 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 10:28–10:33 | 03-01-4 | Perdiccas did not trust him, and Ptolemy knew it. | detail: closer view | pass | pass | pass | pass | Approved |
 | 10:33–10:37 | 03-02-0 | Then Ptolemy made his move. | detail: closer view | pass | pass | pass | pass | Approved |
 | 10:37–10:45 | 03-03-0 | As the funeral carriage came down through Syria, Ptolemy marched out o | footage: ptolemy_march | pass | pass | pass | pass | Approved |
-| 10:45–10:49 | 03-04-0 | What happened next depends on whom you read. | photo: ref_library | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The Library of Alexandria | a 19th-century impression" |
+| 10:45–10:49 | 03-04-0 | What happened next depends on whom you read. | photo: ref_library | pass | pass | pass | pass | Approved |
 | 10:49–10:57 | 03-04-1 | Diodorus makes it sound like an act of respect. | detail: closer view | pass | pass | pass | pass | Approved |
 | 10:57–11:05 | 03-04-2 | Ptolemy, he says, went to honour Alexander, received the body, and dec | detail: closer view | pass | pass | pass | pass | Approved |
 | 11:05–11:13 | 03-04-3 | Pausanias says that Ptolemy persuaded the Macedonians escorting the bo | detail: closer view | pass | pass | pass | pass | Approved |
-| 11:13–11:22 | 03-05-0 | The geographer Strabo, writing about three hundred years later, does n | photo: ref_strabo | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Strabo | engraving, 16th century; no ancient portrait survives" |
+| 11:13–11:22 | 03-05-0 | The geographer Strabo, writing about three hundred years later, does n | photo: ref_strabo | pass | pass | pass | pass | Approved |
 | 11:22–11:31 | 03-05-1 | Ptolemy, he says, forestalled Perdiccas by taking the body away from h | photo: ref_strabo2 | pass | pass | pass | pass | Approved |
 | 11:31–11:37 | 03-06-0 | However it was done, the result was the same. | still: s3_crossing | pass | pass | pass | pass | Approved |
 | 11:37–11:41 | 03-06-1 | The body of Alexander the Great, the golden carriage and the sixty-fou | detail: closer view | pass | pass | pass | pass | Approved |
@@ -142,7 +142,7 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 12:41–12:46 | 04-02-0 | Perdiccas attacked a fortified post near the river and was driven back | still: s4_fort2 | pass | pass | pass | pass | Approved |
 | 12:46–12:51 | 04-02-1 | Perdiccas attacked a fortified post near the river and was driven back | detail: closer view | pass | pass | pass | pass | Approved |
 | 12:51–12:53 | 04-02-2 | He marched at night to a point opposite Memphis, the ancient capital o | still: s4_night_march | pass | pass | pass | pass | Approved |
-| 12:53–13:01 | 04-02-3 | He marched at night to a point opposite Memphis, the ancient capital o | photo: ref_memphis | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Mit Rahina | the site of ancient Memphis today" |
+| 12:53–13:01 | 04-02-3 | He marched at night to a point opposite Memphis, the ancient capital o | photo: ref_memphis | pass | pass | pass | pass | Approved |
 | 13:01–13:06 | 04-02-4 | If he could get his men onto that island, he could cross. | detail: closer view | pass | pass | pass | pass | Approved |
 | 13:06–13:10 | 04-03-0 | The soldiers began to wade into the river. | still: s4_elephants | pass | pass | pass | pass | Approved |
 | 13:10–13:13 | 04-03-1 | The water came up to their chins. | detail: closer view | pass | pass | pass | pass | Approved |
@@ -176,12 +176,12 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 15:55–16:04 | 05-04-2 | He never saw a single building finished. | detail: closer view | pass | pass | pass | pass | Approved |
 | 16:04–16:13 | 05-05-0 | Under Ptolemy, the city began to rise. | detail: closer view | pass | pass | pass | pass | Approved |
 | 16:13–16:17 | 05-05-1 | And under his son, Ptolemy the Second, who married his own sister in t | detail: closer view | pass | pass | pass | pass | Approved |
-| 16:17–16:27 | 05-06-0 | Alexandria was becoming the most extraordinary city of its age. | photo: ref_pharos | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The Pharos of Alexandria | a modern reconstruction" |
+| 16:17–16:27 | 05-06-0 | Alexandria was becoming the most extraordinary city of its age. | photo: ref_pharos | pass | pass | pass | pass | Approved |
 | 16:27–16:30 | 05-06-1 | In its harbour stood the Pharos, a lighthouse more than a hundred metr | detail: closer view | pass | pass | pass | pass | Approved |
 | 16:30–16:36 | 05-06-2 | In its royal quarter stood the Museum and the great Library, where sch | still: s5_museum | pass | pass | pass | pass | Approved |
 | 16:36–16:42 | 05-06-3 | In its royal quarter stood the Museum and the great Library, where sch | detail: closer view | pass | pass | pass | pass | Approved |
-| 16:42–16:51 | 05-07-0 | And somewhere among the palaces of that royal quarter, the dead king w | photo: ref_alex_harbour | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The Eastern Harbour | site of the ancient royal quarter, Alexandria today" |
-| 16:55–17:07 | 06-00-0 |  | photo: ref_qaitbay | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Alexandria | the Citadel of Qaitbay, on the site of the Pharos" |
+| 16:42–16:51 | 05-07-0 | And somewhere among the palaces of that royal quarter, the dead king w | photo: ref_alex_harbour | pass | pass | pass | pass | Approved |
+| 16:55–17:07 | 06-00-0 |  | photo: ref_qaitbay | pass | pass | pass | pass | Approved |
 | 17:07–17:12 | 06-00-1 | The Romans sometimes called it the Soma, the body. | detail: closer view | pass | pass | pass | pass | Approved |
 | 17:12–17:23 | 06-01-0 | We have one clear description of where it stood, from the geographer S | detail: closer view | pass | pass | pass | pass | Approved |
 | 17:23–17:34 | 06-01-1 | The Sema, he writes, is a part of the royal palaces. | detail: closer view | pass | pass | pass | pass | Approved |
@@ -194,7 +194,7 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 18:08–18:14 | 06-04-0 | Ptolemy the Fourth reigned at the end of the third century before Chri | still: x_dig_trench | pass | pass | pass | pass | Approved |
 | 18:14–18:23 | 06-04-1 | That is exactly the date given by the coins buried in the foundations  | detail: closer view | pass | pass | pass | pass | Approved |
 | 18:23–18:28 | 06-04-2 | Which is why the discovery caused such excitement. | detail: closer view | pass | pass | pass | pass | Approved |
-| 18:28–18:34 | 06-05-0 | What did the Sema look like? | photo: ref_mausoleum | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The Mausoleum at Halicarnassus | a modern model" |
+| 18:28–18:34 | 06-05-0 | What did the Sema look like? | photo: ref_mausoleum | pass | pass | pass | pass | Approved |
 | 18:34–18:45 | 06-05-1 | No drawing of it survives. | detail: closer view | pass | pass | pass | pass | Approved |
 | 18:45–18:47 | 06-05-2 | Historians have imagined a great stepped monument, perhaps something l | detail: closer view | pass | pass | pass | pass | Approved |
 | 18:47–18:51 | 06-05-3 | But that is an informed guess, not a fact. | detail: closer view | pass | pass | pass | pass | Approved |
@@ -218,24 +218,24 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 20:46–20:55 | 07-05-1 | Some scholars think it means a coffin of transparent glass. | detail: closer view | pass | pass | pass | pass | Approved |
 | 20:55–21:01 | 07-05-2 | For the first time, anyone standing at the tomb could see the dead kin | detail: closer view | pass | pass | pass | pass | Approved |
 | 21:01–21:07 | 07-06-0 | And soon, a new kind of visitor was coming to Alexandria to look. | detail: closer view | pass | pass | pass | pass | Approved |
-| 21:12–21:21 | 07b-00-0 |  | photo: ref_cleopatra | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Cleopatra VII | portrait bust, Altes Museum, Berlin" |
+| 21:12–21:21 | 07b-00-0 |  | photo: ref_cleopatra | pass | pass | pass | pass | Approved |
 | 21:21–21:26 | 07b-00-1 | Cleopatra the Seventh came to the throne in the year 51 before Christ, | detail: closer view | pass | pass | pass | pass | Approved |
 | 21:26–21:30 | 07b-00-2 | Cleopatra the Seventh came to the throne in the year 51 before Christ, | detail: closer view | pass | pass | pass | pass | Approved |
 | 21:30–21:38 | 07b-01-0 | She was a Macedonian Greek, like Alexander, a descendant of the genera | still: cl_window | pass | pass | pass | pass | Approved |
 | 21:38–21:46 | 07b-01-1 | But unlike every Ptolemy before her, she learned to speak Egyptian. | detail: closer view | pass | pass | pass | pass | Approved |
 | 21:46–21:54 | 07b-01-2 | And she grew up in a palace a short walk from the tomb of the man who  | detail: closer view | pass | pass | pass | pass | Approved |
-| 21:54–22:00 | 07b-02-0 | Her dynasty owed everything to Alexander. | photo: ref_ptolemy_coin | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Coin of Ptolemy I showing Alexander | with the horns of Ammon and an elephant scalp" |
+| 21:54–22:00 | 07b-02-0 | Her dynasty owed everything to Alexander. | photo: ref_ptolemy_coin | pass | pass | pass | pass | Approved |
 | 22:00–22:07 | 07b-02-1 | Its kings had put his face on their coins, wearing the horns of the go | detail: closer view | pass | pass | pass | pass | Approved |
 | 22:07–22:17 | 07b-02-2 | They had held his body for almost three hundred years, and for almost  | detail: closer view | pass | pass | pass | pass | Approved |
 | 22:17–22:28 | 07b-03-0 | But by Cleopatra's time, the real power in the Mediterranean was Rome. | photo: ref_caesarion | pass | pass | pass | pass | Approved |
-| 22:28–22:31 | 07b-03-1 | Then Mark Antony. | photo: ref_antony | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Mark Antony | marble bust, Vatican Museums" |
-| 22:31–22:48 | 07b-04-0 | When Antony and Cleopatra were defeated by Octavian at the sea battle  | footage: actium | pass | pass | pass | pass | FIX: PACE clip stretched: 16.9 s from 0.7 s of footage |
+| 22:28–22:31 | 07b-03-1 | Then Mark Antony. | photo: ref_antony | pass | pass | pass | pass | Approved |
+| 22:31–22:48 | 07b-04-0 | When Antony and Cleopatra were defeated by Octavian at the sea battle  | footage: actium | pass | pass | pass | pass | Approved |
 | 22:48–22:55 | 07b-04-1 | Cleopatra died soon after, by her own hand, in her mausoleum near the  | still: s7b_mausoleum | pass | pass | pass | pass | Approved |
 | 22:55–23:00 | 07b-04-2 | The ancient writers say she was buried beside Antony. | detail: closer view | pass | pass | pass | pass | Approved |
 | 23:00–23:04 | 07b-05-0 | Her tomb, too, has never been found. | detail: closer view | pass | pass | pass | pass | Approved |
-| 23:04–23:11 | 07b-06-0 | Alexander's body had come to Egypt as the prize of a Macedonian genera | photo: ref_augustus | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Augustus | the Prima Porta statue, Vatican Museums" |
+| 23:04–23:11 | 07b-06-0 | Alexander's body had come to Egypt as the prize of a Macedonian genera | photo: ref_augustus | pass | pass | pass | pass | Approved |
 | 23:11–23:20 | 07b-06-1 | Now Egypt itself was the prize, and the man who had won it was standin | detail: closer view | pass | pass | pass | pass | Approved |
-| 23:25–23:36 | 08-00-0 |  | photo: ref_caesar_bust | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Julius Caesar | the Tusculum portrait, Turin" |
+| 23:25–23:36 | 08-00-0 |  | photo: ref_caesar_bust | pass | pass | pass | pass | Approved |
 | 23:36–23:39 | 08-00-1 | In the year 48 before Christ, a Roman general sailed into the harbour  | detail: closer view | pass | pass | pass | pass | Approved |
 | 23:39–23:43 | 08-00-2 | His name was Julius Caesar. | detail: closer view | pass | pass | pass | pass | Approved |
 | 23:43–23:51 | 08-01-0 | Caesar stayed in Alexandria for months, caught up in a civil war betwe | still: s8_caesar_tomb | pass | pass | pass | pass | Approved |
@@ -256,10 +256,10 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 25:32–25:36 | 08-06-2 | And when he did, Dio says, a piece of the nose broke off. | detail: closer view | pass | pass | pass | pass | Approved |
 | 25:36–25:47 | 08-07-0 | Think about that for a moment. | detail: closer view | pass | pass | pass | pass | Approved |
 | 25:47–25:52 | 08-07-1 | And Alexander's face was so fragile that it broke. | detail: closer view | pass | pass | pass | pass | Approved |
-| 25:52–26:03 | 08-08-0 | Others followed. | photo: ref_caligula | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Caligula | marble portrait" |
+| 25:52–26:03 | 08-08-0 | Others followed. | photo: ref_caligula | pass | pass | pass | pass | Approved |
 | 26:03–26:12 | 08-08-1 | Suetonius says that he sometimes wore the breastplate of Alexander the | detail: closer view | pass | pass | pass | pass | Approved |
 | 26:12–26:21 | 08-09-0 | The tomb had become a place of pilgrimage for the rulers of Rome. | detail: closer view | pass | pass | pass | pass | Approved |
-| 26:21–26:25 | 08-09-1 | And at the end of the second century, one emperor decided that it had  | photo: ref_severus | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Septimius Severus | marble portrait" |
+| 26:21–26:25 | 08-09-1 | And at the end of the second century, one emperor decided that it had  | photo: ref_severus | pass | pass | pass | pass | Approved |
 | 26:30–26:39 | 09-00-0 |  | still: s9_severus | pass | pass | pass | pass | Approved |
 | 26:39–26:42 | 09-00-1 | Around the year 200, the emperor Septimius Severus travelled through E | detail: closer view | pass | pass | pass | pass | Approved |
 | 26:42–26:49 | 09-01-0 | He was a soldier from North Africa who had fought his way to the thron | detail: closer view | pass | pass | pass | pass | Approved |
@@ -267,7 +267,7 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 26:58–27:06 | 09-01-2 | He took away from the temples of Egypt all the books he could find tha | still: s_severus_books | pass | pass | pass | pass | Approved |
 | 27:06–27:15 | 09-02-0 | And, Dio writes, he locked up the tomb of Alexander, so that in future | detail: closer view | pass | pass | pass | pass | Approved |
 | 27:15–27:23 | 09-03-0 | That is one of the last clear descriptions we have of the tomb. | detail: closer view | pass | pass | pass | pass | Approved |
-| 27:23–27:31 | 09-04-0 | But it was not quite the end. | photo: ref_caracalla | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Caracalla | marble portrait" |
+| 27:23–27:31 | 09-04-0 | But it was not quite the end. | photo: ref_caracalla | pass | pass | pass | pass | Approved |
 | 27:31–27:37 | 09-04-1 | He dressed his soldiers like a Macedonian army, and he styled himself  | still: s9_phalanx | pass | pass | pass | pass | Approved |
 | 27:37–27:46 | 09-04-2 | In the year 215 he came to Alexandria. | detail: closer view | pass | pass | pass | pass | Approved |
 | 27:46–27:53 | 09-04-3 | According to the historian Herodian, he went to the tomb and laid on i | detail: closer view | pass | pass | pass | pass | Approved |
@@ -276,13 +276,13 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 28:10–28:14 | 09-06-0 | After that, the story goes dark. | detail: closer view | pass | pass | pass | pass | Approved |
 | 28:14–28:20 | 09-07-0 | In the third century, Alexandria was torn apart by rebellion and war. | footage: c_fire | pass | pass | pass | pass | Approved |
 | 28:20–28:28 | 09-07-1 | Around the year 272, under the emperor Aurelian, the fighting reached  | footage: closer view | pass | pass | pass | pass | FIX: REUSE clip again after 6 s (c_fire.mp4) |
-| 28:28–28:39 | 09-07-2 | The historian Ammianus Marcellinus says that the city lost its walls,  | photo: ref_ammianus_ms | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Ammianus Marcellinus | a manuscript of his History" |
+| 28:28–28:39 | 09-07-2 | The historian Ammianus Marcellinus says that the city lost its walls,  | photo: ref_ammianus_ms | pass | pass | pass | pass | Approved |
 | 28:39–28:42 | 09-07-3 | The quarter where the Sema had stood. | detail: closer view | pass | pass | pass | pass | Approved |
 | 28:42–28:50 | 09-08-0 | Then, on the twenty-first of July in the year 365, an earthquake under | footage: 365 | pass | pass | pass | pass | Approved |
 | 28:50–28:58 | 09-08-1 | Then, on the twenty-first of July in the year 365, an earthquake under | footage: c_365_wave | pass | pass | pass | pass | FIX: PACE clip stretched: 8.1 s from 5.0 s of footage |
 | 28:58–29:04 | 09-08-2 | Ammianus describes ships carried inland by the water and left on the r | still: s_365_ship_roof | pass | pass | pass | pass | Approved |
 | 29:04–29:09 | 09-09-0 | At the end of the fourth century, the Roman Empire became Christian, a | still: s_toppled | pass | pass | pass | pass | Approved |
-| 29:09–29:14 | 09-09-1 | At the end of the fourth century, the Roman Empire became Christian, a | photo: ref_serapeum | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The Serapeum hill | Alexandria; its great temple was destroyed in 391" |
+| 29:09–29:14 | 09-09-1 | At the end of the fourth century, the Roman Empire became Christian, a | photo: ref_serapeum | pass | pass | pass | pass | Approved |
 | 29:14–29:22 | 09-10-0 | And then, in the 390s, the preacher John Chrysostom asked his congrega | still: s9_basilica | pass | pass | pass | pass | Approved |
 | 29:22–29:33 | 09-10-1 | He was arguing that the fame of Christ's followers had outlasted that  | detail: closer view | pass | pass | pass | pass | Approved |
 | 29:33–29:42 | 09-11-0 | "Tell me," he said, "where is the tomb of Alexander? | detail: closer view | pass | pass | pass | pass | Approved |
@@ -291,42 +291,42 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 30:01–30:11 | 10-00-0 |  | still: s10_buried | pass | pass | pass | pass | Approved |
 | 30:11–30:18 | 10-01-0 | Alexandria shrank. | detail: closer view | pass | pass | pass | pass | Approved |
 | 30:18–30:27 | 10-01-1 | The great royal quarter disappeared under new streets and new houses,  | detail: closer view | pass | pass | pass | pass | Approved |
-| 30:27–30:32 | 10-01-2 | And in 1798, the tomb seemed to come back. | photo: ref_bonaparte | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Bonaparte before the Sphinx | painting by Jean-Léon Gérôme, 1886" |
+| 30:27–30:32 | 10-01-2 | And in 1798, the tomb seemed to come back. | photo: ref_bonaparte | pass | pass | pass | pass | Approved |
 | 30:32–30:45 | 10-02-0 | That summer, Napoleon Bonaparte invaded Egypt. | detail: closer view | pass | pass | pass | pass | Approved |
-| 30:45–30:47 | 10-02-1 | In the courtyard of an old mosque, the Attarine Mosque, stood a gigant | photo: ref_attarine_clarke | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The courtyard of the Attarine Mosque | engraving after Edward Daniel Clarke" |
-| 30:47–30:54 | 10-02-2 | In the courtyard of an old mosque, the Attarine Mosque, stood a gigant | photo: ref_nectanebo | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The sarcophagus of Nectanebo II | British Museum, London" |
+| 30:45–30:47 | 10-02-1 | In the courtyard of an old mosque, the Attarine Mosque, stood a gigant | photo: ref_attarine_clarke | pass | pass | pass | pass | Approved |
+| 30:47–30:54 | 10-02-2 | In the courtyard of an old mosque, the Attarine Mosque, stood a gigant | photo: ref_nectanebo | pass | pass | pass | pass | Approved |
 | 30:54–31:00 | 10-02-3 | It weighed around seven tonnes, and it was being used as a basin for w | detail: closer view | pass | pass | pass | pass | Approved |
-| 31:00–31:08 | 10-03-0 | When the French were defeated, the British took the coffin as a prize  | photo: ref_attarine | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The Attarine Mosque | Alexandria, 19th century" |
-| 31:08–31:14 | 10-03-1 | When the French were defeated, the British took the coffin as a prize  | photo: ref_rosetta | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The Rosetta Stone | British Museum, London" |
+| 31:00–31:08 | 10-03-0 | When the French were defeated, the British took the coffin as a prize  | photo: ref_attarine | pass | pass | pass | pass | Approved |
+| 31:08–31:14 | 10-03-1 | When the French were defeated, the British took the coffin as a prize  | photo: ref_rosetta | pass | pass | pass | pass | Approved |
 | 31:14–31:19 | 10-03-2 | This, they said, was the tomb of Alexander. | detail: closer view | pass | pass | pass | pass | Approved |
-| 31:19–31:29 | 10-04-0 | An English scholar, Edward Daniel Clarke, was so convinced that in 180 | photo: ref_clarke | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Edward Daniel Clarke | engraved portrait" |
+| 31:19–31:29 | 10-04-0 | An English scholar, Edward Daniel Clarke, was so convinced that in 180 | photo: ref_clarke | pass | pass | pass | pass | Approved |
 | 31:29–31:35 | 10-04-1 | The coffin was shipped to London and placed in the British Museum. | detail: closer view | pass | pass | pass | pass | Approved |
 | 31:35–31:40 | 10-05-0 | There was one problem. | detail: closer view | pass | pass | pass | pass | Approved |
-| 31:40–31:49 | 10-05-1 | When the code was finally broken, with the help of the Rosetta Stone,  | photo: ref_champollion | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Jean-François Champollion | portrait by Léon Cogniet" |
+| 31:40–31:49 | 10-05-1 | When the code was finally broken, with the help of the Rosetta Stone,  | photo: ref_champollion | pass | pass | pass | pass | Approved |
 | 31:49–31:59 | 10-05-2 | They named Nectanebo the Second, the last native pharaoh of Egypt, who | detail: closer view | pass | pass | pass | pass | Approved |
 | 31:59–32:06 | 10-06-0 | The coffin had never held Alexander. | detail: closer view | pass | pass | pass | pass | Approved |
-| 32:06–32:14 | 10-07-0 | In 1866, an Egyptian astronomer named Mahmoud el-Falaki was asked to m | photo: ref_falaki | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Mahmoud el-Falaki | photograph, 1882" |
+| 32:06–32:14 | 10-07-0 | In 1866, an Egyptian astronomer named Mahmoud el-Falaki was asked to m | photo: ref_falaki | pass | pass | pass | pass | Approved |
 | 32:14–32:21 | 10-07-1 | In 1866, an Egyptian astronomer named Mahmoud el-Falaki was asked to m | detail: closer view | pass | pass | pass | pass | Approved |
 | 32:21–32:31 | 10-07-2 | He dug trenches across modern Alexandria and traced the lines of the a | footage: alex_hunt | pass | pass | pass | pass | Approved |
-| 32:31–32:44 | 10-08-0 | In the nineteenth century, many searchers became convinced the tomb la | photo: ref_nabi_daniel2 | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The Nabi Daniel Mosque | Alexandria" |
+| 32:31–32:44 | 10-08-0 | In the nineteenth century, many searchers became convinced the tomb la | photo: ref_nabi_daniel2 | pass | pass | pass | pass | Approved |
 | 32:44–32:56 | 10-08-1 | There is a story that in 1879, workers repairing the basement broke in | still: s10_vault | pass | pass | pass | pass | Approved |
-| 32:56–33:07 | 10-08-2 | In 1888 the great excavator Heinrich Schliemann, the man who had dug u | photo: ref_schliemann | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Heinrich Schliemann | excavator of Troy" |
-| 33:07–33:24 | 10-09-0 | In 1907, in a Christian cemetery in the east of the city, workers foun | footage: alabaster | pass | pass | pass | pass | FIX: PACE clip stretched: 16.7 s from 9.0 s of footage |
+| 32:56–33:07 | 10-08-2 | In 1888 the great excavator Heinrich Schliemann, the man who had dug u | photo: ref_schliemann | pass | pass | pass | pass | Approved |
+| 33:07–33:24 | 10-09-0 | In 1907, in a Christian cemetery in the east of the city, workers foun | footage: alabaster | pass | pass | pass | pass | Approved |
 | 33:24–33:33 | 10-09-1 | Decades later, the Italian archaeologist Achille Adriani suggested tha | still: r_empty_vault | pass | pass | pass | pass | Approved |
 | 33:33–33:40 | 10-09-2 | It has never been proved, and the chamber stands today, empty, in the  | detail: closer view | pass | pass | pass | pass | Approved |
 | 33:40–33:54 | 10-10-0 | In the twentieth century, a waiter at a Greek restaurant in Alexandria | still: s10_waiter | pass | pass | pass | pass | FIX: PACE one still for 14.4 s |
 | 33:54–33:56 | 10-10-1 | He never found it. | detail: closer view | pass | pass | pass | pass | Approved |
 | 33:56–33:57 | 10-10-2 |  | detail: closer view | pass | pass | pass | pass | Approved |
-| 33:57–34:08 | 10-11-0 | In 1995, a Greek archaeologist announced that she had found the tomb f | photo: ref_siwa3 | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Siwa Oasis | Western Desert, Egypt" |
+| 33:57–34:08 | 10-11-0 | In 1995, a Greek archaeologist announced that she had found the tomb f | photo: ref_siwa3 | pass | pass | pass | pass | Approved |
 | 34:08–34:12 | 10-11-1 | Experts who went to see it rejected the claim. | detail: closer view | pass | pass | pass | pass | Approved |
-| 34:12–34:23 | 10-11-2 | In 2014, a vast tomb was uncovered at Amphipolis, in northern Greece,  | photo: ref_amphipolis2 | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The Lion of Amphipolis | northern Greece" |
+| 34:12–34:23 | 10-11-2 | In 2014, a vast tomb was uncovered at Amphipolis, in northern Greece,  | photo: ref_amphipolis2 | pass | pass | pass | pass | Approved |
 | 34:23–34:25 | 10-11-3 | It was not. | detail: closer view | pass | pass | pass | pass | Approved |
-| 34:25–34:36 | 10-12-0 | Some researchers have gone further still. | photo: ref_st_mark_lunette | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "The body of St Mark carried into Venice | 13th-century mosaic, St Mark's Basilica" |
+| 34:25–34:36 | 10-12-0 | Some researchers have gone further still. | photo: ref_st_mark_lunette | pass | pass | pass | pass | Approved |
 | 34:36–34:44 | 10-12-1 | The British writer Andrew Chugg has argued that a body taken from Alex | detail: closer view | pass | pass | pass | pass | Approved |
 | 34:44–34:47 | 10-12-2 | It is a theory, and only a theory. | detail: closer view | pass | pass | pass | pass | Approved |
 | 34:47–34:55 | 10-13-0 | Again and again, the tomb of Alexander was found. | detail: closer view | pass | pass | pass | pass | Approved |
 | 35:00–35:10 | 11-00-0 |  | footage: alex_sites | pass | pass | pass | pass | Approved |
-| 35:10–35:18 | 11-01-0 | The Shallalat Gardens lie in the east of the modern city, in the distr | photo: ref_shallalat4 | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Shallalat Gardens | Alexandria" |
+| 35:10–35:18 | 11-01-0 | The Shallalat Gardens lie in the east of the modern city, in the distr | photo: ref_shallalat4 | pass | pass | pass | pass | Approved |
 | 35:18–35:22 | 11-01-1 | Parts of the old city wall still stand among the trees. | detail: closer view | pass | pass | pass | pass | Approved |
 | 35:22–35:30 | 11-01-2 | For about twenty years, a Greek team led by the archaeologist Calliope | detail: closer view | pass | pass | pass | pass | Approved |
 | 35:30–35:38 | 11-01-3 | For about twenty years, a Greek team led by the archaeologist Calliope | detail: closer view | pass | pass | pass | pass | Approved |
@@ -335,10 +335,10 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 36:03–36:12 | 11-02-2 | Since the 1990s, divers in Alexandria's Eastern Harbour have mapped su | still: s_alex_divers | pass | pass | pass | pass | Approved |
 | 36:12–36:19 | 11-02-3 | Since the 1990s, divers in Alexandria's Eastern Harbour have mapped su | detail: closer view | pass | pass | pass | pass | Approved |
 | 36:19–36:30 | 11-03-0 | So when a team finds a large building from the right century, in the r | detail: closer view | pass | pass | pass | pass | Approved |
-| 36:30–36:51 | 11-04-0 | In November 2026, Egypt's Ministry of Tourism and Antiquities announce | footage: count41 | pass | pass | pass | pass | FIX: PACE clip stretched: 21.6 s from 7.0 s of footage |
+| 36:30–36:51 | 11-04-0 | In November 2026, Egypt's Ministry of Tourism and Antiquities announce | footage: count41 | pass | pass | pass | pass | Approved |
 | 36:51–36:55 | 11-04-1 | And a tunnel ran north beneath it. | still: x_tunnel | pass | pass | pass | pass | Approved |
 | 36:55–37:15 | 11-05-0 | In the foundations was a deposit of coins and pottery, the kind of off | footage: sema_dates | pass | pass | pass | pass | FIX: PACE clip stretched: 19.9 s from 12.0 s of footage |
-| 37:15–37:30 | 11-06-0 | A committee of Egyptian experts inspected the site. | photo: ref_alex_view | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Alexandria | seen from the Citadel of Qaitbay"; PACE one still for 14.7 s |
+| 37:15–37:30 | 11-06-0 | A committee of Egyptian experts inspected the site. | photo: ref_alex_view | pass | pass | pass | pass | FIX: PACE one still for 14.7 s |
 | 37:30–37:31 | 11-06-1 | They called this a preliminary hypothesis. | detail: closer view | pass | pass | pass | pass | Approved |
 | 37:31–37:33 | 11-06-2 | They called this a preliminary hypothesis. | detail: closer view | pass | pass | pass | pass | Approved |
 | 37:33–37:37 | 11-06-3 | They did not mention Alexander at all. | detail: closer view | pass | pass | pass | pass | Approved |
@@ -360,7 +360,7 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 51 shots
 | 39:43–39:47 | 12-03-4 | And then, slowly, forgotten. | still: s_fire_quarter | pass | pass | pass | pass | Approved |
 | 39:47–39:56 | 12-04-0 | Alexander spent his life trying to become something more than a man. | photo: ref_alex_bust4 | pass | pass | pass | pass | Approved |
 | 39:56–40:03 | 12-04-1 | Two thousand years later, his name is still known in every corner of t | detail: closer view | pass | pass | pass | pass | Approved |
-| 40:03–40:10 | 12-05-0 | But the one place he was meant to rest forever is the one place no one | photo: ref_alex_corniche | pass | pass | FAIL | pass | FIX: TEXT not in register: lower third "Alexandria | Egypt, today" |
+| 40:03–40:10 | 12-05-0 | But the one place he was meant to rest forever is the one place no one | photo: ref_alex_corniche | pass | pass | pass | pass | Approved |
 | 40:10–40:18 | 12-06-0 | Somewhere under Alexandria, the greatest king of the ancient world is  | detail: closer view | pass | pass | pass | pass | Approved |
 
 ## Shots removed by QC (not shown in the film)

@@ -38,7 +38,7 @@ PLAN['09_sealed'] = [
  ["G s9_streets", "D 0.2,0.2,0.8,0.8 ; at=It is the last time"],
  ["D 0.35,0.35,0.65,0.65"],
  ["C c_fire", "P ref_ammianus_ms ; at=The historian Ammianus ; lt=Ammianus Marcellinus|a manuscript of his History"],
- ["M 365", "C c_365_wave ; at=sent a great wave", "G s_365_ship_roof ; at=left on the roofs of houses"],
+ ["M 365", "C c_365_wave ; at=sent a great wave", "G s_365_ship_roof ; at=Ammianus describes ships"],
  ["G s_toppled", "P ref_serapeum ; at=the old temples of Alexandria ; lt=The Serapeum hill|Alexandria; its great temple was destroyed in 391"],
  ["G s9_basilica", "D 0.2,0.0,0.8,0.6 ; at=He was arguing"],
  ["D 0.1,0.1,0.9,0.9", "D 0.3,0.0,0.7,0.5 ; at=his tomb, even his own people ; q=his tomb even his own people know not|John Chrysostom, Homily 26 on 2 Corinthians (translated)"],

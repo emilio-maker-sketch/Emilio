@@ -27,6 +27,7 @@ In the foundations was a deposit of coins and pottery, the kind of offering laid
 
 A committee of Egyptian experts inspected the site. Their conclusion was careful. The building, they said, may have had a funerary purpose, and it could be connected with the royal tombs of Ptolemy the Fourth. They called this a preliminary hypothesis. They did not mention Alexander at all.
 > MS | slow push | photo | neutral | | ref_alex_view {src: build/photos/ref_alex_view.jpg} {LT: Alexandria|seen from the Citadel of Qaitbay}
+> CU | slow push | detail | neutral | | crop=0.2,0.2,0.8,0.8 · closer view {at: Their conclusion was careful}
 > CU | slow push | detail | neutral | | crop=0.2,0.2,0.8,0.8 · closer view {at: They called this}
 > CU | slow push | detail | neutral | | crop=0.1,0.3,0.6,0.9 · closer view {at: They called this}
 > CU | slow push | detail | neutral | | crop=0.5,0.2,1.0,0.8 · closer view {at: They did not mention}

@@ -30,14 +30,13 @@ After that, the story goes dark.
 
 In the third century, Alexandria was torn apart by rebellion and war. Around the year 272, under the emperor Aurelian, the fighting reached the royal quarter itself. The historian Ammianus Marcellinus says that the city lost its walls, and the greater part of the district called the Bruchion, the old quarter of the palaces. The quarter where the Sema had stood.
 > WS | static | vid | night | | c_fire {src: build/motion/c_fire.mp4}
-> CU | slow push | detail | night | | crop=0.0,0.0,0.6,0.6 · closer view {at: Around the year 272}
 > MS | slow push | photo | neutral | | ref_ammianus_ms {src: build/photos/ref_ammianus_ms.jpg} {at: The historian Ammianus} {LT: Ammianus Marcellinus|a manuscript of his History}
 > CU | slow push | detail | night | | crop=0.2,0.2,0.8,0.8 · closer view {at: The quarter where the Sema}
 
 Then, on the twenty-first of July in the year 365, an earthquake under the sea off Crete sent a great wave across the eastern Mediterranean. Ammianus describes ships carried inland by the water and left on the roofs of houses, and he says this happened at Alexandria.
 > MAP | static | vid | map | | 365 {src: build/motion/g_365.mp4}
 > WS | static | vid | night | | c_365_wave {src: build/motion/c_365_wave.mp4} {at: sent a great wave}
-> WS | slow push | still | night | | s_365_ship_roof {src: build/gen/s_365_ship_roof.png} {at: left on the roofs of houses}
+> WS | slow push | still | night | | s_365_ship_roof {src: build/gen/s_365_ship_roof.png} {at: Ammianus describes ships}
 
 At the end of the fourth century, the Roman Empire became Christian, and the old temples of Alexandria were closed and torn down.
 > WS | slow push | still | night | | s_toppled {src: build/gen/s_toppled.png}

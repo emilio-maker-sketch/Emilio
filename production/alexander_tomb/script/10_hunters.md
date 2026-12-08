@@ -48,6 +48,7 @@ In 1907, in a Christian cemetery in the east of the city, workers found a small 
 
 In the twentieth century, a waiter at a Greek restaurant in Alexandria, an amateur named Stelios Koumoutsos, spent decades and more than a hundred unauthorised digs looking for the tomb under the city. He never found it.
 > WS | slow push | still | neutral | | s10_waiter {src: build/gen/s10_waiter.png}
+> CU | slow push | detail | neutral | | crop=0.0,0.2,0.6,0.8 · closer view {at: spent decades}
 > CU | slow push | detail | neutral | | crop=0.2,0.0,0.8,0.6 · closer view {at: He never found it}
 > CU | slow push | detail | neutral | | crop=0.3,0.0,0.9,0.6 · closer view {at: He never found it}
 
