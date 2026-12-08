@@ -40,15 +40,16 @@ for k in used:
     lines.append(f"{(c.get('title') or k)[5:]} - {a + ', ' if a else ''}{c.get('lic') or 'see file page'}")
 open(f'{OUT}/pinned_comment.txt', 'w').write('\n'.join(lines) + '\n')
 open(f'{OUT}/titles.txt', 'w').write("""Recommended:
-They May Have Just Found Alexander the Great's Tomb
+They Stole Alexander the Great's Body. Now They May Have Found His Tomb.
 
 A/B partner (YouTube Studio "Test & compare"):
-They Stole His Body. Now They May Have Found His Tomb.
+They Dug Under a Garden for 20 Years. Is This Alexander the Great's Tomb?
 
 Thumbnails (test both in "Test & compare"):
 thumbnail_dig.jpg (HIS TOMB?) and thumbnail_tunnel.jpg (THE TUNNEL TO ALEXANDER?); thumbnail.jpg (WHERE IS HE?) is the backup
 
 Alternatives:
+They May Have Just Found Alexander the Great's Tomb
 Archaeologists Found a Giant Tomb Under a Garden in Alexandria. Is It Alexander's?
 Alexander the Great's Lost Tomb May Have Just Been Found
 After 2,000 Years, Have They Found Alexander the Great's Tomb?
