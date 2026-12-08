@@ -45,8 +45,8 @@ They Stole Alexander the Great's Body. Now They May Have Found His Tomb.
 A/B partner (YouTube Studio "Test & compare"):
 They Dug Under a Garden for 20 Years. Is This Alexander the Great's Tomb?
 
-Thumbnails (test both in "Test & compare"):
-thumbnail_dig.jpg (HIS TOMB?) and thumbnail_tunnel.jpg (THE TUNNEL TO ALEXANDER?); thumbnail.jpg (WHERE IS HE?) is the backup
+Thumbnails (test in "Test & compare"):
+thumbnail_split.jpg (STOLEN 323 BC | FOUND? 2026) first choice; thumbnail_dig.jpg (HIS TOMB?) and thumbnail_tunnel.jpg (THE TUNNEL TO ALEXANDER?); thumbnail.jpg (WHERE IS HE?) is the backup
 
 Alternatives:
 They May Have Just Found Alexander the Great's Tomb
