@@ -1,6 +1,6 @@
 # Scene-by-scene QC report
 
-Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 6 shots failing
+Runtime 40.3 min · 360 shots · 264/360 cuts on a sentence boundary · 0 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
@@ -43,8 +43,8 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 6 shots 
 | 02:26–02:31 | 00-07-1 | Who took it, who robbed it, who lost it? | detail: closer view | pass | pass | pass | pass | Approved |
 | 02:31–02:34 | 00-07-2 | And is it lying, at last, under a garden in Alexandria? | photo: ref_shallalat2 | pass | pass | pass | pass | Approved |
 | 02:34–02:40 | 00-08-0 | This is the story of the most fought-over corpse in history. | footage: c_sunset | pass | pass | pass | pass | Approved |
-| 02:52–03:03 | 01-00-0 |  | footage: c_babylon | pass | pass | pass | pass | FIX: PACE clip stretched: 10.6 s from 5.9 s of footage |
-| 03:03–03:07 | 01-00-1 | In June of the year 323 before Christ, in the city of Babylon, Alexand | still: b_babylon_night | pass | pass | pass | pass | Approved |
+| 02:52–03:00 | 01-00-0 |  | footage: c_babylon | pass | pass | pass | pass | Approved |
+| 03:00–03:07 | 01-00-1 | In June of the year 323 before Christ, in the city of Babylon, Alexand | still: b_babylon_night | pass | pass | pass | pass | Approved |
 | 03:07–03:10 | 01-01-0 | He was thirty-two years old. | photo: ref_alex_mosaic | pass | pass | pass | pass | Approved |
 | 03:10–03:13 | 01-01-1 | In little more than ten years he had marched from the small kingdom of | detail: closer view | pass | pass | pass | pass | Approved |
 | 03:13–03:30 | 01-01-2 | In little more than ten years he had marched from the small kingdom of | footage: empire | pass | pass | pass | pass | Approved |
@@ -274,13 +274,13 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 6 shots 
 | 27:53–28:04 | 09-05-0 | It was a strange visit. | still: s9_streets | pass | pass | pass | pass | Approved |
 | 28:04–28:10 | 09-05-1 | It is the last time an ancient writer describes a visitor at the tomb. | detail: closer view | pass | pass | pass | pass | Approved |
 | 28:10–28:14 | 09-06-0 | After that, the story goes dark. | detail: closer view | pass | pass | pass | pass | Approved |
-| 28:14–28:20 | 09-07-0 | In the third century, Alexandria was torn apart by rebellion and war. | footage: c_fire | pass | pass | pass | pass | Approved |
-| 28:20–28:28 | 09-07-1 | Around the year 272, under the emperor Aurelian, the fighting reached  | footage: closer view | pass | pass | pass | pass | FIX: REUSE clip again after 6 s (c_fire.mp4) |
+| 28:14–28:20 | 09-07-0 | In the third century, Alexandria was torn apart by rebellion and war. | detail: closer view | pass | pass | pass | pass | Approved |
+| 28:20–28:28 | 09-07-1 | Around the year 272, under the emperor Aurelian, the fighting reached  | footage: c_fire | pass | pass | pass | pass | Approved |
 | 28:28–28:39 | 09-07-2 | The historian Ammianus Marcellinus says that the city lost its walls,  | photo: ref_ammianus_ms | pass | pass | pass | pass | Approved |
 | 28:39–28:42 | 09-07-3 | The quarter where the Sema had stood. | detail: closer view | pass | pass | pass | pass | Approved |
 | 28:42–28:50 | 09-08-0 | Then, on the twenty-first of July in the year 365, an earthquake under | footage: 365 | pass | pass | pass | pass | Approved |
-| 28:50–28:58 | 09-08-1 | Then, on the twenty-first of July in the year 365, an earthquake under | footage: c_365_wave | pass | pass | pass | pass | FIX: PACE clip stretched: 8.1 s from 5.0 s of footage |
-| 28:58–29:04 | 09-08-2 | Ammianus describes ships carried inland by the water and left on the r | still: s_365_ship_roof | pass | pass | pass | pass | Approved |
+| 28:50–28:54 | 09-08-1 | Then, on the twenty-first of July in the year 365, an earthquake under | footage: c_365_wave | pass | pass | pass | pass | Approved |
+| 28:54–29:04 | 09-08-2 | Ammianus describes ships carried inland by the water and left on the r | still: s_365_ship_roof | pass | pass | pass | pass | Approved |
 | 29:04–29:09 | 09-09-0 | At the end of the fourth century, the Roman Empire became Christian, a | still: s_toppled | pass | pass | pass | pass | Approved |
 | 29:09–29:14 | 09-09-1 | At the end of the fourth century, the Roman Empire became Christian, a | photo: ref_serapeum | pass | pass | pass | pass | Approved |
 | 29:14–29:22 | 09-10-0 | And then, in the 390s, the preacher John Chrysostom asked his congrega | still: s9_basilica | pass | pass | pass | pass | Approved |
@@ -314,9 +314,10 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 6 shots 
 | 33:07–33:24 | 10-09-0 | In 1907, in a Christian cemetery in the east of the city, workers foun | footage: alabaster | pass | pass | pass | pass | Approved |
 | 33:24–33:33 | 10-09-1 | Decades later, the Italian archaeologist Achille Adriani suggested tha | still: r_empty_vault | pass | pass | pass | pass | Approved |
 | 33:33–33:40 | 10-09-2 | It has never been proved, and the chamber stands today, empty, in the  | detail: closer view | pass | pass | pass | pass | Approved |
-| 33:40–33:54 | 10-10-0 | In the twentieth century, a waiter at a Greek restaurant in Alexandria | still: s10_waiter | pass | pass | pass | pass | FIX: PACE one still for 14.4 s |
-| 33:54–33:56 | 10-10-1 | He never found it. | detail: closer view | pass | pass | pass | pass | Approved |
-| 33:56–33:57 | 10-10-2 |  | detail: closer view | pass | pass | pass | pass | Approved |
+| 33:40–33:48 | 10-10-0 | In the twentieth century, a waiter at a Greek restaurant in Alexandria | still: s10_waiter | pass | pass | pass | pass | Approved |
+| 33:48–33:54 | 10-10-1 | In the twentieth century, a waiter at a Greek restaurant in Alexandria | detail: closer view | pass | pass | pass | pass | Approved |
+| 33:54–33:56 | 10-10-2 | He never found it. | detail: closer view | pass | pass | pass | pass | Approved |
+| 33:56–33:57 | 10-10-3 |  | detail: closer view | pass | pass | pass | pass | Approved |
 | 33:57–34:08 | 10-11-0 | In 1995, a Greek archaeologist announced that she had found the tomb f | photo: ref_siwa3 | pass | pass | pass | pass | Approved |
 | 34:08–34:12 | 10-11-1 | Experts who went to see it rejected the claim. | detail: closer view | pass | pass | pass | pass | Approved |
 | 34:12–34:23 | 10-11-2 | In 2014, a vast tomb was uncovered at Amphipolis, in northern Greece,  | photo: ref_amphipolis2 | pass | pass | pass | pass | Approved |
@@ -337,11 +338,12 @@ Runtime 40.3 min · 358 shots · 262/358 cuts on a sentence boundary · 6 shots 
 | 36:19–36:30 | 11-03-0 | So when a team finds a large building from the right century, in the r | detail: closer view | pass | pass | pass | pass | Approved |
 | 36:30–36:51 | 11-04-0 | In November 2026, Egypt's Ministry of Tourism and Antiquities announce | footage: count41 | pass | pass | pass | pass | Approved |
 | 36:51–36:55 | 11-04-1 | And a tunnel ran north beneath it. | still: x_tunnel | pass | pass | pass | pass | Approved |
-| 36:55–37:15 | 11-05-0 | In the foundations was a deposit of coins and pottery, the kind of off | footage: sema_dates | pass | pass | pass | pass | FIX: PACE clip stretched: 19.9 s from 12.0 s of footage |
-| 37:15–37:30 | 11-06-0 | A committee of Egyptian experts inspected the site. | photo: ref_alex_view | pass | pass | pass | pass | FIX: PACE one still for 14.7 s |
-| 37:30–37:31 | 11-06-1 | They called this a preliminary hypothesis. | detail: closer view | pass | pass | pass | pass | Approved |
-| 37:31–37:33 | 11-06-2 | They called this a preliminary hypothesis. | detail: closer view | pass | pass | pass | pass | Approved |
-| 37:33–37:37 | 11-06-3 | They did not mention Alexander at all. | detail: closer view | pass | pass | pass | pass | Approved |
+| 36:55–37:15 | 11-05-0 | In the foundations was a deposit of coins and pottery, the kind of off | footage: sema_dates | pass | pass | pass | pass | Approved |
+| 37:15–37:19 | 11-06-0 | A committee of Egyptian experts inspected the site. | photo: ref_alex_view | pass | pass | pass | pass | Approved |
+| 37:19–37:30 | 11-06-1 | Their conclusion was careful. | detail: closer view | pass | pass | pass | pass | Approved |
+| 37:30–37:31 | 11-06-2 | They called this a preliminary hypothesis. | detail: closer view | pass | pass | pass | pass | Approved |
+| 37:31–37:33 | 11-06-3 | They called this a preliminary hypothesis. | detail: closer view | pass | pass | pass | pass | Approved |
+| 37:33–37:37 | 11-06-4 | They did not mention Alexander at all. | detail: closer view | pass | pass | pass | pass | Approved |
 | 37:37–37:45 | 11-07-0 | The excavation's director goes further. | detail: closer view | pass | pass | pass | pass | Approved |
 | 37:45–37:53 | 11-08-0 | It may be. | detail: closer view | pass | pass | pass | pass | Approved |
 | 37:53–38:05 | 11-08-1 | But so far, there is no body. | detail: closer view | pass | pass | pass | pass | Approved |

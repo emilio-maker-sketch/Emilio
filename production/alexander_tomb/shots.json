@@ -173,6 +173,7 @@
   "grade": "gold",
   "refs": [],
   "at": "packed in spices",
+  "clip_in": 1.2,
   "src": "build/motion/c_spices.mp4",
   "desc": "c_spices"
  },
@@ -4703,19 +4704,39 @@
   "chapter": "09_sealed",
   "para": 7,
   "idx": 0,
-  "kind": "vid",
-  "size": "WS",
-  "move": "static",
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
   "grade": "night",
   "refs": [],
-  "src": "build/motion/c_fire.mp4",
-  "desc": "c_fire"
+  "crop": [
+   0.1,
+   0.2,
+   0.7,
+   0.8
+  ],
+  "parent": "09-05-0",
+  "desc": "closer view"
  },
  {
   "id": "09-07-1",
   "chapter": "09_sealed",
   "para": 7,
   "idx": 1,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "night",
+  "refs": [],
+  "at": "Around the year 272",
+  "src": "build/motion/c_fire.mp4",
+  "desc": "c_fire"
+ },
+ {
+  "id": "09-07-2",
+  "chapter": "09_sealed",
+  "para": 7,
+  "idx": 2,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -4730,10 +4751,10 @@
   "desc": "ref_ammianus_ms"
  },
  {
-  "id": "09-07-2",
+  "id": "09-07-3",
   "chapter": "09_sealed",
   "para": 7,
-  "idx": 2,
+  "idx": 3,
   "kind": "detail",
   "size": "CU",
   "move": "slow push",
@@ -4746,7 +4767,7 @@
    0.8,
    0.8
   ],
-  "parent": "09-07-1",
+  "parent": "09-07-2",
   "desc": "closer view"
  },
  {

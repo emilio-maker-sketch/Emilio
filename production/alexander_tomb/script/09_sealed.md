@@ -29,7 +29,8 @@ After that, the story goes dark.
 > CU | slow push | detail | night | | crop=0.35,0.35,0.65,0.65 · closer view
 
 In the third century, Alexandria was torn apart by rebellion and war. Around the year 272, under the emperor Aurelian, the fighting reached the royal quarter itself. The historian Ammianus Marcellinus says that the city lost its walls, and the greater part of the district called the Bruchion, the old quarter of the palaces. The quarter where the Sema had stood.
-> WS | static | vid | night | | c_fire {src: build/motion/c_fire.mp4}
+> CU | slow push | detail | night | | crop=0.1,0.2,0.7,0.8 · closer view
+> WS | static | vid | night | | c_fire {src: build/motion/c_fire.mp4} {at: Around the year 272}
 > MS | slow push | photo | neutral | | ref_ammianus_ms {src: build/photos/ref_ammianus_ms.jpg} {at: The historian Ammianus} {LT: Ammianus Marcellinus|a manuscript of his History}
 > CU | slow push | detail | night | | crop=0.2,0.2,0.8,0.8 · closer view {at: The quarter where the Sema}
 

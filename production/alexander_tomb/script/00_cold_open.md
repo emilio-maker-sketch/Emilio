@@ -15,7 +15,7 @@ She believes it is the tomb of Alexander the Great. Egypt's own experts are more
 
 When Alexander died, his body did not go quietly to its grave. It was sealed in a coffin of hammered gold, packed in spices, and placed inside a golden temple on wheels, pulled by sixty-four mules wearing golden bells. Whole cities came out to watch it pass.
 > WS | slow push | still | gold | | c_purple_robe2 {src: build/gen/c_purple_robe2.png} {crop: 0,0,1,0.82}
-> WS | static | vid | gold | | c_spices {src: build/motion/c_spices.mp4} {at: packed in spices}
+> WS | static | vid | gold | | c_spices {src: build/motion/c_spices.mp4} {at: packed in spices} {in: 1.2}
 > WS | static | vid | gold | | c_carriage {src: build/motion/c_carriage.mp4} {at: placed inside a golden temple}
 > WS | static | vid | gold | | c_mule {src: build/motion/c_mule.mp4} {at: pulled by sixty-four mules}
 > WS | slow push | still | gold | | c_crowd_gate2 {src: build/gen/c_crowd_gate2.png} {at: Whole cities}

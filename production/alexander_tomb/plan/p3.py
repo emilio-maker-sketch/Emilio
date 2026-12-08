@@ -37,7 +37,7 @@ PLAN['09_sealed'] = [
  ["P ref_caracalla ; lt=Caracalla|marble portrait", "G s9_phalanx ; at=He dressed his soldiers", "D 0.2,0.1,0.8,0.7 ; at=In the year 215", "D 0.0,0.3,0.6,1.0 ; at=his own purple cloak"],
  ["G s9_streets", "D 0.2,0.2,0.8,0.8 ; at=It is the last time"],
  ["D 0.35,0.35,0.65,0.65"],
- ["C c_fire", "P ref_ammianus_ms ; at=The historian Ammianus ; lt=Ammianus Marcellinus|a manuscript of his History"],
+ ["D 0.1,0.2,0.7,0.8", "C c_fire ; at=Around the year 272", "P ref_ammianus_ms ; at=The historian Ammianus ; lt=Ammianus Marcellinus|a manuscript of his History"],
  ["M 365", "C c_365_wave ; at=sent a great wave", "G s_365_ship_roof ; at=Ammianus describes ships"],
  ["G s_toppled", "P ref_serapeum ; at=the old temples of Alexandria ; lt=The Serapeum hill|Alexandria; its great temple was destroyed in 391"],
  ["G s9_basilica", "D 0.2,0.0,0.8,0.6 ; at=He was arguing"],

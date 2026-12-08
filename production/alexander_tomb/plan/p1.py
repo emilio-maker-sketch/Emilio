@@ -2,7 +2,7 @@ PLAN = {}
 PLAN['00_cold_open'] = [
  ["P ref_shallalat ; lt=Shallalat Gardens|Alexandria, Egypt", "C c_dig ; at=In November 2026 ; stamp=ALEXANDRIA|NOVEMBER 2026", "G x_blocks_cu ; at=Massive limestone blocks", "C c_tunnel ; at=And running away beneath it"],
  ["P ref_alex_istanbul", "D 0.28,0.1,0.72,0.6 ; at=Egypt's own experts", "D 0.1,0.05,0.9,0.95 ; at=a possible royal tomb", "P ref_kom_dikka ; at=Because Alexander's tomb", "D 0.2,0.2,0.8,0.8 ; at=stranger than any legend"],
- ["G c_purple_robe2 ; crop=0,0,1,0.82", "C c_spices ; at=packed in spices", "C c_carriage ; at=placed inside a golden temple", "C c_mule ; at=pulled by sixty-four mules", "G c_crowd_gate2 ; at=Whole cities"],
+ ["G c_purple_robe2 ; crop=0,0,1,0.82", "C c_spices ; at=packed in spices ; in=1.2", "C c_carriage ; at=placed inside a golden temple", "C c_mule ; at=pulled by sixty-four mules", "G c_crowd_gate2 ; at=Whole cities"],
  ["C c_army", "G h_ptolemy ; at=One of Alexander's own generals", "M funeral_road ; at=carried the body off to Egypt", "C c_wading ; at=and lost his army in the Nile", "C c_croc ; at=to the crocodiles", "G h_tent_night2 ; at=His own officers"],
  ["G a_alex_aerial2", "G a_gold_pry2 ; at=Kings stripped", "G r_augustus_vault ; at=Roman rulers", "C c_crown ; at=One placed a golden crown", "C c_touch ; at=reached out to touch it", "G r_caligula ; at=Another took the armour", "G r_doors2 ; at=A third locked the doors"],
  ["C c_vault", "G s_preacher ; at=a preacher could stand", "P ref_chrysostom ; at=where is the tomb ; q=where is the tomb of Alexander? Show it me and tell me the day on which he died.|John Chrysostom, Homily 26 on 2 Corinthians (translated)"],

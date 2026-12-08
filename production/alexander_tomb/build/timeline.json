@@ -341,6 +341,7 @@
     0.5,
     0.45
    ],
+   "clip_in": 1.2,
    "move": "footage",
    "tr": [
     "cut",
@@ -1205,7 +1206,7 @@
    "chapter": "01_babylon",
    "para": 0,
    "start": 172.39,
-   "dur": 10.622,
+   "dur": 8.435,
    "kind": "footage",
    "size": "WS",
    "grade": "night",
@@ -1242,8 +1243,8 @@
    "sid": "01-00-1",
    "chapter": "01_babylon",
    "para": 0,
-   "start": 183.012,
-   "dur": 4.346,
+   "start": 180.825,
+   "dur": 6.533,
    "kind": "still",
    "size": "WS",
    "grade": "night",
@@ -9100,22 +9101,27 @@
    "para": 7,
    "start": 1694.668,
    "dur": 5.63,
-   "kind": "footage",
-   "size": "WS",
+   "kind": "detail",
+   "size": "CU",
    "grade": "night",
-   "desc": "c_fire",
+   "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_tomb/build/motion/c_fire.mp4",
-   "focus": [
-    0.5,
-    0.45
+   "src": "/home/user/Emilio/production/alexander_tomb/build/gen/s9_streets.png",
+   "crop": [
+    0.1,
+    0.2,
+    0.7,
+    0.8
    ],
-   "move": "footage",
+   "focus": [
+    0.39999999999999997,
+    0.5
+   ],
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
    ],
-   "clip": "/home/user/Emilio/production/alexander_tomb/build/motion/c_fire.mp4",
    "tone": "tension",
    "anchored": false,
    "lb": 0
@@ -9135,20 +9141,14 @@
    "start": 1700.298,
    "dur": 7.835,
    "kind": "footage",
-   "size": "CU",
+   "size": "WS",
    "grade": "night",
-   "desc": "closer view",
+   "desc": "c_fire",
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_tomb/build/motion/c_fire.mp4",
-   "crop": [
-    0.0,
-    0.0,
-    0.6,
-    0.6
-   ],
    "focus": [
-    0.3,
-    0.3
+    0.5,
+    0.45
    ],
    "move": "footage",
    "tr": [
@@ -9265,7 +9265,7 @@
    "chapter": "09_sealed",
    "para": 8,
    "start": 1730.015,
-   "dur": 8.05,
+   "dur": 4.259,
    "kind": "footage",
    "size": "WS",
    "grade": "night",
@@ -9292,8 +9292,8 @@
    "sid": "09-08-2",
    "chapter": "09_sealed",
    "para": 8,
-   "start": 1738.065,
-   "dur": 6.109,
+   "start": 1734.274,
+   "dur": 9.9,
    "kind": "still",
    "size": "WS",
    "grade": "night",
@@ -10451,7 +10451,7 @@
    "chapter": "10_hunters",
    "para": 10,
    "start": 2020.348,
-   "dur": 14.446,
+   "dur": 7.848,
    "kind": "still",
    "size": "WS",
    "grade": "neutral",
@@ -10462,7 +10462,7 @@
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -10483,6 +10483,39 @@
    "sid": "10-10-1",
    "chapter": "10_hunters",
    "para": 10,
+   "start": 2028.196,
+   "dur": 6.598,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_tomb/build/gen/s10_waiter.png",
+   "crop": [
+    0.0,
+    0.2,
+    0.6,
+    0.8
+   ],
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-10-2",
+   "sid": "10-10-2",
+   "chapter": "10_hunters",
+   "para": 10,
    "start": 2034.794,
    "dur": 1.6,
    "kind": "detail",
@@ -10501,7 +10534,7 @@
     0.5,
     0.3
    ],
-   "move": "reveal",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -10512,8 +10545,8 @@
   },
   {
    "type": "shot",
-   "id": "10-10-2",
-   "sid": "10-10-2",
+   "id": "10-10-3",
+   "sid": "10-10-3",
    "chapter": "10_hunters",
    "para": 10,
    "start": 2036.394,
@@ -10534,7 +10567,7 @@
     0.6,
     0.3
    ],
-   "move": "dolly_in",
+   "move": "reveal",
    "tr": [
     "cut",
     0.0
@@ -10565,7 +10598,7 @@
     "Siwa Oasis",
     "Western Desert, Egypt"
    ],
-   "move": "reveal",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -10604,7 +10637,7 @@
     0.5,
     0.7
    ],
-   "move": "dolly_in",
+   "move": "reveal",
    "tr": [
     "cut",
     0.0
@@ -10635,7 +10668,7 @@
     "The Lion of Amphipolis",
     "northern Greece"
    ],
-   "move": "reveal",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -10668,7 +10701,7 @@
     0.5,
     0.35
    ],
-   "move": "dolly_in",
+   "move": "reveal",
    "tr": [
     "cut",
     0.0
@@ -11272,7 +11305,7 @@
    "chapter": "11_shallalat",
    "para": 6,
    "start": 2235.441,
-   "dur": 14.689,
+   "dur": 4.315,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -11287,7 +11320,7 @@
     "Alexandria",
     "seen from the Citadel of Qaitbay"
    ],
-   "move": "explore",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -11308,8 +11341,8 @@
    "sid": "11-06-1",
    "chapter": "11_shallalat",
    "para": 6,
-   "start": 2250.13,
-   "dur": 1.6,
+   "start": 2239.756,
+   "dur": 10.374,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -11341,6 +11374,39 @@
    "sid": "11-06-2",
    "chapter": "11_shallalat",
    "para": 6,
+   "start": 2250.13,
+   "dur": 1.6,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_tomb/build/photos/ref_alex_view.jpg",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-06-3",
+   "sid": "11-06-3",
+   "chapter": "11_shallalat",
+   "para": 6,
    "start": 2251.73,
    "dur": 1.836,
    "kind": "detail",
@@ -11359,7 +11425,7 @@
     0.35,
     0.6
    ],
-   "move": "arc",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -11370,8 +11436,8 @@
   },
   {
    "type": "shot",
-   "id": "11-06-3",
-   "sid": "11-06-3",
+   "id": "11-06-4",
+   "sid": "11-06-4",
    "chapter": "11_shallalat",
    "para": 6,
    "start": 2253.566,
@@ -11392,7 +11458,7 @@
     0.75,
     0.5
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
