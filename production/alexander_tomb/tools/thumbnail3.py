@@ -20,11 +20,11 @@ box=[905,250,1215,520];
 pass
 # head (real Istanbul portrait) on the split
 src=Image.open('build/photos/ref_alex_bust4.jpg').convert('RGB'); w,h=src.size
-c=src.crop((int(w*0.12),int(h*0.18),int(w*0.92),int(h*0.78))); hh=560; c=c.resize((int(c.width*hh/c.height),hh))
+c=src.crop((int(w*0.12),int(h*0.17),int(w*0.92),int(h*0.765))); hh=600; c=c.resize((int(c.width*hh/c.height),hh))
 a=np.asarray(c).astype(np.float32)/255; r,g,b=a[...,0],a[...,1],a[...,2]
-mask=np.where((r>g*1.35)&(r>b*1.3),0,255).astype(np.uint8); fade=np.clip((hh-np.arange(hh))/(hh*0.16),0,1)[:,None]; mask=(mask*fade).astype(np.uint8); mk=Image.fromarray(mask).filter(ImageFilter.GaussianBlur(3))
+mask=np.where((r>g*1.35)&(r>b*1.3),0,255).astype(np.uint8); mk=Image.fromarray(mask).filter(ImageFilter.GaussianBlur(3))
 lu=a@np.array([0.299,0.587,0.114]); l=np.clip((lu-0.05)*1.3,0,1); head=Image.fromarray((np.stack([l,l*0.93,l*0.85],-1)*255).astype(np.uint8))
-hx,hy=600-head.width//2,H-hh-10
+hx,hy=600-head.width//2,H-hh+8
 sh=Image.new('RGBA',(W,H),(0,0,0,0)); sh.paste((0,0,0,200),(hx+10,hy+10),mk); im=Image.alpha_composite(im,sh.filter(ImageFilter.GaussianBlur(18)))
 im.paste(head,(hx,hy),mk)
 def txt(t,xy,size,col,anchor='la'):
