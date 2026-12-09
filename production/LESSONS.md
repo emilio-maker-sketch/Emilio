@@ -12,6 +12,8 @@
 - **Higgsfield split:** 132 stills (15.84 credits) plus 14 Hailuo clips (84 credits) made a 100-credit film. Clips go in the opening and at the key moments; stills and Commons photos cover the rest.
 - **Opening:** the first 3 minutes have 41 shots (median 3.9 s), against 6.1 s for the whole film. Front-load the clips and maps.
 - **Chapter numbering:** a sub-chapter file (07b) printed "CHAPTER 7B" on its card. Number chapters in the script, not from file names.
+- **Thumbnails (measured, 9 Dec):** the two-panel STOLEN / FOUND? thumbnail with four text elements got 0.7% click-through. Busy split layouts with several small text lines fail at phone size. Use one subject, one word or two, high brightness and saturation (the style of the channel's best video). Check every thumbnail at 320 × 180 before delivery.
+- **Titles:** put the hook in the first 40 characters; phones cut the rest.
 - **Git:** never commit `build/audio` wavs (1.4 GB push failure). Ignore build scratch per film from the start.
 
 ## Helike (Dec 2026)
