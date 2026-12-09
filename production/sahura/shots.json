@@ -2152,6 +2152,26 @@
   "desc": "ref_abusir2"
  },
  {
+  "id": "04-07-1",
+  "chapter": "04_ruin",
+  "para": 7,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Its passages were blocked",
+  "crop": [
+   0.19,
+   0.19,
+   0.91,
+   0.91
+  ],
+  "parent": "04-07-0",
+  "desc": "closer view"
+ },
+ {
   "id": "04-08-0",
   "chapter": "04_ruin",
   "para": 8,
@@ -3572,17 +3592,37 @@
   "desc": "c_chamber"
  },
  {
-  "id": "08-06-0",
+  "id": "08-05-1",
   "chapter": "08_meaning",
-  "para": 6,
-  "idx": 0,
+  "para": 5,
+  "idx": 1,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "at": "The burial was robbed",
   "src": "build/gen/h_brush_basalt.png",
   "desc": "h_brush_basalt"
+ },
+ {
+  "id": "08-06-0",
+  "chapter": "08_meaning",
+  "para": 6,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "08-05-1",
+  "desc": "closer view"
  },
  {
   "id": "08-07-0",
@@ -3963,6 +4003,26 @@
   "desc": "closer view"
  },
  {
+  "id": "08-16-3",
+  "chapter": "08_meaning",
+  "para": 16,
+  "idx": 3,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "They are among the oldest",
+  "crop": [
+   0.02,
+   0.02,
+   0.98,
+   0.98
+  ],
+  "parent": "08-16-0",
+  "desc": "closer view"
+ },
+ {
   "id": "08-17-0",
   "chapter": "08_meaning",
   "para": 17,
@@ -4103,6 +4163,19 @@
   "chapter": "09_ending",
   "para": 3,
   "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/photos/ref_sahure_pyr3.jpg",
+  "desc": "ref_sahure_pyr3  {crop: 0.25,0.1,0.75,0.6}"
+ },
+ {
+  "id": "09-03-1",
+  "chapter": "09_ending",
+  "para": 3,
+  "idx": 1,
   "kind": "vid",
   "size": "WS",
   "move": "static",
@@ -4189,12 +4262,18 @@
   "chapter": "09_ending",
   "para": 6,
   "idx": 0,
-  "kind": "photo",
-  "size": "MS",
+  "kind": "detail",
+  "size": "CU",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "gold",
   "refs": [],
-  "src": "build/photos/ref_sahure_pyr3.jpg",
-  "desc": "ref_sahure_pyr3  {crop: 0.25,0.1,0.75,0.6}"
+  "crop": [
+   0.1,
+   0.1,
+   0.9,
+   0.9
+  ],
+  "parent": "09-04-0",
+  "desc": "closer view"
  }
 ]

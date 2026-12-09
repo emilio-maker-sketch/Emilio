@@ -23,9 +23,10 @@ So what did they actually find?
 
 They did not find Sahura himself. No mummy was found, and no treasure. The burial was robbed thousands of years ago.
 > WS | static | vid | neutral | | c_chamber {src: build/motion/c_chamber.mp4} {at: They did not find Sahura himself}
+> WS | slow push | still | neutral | | h_brush_basalt {src: build/gen/h_brush_basalt.png} {at: The burial was robbed}
 
 What they found is the room, and that matters more than it might seem.
-> WS | slow push | still | neutral | | h_brush_basalt {src: build/gen/h_brush_basalt.png}
+> CU | slow push | detail | neutral | | crop=0.2,0.2,0.8,0.8 · closer view
 
 The burial chambers of the Fifth Dynasty pyramids are, almost everywhere, wrecked. Their roofs have collapsed and their stone has been plundered. That makes it hard to know how they were really planned.
 > MS | slow push | photo | neutral | | ref_unas_pyr {src: build/photos/ref_unas_pyr.jpg} {at: The burial chambers of the Fifth Dynasty} {LT: Pyramid of Unas|Saqqara, late Fifth Dynasty}
@@ -66,6 +67,7 @@ Abusir itself has been giving up secrets for a long time. In the late nineteenth
 > MS | slow push | photo | neutral | | ref_papyri {src: build/photos/ref_papyri.jpg} {LT: An Abusir papyrus|Cleveland Museum of Art}
 > CU | slow push | detail | neutral | | crop=0.00,0.00,0.97,1.00 · closer view {at: They are the administrative records}
 > CU | slow push | detail | neutral | | crop=0.03,0.00,1.00,1.00 · closer view {at: duty rosters}
+> CU | slow push | detail | neutral | | crop=0.02,0.02,0.98,0.98 · closer view {at: They are among the oldest}
 
 Since the nineteen-seventies, Czech archaeologists from Charles University in Prague have excavated across Abusir, uncovering tombs of officials, royal family members and more of the royal monuments.
 > MS | slow push | photo | neutral | | ref_abusir_pyrs2 {src: build/photos/ref_abusir_pyrs2.jpg} {LT: Pyramid of Khentkaus II, Abusir|reconstruction drawing}

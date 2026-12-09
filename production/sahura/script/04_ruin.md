@@ -30,6 +30,7 @@ Thieves broke into the burial rooms in ancient times. Whatever treasures Sahura 
 
 By the time European travellers arrived, Sahura's pyramid was a rough mound of stone and sand. Its passages were blocked, and parts of the inner rooms had collapsed under the weight above them.
 > MS | slow push | photo | neutral | | ref_abusir2 {src: build/photos/ref_abusir2.jpg} {at: By the time European travellers}
+> CU | slow push | detail | warm | | crop=0.19,0.19,0.91,0.91 · closer view {at: Its passages were blocked}
 
 Somewhere in the dark at its heart, among the fallen blocks, lay the remains of the king's coffin. And for the next two centuries, everyone who went inside would make the same mistake.
 > MS | slow push | photo | neutral | | ref_passage {src: build/photos/ref_passage.jpg} {LT: A descending passage|pyramid of Menkaura, Giza}

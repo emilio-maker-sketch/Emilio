@@ -12,6 +12,7 @@ Explorers came, looked into the dark, and wrote down the wrong room.
 > WS | static | vid | gold | | c_explorer {src: build/motion/c_explorer.mp4}
 
 And then, in our own time, a team working to save the pyramid from collapse moved the rubble aside, and found the place where Sahura was really buried.
+> MS | slow push | photo | neutral | | ref_sahure_pyr3 {src: build/photos/ref_sahure_pyr3.jpg} {crop: 0.25,0.1,0.75,0.6}
 > WS | static | vid | gold | | c_recon {src: build/motion/c_recon.mp4} {at: and found the place}
 
 Sahura was not the greatest builder in Egyptian history. His pyramid was not the tallest. Most people have never heard his name.
@@ -23,4 +24,4 @@ But his ships reached Punt. His temple walls were among the finest of their age.
 > CU | slow push | detail | gold | | crop=0.14,0.01,0.86,0.89 · closer view {at: And now, four and a half thousand years}
 
 It had been there all along. Just a few metres away. Waiting for someone to look again.
-> MS | slow push | photo | neutral | | ref_sahure_pyr3 {src: build/photos/ref_sahure_pyr3.jpg} {crop: 0.25,0.1,0.75,0.6}
+> CU | slow push | detail | gold | | crop=0.1,0.1,0.9,0.9 · closer view

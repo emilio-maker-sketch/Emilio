@@ -59,7 +59,7 @@ PLAN['04_ruin'] = [
  ["P ref_sekhmet ; lt=Sekhmet|lioness goddess"],
  ["D 0.2,0.0,0.8,0.6", "D 0.1,0.3,0.7,0.9 ; at=in the New Kingdom", "D 0.3,0.1,0.9,0.7 ; at=But now they came", "D 0.2,0.3,0.8,0.95 ; at=A cult of the goddess", "D 0.1,0.1,0.9,0.9 ; at=Visitors left inscriptions"],
  ["G h_robbers", "D 0.2,0.4,0.8,1.0 ; at=were taken long ago"],
- ["P ref_abusir2 ; at=By the time European travellers"],
+ ["P ref_abusir2 ; at=By the time European travellers", "D 0.2,0.2,0.9,0.9 ; at=Its passages were blocked"],
  ["P ref_passage ; lt=A descending passage|pyramid of Menkaura, Giza", "D 0.3,0.3,0.7,0.7 ; at=everyone who went inside"],
 ]
 PLAN['05_explorers'] = [
@@ -113,8 +113,8 @@ PLAN['08_meaning'] = [
  ["G h_causeway2 ; at=Then the funeral procession", "D 0.2,0.0,0.8,0.6 ; at=and into the pyramid", "G h_storeroom ; at=The burial goods were placed", "D 0.1,0.2,0.7,0.8 ; at=And then the passages were sealed"],
  ["P ref_complex_plan2 ; lt=The pyramid complex of Sahura|plan", "D 0.1,0.3,0.7,0.9 ; at=If you have the wrong room"],
  ["D 0.3,0.3,0.7,0.7"],
- ["C c_chamber ; at=They did not find Sahura himself"],
- ["G h_brush_basalt"],
+ ["C c_chamber ; at=They did not find Sahura himself", "G h_brush_basalt ; at=The burial was robbed"],
+ ["D 0.2,0.2,0.8,0.8"],
  ["P ref_unas_pyr ; at=The burial chambers of the Fifth Dynasty ; lt=Pyramid of Unas|Saqqara, late Fifth Dynasty", "G h_wrecked ; at=Their roofs have collapsed"],
  ["D 0.2,0.2,0.8,0.8", "D 0.0,0.3,0.6,0.9 ; at=is a rare clear look"],
  ["D 0.3,0.0,0.9,0.6", "D 0.4,0.4,1.0,1.0 ; at=He argues that its size"],
@@ -124,7 +124,7 @@ PLAN['08_meaning'] = [
  ["D 0.3,0.3,0.8,0.8"],
  ["P ref_lepsius_plate ; lt=The pyramids of Abusir|map by the Lepsius expedition, 1840s", "D 0.3,0.3,0.9,0.9 ; at=what else might the old plans"],
  ["D 0.2,0.2,0.8,0.8", "D 0.0,0.4,0.6,1.0 ; at=Their work was remarkable"],
- ["P ref_papyri ; lt=An Abusir papyrus|Cleveland Museum of Art", "D 0.1,0.2,0.6,0.8 ; at=They are the administrative records", "D 0.4,0.2,0.95,0.8 ; at=duty rosters"],
+ ["P ref_papyri ; lt=An Abusir papyrus|Cleveland Museum of Art", "D 0.1,0.2,0.6,0.8 ; at=They are the administrative records", "D 0.4,0.2,0.95,0.8 ; at=duty rosters", "D 0.1,0.1,0.9,0.9 ; at=They are among the oldest"],
  ["P ref_abusir_pyrs2 ; lt=Pyramid of Khentkaus II, Abusir|reconstruction drawing", "D 0.1,0.3,0.7,0.9 ; at=uncovering tombs of officials"],
  ["D 0.2,0.2,0.8,0.8"],
 ]
@@ -132,8 +132,8 @@ PLAN['09_ending'] = [
  ["G h_pyramid_new3", "D 0.3,0.3,0.8,0.8 ; at=was laid to rest"],
  ["G h_dusk_mound ; at=His treasures were stolen", "D 0.2,0.2,0.8,0.8 ; at=His pyramid slowly crumbled"],
  ["C c_explorer"],
- ["C c_recon ; at=and found the place"],
+ ["P ref_sahure_pyr3 ; crop=0.25,0.1,0.75,0.6", "C c_recon ; at=and found the place"],
  ["P ref_sahure_face2"],
  ["D 0.1,0.1,0.9,0.9", "D 0.2,0.2,0.8,0.8 ; at=More than a thousand years after", "D 0.25,0.15,0.75,0.75 ; at=And now, four and a half thousand years"],
- ["P ref_sahure_pyr3 ; crop=0.25,0.1,0.75,0.6"],
+ ["D 0.1,0.1,0.9,0.9"],
 ]

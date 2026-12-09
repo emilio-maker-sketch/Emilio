@@ -4168,7 +4168,7 @@
    "chapter": "04_ruin",
    "para": 7,
    "start": 726.879,
-   "dur": 14.716,
+   "dur": 7.559,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -4179,7 +4179,7 @@
     0.5,
     0.45
    ],
-   "move": "explore",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -4193,6 +4193,39 @@
    "start": 727.479,
    "wav": "/home/user/Emilio/production/sahura/build/narration/04_ruin/07.wav",
    "chapter": "04_ruin"
+  },
+  {
+   "type": "shot",
+   "id": "04-07-1",
+   "sid": "04-07-1",
+   "chapter": "04_ruin",
+   "para": 7,
+   "start": 734.438,
+   "dur": 7.157,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_abusir2.jpg",
+   "crop": [
+    0.19,
+    0.19,
+    0.91,
+    0.91
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -7012,7 +7045,7 @@
    "chapter": "08_meaning",
    "para": 5,
    "start": 1317.34,
-   "dur": 10.444,
+   "dur": 6.041,
    "kind": "footage",
    "size": "WS",
    "grade": "neutral",
@@ -7041,12 +7074,12 @@
   },
   {
    "type": "shot",
-   "id": "08-06-0",
-   "sid": "08-06-0",
+   "id": "08-05-1",
+   "sid": "08-05-1",
    "chapter": "08_meaning",
-   "para": 6,
-   "start": 1327.784,
-   "dur": 6.11,
+   "para": 5,
+   "start": 1323.381,
+   "dur": 4.403,
    "kind": "still",
    "size": "WS",
    "grade": "neutral",
@@ -7057,7 +7090,40 @@
     0.5,
     0.45
    ],
-   "move": "track",
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-06-0",
+   "sid": "08-06-0",
+   "chapter": "08_meaning",
+   "para": 6,
+   "start": 1327.784,
+   "dur": 6.11,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_brush_basalt.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "reveal",
    "tr": [
     "cut",
     0.0
@@ -7752,7 +7818,7 @@
    "chapter": "08_meaning",
    "para": 16,
    "start": 1482.351,
-   "dur": 16.236,
+   "dur": 5.898,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -7769,7 +7835,40 @@
     0.515,
     0.5
    ],
-   "move": "explore",
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-16-3",
+   "sid": "08-16-3",
+   "chapter": "08_meaning",
+   "para": 16,
+   "start": 1488.248,
+   "dur": 10.339,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_papyri.jpg",
+   "crop": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -7895,12 +7994,12 @@
    "line2": "WAITING TO BE FOUND",
    "chapter": "09_ending",
    "bg": {
-    "id": "09-04-0",
+    "id": "09-03-0",
     "grade": "neutral",
-    "desc": "ref_sahure_face2",
+    "desc": "ref_sahure_pyr3  {crop: 0.25,0.1,0.75,0.6}",
     "clip": null,
-    "clip_from": 1574.611,
-    "clip_dur": 12.2
+    "clip_from": 1562.503,
+    "clip_dur": 8.274000000000001
    }
   },
   {
@@ -8076,7 +8175,40 @@
    "chapter": "09_ending",
    "para": 3,
    "start": 1562.503,
-   "dur": 12.108,
+   "dur": 7.174,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_sahure_pyr3  {crop: 0.25,0.1,0.75,0.6}",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_pyr3.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1563.103,
+   "wav": "/home/user/Emilio/production/sahura/build/narration/09_ending/03.wav",
+   "chapter": "09_ending"
+  },
+  {
+   "type": "shot",
+   "id": "09-03-1",
+   "sid": "09-03-1",
+   "chapter": "09_ending",
+   "para": 3,
+   "start": 1569.677,
+   "dur": 4.934,
    "kind": "footage",
    "size": "WS",
    "grade": "gold",
@@ -8096,12 +8228,6 @@
    "tone": "tension",
    "anchored": true,
    "lb": 0
-  },
-  {
-   "type": "voice",
-   "start": 1563.103,
-   "wav": "/home/user/Emilio/production/sahura/build/narration/09_ending/03.wav",
-   "chapter": "09_ending"
   },
   {
    "type": "shot",
@@ -8249,15 +8375,21 @@
    "para": 6,
    "start": 1605.532,
    "dur": 8.255,
-   "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "ref_sahure_pyr3  {crop: 0.25,0.1,0.75,0.6}",
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_pyr3.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_face2.jpg",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
    "focus": [
     0.5,
-    0.45
+    0.5
    ],
    "move": "dolly_out",
    "tr": [
