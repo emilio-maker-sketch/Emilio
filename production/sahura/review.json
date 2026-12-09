@@ -438,5 +438,69 @@
  "ref_userkaf_sun": {
   "status": "VERIFIED",
   "note": "Commons: rendered 3D model of Userkaf sun temple; labelled as modern reconstruction"
+ },
+ "h_floor_explorer": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 9 Dec"
+ },
+ "h_storeroom": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 9 Dec"
+ },
+ "h_wrecked": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 9 Dec"
+ },
+ "h_brush_basalt": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 9 Dec"
+ },
+ "h_measuring": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 9 Dec"
+ },
+ "h_dusk_mound": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 9 Dec"
+ },
+ "h_floor": {
+  "status": "REJECTED",
+  "note": "9 Dec: too dark / wrong costume / modern roof / Giza not Abusir"
+ },
+ "h_coffin_down": {
+  "status": "REJECTED",
+  "note": "9 Dec: too dark / wrong costume / modern roof / Giza not Abusir"
+ },
+ "h_big_chamber": {
+  "status": "REJECTED",
+  "note": "9 Dec: too dark / wrong costume / modern roof / Giza not Abusir"
+ },
+ "h_scribes": {
+  "status": "REJECTED",
+  "note": "9 Dec: too dark / wrong costume / modern roof / Giza not Abusir"
+ },
+ "h_mastaba_dig": {
+  "status": "REJECTED",
+  "note": "9 Dec: too dark / wrong costume / modern roof / Giza not Abusir"
+ },
+ "ref_complex_plan2": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 9 Dec"
+ },
+ "ref_abusir_pyrs2": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 9 Dec"
+ },
+ "ref_sahure_face2": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 9 Dec"
+ },
+ "ref_sahure_pyr3": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 9 Dec"
+ },
+ "ref_lepsius_plate": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 9 Dec"
  }
 }

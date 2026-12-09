@@ -131,10 +131,10 @@
   "refs": [],
   "at": "They stood in the chamber next door",
   "crop": [
-   0.35,
-   0.3,
-   0.85,
-   0.9
+   0.33,
+   0.27,
+   0.87,
+   0.93
   ],
   "parent": "00-03-0",
   "desc": "closer view"
@@ -151,10 +151,10 @@
   "refs": [],
   "at": "looked at the broken stone",
   "crop": [
-   0.1,
-   0.45,
-   0.6,
-   0.95
+   0.08,
+   0.43,
+   0.62,
+   0.97
   ],
   "parent": "00-03-0",
   "desc": "closer view"
@@ -171,10 +171,10 @@
   "refs": [],
   "at": "They were wrong",
   "crop": [
-   0.5,
-   0.1,
+   0.45,
+   0.07,
    1.0,
-   0.7
+   0.73
   ],
   "parent": "00-03-0",
   "desc": "closer view"
@@ -208,10 +208,10 @@
   "refs": [],
   "at": "The real burial chamber of Pharaoh Sahura",
   "crop": [
-   0.5,
-   0.3,
-   0.95,
-   0.8
+   0.27,
+   0.15,
+   1.0,
+   0.95
   ],
   "parent": "00-04-0",
   "desc": "closer view"
@@ -242,10 +242,10 @@
   "refs": [],
   "at": "behind the wall everyone thought",
   "crop": [
-   0.25,
-   0.35,
-   0.75,
-   0.95
+   0.23,
+   0.32,
+   0.77,
+   0.98
   ],
   "parent": "00-04-2",
   "desc": "closer view"
@@ -261,8 +261,8 @@
   "grade": "neutral",
   "refs": [],
   "at": "the first recorded expedition",
-  "src": "build/photos/ref_ships1.jpg",
-  "desc": "ref_ships1"
+  "src": "build/photos/ref_ships4.jpg",
+  "desc": "ref_ships4"
  },
  {
   "id": "00-05-1",
@@ -345,10 +345,10 @@
   "refs": [],
   "at": "The kings who came after him",
   "crop": [
-   0.3,
+   0.16,
    0.0,
-   0.75,
-   0.6
+   0.89,
+   0.97
   ],
   "parent": "01-01-0",
   "desc": "closer view"
@@ -414,10 +414,10 @@
   "refs": [],
   "at": "he reigned for about twelve",
   "crop": [
-   0.3,
-   0.1,
-   0.7,
-   0.55
+   0.02,
+   0.0,
+   0.98,
+   1.0
   ],
   "parent": "01-02-1",
   "desc": "closer view"
@@ -447,10 +447,10 @@
   "refs": [],
   "at": "because of what he chose to record",
   "crop": [
-   0.25,
-   0.15,
-   0.75,
-   0.75
+   0.02,
+   0.0,
+   0.98,
+   1.0
   ],
   "parent": "01-03-0",
   "desc": "closer view"
@@ -485,10 +485,10 @@
   "refs": [],
   "at": "It is called the Palermo Stone",
   "crop": [
-   0.2,
-   0.1,
-   0.8,
-   0.6
+   0.14,
+   0.05,
+   0.86,
+   0.65
   ],
   "parent": "01-04-0",
   "desc": "closer view"
@@ -522,10 +522,10 @@
   "refs": [],
   "at": "Other fragments",
   "crop": [
-   0.2,
-   0.15,
-   0.8,
-   0.7
+   0.14,
+   0.09,
+   0.86,
+   0.76
   ],
   "parent": "01-05-0",
   "desc": "closer view"
@@ -542,10 +542,10 @@
   "refs": [],
   "at": "the height of the Nile flood",
   "crop": [
-   0.15,
-   0.4,
-   0.85,
-   0.95
+   0.14,
+   0.39,
+   0.86,
+   0.96
   ],
   "parent": "01-05-0",
   "desc": "closer view"
@@ -606,10 +606,10 @@
   "refs": [],
   "at": "a land of wealth and perfume",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "01-07-1",
   "desc": "closer view"
@@ -723,10 +723,10 @@
   "refs": [],
   "at": "some of the best known images",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "01-10-2",
   "desc": "closer view"
@@ -742,10 +742,10 @@
   "grade": "gold",
   "refs": [],
   "crop": [
-   0.1,
-   0.1,
-   0.6,
-   0.6
+   0.0,
+   0.0,
+   0.73,
+   0.73
   ],
   "parent": "01-10-2",
   "desc": "closer view"
@@ -762,10 +762,10 @@
   "refs": [],
   "at": "He was there first",
   "crop": [
-   0.4,
-   0.3,
-   0.95,
-   0.9
+   0.27,
+   0.2,
+   1.0,
+   1.0
   ],
   "parent": "01-10-2",
   "desc": "closer view"
@@ -795,10 +795,10 @@
   "refs": [],
   "at": "used in the preparation of the dead",
   "crop": [
-   0.3,
-   0.35,
-   0.8,
-   0.9
+   0.28,
+   0.32,
+   0.82,
+   0.93
   ],
   "parent": "01-12-0",
   "desc": "closer view"
@@ -834,9 +834,9 @@
   "at": "in his palace garden",
   "crop": [
    0.0,
-   0.2,
-   0.5,
-   0.9
+   0.0,
+   0.73,
+   1.0
   ],
   "parent": "01-12-2",
   "desc": "closer view"
@@ -870,10 +870,10 @@
   "refs": [],
   "at": "and of a war against the Libyans",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.02,
+   0.02,
+   0.98,
+   0.98
   ],
   "parent": "01-13-0",
   "desc": "closer view"
@@ -933,10 +933,10 @@
   "refs": [],
   "at": "now he stood at the centre",
   "crop": [
-   0.2,
-   0.1,
-   0.8,
-   0.7
+   0.02,
+   0.0,
+   0.98,
+   0.97
   ],
   "parent": "02-01-0",
   "desc": "closer view"
@@ -991,9 +991,9 @@
   "at": "His successors",
   "crop": [
    0.0,
-   0.3,
-   0.7,
-   0.9
+   0.29,
+   0.73,
+   0.91
   ],
   "parent": "02-02-0",
   "desc": "closer view"
@@ -1010,10 +1010,10 @@
   "refs": [],
   "at": "Again and again",
   "crop": [
-   0.2,
-   0.1,
-   0.8,
-   0.6
+   0.14,
+   0.05,
+   0.86,
+   0.65
   ],
   "parent": "02-02-0",
   "desc": "closer view"
@@ -1048,10 +1048,10 @@
   "refs": [],
   "at": "open courts in the desert",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "02-03-0",
   "desc": "closer view"
@@ -1069,9 +1069,9 @@
   "at": "Userkaf, the founder of the dynasty, built the first",
   "crop": [
    0.0,
-   0.3,
-   0.6,
-   0.9
+   0.24,
+   0.73,
+   0.96
   ],
   "parent": "02-03-0",
   "desc": "closer view"
@@ -1101,10 +1101,10 @@
   "refs": [],
   "at": "and after death joining the sun",
   "crop": [
-   0.2,
-   0.1,
-   0.8,
-   0.7
+   0.14,
+   0.04,
+   0.86,
+   0.76
   ],
   "parent": "02-04-0",
   "desc": "closer view"
@@ -1153,10 +1153,10 @@
   "refs": [],
   "at": "More of the kingdom's wealth",
   "crop": [
-   0.2,
-   0.3,
-   0.8,
-   0.9
+   0.14,
+   0.24,
+   0.86,
+   0.96
   ],
   "parent": "02-05-1",
   "desc": "closer view"
@@ -1174,9 +1174,9 @@
   "at": "that would keep the king's cult alive",
   "crop": [
    0.0,
-   0.2,
-   0.6,
-   0.8
+   0.14,
+   0.73,
+   0.86
   ],
   "parent": "02-05-1",
   "desc": "closer view"
@@ -1210,10 +1210,10 @@
   "refs": [],
   "at": "And it would set the pattern",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "02-06-0",
   "desc": "closer view"
@@ -1274,10 +1274,10 @@
   "refs": [],
   "at": "No one knows for certain",
   "crop": [
-   0.4,
-   0.3,
-   0.9,
-   0.8
+   0.27,
+   0.19,
+   1.0,
+   0.91
   ],
   "parent": "03-01-0",
   "desc": "closer view"
@@ -1296,8 +1296,8 @@
   "crop": [
    0.0,
    0.0,
-   0.5,
-   0.5
+   0.73,
+   0.73
   ],
   "parent": "03-01-0",
   "desc": "closer view"
@@ -1314,10 +1314,10 @@
   "refs": [],
   "at": "tying the new king's tomb",
   "crop": [
-   0.3,
-   0.4,
-   0.8,
-   0.95
+   0.19,
+   0.2,
+   0.91,
+   1.0
   ],
   "parent": "03-01-0",
   "desc": "closer view"
@@ -1334,10 +1334,10 @@
   "refs": [],
   "at": "After him, other kings",
   "crop": [
-   0.2,
-   0.2,
-   0.7,
-   0.7
+   0.09,
+   0.09,
+   0.81,
+   0.81
   ],
   "parent": "03-01-0",
   "desc": "closer view"
@@ -1368,10 +1368,10 @@
   "refs": [],
   "at": "and it rose to around",
   "crop": [
-   0.25,
+   0.19,
    0.0,
-   0.85,
-   0.6
+   0.91,
+   0.73
   ],
   "parent": "03-02-0",
   "desc": "closer view"
@@ -1477,10 +1477,10 @@
   "refs": [],
   "at": "From there a covered causeway",
   "crop": [
-   0.1,
-   0.3,
-   0.6,
-   0.8
+   0.0,
+   0.19,
+   0.73,
+   0.91
   ],
   "parent": "03-06-0",
   "desc": "closer view"
@@ -1515,10 +1515,10 @@
   "refs": [],
   "at": "At the top, against the east face",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "03-06-2",
   "desc": "closer view"
@@ -1611,8 +1611,8 @@
   "grade": "neutral",
   "refs": [],
   "at": "They showed gods",
-  "src": "build/photos/ref_ships4.jpg",
-  "desc": "ref_ships4"
+  "src": "build/photos/ref_ships1.jpg",
+  "desc": "ref_ships1"
  },
  {
   "id": "03-09-3",
@@ -1626,10 +1626,10 @@
   "refs": [],
   "at": "They showed great ships",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.02,
+   0.02,
+   0.98,
+   0.98
   ],
   "parent": "03-09-2",
   "desc": "closer view"
@@ -1645,10 +1645,10 @@
   "grade": "warm",
   "refs": [],
   "crop": [
-   0.5,
-   0.1,
+   0.03,
+   0.0,
    1.0,
-   0.8
+   1.0
   ],
   "parent": "03-09-2",
   "desc": "closer view"
@@ -1665,10 +1665,10 @@
   "refs": [],
   "at": "Today, only around",
   "crop": [
-   0.1,
-   0.3,
-   0.6,
-   0.9
+   0.0,
+   0.0,
+   0.97,
+   1.0
   ],
   "parent": "03-09-2",
   "desc": "closer view"
@@ -1684,10 +1684,10 @@
   "grade": "warm",
   "refs": [],
   "crop": [
-   0.3,
-   0.2,
-   0.8,
-   0.8
+   0.03,
+   0.0,
+   1.0,
+   1.0
   ],
   "parent": "03-09-2",
   "desc": "closer view"
@@ -1704,9 +1704,9 @@
   "refs": [],
   "crop": [
    0.0,
-   0.3,
-   0.6,
-   0.9
+   0.03,
+   0.97,
+   1.0
   ],
   "parent": "03-09-2",
   "desc": "closer view"
@@ -1723,10 +1723,10 @@
   "refs": [],
   "at": "On their decks",
   "crop": [
-   0.4,
+   0.03,
    0.0,
    1.0,
-   0.6
+   0.97
   ],
   "parent": "03-09-2",
   "desc": "closer view"
@@ -1743,9 +1743,9 @@
   "refs": [],
   "at": "Other scenes show captured animals",
   "crop": [
-   0.2,
-   0.4,
-   0.8,
+   0.02,
+   0.03,
+   0.98,
    1.0
   ],
   "parent": "03-09-2",
@@ -1847,10 +1847,10 @@
   "refs": [],
   "at": "where visitors can still see",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.02,
+   0.02,
+   0.98,
+   0.98
   ],
   "parent": "03-14-0",
   "desc": "closer view"
@@ -1866,10 +1866,10 @@
   "grade": "warm",
   "refs": [],
   "crop": [
-   0.3,
+   0.03,
    0.0,
-   0.8,
-   0.5
+   1.0,
+   0.97
   ],
   "parent": "03-14-0",
   "desc": "closer view"
@@ -1922,10 +1922,10 @@
   "refs": [],
   "at": "The later pyramids at Abusir",
   "crop": [
-   0.3,
-   0.2,
-   0.8,
-   0.8
+   0.19,
+   0.06,
+   0.91,
+   0.94
   ],
   "parent": "04-00-0",
   "desc": "closer view"
@@ -1941,10 +1941,10 @@
   "grade": "warm",
   "refs": [],
   "crop": [
-   0.4,
-   0.2,
-   0.95,
-   0.8
+   0.27,
+   0.1,
+   1.0,
+   0.9
   ],
   "parent": "04-00-0",
   "desc": "closer view"
@@ -1961,9 +1961,9 @@
   "refs": [],
   "crop": [
    0.0,
-   0.3,
-   0.6,
-   0.9
+   0.24,
+   0.73,
+   0.96
   ],
   "parent": "04-00-0",
   "desc": "closer view"
@@ -1980,8 +1980,8 @@
   "refs": [],
   "at": "The reliefs were broken up",
   "crop": [
-   0.5,
-   0.4,
+   0.27,
+   0.13,
    1.0,
    1.0
   ],
@@ -2016,10 +2016,10 @@
   "grade": "warm",
   "refs": [],
   "crop": [
-   0.2,
+   0.14,
    0.0,
-   0.8,
-   0.6
+   0.86,
+   0.73
   ],
   "parent": "04-04-0",
   "desc": "closer view"
@@ -2036,10 +2036,10 @@
   "refs": [],
   "at": "in the New Kingdom",
   "crop": [
-   0.1,
-   0.3,
-   0.7,
-   0.9
+   0.04,
+   0.24,
+   0.76,
+   0.96
   ],
   "parent": "04-04-0",
   "desc": "closer view"
@@ -2056,10 +2056,10 @@
   "refs": [],
   "at": "But now they came",
   "crop": [
-   0.3,
-   0.1,
-   0.9,
-   0.7
+   0.24,
+   0.04,
+   0.96,
+   0.76
   ],
   "parent": "04-04-0",
   "desc": "closer view"
@@ -2076,10 +2076,10 @@
   "refs": [],
   "at": "A cult of the goddess",
   "crop": [
-   0.2,
-   0.3,
-   0.8,
-   0.95
+   0.14,
+   0.21,
+   0.86,
+   1.0
   ],
   "parent": "04-04-0",
   "desc": "closer view"
@@ -2142,26 +2142,12 @@
   "chapter": "04_ruin",
   "para": 7,
   "idx": 0,
-  "kind": "still",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "warm",
-  "refs": [],
-  "at": "By the time European travellers",
-  "src": "build/gen/h_dig_1907.png",
-  "desc": "h_dig_1907  {crop: 0.0,0.0,1.0,0.75}"
- },
- {
-  "id": "04-07-1",
-  "chapter": "04_ruin",
-  "para": 7,
-  "idx": 1,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "Its passages were blocked",
+  "at": "By the time European travellers",
   "src": "build/photos/ref_abusir2.jpg",
   "desc": "ref_abusir2"
  },
@@ -2194,10 +2180,10 @@
   "refs": [],
   "at": "everyone who went inside",
   "crop": [
-   0.3,
-   0.3,
-   0.7,
-   0.7
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "04-08-0",
   "desc": "closer view"
@@ -2232,8 +2218,8 @@
   "crop": [
    0.0,
    0.0,
-   0.6,
-   0.6
+   0.73,
+   0.73
   ],
   "parent": "05-00-0",
   "desc": "closer view"
@@ -2250,8 +2236,8 @@
   "refs": [],
   "at": "Together they blasted",
   "crop": [
-   0.3,
-   0.5,
+   0.27,
+   0.48,
    1.0,
    1.0
   ],
@@ -2270,10 +2256,10 @@
   "refs": [],
   "at": "Perring was the surveyor",
   "crop": [
-   0.4,
+   0.27,
    0.0,
    1.0,
-   0.5
+   0.61
   ],
   "parent": "05-00-0",
   "desc": "closer view"
@@ -2400,19 +2386,14 @@
   "chapter": "05_explorers",
   "para": 6,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.3,
-   0.2,
-   0.9,
-   0.8
-  ],
-  "parent": "05-04-0",
-  "desc": "closer view"
+  "at": "Patterns in the floor",
+  "src": "build/gen/h_floor_explorer.png",
+  "desc": "h_floor_explorer"
  },
  {
   "id": "05-06-1",
@@ -2424,14 +2405,14 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "storage chambers",
+  "at": "But he had no way",
   "crop": [
-   0.0,
+   0.2,
    0.3,
-   0.6,
+   0.8,
    0.9
   ],
-  "parent": "05-04-0",
+  "parent": "05-06-0",
   "desc": "closer view"
  },
  {
@@ -2463,10 +2444,10 @@
   "refs": [],
   "at": "Lepsius mapped the pyramids",
   "crop": [
-   0.25,
-   0.1,
-   0.75,
-   0.6
+   0.02,
+   0.0,
+   0.98,
+   0.97
   ],
   "parent": "05-07-0",
   "desc": "closer view"
@@ -2483,10 +2464,10 @@
   "refs": [],
   "at": "pyramid eighteen",
   "crop": [
-   0.1,
-   0.1,
-   0.9,
-   0.9
+   0.02,
+   0.02,
+   0.98,
+   0.98
   ],
   "parent": "05-07-0",
   "desc": "closer view"
@@ -2496,38 +2477,26 @@
   "chapter": "05_explorers",
   "para": 8,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.2,
-   0.0,
-   0.8,
-   0.6
-  ],
-  "parent": "05-07-0",
-  "desc": "closer view"
+  "src": "build/gen/h_measuring.png",
+  "desc": "h_measuring"
  },
  {
   "id": "05-09-0",
   "chapter": "05_explorers",
   "para": 9,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.1,
-   0.25,
-   0.6,
-   0.85
-  ],
-  "parent": "05-07-0",
-  "desc": "closer view"
+  "src": "build/gen/h_dig_1907.png",
+  "desc": "h_dig_1907  {crop: 0.0,0.0,1.0,0.75}"
  },
  {
   "id": "05-09-1",
@@ -2542,11 +2511,11 @@
   "at": "He uncovered the temples",
   "crop": [
    0.4,
-   0.2,
+   0.1,
    0.95,
-   0.8
+   0.6
   ],
-  "parent": "05-07-0",
+  "parent": "05-09-0",
   "desc": "closer view"
  },
  {
@@ -2566,7 +2535,7 @@
    0.6,
    0.6
   ],
-  "parent": "05-07-0",
+  "parent": "05-09-0",
   "desc": "closer view"
  },
  {
@@ -2585,7 +2554,7 @@
    0.9,
    0.9
   ],
-  "parent": "05-07-0",
+  "parent": "05-09-0",
   "desc": "closer view"
  },
  {
@@ -2618,10 +2587,10 @@
   "refs": [],
   "at": "The room with the basalt fragments",
   "crop": [
-   0.1,
-   0.1,
-   0.7,
-   0.7
+   0.04,
+   0.04,
+   0.76,
+   0.76
   ],
   "parent": "05-10-1",
   "desc": "closer view"
@@ -2637,10 +2606,10 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.3,
-   0.3,
-   0.9,
-   0.9
+   0.24,
+   0.24,
+   0.96,
+   0.96
   ],
   "parent": "05-10-1",
   "desc": "closer view"
@@ -2656,10 +2625,10 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "05-10-1",
   "desc": "closer view"
@@ -2693,10 +2662,10 @@
   "refs": [],
   "at": "If nothing was done",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "06-01-0",
   "desc": "closer view"
@@ -2706,20 +2675,6 @@
   "chapter": "06_rescue",
   "para": 2,
   "idx": 0,
-  "kind": "still",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "A joint Egyptian and German mission",
-  "src": "build/gen/h_conserv.png",
-  "desc": "h_conserv"
- },
- {
-  "id": "06-02-1",
-  "chapter": "06_rescue",
-  "para": 2,
-  "idx": 1,
   "kind": "photo",
   "size": "MS",
   "move": "slow push",
@@ -2738,19 +2693,13 @@
   "chapter": "06_rescue",
   "para": 3,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.0,
-   0.2,
-   0.6,
-   0.9
-  ],
-  "parent": "06-02-1",
-  "desc": "closer view"
+  "src": "build/gen/h_conserv.png",
+  "desc": "h_conserv"
  },
  {
   "id": "06-03-1",
@@ -2769,7 +2718,7 @@
    1.0,
    0.8
   ],
-  "parent": "06-02-1",
+  "parent": "06-03-0",
   "desc": "closer view"
  },
  {
@@ -2788,7 +2737,7 @@
    0.8,
    0.9
   ],
-  "parent": "06-02-1",
+  "parent": "06-03-0",
   "desc": "closer view"
  },
  {
@@ -2808,7 +2757,7 @@
    0.9,
    0.9
   ],
-  "parent": "06-02-1",
+  "parent": "06-03-0",
   "desc": "closer view"
  },
  {
@@ -2822,12 +2771,12 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.3,
-   0.2,
-   0.8,
-   0.7
+   0.28,
+   0.18,
+   0.82,
+   0.72
   ],
-  "parent": "06-02-1",
+  "parent": "06-03-0",
   "desc": "closer view"
  },
  {
@@ -3042,10 +2991,10 @@
   "grade": "night",
   "refs": [],
   "crop": [
-   0.3,
-   0.3,
-   0.8,
-   0.8
+   0.28,
+   0.28,
+   0.82,
+   0.82
   ],
   "parent": "07-00-0",
   "desc": "closer view"
@@ -3111,10 +3060,10 @@
   "refs": [],
   "at": "It was the antechamber",
   "crop": [
-   0.2,
-   0.3,
-   0.8,
-   0.9
+   0.14,
+   0.24,
+   0.86,
+   0.96
   ],
   "parent": "07-04-0",
   "desc": "closer view"
@@ -3130,10 +3079,10 @@
   "grade": "night",
   "refs": [],
   "crop": [
-   0.2,
-   0.3,
-   0.8,
-   0.9
+   0.14,
+   0.24,
+   0.86,
+   0.96
   ],
   "parent": "07-04-0",
   "desc": "closer view"
@@ -3177,10 +3126,10 @@
   "refs": [],
   "at": "set in three layers",
   "crop": [
-   0.2,
+   0.14,
    0.0,
-   0.8,
-   0.5
+   0.86,
+   0.61
   ],
   "parent": "07-06-0",
   "desc": "closer view"
@@ -3196,10 +3145,10 @@
   "grade": "night",
   "refs": [],
   "crop": [
-   0.3,
+   0.24,
    0.0,
-   0.9,
-   0.6
+   0.96,
+   0.73
   ],
   "parent": "07-06-0",
   "desc": "closer view"
@@ -3215,10 +3164,10 @@
   "grade": "night",
   "refs": [],
   "crop": [
-   0.1,
-   0.3,
-   0.7,
-   0.9
+   0.04,
+   0.24,
+   0.76,
+   0.96
   ],
   "parent": "07-06-0",
   "desc": "closer view"
@@ -3235,10 +3184,10 @@
   "refs": [],
   "at": "It is about nine metres long",
   "crop": [
-   0.4,
+   0.27,
    0.0,
    1.0,
-   0.6
+   0.73
   ],
   "parent": "07-06-0",
   "desc": "closer view"
@@ -3255,9 +3204,9 @@
   "refs": [],
   "crop": [
    0.0,
-   0.4,
-   0.5,
-   0.95
+   0.2,
+   0.73,
+   1.0
   ],
   "parent": "07-06-0",
   "desc": "closer view"
@@ -3274,10 +3223,10 @@
   "refs": [],
   "at": "and stretches of the original floor",
   "crop": [
-   0.5,
-   0.3,
+   0.27,
+   0.13,
    1.0,
-   0.9
+   1.0
   ],
   "parent": "07-06-0",
   "desc": "closer view"
@@ -3311,10 +3260,10 @@
   "refs": [],
   "at": "the box that held",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "07-10-0",
   "desc": "closer view"
@@ -3330,10 +3279,10 @@
   "grade": "night",
   "refs": [],
   "crop": [
-   0.1,
-   0.3,
-   0.6,
-   0.9
+   0.0,
+   0.13,
+   0.73,
+   1.0
   ],
   "parent": "07-10-0",
   "desc": "closer view"
@@ -3350,10 +3299,10 @@
   "refs": [],
   "at": "Broken, but enough",
   "crop": [
-   0.4,
-   0.2,
-   0.9,
-   0.8
+   0.27,
+   0.06,
+   1.0,
+   0.94
   ],
   "parent": "07-10-0",
   "desc": "closer view"
@@ -3369,10 +3318,10 @@
   "grade": "night",
   "refs": [],
   "crop": [
-   0.2,
-   0.1,
-   0.8,
-   0.7
+   0.14,
+   0.04,
+   0.86,
+   0.76
   ],
   "parent": "07-10-0",
   "desc": "closer view"
@@ -3410,10 +3359,10 @@
   "refs": [],
   "at": "The real burial chamber of Pharaoh Sahura had been identified",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.02,
+   0.02,
+   0.98,
+   0.98
   ],
   "parent": "07-13-0",
   "desc": "closer view"
@@ -3477,9 +3426,9 @@
   "at": "The body itself",
   "crop": [
    0.0,
-   0.0,
+   0.2,
    0.6,
-   0.6
+   0.8
   ],
   "parent": "08-01-0",
   "desc": "closer view"
@@ -3508,12 +3457,12 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "The coffin was taken down",
+  "at": "and into the pyramid",
   "crop": [
    0.2,
-   0.2,
+   0.0,
    0.8,
-   0.8
+   0.6
   ],
   "parent": "08-02-0",
   "desc": "closer view"
@@ -3523,20 +3472,14 @@
   "chapter": "08_meaning",
   "para": 2,
   "idx": 2,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
   "at": "The burial goods were placed",
-  "crop": [
-   0.3,
-   0.3,
-   0.9,
-   0.9
-  ],
-  "parent": "08-02-0",
-  "desc": "closer view"
+  "src": "build/gen/h_storeroom.png",
+  "desc": "h_storeroom"
  },
  {
   "id": "08-02-3",
@@ -3550,12 +3493,12 @@
   "refs": [],
   "at": "And then the passages were sealed",
   "crop": [
-   0.0,
+   0.1,
    0.2,
-   0.6,
+   0.7,
    0.8
   ],
-  "parent": "08-02-0",
+  "parent": "08-02-2",
   "desc": "closer view"
  },
  {
@@ -3563,19 +3506,17 @@
   "chapter": "08_meaning",
   "para": 3,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "photo",
+  "size": "MS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.2,
-   0.1,
-   0.8,
-   0.7
+  "lt": [
+   "The pyramid complex of Sahura",
+   "plan"
   ],
-  "parent": "08-02-0",
-  "desc": "closer view"
+  "src": "build/photos/ref_complex_plan2.jpg",
+  "desc": "ref_complex_plan2"
  },
  {
   "id": "08-03-1",
@@ -3589,12 +3530,12 @@
   "refs": [],
   "at": "If you have the wrong room",
   "crop": [
-   0.1,
-   0.3,
-   0.7,
-   0.9
+   0.04,
+   0.24,
+   0.76,
+   0.96
   ],
-  "parent": "08-02-0",
+  "parent": "08-03-0",
   "desc": "closer view"
  },
  {
@@ -3608,12 +3549,12 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.3,
-   0.3,
-   0.7,
-   0.7
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
-  "parent": "08-02-0",
+  "parent": "08-03-0",
   "desc": "closer view"
  },
  {
@@ -3621,58 +3562,27 @@
   "chapter": "08_meaning",
   "para": 5,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
   "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.1,
-   0.1,
-   0.7,
-   0.7
-  ],
-  "parent": "08-02-0",
-  "desc": "closer view"
- },
- {
-  "id": "08-05-1",
-  "chapter": "08_meaning",
-  "para": 5,
-  "idx": 1,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "The burial was robbed",
-  "crop": [
-   0.3,
-   0.3,
-   0.9,
-   0.9
-  ],
-  "parent": "08-02-0",
-  "desc": "closer view"
+  "at": "They did not find Sahura himself",
+  "src": "build/motion/c_chamber.mp4",
+  "desc": "c_chamber"
  },
  {
   "id": "08-06-0",
   "chapter": "08_meaning",
   "para": 6,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
-  ],
-  "parent": "08-02-0",
-  "desc": "closer view"
+  "src": "build/gen/h_brush_basalt.png",
+  "desc": "h_brush_basalt"
  },
  {
   "id": "08-07-0",
@@ -3697,20 +3607,14 @@
   "chapter": "08_meaning",
   "para": 7,
   "idx": 1,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "at": "That makes it hard",
-  "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
-  ],
-  "parent": "08-07-0",
-  "desc": "closer view"
+  "at": "Their roofs have collapsed",
+  "src": "build/gen/h_wrecked.png",
+  "desc": "h_wrecked"
  },
  {
   "id": "08-08-0",
@@ -3723,12 +3627,12 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.1,
-   0.3,
-   0.7,
-   0.9
+   0.2,
+   0.2,
+   0.8,
+   0.8
   ],
-  "parent": "08-07-0",
+  "parent": "08-07-1",
   "desc": "closer view"
  },
  {
@@ -3743,12 +3647,12 @@
   "refs": [],
   "at": "is a rare clear look",
   "crop": [
-   0.3,
    0.0,
-   0.9,
-   0.6
+   0.3,
+   0.6,
+   0.9
   ],
-  "parent": "08-07-0",
+  "parent": "08-07-1",
   "desc": "closer view"
  },
  {
@@ -3762,12 +3666,12 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
+   0.3,
    0.0,
-   0.0,
-   0.6,
+   0.9,
    0.6
   ],
-  "parent": "08-07-0",
+  "parent": "08-07-1",
   "desc": "closer view"
  },
  {
@@ -3787,7 +3691,7 @@
    1.0,
    1.0
   ],
-  "parent": "08-07-0",
+  "parent": "08-07-1",
   "desc": "closer view"
  },
  {
@@ -3801,12 +3705,12 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.1,
+   0.1,
+   0.7,
+   0.7
   ],
-  "parent": "08-07-0",
+  "parent": "08-07-1",
   "desc": "closer view"
  },
  {
@@ -3838,10 +3742,10 @@
   "refs": [],
   "at": "many of them just as ruined",
   "crop": [
-   0.1,
-   0.2,
-   0.7,
-   0.8
+   0.04,
+   0.14,
+   0.76,
+   0.86
   ],
   "parent": "08-11-0",
   "desc": "closer view"
@@ -3858,30 +3762,10 @@
   "refs": [],
   "at": "Each one will have to be measured",
   "crop": [
-   0.4,
-   0.3,
-   0.95,
-   0.85
-  ],
-  "parent": "08-11-0",
-  "desc": "closer view"
- },
- {
-  "id": "08-11-3",
-  "chapter": "08_meaning",
-  "para": 11,
-  "idx": 3,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "how unusual Sahura's chamber really was",
-  "crop": [
-   0.2,
-   0.4,
-   0.8,
-   1.0
+   0.27,
+   0.21,
+   1.0,
+   0.94
   ],
   "parent": "08-11-0",
   "desc": "closer view"
@@ -3896,11 +3780,12 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
+  "at": "Its fragments are now",
   "crop": [
-   0.0,
-   0.3,
-   0.6,
-   0.9
+   0.14,
+   0.24,
+   0.86,
+   0.96
   ],
   "parent": "08-11-0",
   "desc": "closer view"
@@ -3917,30 +3802,10 @@
   "refs": [],
   "at": "Fitted back together",
   "crop": [
-   0.4,
-   0.2,
-   1.0,
-   0.8
-  ],
-  "parent": "08-11-0",
-  "desc": "closer view"
- },
- {
-  "id": "08-12-2",
-  "chapter": "08_meaning",
-  "para": 12,
-  "idx": 2,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "and how it was carried",
-  "crop": [
-   0.2,
    0.0,
-   0.8,
-   0.6
+   0.0,
+   0.73,
+   0.73
   ],
   "parent": "08-11-0",
   "desc": "closer view"
@@ -3956,10 +3821,10 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.3,
-   0.3,
-   0.8,
-   0.8
+   0.19,
+   0.19,
+   0.91,
+   0.91
   ],
   "parent": "08-11-0",
   "desc": "closer view"
@@ -3969,19 +3834,17 @@
   "chapter": "08_meaning",
   "para": 14,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "photo",
+  "size": "MS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.1,
-   0.1,
-   0.7,
-   0.7
+  "lt": [
+   "The pyramids of Abusir",
+   "map by the Lepsius expedition, 1840s"
   ],
-  "parent": "08-11-0",
-  "desc": "closer view"
+  "src": "build/photos/ref_lepsius_plate.jpg",
+  "desc": "ref_lepsius_plate"
  },
  {
   "id": "08-14-1",
@@ -3995,12 +3858,12 @@
   "refs": [],
   "at": "what else might the old plans",
   "crop": [
-   0.3,
-   0.3,
-   0.9,
-   0.9
+   0.24,
+   0.24,
+   0.96,
+   0.96
   ],
-  "parent": "08-11-0",
+  "parent": "08-14-0",
   "desc": "closer view"
  },
  {
@@ -4014,12 +3877,12 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
-  "parent": "08-11-0",
+  "parent": "08-14-0",
   "desc": "closer view"
  },
  {
@@ -4035,11 +3898,11 @@
   "at": "Their work was remarkable",
   "crop": [
    0.0,
-   0.4,
-   0.6,
+   0.27,
+   0.73,
    1.0
   ],
-  "parent": "08-11-0",
+  "parent": "08-14-0",
   "desc": "closer view"
  },
  {
@@ -4071,10 +3934,10 @@
   "refs": [],
   "at": "They are the administrative records",
   "crop": [
-   0.1,
-   0.2,
-   0.6,
-   0.8
+   0.0,
+   0.0,
+   0.97,
+   1.0
   ],
   "parent": "08-16-0",
   "desc": "closer view"
@@ -4091,50 +3954,10 @@
   "refs": [],
   "at": "duty rosters",
   "crop": [
-   0.4,
-   0.2,
-   0.95,
-   0.8
-  ],
-  "parent": "08-16-0",
-  "desc": "closer view"
- },
- {
-  "id": "08-16-3",
-  "chapter": "08_meaning",
-  "para": 16,
-  "idx": 3,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "They are among the oldest",
-  "crop": [
-   0.2,
-   0.3,
-   0.8,
-   0.9
-  ],
-  "parent": "08-16-0",
-  "desc": "closer view"
- },
- {
-  "id": "08-16-4",
-  "chapter": "08_meaning",
-  "para": 16,
-  "idx": 4,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "neutral",
-  "refs": [],
-  "at": "and they show how these royal cults",
-  "crop": [
+   0.03,
    0.0,
-   0.0,
-   0.6,
-   0.6
+   1.0,
+   1.0
   ],
   "parent": "08-16-0",
   "desc": "closer view"
@@ -4144,19 +3967,17 @@
   "chapter": "08_meaning",
   "para": 17,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "photo",
+  "size": "MS",
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.3,
-   0.2,
-   0.9,
-   0.8
+  "lt": [
+   "Pyramid of Khentkaus II, Abusir",
+   "reconstruction drawing"
   ],
-  "parent": "08-16-0",
-  "desc": "closer view"
+  "src": "build/photos/ref_abusir_pyrs2.jpg",
+  "desc": "ref_abusir_pyrs2"
  },
  {
   "id": "08-17-1",
@@ -4170,12 +3991,12 @@
   "refs": [],
   "at": "uncovering tombs of officials",
   "crop": [
-   0.1,
-   0.3,
-   0.7,
-   0.9
+   0.04,
+   0.24,
+   0.76,
+   0.96
   ],
-  "parent": "08-16-0",
+  "parent": "08-17-0",
   "desc": "closer view"
  },
  {
@@ -4189,12 +4010,12 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
-  "parent": "08-16-0",
+  "parent": "08-17-0",
   "desc": "closer view"
  },
  {
@@ -4222,10 +4043,10 @@
   "refs": [],
   "at": "was laid to rest",
   "crop": [
-   0.3,
-   0.3,
-   0.8,
-   0.8
+   0.28,
+   0.28,
+   0.82,
+   0.82
   ],
   "parent": "09-00-0",
   "desc": "closer view"
@@ -4235,19 +4056,14 @@
   "chapter": "09_ending",
   "para": 1,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "gold",
   "refs": [],
-  "crop": [
-   0.1,
-   0.1,
-   0.7,
-   0.7
-  ],
-  "parent": "09-00-0",
-  "desc": "closer view"
+  "at": "His treasures were stolen",
+  "src": "build/gen/h_dusk_mound.png",
+  "desc": "h_dusk_mound"
  },
  {
   "id": "09-01-1",
@@ -4261,12 +4077,12 @@
   "refs": [],
   "at": "His pyramid slowly crumbled",
   "crop": [
-   0.3,
-   0.3,
-   0.9,
-   0.9
+   0.2,
+   0.2,
+   0.8,
+   0.8
   ],
-  "parent": "09-00-0",
+  "parent": "09-01-0",
   "desc": "closer view"
  },
  {
@@ -4274,77 +4090,40 @@
   "chapter": "09_ending",
   "para": 2,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
   "grade": "gold",
   "refs": [],
-  "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
-  ],
-  "parent": "09-00-0",
-  "desc": "closer view"
+  "src": "build/motion/c_explorer.mp4",
+  "desc": "c_explorer"
  },
  {
   "id": "09-03-0",
   "chapter": "09_ending",
   "para": 3,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "gold",
-  "refs": [],
-  "crop": [
-   0.1,
-   0.3,
-   0.7,
-   0.9
-  ],
-  "parent": "09-00-0",
-  "desc": "closer view"
- },
- {
-  "id": "09-03-1",
-  "chapter": "09_ending",
-  "para": 3,
-  "idx": 1,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
   "grade": "gold",
   "refs": [],
   "at": "and found the place",
-  "crop": [
-   0.3,
-   0.1,
-   0.9,
-   0.7
-  ],
-  "parent": "09-00-0",
-  "desc": "closer view"
+  "src": "build/motion/c_recon.mp4",
+  "desc": "c_recon"
  },
  {
   "id": "09-04-0",
   "chapter": "09_ending",
   "para": 4,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "photo",
+  "size": "MS",
   "move": "slow push",
-  "grade": "gold",
+  "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.2,
-   0.0,
-   0.8,
-   0.6
-  ],
-  "parent": "09-00-0",
-  "desc": "closer view"
+  "src": "build/photos/ref_sahure_face2.jpg",
+  "desc": "ref_sahure_face2"
  },
  {
   "id": "09-05-0",
@@ -4357,12 +4136,12 @@
   "grade": "gold",
   "refs": [],
   "crop": [
-   0.0,
-   0.2,
-   0.6,
-   0.8
+   0.1,
+   0.1,
+   0.9,
+   0.9
   ],
-  "parent": "09-00-0",
+  "parent": "09-04-0",
   "desc": "closer view"
  },
  {
@@ -4375,14 +4154,14 @@
   "move": "slow push",
   "grade": "gold",
   "refs": [],
-  "at": "His temple walls",
+  "at": "More than a thousand years after",
   "crop": [
-   0.4,
-   0.2,
-   1.0,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
-  "parent": "09-00-0",
+  "parent": "09-04-0",
   "desc": "closer view"
  },
  {
@@ -4397,12 +4176,12 @@
   "refs": [],
   "at": "And now, four and a half thousand years",
   "crop": [
-   0.2,
-   0.3,
-   0.8,
-   0.9
+   0.14,
+   0.01,
+   0.86,
+   0.89
   ],
-  "parent": "09-00-0",
+  "parent": "09-04-0",
   "desc": "closer view"
  },
  {
@@ -4410,18 +4189,12 @@
   "chapter": "09_ending",
   "para": 6,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "photo",
+  "size": "MS",
   "move": "slow push",
-  "grade": "gold",
+  "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.3,
-   0.3,
-   0.8,
-   0.8
-  ],
-  "parent": "09-00-0",
-  "desc": "closer view"
+  "src": "build/photos/ref_sahure_pyr3.jpg",
+  "desc": "ref_sahure_pyr3  {crop: 0.25,0.1,0.75,0.6}"
  }
 ]

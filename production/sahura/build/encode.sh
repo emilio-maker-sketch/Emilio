@@ -1,0 +1,1 @@
+ffmpeg -v error -y -i build/full.mp4 -c:v libx264 -b:v 3400k -maxrate 6000k -bufsize 12000k -preset slow -af "volume=-0.3dB,aresample=192000,alimiter=limit=0.74:level=false:attack=0.5:release=40,aresample=48000" -c:a aac -b:a 256k -movflags +faststart /home/user/Emilio/delivery/sahura/Sahura_full.mp4

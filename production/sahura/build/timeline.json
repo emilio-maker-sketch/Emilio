@@ -270,14 +270,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/gen/h_explorer_note.png",
    "crop": [
-    0.35,
-    0.3,
-    0.85,
-    0.9
+    0.33,
+    0.27,
+    0.87,
+    0.93
    ],
    "focus": [
     0.6,
-    0.6
+    0.6000000000000001
    ],
    "move": "reveal",
    "tr": [
@@ -303,10 +303,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/gen/h_explorer_note.png",
    "crop": [
-    0.1,
-    0.45,
-    0.6,
-    0.95
+    0.08,
+    0.43,
+    0.62,
+    0.97
    ],
    "focus": [
     0.35,
@@ -336,14 +336,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/gen/h_explorer_note.png",
    "crop": [
-    0.5,
-    0.1,
+    0.45,
+    0.07,
     1.0,
-    0.7
+    0.73
    ],
    "focus": [
-    0.75,
-    0.39999999999999997
+    0.725,
+    0.4
    ],
    "move": "reveal",
    "tr": [
@@ -406,14 +406,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_abusir1.jpg",
    "crop": [
-    0.5,
-    0.3,
-    0.95,
-    0.8
+    0.27,
+    0.15,
+    1.0,
+    0.95
    ],
    "focus": [
-    0.725,
-    0.55
+    0.635,
+    0.5499999999999999
    ],
    "move": "arc",
    "tr": [
@@ -466,14 +466,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/gen/h_chamber_recon2.png",
    "crop": [
-    0.25,
-    0.35,
-    0.75,
-    0.95
+    0.23,
+    0.32,
+    0.77,
+    0.98
    ],
    "focus": [
     0.5,
-    0.6499999999999999
+    0.65
    ],
    "move": "arc",
    "tr": [
@@ -495,9 +495,9 @@
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
-   "desc": "ref_ships1",
+   "desc": "ref_ships4",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships1.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships4.jpg",
    "focus": [
     0.5,
     0.45
@@ -583,12 +583,12 @@
    "dur": 7.5,
    "chapter": "00_cold_open",
    "bg": {
-    "id": "00-01-2",
-    "grade": "map",
-    "desc": "count80",
-    "clip": "/home/user/Emilio/production/sahura/build/motion/g_count80.mp4",
-    "clip_from": 15.782,
-    "clip_dur": 8.172
+    "id": "03-05-0",
+    "grade": "warm",
+    "desc": "c_pyramid",
+    "clip": "/home/user/Emilio/production/sahura/build/motion/c_pyramid.mp4",
+    "clip_from": 78.077,
+    "clip_dur": 7.508000000000001
    }
   },
   {
@@ -696,14 +696,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_giza.jpg",
    "crop": [
-    0.3,
+    0.16,
     0.0,
-    0.75,
-    0.6
+    0.89,
+    0.97
    ],
    "focus": [
     0.525,
-    0.3
+    0.485
    ],
    "move": "arc",
    "tr": [
@@ -824,14 +824,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf.jpg",
    "crop": [
-    0.3,
-    0.1,
-    0.7,
-    0.55
+    0.02,
+    0.0,
+    0.98,
+    1.0
    ],
    "focus": [
     0.5,
-    0.325
+    0.5
    ],
    "move": "arc",
    "tr": [
@@ -890,14 +890,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_face.jpg",
    "crop": [
-    0.25,
-    0.15,
-    0.75,
-    0.75
+    0.02,
+    0.0,
+    0.98,
+    1.0
    ],
    "focus": [
     0.5,
-    0.45
+    0.5
    ],
    "move": "arc",
    "tr": [
@@ -960,14 +960,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_palermo.jpg",
    "crop": [
-    0.2,
-    0.1,
-    0.8,
-    0.6
+    0.14,
+    0.05,
+    0.86,
+    0.65
    ],
    "focus": [
     0.5,
-    0.35
+    0.35000000000000003
    ],
    "move": "arc",
    "tr": [
@@ -1030,10 +1030,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_palermo2.jpg",
    "crop": [
-    0.2,
-    0.15,
-    0.8,
-    0.7
+    0.14,
+    0.09,
+    0.86,
+    0.76
    ],
    "focus": [
     0.5,
@@ -1063,10 +1063,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_palermo2.jpg",
    "crop": [
-    0.15,
-    0.4,
-    0.85,
-    0.95
+    0.14,
+    0.39,
+    0.86,
+    0.96
    ],
    "focus": [
     0.5,
@@ -1195,10 +1195,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_eritrea.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -1425,10 +1425,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_punt2.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -1458,14 +1458,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_punt2.jpg",
    "crop": [
-    0.1,
-    0.1,
-    0.6,
-    0.6
+    0.0,
+    0.0,
+    0.73,
+    0.73
    ],
    "focus": [
-    0.35,
-    0.35
+    0.365,
+    0.365
    ],
    "move": "track",
    "tr": [
@@ -1497,13 +1497,13 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_punt2.jpg",
    "crop": [
-    0.4,
-    0.3,
-    0.95,
-    0.9
+    0.27,
+    0.2,
+    1.0,
+    1.0
    ],
    "focus": [
-    0.675,
+    0.635,
     0.6
    ],
    "move": "dolly_in",
@@ -1563,10 +1563,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/gen/h_myrrh.png",
    "crop": [
-    0.3,
-    0.35,
-    0.8,
-    0.9
+    0.28,
+    0.32,
+    0.82,
+    0.93
    ],
    "focus": [
     0.55,
@@ -1628,13 +1628,13 @@
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_relief_deities.jpg",
    "crop": [
     0.0,
-    0.2,
-    0.5,
-    0.9
+    0.0,
+    0.73,
+    1.0
    ],
    "focus": [
-    0.25,
-    0.55
+    0.365,
+    0.5
    ],
    "move": "dolly_in",
    "tr": [
@@ -1697,10 +1697,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_captives_relief.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.02,
+    0.02,
+    0.98,
+    0.98
    ],
    "focus": [
     0.5,
@@ -1849,14 +1849,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_sun_temple.jpg",
    "crop": [
-    0.2,
-    0.1,
-    0.8,
-    0.7
+    0.02,
+    0.0,
+    0.98,
+    0.97
    ],
    "focus": [
     0.5,
-    0.39999999999999997
+    0.485
    ],
    "move": "arc",
    "tr": [
@@ -1953,12 +1953,12 @@
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_neferirkara_relief.jpg",
    "crop": [
     0.0,
-    0.3,
-    0.7,
-    0.9
+    0.29,
+    0.73,
+    0.91
    ],
    "focus": [
-    0.35,
+    0.365,
     0.6
    ],
    "move": "arc",
@@ -1985,14 +1985,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_neferirkara_relief.jpg",
    "crop": [
-    0.2,
-    0.1,
-    0.8,
-    0.6
+    0.14,
+    0.05,
+    0.86,
+    0.65
    ],
    "focus": [
     0.5,
-    0.35
+    0.35000000000000003
    ],
    "move": "dolly_in",
    "tr": [
@@ -2055,10 +2055,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_sun.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -2089,12 +2089,12 @@
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_sun.jpg",
    "crop": [
     0.0,
-    0.3,
-    0.6,
-    0.9
+    0.24,
+    0.73,
+    0.96
    ],
    "focus": [
-    0.3,
+    0.365,
     0.6
    ],
    "move": "arc",
@@ -2154,14 +2154,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_relief_deities2.jpg",
    "crop": [
-    0.2,
-    0.1,
-    0.8,
-    0.7
+    0.14,
+    0.04,
+    0.86,
+    0.76
    ],
    "focus": [
     0.5,
-    0.39999999999999997
+    0.4
    ],
    "move": "dolly_in",
    "tr": [
@@ -2251,10 +2251,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_temple1.jpg",
    "crop": [
-    0.2,
-    0.3,
-    0.8,
-    0.9
+    0.14,
+    0.24,
+    0.86,
+    0.96
    ],
    "focus": [
     0.5,
@@ -2285,12 +2285,12 @@
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_temple1.jpg",
    "crop": [
     0.0,
-    0.2,
-    0.6,
-    0.8
+    0.14,
+    0.73,
+    0.86
    ],
    "focus": [
-    0.3,
+    0.365,
     0.5
    ],
    "move": "dolly_in",
@@ -2354,10 +2354,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_pyr2.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -2501,13 +2501,13 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius_map.jpg",
    "crop": [
-    0.4,
-    0.3,
-    0.9,
-    0.8
+    0.27,
+    0.19,
+    1.0,
+    0.91
    ],
    "focus": [
-    0.65,
+    0.635,
     0.55
    ],
    "move": "dolly_in",
@@ -2536,12 +2536,12 @@
    "crop": [
     0.0,
     0.0,
-    0.5,
-    0.5
+    0.73,
+    0.73
    ],
    "focus": [
-    0.25,
-    0.25
+    0.365,
+    0.365
    ],
    "move": "arc",
    "tr": [
@@ -2567,14 +2567,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius_map.jpg",
    "crop": [
-    0.3,
-    0.4,
-    0.8,
-    0.95
+    0.19,
+    0.2,
+    0.91,
+    1.0
    ],
    "focus": [
     0.55,
-    0.675
+    0.6
    ],
    "move": "dolly_in",
    "tr": [
@@ -2600,14 +2600,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius_map.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.7,
-    0.7
+    0.09,
+    0.09,
+    0.81,
+    0.81
    ],
    "focus": [
-    0.44999999999999996,
-    0.44999999999999996
+    0.45,
+    0.45
    ],
    "move": "arc",
    "tr": [
@@ -2666,14 +2666,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_pyr.jpg",
    "crop": [
-    0.25,
+    0.19,
     0.0,
-    0.85,
-    0.6
+    0.91,
+    0.73
    ],
    "focus": [
     0.55,
-    0.3
+    0.365
    ],
    "move": "arc",
    "tr": [
@@ -2894,13 +2894,13 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_borchardt_map.jpg",
    "crop": [
-    0.1,
-    0.3,
-    0.6,
-    0.8
+    0.0,
+    0.19,
+    0.73,
+    0.91
    ],
    "focus": [
-    0.35,
+    0.365,
     0.55
    ],
    "move": "dolly_in",
@@ -2958,10 +2958,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_causeway.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -3151,9 +3151,9 @@
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
-   "desc": "ref_ships4",
+   "desc": "ref_ships1",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships4.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships1.jpg",
    "focus": [
     0.5,
     0.45
@@ -3180,12 +3180,12 @@
    "grade": "warm",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships4.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships1.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.02,
+    0.02,
+    0.98,
+    0.98
    ],
    "focus": [
     0.5,
@@ -3213,16 +3213,16 @@
    "grade": "warm",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships4.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships1.jpg",
    "crop": [
-    0.5,
-    0.1,
+    0.03,
+    0.0,
     1.0,
-    0.8
+    1.0
    ],
    "focus": [
-    0.75,
-    0.45
+    0.515,
+    0.5
    ],
    "move": "arc",
    "tr": [
@@ -3252,16 +3252,16 @@
    "grade": "warm",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships4.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships1.jpg",
    "crop": [
-    0.1,
-    0.3,
-    0.6,
-    0.9
+    0.0,
+    0.0,
+    0.97,
+    1.0
    ],
    "focus": [
-    0.35,
-    0.6
+    0.485,
+    0.5
    ],
    "move": "dolly_in",
    "tr": [
@@ -3285,15 +3285,15 @@
    "grade": "warm",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships4.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships1.jpg",
    "crop": [
-    0.3,
-    0.2,
-    0.8,
-    0.8
+    0.03,
+    0.0,
+    1.0,
+    1.0
    ],
    "focus": [
-    0.55,
+    0.515,
     0.5
    ],
    "move": "arc",
@@ -3324,16 +3324,16 @@
    "grade": "warm",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships4.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships1.jpg",
    "crop": [
     0.0,
-    0.3,
-    0.6,
-    0.9
+    0.03,
+    0.97,
+    1.0
    ],
    "focus": [
-    0.3,
-    0.6
+    0.485,
+    0.515
    ],
    "move": "dolly_in",
    "tr": [
@@ -3363,16 +3363,16 @@
    "grade": "warm",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships4.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships1.jpg",
    "crop": [
-    0.4,
+    0.03,
     0.0,
     1.0,
-    0.6
+    0.97
    ],
    "focus": [
-    0.7,
-    0.3
+    0.515,
+    0.485
    ],
    "move": "arc",
    "tr": [
@@ -3396,16 +3396,16 @@
    "grade": "warm",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships4.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_ships1.jpg",
    "crop": [
-    0.2,
-    0.4,
-    0.8,
+    0.02,
+    0.03,
+    0.98,
     1.0
    ],
    "focus": [
     0.5,
-    0.7
+    0.515
    ],
    "move": "dolly_in",
    "tr": [
@@ -3594,10 +3594,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_columns_site.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.02,
+    0.02,
+    0.98,
+    0.98
    ],
    "focus": [
     0.5,
@@ -3627,14 +3627,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_columns_site.jpg",
    "crop": [
-    0.3,
+    0.03,
     0.0,
-    0.8,
-    0.5
+    1.0,
+    0.97
    ],
    "focus": [
-    0.55,
-    0.25
+    0.515,
+    0.485
    ],
    "move": "dolly_out",
    "tr": [
@@ -3758,10 +3758,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_djoser.jpg",
    "crop": [
-    0.3,
-    0.2,
-    0.8,
-    0.8
+    0.19,
+    0.06,
+    0.91,
+    0.94
    ],
    "focus": [
     0.55,
@@ -3791,13 +3791,13 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_djoser.jpg",
    "crop": [
-    0.4,
-    0.2,
-    0.95,
-    0.8
+    0.27,
+    0.1,
+    1.0,
+    0.9
    ],
    "focus": [
-    0.675,
+    0.635,
     0.5
    ],
    "move": "track",
@@ -3831,12 +3831,12 @@
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_djoser.jpg",
    "crop": [
     0.0,
-    0.3,
-    0.6,
-    0.9
+    0.24,
+    0.73,
+    0.96
    ],
    "focus": [
-    0.3,
+    0.365,
     0.6
    ],
    "move": "arc",
@@ -3869,14 +3869,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_djoser.jpg",
    "crop": [
-    0.5,
-    0.4,
+    0.27,
+    0.13,
     1.0,
     1.0
    ],
    "focus": [
-    0.75,
-    0.7
+    0.635,
+    0.565
    ],
    "move": "dolly_in",
    "tr": [
@@ -3939,14 +3939,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_sekhmet.jpg",
    "crop": [
-    0.2,
+    0.14,
     0.0,
-    0.8,
-    0.6
+    0.86,
+    0.73
    ],
    "focus": [
     0.5,
-    0.3
+    0.365
    ],
    "move": "track",
    "tr": [
@@ -3978,13 +3978,13 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_sekhmet.jpg",
    "crop": [
-    0.1,
-    0.3,
-    0.7,
-    0.9
+    0.04,
+    0.24,
+    0.76,
+    0.96
    ],
    "focus": [
-    0.39999999999999997,
+    0.4,
     0.6
    ],
    "move": "dolly_in",
@@ -4011,14 +4011,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_sekhmet.jpg",
    "crop": [
-    0.3,
-    0.1,
-    0.9,
-    0.7
+    0.24,
+    0.04,
+    0.96,
+    0.76
    ],
    "focus": [
     0.6,
-    0.39999999999999997
+    0.4
    ],
    "move": "arc",
    "tr": [
@@ -4044,14 +4044,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_sekhmet.jpg",
    "crop": [
-    0.2,
-    0.3,
-    0.8,
-    0.95
+    0.14,
+    0.21,
+    0.86,
+    1.0
    ],
    "focus": [
     0.5,
-    0.625
+    0.605
    ],
    "move": "dolly_in",
    "tr": [
@@ -4168,18 +4168,18 @@
    "chapter": "04_ruin",
    "para": 7,
    "start": 726.879,
-   "dur": 7.559,
-   "kind": "still",
-   "size": "WS",
-   "grade": "warm",
-   "desc": "h_dig_1907  {crop: 0.0,0.0,1.0,0.75}",
+   "dur": 14.716,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_abusir2",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_dig_1907.png",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_abusir2.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "track",
+   "move": "explore",
    "tr": [
     "cut",
     0.0
@@ -4193,33 +4193,6 @@
    "start": 727.479,
    "wav": "/home/user/Emilio/production/sahura/build/narration/04_ruin/07.wav",
    "chapter": "04_ruin"
-  },
-  {
-   "type": "shot",
-   "id": "04-07-1",
-   "sid": "04-07-1",
-   "chapter": "04_ruin",
-   "para": 7,
-   "start": 734.438,
-   "dur": 7.157,
-   "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "ref_abusir2",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_abusir2.jpg",
-   "focus": [
-    0.5,
-    0.45
-   ],
-   "move": "dolly_in",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "explain",
-   "anchored": true,
-   "lb": 0
   },
   {
    "type": "shot",
@@ -4273,10 +4246,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_passage.jpg",
    "crop": [
-    0.3,
-    0.3,
-    0.7,
-    0.7
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -4361,12 +4334,12 @@
    "crop": [
     0.0,
     0.0,
-    0.6,
-    0.6
+    0.73,
+    0.73
    ],
    "focus": [
-    0.3,
-    0.3
+    0.365,
+    0.365
    ],
    "move": "reveal",
    "tr": [
@@ -4398,14 +4371,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_perring_lisht.jpg",
    "crop": [
-    0.3,
-    0.5,
+    0.27,
+    0.48,
     1.0,
     1.0
    ],
    "focus": [
-    0.65,
-    0.75
+    0.635,
+    0.74
    ],
    "move": "dolly_in",
    "tr": [
@@ -4431,14 +4404,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_perring_lisht.jpg",
    "crop": [
-    0.4,
+    0.27,
     0.0,
     1.0,
-    0.5
+    0.61
    ],
    "focus": [
-    0.7,
-    0.25
+    0.635,
+    0.305
    ],
    "move": "reveal",
    "tr": [
@@ -4692,30 +4665,24 @@
    "chapter": "05_explorers",
    "para": 6,
    "start": 843.049,
-   "dur": 7.071,
-   "kind": "detail",
-   "size": "CU",
+   "dur": 10.311,
+   "kind": "still",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "h_floor_explorer",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_explorers2.png",
-   "crop": [
-    0.3,
-    0.2,
-    0.9,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_floor_explorer.png",
    "focus": [
-    0.6,
-    0.5
+    0.5,
+    0.45
    ],
-   "move": "arc",
+   "move": "track",
    "tr": [
     "cut",
     0.0
    ],
    "tone": "explain",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -4730,22 +4697,22 @@
    "sid": "05-06-1",
    "chapter": "05_explorers",
    "para": 6,
-   "start": 850.12,
-   "dur": 6.419,
+   "start": 853.36,
+   "dur": 3.179,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_explorers2.png",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_floor_explorer.png",
    "crop": [
-    0.0,
+    0.2,
     0.3,
-    0.6,
+    0.8,
     0.9
    ],
    "focus": [
-    0.3,
+    0.5,
     0.6
    ],
    "move": "dolly_in",
@@ -4809,14 +4776,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius.jpg",
    "crop": [
-    0.25,
-    0.1,
-    0.75,
-    0.6
+    0.02,
+    0.0,
+    0.98,
+    0.97
    ],
    "focus": [
     0.5,
-    0.35
+    0.485
    ],
    "move": "dolly_in",
    "tr": [
@@ -4842,10 +4809,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius.jpg",
    "crop": [
-    0.1,
-    0.1,
-    0.9,
-    0.9
+    0.02,
+    0.02,
+    0.98,
+    0.98
    ],
    "focus": [
     0.5,
@@ -4868,23 +4835,17 @@
    "para": 8,
    "start": 873.654,
    "dur": 7.444,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "still",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "h_measuring",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius.jpg",
-   "crop": [
-    0.2,
-    0.0,
-    0.8,
-    0.6
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_measuring.png",
    "focus": [
     0.5,
-    0.3
+    0.45
    ],
-   "move": "dolly_in",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -4907,23 +4868,17 @@
    "para": 9,
    "start": 881.098,
    "dur": 9.47,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "still",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "h_dig_1907  {crop: 0.0,0.0,1.0,0.75}",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius.jpg",
-   "crop": [
-    0.1,
-    0.25,
-    0.6,
-    0.85
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_dig_1907.png",
    "focus": [
-    0.35,
-    0.55
+    0.5,
+    0.45
    ],
-   "move": "reveal",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -4951,18 +4906,18 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_dig_1907.png",
    "crop": [
     0.4,
-    0.2,
+    0.1,
     0.95,
-    0.8
+    0.6
    ],
    "focus": [
     0.675,
-    0.5
+    0.35
    ],
-   "move": "dolly_in",
+   "move": "reveal",
    "tr": [
     "cut",
     0.0
@@ -4984,7 +4939,7 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_dig_1907.png",
    "crop": [
     0.0,
     0.0,
@@ -4995,7 +4950,7 @@
     0.3,
     0.3
    ],
-   "move": "reveal",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -5017,7 +4972,7 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_dig_1907.png",
    "crop": [
     0.3,
     0.3,
@@ -5028,7 +4983,7 @@
     0.6,
     0.6
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -5065,7 +5020,7 @@
     "Inside a Fifth Dynasty pyramid",
     "Nyuserra's burial chamber, Abusir (Borchardt, 1907)"
    ],
-   "move": "arc",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -5089,16 +5044,16 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_gable1.jpg",
    "crop": [
-    0.1,
-    0.1,
-    0.7,
-    0.7
+    0.04,
+    0.04,
+    0.76,
+    0.76
    ],
    "focus": [
-    0.39999999999999997,
-    0.39999999999999997
+    0.4,
+    0.4
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -5122,10 +5077,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_gable1.jpg",
    "crop": [
-    0.3,
-    0.3,
-    0.9,
-    0.9
+    0.24,
+    0.24,
+    0.96,
+    0.96
    ],
    "focus": [
     0.6,
@@ -5154,12 +5109,12 @@
    "line2": "SAVING A FALLING PYRAMID",
    "chapter": "06_rescue",
    "bg": {
-    "id": "06-06-0",
+    "id": "06-03-0",
     "grade": "neutral",
-    "desc": "h_magazines2",
+    "desc": "h_conserv",
     "clip": null,
-    "clip_from": 999.681,
-    "clip_dur": 10.719
+    "clip_from": 959.657,
+    "clip_dur": 6.542999999999999
    }
   },
   {
@@ -5177,10 +5132,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_gable1.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -5253,10 +5208,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_gable2.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -5278,18 +5233,22 @@
    "chapter": "06_rescue",
    "para": 2,
    "start": 946.364,
-   "dur": 9.198,
-   "kind": "still",
-   "size": "WS",
+   "dur": 13.293,
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "h_conserv",
+   "desc": "ref_wurzburg",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_conserv.png",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_wurzburg.jpg",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "track",
+   "lt": [
+    "University of W\u00fcrzburg",
+    "Germany"
+   ],
+   "move": "explore",
    "tr": [
     "cut",
     0.0
@@ -5306,58 +5265,21 @@
   },
   {
    "type": "shot",
-   "id": "06-02-1",
-   "sid": "06-02-1",
-   "chapter": "06_rescue",
-   "para": 2,
-   "start": 955.562,
-   "dur": 4.095,
-   "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "ref_wurzburg",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_wurzburg.jpg",
-   "focus": [
-    0.5,
-    0.45
-   ],
-   "lt": [
-    "University of W\u00fcrzburg",
-    "Germany"
-   ],
-   "move": "dolly_in",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "explain",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
    "id": "06-03-0",
    "sid": "06-03-0",
    "chapter": "06_rescue",
    "para": 3,
    "start": 959.657,
    "dur": 5.443,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "still",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "h_conserv",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_wurzburg.jpg",
-   "crop": [
-    0.0,
-    0.2,
-    0.6,
-    0.9
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_conserv.png",
    "focus": [
-    0.3,
-    0.55
+    0.5,
+    0.45
    ],
    "move": "track",
    "tr": [
@@ -5387,7 +5309,7 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_wurzburg.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_conserv.png",
    "crop": [
     0.4,
     0.1,
@@ -5420,7 +5342,7 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_wurzburg.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_conserv.png",
    "crop": [
     0.2,
     0.3,
@@ -5459,7 +5381,7 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_wurzburg.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_conserv.png",
    "crop": [
     0.1,
     0.1,
@@ -5492,12 +5414,12 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_wurzburg.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_conserv.png",
    "crop": [
-    0.3,
-    0.2,
-    0.8,
-    0.7
+    0.28,
+    0.18,
+    0.82,
+    0.72
    ],
    "focus": [
     0.55,
@@ -5962,10 +5884,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/gen/h_chamber_dark2.png",
    "crop": [
-    0.3,
-    0.3,
-    0.8,
-    0.8
+    0.28,
+    0.28,
+    0.82,
+    0.82
    ],
    "focus": [
     0.55,
@@ -6111,10 +6033,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_chamber.jpg",
    "crop": [
-    0.2,
-    0.3,
-    0.8,
-    0.9
+    0.14,
+    0.24,
+    0.86,
+    0.96
    ],
    "focus": [
     0.5,
@@ -6144,10 +6066,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_chamber.jpg",
    "crop": [
-    0.2,
-    0.3,
-    0.8,
-    0.9
+    0.14,
+    0.24,
+    0.86,
+    0.96
    ],
    "focus": [
     0.5,
@@ -6244,14 +6166,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_wall.jpg",
    "crop": [
-    0.2,
+    0.14,
     0.0,
-    0.8,
-    0.5
+    0.86,
+    0.61
    ],
    "focus": [
     0.5,
-    0.25
+    0.305
    ],
    "move": "dolly_in",
    "tr": [
@@ -6277,14 +6199,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_wall.jpg",
    "crop": [
-    0.3,
+    0.24,
     0.0,
-    0.9,
-    0.6
+    0.96,
+    0.73
    ],
    "focus": [
     0.6,
-    0.3
+    0.365
    ],
    "move": "arc",
    "tr": [
@@ -6316,13 +6238,13 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_wall.jpg",
    "crop": [
-    0.1,
-    0.3,
-    0.7,
-    0.9
+    0.04,
+    0.24,
+    0.76,
+    0.96
    ],
    "focus": [
-    0.39999999999999997,
+    0.4,
     0.6
    ],
    "move": "dolly_in",
@@ -6355,14 +6277,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_wall.jpg",
    "crop": [
-    0.4,
+    0.27,
     0.0,
     1.0,
-    0.6
+    0.73
    ],
    "focus": [
-    0.7,
-    0.3
+    0.635,
+    0.365
    ],
    "move": "arc",
    "tr": [
@@ -6389,13 +6311,13 @@
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_wall.jpg",
    "crop": [
     0.0,
-    0.4,
-    0.5,
-    0.95
+    0.2,
+    0.73,
+    1.0
    ],
    "focus": [
-    0.25,
-    0.675
+    0.365,
+    0.6
    ],
    "move": "track",
    "tr": [
@@ -6427,14 +6349,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_wall.jpg",
    "crop": [
-    0.5,
-    0.3,
+    0.27,
+    0.13,
     1.0,
-    0.9
+    1.0
    ],
    "focus": [
-    0.75,
-    0.6
+    0.635,
+    0.565
    ],
    "move": "dolly_in",
    "tr": [
@@ -6497,10 +6419,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_canopic_chest.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -6530,14 +6452,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_canopic_chest.jpg",
    "crop": [
-    0.1,
-    0.3,
-    0.6,
-    0.9
+    0.0,
+    0.13,
+    0.73,
+    1.0
    ],
    "focus": [
-    0.35,
-    0.6
+    0.365,
+    0.565
    ],
    "move": "track",
    "tr": [
@@ -6569,13 +6491,13 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_canopic_chest.jpg",
    "crop": [
-    0.4,
-    0.2,
-    0.9,
-    0.8
+    0.27,
+    0.06,
+    1.0,
+    0.94
    ],
    "focus": [
-    0.65,
+    0.635,
     0.5
    ],
    "move": "dolly_in",
@@ -6602,14 +6524,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_canopic_chest.jpg",
    "crop": [
-    0.2,
-    0.1,
-    0.8,
-    0.7
+    0.14,
+    0.04,
+    0.86,
+    0.76
    ],
    "focus": [
     0.5,
-    0.39999999999999997
+    0.4
    ],
    "move": "explore",
    "tr": [
@@ -6682,10 +6604,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_complex_plan.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.02,
+    0.02,
+    0.98,
+    0.98
    ],
    "focus": [
     0.5,
@@ -6713,7 +6635,7 @@
     "desc": "h_causeway2",
     "clip": null,
     "clip_from": 1276.363,
-    "clip_dur": 9.931
+    "clip_dur": 8.263
    }
   },
   {
@@ -6831,13 +6753,13 @@
    "src": "/home/user/Emilio/production/sahura/build/gen/h_embalm.png",
    "crop": [
     0.0,
-    0.0,
+    0.2,
     0.6,
-    0.6
+    0.8
    ],
    "focus": [
     0.3,
-    0.3
+    0.5
    ],
    "move": "arc",
    "tr": [
@@ -6855,7 +6777,7 @@
    "chapter": "08_meaning",
    "para": 2,
    "start": 1276.363,
-   "dur": 8.831,
+   "dur": 7.163,
    "kind": "still",
    "size": "WS",
    "grade": "neutral",
@@ -6887,8 +6809,8 @@
    "sid": "08-02-1",
    "chapter": "08_meaning",
    "para": 2,
-   "start": 1285.194,
-   "dur": 5.851,
+   "start": 1283.526,
+   "dur": 7.519,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -6897,13 +6819,13 @@
    "src": "/home/user/Emilio/production/sahura/build/gen/h_causeway2.png",
    "crop": [
     0.2,
-    0.2,
+    0.0,
     0.8,
-    0.8
+    0.6
    ],
    "focus": [
     0.5,
-    0.5
+    0.3
    ],
    "move": "dolly_in",
    "tr": [
@@ -6922,21 +6844,15 @@
    "para": 2,
    "start": 1291.045,
    "dur": 3.015,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "still",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "h_storeroom",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_causeway2.png",
-   "crop": [
-    0.3,
-    0.3,
-    0.9,
-    0.9
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_storeroom.png",
    "focus": [
-    0.6,
-    0.6
+    0.5,
+    0.45
    ],
    "move": "arc",
    "tr": [
@@ -6960,15 +6876,15 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_causeway2.png",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_storeroom.png",
    "crop": [
-    0.0,
+    0.1,
     0.2,
-    0.6,
+    0.7,
     0.8
    ],
    "focus": [
-    0.3,
+    0.39999999999999997,
     0.5
    ],
    "move": "dolly_in",
@@ -6988,21 +6904,19 @@
    "para": 3,
    "start": 1298.913,
    "dur": 8.025,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "ref_complex_plan2",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_causeway2.png",
-   "crop": [
-    0.2,
-    0.1,
-    0.8,
-    0.7
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_complex_plan2.jpg",
    "focus": [
     0.5,
-    0.39999999999999997
+    0.45
+   ],
+   "lt": [
+    "The pyramid complex of Sahura",
+    "plan"
    ],
    "move": "track",
    "tr": [
@@ -7032,15 +6946,15 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_causeway2.png",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_complex_plan2.jpg",
    "crop": [
-    0.1,
-    0.3,
-    0.7,
-    0.9
+    0.04,
+    0.24,
+    0.76,
+    0.96
    ],
    "focus": [
-    0.39999999999999997,
+    0.4,
     0.6
    ],
    "move": "dolly_in",
@@ -7065,12 +6979,12 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_causeway2.png",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_complex_plan2.jpg",
    "crop": [
-    0.3,
-    0.3,
-    0.7,
-    0.7
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -7098,30 +7012,25 @@
    "chapter": "08_meaning",
    "para": 5,
    "start": 1317.34,
-   "dur": 6.041,
-   "kind": "detail",
-   "size": "CU",
+   "dur": 10.444,
+   "kind": "footage",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "c_chamber",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_causeway2.png",
-   "crop": [
-    0.1,
-    0.1,
-    0.7,
-    0.7
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/motion/c_chamber.mp4",
    "focus": [
-    0.39999999999999997,
-    0.39999999999999997
+    0.5,
+    0.45
    ],
-   "move": "reveal",
+   "move": "footage",
    "tr": [
     "cut",
     0.0
    ],
+   "clip": "/home/user/Emilio/production/sahura/build/motion/c_chamber.mp4",
    "tone": "discovery",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -7132,62 +7041,23 @@
   },
   {
    "type": "shot",
-   "id": "08-05-1",
-   "sid": "08-05-1",
-   "chapter": "08_meaning",
-   "para": 5,
-   "start": 1323.381,
-   "dur": 4.403,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "closer view",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_causeway2.png",
-   "crop": [
-    0.3,
-    0.3,
-    0.9,
-    0.9
-   ],
-   "focus": [
-    0.6,
-    0.6
-   ],
-   "move": "dolly_in",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "discovery",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
    "id": "08-06-0",
    "sid": "08-06-0",
    "chapter": "08_meaning",
    "para": 6,
    "start": 1327.784,
    "dur": 6.11,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "still",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "h_brush_basalt",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_causeway2.png",
-   "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_brush_basalt.png",
    "focus": [
     0.5,
-    0.5
+    0.45
    ],
-   "move": "reveal",
+   "move": "track",
    "tr": [
     "cut",
     0.0
@@ -7209,7 +7079,7 @@
    "chapter": "08_meaning",
    "para": 7,
    "start": 1333.894,
-   "dur": 10.145,
+   "dur": 6.169,
    "kind": "photo",
    "size": "MS",
    "grade": "neutral",
@@ -7245,23 +7115,17 @@
    "sid": "08-07-1",
    "chapter": "08_meaning",
    "para": 7,
-   "start": 1344.039,
-   "dur": 4.598,
-   "kind": "detail",
-   "size": "CU",
+   "start": 1340.063,
+   "dur": 8.574,
+   "kind": "still",
+   "size": "WS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "h_wrecked",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_pyr.jpg",
-   "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_wrecked.png",
    "focus": [
     0.5,
-    0.5
+    0.45
    ],
    "move": "arc",
    "tr": [
@@ -7285,16 +7149,16 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_pyr.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_wrecked.png",
    "crop": [
-    0.1,
-    0.3,
-    0.7,
-    0.9
+    0.2,
+    0.2,
+    0.8,
+    0.8
    ],
    "focus": [
-    0.39999999999999997,
-    0.6
+    0.5,
+    0.5
    ],
    "move": "dolly_in",
    "tr": [
@@ -7324,16 +7188,16 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_pyr.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_wrecked.png",
    "crop": [
-    0.3,
     0.0,
-    0.9,
-    0.6
+    0.3,
+    0.6,
+    0.9
    ],
    "focus": [
-    0.6,
-    0.3
+    0.3,
+    0.6
    ],
    "move": "arc",
    "tr": [
@@ -7357,15 +7221,15 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_pyr.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_wrecked.png",
    "crop": [
+    0.3,
     0.0,
-    0.0,
-    0.6,
+    0.9,
     0.6
    ],
    "focus": [
-    0.3,
+    0.6,
     0.3
    ],
    "move": "dolly_in",
@@ -7396,7 +7260,7 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_pyr.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_wrecked.png",
    "crop": [
     0.4,
     0.4,
@@ -7429,16 +7293,16 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_unas_pyr.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_wrecked.png",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.1,
+    0.1,
+    0.7,
+    0.7
    ],
    "focus": [
-    0.5,
-    0.5
+    0.39999999999999997,
+    0.39999999999999997
    ],
    "move": "track",
    "tr": [
@@ -7507,13 +7371,13 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
    "crop": [
-    0.1,
-    0.2,
-    0.7,
-    0.8
+    0.04,
+    0.14,
+    0.76,
+    0.86
    ],
    "focus": [
-    0.39999999999999997,
+    0.4,
     0.5
    ],
    "move": "dolly_in",
@@ -7532,7 +7396,7 @@
    "chapter": "08_meaning",
    "para": 11,
    "start": 1403.714,
-   "dur": 5.62,
+   "dur": 9.848,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -7540,49 +7404,16 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
    "crop": [
-    0.4,
-    0.3,
-    0.95,
-    0.85
+    0.27,
+    0.21,
+    1.0,
+    0.94
    ],
    "focus": [
-    0.675,
+    0.635,
     0.575
    ],
    "move": "arc",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "explain",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
-   "id": "08-11-3",
-   "sid": "08-11-3",
-   "chapter": "08_meaning",
-   "para": 11,
-   "start": 1409.334,
-   "dur": 4.228,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "closer view",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
-   "crop": [
-    0.2,
-    0.4,
-    0.8,
-    1.0
-   ],
-   "focus": [
-    0.5,
-    0.7
-   ],
-   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -7606,22 +7437,22 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
    "crop": [
-    0.0,
-    0.3,
-    0.6,
-    0.9
+    0.14,
+    0.24,
+    0.86,
+    0.96
    ],
    "focus": [
-    0.3,
+    0.5,
     0.6
    ],
-   "move": "arc",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
    ],
    "tone": "mystery",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -7637,7 +7468,7 @@
    "chapter": "08_meaning",
    "para": 12,
    "start": 1421.909,
-   "dur": 5.167,
+   "dur": 10.563,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -7645,47 +7476,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
    "crop": [
-    0.4,
-    0.2,
-    1.0,
-    0.8
-   ],
-   "focus": [
-    0.7,
-    0.5
-   ],
-   "move": "dolly_in",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "mystery",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
-   "id": "08-12-2",
-   "sid": "08-12-2",
-   "chapter": "08_meaning",
-   "para": 12,
-   "start": 1427.076,
-   "dur": 5.396,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "closer view",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
-   "crop": [
-    0.2,
     0.0,
-    0.8,
-    0.6
+    0.0,
+    0.73,
+    0.73
    ],
    "focus": [
-    0.5,
-    0.3
+    0.365,
+    0.365
    ],
    "move": "arc",
    "tr": [
@@ -7711,10 +7509,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
    "crop": [
-    0.3,
-    0.3,
-    0.8,
-    0.8
+    0.19,
+    0.19,
+    0.91,
+    0.91
    ],
    "focus": [
     0.55,
@@ -7743,21 +7541,19 @@
    "para": 14,
    "start": 1436.366,
    "dur": 8.198,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "ref_lepsius_plate",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
-   "crop": [
-    0.1,
-    0.1,
-    0.7,
-    0.7
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius_plate.jpg",
    "focus": [
-    0.39999999999999997,
-    0.39999999999999997
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The pyramids of Abusir",
+    "map by the Lepsius expedition, 1840s"
    ],
    "move": "track",
    "tr": [
@@ -7787,12 +7583,12 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius_plate.jpg",
    "crop": [
-    0.3,
-    0.3,
-    0.9,
-    0.9
+    0.24,
+    0.24,
+    0.96,
+    0.96
    ],
    "focus": [
     0.6,
@@ -7820,12 +7616,12 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius_plate.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -7859,16 +7655,16 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_userkaf_pyr.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_lepsius_plate.jpg",
    "crop": [
     0.0,
-    0.4,
-    0.6,
+    0.27,
+    0.73,
     1.0
    ],
    "focus": [
-    0.3,
-    0.7
+    0.365,
+    0.635
    ],
    "move": "dolly_in",
    "tr": [
@@ -7931,13 +7727,13 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_papyri.jpg",
    "crop": [
-    0.1,
-    0.2,
-    0.6,
-    0.8
+    0.0,
+    0.0,
+    0.97,
+    1.0
    ],
    "focus": [
-    0.35,
+    0.485,
     0.5
    ],
    "move": "dolly_in",
@@ -7956,7 +7752,7 @@
    "chapter": "08_meaning",
    "para": 16,
    "start": 1482.351,
-   "dur": 5.898,
+   "dur": 16.236,
    "kind": "detail",
    "size": "CU",
    "grade": "neutral",
@@ -7964,82 +7760,16 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/photos/ref_papyri.jpg",
    "crop": [
-    0.4,
-    0.2,
-    0.95,
-    0.8
+    0.03,
+    0.0,
+    1.0,
+    1.0
    ],
    "focus": [
-    0.675,
+    0.515,
     0.5
    ],
-   "move": "arc",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "wonder",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
-   "id": "08-16-3",
-   "sid": "08-16-3",
-   "chapter": "08_meaning",
-   "para": 16,
-   "start": 1488.248,
-   "dur": 3.377,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "closer view",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_papyri.jpg",
-   "crop": [
-    0.2,
-    0.3,
-    0.8,
-    0.9
-   ],
-   "focus": [
-    0.5,
-    0.6
-   ],
-   "move": "dolly_in",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "wonder",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
-   "id": "08-16-4",
-   "sid": "08-16-4",
-   "chapter": "08_meaning",
-   "para": 16,
-   "start": 1491.625,
-   "dur": 6.962,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "neutral",
-   "desc": "closer view",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_papyri.jpg",
-   "crop": [
-    0.0,
-    0.0,
-    0.6,
-    0.6
-   ],
-   "focus": [
-    0.3,
-    0.3
-   ],
-   "move": "arc",
+   "move": "explore",
    "tr": [
     "cut",
     0.0
@@ -8056,21 +7786,19 @@
    "para": 17,
    "start": 1498.587,
    "dur": 8.361,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "photo",
+   "size": "MS",
    "grade": "neutral",
-   "desc": "closer view",
+   "desc": "ref_abusir_pyrs2",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_papyri.jpg",
-   "crop": [
-    0.3,
-    0.2,
-    0.9,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_abusir_pyrs2.jpg",
    "focus": [
-    0.6,
-    0.5
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Pyramid of Khentkaus II, Abusir",
+    "reconstruction drawing"
    ],
    "move": "reveal",
    "tr": [
@@ -8100,15 +7828,15 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_papyri.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_abusir_pyrs2.jpg",
    "crop": [
-    0.1,
-    0.3,
-    0.7,
-    0.9
+    0.04,
+    0.24,
+    0.76,
+    0.96
    ],
    "focus": [
-    0.39999999999999997,
+    0.4,
     0.6
    ],
    "move": "dolly_in",
@@ -8133,12 +7861,12 @@
    "grade": "neutral",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/photos/ref_papyri.jpg",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_abusir_pyrs2.jpg",
    "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
     0.5,
@@ -8167,12 +7895,12 @@
    "line2": "WAITING TO BE FOUND",
    "chapter": "09_ending",
    "bg": {
-    "id": "09-00-0",
-    "grade": "gold",
-    "desc": "h_pyramid_new3",
+    "id": "09-04-0",
+    "grade": "neutral",
+    "desc": "ref_sahure_face2",
     "clip": null,
-    "clip_from": 1528.112,
-    "clip_dur": 11.683
+    "clip_from": 1574.611,
+    "clip_dur": 12.2
    }
   },
   {
@@ -8223,10 +7951,10 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
    "crop": [
-    0.3,
-    0.3,
-    0.8,
-    0.8
+    0.28,
+    0.28,
+    0.82,
+    0.82
    ],
    "focus": [
     0.55,
@@ -8249,29 +7977,23 @@
    "para": 1,
    "start": 1545.151,
    "dur": 5.363,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "still",
+   "size": "WS",
    "grade": "gold",
-   "desc": "closer view",
+   "desc": "h_dusk_mound",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
-   "crop": [
-    0.1,
-    0.1,
-    0.7,
-    0.7
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_dusk_mound.png",
    "focus": [
-    0.39999999999999997,
-    0.39999999999999997
+    0.5,
+    0.45
    ],
-   "move": "track",
+   "move": "crane",
    "tr": [
     "cut",
     0.0
    ],
    "tone": "wonder",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -8293,16 +8015,16 @@
    "grade": "gold",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
+   "src": "/home/user/Emilio/production/sahura/build/gen/h_dusk_mound.png",
    "crop": [
-    0.3,
-    0.3,
-    0.9,
-    0.9
+    0.2,
+    0.2,
+    0.8,
+    0.8
    ],
    "focus": [
-    0.6,
-    0.6
+    0.5,
+    0.5
    ],
    "move": "dolly_in",
    "tr": [
@@ -8321,27 +8043,22 @@
    "para": 2,
    "start": 1556.218,
    "dur": 6.285,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "footage",
+   "size": "WS",
    "grade": "gold",
-   "desc": "closer view",
+   "desc": "c_explorer",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
-   "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/motion/c_explorer.mp4",
    "focus": [
     0.5,
-    0.5
+    0.45
    ],
-   "move": "arc",
+   "move": "footage",
    "tr": [
     "cut",
     0.0
    ],
+   "clip": "/home/user/Emilio/production/sahura/build/motion/c_explorer.mp4",
    "tone": "explain",
    "anchored": false,
    "lb": 0
@@ -8359,30 +8076,25 @@
    "chapter": "09_ending",
    "para": 3,
    "start": 1562.503,
-   "dur": 7.174,
-   "kind": "detail",
-   "size": "CU",
+   "dur": 12.108,
+   "kind": "footage",
+   "size": "WS",
    "grade": "gold",
-   "desc": "closer view",
+   "desc": "c_recon",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
-   "crop": [
-    0.1,
-    0.3,
-    0.7,
-    0.9
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/motion/c_recon.mp4",
    "focus": [
-    0.39999999999999997,
-    0.6
+    0.5,
+    0.45
    ],
-   "move": "dolly_in",
+   "move": "footage",
    "tr": [
     "cut",
     0.0
    ],
+   "clip": "/home/user/Emilio/production/sahura/build/motion/c_recon.mp4",
    "tone": "tension",
-   "anchored": false,
+   "anchored": true,
    "lb": 0
   },
   {
@@ -8393,62 +8105,23 @@
   },
   {
    "type": "shot",
-   "id": "09-03-1",
-   "sid": "09-03-1",
-   "chapter": "09_ending",
-   "para": 3,
-   "start": 1569.677,
-   "dur": 4.934,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "gold",
-   "desc": "closer view",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
-   "crop": [
-    0.3,
-    0.1,
-    0.9,
-    0.7
-   ],
-   "focus": [
-    0.6,
-    0.39999999999999997
-   ],
-   "move": "arc",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "tension",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
    "id": "09-04-0",
    "sid": "09-04-0",
    "chapter": "09_ending",
    "para": 4,
    "start": 1574.611,
    "dur": 11.1,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "gold",
-   "desc": "closer view",
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_sahure_face2",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
-   "crop": [
-    0.2,
-    0.0,
-    0.8,
-    0.6
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_face2.jpg",
    "focus": [
     0.5,
-    0.3
+    0.45
    ],
-   "move": "track",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -8470,21 +8143,21 @@
    "chapter": "09_ending",
    "para": 5,
    "start": 1585.711,
-   "dur": 2.481,
+   "dur": 6.179,
    "kind": "detail",
    "size": "CU",
    "grade": "gold",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_face2.jpg",
    "crop": [
-    0.0,
-    0.2,
-    0.6,
-    0.8
+    0.1,
+    0.1,
+    0.9,
+    0.9
    ],
    "focus": [
-    0.3,
+    0.5,
     0.5
    ],
    "move": "dolly_in",
@@ -8508,22 +8181,22 @@
    "sid": "09-05-1",
    "chapter": "09_ending",
    "para": 5,
-   "start": 1588.192,
-   "dur": 9.263,
+   "start": 1591.89,
+   "dur": 5.565,
    "kind": "detail",
    "size": "CU",
    "grade": "gold",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_face2.jpg",
    "crop": [
-    0.4,
-    0.2,
-    1.0,
-    0.8
+    0.14,
+    0.14,
+    0.86,
+    0.86
    ],
    "focus": [
-    0.7,
+    0.5,
     0.5
    ],
    "move": "arc",
@@ -8548,16 +8221,16 @@
    "grade": "gold",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_face2.jpg",
    "crop": [
-    0.2,
-    0.3,
-    0.8,
-    0.9
+    0.14,
+    0.01,
+    0.86,
+    0.89
    ],
    "focus": [
     0.5,
-    0.6
+    0.45
    ],
    "move": "dolly_in",
    "tr": [
@@ -8576,21 +8249,15 @@
    "para": 6,
    "start": 1605.532,
    "dur": 8.255,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "gold",
-   "desc": "closer view",
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_sahure_pyr3  {crop: 0.25,0.1,0.75,0.6}",
    "beat": 0,
-   "src": "/home/user/Emilio/production/sahura/build/gen/h_pyramid_new3.png",
-   "crop": [
-    0.3,
-    0.3,
-    0.8,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/sahura/build/photos/ref_sahure_pyr3.jpg",
    "focus": [
-    0.55,
-    0.55
+    0.5,
+    0.45
    ],
    "move": "dolly_out",
    "tr": [

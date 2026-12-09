@@ -35,5 +35,16 @@
  "h_desert_dawn": "8193e07f-3c8e-431d-96de-f04f4476e17c",
  "h_explorers2": "ae66332b-c692-40ee-b672-f5b564856003",
  "h_night_pyr": "d3f03b92-77e9-4403-94e6-06474100d908",
- "h_embalm": "666e46be-f5bc-44ca-96a7-a1e578a8cf96"
+ "h_embalm": "666e46be-f5bc-44ca-96a7-a1e578a8cf96",
+ "h_floor_explorer": "8dab910a-a174-4f84-8ab7-6b38b2844bb5",
+ "h_floor": "a67d70f5-dcbb-41f6-927f-fe392c02409f",
+ "h_coffin_down": "201aa10c-3994-4592-baa9-ce0a58ea4530",
+ "h_storeroom": "b83511a5-bef8-457e-9a18-bb5cc9b574a0",
+ "h_wrecked": "69f9ae3e-40d7-4f7a-a73d-6095f9755dac",
+ "h_brush_basalt": "1b343df0-2f2b-4553-83a7-ad3bab5b4f21",
+ "h_big_chamber": "f18b1ab3-505d-4a69-b932-3ae66d94c747",
+ "h_measuring": "578d7cbe-a887-4a23-9f31-c60bacb278b7",
+ "h_scribes": "a344c460-373b-495e-9d88-deb42d090c65",
+ "h_mastaba_dig": "54518901-9828-41f3-aa24-4574220c236e",
+ "h_dusk_mound": "e523a72a-6a04-4b60-8a54-ce5197116a39"
 }

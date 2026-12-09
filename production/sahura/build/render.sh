@@ -1,6 +1,7 @@
 set -e
 cd /home/user/Emilio/production/sahura
 RENDER_WORKERS=2 python3 tools/edit.py prep > build/prep.log 2>&1
+python3 tools/qc.py > build/qc_after_prep.log 2>&1 || true
 RENDER_WORKERS=1 python3 tools/edit.py video > build/video.log 2>&1
 python3 tools/edit.py audio > build/audio.log 2>&1
 python3 tools/edit.py mux full > build/mux.log 2>&1

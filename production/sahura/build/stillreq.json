@@ -146,5 +146,49 @@
  {
   "name": "h_embalm",
   "prompt": "see generation call"
+ },
+ {
+  "name": "h_floor_explorer",
+  "prompt": "see generation call 9 Dec"
+ },
+ {
+  "name": "h_floor",
+  "prompt": "see generation call 9 Dec"
+ },
+ {
+  "name": "h_coffin_down",
+  "prompt": "see generation call 9 Dec"
+ },
+ {
+  "name": "h_storeroom",
+  "prompt": "see generation call 9 Dec"
+ },
+ {
+  "name": "h_wrecked",
+  "prompt": "see generation call 9 Dec"
+ },
+ {
+  "name": "h_brush_basalt",
+  "prompt": "see generation call 9 Dec"
+ },
+ {
+  "name": "h_big_chamber",
+  "prompt": "see generation call 9 Dec"
+ },
+ {
+  "name": "h_measuring",
+  "prompt": "see generation call 9 Dec"
+ },
+ {
+  "name": "h_scribes",
+  "prompt": "see generation call 9 Dec"
+ },
+ {
+  "name": "h_mastaba_dig",
+  "prompt": "see generation call 9 Dec"
+ },
+ {
+  "name": "h_dusk_mound",
+  "prompt": "see generation call 9 Dec"
  }
 ]

@@ -7,7 +7,7 @@ for f in sorted(glob.glob('plan/p[0-8].py')):
 ns={}; exec(open('plan/p9_extra.py').read(),ns)
 for (c,p),xs in ns['EXTRA'].items(): PLAN[c][p]=PLAN[c][p]+xs
 GRADE={'00':'night','01':'gold','02':'gold','03':'warm','04':'warm','05':'neutral','06':'neutral','07':'night','08':'neutral','09':'gold'}
-rv=json.load(open('review.json')); errs=[]; used={}
+rv=json.load(open('review.json')); errs=[]; used={}; LAST=None
 def path(kind,name):
     return {'C':f'build/motion/{name}.mp4','M':f'build/motion/g_{name}.mp4','G':f'build/gen/{name}.png','P':f'build/photos/{name}.jpg'}[kind]
 for ch,paras in PLAN.items():
@@ -37,8 +37,16 @@ for ch,paras in PLAN.items():
                 if at and at not in text: errs.append(f'{ch} p{k}: at "{at}" not in narration')
                 extra=(f' {{at: {at}}}' if at else '')+(f" {{LT: {opts['lt']}}}" if 'lt' in opts else '')+(f" {{STAMP: {opts['stamp']}}}" if 'stamp' in opts else '')+(f" {{QUOTE: {opts['q']}}}" if 'q' in opts else '')+(f" {{in: {opts['in']}}}" if 'in' in opts else '')
                 if kind=='D':
+                    x0,y0,x1,y1=map(float,name.split(','))
+                    if LAST and os.path.exists(LAST) and not LAST.endswith('.mp4'):
+                        from PIL import Image as _I
+                        sw=_I.open(LAST).size[0]; need=min(1.0,930/sw); w=x1-x0
+                        if w<need:
+                            k=need/w; cx,cy=(x0+x1)/2,(y0+y1)/2; hw,hh=need/2,min(0.5,(y1-y0)*k/2)
+                            cx=min(max(cx,hw),1-hw); cy=min(max(cy,hh),1-hh)
+                            x0,x1,y0,y1=cx-hw,cx+hw,cy-hh,cy+hh; name=f'{x0:.2f},{y0:.2f},{x1:.2f},{y1:.2f}'
                     res.append(f'> CU | slow push | detail | {g} | | crop={name} · closer view{extra}'); continue
-                p=path(kind,name)
+                p=path(kind,name); LAST=p
                 if not os.path.exists(p): errs.append(f'{ch} p{k}: missing {p}')
                 st=rv.get(name,{}).get('status')
                 if kind in 'CGP' and st!='VERIFIED': errs.append(f'{ch} p{k}: {name} review={st}')
