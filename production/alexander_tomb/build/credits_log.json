@@ -14,6 +14,11 @@
    "provider": "higgsfield",
    "what": "14 clips minimax-2.3 768p 6s at 6",
    "credits": 84
+  },
+  {
+   "provider": "higgsfield",
+   "what": "4 thumbnail stills (owner chose AI thumbnail, 9 Dec)",
+   "credits": 0.48
   }
  ]
 }
