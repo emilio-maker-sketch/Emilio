@@ -34,12 +34,13 @@ for k in used:
     lines.append(f"{(c.get('title') or k)[5:]} - {a+', ' if a else ''}{c.get('lic') or 'see file page'}")
 open(f'{OUT}/pinned_comment.txt','w').write('\n'.join(lines)+'\n')
 open(f'{OUT}/titles.txt','w').write("""Recommended:
-They Found the Pharaoh's Real Burial Chamber After 190 Years
+Pharaoh's Hidden Burial Chamber Found After 190 Years
 
 A/B partner (YouTube Studio "Test & compare"):
 For 190 Years, Everyone Looked at the Wrong Room
 
 Alternatives:
+They Found the Pharaoh's Real Burial Chamber After 190 Years
 Hidden Burial Chamber Found Inside a 4,400-Year-Old Pyramid
 The Pharaoh's Hidden Chamber: What They Just Found at Abusir
 Archaeologists Just Found Sahura's Real Tomb Chamber
