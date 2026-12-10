@@ -33,13 +33,14 @@ for k in used:
     c=cred.get(k) or {}; a=re.sub('<[^>]+>','',c.get('artist') or '').strip()
     lines.append(f"{(c.get('title') or k)[5:]} - {a+', ' if a else ''}{c.get('lic') or 'see file page'}")
 open(f'{OUT}/pinned_comment.txt','w').write('\n'.join(lines)+'\n')
-open(f'{OUT}/titles.txt','w').write("""Recommended:
-Pharaoh's Hidden Burial Chamber Found After 190 Years
+open(f'{OUT}/titles.txt','w').write("""Recommended (with thumbnail_immersive.jpg):
+The Hidden Chamber Inside Sahura's Pyramid — Secrets of Abusir
 
 A/B partner (YouTube Studio "Test & compare"):
 For 190 Years, Everyone Looked at the Wrong Room
 
 Alternatives:
+Pharaoh's Hidden Burial Chamber Found After 190 Years
 They Found the Pharaoh's Real Burial Chamber After 190 Years
 Hidden Burial Chamber Found Inside a 4,400-Year-Old Pyramid
 The Pharaoh's Hidden Chamber: What They Just Found at Abusir
