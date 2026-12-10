@@ -13,7 +13,7 @@
 - **Opening:** the first 3 minutes have 41 shots (median 3.9 s), against 6.1 s for the whole film. Front-load the clips and maps.
 - **Chapter numbering:** a sub-chapter file (07b) printed "CHAPTER 7B" on its card. Number chapters in the script, not from file names.
 - **Thumbnails (measured, 9 Dec):** the two-panel STOLEN / FOUND? thumbnail with four text elements got 0.7% click-through. Busy split layouts with several small text lines fail at phone size. Use one subject, one word or two, high brightness and saturation (the style of the channel's best video). Check every thumbnail at 320 × 180 before delivery.
-- **Thumbnail style the owner chose (9 Dec):** modelled on 'Dig It With Raven' (142k views): one big face on the left (for us a real portrait of the subject), the site behind it, and two lines of heavy white slanted text with black outline ('ALEXANDER'S TOMB / FOUND?'). Use this as the default (tools/thumbnail6.py).
+- **Channel's proven packaging (owner's analytics, 10 Dec) - use this by default:** the two most-viewed videos (Hypogeum 8.4% CTR, 3.6k views; Longyou 7.2%, 3.4k) have NO text on the thumbnail. Each is one immersive, warm golden-lit interior of the place with deep symmetrical perspective (tools/thumb_immersive.py). Titles name a specific searchable place plus a mystery ('The Underground Temple That Sings — Secrets of Malta's Hypogeum'). 45-62% of their views come from YouTube search. Text-heavy, face, arrow and split thumbnails all got 0.7-2% on this channel.
 - **Titles:** put the hook in the first 40 characters; phones cut the rest.
 - **Git:** never commit `build/audio` wavs (1.4 GB push failure). Ignore build scratch per film from the start.
 
