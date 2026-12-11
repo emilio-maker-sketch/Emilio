@@ -26,3 +26,7 @@ Plutarch, Alexander 75-77; Arrian, Anabasis 7.24-30; Diodorus 17.117-118; Justin
 
 ## Reuse from production/alexander_tomb (saves credits)
 Babylon night, deathbed, ring, generals, the empire map, Babylon photos, the Alexander mosaic and busts. Check each for fit and do not reuse in a misleading context.
+
+## Order agreed with the owner (11 Dec)
+1. **Sunday:** Who Killed Alexander the Great? (this plan, budget 44.22 Higgsfield credits).
+2. **Next:** Hagia Sophia tunnels and chambers (place topic, recent news, golden immersive thumbnail).
