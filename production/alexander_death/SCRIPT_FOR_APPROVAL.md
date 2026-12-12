@@ -38,9 +38,19 @@ Alexander was devastated. He refused food for days. He ordered a funeral of enor
 
 Within a year, Alexander himself would be dead in almost the same way.
 
+Hephaestion had been with him since boyhood. The ancient writers compare them to Achilles and Patroclus, the heroes of Homer's Iliad. When he died, Alexander is said to have lain on his friend's body for a day and a night.
+
+For the rest of that winter, Alexander was a changed man. He led a brutal campaign in the mountains against a people called the Cossaeans, which one ancient writer describes as a sacrifice to the dead Hephaestion.
+
 By the spring of 323, he had moved his court to Babylon, the ancient city on the Euphrates that he meant to make the capital of his empire.
 
 And he was planning again. A fleet was being built. Harbours were being dug. He was preparing an expedition to conquer Arabia.
+
+Embassies arrived from all over the known world, from Greece, from Libya, from Italy, to greet the man who now seemed to rule it.
+
+But Babylon also brought bad omens. Plutarch says that as Alexander approached the city, the priests of Babylon, the Chaldaeans, warned him not to enter it. He went in anyway.
+
+And Plutarch records one more strange sign. Near the walls of Babylon, ravens were seen fighting each other in the air, and some of them fell dead at Alexander's feet.
 
 Around him, his empire was full of tension. Some of the Macedonians resented his Persian clothes, his Persian courtiers, and his demand to be honoured almost as a god.
 
@@ -60,7 +70,13 @@ Antipater did not come.
 
 Instead, he sent his son, Cassander.
 
+He was an old man, and the journey was long. But Antipater may also have seen what had happened to others who came to Babylon when the king was angry.
+
 The ancient writers say that Alexander treated Cassander with open contempt, and that Cassander was terrified of him.
+
+Plutarch tells the story. When Cassander laughed at Persians bowing down before the king, Alexander seized him by the hair and struck his head against the wall. Years later, it was said, Cassander could not look at a statue of Alexander without trembling.
+
+And Cassander had reason to be afraid. In the last years of Alexander's reign, men who displeased him did not always survive. On his return from India, several governors who had abused their power in his absence were executed. Alexander's own treasurer, Harpalus, fled with a fortune rather than face him.
 
 And Antipater had another son at the court. His name was Iolaus, and he held one of the most trusted jobs in the palace.
 
@@ -102,6 +118,14 @@ They were allowed in. One by one, they filed past his bed. Alexander could not s
 
 Some of his officers spent the night in the temple of a healing god, asking whether Alexander should be brought there to be cured. The answer, the diaries say, was that he should stay where he was.
 
+Near the end, his generals asked him the question that mattered most to them. To whom did he leave his empire?
+
+According to Arrian and Diodorus, he answered with three words: "To the strongest."
+
+Some writers add that he took the royal ring from his finger and gave it to his senior general, Perdiccas. And that he said he foresaw a great funeral contest over his grave.
+
+If he said it, he was right. His generals would fight each other for the next forty years.
+
 Soon after, Alexander died.
 
 He was thirty-two. A Babylonian astronomer, writing on a clay tablet, recorded the day: the king had died.
@@ -117,6 +141,8 @@ The story appeared years later.
 Around six years after Alexander's death, his mother Olympias returned to Macedonia in the middle of a civil war. She had many of her enemies put to death. And she had the ashes of Iolaus, the young cupbearer, who was already dead, dug up and scattered to the winds. Her reason: Iolaus, she said, had poisoned her son.
 
 From then on, the accusation spread.
+
+Was Olympias telling the truth? Or was this the revenge of a mother who had hated Antipater's family for decades, at the moment she finally had the power to destroy them?
 
 The story went like this. Antipater, about to lose his power, sent the poison to Babylon with his son Cassander. His other son, Iolaus, the cupbearer, put it in the king's wine.
 
@@ -134,6 +160,10 @@ But Diodorus makes an interesting point. He says that writers had not dared to t
 
 So was it a lie spread by Olympias for revenge? Or a truth that could only be told after its suspects had lost their power?
 
+One later writer, Justin, tells the poison story with no doubts at all. In his version, Antipater planned it, Cassander carried it, and Iolaus and his brother Philip, who both served the king his drink, gave it to him. Justin says the poison was so strong that no bronze, iron or shell could hold it, and that it could only be carried in a horse's hoof.
+
+But Justin wrote centuries later, and his history is a short summary of an older work. The details of his story do not agree with the others.
+
 ## CHAPTER 6: THE CASE FOR MURDER
 
 Let us look at the suspects as a detective would.
@@ -146,6 +176,8 @@ And afterwards, the family did very well. Antipater became regent of the whole e
 
 Those are not the actions of a family that loved Alexander.
 
+And yet the family's fortunes did not last. Cassander's sons quarrelled and were killed, and within a few years of his own death his dynasty was gone. If they had murdered Alexander, it bought them very little.
+
 But there are serious problems with the case.
 
 The poison in the story, the water of the Styx, is a legend, not a real poison.
@@ -153,6 +185,8 @@ The poison in the story, the water of the Styx, is a legend, not a real poison.
 The ancient poisons people usually imagine, like arsenic, would have caused violent symptoms. Alexander's illness, as the Royal Diaries describe it, lasted many days, with a slowly rising fever. Most poisons known in the ancient world do not work like that.
 
 Unless, some modern researchers say, it was a very particular plant.
+
+There is one more problem. A murderer usually wants a quick death. A king who lingered for twelve days could have named his killers, changed his orders, or recovered. A slow poison is a strange choice for an assassin.
 
 ## CHAPTER 7: THE PLANT THEORY
 
@@ -172,6 +206,10 @@ It is a striking theory. But even its authors present it only as a possibility. 
 
 And many doctors think we do not need poison at all.
 
+White hellebore was not a secret. Greek doctors used it to make patients vomit, and the dangers of too large a dose were well known. If someone in Alexander's household wanted to poison him, it would have been within reach.
+
+But the same plant could have been given as a medicine. Some historians have wondered whether a doctor, trying to cure the king's fever, could have done more harm than good.
+
 ## CHAPTER 8: THE CASE FOR DISEASE
 
 Babylon in early summer was a dangerous place.
@@ -189,6 +227,10 @@ Other doctors disagreed. The ravens, one of them wrote, were a red herring, and 
 Others have pointed to his drinking: alcohol, perhaps an inflamed pancreas, made worse by grief and exhaustion.
 
 Every one of these diseases fits some of the evidence. None of them fits all of it.
+
+And there is a problem with all of them too. The doctors who study the case are working from descriptions written by people who were not doctors, recorded centuries later and copied again and again. A fever that comes and goes, a king who loses his voice: these details fit many diseases.
+
+Even the Royal Diaries themselves have been questioned. Some historians think they were edited after Alexander's death, perhaps to show that he died of natural causes, and that no one could be blamed.
 
 Because there is still the detail that none of them easily explains.
 
@@ -212,6 +254,8 @@ That, she suggested, could explain why Alexander could not speak but still recog
 
 Because, in her view, Alexander may not yet have been dead when he was declared dead.
 
+In the ancient world, doctors checked for death by looking for breath. A man whose breathing was too shallow to see, and who could not move, might have been thought to be dead.
+
 If she is right, the greatest conqueror in history may have lain paralysed, aware, while his generals argued over his empire around him.
 
 It is a chilling idea. But like every other theory, it cannot be proved. Our accounts were written centuries after his death, and his body has never been found.
@@ -231,6 +275,10 @@ But the suspects were real. Antipater's family had a motive, they had access to 
 Modern science has offered two answers. A slow plant poison, white hellebore, could in theory fit. So could a disease: malaria, typhoid, or something rarer.
 
 Most historians today lean towards a natural death: a fever, in a body exhausted by years of war, wounds, grief and drink.
+
+It is worth remembering what that body had been through. He had been wounded many times. In India, an arrow had pierced his chest so deeply that his soldiers thought he was dead. He had marched through deserts, mountains and swamps, and he drank heavily, as Macedonian nobles did. Only months earlier, his closest friend had died of a fever in very similar circumstances.
+
+Seen that way, the surprise is perhaps not that Alexander died young, but that he lived as long as he did.
 
 But the honest answer is that we do not know. And we may never know, because the one piece of evidence that could settle it, his body, is missing.
 

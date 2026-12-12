@@ -61,3 +61,16 @@ Status key:
 | 29 | Officers spent a night in a temple (Arrian names Serapis; the script says "a healing god") asking whether he should be brought there; the answer was to stay. | Arrian 7.26 | K |
 | 30 | Cassander later killed Olympias, and later Roxane and Alexander IV. | Diodorus 19.51; 19.105 | K |
 | 31 | Leo Schep, New Zealand National Poisons Centre (University of Otago). | Birmingham and phys.org releases 2014 | V |
+
+## Added in script v2
+| # | Claim | Source | Status |
+|---|---|---|---|
+| 32 | Some writers say Alexander lay on Hephaestion's body for a day and a night. Plutarch calls the Cossaean campaign a sacrifice to Hephaestion. | Arrian 7.14; Plutarch 72 | K |
+| 33 | Embassies came to Babylon from Greece, Libya and Italy. The Chaldaeans warned him not to enter Babylon. | Arrian 7.15-16, 7.19; Plutarch 73 | K |
+| 34 | Cassander laughed at the Persians' prostration; Alexander struck his head against a wall. Later Cassander trembled at a statue of Alexander. | Plutarch 74 | K |
+| 35 | Governors executed on his return from India; Harpalus fled with treasury money. | Arrian 6.27, 7.4; Diodorus 17.108 | K |
+| 36 | Justin: Philip and Iolaus served his drink; the poison could only be carried in a horse's hoof. Justin is an epitome of Pompeius Trogus. | Justin 12.14 | K |
+| 37 | Some historians think the Royal Diaries were edited after his death. | e.g. Bosworth | K (as "some historians") |
+| 38 | Arrow wound in the chest at the Malli town. | Arrian 6.10 | K |
+| 39 | Last words "to the strongest"; ring to Perdiccas; foresaw great funeral games. | Arrian 7.26; Diodorus 17.117; Curtius 10.5 | K |
+| 40 | Cassander's sons fought each other and were killed; his dynasty ended within a few years of his death (297 BC). | Plutarch, Demetrius 36-37; Justin 16.1 | K |
