@@ -37,13 +37,13 @@ class Chrono:
         self.ev = [(e, D.rgba_text(e['date'], D.F_BLACK, 58, D.ACCENT + (255,), shadow=6), D.rgba_text(e['label'].upper(), D.F_SEMI, 26, (240, 242, 248, 255), track=0.12, shadow=4)) for e in spec['events']]
         self.hd = DG.header(spec.get('kicker', ''), spec['title'])
     def frame(self, t, dur):
-        a = self.bg.copy(); Y = H * 0.55; n = len(self.ev); xs = [200 + (W - 400) * i / max(1, n - 1) for i in range(n)]
+        a = self.bg.copy(); Y = H * 0.55; n = len(self.ev); xs = [380 + (W - 760) * i / max(1, n - 1) for i in range(n)]   # inset: the edit's push-in crops ~10% at the edges
         z = 1 + 0.02 * t / dur; a = cv2.warpAffine(a, np.array([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]], np.float32), (W, H))
-        reach = 120
+        reach = xs[0] - 80
         for (e, dt, lb), x in zip(self.ev, xs):
             k = D.sstep((t - e['t']) / 0.45)
             if k > 0: reach = max(reach, x)
-        cv2.line(a, (120, int(Y)), (int(reach + 60), int(Y)), (120, 130, 170), 3, cv2.LINE_AA)
+        cv2.line(a, (int(xs[0] - 80), int(Y)), (int(reach + 60), int(Y)), (120, 130, 170), 3, cv2.LINE_AA)
         for i, ((e, dt, lb), x) in enumerate(zip(self.ev, xs)):
             k = D.sstep((t - e['t']) / 0.45)
             if k <= 0: continue
