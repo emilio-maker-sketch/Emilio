@@ -71,3 +71,16 @@
 
 ## Earlier films
 See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends clip fixes).
+
+## Who Killed Alexander the Great? (13 Dec 2026)
+- **Worked:**
+  - Cold open from moving clips with 2–4 s cuts.
+  - Short cards (title 3 s, chapter 2 s, no lead): this answers the tomb film's 2:45–4:30 drop.
+  - The real astronomical diary as evidence.
+  - A theories timeline for the science chapter.
+- **Weak:**
+  - Two paragraphs carried by one clip plus its closer views for 40+ s (scholar 19:37, wounded soldier 23:45).
+  - Plan at least two distinct sources for any paragraph longer than 25 s.
+- **Process:**
+  - Background renders stop at 2 h. The video stage finished, but final_check and the encode were cut off.
+  - Always resume from the first unfinished stage (resume.sh), not from the start.
