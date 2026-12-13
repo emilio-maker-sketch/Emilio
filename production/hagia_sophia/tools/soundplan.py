@@ -7,18 +7,23 @@ d = json.load(open('build/timeline.json')); items = d['items']; D = d['duration'
 cards = {x['chapter']: x['start'] for x in items if x['type'] == 'card'}
 starts = {'00_cold_open': 0.0, **cards}; order = sorted(starts, key=starts.get)
 bounds = [(c, starts[c], starts[order[i + 1]] if i + 1 < len(order) else D) for i, c in enumerate(order)]
-PLAN = {'00_cold_open': [('Score L1 - Cold open', 0.0), ('Score L3 - Dread', 0.55)],
-        '01_last_campaign': [('Anguish', 0.0), ('Echoes of Time v2', 0.6)],
-        '02_suspect': [('Dark Times', 0.0)],
-        '03_party': [('Lightless Dawn', 0.0)],
-        '04_twelve_days': [('Ossuary 5 - Rest', 0.0), ('Long Note Two', 0.7)],
-        '05_poison_story': [('Score L3 - Dread', 0.0)],
-        '06_murder_case': [('Lost Frontier', 0.0)],
-        '07_plant': [('Ossuary 6 - Air', 0.0)],
-        '08_disease': [('Ossuary 1 - A Beginning', 0.0)],
-        '09_body': [('Long Note Three', 0.0), ('Score L2 - Revelation', 0.5)],
-        '10_verdict': [('Bittersweet', 0.0)],
-        '11_ending': [('Long Note Four', 0.0), ('Score L4 - Finale', 0.3)]}
+PLAN = {'00_cold_open': [('Score L1 - Cold open', 0.0), ('Score L2 - Revelation', 0.6)],
+        '01_great_church': [('Eternal Hope', 0.0), ('Score L3 - Dread', 0.35), ('Dreams Become Real', 0.6)],
+        '02_dome_fell': [('Lightless Dawn', 0.0), ('Echoes of Time v2', 0.55)],
+        '03_city_water': [('Ossuary 6 - Air', 0.0)],
+        '04_doge_grave': [('Dark Times', 0.0), ('Long Note Two', 0.6)],
+        '05_legends': [('Anguish', 0.0), ('Ossuary 5 - Rest', 0.5)],
+        '06_sultans': [('Unwritten Return', 0.0)],
+        '07_walls': [('Ossuary 1 - A Beginning', 0.0)],
+        '08_first_looks': [('Lost Frontier', 0.0)],
+        '09_restoration': [('Long Note One', 0.0)],
+        '10_mud': [('Score L3 - Dread', 0.0)],
+        '11_water_beneath': [('Ossuary 2 - Turn', 0.0)],
+        '12_older': [('Long Note Three', 0.0)],
+        '13_tomb': [('Ossuary 5 - Rest', 0.0)],
+        '14_structure_six': [('Score L2 - Revelation', 0.0)],
+        '15_what_they_are': [('Bittersweet', 0.0)],
+        '16_ending': [('Long Note Four', 0.0), ('Score L4 - Finale', 0.3)]}
 cues, fx, ducks = [], [], []
 for ch, a, b in bounds:
     plan = PLAN.get(ch, [('Long Note Three', 0.0)])
