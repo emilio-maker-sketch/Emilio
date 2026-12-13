@@ -1,1 +1,307 @@
-{}
+{
+ "t_lights": {
+  "status": "VERIFIED",
+  "kind": "clip",
+  "note": "frame strip checked"
+ },
+ "t_mud": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_corridor": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_water": {
+  "status": "VERIFIED",
+  "kind": "clip",
+  "note": "frame strip checked"
+ },
+ "t_cistern_room": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_structure6": {
+  "status": "REJECTED",
+  "why": "fake glyph shapes"
+ },
+ "t_arch": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_hypogeum": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_dig_floor": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_survey": {
+  "status": "REJECTED",
+  "why": "odd red sphere"
+ },
+ "t_cellar": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_sloped": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_church360": {
+  "status": "REJECTED",
+  "why": "modern glass lamps"
+ },
+ "h_nika_fire": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_justinian_plans": {
+  "status": "REJECTED",
+  "why": "turban-like crown"
+ },
+ "h_construction": {
+  "status": "REJECTED",
+  "why": "minarets on a 6th-century church"
+ },
+ "h_inauguration": {
+  "status": "REJECTED",
+  "why": "Western mitre"
+ },
+ "h_dome_collapse": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_isidore": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_earthquake": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_gyllius_floor": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_gyllius_boat": {
+  "status": "VERIFIED",
+  "kind": "clip",
+  "note": "frame strip checked"
+ },
+ "h_crusade_sack": {
+  "status": "REJECTED",
+  "why": "plate armour"
+ },
+ "h_dandolo": {
+  "status": "REJECTED",
+  "why": "cardinal hat, not the doge"
+ },
+ "h_1453_crowd": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_doors": {
+  "status": "VERIFIED",
+  "kind": "clip",
+  "note": "frame strip checked"
+ },
+ "h_priest_wall": {
+  "status": "VERIFIED",
+  "kind": "clip",
+  "note": "from h_priest_wallb; legend scene; chalice set on altar in last 2 s"
+ },
+ "h_sinan": {
+  "status": "REJECTED",
+  "why": "no buttress"
+ },
+ "h_plaster": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_whittemore": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_viking": {
+  "status": "REJECTED",
+  "why": "horned helmet"
+ },
+ "h_fossati": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_schneider": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_tomb1946": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_diver": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_roman_street": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_byzantium_tomb": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_structure6b": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_surveyb": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_church360b": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_justinianb": {
+  "status": "REJECTED",
+  "why": "turbans"
+ },
+ "h_constructionb": {
+  "status": "REJECTED",
+  "why": "modern clothes"
+ },
+ "h_inaugurationb": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_crusade_sackb": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_priest_wallb": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "h_sinanb": {
+  "status": "REJECTED",
+  "why": "looks like a pyramid"
+ },
+ "h_vikingb": {
+  "status": "REJECTED",
+  "why": "fake runes"
+ },
+ "t_cellar2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_corridor2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_mud2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_long": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_dark": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_water_s": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_sloped2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_mortar": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_drain": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_dark2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_deep": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_vault": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_hyp2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_hyp3": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_hyp4": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_survey3": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_s6": {
+  "status": "REJECTED",
+  "why": "fake curvy shapes / figure"
+ },
+ "t_s6a": {
+  "status": "REJECTED",
+  "why": "fake curvy shapes / figure"
+ },
+ "t_s6b": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_s6c": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_s6d": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_dark3": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_corridor5": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_water4": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_mud3": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_lights3": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_corridor_end": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "t_arch2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "m_med": {
+  "type": "map",
+  "dur": 7.0,
+  "bounds": [
+   10.0,
+   42.0,
+   30.0,
+   47.0
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 24,
+    "lat": 39,
+    "z": 1.0
+   },
+   {
+    "t": 7.0,
+    "lon": 27,
+    "lat": 40,
+    "z": 1.12
+   }
+  ],
+  "header": {
+   "kicker": "AD 360",
+   "title": "THE NEW CAPITAL",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "Constantinople",
+    "lon": 28.98,
+    "lat": 41.01,
+    "style": "major",
+    "t": 0.4
+   },
+   {
+    "text": "Rome",
+    "lon": 12.5,
+    "lat": 41.9,
+    "style": "minor",
+    "t": 1.0,
+    "off": [
+     90,
+     0
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Positions approximate"
+ },
+ "m_city": {
+  "type": "map",
+  "dur": 7.0,
+  "bounds": [
+   28.955,
+   29.003,
+   40.996,
+   41.02
+  ],
+  "zmax": 15,
+  "cam": [
+   {
+    "t": 0,
+    "lon": 28.979,
+    "lat": 41.008,
+    "z": 1.0
+   },
+   {
+    "t": 7.0,
+    "lon": 28.979,
+    "lat": 41.008,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "Istanbul today",
+   "title": "THE HEART OF THE OLD CITY",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "Hagia Sophia",
+    "lon": 28.9801,
+    "lat": 41.0086,
+    "style": "major",
+    "t": 0.3
+   },
+   {
+    "text": "Basilica Cistern",
+    "lon": 28.9779,
+    "lat": 41.0084,
+    "style": "major",
+    "t": 1.0,
+    "off": [
+     -150,
+     60
+    ]
+   },
+   {
+    "text": "Hippodrome",
+    "lon": 28.9751,
+    "lat": 41.0057,
+    "style": "minor",
+    "t": 1.7
+   },
+   {
+    "text": "Topkap\u0131 Palace",
+    "lon": 28.9834,
+    "lat": 41.0115,
+    "style": "minor",
+    "t": 2.4
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Positions approximate"
+ },
+ "m_churches": {
+  "type": "chrono",
+  "dur": 8.0,
+  "kicker": "Three churches",
+  "title": "ONE HILL, THREE CHURCHES",
+  "events": [
+   {
+    "date": "360",
+    "label": "First church",
+    "t": 0.3
+   },
+   {
+    "date": "404",
+    "label": "Burned in a riot",
+    "t": 1.3,
+    "fire": true
+   },
+   {
+    "date": "415",
+    "label": "Second church",
+    "t": 2.3
+   },
+   {
+    "date": "532",
+    "label": "Burned in the Nika revolt",
+    "t": 3.3,
+    "fire": true
+   },
+   {
+    "date": "537",
+    "label": "Justinian's church",
+    "t": 4.3
+   }
+  ]
+ },
+ "m_found": {
+  "type": "chrono",
+  "dur": 8.0,
+  "kicker": "The discovery",
+  "title": "BENEATH HAGIA SOPHIA",
+  "events": [
+   {
+    "date": "2025",
+    "label": "Restoration begins",
+    "t": 0.3
+   },
+   {
+    "date": "FEB 2026",
+    "label": "Seven tunnel lines documented",
+    "t": 1.6
+   },
+   {
+    "date": "NOV 2026",
+    "label": "Nine tunnels found",
+    "t": 2.9,
+    "fire": true
+   }
+  ]
+ },
+ "c336": {
+  "type": "counter",
+  "dur": 6.0,
+  "value": 336,
+  "fmt": "{n}",
+  "kicker": "Basilica Cistern",
+  "sub": "marble columns",
+  "source": "Built under Justinian, 6th century"
+ },
+ "c3000": {
+  "type": "counter",
+  "dur": 6.0,
+  "value": 3000,
+  "fmt": "ABOUT {n}",
+  "kicker": "Mud and rubble removed",
+  "sub": "tons",
+  "source": "Hagia Sophia scientific committee, via Anadolu Agency"
+ },
+ "c420": {
+  "type": "counter",
+  "dur": 6.0,
+  "value": 420,
+  "fmt": "ABOUT {n}",
+  "kicker": "Nine tunnels, six chambers",
+  "sub": "metres cleared",
+  "source": "Announced November 2026"
+ }
+}

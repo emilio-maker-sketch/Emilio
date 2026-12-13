@@ -1,0 +1,302 @@
+[
+ {
+  "name": "t_lights",
+  "prompt": "Workers in hard hats lowering bright work lights into a dark brick-vaulted tunnel deep beneath an ancient church, wet stone, beams of light in the darkness, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_mud",
+  "prompt": "Archaeologists clearing thick mud and rubble from an ancient brick-vaulted tunnel with buckets and shovels, work lamps, mud almost to the ceiling, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_corridor",
+  "prompt": "Long cleared ancient tunnel with a brick barrel vault stretching into darkness, wet stone floor, a single work lamp on the ground, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_water",
+  "prompt": "A thin stream of clear water flowing along a stone channel in the floor of an ancient brick-vaulted tunnel, lit by a headlamp beam, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_cistern_room",
+  "prompt": "Small underground chamber with curved walls coated in pinkish Roman hydraulic mortar, an archaeologist with a headlamp examining the wall, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_structure6",
+  "prompt": "Irregular underground junction of ancient brick corridors branching in different directions, an original brick arch entrance, darkness beyond, one work light, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_arch",
+  "prompt": "An ancient brick arch opening into a dark side passage underground, headlamp light on old bricks and mortar, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_hypogeum",
+  "prompt": "Underground Late Roman tomb chamber with empty arched burial niches cut into stone and brick walls, mud floor, dim work light, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_dig_floor",
+  "prompt": "Archaeologists kneeling and digging below the mud floor of an ancient underground tomb chamber, revealing older stone masonry beneath, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_survey",
+  "prompt": "An archaeologist setting up a laser scanner on a tripod inside an ancient brick-vaulted tunnel, red laser dots on the walls, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_cellar",
+  "prompt": "Vaulted brick cellars beneath an old courtyard being cleaned by workers, temporary lights, dust in the air, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "t_sloped",
+  "prompt": "Ancient brick tunnel sloping gently downward into darkness, water trickling along the floor, seen from inside, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no faces in close-up"
+ },
+ {
+  "name": "h_church360",
+  "prompt": "A long early Christian basilica with a wooden timber roof, rows of columns, oil lamps, 4th-century Constantinople, late Roman clothing, cinematic documentary photograph, realistic, no text, no modern objects"
+ },
+ {
+  "name": "h_nika_fire",
+  "prompt": "The city of Constantinople burning at night in January 532, crowds rioting in the streets, a large basilica church on fire, smoke and flames, 6th-century Byzantine Constantinople, Byzantine Greek clothing, cinematic documentary photograph, realistic, natural light, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_justinian_plans",
+  "prompt": "Byzantine emperor Justinian in purple robes and jewelled diadem studying architectural drawings on parchment with two scholarly architects, palace hall, 6th-century Byzantine Constantinople, Byzantine Greek clothing, cinematic documentary photograph, realistic, natural light, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_construction",
+  "prompt": "Thousands of workers building a vast church with a huge dome under wooden scaffolding, brick and marble, cranes powered by men, dust, 6th-century Byzantine Constantinople, Byzantine Greek clothing, cinematic documentary photograph, realistic, natural light, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_inauguration",
+  "prompt": "A Byzantine emperor in purple robes entering a vast newly built domed church filled with golden light and marble, courtiers and clergy, 537, 6th-century Byzantine Constantinople, Byzantine Greek clothing, cinematic documentary photograph, realistic, natural light, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_dome_collapse",
+  "prompt": "Inside a vast Byzantine domed church, part of the vault collapsing, masonry and dust falling onto the marble floor and altar, people fleeing, 558, 6th-century Byzantine Constantinople, Byzantine Greek clothing, cinematic documentary photograph, realistic, natural light, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_isidore",
+  "prompt": "A young Byzantine architect with bronze dividers examining a wooden model of a ribbed dome by lamplight, parchment drawings, 6th-century Byzantine Constantinople, Byzantine Greek clothing, cinematic documentary photograph, realistic, natural light, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_earthquake",
+  "prompt": "Cracked stone arches and fallen masonry inside a great Byzantine church after an earthquake, workers clearing rubble, dust in shafts of light, 10th century, 6th-century Byzantine Constantinople, Byzantine Greek clothing, cinematic documentary photograph, realistic, natural light, no text, no lettering, no modern objects"
+ },
+ {
+  "name": "h_gyllius_floor",
+  "prompt": "A 16th-century French scholar in a dark scholar's robe watching a man lower a bucket through a hole in the wooden floor of an old Istanbul house, dark water below, Ottoman period, candlelight, cinematic documentary photograph, realistic, no text"
+ },
+ {
+  "name": "h_gyllius_boat",
+  "prompt": "A man in a small wooden rowing boat holding a lantern, rowing between rows of ancient marble columns in a flooded underground cistern, fish in the dark water, 16th century, cinematic documentary photograph, realistic, no text"
+ },
+ {
+  "name": "h_crusade_sack",
+  "prompt": "Crusader knights in 1204 mail armour and surcoats looting gold and silver vessels from a Byzantine church, smoke, chaos, cinematic documentary photograph, realistic, no text, no plate armour"
+ },
+ {
+  "name": "h_dandolo",
+  "prompt": "A very old, nearly blind Venetian doge in 1204, red robes and the Venetian doge's cap, standing on the deck of a medieval war galley, sea walls of Constantinople behind, cinematic documentary photograph, realistic, no text"
+ },
+ {
+  "name": "h_1453_crowd",
+  "prompt": "Crowds of frightened Byzantine civilians, women, children and elderly people, packed inside a vast domed church praying by candlelight, May 1453, late Byzantine clothing, cinematic documentary photograph, realistic, no text"
+ },
+ {
+  "name": "h_doors",
+  "prompt": "Ottoman Janissary soldiers in 1453 breaking down huge bronze doors of a great church with axes and a beam, dust and light, cinematic documentary photograph, realistic, no text, no firearms"
+ },
+ {
+  "name": "h_priest_wall",
+  "prompt": "An Orthodox priest in gold vestments holding a chalice walking towards a marble wall that is opening with golden light, candlelit church interior, legend, cinematic, realistic, no text"
+ },
+ {
+  "name": "h_sinan",
+  "prompt": "A 16th-century Ottoman architect in a turban and kaftan inspecting the construction of a massive stone buttress against the wall of an old Byzantine church, workers and scaffolding, cinematic documentary photograph, realistic, no text"
+ },
+ {
+  "name": "h_plaster",
+  "prompt": "Ottoman-era workers on wooden scaffolding covering golden Byzantine mosaics with white plaster inside a great domed building, shafts of light, cinematic documentary photograph, realistic, no text"
+ },
+ {
+  "name": "h_whittemore",
+  "prompt": "A 1930s scholar in a suit on wooden scaffolding carefully removing white plaster to reveal a golden Byzantine mosaic face, inside a great domed building, black and white tinted, realistic, no text"
+ },
+ {
+  "name": "h_viking",
+  "prompt": "A Viking mercenary of the Byzantine emperor's guard with a beard and a sword at his belt, scratching runes into a marble balustrade with a knife, upper gallery of a vast Byzantine church, 9th century, cinematic documentary photograph, realistic, no text, no horned helmet"
+ },
+ {
+  "name": "h_fossati",
+  "prompt": "Two 1840s European architects on high wooden scaffolding beside a huge mosaic of a six-winged angel near the top of a great dome, lamp light, realistic, cinematic, no text"
+ },
+ {
+  "name": "h_schneider",
+  "prompt": "A 1930s archaeological excavation trench in front of a great domed building, workers in flat caps uncovering broken marble columns and carved capitals, black and white tinted, realistic, no text"
+ },
+ {
+  "name": "h_tomb1946",
+  "prompt": "A 1940s museum director in a suit holding a lantern, entering a dark underground tomb chamber with arched niches, black and white tinted, realistic, no text"
+ },
+ {
+  "name": "h_diver",
+  "prompt": "A scuba diver with a torch swimming through a flooded ancient brick-vaulted chamber, dark water, particles in the beam, realistic, cinematic, no text"
+ },
+ {
+  "name": "h_roman_street",
+  "prompt": "A late Roman colonnaded street in Constantinople in the 5th century, people in late Roman clothing, stone paving with a drain grate, a great church entrance in the distance, cinematic documentary photograph, realistic, no text"
+ },
+ {
+  "name": "h_byzantium_tomb",
+  "prompt": "An ancient Greek family carrying an oil lamp down into an underground rock-cut tomb in the city of Byzantium, 3rd century, Greek himation clothing, cinematic documentary photograph, realistic, no text"
+ },
+ {
+  "name": "t_structure6b",
+  "prompt": "Underground junction where three plain ancient brick-vaulted corridors meet at irregular angles, a semicircular brick arch over one entrance, rough walls, one work lamp, darkness beyond, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_surveyb",
+  "prompt": "An archaeologist with a headlamp measuring an ancient brick-vaulted tunnel wall with a tape measure and a tablet, work lamp, present-day archaeological excavation, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "h_church360b",
+  "prompt": "A long early Christian basilica interior with a wooden timber roof and rows of marble columns, bronze oil lamps hanging on chains, worshippers in late Roman tunics and cloaks, 4th century, cinematic documentary photograph, realistic, no text, no glass lamps, no modern objects"
+ },
+ {
+  "name": "h_justinianb",
+  "prompt": "Byzantine emperor Justinian in a purple chlamys cloak with a gold jewelled crown with hanging pearl strings, like the San Vitale mosaic, studying parchment architectural drawings with two Greek scholars in tunics, palace hall, 6th century, cinematic documentary photograph, realistic, no text, no turban"
+ },
+ {
+  "name": "h_constructionb",
+  "prompt": "Workers building a vast brick church with a huge shallow dome under wooden scaffolding in 6th-century Constantinople, brick and marble, men hauling stone with treadwheel cranes, dust, no minarets, no towers, cinematic documentary photograph, realistic, no text"
+ },
+ {
+  "name": "h_inaugurationb",
+  "prompt": "A Byzantine emperor in a purple chlamys cloak and jewelled crown with pearl strings walking into a vast newly built domed church filled with golden light and marble columns, Orthodox clergy in white robes with no hats, courtiers, 6th century, cinematic documentary photograph, realistic, no text, no mitres"
+ },
+ {
+  "name": "h_crusade_sackb",
+  "prompt": "Crusader knights of 1204 in chain mail hauberks, cloth surcoats with crosses and simple flat-topped helmets, carrying gold chalices and silver lamps out of a Byzantine church, smoke, cinematic documentary photograph, realistic, no text, no plate armour"
+ },
+ {
+  "name": "h_priest_wallb",
+  "prompt": "An elderly Orthodox priest with a long grey beard, wearing a gold embroidered phelonion vestment and no hat, holding a gold chalice, walking toward a marble wall that glows and opens with golden light, candlelit Byzantine church, legend, cinematic, realistic, no text, no mitre"
+ },
+ {
+  "name": "h_sinanb",
+  "prompt": "A 16th-century Ottoman architect in a white turban and long kaftan, holding drawings, standing before workers building a massive sloping stone buttress against the old brick wall of a huge Byzantine church, scaffolding, dust, cinematic documentary photograph, realistic, no text"
+ },
+ {
+  "name": "h_vikingb",
+  "prompt": "A bearded Norse warrior of the Byzantine Varangian Guard in a mail shirt and red cloak, bareheaded, carving runes into a marble balustrade with a knife, upper gallery of a vast Byzantine church, cinematic documentary photograph, realistic, no text, no helmet, no horns"
+ },
+ {
+  "name": "t_cellar2",
+  "prompt": "Low brick-vaulted cellars with temporary work lights on stands, a wheelbarrow and mud on the floor, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_corridor2",
+  "prompt": "Narrow brick-vaulted passage lit by a string of bare work bulbs, receding into darkness, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_mud2",
+  "prompt": "A line of workers passing buckets of wet mud along a half-cleared brick tunnel, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_long",
+  "prompt": "A very long straight brick-vaulted tunnel, small work lamps placed every few metres along the floor, vanishing point, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_dark",
+  "prompt": "A cleared brick tunnel ending in total darkness beyond a strip of barrier tape on two stands, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_water_s",
+  "prompt": "Close-up of clear water running over worn stone in an ancient drainage channel, torch light reflections, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_sloped2",
+  "prompt": "Side view of a brick drainage tunnel gently sloping downward, water trickling along its floor, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_mortar",
+  "prompt": "Close-up of pinkish Roman hydraulic mortar with crushed brick fragments on a curved wall, headlamp light, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_drain",
+  "prompt": "An ancient stone drain channel covered by stone slabs, one slab lifted, dark water beneath, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_dark2",
+  "prompt": "Looking down an ancient brick tunnel with water on its floor disappearing into blackness, faint torch beam, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_deep",
+  "prompt": "A deep narrow excavation shaft between old brick walls, looking down at older stone layers at the bottom, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_vault",
+  "prompt": "A brick vault built directly on top of an older stone wall underground, two building phases visible, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_hyp2",
+  "prompt": "Wide view of an underground Late Roman tomb chamber with arched recesses in the walls, mud floor, work lights, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_hyp3",
+  "prompt": "Close-up of an empty arched burial recess in an underground brick tomb wall, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_hyp4",
+  "prompt": "An empty arched burial niche in an ancient underground tomb, a single small lamp placed beside it, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_survey3",
+  "prompt": "Archaeologists studying a large printed plan of tunnels on a folding table inside an underground vault, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_s6",
+  "prompt": "Several irregular brick passages branching from one underground junction, seen from above at an angle, work lights, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_s6a",
+  "prompt": "An original semicircular brick arch doorway leading into a dark underground corridor, close view, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_s6b",
+  "prompt": "An arched opening joining two ancient brick passages underground, light coming from the far side, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_s6c",
+  "prompt": "A narrow ancient brick corridor about twenty-four metres long, a work lamp at its far end, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_s6d",
+  "prompt": "A wall of packed mud being removed by hand to reveal the continuation of an ancient brick corridor, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_dark3",
+  "prompt": "A dark ancient arched passage underground, a single headlamp beam fading into blackness, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_corridor5",
+  "prompt": "A cleared ancient brick passage with a wet stone floor reflecting work lights, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_water4",
+  "prompt": "Water running along a stone gutter at the foot of an ancient brick wall underground, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_mud3",
+  "prompt": "A half-cleared ancient tunnel, its lower half still filled with hardened mud, shovel resting against the wall, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_lights3",
+  "prompt": "Archaeologists with headlamps walking away down an ancient brick-vaulted tunnel, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_corridor_end",
+  "prompt": "The far end of a cleared ancient tunnel where a pile of mud still blocks the passage, darkness beyond, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ },
+ {
+  "name": "t_arch2",
+  "prompt": "An old brick arch underground glistening with damp, water droplets, headlamp light, present-day archaeological excavation beneath an ancient Byzantine church, realistic documentary photograph, cinematic, no text, no logos, no symbols, no faces in close-up"
+ }
+]
