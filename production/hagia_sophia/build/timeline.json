@@ -1,0 +1,6006 @@
+{
+ "duration": 1581.7999999999993,
+ "items": [
+  {
+   "type": "shot",
+   "id": "00-00-0",
+   "sid": "00-00-0",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 0.0,
+   "dur": 4.85,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_lights",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/t_lights.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "stamp": [
+    "ISTANBUL",
+    "NOVEMBER 2026"
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/t_lights.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 0.6,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/00_cold_open/00.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-01-1",
+   "sid": "00-01-1",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 4.85,
+   "dur": 7.2,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_cellar",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_cellar.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 5.45,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/00_cold_open/01.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-02-2",
+   "sid": "00-02-2",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 12.05,
+   "dur": 15.54,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_cellar.png",
+   "crop": [
+    0.14,
+    0.04,
+    0.86,
+    0.76
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 12.65,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/00_cold_open/02.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-03-1",
+   "sid": "00-03-1",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 27.59,
+   "dur": 10.17,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_corridor",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 28.19,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/00_cold_open/03.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-04-0",
+   "sid": "00-04-0",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 37.76,
+   "dur": 4.22,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_arch",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_arch.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 38.36,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/00_cold_open/04.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-04-1",
+   "sid": "00-04-1",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 41.98,
+   "dur": 4.25,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "h_priest_wall",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_priest_wall.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_priest_wall.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-05-0",
+   "sid": "00-05-0",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 46.23,
+   "dur": 4.332,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_mud",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mud.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 46.83,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/00_cold_open/05.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-05-1",
+   "sid": "00-05-1",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 50.562,
+   "dur": 4.408,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mud.png",
+   "crop": [
+    0.3,
+    0.2,
+    0.85,
+    0.8
+   ],
+   "focus": [
+    0.575,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-06-0",
+   "sid": "00-06-0",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 54.97,
+   "dur": 4.19,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_dark2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_dark2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 55.57,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/00_cold_open/06.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-06-1",
+   "sid": "00-06-1",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 59.16,
+   "dur": 2.32,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_hypogeum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_hypogeum.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-06-2",
+   "sid": "00-06-2",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 61.48,
+   "dur": 6.02,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_water",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/t_water.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/t_water.mp4",
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-07-0",
+   "sid": "00-07-0",
+   "chapter": "00_cold_open",
+   "para": 7,
+   "start": 67.5,
+   "dur": 4.34,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_sloped",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_sloped.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 68.1,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/00_cold_open/07.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-07-1",
+   "sid": "00-07-1",
+   "chapter": "00_cold_open",
+   "para": 7,
+   "start": 71.84,
+   "dur": 5.2,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_sloped.png",
+   "crop": [
+    0.25,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.525,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-08-0",
+   "sid": "00-08-0",
+   "chapter": "00_cold_open",
+   "para": 8,
+   "start": 77.04,
+   "dur": 5.6,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_sloped.png",
+   "crop": [
+    0.13,
+    0.13,
+    0.67,
+    0.67
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 77.64,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/00_cold_open/08.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "title",
+   "start": 82.64,
+   "dur": 3.0,
+   "chapter": "00_cold_open",
+   "bg": {
+    "id": "00-06-2",
+    "grade": "night",
+    "desc": "t_water",
+    "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/t_water.mp4",
+    "clip_from": 61.48,
+    "clip_dur": 7.02
+   }
+  },
+  {
+   "type": "card",
+   "start": 85.64,
+   "dur": 2.0,
+   "line1": "CHAPTER 1",
+   "line2": "THE GREAT CHURCH",
+   "chapter": "01_great_church",
+   "bg": {
+    "id": "01-03-1",
+    "grade": "gold",
+    "desc": "h_nika_fire",
+    "clip": null,
+    "clip_from": 120.53,
+    "clip_dur": 15.73
+   }
+  },
+  {
+   "type": "voice",
+   "start": 87.24,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/01_great_church/00.wav",
+   "chapter": "01_great_church"
+  },
+  {
+   "type": "shot",
+   "id": "01-00-1",
+   "sid": "01-00-1",
+   "chapter": "01_great_church",
+   "para": 0,
+   "start": 87.24,
+   "dur": 7.05,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_sloped.png",
+   "crop": [
+    0.03,
+    0.0,
+    1.0,
+    0.97
+   ],
+   "focus": [
+    0.515,
+    0.485
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-01-1",
+   "sid": "01-01-1",
+   "chapter": "01_great_church",
+   "para": 1,
+   "start": 94.29,
+   "dur": 14.57,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "h_church360b",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_church360b.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 94.89,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/01_great_church/01.wav",
+   "chapter": "01_great_church"
+  },
+  {
+   "type": "shot",
+   "id": "01-02-x",
+   "sid": "01-02-x",
+   "chapter": "01_great_church",
+   "para": 2,
+   "start": 108.86,
+   "dur": 11.67,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_church360b.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 109.46,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/01_great_church/02.wav",
+   "chapter": "01_great_church"
+  },
+  {
+   "type": "shot",
+   "id": "01-03-1",
+   "sid": "01-03-1",
+   "chapter": "01_great_church",
+   "para": 3,
+   "start": 120.53,
+   "dur": 14.63,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "h_nika_fire",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_nika_fire.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 121.13,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/01_great_church/03.wav",
+   "chapter": "01_great_church"
+  },
+  {
+   "type": "shot",
+   "id": "01-03-2",
+   "sid": "01-03-2",
+   "chapter": "01_great_church",
+   "para": 3,
+   "start": 135.16,
+   "dur": 6.04,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_nika_fire.png",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-04-1",
+   "sid": "01-04-1",
+   "chapter": "01_great_church",
+   "para": 4,
+   "start": 141.2,
+   "dur": 8.18,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_nika_fire.png",
+   "crop": [
+    0.16,
+    0.0,
+    0.89,
+    0.89
+   ],
+   "focus": [
+    0.525,
+    0.445
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 141.8,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/01_great_church/04.wav",
+   "chapter": "01_great_church"
+  },
+  {
+   "type": "shot",
+   "id": "01-05-0",
+   "sid": "01-05-0",
+   "chapter": "01_great_church",
+   "para": 5,
+   "start": 149.38,
+   "dur": 15.81,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "h_isidore",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_isidore.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 149.98,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/01_great_church/05.wav",
+   "chapter": "01_great_church"
+  },
+  {
+   "type": "shot",
+   "id": "01-06-1",
+   "sid": "01-06-1",
+   "chapter": "01_great_church",
+   "para": 6,
+   "start": 165.19,
+   "dur": 8.36,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_isidore.png",
+   "crop": [
+    0.25,
+    0.2,
+    0.75,
+    0.75
+   ],
+   "focus": [
+    0.5,
+    0.475
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 165.79,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/01_great_church/06.wav",
+   "chapter": "01_great_church"
+  },
+  {
+   "type": "shot",
+   "id": "01-07-0",
+   "sid": "01-07-0",
+   "chapter": "01_great_church",
+   "para": 7,
+   "start": 173.55,
+   "dur": 15.25,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "h_inaugurationb",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_inaugurationb.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 174.15,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/01_great_church/07.wav",
+   "chapter": "01_great_church"
+  },
+  {
+   "type": "shot",
+   "id": "01-08-x",
+   "sid": "01-08-x",
+   "chapter": "01_great_church",
+   "para": 8,
+   "start": 188.8,
+   "dur": 10.56,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_inaugurationb.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 189.4,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/01_great_church/08.wav",
+   "chapter": "01_great_church"
+  },
+  {
+   "type": "shot",
+   "id": "01-09-1",
+   "sid": "01-09-1",
+   "chapter": "01_great_church",
+   "para": 9,
+   "start": 199.36,
+   "dur": 12.48,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "t_cistern_room",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_cistern_room.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 199.96,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/01_great_church/09.wav",
+   "chapter": "01_great_church"
+  },
+  {
+   "type": "card",
+   "start": 211.84,
+   "dur": 2.0,
+   "line1": "CHAPTER 2",
+   "line2": "THE DOME THAT FELL",
+   "chapter": "02_dome_fell",
+   "bg": {
+    "id": "02-03-x",
+    "grade": "warm",
+    "desc": "",
+    "clip": null,
+    "clip_from": 247.36,
+    "clip_dur": 7.949999999999999
+   }
+  },
+  {
+   "type": "voice",
+   "start": 213.44,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/00.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "shot",
+   "id": "02-00-x",
+   "sid": "02-00-x",
+   "chapter": "02_dome_fell",
+   "para": 0,
+   "start": 213.44,
+   "dur": 4.58,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_cistern_room.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-01-0",
+   "sid": "02-01-0",
+   "chapter": "02_dome_fell",
+   "para": 1,
+   "start": 218.02,
+   "dur": 5.92,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_cistern_room.png",
+   "crop": [
+    0.14,
+    0.0,
+    0.86,
+    0.61
+   ],
+   "focus": [
+    0.5,
+    0.305
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 218.62,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/01.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "shot",
+   "id": "02-01-1",
+   "sid": "02-01-1",
+   "chapter": "02_dome_fell",
+   "para": 1,
+   "start": 223.94,
+   "dur": 3.96,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_cistern_room.png",
+   "crop": [
+    0.04,
+    0.39,
+    0.76,
+    1.0
+   ],
+   "focus": [
+    0.4,
+    0.6950000000000001
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-02-0",
+   "sid": "02-02-0",
+   "chapter": "02_dome_fell",
+   "para": 2,
+   "start": 227.9,
+   "dur": 9.28,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "h_dome_collapse",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_dome_collapse.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 228.5,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/02.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "shot",
+   "id": "02-02-1",
+   "sid": "02-02-1",
+   "chapter": "02_dome_fell",
+   "para": 2,
+   "start": 237.18,
+   "dur": 10.18,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_dome_collapse.png",
+   "crop": [
+    0.23,
+    0.23,
+    0.77,
+    0.77
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-03-x",
+   "sid": "02-03-x",
+   "chapter": "02_dome_fell",
+   "para": 3,
+   "start": 247.36,
+   "dur": 6.85,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_dome_collapse.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 247.96,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/03.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "shot",
+   "id": "02-04-0",
+   "sid": "02-04-0",
+   "chapter": "02_dome_fell",
+   "para": 4,
+   "start": 254.21,
+   "dur": 19.83,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_dome_collapse.png",
+   "crop": [
+    0.27,
+    0.27,
+    1.0,
+    1.0
+   ],
+   "focus": [
+    0.635,
+    0.635
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 254.81,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/04.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "shot",
+   "id": "02-05-x",
+   "sid": "02-05-x",
+   "chapter": "02_dome_fell",
+   "para": 5,
+   "start": 274.04,
+   "dur": 7.24,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_dome_collapse.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 274.64,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/05.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "shot",
+   "id": "02-06-1",
+   "sid": "02-06-1",
+   "chapter": "02_dome_fell",
+   "para": 6,
+   "start": 281.28,
+   "dur": 14.11,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_dome_collapse.png",
+   "crop": [
+    0.25,
+    0.05,
+    0.75,
+    0.5
+   ],
+   "focus": [
+    0.5,
+    0.275
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 281.88,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/06.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "shot",
+   "id": "02-07-x",
+   "sid": "02-07-x",
+   "chapter": "02_dome_fell",
+   "para": 7,
+   "start": 295.39,
+   "dur": 5.27,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_dome_collapse.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 295.99,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/07.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "shot",
+   "id": "02-08-0",
+   "sid": "02-08-0",
+   "chapter": "02_dome_fell",
+   "para": 8,
+   "start": 300.66,
+   "dur": 19.57,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "h_earthquake",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_earthquake.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 301.26,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/08.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "shot",
+   "id": "02-09-x",
+   "sid": "02-09-x",
+   "chapter": "02_dome_fell",
+   "para": 9,
+   "start": 320.23,
+   "dur": 7.87,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_earthquake.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 320.83,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/09.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "shot",
+   "id": "02-10-1",
+   "sid": "02-10-1",
+   "chapter": "02_dome_fell",
+   "para": 10,
+   "start": 328.1,
+   "dur": 19.14,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_earthquake.png",
+   "crop": [
+    0.2,
+    0.4,
+    0.8,
+    0.95
+   ],
+   "focus": [
+    0.5,
+    0.675
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 328.7,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/02_dome_fell/10.wav",
+   "chapter": "02_dome_fell"
+  },
+  {
+   "type": "card",
+   "start": 347.24,
+   "dur": 2.0,
+   "line1": "CHAPTER 3",
+   "line2": "A CITY BUILT ON WATER",
+   "chapter": "03_city_water",
+   "bg": {
+    "id": "03-03-x",
+    "grade": "warm",
+    "desc": "",
+    "clip": null,
+    "clip_from": 388.89,
+    "clip_dur": 5.790000000000001
+   }
+  },
+  {
+   "type": "voice",
+   "start": 348.84,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/03_city_water/00.wav",
+   "chapter": "03_city_water"
+  },
+  {
+   "type": "shot",
+   "id": "03-00-x",
+   "sid": "03-00-x",
+   "chapter": "03_city_water",
+   "para": 0,
+   "start": 348.84,
+   "dur": 7.98,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_earthquake.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-01-x",
+   "sid": "03-01-x",
+   "chapter": "03_city_water",
+   "para": 1,
+   "start": 356.82,
+   "dur": 13.96,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_earthquake.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 357.42,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/03_city_water/01.wav",
+   "chapter": "03_city_water"
+  },
+  {
+   "type": "shot",
+   "id": "03-02-x",
+   "sid": "03-02-x",
+   "chapter": "03_city_water",
+   "para": 2,
+   "start": 370.78,
+   "dur": 18.11,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_earthquake.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 371.38,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/03_city_water/02.wav",
+   "chapter": "03_city_water"
+  },
+  {
+   "type": "shot",
+   "id": "03-03-x",
+   "sid": "03-03-x",
+   "chapter": "03_city_water",
+   "para": 3,
+   "start": 388.89,
+   "dur": 4.69,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_earthquake.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 389.49,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/03_city_water/03.wav",
+   "chapter": "03_city_water"
+  },
+  {
+   "type": "shot",
+   "id": "03-04-x",
+   "sid": "03-04-x",
+   "chapter": "03_city_water",
+   "para": 4,
+   "start": 393.58,
+   "dur": 4.83,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_earthquake.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 394.18,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/03_city_water/04.wav",
+   "chapter": "03_city_water"
+  },
+  {
+   "type": "shot",
+   "id": "03-05-0",
+   "sid": "03-05-0",
+   "chapter": "03_city_water",
+   "para": 5,
+   "start": 398.41,
+   "dur": 11.53,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "h_gyllius_floor",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_gyllius_floor.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 399.01,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/03_city_water/05.wav",
+   "chapter": "03_city_water"
+  },
+  {
+   "type": "shot",
+   "id": "03-05-1",
+   "sid": "03-05-1",
+   "chapter": "03_city_water",
+   "para": 5,
+   "start": 409.94,
+   "dur": 7.6,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_gyllius_floor.png",
+   "crop": [
+    0.35,
+    0.35,
+    0.95,
+    0.95
+   ],
+   "focus": [
+    0.6499999999999999,
+    0.6499999999999999
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-06-0",
+   "sid": "03-06-0",
+   "chapter": "03_city_water",
+   "para": 6,
+   "start": 417.54,
+   "dur": 13.69,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "h_gyllius_boat",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_gyllius_boat.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_gyllius_boat.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 418.14,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/03_city_water/06.wav",
+   "chapter": "03_city_water"
+  },
+  {
+   "type": "shot",
+   "id": "03-07-x",
+   "sid": "03-07-x",
+   "chapter": "03_city_water",
+   "para": 7,
+   "start": 431.23,
+   "dur": 7.47,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_gyllius_boat.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_gyllius_boat.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 431.83,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/03_city_water/07.wav",
+   "chapter": "03_city_water"
+  },
+  {
+   "type": "shot",
+   "id": "03-08-0",
+   "sid": "03-08-0",
+   "chapter": "03_city_water",
+   "para": 8,
+   "start": 438.7,
+   "dur": 7.7,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_gyllius_boat.mp4",
+   "crop": [
+    0.1,
+    0.1,
+    0.7,
+    0.7
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.39999999999999997
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_gyllius_boat.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 439.3,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/03_city_water/08.wav",
+   "chapter": "03_city_water"
+  },
+  {
+   "type": "card",
+   "start": 446.40000000000003,
+   "dur": 2.0,
+   "line1": "CHAPTER 4",
+   "line2": "THE DOGE'S GRAVE",
+   "chapter": "04_doge_grave",
+   "bg": {
+    "id": "04-03-x",
+    "grade": "warm",
+    "desc": "",
+    "clip": null,
+    "clip_from": 482.41,
+    "clip_dur": 13.26
+   }
+  },
+  {
+   "type": "voice",
+   "start": 448.0,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/04_doge_grave/00.wav",
+   "chapter": "04_doge_grave"
+  },
+  {
+   "type": "shot",
+   "id": "04-00-x",
+   "sid": "04-00-x",
+   "chapter": "04_doge_grave",
+   "para": 0,
+   "start": 448.0,
+   "dur": 8.04,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_gyllius_boat.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_gyllius_boat.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-01-1",
+   "sid": "04-01-1",
+   "chapter": "04_doge_grave",
+   "para": 1,
+   "start": 456.04,
+   "dur": 12.57,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_gyllius_boat.mp4",
+   "crop": [
+    0.3,
+    0.2,
+    0.85,
+    0.75
+   ],
+   "focus": [
+    0.575,
+    0.475
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_gyllius_boat.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 456.64,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/04_doge_grave/01.wav",
+   "chapter": "04_doge_grave"
+  },
+  {
+   "type": "shot",
+   "id": "04-02-0",
+   "sid": "04-02-0",
+   "chapter": "04_doge_grave",
+   "para": 2,
+   "start": 468.61,
+   "dur": 7.45,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "h_crusade_sackb",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_crusade_sackb.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 469.21,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/04_doge_grave/02.wav",
+   "chapter": "04_doge_grave"
+  },
+  {
+   "type": "shot",
+   "id": "04-02-1",
+   "sid": "04-02-1",
+   "chapter": "04_doge_grave",
+   "para": 2,
+   "start": 476.06,
+   "dur": 6.35,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_crusade_sackb.png",
+   "crop": [
+    0.08,
+    0.17,
+    0.62,
+    0.83
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-03-x",
+   "sid": "04-03-x",
+   "chapter": "04_doge_grave",
+   "para": 3,
+   "start": 482.41,
+   "dur": 12.16,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_crusade_sackb.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 483.01,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/04_doge_grave/03.wav",
+   "chapter": "04_doge_grave"
+  },
+  {
+   "type": "shot",
+   "id": "04-04-0",
+   "sid": "04-04-0",
+   "chapter": "04_doge_grave",
+   "para": 4,
+   "start": 494.57,
+   "dur": 5.24,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_crusade_sackb.png",
+   "crop": [
+    0.14,
+    0.04,
+    0.86,
+    0.76
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 495.17,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/04_doge_grave/04.wav",
+   "chapter": "04_doge_grave"
+  },
+  {
+   "type": "shot",
+   "id": "04-05-1",
+   "sid": "04-05-1",
+   "chapter": "04_doge_grave",
+   "para": 5,
+   "start": 499.81,
+   "dur": 16.59,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_crusade_sackb.png",
+   "crop": [
+    0.03,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "focus": [
+    0.515,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 500.41,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/04_doge_grave/05.wav",
+   "chapter": "04_doge_grave"
+  },
+  {
+   "type": "shot",
+   "id": "04-06-x",
+   "sid": "04-06-x",
+   "chapter": "04_doge_grave",
+   "para": 6,
+   "start": 516.4,
+   "dur": 10.23,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_crusade_sackb.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 517.0,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/04_doge_grave/06.wav",
+   "chapter": "04_doge_grave"
+  },
+  {
+   "type": "shot",
+   "id": "04-07-x",
+   "sid": "04-07-x",
+   "chapter": "04_doge_grave",
+   "para": 7,
+   "start": 526.63,
+   "dur": 10.16,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_crusade_sackb.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 527.23,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/04_doge_grave/07.wav",
+   "chapter": "04_doge_grave"
+  },
+  {
+   "type": "shot",
+   "id": "04-08-0",
+   "sid": "04-08-0",
+   "chapter": "04_doge_grave",
+   "para": 8,
+   "start": 536.79,
+   "dur": 14.03,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_crusade_sackb.png",
+   "crop": [
+    0.1,
+    0.25,
+    0.9,
+    0.75
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 537.39,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/04_doge_grave/08.wav",
+   "chapter": "04_doge_grave"
+  },
+  {
+   "type": "shot",
+   "id": "04-09-x",
+   "sid": "04-09-x",
+   "chapter": "04_doge_grave",
+   "para": 9,
+   "start": 550.82,
+   "dur": 10.58,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_crusade_sackb.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 551.42,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/04_doge_grave/09.wav",
+   "chapter": "04_doge_grave"
+  },
+  {
+   "type": "card",
+   "start": 561.4000000000001,
+   "dur": 2.0,
+   "line1": "CHAPTER 5",
+   "line2": "THE LEGENDS",
+   "chapter": "05_legends",
+   "bg": {
+    "id": "05-07-1",
+    "grade": "night",
+    "desc": "t_corridor2",
+    "clip": null,
+    "clip_from": 641.37,
+    "clip_dur": 18.1
+   }
+  },
+  {
+   "type": "voice",
+   "start": 563.0,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/05_legends/00.wav",
+   "chapter": "05_legends"
+  },
+  {
+   "type": "shot",
+   "id": "05-00-x",
+   "sid": "05-00-x",
+   "chapter": "05_legends",
+   "para": 0,
+   "start": 563.0,
+   "dur": 6.82,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_crusade_sackb.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-01-0",
+   "sid": "05-01-0",
+   "chapter": "05_legends",
+   "para": 1,
+   "start": 569.82,
+   "dur": 7.8,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "h_1453_crowd",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_1453_crowd.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 570.42,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/05_legends/01.wav",
+   "chapter": "05_legends"
+  },
+  {
+   "type": "shot",
+   "id": "05-01-1",
+   "sid": "05-01-1",
+   "chapter": "05_legends",
+   "para": 1,
+   "start": 577.62,
+   "dur": 7.89,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_1453_crowd.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-02-0",
+   "sid": "05-02-0",
+   "chapter": "05_legends",
+   "para": 2,
+   "start": 585.51,
+   "dur": 7.23,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "h_doors",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_doors.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_doors.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 586.11,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/05_legends/02.wav",
+   "chapter": "05_legends"
+  },
+  {
+   "type": "shot",
+   "id": "05-03-x",
+   "sid": "05-03-x",
+   "chapter": "05_legends",
+   "para": 3,
+   "start": 592.74,
+   "dur": 8.41,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_doors.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_doors.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 593.34,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/05_legends/03.wav",
+   "chapter": "05_legends"
+  },
+  {
+   "type": "shot",
+   "id": "05-04-1",
+   "sid": "05-04-1",
+   "chapter": "05_legends",
+   "para": 4,
+   "start": 601.15,
+   "dur": 17.19,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_doors.mp4",
+   "crop": [
+    0.3,
+    0.3,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_doors.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 601.75,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/05_legends/04.wav",
+   "chapter": "05_legends"
+  },
+  {
+   "type": "shot",
+   "id": "05-05-x",
+   "sid": "05-05-x",
+   "chapter": "05_legends",
+   "para": 5,
+   "start": 618.34,
+   "dur": 10.93,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_doors.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_doors.mp4",
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 618.94,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/05_legends/05.wav",
+   "chapter": "05_legends"
+  },
+  {
+   "type": "shot",
+   "id": "05-06-x",
+   "sid": "05-06-x",
+   "chapter": "05_legends",
+   "para": 6,
+   "start": 629.27,
+   "dur": 12.1,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/h_doors.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/h_doors.mp4",
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 629.87,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/05_legends/06.wav",
+   "chapter": "05_legends"
+  },
+  {
+   "type": "shot",
+   "id": "05-07-1",
+   "sid": "05-07-1",
+   "chapter": "05_legends",
+   "para": 7,
+   "start": 641.37,
+   "dur": 17.0,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_corridor2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 641.97,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/05_legends/07.wav",
+   "chapter": "05_legends"
+  },
+  {
+   "type": "shot",
+   "id": "05-08-x",
+   "sid": "05-08-x",
+   "chapter": "05_legends",
+   "para": 8,
+   "start": 658.37,
+   "dur": 5.87,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor2.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 658.97,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/05_legends/08.wav",
+   "chapter": "05_legends"
+  },
+  {
+   "type": "card",
+   "start": 664.2400000000001,
+   "dur": 2.0,
+   "line1": "CHAPTER 6",
+   "line2": "THE SULTANS' MOSQUE",
+   "chapter": "06_sultans",
+   "bg": {
+    "id": "06-03-x",
+    "grade": "night",
+    "desc": "",
+    "clip": null,
+    "clip_from": 702.06,
+    "clip_dur": 22.540000000000003
+   }
+  },
+  {
+   "type": "voice",
+   "start": 665.84,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/00.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "shot",
+   "id": "06-00-x",
+   "sid": "06-00-x",
+   "chapter": "06_sultans",
+   "para": 0,
+   "start": 665.84,
+   "dur": 8.12,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor2.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-01-x",
+   "sid": "06-01-x",
+   "chapter": "06_sultans",
+   "para": 1,
+   "start": 673.96,
+   "dur": 15.29,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor2.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 674.56,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/01.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "shot",
+   "id": "06-02-1",
+   "sid": "06-02-1",
+   "chapter": "06_sultans",
+   "para": 2,
+   "start": 689.25,
+   "dur": 12.81,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor2.png",
+   "crop": [
+    0.25,
+    0.3,
+    0.75,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 689.85,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/02.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "shot",
+   "id": "06-03-x",
+   "sid": "06-03-x",
+   "chapter": "06_sultans",
+   "para": 3,
+   "start": 702.06,
+   "dur": 21.44,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor2.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 702.66,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/03.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "shot",
+   "id": "06-04-x",
+   "sid": "06-04-x",
+   "chapter": "06_sultans",
+   "para": 4,
+   "start": 723.5,
+   "dur": 9.69,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor2.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 724.1,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/04.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "shot",
+   "id": "06-05-x",
+   "sid": "06-05-x",
+   "chapter": "06_sultans",
+   "para": 5,
+   "start": 733.19,
+   "dur": 22.69,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor2.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 733.79,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/05.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "shot",
+   "id": "06-06-0",
+   "sid": "06-06-0",
+   "chapter": "06_sultans",
+   "para": 6,
+   "start": 755.88,
+   "dur": 13.78,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor2.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 756.48,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/06.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "shot",
+   "id": "06-07-0",
+   "sid": "06-07-0",
+   "chapter": "06_sultans",
+   "para": 7,
+   "start": 769.66,
+   "dur": 15.74,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "h_plaster",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_plaster.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 770.26,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/07.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "shot",
+   "id": "06-08-0",
+   "sid": "06-08-0",
+   "chapter": "06_sultans",
+   "para": 8,
+   "start": 785.4,
+   "dur": 11.94,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "h_whittemore",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_whittemore.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 786.0,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/08.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "shot",
+   "id": "06-08-1",
+   "sid": "06-08-1",
+   "chapter": "06_sultans",
+   "para": 8,
+   "start": 797.34,
+   "dur": 5.01,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_whittemore.png",
+   "crop": [
+    0.28,
+    0.07,
+    0.82,
+    0.73
+   ],
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-09-x",
+   "sid": "06-09-x",
+   "chapter": "06_sultans",
+   "para": 9,
+   "start": 802.35,
+   "dur": 10.18,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_whittemore.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 802.95,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/09.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "shot",
+   "id": "06-10-1",
+   "sid": "06-10-1",
+   "chapter": "06_sultans",
+   "para": 10,
+   "start": 812.53,
+   "dur": 13.43,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_whittemore.png",
+   "crop": [
+    0.3,
+    0.1,
+    0.75,
+    0.6
+   ],
+   "focus": [
+    0.525,
+    0.35
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 813.13,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/06_sultans/10.wav",
+   "chapter": "06_sultans"
+  },
+  {
+   "type": "card",
+   "start": 825.9600000000002,
+   "dur": 2.0,
+   "line1": "CHAPTER 7",
+   "line2": "SECRETS IN THE WALLS",
+   "chapter": "07_walls",
+   "bg": {
+    "id": "07-03-1",
+    "grade": "warm",
+    "desc": "h_fossati",
+    "clip": null,
+    "clip_from": 868.92,
+    "clip_dur": 23.28
+   }
+  },
+  {
+   "type": "voice",
+   "start": 827.56,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/07_walls/00.wav",
+   "chapter": "07_walls"
+  },
+  {
+   "type": "shot",
+   "id": "07-00-x",
+   "sid": "07-00-x",
+   "chapter": "07_walls",
+   "para": 0,
+   "start": 827.56,
+   "dur": 8.25,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_whittemore.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-01-1",
+   "sid": "07-01-1",
+   "chapter": "07_walls",
+   "para": 1,
+   "start": 835.81,
+   "dur": 13.05,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_whittemore.png",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 836.41,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/07_walls/01.wav",
+   "chapter": "07_walls"
+  },
+  {
+   "type": "shot",
+   "id": "07-02-1",
+   "sid": "07-02-1",
+   "chapter": "07_walls",
+   "para": 2,
+   "start": 848.86,
+   "dur": 20.06,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_whittemore.png",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 849.46,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/07_walls/02.wav",
+   "chapter": "07_walls"
+  },
+  {
+   "type": "shot",
+   "id": "07-03-1",
+   "sid": "07-03-1",
+   "chapter": "07_walls",
+   "para": 3,
+   "start": 868.92,
+   "dur": 22.18,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "h_fossati",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_fossati.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 869.52,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/07_walls/03.wav",
+   "chapter": "07_walls"
+  },
+  {
+   "type": "shot",
+   "id": "07-04-x",
+   "sid": "07-04-x",
+   "chapter": "07_walls",
+   "para": 4,
+   "start": 891.1,
+   "dur": 8.4,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_fossati.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 891.7,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/07_walls/04.wav",
+   "chapter": "07_walls"
+  },
+  {
+   "type": "shot",
+   "id": "07-05-1",
+   "sid": "07-05-1",
+   "chapter": "07_walls",
+   "para": 5,
+   "start": 899.5,
+   "dur": 21.61,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_fossati.png",
+   "crop": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 900.1,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/07_walls/05.wav",
+   "chapter": "07_walls"
+  },
+  {
+   "type": "shot",
+   "id": "07-06-0",
+   "sid": "07-06-0",
+   "chapter": "07_walls",
+   "para": 6,
+   "start": 921.11,
+   "dur": 6.24,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "t_arch2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_arch2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 921.71,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/07_walls/06.wav",
+   "chapter": "07_walls"
+  },
+  {
+   "type": "shot",
+   "id": "07-07-0",
+   "sid": "07-07-0",
+   "chapter": "07_walls",
+   "para": 7,
+   "start": 927.35,
+   "dur": 11.85,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "t_water4",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_water4.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 927.95,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/07_walls/07.wav",
+   "chapter": "07_walls"
+  },
+  {
+   "type": "card",
+   "start": 939.2,
+   "dur": 2.0,
+   "line1": "CHAPTER 8",
+   "line2": "THE FIRST LOOKS BELOW",
+   "chapter": "08_first_looks",
+   "bg": {
+    "id": "08-03-0",
+    "grade": "neutral",
+    "desc": "h_tomb1946",
+    "clip": null,
+    "clip_from": 982.73,
+    "clip_dur": 11.709999999999999
+   }
+  },
+  {
+   "type": "voice",
+   "start": 940.8,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/08_first_looks/00.wav",
+   "chapter": "08_first_looks"
+  },
+  {
+   "type": "shot",
+   "id": "08-00-1",
+   "sid": "08-00-1",
+   "chapter": "08_first_looks",
+   "para": 0,
+   "start": 940.8,
+   "dur": 8.98,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "h_schneider  {crop: 0.0,0.45,1.0,1.0}",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_schneider.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-01-x",
+   "sid": "08-01-x",
+   "chapter": "08_first_looks",
+   "para": 1,
+   "start": 949.78,
+   "dur": 19.24,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_schneider.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 950.38,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/08_first_looks/01.wav",
+   "chapter": "08_first_looks"
+  },
+  {
+   "type": "shot",
+   "id": "08-02-x",
+   "sid": "08-02-x",
+   "chapter": "08_first_looks",
+   "para": 2,
+   "start": 969.02,
+   "dur": 13.71,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_schneider.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 969.62,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/08_first_looks/02.wav",
+   "chapter": "08_first_looks"
+  },
+  {
+   "type": "shot",
+   "id": "08-03-0",
+   "sid": "08-03-0",
+   "chapter": "08_first_looks",
+   "para": 3,
+   "start": 982.73,
+   "dur": 10.61,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "h_tomb1946",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_tomb1946.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 983.33,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/08_first_looks/03.wav",
+   "chapter": "08_first_looks"
+  },
+  {
+   "type": "shot",
+   "id": "08-04-0",
+   "sid": "08-04-0",
+   "chapter": "08_first_looks",
+   "para": 4,
+   "start": 993.34,
+   "dur": 19.51,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_tomb1946.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 993.94,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/08_first_looks/04.wav",
+   "chapter": "08_first_looks"
+  },
+  {
+   "type": "shot",
+   "id": "08-05-x",
+   "sid": "08-05-x",
+   "chapter": "08_first_looks",
+   "para": 5,
+   "start": 1012.85,
+   "dur": 10.51,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_tomb1946.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1013.45,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/08_first_looks/05.wav",
+   "chapter": "08_first_looks"
+  },
+  {
+   "type": "shot",
+   "id": "08-06-0",
+   "sid": "08-06-0",
+   "chapter": "08_first_looks",
+   "para": 6,
+   "start": 1023.36,
+   "dur": 13.84,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "h_diver",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_diver.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1023.96,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/08_first_looks/06.wav",
+   "chapter": "08_first_looks"
+  },
+  {
+   "type": "shot",
+   "id": "08-07-0",
+   "sid": "08-07-0",
+   "chapter": "08_first_looks",
+   "para": 7,
+   "start": 1037.2,
+   "dur": 9.16,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_diver.png",
+   "crop": [
+    0.23,
+    0.23,
+    0.77,
+    0.77
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1037.8,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/08_first_looks/07.wav",
+   "chapter": "08_first_looks"
+  },
+  {
+   "type": "card",
+   "start": 1046.3600000000001,
+   "dur": 2.0,
+   "line1": "CHAPTER 9",
+   "line2": "THE RESTORATION",
+   "chapter": "09_restoration",
+   "bg": {
+    "id": "09-04-x",
+    "grade": "neutral",
+    "desc": "",
+    "clip": null,
+    "clip_from": 1086.43,
+    "clip_dur": 14.41
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1047.96,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/09_restoration/00.wav",
+   "chapter": "09_restoration"
+  },
+  {
+   "type": "shot",
+   "id": "09-00-x",
+   "sid": "09-00-x",
+   "chapter": "09_restoration",
+   "para": 0,
+   "start": 1047.96,
+   "dur": 7.34,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_diver.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-01-1",
+   "sid": "09-01-1",
+   "chapter": "09_restoration",
+   "para": 1,
+   "start": 1055.3,
+   "dur": 14.12,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_diver.png",
+   "crop": [
+    0.25,
+    0.1,
+    0.75,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1055.9,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/09_restoration/01.wav",
+   "chapter": "09_restoration"
+  },
+  {
+   "type": "shot",
+   "id": "09-02-1",
+   "sid": "09-02-1",
+   "chapter": "09_restoration",
+   "para": 2,
+   "start": 1069.42,
+   "dur": 10.22,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "t_cellar2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_cellar2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1070.02,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/09_restoration/02.wav",
+   "chapter": "09_restoration"
+  },
+  {
+   "type": "shot",
+   "id": "09-03-0",
+   "sid": "09-03-0",
+   "chapter": "09_restoration",
+   "para": 3,
+   "start": 1079.64,
+   "dur": 6.79,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_cellar2.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1080.24,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/09_restoration/03.wav",
+   "chapter": "09_restoration"
+  },
+  {
+   "type": "shot",
+   "id": "09-04-x",
+   "sid": "09-04-x",
+   "chapter": "09_restoration",
+   "para": 4,
+   "start": 1086.43,
+   "dur": 13.31,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_cellar2.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1087.03,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/09_restoration/04.wav",
+   "chapter": "09_restoration"
+  },
+  {
+   "type": "shot",
+   "id": "09-05-0",
+   "sid": "09-05-0",
+   "chapter": "09_restoration",
+   "para": 5,
+   "start": 1099.74,
+   "dur": 3.86,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "t_dark3",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_dark3.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1100.34,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/09_restoration/05.wav",
+   "chapter": "09_restoration"
+  },
+  {
+   "type": "card",
+   "start": 1103.5999999999997,
+   "dur": 2.0,
+   "line1": "CHAPTER 10",
+   "line2": "THREE THOUSAND TONS OF MUD",
+   "chapter": "10_mud",
+   "bg": {
+    "id": "10-04-0",
+    "grade": "night",
+    "desc": "t_long",
+    "clip": null,
+    "clip_from": 1143.29,
+    "clip_dur": 8.25
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1105.2,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/10_mud/00.wav",
+   "chapter": "10_mud"
+  },
+  {
+   "type": "shot",
+   "id": "10-00-0",
+   "sid": "10-00-0",
+   "chapter": "10_mud",
+   "para": 0,
+   "start": 1105.2,
+   "dur": 5.46,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_mud2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mud2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-00-1",
+   "sid": "10-00-1",
+   "chapter": "10_mud",
+   "para": 0,
+   "start": 1110.66,
+   "dur": 3.08,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mud2.png",
+   "crop": [
+    0.2,
+    0.3,
+    0.75,
+    0.9
+   ],
+   "focus": [
+    0.475,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-01-0",
+   "sid": "10-01-0",
+   "chapter": "10_mud",
+   "para": 1,
+   "start": 1113.74,
+   "dur": 10.9,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_mud3",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mud3.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1114.34,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/10_mud/01.wav",
+   "chapter": "10_mud"
+  },
+  {
+   "type": "shot",
+   "id": "10-02-x",
+   "sid": "10-02-x",
+   "chapter": "10_mud",
+   "para": 2,
+   "start": 1124.64,
+   "dur": 6.08,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mud3.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1125.24,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/10_mud/02.wav",
+   "chapter": "10_mud"
+  },
+  {
+   "type": "shot",
+   "id": "10-03-x",
+   "sid": "10-03-x",
+   "chapter": "10_mud",
+   "para": 3,
+   "start": 1130.72,
+   "dur": 12.57,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mud3.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1131.32,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/10_mud/03.wav",
+   "chapter": "10_mud"
+  },
+  {
+   "type": "shot",
+   "id": "10-04-0",
+   "sid": "10-04-0",
+   "chapter": "10_mud",
+   "para": 4,
+   "start": 1143.29,
+   "dur": 7.15,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_long",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_long.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1143.89,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/10_mud/04.wav",
+   "chapter": "10_mud"
+  },
+  {
+   "type": "shot",
+   "id": "10-05-0",
+   "sid": "10-05-0",
+   "chapter": "10_mud",
+   "para": 5,
+   "start": 1150.44,
+   "dur": 8.18,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_corridor5",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor5.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1151.04,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/10_mud/05.wav",
+   "chapter": "10_mud"
+  },
+  {
+   "type": "shot",
+   "id": "10-06-0",
+   "sid": "10-06-0",
+   "chapter": "10_mud",
+   "para": 6,
+   "start": 1158.62,
+   "dur": 13.38,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_survey3",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_survey3.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1159.22,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/10_mud/06.wav",
+   "chapter": "10_mud"
+  },
+  {
+   "type": "shot",
+   "id": "10-06-1",
+   "sid": "10-06-1",
+   "chapter": "10_mud",
+   "para": 6,
+   "start": 1172.0,
+   "dur": 5.16,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_dark",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_dark.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-07-0",
+   "sid": "10-07-0",
+   "chapter": "10_mud",
+   "para": 7,
+   "start": 1177.16,
+   "dur": 4.8,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_dark.png",
+   "crop": [
+    0.23,
+    0.23,
+    0.77,
+    0.77
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1177.76,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/10_mud/07.wav",
+   "chapter": "10_mud"
+  },
+  {
+   "type": "card",
+   "start": 1181.9599999999996,
+   "dur": 2.0,
+   "line1": "CHAPTER 11",
+   "line2": "THE WATER BENEATH THE CHURCH",
+   "chapter": "11_water_beneath",
+   "bg": {
+    "id": "11-05-x",
+    "grade": "night",
+    "desc": "",
+    "clip": null,
+    "clip_from": 1238.28,
+    "clip_dur": 11.209999999999999
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1183.56,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/11_water_beneath/00.wav",
+   "chapter": "11_water_beneath"
+  },
+  {
+   "type": "shot",
+   "id": "11-00-0",
+   "sid": "11-00-0",
+   "chapter": "11_water_beneath",
+   "para": 0,
+   "start": 1183.56,
+   "dur": 3.2,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_water_s",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_water_s.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-01-1",
+   "sid": "11-01-1",
+   "chapter": "11_water_beneath",
+   "para": 1,
+   "start": 1186.76,
+   "dur": 18.06,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_sloped2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_sloped2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1187.36,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/11_water_beneath/01.wav",
+   "chapter": "11_water_beneath"
+  },
+  {
+   "type": "shot",
+   "id": "11-02-0",
+   "sid": "11-02-0",
+   "chapter": "11_water_beneath",
+   "para": 2,
+   "start": 1204.82,
+   "dur": 4.49,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_drain",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_drain.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1205.42,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/11_water_beneath/02.wav",
+   "chapter": "11_water_beneath"
+  },
+  {
+   "type": "shot",
+   "id": "11-03-0",
+   "sid": "11-03-0",
+   "chapter": "11_water_beneath",
+   "para": 3,
+   "start": 1209.31,
+   "dur": 11.29,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_mortar",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mortar.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1209.91,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/11_water_beneath/03.wav",
+   "chapter": "11_water_beneath"
+  },
+  {
+   "type": "shot",
+   "id": "11-03-1",
+   "sid": "11-03-1",
+   "chapter": "11_water_beneath",
+   "para": 3,
+   "start": 1220.6,
+   "dur": 3.57,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mortar.png",
+   "crop": [
+    0.28,
+    0.28,
+    0.82,
+    0.82
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-04-1",
+   "sid": "11-04-1",
+   "chapter": "11_water_beneath",
+   "para": 4,
+   "start": 1224.17,
+   "dur": 14.11,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mortar.png",
+   "crop": [
+    0.3,
+    0.5,
+    0.8,
+    1.0
+   ],
+   "focus": [
+    0.55,
+    0.75
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1224.77,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/11_water_beneath/04.wav",
+   "chapter": "11_water_beneath"
+  },
+  {
+   "type": "shot",
+   "id": "11-05-x",
+   "sid": "11-05-x",
+   "chapter": "11_water_beneath",
+   "para": 5,
+   "start": 1238.28,
+   "dur": 10.11,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mortar.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1238.88,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/11_water_beneath/05.wav",
+   "chapter": "11_water_beneath"
+  },
+  {
+   "type": "shot",
+   "id": "11-06-1",
+   "sid": "11-06-1",
+   "chapter": "11_water_beneath",
+   "para": 6,
+   "start": 1248.39,
+   "dur": 16.25,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_mortar.png",
+   "crop": [
+    0.3,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1248.99,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/11_water_beneath/06.wav",
+   "chapter": "11_water_beneath"
+  },
+  {
+   "type": "card",
+   "start": 1264.6399999999992,
+   "dur": 2.0,
+   "line1": "CHAPTER 12",
+   "line2": "OLDER THAN THE CHURCH",
+   "chapter": "12_older",
+   "bg": {
+    "id": "12-05-0",
+    "grade": "warm",
+    "desc": "t_vault",
+    "clip": null,
+    "clip_from": 1308.04,
+    "clip_dur": 10.5
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1266.24,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/12_older/00.wav",
+   "chapter": "12_older"
+  },
+  {
+   "type": "shot",
+   "id": "12-00-0",
+   "sid": "12-00-0",
+   "chapter": "12_older",
+   "para": 0,
+   "start": 1266.24,
+   "dur": 4.29,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "t_deep",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_deep.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-01-0",
+   "sid": "12-01-0",
+   "chapter": "12_older",
+   "para": 1,
+   "start": 1270.53,
+   "dur": 6.48,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_deep.png",
+   "crop": [
+    0.23,
+    0.25,
+    0.77,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.625
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1271.13,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/12_older/01.wav",
+   "chapter": "12_older"
+  },
+  {
+   "type": "shot",
+   "id": "12-02-0",
+   "sid": "12-02-0",
+   "chapter": "12_older",
+   "para": 2,
+   "start": 1277.01,
+   "dur": 12.0,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_deep.png",
+   "crop": [
+    0.08,
+    0.08,
+    0.62,
+    0.62
+   ],
+   "focus": [
+    0.35,
+    0.35
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1277.61,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/12_older/02.wav",
+   "chapter": "12_older"
+  },
+  {
+   "type": "shot",
+   "id": "12-03-0",
+   "sid": "12-03-0",
+   "chapter": "12_older",
+   "para": 3,
+   "start": 1289.01,
+   "dur": 4.639,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "h_roman_street",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_roman_street.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1289.61,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/12_older/03.wav",
+   "chapter": "12_older"
+  },
+  {
+   "type": "shot",
+   "id": "12-03-1",
+   "sid": "12-03-1",
+   "chapter": "12_older",
+   "para": 3,
+   "start": 1293.649,
+   "dur": 6.391,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_roman_street.png",
+   "crop": [
+    0.23,
+    0.43,
+    0.77,
+    0.97
+   ],
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-04-0",
+   "sid": "12-04-0",
+   "chapter": "12_older",
+   "para": 4,
+   "start": 1300.04,
+   "dur": 8.0,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_roman_street.png",
+   "crop": [
+    0.08,
+    0.37,
+    0.62,
+    0.98
+   ],
+   "focus": [
+    0.35,
+    0.675
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1300.64,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/12_older/04.wav",
+   "chapter": "12_older"
+  },
+  {
+   "type": "shot",
+   "id": "12-05-0",
+   "sid": "12-05-0",
+   "chapter": "12_older",
+   "para": 5,
+   "start": 1308.04,
+   "dur": 9.4,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "t_vault",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_vault.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1308.64,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/12_older/05.wav",
+   "chapter": "12_older"
+  },
+  {
+   "type": "shot",
+   "id": "12-05-1",
+   "sid": "12-05-1",
+   "chapter": "12_older",
+   "para": 5,
+   "start": 1317.44,
+   "dur": 6.55,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_vault.png",
+   "crop": [
+    0.2,
+    0.4,
+    0.8,
+    0.95
+   ],
+   "focus": [
+    0.5,
+    0.675
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-06-0",
+   "sid": "12-06-0",
+   "chapter": "12_older",
+   "para": 6,
+   "start": 1323.99,
+   "dur": 5.81,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_vault.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1324.59,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/12_older/06.wav",
+   "chapter": "12_older"
+  },
+  {
+   "type": "card",
+   "start": 1329.799999999999,
+   "dur": 2.0,
+   "line1": "CHAPTER 13",
+   "line2": "THE TOMB UNDER THE GARDEN",
+   "chapter": "13_tomb",
+   "bg": {
+    "id": "13-05-1",
+    "grade": "night",
+    "desc": "h_byzantium_tomb",
+    "clip": null,
+    "clip_from": 1380.5,
+    "clip_dur": 13.620000000000001
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1331.4,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/13_tomb/00.wav",
+   "chapter": "13_tomb"
+  },
+  {
+   "type": "shot",
+   "id": "13-00-0",
+   "sid": "13-00-0",
+   "chapter": "13_tomb",
+   "para": 0,
+   "start": 1331.4,
+   "dur": 5.64,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_hyp2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_hyp2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-01-1",
+   "sid": "13-01-1",
+   "chapter": "13_tomb",
+   "para": 1,
+   "start": 1337.04,
+   "dur": 15.49,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_hyp3",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_hyp3.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1337.64,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/13_tomb/01.wav",
+   "chapter": "13_tomb"
+  },
+  {
+   "type": "shot",
+   "id": "13-02-0",
+   "sid": "13-02-0",
+   "chapter": "13_tomb",
+   "para": 2,
+   "start": 1352.53,
+   "dur": 7.08,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_hyp4",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_hyp4.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1353.13,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/13_tomb/02.wav",
+   "chapter": "13_tomb"
+  },
+  {
+   "type": "shot",
+   "id": "13-03-0",
+   "sid": "13-03-0",
+   "chapter": "13_tomb",
+   "para": 3,
+   "start": 1359.61,
+   "dur": 10.44,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_dig_floor",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_dig_floor.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1360.21,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/13_tomb/03.wav",
+   "chapter": "13_tomb"
+  },
+  {
+   "type": "shot",
+   "id": "13-04-0",
+   "sid": "13-04-0",
+   "chapter": "13_tomb",
+   "para": 4,
+   "start": 1370.05,
+   "dur": 5.24,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_dig_floor.png",
+   "crop": [
+    0.2,
+    0.4,
+    0.8,
+    0.95
+   ],
+   "focus": [
+    0.5,
+    0.675
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1370.65,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/13_tomb/04.wav",
+   "chapter": "13_tomb"
+  },
+  {
+   "type": "shot",
+   "id": "13-05-0",
+   "sid": "13-05-0",
+   "chapter": "13_tomb",
+   "para": 5,
+   "start": 1375.29,
+   "dur": 5.21,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_dig_floor.png",
+   "crop": [
+    0.23,
+    0.23,
+    0.77,
+    0.77
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1375.89,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/13_tomb/05.wav",
+   "chapter": "13_tomb"
+  },
+  {
+   "type": "shot",
+   "id": "13-05-1",
+   "sid": "13-05-1",
+   "chapter": "13_tomb",
+   "para": 5,
+   "start": 1380.5,
+   "dur": 12.22,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "h_byzantium_tomb",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/h_byzantium_tomb.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 1392.7199999999991,
+   "dur": 2.0,
+   "line1": "CHAPTER 14",
+   "line2": "STRUCTURE SIX",
+   "chapter": "14_structure_six",
+   "bg": {
+    "id": "14-03-2",
+    "grade": "night",
+    "desc": "t_s6b",
+    "clip": null,
+    "clip_from": 1428.02,
+    "clip_dur": 7.359999999999999
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1394.32,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/14_structure_six/00.wav",
+   "chapter": "14_structure_six"
+  },
+  {
+   "type": "shot",
+   "id": "14-00-0",
+   "sid": "14-00-0",
+   "chapter": "14_structure_six",
+   "para": 0,
+   "start": 1394.32,
+   "dur": 7.87,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_surveyb",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_surveyb.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "14-01-0",
+   "sid": "14-01-0",
+   "chapter": "14_structure_six",
+   "para": 1,
+   "start": 1402.19,
+   "dur": 4.03,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_structure6b",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_structure6b.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1402.79,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/14_structure_six/01.wav",
+   "chapter": "14_structure_six"
+  },
+  {
+   "type": "shot",
+   "id": "14-02-0",
+   "sid": "14-02-0",
+   "chapter": "14_structure_six",
+   "para": 2,
+   "start": 1406.22,
+   "dur": 6.43,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_structure6b.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1406.82,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/14_structure_six/02.wav",
+   "chapter": "14_structure_six"
+  },
+  {
+   "type": "shot",
+   "id": "14-03-0",
+   "sid": "14-03-0",
+   "chapter": "14_structure_six",
+   "para": 3,
+   "start": 1412.65,
+   "dur": 12.39,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_s6c",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_s6c.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1413.25,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/14_structure_six/03.wav",
+   "chapter": "14_structure_six"
+  },
+  {
+   "type": "shot",
+   "id": "14-03-1",
+   "sid": "14-03-1",
+   "chapter": "14_structure_six",
+   "para": 3,
+   "start": 1425.04,
+   "dur": 2.98,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_s6c.png",
+   "crop": [
+    0.28,
+    0.09,
+    0.82,
+    0.91
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "14-03-2",
+   "sid": "14-03-2",
+   "chapter": "14_structure_six",
+   "para": 3,
+   "start": 1428.02,
+   "dur": 6.56,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_s6b",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_s6b.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "14-04-0",
+   "sid": "14-04-0",
+   "chapter": "14_structure_six",
+   "para": 4,
+   "start": 1434.58,
+   "dur": 11.43,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_s6d",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_s6d.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1435.18,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/14_structure_six/04.wav",
+   "chapter": "14_structure_six"
+  },
+  {
+   "type": "shot",
+   "id": "14-05-0",
+   "sid": "14-05-0",
+   "chapter": "14_structure_six",
+   "para": 5,
+   "start": 1446.01,
+   "dur": 10.21,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_s6d.png",
+   "crop": [
+    0.28,
+    0.17,
+    0.82,
+    0.83
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1446.61,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/14_structure_six/05.wav",
+   "chapter": "14_structure_six"
+  },
+  {
+   "type": "shot",
+   "id": "14-06-0",
+   "sid": "14-06-0",
+   "chapter": "14_structure_six",
+   "para": 6,
+   "start": 1456.22,
+   "dur": 11.66,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_s6d.png",
+   "crop": [
+    0.23,
+    0.23,
+    0.77,
+    0.77
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1456.82,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/14_structure_six/06.wav",
+   "chapter": "14_structure_six"
+  },
+  {
+   "type": "card",
+   "start": 1467.8799999999992,
+   "dur": 2.0,
+   "line1": "CHAPTER 15",
+   "line2": "WHAT THE TUNNELS ARE, AND WHAT THEY ARE NOT",
+   "chapter": "15_what_they_are",
+   "bg": {
+    "id": "15-04-0",
+    "grade": "neutral",
+    "desc": "t_lights3",
+    "clip": null,
+    "clip_from": 1514.33,
+    "clip_dur": 9.799999999999999
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1469.48,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/15_what_they_are/00.wav",
+   "chapter": "15_what_they_are"
+  },
+  {
+   "type": "shot",
+   "id": "15-00-x",
+   "sid": "15-00-x",
+   "chapter": "15_what_they_are",
+   "para": 0,
+   "start": 1469.48,
+   "dur": 3.18,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_s6d.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "15-01-0",
+   "sid": "15-01-0",
+   "chapter": "15_what_they_are",
+   "para": 1,
+   "start": 1472.66,
+   "dur": 11.02,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_s6d.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1473.26,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/15_what_they_are/01.wav",
+   "chapter": "15_what_they_are"
+  },
+  {
+   "type": "shot",
+   "id": "15-02-1",
+   "sid": "15-02-1",
+   "chapter": "15_what_they_are",
+   "para": 2,
+   "start": 1483.68,
+   "dur": 10.58,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_s6d.png",
+   "crop": [
+    0.3,
+    0.3,
+    0.7,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1484.28,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/15_what_they_are/02.wav",
+   "chapter": "15_what_they_are"
+  },
+  {
+   "type": "shot",
+   "id": "15-03-0",
+   "sid": "15-03-0",
+   "chapter": "15_what_they_are",
+   "para": 3,
+   "start": 1494.26,
+   "dur": 13.6,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "t_corridor_end",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor_end.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1494.86,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/15_what_they_are/03.wav",
+   "chapter": "15_what_they_are"
+  },
+  {
+   "type": "shot",
+   "id": "15-03-1",
+   "sid": "15-03-1",
+   "chapter": "15_what_they_are",
+   "para": 3,
+   "start": 1507.86,
+   "dur": 6.47,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_corridor_end.png",
+   "crop": [
+    0.2,
+    0.5,
+    0.8,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "15-04-0",
+   "sid": "15-04-0",
+   "chapter": "15_what_they_are",
+   "para": 4,
+   "start": 1514.33,
+   "dur": 8.7,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "t_lights3",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_lights3.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1514.93,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/15_what_they_are/04.wav",
+   "chapter": "15_what_they_are"
+  },
+  {
+   "type": "shot",
+   "id": "15-05-1",
+   "sid": "15-05-1",
+   "chapter": "15_what_they_are",
+   "para": 5,
+   "start": 1523.03,
+   "dur": 15.61,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_lights3.png",
+   "crop": [
+    0.3,
+    0.2,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.55,
+    0.44999999999999996
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1523.63,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/15_what_they_are/05.wav",
+   "chapter": "15_what_they_are"
+  },
+  {
+   "type": "card",
+   "start": 1538.639999999999,
+   "dur": 2.0,
+   "line1": "CHAPTER 16",
+   "line2": "THE WORLD BENEATH",
+   "chapter": "16_ending",
+   "bg": {
+    "id": "16-00-x",
+    "grade": "neutral",
+    "desc": "",
+    "clip": null,
+    "clip_from": 1540.24,
+    "clip_dur": 6.96
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1540.24,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/16_ending/00.wav",
+   "chapter": "16_ending"
+  },
+  {
+   "type": "shot",
+   "id": "16-00-x",
+   "sid": "16-00-x",
+   "chapter": "16_ending",
+   "para": 0,
+   "start": 1540.24,
+   "dur": 5.96,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_lights3.png",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "16-01-2",
+   "sid": "16-01-2",
+   "chapter": "16_ending",
+   "para": 1,
+   "start": 1546.2,
+   "dur": 9.19,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/gen/t_lights3.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1546.8,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/16_ending/01.wav",
+   "chapter": "16_ending"
+  },
+  {
+   "type": "shot",
+   "id": "16-02-0",
+   "sid": "16-02-0",
+   "chapter": "16_ending",
+   "para": 2,
+   "start": 1555.39,
+   "dur": 10.89,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "t_water",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/t_water.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/t_water.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1555.99,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/16_ending/02.wav",
+   "chapter": "16_ending"
+  },
+  {
+   "type": "shot",
+   "id": "16-03-0",
+   "sid": "16-03-0",
+   "chapter": "16_ending",
+   "para": 3,
+   "start": 1566.28,
+   "dur": 7.11,
+   "kind": "footage",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/t_water.mp4",
+   "crop": [
+    0.3,
+    0.3,
+    0.75,
+    0.75
+   ],
+   "focus": [
+    0.525,
+    0.525
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/t_water.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1566.88,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/16_ending/03.wav",
+   "chapter": "16_ending"
+  },
+  {
+   "type": "shot",
+   "id": "16-03-1",
+   "sid": "16-03-1",
+   "chapter": "16_ending",
+   "para": 3,
+   "start": 1573.39,
+   "dur": 3.03,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "t_lights",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/t_lights.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/t_lights.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "16-04-x",
+   "sid": "16-04-x",
+   "chapter": "16_ending",
+   "para": 4,
+   "start": 1576.42,
+   "dur": 5.38,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/hagia_sophia/build/motion/t_lights.mp4",
+   "crop": [
+    0.09999999999999998,
+    0.04999999999999999,
+    0.9,
+    0.8500000000000001
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/hagia_sophia/build/motion/t_lights.mp4",
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1577.02,
+   "wav": "/home/user/Emilio/production/hagia_sophia/build/narration/16_ending/04.wav",
+   "chapter": "16_ending"
+  }
+ ],
+ "engine": 2
+}
