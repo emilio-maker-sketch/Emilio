@@ -1361,18 +1361,24 @@
    "chapter": "01_last_campaign",
    "para": 12,
    "start": 239.925,
-   "dur": 12.888,
-   "kind": "still",
-   "size": "WS",
+   "dur": 5.409,
+   "kind": "detail",
+   "size": "CU",
    "grade": "gold",
-   "desc": "n_ravens",
+   "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_ravens.png",
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_babylon_ruins.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
    "focus": [
     0.5,
-    0.45
+    0.5
    ],
-   "move": "explore",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -1386,6 +1392,34 @@
    "start": 240.525,
    "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/12.wav",
    "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-12-1",
+   "sid": "01-12-1",
+   "chapter": "01_last_campaign",
+   "para": 12,
+   "start": 245.334,
+   "dur": 7.479,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "v_ravens",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_ravens.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_ravens.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
   },
   {
    "type": "shot",
@@ -3654,16 +3688,22 @@
    "chapter": "05_poison_story",
    "para": 6,
    "start": 694.427,
-   "dur": 9.029,
-   "kind": "still",
-   "size": "WS",
+   "dur": 5.099,
+   "kind": "detail",
+   "size": "CU",
    "grade": "warm",
-   "desc": "n_poison_handover",
+   "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_poison_handover.png",
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_antipater_letter.png",
+   "crop": [
+    0.28,
+    0.28,
+    0.82,
+    0.82
+   ],
    "focus": [
-    0.5,
-    0.45
+    0.55,
+    0.55
    ],
    "move": "track",
    "tr": [
@@ -3686,23 +3726,45 @@
    "sid": "05-06-1",
    "chapter": "05_poison_story",
    "para": 6,
+   "start": 699.526,
+   "dur": 3.93,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "v_handover",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_handover.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_handover.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-06-2",
+   "sid": "05-06-2",
+   "chapter": "05_poison_story",
+   "para": 6,
    "start": 703.456,
    "dur": 5.999,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "still",
+   "size": "WS",
    "grade": "warm",
-   "desc": "closer view",
+   "desc": "n_poison_handover",
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_death/build/gen/n_poison_handover.png",
-   "crop": [
-    0.3,
-    0.2,
-    0.9,
-    0.8
-   ],
    "focus": [
-    0.6,
-    0.5
+    0.5,
+    0.45
    ],
    "move": "dolly_in",
    "tr": [
@@ -3720,16 +3782,22 @@
    "chapter": "05_poison_story",
    "para": 7,
    "start": 709.455,
-   "dur": 10.421,
-   "kind": "still",
-   "size": "WS",
+   "dur": 4.003,
+   "kind": "detail",
+   "size": "CU",
    "grade": "warm",
-   "desc": "n_styx",
+   "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_styx.png",
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_poison_handover.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
    "focus": [
     0.5,
-    0.45
+    0.5
    ],
    "move": "dolly_in",
    "tr": [
@@ -3752,25 +3820,47 @@
    "sid": "05-07-1",
    "chapter": "05_poison_story",
    "para": 7,
-   "start": 719.876,
-   "dur": 5.662,
-   "kind": "detail",
-   "size": "CU",
+   "start": 713.458,
+   "dur": 6.418,
+   "kind": "footage",
+   "size": "WS",
    "grade": "warm",
-   "desc": "closer view",
+   "desc": "v_styx",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_styx.png",
-   "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
-   ],
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_styx.mp4",
    "focus": [
     0.5,
-    0.5
+    0.45
    ],
-   "move": "arc",
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_styx.mp4",
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-07-2",
+   "sid": "05-07-2",
+   "chapter": "05_poison_story",
+   "para": 7,
+   "start": 719.876,
+   "dur": 5.662,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_styx",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_styx.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -3781,8 +3871,8 @@
   },
   {
    "type": "shot",
-   "id": "05-07-2",
-   "sid": "05-07-2",
+   "id": "05-07-3",
+   "sid": "05-07-3",
    "chapter": "05_poison_story",
    "para": 7,
    "start": 725.538,
@@ -3803,7 +3893,7 @@
     0.55,
     0.65
    ],
-   "move": "dolly_in",
+   "move": "arc",
    "tr": [
     "cut",
     0.0
@@ -4143,15 +4233,21 @@
    "para": 14,
    "start": 793.837,
    "dur": 10.184,
-   "kind": "still",
-   "size": "WS",
+   "kind": "detail",
+   "size": "CU",
    "grade": "warm",
-   "desc": "n_cupbearers",
+   "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cupbearers.png",
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_victory_coin.jpg",
+   "crop": [
+    0.19,
+    0.19,
+    0.91,
+    0.91
+   ],
    "focus": [
-    0.5,
-    0.45
+    0.55,
+    0.55
    ],
    "move": "track",
    "tr": [
@@ -4176,27 +4272,22 @@
    "para": 14,
    "start": 804.021,
    "dur": 6.024,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "footage",
+   "size": "WS",
    "grade": "warm",
-   "desc": "closer view",
+   "desc": "v_cupbearers",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cupbearers.png",
-   "crop": [
-    0.08,
-    0.17,
-    0.62,
-    0.83
-   ],
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_cupbearers.mp4",
    "focus": [
-    0.35,
-    0.5
+    0.5,
+    0.45
    ],
-   "move": "dolly_in",
+   "move": "footage",
    "tr": [
     "cut",
     0.0
    ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_cupbearers.mp4",
    "tone": "explain",
    "anchored": true,
    "lb": 0
@@ -4209,23 +4300,17 @@
    "para": 14,
    "start": 810.045,
    "dur": 10.419,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "still",
+   "size": "WS",
    "grade": "warm",
-   "desc": "closer view",
+   "desc": "n_cupbearers",
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cupbearers.png",
-   "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
-   ],
    "focus": [
     0.5,
-    0.5
+    0.45
    ],
-   "move": "arc",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -6286,21 +6371,22 @@
    "para": 2,
    "start": 1236.093,
    "dur": 5.984,
-   "kind": "still",
+   "kind": "footage",
    "size": "WS",
    "grade": "night",
-   "desc": "n_embalmers2",
+   "desc": "v_embalmers",
    "beat": 0,
-   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_embalmers2.png",
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_embalmers.mp4",
    "focus": [
     0.5,
     0.45
    ],
-   "move": "track",
+   "move": "footage",
    "tr": [
     "cut",
     0.0
    ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_embalmers.mp4",
    "tone": "discovery",
    "anchored": false,
    "lb": 0
@@ -6319,23 +6405,17 @@
    "para": 2,
    "start": 1242.077,
    "dur": 10.288,
-   "kind": "detail",
-   "size": "CU",
+   "kind": "still",
+   "size": "WS",
    "grade": "night",
-   "desc": "closer view",
+   "desc": "n_embalmers2",
    "beat": 0,
    "src": "/home/user/Emilio/production/alexander_death/build/gen/n_embalmers2.png",
-   "crop": [
-    0.2,
-    0.2,
-    0.8,
-    0.8
-   ],
    "focus": [
     0.5,
-    0.5
+    0.45
    ],
-   "move": "reveal",
+   "move": "dolly_in",
    "tr": [
     "cut",
     0.0
@@ -7442,7 +7522,35 @@
    "chapter": "11_ending",
    "para": 3,
    "start": 1494.686,
-   "dur": 8.333,
+   "dur": 1.6,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "v_escort",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_escort.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_escort.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-03-2",
+   "sid": "11-03-2",
+   "chapter": "11_ending",
+   "para": 3,
+   "start": 1496.286,
+   "dur": 6.733,
    "kind": "still",
    "size": "WS",
    "grade": "gold",

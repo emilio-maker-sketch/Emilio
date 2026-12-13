@@ -1,6 +1,6 @@
 # Scene-by-scene QC report
 
-Runtime 25.3 min · 214 shots · 166/214 cuts on a sentence boundary · 0 shots failing
+Runtime 25.3 min · 218 shots · 168/218 cuts on a sentence boundary · 0 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
@@ -44,7 +44,8 @@ Runtime 25.3 min · 214 shots · 166/214 cuts on a sentence boundary · 0 shots 
 | 03:41–03:45 | 01-10-1 | Embassies arrived from all over the known world, from Greece, from Lib | detail: closer view | pass | pass | pass | pass | Approved |
 | 03:45–03:56 | 01-11-0 | But Babylon also brought bad omens. | photo: ref_babylon_ruins | pass | pass | pass | pass | Approved |
 | 03:56–03:59 | 01-11-1 | He went in anyway. | detail: closer view | pass | pass | pass | pass | Approved |
-| 03:59–04:12 | 01-12-0 | And Plutarch records one more strange sign. | still: n_ravens | pass | pass | pass | pass | Approved |
+| 03:59–04:05 | 01-12-0 | And Plutarch records one more strange sign. | detail: closer view | pass | pass | pass | pass | Approved |
+| 04:05–04:12 | 01-12-1 | Near the walls of Babylon, ravens were seen fighting each other in the | footage: v_ravens | pass | pass | pass | pass | Approved |
 | 04:12–04:21 | 01-13-0 | Around him, his empire was full of tension. | photo: ref_alex_mosaic2 | pass | pass | pass | pass | Approved |
 | 04:21–04:25 | 01-13-1 | Some of the Macedonians resented his Persian clothes, his Persian cour | detail: closer view | pass | pass | pass | pass | Approved |
 | 04:25–04:33 | 01-14-0 | And far away in Macedonia, one powerful old man had good reason to fea | still: n_messenger | pass | pass | pass | pass | Approved |
@@ -109,11 +110,13 @@ Runtime 25.3 min · 214 shots · 166/214 cuts on a sentence boundary · 0 shots 
 | 11:16–11:20 | 05-04-0 | From then on, the accusation spread. | detail: closer view | pass | pass | pass | pass | Approved |
 | 11:20–11:29 | 05-05-0 | Was Olympias telling the truth? | still: n_antipater_letter | pass | pass | pass | pass | Approved |
 | 11:29–11:34 | 05-05-1 | Or was this the revenge of a mother who had hated Antipater's family f | detail: closer view | pass | pass | pass | pass | Approved |
-| 11:34–11:43 | 05-06-0 | The story went like this. | still: n_poison_handover | pass | pass | pass | pass | Approved |
-| 11:43–11:49 | 05-06-1 | His other son, Iolaus, the cupbearer, put it in the king's wine. | detail: closer view | pass | pass | pass | pass | Approved |
-| 11:49–11:59 | 05-07-0 | And the poison itself was the stuff of legend. | still: n_styx | pass | pass | pass | pass | Approved |
-| 11:59–12:05 | 05-07-1 | It was said to be water from the river Styx at Nonacris in Greece, the | detail: closer view | pass | pass | pass | pass | Approved |
-| 12:05–12:10 | 05-07-2 | It could only be carried, the story said, in the hoof of a mule. | detail: closer view | pass | pass | pass | pass | Approved |
+| 11:34–11:39 | 05-06-0 | The story went like this. | detail: closer view | pass | pass | pass | pass | Approved |
+| 11:39–11:43 | 05-06-1 | Antipater, about to lose his power, sent the poison to Babylon with hi | footage: v_handover | pass | pass | pass | pass | Approved |
+| 11:43–11:49 | 05-06-2 | His other son, Iolaus, the cupbearer, put it in the king's wine. | still: n_poison_handover | pass | pass | pass | pass | Approved |
+| 11:49–11:53 | 05-07-0 | And the poison itself was the stuff of legend. | detail: closer view | pass | pass | pass | pass | Approved |
+| 11:53–11:59 | 05-07-1 | It was said to be water from the river Styx at Nonacris in Greece, the | footage: v_styx | pass | pass | pass | pass | Approved |
+| 11:59–12:05 | 05-07-2 | It was said to be water from the river Styx at Nonacris in Greece, the | still: n_styx | pass | pass | pass | pass | Approved |
+| 12:05–12:10 | 05-07-3 | It could only be carried, the story said, in the hoof of a mule. | detail: closer view | pass | pass | pass | pass | Approved |
 | 12:10–12:21 | 05-08-0 | Some writers went even further. | photo: ref_aristotle | pass | pass | pass | pass | Approved |
 | 12:21–12:24 | 05-08-1 | Plutarch traces that story to a man named Hagnothemis, who claimed he  | still: n_aristotle | pass | pass | pass | pass | Approved |
 | 12:24–12:28 | 05-08-2 | Plutarch traces that story to a man named Hagnothemis, who claimed he  | detail: closer view | pass | pass | pass | pass | Approved |
@@ -123,9 +126,9 @@ Runtime 25.3 min · 214 shots · 166/214 cuts on a sentence boundary · 0 shots 
 | 12:48–12:56 | 05-12-0 | But Diodorus makes an interesting point. | photo: ref_victory_coin | pass | pass | pass | pass | Approved |
 | 12:56–13:02 | 05-12-1 | He says that writers had not dared to tell the poison story earlier, b | detail: closer view | pass | pass | pass | pass | Approved |
 | 13:02–13:13 | 05-13-0 | So was it a lie spread by Olympias for revenge? | detail: closer view | pass | pass | pass | pass | Approved |
-| 13:13–13:24 | 05-14-0 | One later writer, Justin, tells the poison story with no doubts at all | still: n_cupbearers | pass | pass | pass | pass | Approved |
-| 13:24–13:30 | 05-14-1 | In his version, Antipater planned it, Cassander carried it, and Iolaus | detail: closer view | pass | pass | pass | pass | Approved |
-| 13:30–13:40 | 05-14-2 | Justin says the poison was so strong that no bronze, iron or shell cou | detail: closer view | pass | pass | pass | pass | Approved |
+| 13:13–13:24 | 05-14-0 | One later writer, Justin, tells the poison story with no doubts at all | detail: closer view | pass | pass | pass | pass | Approved |
+| 13:24–13:30 | 05-14-1 | In his version, Antipater planned it, Cassander carried it, and Iolaus | footage: v_cupbearers | pass | pass | pass | pass | Approved |
+| 13:30–13:40 | 05-14-2 | Justin says the poison was so strong that no bronze, iron or shell cou | still: n_cupbearers | pass | pass | pass | pass | Approved |
 | 13:40–13:52 | 05-15-0 | But Justin wrote centuries later, and his history is a short summary o | detail: closer view | pass | pass | pass | pass | Approved |
 | 13:53–13:58 | 06-00-0 | Let us look at the suspects as a detective would. | still: n_verdict | pass | pass | pass | pass | Approved |
 | 13:58–14:10 | 06-01-0 | Motive. | detail: closer view | pass | pass | pass | pass | Approved |
@@ -183,8 +186,8 @@ Runtime 25.3 min · 214 shots · 166/214 cuts on a sentence boundary · 0 shots 
 | 20:19–20:24 | 09-00-0 | After Alexander died, his generals did not bury him. | still: n_body_fresh | pass | pass | pass | pass | Approved |
 | 20:24–20:29 | 09-01-0 | They argued over who would rule. | footage: v_paralysed | pass | pass | pass | pass | Approved |
 | 20:29–20:36 | 09-01-1 | For days, the body of the king lay where it was, in the summer heat of | still: n_generals_map | pass | pass | pass | pass | Approved |
-| 20:36–20:42 | 09-02-0 | When the embalmers finally came, Plutarch says, they found something e | still: n_embalmers2 | pass | pass | pass | pass | Approved |
-| 20:42–20:52 | 09-02-1 | Although the body had lain for many days in hot and stifling places, i | detail: closer view | pass | pass | pass | pass | Approved |
+| 20:36–20:42 | 09-02-0 | When the embalmers finally came, Plutarch says, they found something e | footage: v_embalmers | pass | pass | pass | pass | Approved |
+| 20:42–20:52 | 09-02-1 | Although the body had lain for many days in hot and stifling places, i | still: n_embalmers2 | pass | pass | pass | pass | Approved |
 | 20:52–20:59 | 09-03-0 | The ancient writers took this as a sign that Alexander was more than a | detail: closer view | pass | pass | pass | pass | Approved |
 | 20:59–21:06 | 09-04-0 | In 2018, a lecturer from the University of Otago in New Zealand, Dr Ka | detail: closer view | pass | pass | pass | pass | Approved |
 | 21:06–21:13 | 09-04-1 | In 2018, a lecturer from the University of Otago in New Zealand, Dr Ka | detail: closer view | pass | pass | pass | pass | Approved |
@@ -215,7 +218,8 @@ Runtime 25.3 min · 214 shots · 166/214 cuts on a sentence boundary · 0 shots 
 | 24:38–24:47 | 11-01-0 | It was embalmed, placed in a golden coffin, and carried west in a fune | still: c_carriage_wide | pass | pass | pass | pass | Approved |
 | 24:47–24:50 | 11-02-0 | And then it was stolen. | detail: closer view | pass | pass | pass | pass | Approved |
 | 24:50–24:54 | 11-03-0 | One of Alexander's own generals hijacked it and took it to Egypt. | footage: c_sunset | pass | pass | pass | pass | Approved |
-| 24:54–25:03 | 11-03-1 | One of Alexander's own generals hijacked it and took it to Egypt. | still: n_escort | pass | pass | pass | pass | Approved |
+| 24:54–24:56 | 11-03-1 | One of Alexander's own generals hijacked it and took it to Egypt. | footage: v_escort | pass | pass | pass | pass | Approved |
+| 24:56–25:03 | 11-03-2 | For centuries it lay in a tomb in Alexandria, visited by kings and emp | still: n_escort | pass | pass | pass | pass | Approved |
 | 25:03–25:08 | 11-04-0 | And then, like the truth about his death, it vanished. | footage: c_vault | pass | pass | pass | pass | Approved |
 | 25:08–25:17 | 11-05-0 | If it is ever found, it might finally tell us how the greatest conquer | still: n_empty_tomb | pass | pass | pass | pass | Approved |
 

@@ -642,13 +642,33 @@
   "chapter": "01_last_campaign",
   "para": 12,
   "idx": 0,
-  "kind": "still",
-  "size": "WS",
+  "kind": "detail",
+  "size": "CU",
   "move": "slow push",
   "grade": "gold",
   "refs": [],
-  "src": "build/gen/n_ravens.png",
-  "desc": "n_ravens"
+  "crop": [
+   0.14,
+   0.14,
+   0.86,
+   0.86
+  ],
+  "parent": "01-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-12-1",
+  "chapter": "01_last_campaign",
+  "para": 12,
+  "idx": 1,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "gold",
+  "refs": [],
+  "at": "ravens were seen",
+  "src": "build/motion/v_ravens.mp4",
+  "desc": "v_ravens"
  },
  {
   "id": "01-13-0",
@@ -1726,72 +1746,100 @@
   "chapter": "05_poison_story",
   "para": 6,
   "idx": 0,
-  "kind": "still",
-  "size": "WS",
+  "kind": "detail",
+  "size": "CU",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "src": "build/gen/n_poison_handover.png",
-  "desc": "n_poison_handover"
+  "crop": [
+   0.28,
+   0.28,
+   0.82,
+   0.82
+  ],
+  "parent": "05-05-0",
+  "desc": "closer view"
  },
  {
   "id": "05-06-1",
   "chapter": "05_poison_story",
   "para": 6,
   "idx": 1,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "warm",
+  "refs": [],
+  "at": "sent the poison",
+  "src": "build/motion/v_handover.mp4",
+  "desc": "v_handover"
+ },
+ {
+  "id": "05-06-2",
+  "chapter": "05_poison_story",
+  "para": 6,
+  "idx": 2,
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
   "at": "His other son, Iolaus",
-  "crop": [
-   0.3,
-   0.2,
-   0.9,
-   0.8
-  ],
-  "parent": "05-06-0",
-  "desc": "closer view"
+  "src": "build/gen/n_poison_handover.png",
+  "desc": "n_poison_handover"
  },
  {
   "id": "05-07-0",
   "chapter": "05_poison_story",
   "para": 7,
   "idx": 0,
-  "kind": "still",
-  "size": "WS",
-  "move": "slow push",
-  "grade": "warm",
-  "refs": [],
-  "src": "build/gen/n_styx.png",
-  "desc": "n_styx"
- },
- {
-  "id": "05-07-1",
-  "chapter": "05_poison_story",
-  "para": 7,
-  "idx": 1,
   "kind": "detail",
   "size": "CU",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "at": "so cold and so deadly",
   "crop": [
    0.2,
    0.2,
    0.8,
    0.8
   ],
-  "parent": "05-07-0",
+  "parent": "05-06-2",
   "desc": "closer view"
+ },
+ {
+  "id": "05-07-1",
+  "chapter": "05_poison_story",
+  "para": 7,
+  "idx": 1,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "warm",
+  "refs": [],
+  "at": "It was said to be water",
+  "src": "build/motion/v_styx.mp4",
+  "desc": "v_styx"
  },
  {
   "id": "05-07-2",
   "chapter": "05_poison_story",
   "para": 7,
   "idx": 2,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "so cold and so deadly",
+  "src": "build/gen/n_styx.png",
+  "desc": "n_styx"
+ },
+ {
+  "id": "05-07-3",
+  "chapter": "05_poison_story",
+  "para": 7,
+  "idx": 3,
   "kind": "detail",
   "size": "CU",
   "move": "slow push",
@@ -1804,7 +1852,7 @@
    0.82,
    0.92
   ],
-  "parent": "05-07-0",
+  "parent": "05-07-2",
   "desc": "closer view"
  },
  {
@@ -1977,53 +2025,47 @@
   "chapter": "05_poison_story",
   "para": 14,
   "idx": 0,
-  "kind": "still",
-  "size": "WS",
+  "kind": "detail",
+  "size": "CU",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
-  "src": "build/gen/n_cupbearers.png",
-  "desc": "n_cupbearers"
+  "crop": [
+   0.19,
+   0.19,
+   0.91,
+   0.91
+  ],
+  "parent": "05-12-0",
+  "desc": "closer view"
  },
  {
   "id": "05-14-1",
   "chapter": "05_poison_story",
   "para": 14,
   "idx": 1,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
   "grade": "warm",
   "refs": [],
   "at": "Iolaus and his brother",
-  "crop": [
-   0.08,
-   0.17,
-   0.62,
-   0.83
-  ],
-  "parent": "05-14-0",
-  "desc": "closer view"
+  "src": "build/motion/v_cupbearers.mp4",
+  "desc": "v_cupbearers"
  },
  {
   "id": "05-14-2",
   "chapter": "05_poison_story",
   "para": 14,
   "idx": 2,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "warm",
   "refs": [],
   "at": "Justin says the poison",
-  "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
-  ],
-  "parent": "05-14-0",
-  "desc": "closer view"
+  "src": "build/gen/n_cupbearers.png",
+  "desc": "n_cupbearers"
  },
  {
   "id": "05-15-0",
@@ -2041,7 +2083,7 @@
    0.7,
    0.7
   ],
-  "parent": "05-14-0",
+  "parent": "05-14-2",
   "desc": "closer view"
  },
  {
@@ -3021,33 +3063,27 @@
   "chapter": "09_body",
   "para": 2,
   "idx": 0,
-  "kind": "still",
+  "kind": "vid",
   "size": "WS",
-  "move": "slow push",
+  "move": "static",
   "grade": "night",
   "refs": [],
-  "src": "build/gen/n_embalmers2.png",
-  "desc": "n_embalmers2"
+  "src": "build/motion/v_embalmers.mp4",
+  "desc": "v_embalmers"
  },
  {
   "id": "09-02-1",
   "chapter": "09_body",
   "para": 2,
   "idx": 1,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
   "grade": "night",
   "refs": [],
   "at": "Although the body had lain",
-  "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
-  ],
-  "parent": "09-02-0",
-  "desc": "closer view"
+  "src": "build/gen/n_embalmers2.png",
+  "desc": "n_embalmers2"
  },
  {
   "id": "09-03-0",
@@ -3065,7 +3101,7 @@
    0.9,
    0.9
   ],
-  "parent": "09-02-0",
+  "parent": "09-02-1",
   "desc": "closer view"
  },
  {
@@ -3084,7 +3120,7 @@
    0.9,
    0.9
   ],
-  "parent": "09-02-0",
+  "parent": "09-02-1",
   "desc": "closer view"
  },
  {
@@ -3104,7 +3140,7 @@
    0.77,
    0.77
   ],
-  "parent": "09-02-0",
+  "parent": "09-02-1",
   "desc": "closer view"
  },
  {
@@ -3558,12 +3594,26 @@
   "chapter": "11_ending",
   "para": 3,
   "idx": 1,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "gold",
+  "refs": [],
+  "at": "took it to Egypt",
+  "src": "build/motion/v_escort.mp4",
+  "desc": "v_escort"
+ },
+ {
+  "id": "11-03-2",
+  "chapter": "11_ending",
+  "para": 3,
+  "idx": 2,
   "kind": "still",
   "size": "WS",
   "move": "slow push",
   "grade": "gold",
   "refs": [],
-  "at": "took it to Egypt",
+  "at": "For centuries",
   "src": "build/gen/n_escort.png",
   "desc": "n_escort"
  },

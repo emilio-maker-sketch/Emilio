@@ -502,5 +502,29 @@
  "n_officers_dawn": {
   "status": "REJECTED",
   "note": "13 Dec: modern glasses / Egyptian-style statue / Roman armour"
+ },
+ "v_ravens": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 13 Dec"
+ },
+ "v_handover": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 13 Dec"
+ },
+ "v_styx": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 13 Dec"
+ },
+ "v_cupbearers": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 13 Dec"
+ },
+ "v_embalmers": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 13 Dec"
+ },
+ "v_escort": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 13 Dec"
  }
 }

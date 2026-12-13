@@ -11,7 +11,8 @@ And then it was stolen.
 
 One of Alexander's own generals hijacked it and took it to Egypt. For centuries it lay in a tomb in Alexandria, visited by kings and emperors.
 > WS | static | vid | gold | | c_sunset {src: build/motion/c_sunset.mp4}
-> WS | slow push | still | gold | | n_escort {src: build/gen/n_escort.png} {at: took it to Egypt}
+> WS | static | vid | gold | | v_escort {src: build/motion/v_escort.mp4} {at: took it to Egypt}
+> WS | slow push | still | gold | | n_escort {src: build/gen/n_escort.png} {at: For centuries}
 
 And then, like the truth about his death, it vanished.
 > WS | static | vid | gold | | c_vault {src: build/motion/c_vault.mp4}

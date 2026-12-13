@@ -8,8 +8,8 @@ They argued over who would rule. The quarrel turned violent. For days, the body 
 > WS | slow push | still | night | | n_generals_map {src: build/gen/n_generals_map.png} {at: For days, the body}
 
 When the embalmers finally came, Plutarch says, they found something extraordinary. Although the body had lain for many days in hot and stifling places, it showed no sign of decay. It was still clean and fresh.
-> WS | slow push | still | night | | n_embalmers2 {src: build/gen/n_embalmers2.png}
-> CU | slow push | detail | night | | crop=0.2,0.2,0.8,0.8 · closer view {at: Although the body had lain}
+> WS | static | vid | night | | v_embalmers {src: build/motion/v_embalmers.mp4}
+> WS | slow push | still | night | | n_embalmers2 {src: build/gen/n_embalmers2.png} {at: Although the body had lain}
 
 The ancient writers took this as a sign that Alexander was more than a man.
 > CU | slow push | detail | night | | crop=0.3,0.3,0.9,0.9 · closer view

@@ -22,12 +22,14 @@ Was Olympias telling the truth? Or was this the revenge of a mother who had hate
 > CU | slow push | detail | warm | | crop=0.2,0.1,0.8,0.7 · closer view {at: at the moment she finally}
 
 The story went like this. Antipater, about to lose his power, sent the poison to Babylon with his son Cassander. His other son, Iolaus, the cupbearer, put it in the king's wine.
-> WS | slow push | still | warm | | n_poison_handover {src: build/gen/n_poison_handover.png}
-> CU | slow push | detail | warm | | crop=0.3,0.2,0.9,0.8 · closer view {at: His other son, Iolaus}
+> CU | slow push | detail | warm | | crop=0.28,0.28,0.82,0.82 · closer view
+> WS | static | vid | warm | | v_handover {src: build/motion/v_handover.mp4} {at: sent the poison}
+> WS | slow push | still | warm | | n_poison_handover {src: build/gen/n_poison_handover.png} {at: His other son, Iolaus}
 
 And the poison itself was the stuff of legend. It was said to be water from the river Styx at Nonacris in Greece, the river of the underworld, so cold and so deadly that it destroyed any metal, glass or pottery it touched. It could only be carried, the story said, in the hoof of a mule.
-> WS | slow push | still | warm | | n_styx {src: build/gen/n_styx.png}
-> CU | slow push | detail | warm | | crop=0.2,0.2,0.8,0.8 · closer view {at: so cold and so deadly}
+> CU | slow push | detail | warm | | crop=0.2,0.2,0.8,0.8 · closer view
+> WS | static | vid | warm | | v_styx {src: build/motion/v_styx.mp4} {at: It was said to be water}
+> WS | slow push | still | warm | | n_styx {src: build/gen/n_styx.png} {at: so cold and so deadly}
 > CU | slow push | detail | warm | | crop=0.28,0.38,0.82,0.92 · closer view {at: It could only be carried}
 
 Some writers went even further. They whispered that the plan had been suggested by Alexander's own old teacher, the philosopher Aristotle. Plutarch traces that story to a man named Hagnothemis, who claimed he had heard it from a king.
@@ -52,9 +54,9 @@ So was it a lie spread by Olympias for revenge? Or a truth that could only be to
 > CU | slow push | detail | warm | | crop=0.14,0.45,0.86,1.00 · closer view
 
 One later writer, Justin, tells the poison story with no doubts at all. In his version, Antipater planned it, Cassander carried it, and Iolaus and his brother Philip, who both served the king his drink, gave it to him. Justin says the poison was so strong that no bronze, iron or shell could hold it, and that it could only be carried in a horse's hoof.
-> WS | slow push | still | warm | | n_cupbearers {src: build/gen/n_cupbearers.png}
-> CU | slow push | detail | warm | | crop=0.08,0.17,0.62,0.83 · closer view {at: Iolaus and his brother}
-> CU | slow push | detail | warm | | crop=0.2,0.2,0.8,0.8 · closer view {at: Justin says the poison}
+> CU | slow push | detail | warm | | crop=0.19,0.19,0.91,0.91 · closer view
+> WS | static | vid | warm | | v_cupbearers {src: build/motion/v_cupbearers.mp4} {at: Iolaus and his brother}
+> WS | slow push | still | warm | | n_cupbearers {src: build/gen/n_cupbearers.png} {at: Justin says the poison}
 
 But Justin wrote centuries later, and his history is a short summary of an older work. The details of his story do not agree with the others.
 > CU | slow push | detail | warm | | crop=0.1,0.1,0.7,0.7 · closer view

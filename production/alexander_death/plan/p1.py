@@ -24,7 +24,7 @@ PLAN['01_last_campaign'] = [
  ["G n_ships_babylon", "D 0.3,0.3,0.9,0.9 ; at=Harbours were being dug"],
  ["P ref_babylon ; lt=Babylon|the ruins today, Iraq", "D 0.2,0.3,0.8,0.9 ; at=to greet the man"],
  ["P ref_babylon_ruins ; lt=Babylon|Iraq, today", "D 0.1,0.2,0.7,0.8 ; at=He went in anyway"],
- ["G n_ravens"],
+ ["D 0.25,0.25,0.75,0.75", "C v_ravens ; at=ravens were seen"],
  ["P ref_alex_mosaic2", "D 0.2,0.1,0.8,0.7 ; at=his demand to be honoured"],
  ["G n_messenger"],
 ]
@@ -75,15 +75,15 @@ PLAN['05_poison_story'] = [
  ["P ref_vergina ; lt=Gold larnax from the royal tombs at Vergina|Macedonia, 4th century BC", "G n_ashes ; at=had the ashes of Iolaus", "D 0.2,0.2,0.8,0.8 ; at=Her reason"],
  ["D 0.1,0.3,0.7,0.9"],
  ["G n_antipater_letter", "D 0.2,0.1,0.8,0.7 ; at=at the moment she finally"],
- ["G n_poison_handover", "D 0.3,0.2,0.9,0.8 ; at=His other son, Iolaus"],
- ["G n_styx", "D 0.2,0.2,0.8,0.8 ; at=so cold and so deadly", "D 0.3,0.4,0.8,0.9 ; at=It could only be carried"],
+ ["D 0.3,0.3,0.8,0.8", "C v_handover ; at=sent the poison", "G n_poison_handover ; at=His other son, Iolaus"],
+ ["D 0.2,0.2,0.8,0.8", "C v_styx ; at=It was said to be water", "G n_styx ; at=so cold and so deadly", "D 0.3,0.4,0.8,0.9 ; at=It could only be carried"],
  ["P ref_aristotle ; at=Alexander's own old teacher ; lt=Aristotle|Roman copy of a Greek portrait, Palazzo Altemps, Rome", "G n_aristotle ; at=Plutarch traces that story", "D 0.2,0.1,0.8,0.7 ; at=who claimed he had heard"],
  ["D 0.1,0.1,0.9,0.9"],
  ["D 0.3,0.3,0.8,0.8"],
  ["D 0.1,0.1,0.9,0.9"],
  ["P ref_victory_coin ; lt=Silver coin minted at Babylon|about 322 BC", "D 0.2,0.1,0.8,0.5 ; at=because Cassander had become king"],
  ["D 0.2,0.5,0.8,0.95"],
- ["G n_cupbearers", "D 0.1,0.2,0.6,0.8 ; at=Iolaus and his brother", "D 0.2,0.2,0.8,0.8 ; at=Justin says the poison"],
+ ["D 0.3,0.3,0.8,0.8", "C v_cupbearers ; at=Iolaus and his brother", "G n_cupbearers ; at=Justin says the poison"],
  ["D 0.1,0.1,0.7,0.7"],
 ]
 PLAN['06_murder_case'] = [
@@ -127,7 +127,7 @@ PLAN['08_disease'] = [
 PLAN['09_body'] = [
  ["G n_body_fresh"],
  ["C v_paralysed", "G n_generals_map ; at=For days, the body"],
- ["G n_embalmers2", "D 0.2,0.2,0.8,0.8 ; at=Although the body had lain"],
+ ["C v_embalmers", "G n_embalmers2 ; at=Although the body had lain"],
  ["D 0.3,0.3,0.9,0.9"],
  ["D 0.1,0.1,0.9,0.9", "D 0.25,0.25,0.75,0.75 ; at=offered a far darker explanation"],
  ["G n_nerves"],
@@ -154,7 +154,7 @@ PLAN['11_ending'] = [
  ["C c_carriage"],
  ["G c_carriage_wide"],
  ["D 0.2,0.2,0.8,0.8"],
- ["C c_sunset", "G n_escort ; at=took it to Egypt"],
+ ["C c_sunset", "C v_escort ; at=took it to Egypt", "G n_escort ; at=For centuries"],
  ["C c_vault"],
  ["G n_empty_tomb"],
 ]

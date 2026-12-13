@@ -48,7 +48,8 @@ But Babylon also brought bad omens. Plutarch says that as Alexander approached t
 > CU | slow push | detail | gold | | crop=0.04,0.14,0.76,0.86 · closer view {at: He went in anyway}
 
 And Plutarch records one more strange sign. Near the walls of Babylon, ravens were seen fighting each other in the air, and some of them fell dead at Alexander's feet.
-> WS | slow push | still | gold | | n_ravens {src: build/gen/n_ravens.png}
+> CU | slow push | detail | gold | | crop=0.14,0.14,0.86,0.86 · closer view
+> WS | static | vid | gold | | v_ravens {src: build/motion/v_ravens.mp4} {at: ravens were seen}
 
 Around him, his empire was full of tension. Some of the Macedonians resented his Persian clothes, his Persian courtiers, and his demand to be honoured almost as a god.
 > MS | slow push | photo | neutral | | ref_alex_mosaic2 {src: build/photos/ref_alex_mosaic2.jpg}
