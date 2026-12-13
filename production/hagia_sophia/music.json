@@ -1,0 +1,160 @@
+{
+ "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0",
+ "cues": [
+  {
+   "file": "Score L1 - Cold open.mp3",
+   "start": 0,
+   "end": 54.49,
+   "gain": 0.5,
+   "fade_in": 1.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L3 - Dread.mp3",
+   "start": 49.49,
+   "end": 97.04,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Anguish.mp3",
+   "start": 94.54,
+   "end": 204.27,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Echoes of Time v2.mp3",
+   "start": 199.27,
+   "end": 275.75,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Dark Times.mp3",
+   "start": 273.25,
+   "end": 422.99,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Lightless Dawn.mp3",
+   "start": 420.49,
+   "end": 499.82,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 5 - Rest.mp3",
+   "start": 497.32,
+   "end": 596.33,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Two.mp3",
+   "start": 591.33,
+   "end": 637.68,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L3 - Dread.mp3",
+   "start": 635.18,
+   "end": 834.51,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Lost Frontier.mp3",
+   "start": 832.01,
+   "end": 967.64,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 6 - Air.mp3",
+   "start": 965.14,
+   "end": 1075.78,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 1 - A Beginning.mp3",
+   "start": 1073.28,
+   "end": 1220.24,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Three.mp3",
+   "start": 1217.74,
+   "end": 1287.99,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L2 - Revelation.mp3",
+   "start": 1282.99,
+   "end": 1355.75,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Bittersweet.mp3",
+   "start": 1353.25,
+   "end": 1474.89,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Four.mp3",
+   "start": 1472.39,
+   "end": 1488.38,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L4 - Finale.mp3",
+   "start": 1483.38,
+   "end": 1517.35,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  }
+ ],
+ "sfx": [],
+ "ducks": []
+}
