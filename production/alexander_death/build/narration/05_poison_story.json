@@ -1,0 +1,267 @@
+{
+ "id": "05_poison_story",
+ "title": "CHAPTER 5: THE POISON STORY",
+ "paras": [
+  {
+   "wav": "build/narration/05_poison_story/00.wav",
+   "dur": 2.422,
+   "sentences": [
+    {
+     "text": "At first, no one said it was murder.",
+     "start": 0.0,
+     "end": 2.422
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/01.wav",
+   "dur": 5.025,
+   "sentences": [
+    {
+     "text": "Plutarch is clear about this.",
+     "start": 0.0,
+     "end": 1.987
+    },
+    {
+     "text": "At the time, nobody suspected poison.",
+     "start": 2.367,
+     "end": 5.025
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/02.wav",
+   "dur": 2.143,
+   "sentences": [
+    {
+     "text": "The story appeared years later.",
+     "start": 0.0,
+     "end": 2.143
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/03.wav",
+   "dur": 22.679,
+   "sentences": [
+    {
+     "text": "Around six years after Alexander's death, his mother Olympias returned to Macedonia in the middle of a civil war.",
+     "start": 0.0,
+     "end": 8.085
+    },
+    {
+     "text": "She had many of her enemies put to death.",
+     "start": 8.465,
+     "end": 10.958
+    },
+    {
+     "text": "And she had the ashes of Iolaus, the young cupbearer, who was already dead, dug up and scattered to the winds.",
+     "start": 11.338,
+     "end": 18.511
+    },
+    {
+     "text": "Her reason: Iolaus, she said, had poisoned her son.",
+     "start": 18.891,
+     "end": 22.679
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/04.wav",
+   "dur": 2.367,
+   "sentences": [
+    {
+     "text": "From then on, the accusation spread.",
+     "start": 0.0,
+     "end": 2.367
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/05.wav",
+   "dur": 11.607,
+   "sentences": [
+    {
+     "text": "Was Olympias telling the truth?",
+     "start": 0.0,
+     "end": 2.39
+    },
+    {
+     "text": "Or was this the revenge of a mother who had hated Antipater's family for decades, at the moment she finally had the power to destroy them?",
+     "start": 2.77,
+     "end": 11.607
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/06.wav",
+   "dur": 13.028,
+   "sentences": [
+    {
+     "text": "The story went like this.",
+     "start": 0.0,
+     "end": 1.683
+    },
+    {
+     "text": "Antipater, about to lose his power, sent the poison to Babylon with his son Cassander.",
+     "start": 2.063,
+     "end": 8.169
+    },
+    {
+     "text": "His other son, Iolaus, the cupbearer, put it in the king's wine.",
+     "start": 8.549,
+     "end": 13.028
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/07.wav",
+   "dur": 19.498,
+   "sentences": [
+    {
+     "text": "And the poison itself was the stuff of legend.",
+     "start": 0.0,
+     "end": 3.143
+    },
+    {
+     "text": "It was said to be water from the river Styx at Nonacris in Greece, the river of the underworld, so cold and so deadly that it destroyed any metal, glass or pottery it touched.",
+     "start": 3.523,
+     "end": 15.223
+    },
+    {
+     "text": "It could only be carried, the story said, in the hoof of a mule.",
+     "start": 15.603,
+     "end": 19.498
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/08.wav",
+   "dur": 15.873,
+   "sentences": [
+    {
+     "text": "Some writers went even further.",
+     "start": 0.0,
+     "end": 2.312
+    },
+    {
+     "text": "They whispered that the plan had been suggested by Alexander's own old teacher, the philosopher Aristotle.",
+     "start": 2.692,
+     "end": 9.603
+    },
+    {
+     "text": "Plutarch traces that story to a man named Hagnothemis, who claimed he had heard it from a king.",
+     "start": 9.983,
+     "end": 15.873
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/09.wav",
+   "dur": 2.428,
+   "sentences": [
+    {
+     "text": "What did the ancient historians make of it?",
+     "start": 0.0,
+     "end": 2.428
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/10.wav",
+   "dur": 8.541,
+   "sentences": [
+    {
+     "text": "Arrian, our best source, says he records the poison story only so that he will not seem unaware of it.",
+     "start": 0.0,
+     "end": 6.767
+    },
+    {
+     "text": "He does not believe it.",
+     "start": 7.147,
+     "end": 8.541
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/11.wav",
+   "dur": 2.667,
+   "sentences": [
+    {
+     "text": "Plutarch thinks most of it is invention.",
+     "start": 0.0,
+     "end": 2.667
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/12.wav",
+   "dur": 12.436,
+   "sentences": [
+    {
+     "text": "But Diodorus makes an interesting point.",
+     "start": 0.0,
+     "end": 2.644
+    },
+    {
+     "text": "He says that writers had not dared to tell the poison story earlier, because Cassander had become king of Macedonia, and was too powerful to accuse.",
+     "start": 3.024,
+     "end": 12.436
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/13.wav",
+   "dur": 8.939,
+   "sentences": [
+    {
+     "text": "So was it a lie spread by Olympias for revenge?",
+     "start": 0.0,
+     "end": 3.566
+    },
+    {
+     "text": "Or a truth that could only be told after its suspects had lost their power?",
+     "start": 3.946,
+     "end": 8.939
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/14.wav",
+   "dur": 24.627,
+   "sentences": [
+    {
+     "text": "One later writer, Justin, tells the poison story with no doubts at all.",
+     "start": 0.0,
+     "end": 4.919
+    },
+    {
+     "text": "In his version, Antipater planned it, Cassander carried it, and Iolaus and his brother Philip, who both served the king his drink, gave it to him.",
+     "start": 5.299,
+     "end": 15.348
+    },
+    {
+     "text": "Justin says the poison was so strong that no bronze, iron or shell could hold it, and that it could only be carried in a horse's hoof.",
+     "start": 15.728,
+     "end": 24.627
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_poison_story/15.wav",
+   "dur": 9.542,
+   "sentences": [
+    {
+     "text": "But Justin wrote centuries later, and his history is a short summary of an older work.",
+     "start": 0.0,
+     "end": 5.739
+    },
+    {
+     "text": "The details of his story do not agree with the others.",
+     "start": 6.119,
+     "end": 9.542
+    }
+   ]
+  }
+ ]
+}

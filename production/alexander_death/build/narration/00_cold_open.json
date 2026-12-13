@@ -1,0 +1,156 @@
+{
+ "id": "00_cold_open",
+ "title": "COLD OPEN",
+ "paras": [
+  {
+   "wav": "build/narration/00_cold_open/00.wav",
+   "dur": 4.661,
+   "sentences": [
+    {
+     "text": "Babylon.",
+     "start": 0.0,
+     "end": 0.737
+    },
+    {
+     "text": "June, 323 years before Christ.",
+     "start": 1.117,
+     "end": 4.661
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/01.wav",
+   "dur": 5.449,
+   "sentences": [
+    {
+     "text": "In a palace built by the kings of Babylon, the most powerful man in the world is dying.",
+     "start": 0.0,
+     "end": 5.449
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/02.wav",
+   "dur": 13.336,
+   "sentences": [
+    {
+     "text": "He is thirty-two years old.",
+     "start": 0.0,
+     "end": 1.896
+    },
+    {
+     "text": "In twelve years he has conquered the Persian Empire, crossed the deserts of Egypt and Iran, and marched his army to the rivers of India.",
+     "start": 2.276,
+     "end": 11.201
+    },
+    {
+     "text": "He has never lost a battle.",
+     "start": 11.581,
+     "end": 13.336
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/03.wav",
+   "dur": 1.76,
+   "sentences": [
+    {
+     "text": "And now he cannot speak.",
+     "start": 0.0,
+     "end": 1.76
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/04.wav",
+   "dur": 6.228,
+   "sentences": [
+    {
+     "text": "His soldiers file past his bed, one by one.",
+     "start": 0.0,
+     "end": 3.453
+    },
+    {
+     "text": "He can only move his eyes to greet them.",
+     "start": 3.833,
+     "end": 6.228
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/05.wav",
+   "dur": 3.297,
+   "sentences": [
+    {
+     "text": "A few days later, Alexander the Great is dead.",
+     "start": 0.0,
+     "end": 3.297
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/06.wav",
+   "dur": 10.748,
+   "sentences": [
+    {
+     "text": "Was it a fever?",
+     "start": 0.0,
+     "end": 1.109
+    },
+    {
+     "text": "A disease carried by the mosquitoes of Babylon's marshes?",
+     "start": 1.489,
+     "end": 5.37
+    },
+    {
+     "text": "Or was it murder: a poison, placed in his cup by the people closest to him?",
+     "start": 5.75,
+     "end": 10.748
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/07.wav",
+   "dur": 7.447,
+   "sentences": [
+    {
+     "text": "The ancient writers argued about it.",
+     "start": 0.0,
+     "end": 2.559
+    },
+    {
+     "text": "Modern doctors, toxicologists and historians are still arguing.",
+     "start": 2.939,
+     "end": 7.447
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/08.wav",
+   "dur": 13.99,
+   "sentences": [
+    {
+     "text": "And there is one detail in the ancient accounts that has never been explained.",
+     "start": 0.0,
+     "end": 4.836
+    },
+    {
+     "text": "After his death, as his generals fought over the empire, his body lay for days in the heat of a Babylonian summer, and it did not decay.",
+     "start": 5.216,
+     "end": 13.99
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/09.wav",
+   "dur": 4.62,
+   "sentences": [
+    {
+     "text": "This is the investigation into the death of Alexander the Great.",
+     "start": 0.0,
+     "end": 4.62
+    }
+   ]
+  }
+ ]
+}

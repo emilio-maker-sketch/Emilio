@@ -1,0 +1,33 @@
+{
+ "budget": {
+  "higgsfield": 44.22,
+  "vidiq": 0
+ },
+ "spend": [
+  {
+   "provider": "higgsfield",
+   "what": "39 Soul Cinematic stills",
+   "credits": 4.68
+  },
+  {
+   "provider": "higgsfield",
+   "what": "5 clips minimax-2.3 768p 6s",
+   "credits": 30
+  },
+  {
+   "provider": "higgsfield",
+   "what": "4 replacement stills",
+   "credits": 0.48
+  },
+  {
+   "provider": "higgsfield",
+   "what": "21 more stills",
+   "credits": 2.52
+  },
+  {
+   "provider": "higgsfield",
+   "what": "8 fill-in stills",
+   "credits": 0.96
+  }
+ ]
+}

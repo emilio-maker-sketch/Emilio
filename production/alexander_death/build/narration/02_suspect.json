@@ -1,0 +1,209 @@
+{
+ "id": "02_suspect",
+ "title": "CHAPTER 2: THE SUSPECT IN MACEDONIA",
+ "paras": [
+  {
+   "wav": "build/narration/02_suspect/00.wav",
+   "dur": 1.997,
+   "sentences": [
+    {
+     "text": "His name was Antipater.",
+     "start": 0.0,
+     "end": 1.997
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/01.wav",
+   "dur": 13.681,
+   "sentences": [
+    {
+     "text": "He had served Alexander's father, Philip.",
+     "start": 0.0,
+     "end": 2.634
+    },
+    {
+     "text": "When Alexander marched east, Antipater stayed behind to rule Macedonia and Greece in his name.",
+     "start": 3.014,
+     "end": 9.573
+    },
+    {
+     "text": "For more than ten years, he was the most powerful man in Europe.",
+     "start": 9.953,
+     "end": 13.681
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/02.wav",
+   "dur": 12.848,
+   "sentences": [
+    {
+     "text": "But Antipater had enemies.",
+     "start": 0.0,
+     "end": 2.216
+    },
+    {
+     "text": "The most dangerous was Alexander's mother, Olympias, who sent letter after letter to her son, accusing Antipater of ambition and disloyalty.",
+     "start": 2.596,
+     "end": 12.848
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/03.wav",
+   "dur": 12.226,
+   "sentences": [
+    {
+     "text": "In 324 BC, Alexander made a decision.",
+     "start": 0.0,
+     "end": 4.43
+    },
+    {
+     "text": "Antipater was to come to Babylon and hand over the rule of Macedonia to another general, Craterus.",
+     "start": 4.81,
+     "end": 12.226
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/04.wav",
+   "dur": 1.884,
+   "sentences": [
+    {
+     "text": "Antipater did not come.",
+     "start": 0.0,
+     "end": 1.884
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/05.wav",
+   "dur": 2.598,
+   "sentences": [
+    {
+     "text": "Instead, he sent his son, Cassander.",
+     "start": 0.0,
+     "end": 2.598
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/06.wav",
+   "dur": 9.332,
+   "sentences": [
+    {
+     "text": "He was an old man, and the journey was long.",
+     "start": 0.0,
+     "end": 2.682
+    },
+    {
+     "text": "But Antipater may also have seen what had happened to others who came to Babylon when the king was angry.",
+     "start": 3.062,
+     "end": 9.332
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/07.wav",
+   "dur": 7.864,
+   "sentences": [
+    {
+     "text": "The ancient writers say that Alexander treated Cassander with open contempt, and that Cassander was terrified of him.",
+     "start": 0.0,
+     "end": 7.864
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/08.wav",
+   "dur": 16.493,
+   "sentences": [
+    {
+     "text": "Plutarch tells the story.",
+     "start": 0.0,
+     "end": 1.641
+    },
+    {
+     "text": "When Cassander laughed at Persians bowing down before the king, Alexander seized him by the hair and struck his head against the wall.",
+     "start": 2.021,
+     "end": 10.2
+    },
+    {
+     "text": "Years later, it was said, Cassander could not look at a statue of Alexander without trembling.",
+     "start": 10.58,
+     "end": 16.493
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/09.wav",
+   "dur": 21.684,
+   "sentences": [
+    {
+     "text": "And Cassander had reason to be afraid.",
+     "start": 0.0,
+     "end": 2.943
+    },
+    {
+     "text": "In the last years of Alexander's reign, men who displeased him did not always survive.",
+     "start": 3.323,
+     "end": 8.925
+    },
+    {
+     "text": "On his return from India, several governors who had abused their power in his absence were executed.",
+     "start": 9.305,
+     "end": 15.783
+    },
+    {
+     "text": "Alexander's own treasurer, Harpalus, fled with a fortune rather than face him.",
+     "start": 16.163,
+     "end": 21.684
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/10.wav",
+   "dur": 8.338,
+   "sentences": [
+    {
+     "text": "And Antipater had another son at the court.",
+     "start": 0.0,
+     "end": 2.984
+    },
+    {
+     "text": "His name was Iolaus, and he held one of the most trusted jobs in the palace.",
+     "start": 3.364,
+     "end": 8.338
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/11.wav",
+   "dur": 4.056,
+   "sentences": [
+    {
+     "text": "He was Alexander's cupbearer: the man who poured the king's wine.",
+     "start": 0.0,
+     "end": 4.056
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_suspect/12.wav",
+   "dur": 7.231,
+   "sentences": [
+    {
+     "text": "Keep those three names in mind: Antipater, Cassander, and Iolaus.",
+     "start": 0.0,
+     "end": 5.282
+    },
+    {
+     "text": "We will come back to them.",
+     "start": 5.662,
+     "end": 7.231
+    }
+   ]
+  }
+ ]
+}

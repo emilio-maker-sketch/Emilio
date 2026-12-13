@@ -1,0 +1,161 @@
+{
+ "id": "07_plant",
+ "title": "CHAPTER 7: THE PLANT THEORY",
+ "paras": [
+  {
+   "wav": "build/narration/07_plant/00.wav",
+   "dur": 12.213,
+   "sentences": [
+    {
+     "text": "In 2014, a team led by the toxicologist Leo Schep, of the New Zealand National Poisons Centre, published a study in the journal Clinical Toxicology.",
+     "start": 0.0,
+     "end": 12.213
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_plant/01.wav",
+   "dur": 8.606,
+   "sentences": [
+    {
+     "text": "They asked a simple question.",
+     "start": 0.0,
+     "end": 2.046
+    },
+    {
+     "text": "If Alexander was poisoned, which poison could fit an illness that lasted about twelve days?",
+     "start": 2.426,
+     "end": 8.606
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_plant/02.wav",
+   "dur": 6.464,
+   "sentences": [
+    {
+     "text": "They went through the candidates.",
+     "start": 0.0,
+     "end": 1.875
+    },
+    {
+     "text": "Arsenic and strychnine, they argued, would have killed him much faster.",
+     "start": 2.255,
+     "end": 6.464
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_plant/03.wav",
+   "dur": 6.474,
+   "sentences": [
+    {
+     "text": "But one plant stood out: white hellebore, known to the Greeks and used by their doctors as a medicine.",
+     "start": 0.0,
+     "end": 6.474
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_plant/04.wav",
+   "dur": 9.972,
+   "sentences": [
+    {
+     "text": "In small amounts, it was a purge.",
+     "start": 0.0,
+     "end": 2.36
+    },
+    {
+     "text": "In larger amounts, it could kill.",
+     "start": 2.74,
+     "end": 4.957
+    },
+    {
+     "text": "And its effects could last for days: weakness, pain, a slowing heart.",
+     "start": 5.337,
+     "end": 9.972
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_plant/05.wav",
+   "dur": 5.442,
+   "sentences": [
+    {
+     "text": "Mixed into strong, sweet wine, they suggested, its bitter taste could be hidden.",
+     "start": 0.0,
+     "end": 5.442
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_plant/06.wav",
+   "dur": 9.705,
+   "sentences": [
+    {
+     "text": "It is a striking theory.",
+     "start": 0.0,
+     "end": 1.612
+    },
+    {
+     "text": "But even its authors present it only as a possibility.",
+     "start": 1.992,
+     "end": 5.579
+    },
+    {
+     "text": "There is no body to test, no sample, and no proof.",
+     "start": 5.959,
+     "end": 9.705
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_plant/07.wav",
+   "dur": 3.397,
+   "sentences": [
+    {
+     "text": "And many doctors think we do not need poison at all.",
+     "start": 0.0,
+     "end": 3.397
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_plant/08.wav",
+   "dur": 14.781,
+   "sentences": [
+    {
+     "text": "White hellebore was not a secret.",
+     "start": 0.0,
+     "end": 2.296
+    },
+    {
+     "text": "Greek doctors used it to make patients vomit, and the dangers of too large a dose were well known.",
+     "start": 2.676,
+     "end": 9.003
+    },
+    {
+     "text": "If someone in Alexander's household wanted to poison him, it would have been within reach.",
+     "start": 9.383,
+     "end": 14.781
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_plant/09.wav",
+   "dur": 10.084,
+   "sentences": [
+    {
+     "text": "But the same plant could have been given as a medicine.",
+     "start": 0.0,
+     "end": 3.128
+    },
+    {
+     "text": "Some historians have wondered whether a doctor, trying to cure the king's fever, could have done more harm than good.",
+     "start": 3.508,
+     "end": 10.084
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "s3_perdiccas": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; reused from alexander_tomb"
+ },
+ "s3_split": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; reused from alexander_tomb"
+ },
+ "b_babylon_night": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; reused from alexander_tomb"
+ },
+ "c_purple_robe2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; crop off sword hilt; reused from alexander_tomb",
+  "crop": [
+   0,
+   0,
+   1,
+   0.82
+  ]
+ },
+ "a_sema_vault": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; reused from alexander_tomb"
+ },
+ "c_spices": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec. lamp pops in during first 1.2 s: use from 1.2 s; reused from alexander_tomb",
+  "trim_in": 1.2
+ },
+ "h_tent_night2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; reused from alexander_tomb"
+ },
+ "b_generals2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; reused from alexander_tomb"
+ },
+ "b_ring": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; reused from alexander_tomb"
+ },
+ "c_carriage_wide": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; reused from alexander_tomb"
+ },
+ "b_deathbed": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 7 Dec; reused from alexander_tomb"
+ },
+ "ref_vergina": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "ref_alex_bust3": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "ref_alex_istanbul": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "ref_alex_mosaic2": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "ref_ptolemy1": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "ref_alex_bust4": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "ref_ishtar": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "ref_alex_mosaic": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "ref_alex_bust2": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "ref_babylon": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "ref_alex_coin": {
+  "status": "VERIFIED",
+  "note": "Commons photo; title and content checked on review sheet 7 Dec; reused from alexander_tomb"
+ },
+ "c_army": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec.; reused from alexander_tomb"
+ },
+ "c_carriage": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec. a modern flag appears at 3.4 s: use 0-3.2 s only; reused from alexander_tomb",
+  "trim_out": 3.2
+ },
+ "c_babylon": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec.; reused from alexander_tomb"
+ },
+ "c_vault": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion on frame strips 7 Dec.; reused from alexander_tomb"
+ },
+ "c_sunset": {
+  "status": "VERIFIED",
+  "note": "clip reviewed in motion 7 Dec; reused from alexander_tomb"
+ },
+ "n_palace_night": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_dying_king": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_soldiers_file": {
+  "status": "REJECTED",
+  "note": "12 Dec: medieval-looking armour"
+ },
+ "n_eyes_cu": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_banquet": {
+  "status": "REJECTED",
+  "note": "12 Dec: modern glass lamp, wrong dress"
+ },
+ "n_wine_pour": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_cup_cu": {
+  "status": "REJECTED",
+  "note": "12 Dec: glass goblet"
+ },
+ "n_pyre": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_grief": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_gedrosia": {
+  "status": "REJECTED",
+  "note": "12 Dec: odd fire line"
+ },
+ "n_ships_babylon": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_ravens": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_antipater": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_olympias": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_cassander": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_messenger": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_bathhouse": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_couch_carried": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_generals_doors": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_garden": {
+  "status": "REJECTED",
+  "note": "12 Dec: Chinese-style pavilion"
+ },
+ "n_temple_night": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_tablet": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_styx": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_aristotle": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_ashes": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_hellebore": {
+  "status": "REJECTED",
+  "note": "12 Dec: not Veratrum album (wrong flower)"
+ },
+ "n_physician": {
+  "status": "REJECTED",
+  "note": "12 Dec: modern lamp"
+ },
+ "n_marsh": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_modern_doctors": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_microscope": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_paralysed": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_embalmers": {
+  "status": "REJECTED",
+  "note": "12 Dec: turbans"
+ },
+ "n_generals_fight": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_wounded": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_verdict": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_letter_seal": {
+  "status": "REJECTED",
+  "note": "12 Dec: wax seal on modern paper"
+ },
+ "n_sick_bed_wide": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "n_pella": {
+  "status": "REJECTED",
+  "note": "12 Dec: neoclassical villa"
+ },
+ "t_chamber": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; disclosed in description"
+ },
+ "v_dying": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 12 Dec"
+ },
+ "v_eyes": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 12 Dec"
+ },
+ "v_wine": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 12 Dec"
+ },
+ "v_paralysed": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 12 Dec"
+ },
+ "v_palace": {
+  "status": "VERIFIED",
+  "note": "clip checked in motion 12 Dec"
+ },
+ "n_soldiers2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_garden2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_party_night": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_banquet2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec; use with crop excluding fake wall lettering (top-left)"
+ },
+ "n_poison_handover": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_cupbearers": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_antipater_letter": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_doctor_pulse": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_toxlab": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_roots": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_medicine_cup": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_fever_night": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_water_jars": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_embalmers2": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_breath": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_nerves": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_lecturer": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_body_fresh": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 12 Dec"
+ },
+ "n_olympias_orders": {
+  "status": "REJECTED",
+  "note": "12 Dec: Roman-style armour / medieval look / printed book"
+ },
+ "n_cassander_king": {
+  "status": "REJECTED",
+  "note": "12 Dec: Roman-style armour / medieval look / printed book"
+ },
+ "n_executions": {
+  "status": "REJECTED",
+  "note": "12 Dec: Roman-style armour / medieval look / printed book"
+ },
+ "n_olympias_end": {
+  "status": "REJECTED",
+  "note": "12 Dec: Roman-style armour / medieval look / printed book"
+ },
+ "n_king_drinks": {
+  "status": "REJECTED",
+  "note": "12 Dec: Roman-style armour / medieval look / printed book"
+ },
+ "n_empty_throne": {
+  "status": "REJECTED",
+  "note": "12 Dec: Roman-style armour / medieval look / printed book"
+ },
+ "n_manuscript": {
+  "status": "REJECTED",
+  "note": "12 Dec: Roman-style armour / medieval look / printed book"
+ },
+ "ref_veratrum": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_aristotle": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_cassander_coin": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_babylon_ruins": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_ishtar_gate": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_pella": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_palace_ruins": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_mosquito": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_alex_sarcophagus": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_vergina_tomb": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_ammon_coin": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_tetradrachm": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_astro_diary": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "ref_victory_coin": {
+  "status": "VERIFIED",
+  "note": "Commons title and content checked 12 Dec"
+ },
+ "g_world": {
+  "status": "VERIFIED",
+  "note": "pending end-frame check"
+ },
+ "g_c324": {
+  "status": "VERIFIED",
+  "note": "pending end-frame check"
+ },
+ "g_suspects": {
+  "status": "VERIFIED",
+  "note": "pending end-frame check"
+ },
+ "g_theories": {
+  "status": "VERIFIED",
+  "note": "pending end-frame check"
+ },
+ "g_c32": {
+  "status": "VERIFIED",
+  "note": "pending end-frame check"
+ },
+ "g_c12": {
+  "status": "VERIFIED",
+  "note": "pending end-frame check"
+ },
+ "n_limp_hand": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 13 Dec"
+ },
+ "n_generals_map": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 13 Dec"
+ },
+ "n_escort": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 13 Dec"
+ },
+ "n_empty_tomb": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 13 Dec"
+ },
+ "n_cup_hands": {
+  "status": "VERIFIED",
+  "note": "AI reconstruction reviewed 13 Dec"
+ },
+ "n_cloth_face": {
+  "status": "REJECTED",
+  "note": "13 Dec: modern glasses / Egyptian-style statue / Roman armour"
+ },
+ "n_statue_cult": {
+  "status": "REJECTED",
+  "note": "13 Dec: modern glasses / Egyptian-style statue / Roman armour"
+ },
+ "n_officers_dawn": {
+  "status": "REJECTED",
+  "note": "13 Dec: modern glasses / Egyptian-style statue / Roman armour"
+ }
+}

@@ -144,3 +144,15 @@ production/sahura/build/cs/
 production/sahura/build/strip_*.jpg
 production/sahura/build/music
 production/sahura/build/sfx
+production/alexander_death/build/*.log
+production/alexander_death/build/full.mp4
+production/alexander_death/build/full_check/
+production/alexander_death/build/prep/
+production/alexander_death/build/parts/
+production/alexander_death/build/gen/
+production/alexander_death/build/music
+production/alexander_death/build/sfx
+production/alexander_death/build/narration/*.wav
+production/alexander_death/build/narration/*/
+production/alexander_death/build/audio/
+production/alexander_death/build/ct/

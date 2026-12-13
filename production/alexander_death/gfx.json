@@ -1,0 +1,188 @@
+{
+ "world": {
+  "type": "map",
+  "dur": 6.9,
+  "bounds": [
+   15.0,
+   80.0,
+   12.0,
+   46.0
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 46,
+    "lat": 31,
+    "z": 1.0
+   },
+   {
+    "t": 6.9,
+    "lon": 48,
+    "lat": 30,
+    "z": 1.04
+   }
+  ],
+  "header": {
+   "kicker": "334-323 BC",
+   "title": "ALEXANDER'S CONQUESTS",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "Macedonia",
+    "lon": 22.5,
+    "lat": 40.75,
+    "style": "major",
+    "t": 0.3,
+    "off": [
+     80,
+     140
+    ]
+   },
+   {
+    "text": "Egypt",
+    "lon": 31.2,
+    "lat": 29.9,
+    "style": "minor",
+    "t": 0.9
+   },
+   {
+    "text": "Babylon",
+    "lon": 44.42,
+    "lat": 32.54,
+    "style": "major",
+    "t": 1.5
+   },
+   {
+    "text": "India",
+    "lon": 70.5,
+    "lat": 29.0,
+    "style": "minor",
+    "t": 2.1,
+    "off": [
+     -130,
+     40
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Positions approximate"
+ },
+ "c324": {
+  "type": "map",
+  "dur": 7.9,
+  "bounds": [
+   38.0,
+   56.0,
+   28.0,
+   40.0
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 46,
+    "lat": 34,
+    "z": 1.0
+   },
+   {
+    "t": 6,
+    "lon": 46.5,
+    "lat": 34,
+    "z": 1.08
+   }
+  ],
+  "header": {
+   "kicker": "Autumn 324 BC",
+   "title": "ECBATANA AND BABYLON",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "Ecbatana",
+    "lon": 48.51,
+    "lat": 34.8,
+    "style": "major",
+    "t": 0.3
+   },
+   {
+    "text": "Babylon",
+    "lon": 44.42,
+    "lat": 32.54,
+    "style": "major",
+    "t": 1.0
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Positions approximate"
+ },
+ "suspects": {
+  "type": "chrono",
+  "dur": 9.8,
+  "kicker": "The suspects",
+  "title": "THREE NAMES",
+  "events": [
+   {
+    "date": "ANTIPATER",
+    "label": "Regent of Macedonia",
+    "t": 0.3
+   },
+   {
+    "date": "CASSANDER",
+    "label": "His son, sent to Babylon",
+    "t": 1.6
+   },
+   {
+    "date": "IOLAUS",
+    "label": "The king's cupbearer",
+    "t": 2.9,
+    "fire": true
+   }
+  ]
+ },
+ "theories": {
+  "type": "chrono",
+  "dur": 8.2,
+  "kicker": "Modern theories",
+  "title": "WHAT KILLED ALEXANDER?",
+  "events": [
+   {
+    "date": "1998",
+    "label": "Typhoid fever",
+    "t": 0.3
+   },
+   {
+    "date": "2003",
+    "label": "West Nile virus",
+    "t": 1.5
+   },
+   {
+    "date": "2014",
+    "label": "White hellebore poison",
+    "t": 2.7
+   },
+   {
+    "date": "2018",
+    "label": "Guillain-Barr\u00e9",
+    "t": 3.9
+   }
+  ]
+ },
+ "c32": {
+  "type": "counter",
+  "dur": 11.6,
+  "value": 32,
+  "fmt": "{n}",
+  "kicker": "Babylon, June 323 BC",
+  "sub": "years old",
+  "source": "Arrian 7.28"
+ },
+ "c12": {
+  "type": "counter",
+  "dur": 13.5,
+  "value": 12,
+  "fmt": "ABOUT {n} DAYS",
+  "kicker": "The Royal Diaries",
+  "sub": "from the first fever to death",
+  "source": "Arrian 7.25-26; Plutarch 76"
+ }
+}

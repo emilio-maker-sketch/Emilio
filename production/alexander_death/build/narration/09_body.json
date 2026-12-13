@@ -1,0 +1,183 @@
+{
+ "id": "09_body",
+ "title": "CHAPTER 9: THE BODY THAT DID NOT DECAY",
+ "paras": [
+  {
+   "wav": "build/narration/09_body/00.wav",
+   "dur": 3.762,
+   "sentences": [
+    {
+     "text": "After Alexander died, his generals did not bury him.",
+     "start": 0.0,
+     "end": 3.762
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/01.wav",
+   "dur": 9.593,
+   "sentences": [
+    {
+     "text": "They argued over who would rule.",
+     "start": 0.0,
+     "end": 2.008
+    },
+    {
+     "text": "The quarrel turned violent.",
+     "start": 2.388,
+     "end": 4.2
+    },
+    {
+     "text": "For days, the body of the king lay where it was, in the summer heat of Babylon.",
+     "start": 4.58,
+     "end": 9.593
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/02.wav",
+   "dur": 14.272,
+   "sentences": [
+    {
+     "text": "When the embalmers finally came, Plutarch says, they found something extraordinary.",
+     "start": 0.0,
+     "end": 5.124
+    },
+    {
+     "text": "Although the body had lain for many days in hot and stifling places, it showed no sign of decay.",
+     "start": 5.504,
+     "end": 11.917
+    },
+    {
+     "text": "It was still clean and fresh.",
+     "start": 12.297,
+     "end": 14.272
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/03.wav",
+   "dur": 4.959,
+   "sentences": [
+    {
+     "text": "The ancient writers took this as a sign that Alexander was more than a man.",
+     "start": 0.0,
+     "end": 4.959
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/04.wav",
+   "dur": 12.008,
+   "sentences": [
+    {
+     "text": "In 2018, a lecturer from the University of Otago in New Zealand, Dr Katherine Hall, offered a far darker explanation in the journal Ancient History Bulletin.",
+     "start": 0.0,
+     "end": 12.008
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/05.wav",
+   "dur": 10.837,
+   "sentences": [
+    {
+     "text": "She argued that the details fit a rare disorder called Guillain-Barr\u00e9 syndrome, in which the body's immune system attacks its own nerves, often after an infection.",
+     "start": 0.0,
+     "end": 10.837
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/06.wav",
+   "dur": 10.593,
+   "sentences": [
+    {
+     "text": "It causes a paralysis that spreads through the body, while the mind can stay clear.",
+     "start": 0.0,
+     "end": 5.053
+    },
+    {
+     "text": "In severe cases, breathing becomes so shallow that a person can look dead.",
+     "start": 5.433,
+     "end": 10.593
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/07.wav",
+   "dur": 9.177,
+   "sentences": [
+    {
+     "text": "That, she suggested, could explain why Alexander could not speak but still recognised his men.",
+     "start": 0.0,
+     "end": 5.993
+    },
+    {
+     "text": "And it could explain the body that did not decay.",
+     "start": 6.373,
+     "end": 9.177
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/08.wav",
+   "dur": 5.276,
+   "sentences": [
+    {
+     "text": "Because, in her view, Alexander may not yet have been dead when he was declared dead.",
+     "start": 0.0,
+     "end": 5.276
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/09.wav",
+   "dur": 10.252,
+   "sentences": [
+    {
+     "text": "In the ancient world, doctors checked for death by looking for breath.",
+     "start": 0.0,
+     "end": 3.988
+    },
+    {
+     "text": "A man whose breathing was too shallow to see, and who could not move, might have been thought to be dead.",
+     "start": 4.368,
+     "end": 10.252
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/10.wav",
+   "dur": 8.988,
+   "sentences": [
+    {
+     "text": "If she is right, the greatest conqueror in history may have lain paralysed, aware, while his generals argued over his empire around him.",
+     "start": 0.0,
+     "end": 8.988
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_body/11.wav",
+   "dur": 10.792,
+   "sentences": [
+    {
+     "text": "It is a chilling idea.",
+     "start": 0.0,
+     "end": 1.729
+    },
+    {
+     "text": "But like every other theory, it cannot be proved.",
+     "start": 2.109,
+     "end": 5.176
+    },
+    {
+     "text": "Our accounts were written centuries after his death, and his body has never been found.",
+     "start": 5.556,
+     "end": 10.792
+    }
+   ]
+  }
+ ]
+}

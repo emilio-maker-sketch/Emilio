@@ -1,0 +1,235 @@
+{
+ "id": "04_twelve_days",
+ "title": "CHAPTER 4: TWELVE DAYS",
+ "paras": [
+  {
+   "wav": "build/narration/04_twelve_days/00.wav",
+   "dur": 6.685,
+   "sentences": [
+    {
+     "text": "According to the Royal Diaries, Alexander drank with Medius, slept, and then woke with a fever.",
+     "start": 0.0,
+     "end": 6.685
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/01.wav",
+   "dur": 16.083,
+   "sentences": [
+    {
+     "text": "He was carried on a couch to make the daily sacrifices to the gods.",
+     "start": 0.0,
+     "end": 4.238
+    },
+    {
+     "text": "He bathed.",
+     "start": 4.618,
+     "end": 5.5
+    },
+    {
+     "text": "He lay in the bath-house and talked with his officers.",
+     "start": 5.88,
+     "end": 9.028
+    },
+    {
+     "text": "He gave them orders for the coming expedition: the army was to march in four days, the fleet in five.",
+     "start": 9.408,
+     "end": 16.083
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/02.wav",
+   "dur": 2.211,
+   "sentences": [
+    {
+     "text": "Day after day, the fever rose.",
+     "start": 0.0,
+     "end": 2.211
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/03.wav",
+   "dur": 9.19,
+   "sentences": [
+    {
+     "text": "He was moved across the river to a garden.",
+     "start": 0.0,
+     "end": 2.551
+    },
+    {
+     "text": "He bathed again.",
+     "start": 2.931,
+     "end": 4.227
+    },
+    {
+     "text": "He still met his commanders.",
+     "start": 4.607,
+     "end": 6.605
+    },
+    {
+     "text": "But each day the fever was stronger.",
+     "start": 6.985,
+     "end": 9.19
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/04.wav",
+   "dur": 1.627,
+   "sentences": [
+    {
+     "text": "Then he lost his voice.",
+     "start": 0.0,
+     "end": 1.627
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/05.wav",
+   "dur": 8.783,
+   "sentences": [
+    {
+     "text": "His generals gathered at the doors.",
+     "start": 0.0,
+     "end": 2.319
+    },
+    {
+     "text": "The soldiers demanded to see him, afraid that he was already dead and that it was being hidden from them.",
+     "start": 2.699,
+     "end": 8.783
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/06.wav",
+   "dur": 11.61,
+   "sentences": [
+    {
+     "text": "They were allowed in.",
+     "start": 0.0,
+     "end": 1.172
+    },
+    {
+     "text": "One by one, they filed past his bed.",
+     "start": 1.552,
+     "end": 4.472
+    },
+    {
+     "text": "Alexander could not speak.",
+     "start": 4.852,
+     "end": 6.813
+    },
+    {
+     "text": "He could only raise his head a little and greet each man with his eyes.",
+     "start": 7.193,
+     "end": 11.61
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/07.wav",
+   "dur": 12.204,
+   "sentences": [
+    {
+     "text": "Some of his officers spent the night in the temple of a healing god, asking whether Alexander should be brought there to be cured.",
+     "start": 0.0,
+     "end": 7.733
+    },
+    {
+     "text": "The answer, the diaries say, was that he should stay where he was.",
+     "start": 8.113,
+     "end": 12.204
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/08.wav",
+   "dur": 7.477,
+   "sentences": [
+    {
+     "text": "Near the end, his generals asked him the question that mattered most to them.",
+     "start": 0.0,
+     "end": 4.926
+    },
+    {
+     "text": "To whom did he leave his empire?",
+     "start": 5.306,
+     "end": 7.477
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/09.wav",
+   "dur": 5.56,
+   "sentences": [
+    {
+     "text": "According to Arrian and Diodorus, he answered with three words: \"To the strongest.\"",
+     "start": 0.0,
+     "end": 5.56
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/10.wav",
+   "dur": 11.314,
+   "sentences": [
+    {
+     "text": "Some writers add that he took the royal ring from his finger and gave it to his senior general, Perdiccas.",
+     "start": 0.0,
+     "end": 6.718
+    },
+    {
+     "text": "And that he said he foresaw a great funeral contest over his grave.",
+     "start": 7.098,
+     "end": 11.314
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/11.wav",
+   "dur": 5.921,
+   "sentences": [
+    {
+     "text": "If he said it, he was right.",
+     "start": 0.0,
+     "end": 1.831
+    },
+    {
+     "text": "His generals would fight each other for the next forty years.",
+     "start": 2.211,
+     "end": 5.921
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/12.wav",
+   "dur": 2.197,
+   "sentences": [
+    {
+     "text": "Soon after, Alexander died.",
+     "start": 0.0,
+     "end": 2.197
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_twelve_days/13.wav",
+   "dur": 7.998,
+   "sentences": [
+    {
+     "text": "He was thirty-two.",
+     "start": 0.0,
+     "end": 1.298
+    },
+    {
+     "text": "A Babylonian astronomer, writing on a clay tablet, recorded the day: the king had died.",
+     "start": 1.678,
+     "end": 7.998
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7534 @@
+{
+ "duration": 1517.3470000000002,
+ "items": [
+  {
+   "type": "shot",
+   "id": "00-00-0",
+   "sid": "00-00-0",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 0.0,
+   "dur": 6.661,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "c_babylon",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/c_babylon.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "stamp": [
+    "BABYLON",
+    "JUNE, 323 BC"
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/c_babylon.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 0.6,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/00_cold_open/00.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-01-0",
+   "sid": "00-01-0",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 6.661,
+   "dur": 3.173,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "v_palace",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_palace.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_palace.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 7.261,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/00_cold_open/01.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-01-1",
+   "sid": "00-01-1",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 9.834,
+   "dur": 4.276,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_sick_bed_wide",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_sick_bed_wide.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-0",
+   "sid": "00-02-0",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 14.11,
+   "dur": 2.756,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_alex_mosaic",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_mosaic.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Alexander the Great",
+    "Alexander Mosaic, Pompeii"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 14.71,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/00_cold_open/02.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-02-1",
+   "sid": "00-02-1",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 16.866,
+   "dur": 6.3,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "world",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/g_world.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/g_world.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-02-2",
+   "sid": "00-02-2",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 23.166,
+   "dur": 6.28,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "c_army",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/c_army.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/c_army.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-0",
+   "sid": "00-03-0",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 29.446,
+   "dur": 3.76,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "v_eyes",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_eyes.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_eyes.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 30.046,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/00_cold_open/03.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-04-0",
+   "sid": "00-04-0",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 33.206,
+   "dur": 4.313,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "v_dying",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_dying.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_dying.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 33.806,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/00_cold_open/04.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-04-1",
+   "sid": "00-04-1",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 37.519,
+   "dur": 3.915,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_eyes_cu",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_eyes_cu.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-05-0",
+   "sid": "00-05-0",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 41.434,
+   "dur": 5.297,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "b_deathbed",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/b_deathbed.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 42.034,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/00_cold_open/05.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-06-0",
+   "sid": "00-06-0",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 46.731,
+   "dur": 6.23,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_marsh",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_marsh.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 47.331,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/00_cold_open/06.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-06-1",
+   "sid": "00-06-1",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 52.961,
+   "dur": 6.518,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "v_wine",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_wine.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_wine.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-07-0",
+   "sid": "00-07-0",
+   "chapter": "00_cold_open",
+   "para": 7,
+   "start": 59.479,
+   "dur": 6.639,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_modern_doctors",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_modern_doctors.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 60.079,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/00_cold_open/07.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-07-1",
+   "sid": "00-07-1",
+   "chapter": "00_cold_open",
+   "para": 7,
+   "start": 66.118,
+   "dur": 2.808,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_microscope",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_microscope.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-08-0",
+   "sid": "00-08-0",
+   "chapter": "00_cold_open",
+   "para": 8,
+   "start": 68.926,
+   "dur": 13.115,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_generals_fight",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_generals_fight.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 69.526,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/00_cold_open/08.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-08-1",
+   "sid": "00-08-1",
+   "chapter": "00_cold_open",
+   "para": 8,
+   "start": 82.041,
+   "dur": 2.875,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "v_paralysed",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_paralysed.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_paralysed.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-09-0",
+   "sid": "00-09-0",
+   "chapter": "00_cold_open",
+   "para": 9,
+   "start": 84.916,
+   "dur": 6.62,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "t_chamber",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/t_chamber.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 85.516,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/00_cold_open/09.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "title",
+   "start": 91.53599999999999,
+   "dur": 3.0,
+   "chapter": "00_cold_open",
+   "bg": {
+    "id": "00-08-1",
+    "grade": "night",
+    "desc": "v_paralysed",
+    "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_paralysed.mp4",
+    "clip_from": 82.041,
+    "clip_dur": 3.675
+   }
+  },
+  {
+   "type": "card",
+   "start": 94.53599999999999,
+   "dur": 2.0,
+   "line1": "CHAPTER 1",
+   "line2": "THE LAST CAMPAIGN",
+   "chapter": "01_last_campaign",
+   "bg": {
+    "id": "01-03-1",
+    "grade": "gold",
+    "desc": "n_grief",
+    "clip": null,
+    "clip_from": 133.992,
+    "clip_dur": 8.392
+   }
+  },
+  {
+   "type": "voice",
+   "start": 96.136,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/00.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-00-0",
+   "sid": "01-00-0",
+   "chapter": "01_last_campaign",
+   "para": 0,
+   "start": 96.136,
+   "dur": 9.323,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "n_palace_night",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_palace_night.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-01-0",
+   "sid": "01-01-0",
+   "chapter": "01_last_campaign",
+   "para": 1,
+   "start": 105.459,
+   "dur": 6.544,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "h_tent_night2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/h_tent_night2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 106.059,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/01.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-01-1",
+   "sid": "01-01-1",
+   "chapter": "01_last_campaign",
+   "para": 1,
+   "start": 112.003,
+   "dur": 5.03,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/h_tent_night2.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-01-2",
+   "sid": "01-01-2",
+   "chapter": "01_last_campaign",
+   "para": 1,
+   "start": 117.033,
+   "dur": 4.627,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/h_tent_night2.png",
+   "crop": [
+    0.08,
+    0.27,
+    0.62,
+    0.93
+   ],
+   "focus": [
+    0.35,
+    0.6000000000000001
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-02-0",
+   "sid": "01-02-0",
+   "chapter": "01_last_campaign",
+   "para": 2,
+   "start": 121.66,
+   "dur": 5.042,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/h_tent_night2.png",
+   "crop": [
+    0.28,
+    0.28,
+    0.82,
+    0.82
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 122.26,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/02.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-03-0",
+   "sid": "01-03-0",
+   "chapter": "01_last_campaign",
+   "para": 3,
+   "start": 126.702,
+   "dur": 7.29,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c324",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/g_c324.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/g_c324.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 127.302,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/03.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-03-1",
+   "sid": "01-03-1",
+   "chapter": "01_last_campaign",
+   "para": 3,
+   "start": 133.992,
+   "dur": 7.592,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "n_grief",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_grief.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-04-0",
+   "sid": "01-04-0",
+   "chapter": "01_last_campaign",
+   "para": 4,
+   "start": 141.584,
+   "dur": 9.422,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "n_pyre",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_pyre.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 142.184,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/04.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-05-0",
+   "sid": "01-05-0",
+   "chapter": "01_last_campaign",
+   "para": 5,
+   "start": 151.006,
+   "dur": 6.611,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_pyre.png",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 151.606,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/05.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-06-0",
+   "sid": "01-06-0",
+   "chapter": "01_last_campaign",
+   "para": 6,
+   "start": 157.617,
+   "dur": 3.793,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_alex_bust3",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_bust3.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Alexander the Great",
+    "portrait, Hellenistic period"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 158.217,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/06.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-06-1",
+   "sid": "01-06-1",
+   "chapter": "01_last_campaign",
+   "para": 6,
+   "start": 161.41,
+   "dur": 9.035,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_bust3.jpg",
+   "crop": [
+    0.14,
+    0.0,
+    0.86,
+    0.73
+   ],
+   "focus": [
+    0.5,
+    0.365
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-06-2",
+   "sid": "01-06-2",
+   "chapter": "01_last_campaign",
+   "para": 6,
+   "start": 170.445,
+   "dur": 4.431,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_bust3.jpg",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-07-0",
+   "sid": "01-07-0",
+   "chapter": "01_last_campaign",
+   "para": 7,
+   "start": 174.876,
+   "dur": 4.504,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "c_purple_robe2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/c_purple_robe2.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.82
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 175.476,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/07.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-07-1",
+   "sid": "01-07-1",
+   "chapter": "01_last_campaign",
+   "para": 7,
+   "start": 179.38,
+   "dur": 5.706,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/c_purple_robe2.png",
+   "crop": [
+    0.2,
+    0.164,
+    0.8,
+    0.656
+   ],
+   "focus": [
+    0.5,
+    0.41000000000000003
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-07-2",
+   "sid": "01-07-2",
+   "chapter": "01_last_campaign",
+   "para": 7,
+   "start": 185.086,
+   "dur": 6.732,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/c_purple_robe2.png",
+   "crop": [
+    0.1,
+    0.24599999999999997,
+    0.7,
+    0.738
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.492
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-08-0",
+   "sid": "01-08-0",
+   "chapter": "01_last_campaign",
+   "para": 8,
+   "start": 191.818,
+   "dur": 7.21,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_ishtar_gate",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_ishtar_gate.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Ishtar Gate of Babylon",
+    "reconstructed in the Pergamon Museum, Berlin"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 192.418,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/08.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-08-1",
+   "sid": "01-08-1",
+   "chapter": "01_last_campaign",
+   "para": 8,
+   "start": 199.028,
+   "dur": 5.07,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_ishtar_gate.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-09-0",
+   "sid": "01-09-0",
+   "chapter": "01_last_campaign",
+   "para": 9,
+   "start": 204.098,
+   "dur": 4.473,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "n_ships_babylon",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_ships_babylon.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 204.698,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/09.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-09-1",
+   "sid": "01-09-1",
+   "chapter": "01_last_campaign",
+   "para": 9,
+   "start": 208.571,
+   "dur": 6.7,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_ships_babylon.png",
+   "crop": [
+    0.3,
+    0.3,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-10-0",
+   "sid": "01-10-0",
+   "chapter": "01_last_campaign",
+   "para": 10,
+   "start": 215.271,
+   "dur": 5.927,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_babylon",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_babylon.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Babylon",
+    "the ruins today, Iraq"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 215.871,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/10.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-10-1",
+   "sid": "01-10-1",
+   "chapter": "01_last_campaign",
+   "para": 10,
+   "start": 221.198,
+   "dur": 4.243,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_babylon.jpg",
+   "crop": [
+    0.14,
+    0.24,
+    0.86,
+    0.96
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-11-0",
+   "sid": "01-11-0",
+   "chapter": "01_last_campaign",
+   "para": 11,
+   "start": 225.441,
+   "dur": 11.438,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_babylon_ruins",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_babylon_ruins.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Babylon",
+    "Iraq, today"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 226.041,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/11.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-11-1",
+   "sid": "01-11-1",
+   "chapter": "01_last_campaign",
+   "para": 11,
+   "start": 236.879,
+   "dur": 3.046,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_babylon_ruins.jpg",
+   "crop": [
+    0.04,
+    0.14,
+    0.76,
+    0.86
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-12-0",
+   "sid": "01-12-0",
+   "chapter": "01_last_campaign",
+   "para": 12,
+   "start": 239.925,
+   "dur": 12.888,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "n_ravens",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_ravens.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 240.525,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/12.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-13-0",
+   "sid": "01-13-0",
+   "chapter": "01_last_campaign",
+   "para": 13,
+   "start": 252.813,
+   "dur": 8.845,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_alex_mosaic2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_mosaic2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 253.413,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/13.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "shot",
+   "id": "01-13-1",
+   "sid": "01-13-1",
+   "chapter": "01_last_campaign",
+   "para": 13,
+   "start": 261.658,
+   "dur": 4.177,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_mosaic2.jpg",
+   "crop": [
+    0.14,
+    0.04,
+    0.86,
+    0.76
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-14-0",
+   "sid": "01-14-0",
+   "chapter": "01_last_campaign",
+   "para": 14,
+   "start": 265.835,
+   "dur": 7.42,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "n_messenger",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_messenger.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 266.435,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/01_last_campaign/14.wav",
+   "chapter": "01_last_campaign"
+  },
+  {
+   "type": "card",
+   "start": 273.255,
+   "dur": 2.0,
+   "line1": "CHAPTER 2",
+   "line2": "THE SUSPECT IN MACEDONIA",
+   "chapter": "02_suspect",
+   "bg": {
+    "id": "02-07-0",
+    "grade": "warm",
+    "desc": "n_cassander",
+    "clip": null,
+    "clip_from": 342.821,
+    "clip_dur": 10.964
+   }
+  },
+  {
+   "type": "voice",
+   "start": 274.855,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/00.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-00-0",
+   "sid": "02-00-0",
+   "chapter": "02_suspect",
+   "para": 0,
+   "start": 274.855,
+   "dur": 3.397,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_antipater",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_antipater.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-01-0",
+   "sid": "02-01-0",
+   "chapter": "02_suspect",
+   "para": 1,
+   "start": 278.252,
+   "dur": 10.433,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_pella",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_pella.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Pella",
+    "capital of Macedonia, ruins today"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 278.852,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/01.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-01-1",
+   "sid": "02-01-1",
+   "chapter": "02_suspect",
+   "para": 1,
+   "start": 288.685,
+   "dur": 5.248,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_pella.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-02-0",
+   "sid": "02-02-0",
+   "chapter": "02_suspect",
+   "para": 2,
+   "start": 293.933,
+   "dur": 9.959,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_olympias",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_olympias.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 294.533,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/02.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-02-1",
+   "sid": "02-02-1",
+   "chapter": "02_suspect",
+   "para": 2,
+   "start": 303.892,
+   "dur": 4.889,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_olympias.png",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-03-0",
+   "sid": "02-03-0",
+   "chapter": "02_suspect",
+   "para": 3,
+   "start": 308.781,
+   "dur": 8.09,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_olympias.png",
+   "crop": [
+    0.1,
+    0.2,
+    0.7,
+    0.8
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 309.381,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/03.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-03-1",
+   "sid": "02-03-1",
+   "chapter": "02_suspect",
+   "para": 3,
+   "start": 316.871,
+   "dur": 6.136,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_olympias.png",
+   "crop": [
+    0.3,
+    0.0,
+    0.9,
+    0.6
+   ],
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-04-0",
+   "sid": "02-04-0",
+   "chapter": "02_suspect",
+   "para": 4,
+   "start": 323.007,
+   "dur": 3.884,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_olympias.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 323.607,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/04.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-05-0",
+   "sid": "02-05-0",
+   "chapter": "02_suspect",
+   "para": 5,
+   "start": 326.891,
+   "dur": 4.598,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_cassander_coin",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_cassander_coin.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Cassander",
+    "on a coin of his reign"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 327.491,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/05.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-06-0",
+   "sid": "02-06-0",
+   "chapter": "02_suspect",
+   "para": 6,
+   "start": 331.489,
+   "dur": 11.332,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_cassander_coin.jpg",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 332.089,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/06.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-07-0",
+   "sid": "02-07-0",
+   "chapter": "02_suspect",
+   "para": 7,
+   "start": 342.821,
+   "dur": 9.864,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_cassander",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cassander.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 343.421,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/07.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-08-0",
+   "sid": "02-08-0",
+   "chapter": "02_suspect",
+   "para": 8,
+   "start": 352.685,
+   "dur": 7.018,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cassander.png",
+   "crop": [
+    0.2,
+    0.0,
+    0.8,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 353.285,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/08.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-08-1",
+   "sid": "02-08-1",
+   "chapter": "02_suspect",
+   "para": 8,
+   "start": 359.703,
+   "dur": 6.307,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cassander.png",
+   "crop": [
+    0.0,
+    0.3,
+    0.6,
+    0.9
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-08-2",
+   "sid": "02-08-2",
+   "chapter": "02_suspect",
+   "para": 8,
+   "start": 366.01,
+   "dur": 5.168,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_alex_istanbul",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_istanbul.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Alexander the Great",
+    "Istanbul Archaeology Museums"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-09-0",
+   "sid": "02-09-0",
+   "chapter": "02_suspect",
+   "para": 9,
+   "start": 371.178,
+   "dur": 9.785,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "s3_perdiccas",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/s3_perdiccas.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 371.778,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/09.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-09-1",
+   "sid": "02-09-1",
+   "chapter": "02_suspect",
+   "para": 9,
+   "start": 380.963,
+   "dur": 6.858,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/s3_perdiccas.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-09-2",
+   "sid": "02-09-2",
+   "chapter": "02_suspect",
+   "para": 9,
+   "start": 387.821,
+   "dur": 7.041,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_tetradrachm",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_tetradrachm.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Silver tetradrachm of Alexander",
+    "Cabinet des M\u00e9dailles, Paris"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-10-0",
+   "sid": "02-10-0",
+   "chapter": "02_suspect",
+   "para": 10,
+   "start": 394.862,
+   "dur": 10.338,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_wine_pour",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_wine_pour.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 395.462,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/10.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-11-0",
+   "sid": "02-11-0",
+   "chapter": "02_suspect",
+   "para": 11,
+   "start": 405.2,
+   "dur": 6.056,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_wine_pour.png",
+   "crop": [
+    0.2,
+    0.0,
+    0.8,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 405.8,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/11.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "shot",
+   "id": "02-12-0",
+   "sid": "02-12-0",
+   "chapter": "02_suspect",
+   "para": 12,
+   "start": 411.256,
+   "dur": 9.231,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "suspects",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/g_suspects.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/g_suspects.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 411.856,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/02_suspect/12.wav",
+   "chapter": "02_suspect"
+  },
+  {
+   "type": "card",
+   "start": 420.487,
+   "dur": 2.0,
+   "line1": "CHAPTER 3",
+   "line2": "THE PARTY AT MEDIUS'S HOUSE",
+   "chapter": "03_party",
+   "bg": {
+    "id": "03-05-0",
+    "grade": "night",
+    "desc": "n_tablet",
+    "clip": null,
+    "clip_from": 479.631,
+    "clip_dur": 11.338
+   }
+  },
+  {
+   "type": "voice",
+   "start": 422.087,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/03_party/00.wav",
+   "chapter": "03_party"
+  },
+  {
+   "type": "shot",
+   "id": "03-00-0",
+   "sid": "03-00-0",
+   "chapter": "03_party",
+   "para": 0,
+   "start": 422.087,
+   "dur": 10.513,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "b_babylon_night",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/b_babylon_night.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-01-0",
+   "sid": "03-01-0",
+   "chapter": "03_party",
+   "para": 1,
+   "start": 432.6,
+   "dur": 9.017,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_banquet2  {crop: 0.0,0.3,1.0,1.0}",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_banquet2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 433.2,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/03_party/01.wav",
+   "chapter": "03_party"
+  },
+  {
+   "type": "shot",
+   "id": "03-02-0",
+   "sid": "03-02-0",
+   "chapter": "03_party",
+   "para": 2,
+   "start": 441.617,
+   "dur": 5.896,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_banquet2.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 442.217,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/03_party/02.wav",
+   "chapter": "03_party"
+  },
+  {
+   "type": "shot",
+   "id": "03-03-0",
+   "sid": "03-03-0",
+   "chapter": "03_party",
+   "para": 3,
+   "start": 447.513,
+   "dur": 11.572,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_party_night",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_party_night.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 448.113,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/03_party/03.wav",
+   "chapter": "03_party"
+  },
+  {
+   "type": "shot",
+   "id": "03-03-1",
+   "sid": "03-03-1",
+   "chapter": "03_party",
+   "para": 3,
+   "start": 459.085,
+   "dur": 6.411,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_party_night.png",
+   "crop": [
+    0.28,
+    0.28,
+    0.82,
+    0.82
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-04-0",
+   "sid": "03-04-0",
+   "chapter": "03_party",
+   "para": 4,
+   "start": 465.496,
+   "dur": 10.611,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_alex_bust2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_bust2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Alexander the Great",
+    "portrait"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 466.096,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/03_party/04.wav",
+   "chapter": "03_party"
+  },
+  {
+   "type": "shot",
+   "id": "03-04-1",
+   "sid": "03-04-1",
+   "chapter": "03_party",
+   "para": 4,
+   "start": 476.107,
+   "dur": 3.524,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_bust2.jpg",
+   "crop": [
+    0.02,
+    0.0,
+    0.98,
+    0.97
+   ],
+   "focus": [
+    0.5,
+    0.485
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-05-0",
+   "sid": "03-05-0",
+   "chapter": "03_party",
+   "para": 5,
+   "start": 479.631,
+   "dur": 10.238,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_tablet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_tablet.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "scan",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 480.231,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/03_party/05.wav",
+   "chapter": "03_party"
+  },
+  {
+   "type": "shot",
+   "id": "03-05-1",
+   "sid": "03-05-1",
+   "chapter": "03_party",
+   "para": 5,
+   "start": 489.869,
+   "dur": 2.723,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_tablet.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-06-0",
+   "sid": "03-06-0",
+   "chapter": "03_party",
+   "para": 6,
+   "start": 492.592,
+   "dur": 4.732,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_tablet.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 493.192,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/03_party/06.wav",
+   "chapter": "03_party"
+  },
+  {
+   "type": "card",
+   "start": 497.32400000000007,
+   "dur": 2.0,
+   "line1": "CHAPTER 4",
+   "line2": "TWELVE DAYS",
+   "chapter": "04_twelve_days",
+   "bg": {
+    "id": "04-03-0",
+    "grade": "night",
+    "desc": "n_garden2",
+    "clip": null,
+    "clip_from": 529.303,
+    "clip_dur": 8.565
+   }
+  },
+  {
+   "type": "voice",
+   "start": 498.924,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/00.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-00-0",
+   "sid": "04-00-0",
+   "chapter": "04_twelve_days",
+   "para": 0,
+   "start": 498.924,
+   "dur": 8.085,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_dying_king",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_dying_king.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-01-0",
+   "sid": "04-01-0",
+   "chapter": "04_twelve_days",
+   "para": 1,
+   "start": 507.009,
+   "dur": 5.098,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_couch_carried",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_couch_carried.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 507.609,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/01.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-01-1",
+   "sid": "04-01-1",
+   "chapter": "04_twelve_days",
+   "para": 1,
+   "start": 512.107,
+   "dur": 4.79,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_bathhouse",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_bathhouse.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-01-2",
+   "sid": "04-01-2",
+   "chapter": "04_twelve_days",
+   "para": 1,
+   "start": 516.897,
+   "dur": 8.195,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_bathhouse.png",
+   "crop": [
+    0.1,
+    0.3,
+    0.7,
+    0.9
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-02-0",
+   "sid": "04-02-0",
+   "chapter": "04_twelve_days",
+   "para": 2,
+   "start": 525.092,
+   "dur": 4.211,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_bathhouse.png",
+   "crop": [
+    0.28,
+    0.18,
+    0.82,
+    0.72
+   ],
+   "focus": [
+    0.55,
+    0.44999999999999996
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 525.692,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/02.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-03-0",
+   "sid": "04-03-0",
+   "chapter": "04_twelve_days",
+   "para": 3,
+   "start": 529.303,
+   "dur": 7.465,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_garden2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_garden2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 529.903,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/03.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-03-1",
+   "sid": "04-03-1",
+   "chapter": "04_twelve_days",
+   "para": 3,
+   "start": 536.768,
+   "dur": 3.725,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_garden2.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-04-0",
+   "sid": "04-04-0",
+   "chapter": "04_twelve_days",
+   "para": 4,
+   "start": 540.493,
+   "dur": 3.627,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_garden2.png",
+   "crop": [
+    0.23,
+    0.23,
+    0.77,
+    0.77
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 541.093,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/04.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-05-0",
+   "sid": "04-05-0",
+   "chapter": "04_twelve_days",
+   "para": 5,
+   "start": 544.12,
+   "dur": 10.783,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_generals_doors",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_generals_doors.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 544.72,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/05.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-06-0",
+   "sid": "04-06-0",
+   "chapter": "04_twelve_days",
+   "para": 6,
+   "start": 554.903,
+   "dur": 2.032,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_generals_doors.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 555.503,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/06.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-06-1",
+   "sid": "04-06-1",
+   "chapter": "04_twelve_days",
+   "para": 6,
+   "start": 556.935,
+   "dur": 11.578,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_soldiers2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_soldiers2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-07-0",
+   "sid": "04-07-0",
+   "chapter": "04_twelve_days",
+   "para": 7,
+   "start": 568.513,
+   "dur": 8.593,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_temple_night",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_temple_night.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 569.113,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/07.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-07-1",
+   "sid": "04-07-1",
+   "chapter": "04_twelve_days",
+   "para": 7,
+   "start": 577.106,
+   "dur": 5.611,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_temple_night.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-08-0",
+   "sid": "04-08-0",
+   "chapter": "04_twelve_days",
+   "para": 8,
+   "start": 582.717,
+   "dur": 9.477,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_temple_night.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 583.317,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/08.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-09-0",
+   "sid": "04-09-0",
+   "chapter": "04_twelve_days",
+   "para": 9,
+   "start": 592.194,
+   "dur": 7.56,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "b_ring",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/b_ring.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 592.794,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/09.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-10-0",
+   "sid": "04-10-0",
+   "chapter": "04_twelve_days",
+   "para": 10,
+   "start": 599.754,
+   "dur": 9.34,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/b_ring.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 600.354,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/10.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-10-1",
+   "sid": "04-10-1",
+   "chapter": "04_twelve_days",
+   "para": 10,
+   "start": 609.094,
+   "dur": 3.974,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "s3_split",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/s3_split.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-11-0",
+   "sid": "04-11-0",
+   "chapter": "04_twelve_days",
+   "para": 11,
+   "start": 613.068,
+   "dur": 7.921,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/s3_split.png",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 613.668,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/11.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-12-0",
+   "sid": "04-12-0",
+   "chapter": "04_twelve_days",
+   "para": 12,
+   "start": 620.989,
+   "dur": 4.197,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "c_vault",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/c_vault.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/c_vault.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 621.589,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/12.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-13-0",
+   "sid": "04-13-0",
+   "chapter": "04_twelve_days",
+   "para": 13,
+   "start": 625.186,
+   "dur": 2.158,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_alex_bust4",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_bust4.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 625.786,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/04_twelve_days/13.wav",
+   "chapter": "04_twelve_days"
+  },
+  {
+   "type": "shot",
+   "id": "04-13-1",
+   "sid": "04-13-1",
+   "chapter": "04_twelve_days",
+   "para": 13,
+   "start": 627.344,
+   "dur": 5.012,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_astro_diary",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_astro_diary.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Babylonian astronomical diary recording the death of Alexander",
+    "British Museum"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-13-2",
+   "sid": "04-13-2",
+   "chapter": "04_twelve_days",
+   "para": 13,
+   "start": 632.356,
+   "dur": 2.828,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_astro_diary.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 635.1840000000001,
+   "dur": 2.0,
+   "line1": "CHAPTER 5",
+   "line2": "THE POISON STORY",
+   "chapter": "05_poison_story",
+   "bg": {
+    "id": "05-05-0",
+    "grade": "warm",
+    "desc": "n_antipater_letter",
+    "clip": null,
+    "clip_from": 680.82,
+    "clip_dur": 9.600999999999999
+   }
+  },
+  {
+   "type": "voice",
+   "start": 636.784,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/00.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-00-0",
+   "sid": "05-00-0",
+   "chapter": "05_poison_story",
+   "para": 0,
+   "start": 636.784,
+   "dur": 3.822,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "b_generals2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/b_generals2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-01-0",
+   "sid": "05-01-0",
+   "chapter": "05_poison_story",
+   "para": 1,
+   "start": 640.606,
+   "dur": 7.025,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/b_generals2.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 641.206,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/01.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-02-0",
+   "sid": "05-02-0",
+   "chapter": "05_poison_story",
+   "para": 2,
+   "start": 647.631,
+   "dur": 4.143,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/b_generals2.png",
+   "crop": [
+    0.3,
+    0.0,
+    0.9,
+    0.6
+   ],
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 648.231,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/02.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-03-0",
+   "sid": "05-03-0",
+   "chapter": "05_poison_story",
+   "para": 3,
+   "start": 651.774,
+   "dur": 12.34,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_vergina",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_vergina.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Gold larnax from the royal tombs at Vergina",
+    "Macedonia, 4th century BC"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 652.374,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/03.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-03-1",
+   "sid": "05-03-1",
+   "chapter": "05_poison_story",
+   "para": 3,
+   "start": 664.114,
+   "dur": 7.031,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_ashes",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_ashes.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-03-2",
+   "sid": "05-03-2",
+   "chapter": "05_poison_story",
+   "para": 3,
+   "start": 671.145,
+   "dur": 5.308,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_ashes.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-04-0",
+   "sid": "05-04-0",
+   "chapter": "05_poison_story",
+   "para": 4,
+   "start": 676.453,
+   "dur": 4.367,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_ashes.png",
+   "crop": [
+    0.1,
+    0.3,
+    0.7,
+    0.9
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.6
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 677.053,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/04.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-05-0",
+   "sid": "05-05-0",
+   "chapter": "05_poison_story",
+   "para": 5,
+   "start": 680.82,
+   "dur": 8.501,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_antipater_letter",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_antipater_letter.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 681.42,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/05.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-05-1",
+   "sid": "05-05-1",
+   "chapter": "05_poison_story",
+   "para": 5,
+   "start": 689.321,
+   "dur": 5.106,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_antipater_letter.png",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-06-0",
+   "sid": "05-06-0",
+   "chapter": "05_poison_story",
+   "para": 6,
+   "start": 694.427,
+   "dur": 9.029,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_poison_handover",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_poison_handover.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 695.027,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/06.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-06-1",
+   "sid": "05-06-1",
+   "chapter": "05_poison_story",
+   "para": 6,
+   "start": 703.456,
+   "dur": 5.999,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_poison_handover.png",
+   "crop": [
+    0.3,
+    0.2,
+    0.9,
+    0.8
+   ],
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-07-0",
+   "sid": "05-07-0",
+   "chapter": "05_poison_story",
+   "para": 7,
+   "start": 709.455,
+   "dur": 10.421,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_styx",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_styx.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 710.055,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/07.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-07-1",
+   "sid": "05-07-1",
+   "chapter": "05_poison_story",
+   "para": 7,
+   "start": 719.876,
+   "dur": 5.662,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_styx.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-07-2",
+   "sid": "05-07-2",
+   "chapter": "05_poison_story",
+   "para": 7,
+   "start": 725.538,
+   "dur": 5.415,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_styx.png",
+   "crop": [
+    0.28,
+    0.38,
+    0.82,
+    0.92
+   ],
+   "focus": [
+    0.55,
+    0.65
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-08-0",
+   "sid": "05-08-0",
+   "chapter": "05_poison_story",
+   "para": 8,
+   "start": 730.953,
+   "dur": 10.463,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_aristotle",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_aristotle.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Aristotle",
+    "Roman copy of a Greek portrait, Palazzo Altemps, Rome"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 731.553,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/08.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-08-1",
+   "sid": "05-08-1",
+   "chapter": "05_poison_story",
+   "para": 8,
+   "start": 741.416,
+   "dur": 3.41,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_aristotle",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_aristotle.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-08-2",
+   "sid": "05-08-2",
+   "chapter": "05_poison_story",
+   "para": 8,
+   "start": 744.826,
+   "dur": 4.0,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_aristotle.png",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-09-0",
+   "sid": "05-09-0",
+   "chapter": "05_poison_story",
+   "para": 9,
+   "start": 748.826,
+   "dur": 4.428,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_aristotle.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 749.426,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/09.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-10-0",
+   "sid": "05-10-0",
+   "chapter": "05_poison_story",
+   "para": 10,
+   "start": 753.254,
+   "dur": 10.541,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_aristotle.png",
+   "crop": [
+    0.28,
+    0.28,
+    0.82,
+    0.82
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 753.854,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/10.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-11-0",
+   "sid": "05-11-0",
+   "chapter": "05_poison_story",
+   "para": 11,
+   "start": 763.795,
+   "dur": 4.667,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_aristotle.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 764.395,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/11.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-12-0",
+   "sid": "05-12-0",
+   "chapter": "05_poison_story",
+   "para": 12,
+   "start": 768.462,
+   "dur": 7.892,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_victory_coin",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_victory_coin.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Silver coin minted at Babylon",
+    "about 322 BC"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 769.062,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/12.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-12-1",
+   "sid": "05-12-1",
+   "chapter": "05_poison_story",
+   "para": 12,
+   "start": 776.354,
+   "dur": 6.544,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_victory_coin.jpg",
+   "crop": [
+    0.14,
+    0.06,
+    0.86,
+    0.54
+   ],
+   "focus": [
+    0.5,
+    0.30000000000000004
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-13-0",
+   "sid": "05-13-0",
+   "chapter": "05_poison_story",
+   "para": 13,
+   "start": 782.898,
+   "dur": 10.939,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_victory_coin.jpg",
+   "crop": [
+    0.14,
+    0.45,
+    0.86,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.725
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 783.498,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/13.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-14-0",
+   "sid": "05-14-0",
+   "chapter": "05_poison_story",
+   "para": 14,
+   "start": 793.837,
+   "dur": 10.184,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "n_cupbearers",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cupbearers.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 794.437,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/14.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "shot",
+   "id": "05-14-1",
+   "sid": "05-14-1",
+   "chapter": "05_poison_story",
+   "para": 14,
+   "start": 804.021,
+   "dur": 6.024,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cupbearers.png",
+   "crop": [
+    0.08,
+    0.17,
+    0.62,
+    0.83
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-14-2",
+   "sid": "05-14-2",
+   "chapter": "05_poison_story",
+   "para": 14,
+   "start": 810.045,
+   "dur": 10.419,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cupbearers.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-15-0",
+   "sid": "05-15-0",
+   "chapter": "05_poison_story",
+   "para": 15,
+   "start": 820.464,
+   "dur": 11.542,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cupbearers.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.7,
+    0.7
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.39999999999999997
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 821.064,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/05_poison_story/15.wav",
+   "chapter": "05_poison_story"
+  },
+  {
+   "type": "card",
+   "start": 832.0060000000002,
+   "dur": 2.0,
+   "line1": "CHAPTER 6",
+   "line2": "THE CASE FOR MURDER",
+   "chapter": "06_murder_case",
+   "bg": {
+    "id": "06-08-0",
+    "grade": "neutral",
+    "desc": "n_doctor_pulse",
+    "clip": null,
+    "clip_from": 921.146,
+    "clip_dur": 8.034
+   }
+  },
+  {
+   "type": "voice",
+   "start": 833.606,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/00.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-00-0",
+   "sid": "06-00-0",
+   "chapter": "06_murder_case",
+   "para": 0,
+   "start": 833.606,
+   "dur": 4.446,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "n_verdict",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_verdict.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-01-0",
+   "sid": "06-01-0",
+   "chapter": "06_murder_case",
+   "para": 1,
+   "start": 838.052,
+   "dur": 12.219,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_verdict.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 838.652,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/01.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-01-1",
+   "sid": "06-01-1",
+   "chapter": "06_murder_case",
+   "para": 1,
+   "start": 850.271,
+   "dur": 5.054,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "c_army",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/c_army.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/c_army.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-02-0",
+   "sid": "06-02-0",
+   "chapter": "06_murder_case",
+   "para": 2,
+   "start": 855.325,
+   "dur": 10.754,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "n_cup_hands",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_cup_hands.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 855.925,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/02.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-03-0",
+   "sid": "06-03-0",
+   "chapter": "06_murder_case",
+   "para": 3,
+   "start": 866.079,
+   "dur": 11.078,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_ptolemy1",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_ptolemy1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Ptolemy",
+    "one of Alexander's generals, later king of Egypt"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 866.679,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/03.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-03-1",
+   "sid": "06-03-1",
+   "chapter": "06_murder_case",
+   "para": 3,
+   "start": 877.157,
+   "dur": 6.52,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_vergina_tomb",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_vergina_tomb.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Inside the royal tombs at Vergina",
+    "Macedonia"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-03-2",
+   "sid": "06-03-2",
+   "chapter": "06_murder_case",
+   "para": 3,
+   "start": 883.677,
+   "dur": 3.604,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_vergina_tomb.jpg",
+   "crop": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-04-0",
+   "sid": "06-04-0",
+   "chapter": "06_murder_case",
+   "para": 4,
+   "start": 887.281,
+   "dur": 6.083,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_vergina_tomb.jpg",
+   "crop": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 887.881,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/04.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-05-0",
+   "sid": "06-05-0",
+   "chapter": "06_murder_case",
+   "para": 5,
+   "start": 893.364,
+   "dur": 9.049,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_palace_ruins",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_palace_ruins.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Ruins of the palace of Nebuchadnezzar II",
+    "Babylon"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 893.964,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/05.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-05-1",
+   "sid": "06-05-1",
+   "chapter": "06_murder_case",
+   "para": 5,
+   "start": 902.413,
+   "dur": 6.856,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_palace_ruins.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-06-0",
+   "sid": "06-06-0",
+   "chapter": "06_murder_case",
+   "para": 6,
+   "start": 909.269,
+   "dur": 4.271,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_palace_ruins.jpg",
+   "crop": [
+    0.04,
+    0.24,
+    0.76,
+    0.96
+   ],
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 909.869,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/06.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-07-0",
+   "sid": "06-07-0",
+   "chapter": "06_murder_case",
+   "para": 7,
+   "start": 913.54,
+   "dur": 7.606,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_palace_ruins.jpg",
+   "crop": [
+    0.24,
+    0.0,
+    0.96,
+    0.73
+   ],
+   "focus": [
+    0.6,
+    0.365
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 914.14,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/07.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-08-0",
+   "sid": "06-08-0",
+   "chapter": "06_murder_case",
+   "para": 8,
+   "start": 921.146,
+   "dur": 6.934,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "n_doctor_pulse",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_doctor_pulse.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 921.746,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/08.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-08-1",
+   "sid": "06-08-1",
+   "chapter": "06_murder_case",
+   "para": 8,
+   "start": 928.08,
+   "dur": 7.875,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_doctor_pulse.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-08-2",
+   "sid": "06-08-2",
+   "chapter": "06_murder_case",
+   "para": 8,
+   "start": 935.955,
+   "dur": 5.766,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_doctor_pulse.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.7,
+    0.7
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.39999999999999997
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-09-0",
+   "sid": "06-09-0",
+   "chapter": "06_murder_case",
+   "para": 9,
+   "start": 941.721,
+   "dur": 6.422,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_doctor_pulse.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.7,
+    0.7
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 942.321,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/09.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-10-0",
+   "sid": "06-10-0",
+   "chapter": "06_murder_case",
+   "para": 10,
+   "start": 948.143,
+   "dur": 5.514,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "v_dying",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_dying.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_dying.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 948.743,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/06_murder_case/10.wav",
+   "chapter": "06_murder_case"
+  },
+  {
+   "type": "shot",
+   "id": "06-10-1",
+   "sid": "06-10-1",
+   "chapter": "06_murder_case",
+   "para": 10,
+   "start": 953.657,
+   "dur": 11.481,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "n_limp_hand",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_limp_hand.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 965.1380000000003,
+   "dur": 2.0,
+   "line1": "CHAPTER 7",
+   "line2": "THE PLANT THEORY",
+   "chapter": "07_plant",
+   "bg": {
+    "id": "07-08-0",
+    "grade": "neutral",
+    "desc": "n_medicine_cup",
+    "clip": null,
+    "clip_from": 1044.411,
+    "clip_dur": 4.256
+   }
+  },
+  {
+   "type": "voice",
+   "start": 966.738,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/07_plant/00.wav",
+   "chapter": "07_plant"
+  },
+  {
+   "type": "shot",
+   "id": "07-00-0",
+   "sid": "07-00-0",
+   "chapter": "07_plant",
+   "para": 0,
+   "start": 966.738,
+   "dur": 7.719,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "n_toxlab",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_toxlab.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-00-1",
+   "sid": "07-00-1",
+   "chapter": "07_plant",
+   "para": 0,
+   "start": 974.457,
+   "dur": 5.894,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_toxlab.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-01-0",
+   "sid": "07-01-0",
+   "chapter": "07_plant",
+   "para": 1,
+   "start": 980.351,
+   "dur": 10.606,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_toxlab.png",
+   "crop": [
+    0.38,
+    0.28,
+    0.92,
+    0.82
+   ],
+   "focus": [
+    0.65,
+    0.55
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 980.951,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/07_plant/01.wav",
+   "chapter": "07_plant"
+  },
+  {
+   "type": "shot",
+   "id": "07-02-0",
+   "sid": "07-02-0",
+   "chapter": "07_plant",
+   "para": 2,
+   "start": 990.957,
+   "dur": 8.464,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "n_roots",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_roots.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 991.557,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/07_plant/02.wav",
+   "chapter": "07_plant"
+  },
+  {
+   "type": "shot",
+   "id": "07-03-0",
+   "sid": "07-03-0",
+   "chapter": "07_plant",
+   "para": 3,
+   "start": 999.421,
+   "dur": 8.474,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_veratrum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_veratrum.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "White hellebore, Veratrum album",
+    "the real plant"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1000.021,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/07_plant/03.wav",
+   "chapter": "07_plant"
+  },
+  {
+   "type": "shot",
+   "id": "07-04-0",
+   "sid": "07-04-0",
+   "chapter": "07_plant",
+   "para": 4,
+   "start": 1007.895,
+   "dur": 5.817,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_veratrum.jpg",
+   "crop": [
+    0.02,
+    0.0,
+    0.98,
+    0.81
+   ],
+   "focus": [
+    0.5,
+    0.405
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1008.495,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/07_plant/04.wav",
+   "chapter": "07_plant"
+  },
+  {
+   "type": "shot",
+   "id": "07-04-1",
+   "sid": "07-04-1",
+   "chapter": "07_plant",
+   "para": 4,
+   "start": 1013.712,
+   "dur": 6.155,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_veratrum.jpg",
+   "crop": [
+    0.02,
+    0.11,
+    0.98,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.555
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-05-0",
+   "sid": "07-05-0",
+   "chapter": "07_plant",
+   "para": 5,
+   "start": 1019.867,
+   "dur": 7.442,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "v_palace",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_palace.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_palace.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1020.467,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/07_plant/05.wav",
+   "chapter": "07_plant"
+  },
+  {
+   "type": "shot",
+   "id": "07-06-0",
+   "sid": "07-06-0",
+   "chapter": "07_plant",
+   "para": 6,
+   "start": 1027.309,
+   "dur": 6.439,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_alex_sarcophagus",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_sarcophagus.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The 'Alexander Sarcophagus'",
+    "not his tomb; Istanbul Archaeology Museums"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1027.909,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/07_plant/06.wav",
+   "chapter": "07_plant"
+  },
+  {
+   "type": "shot",
+   "id": "07-06-1",
+   "sid": "07-06-1",
+   "chapter": "07_plant",
+   "para": 6,
+   "start": 1033.748,
+   "dur": 5.266,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_sarcophagus.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-07-0",
+   "sid": "07-07-0",
+   "chapter": "07_plant",
+   "para": 7,
+   "start": 1039.014,
+   "dur": 5.397,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_sarcophagus.jpg",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1039.614,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/07_plant/07.wav",
+   "chapter": "07_plant"
+  },
+  {
+   "type": "shot",
+   "id": "07-08-0",
+   "sid": "07-08-0",
+   "chapter": "07_plant",
+   "para": 8,
+   "start": 1044.411,
+   "dur": 3.156,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "n_medicine_cup",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_medicine_cup.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1045.011,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/07_plant/08.wav",
+   "chapter": "07_plant"
+  },
+  {
+   "type": "shot",
+   "id": "07-08-1",
+   "sid": "07-08-1",
+   "chapter": "07_plant",
+   "para": 8,
+   "start": 1047.567,
+   "dur": 6.707,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_medicine_cup.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-08-2",
+   "sid": "07-08-2",
+   "chapter": "07_plant",
+   "para": 8,
+   "start": 1054.274,
+   "dur": 6.918,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_medicine_cup.png",
+   "crop": [
+    0.1,
+    0.3,
+    0.7,
+    0.9
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.6
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-09-0",
+   "sid": "07-09-0",
+   "chapter": "07_plant",
+   "para": 9,
+   "start": 1061.192,
+   "dur": 8.541,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_medicine_cup.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1061.792,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/07_plant/09.wav",
+   "chapter": "07_plant"
+  },
+  {
+   "type": "shot",
+   "id": "07-09-1",
+   "sid": "07-09-1",
+   "chapter": "07_plant",
+   "para": 9,
+   "start": 1069.733,
+   "dur": 3.543,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_medicine_cup.png",
+   "crop": [
+    0.4,
+    0.3,
+    0.95,
+    0.85
+   ],
+   "focus": [
+    0.675,
+    0.575
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 1073.2760000000003,
+   "dur": 2.0,
+   "line1": "CHAPTER 8",
+   "line2": "THE CASE FOR DISEASE",
+   "chapter": "08_disease",
+   "bg": {
+    "id": "08-03-0",
+    "grade": "neutral",
+    "desc": "n_water_jars",
+    "clip": null,
+    "clip_from": 1105.212,
+    "clip_dur": 10.879
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1074.876,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/00.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "shot",
+   "id": "08-00-0",
+   "sid": "08-00-0",
+   "chapter": "08_disease",
+   "para": 0,
+   "start": 1074.876,
+   "dur": 4.512,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "n_fever_night",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_fever_night.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-01-0",
+   "sid": "08-01-0",
+   "chapter": "08_disease",
+   "para": 1,
+   "start": 1079.388,
+   "dur": 5.908,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_mosquito",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_mosquito.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Anopheles mosquito",
+    "carrier of malaria"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1079.988,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/01.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "shot",
+   "id": "08-01-1",
+   "sid": "08-01-1",
+   "chapter": "08_disease",
+   "para": 1,
+   "start": 1085.296,
+   "dur": 9.699,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_mosquito.jpg",
+   "crop": [
+    0.19,
+    0.09,
+    0.91,
+    0.81
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-02-0",
+   "sid": "08-02-0",
+   "chapter": "08_disease",
+   "para": 2,
+   "start": 1094.995,
+   "dur": 10.217,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_mosquito.jpg",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1095.595,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/02.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "shot",
+   "id": "08-03-0",
+   "sid": "08-03-0",
+   "chapter": "08_disease",
+   "para": 3,
+   "start": 1105.212,
+   "dur": 9.779,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "n_water_jars",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_water_jars.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1105.812,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/03.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "shot",
+   "id": "08-03-1",
+   "sid": "08-03-1",
+   "chapter": "08_disease",
+   "para": 3,
+   "start": 1114.991,
+   "dur": 9.703,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_water_jars.png",
+   "crop": [
+    0.2,
+    0.3,
+    0.8,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-04-0",
+   "sid": "08-04-0",
+   "chapter": "08_disease",
+   "para": 4,
+   "start": 1124.694,
+   "dur": 8.271,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_water_jars.png",
+   "crop": [
+    0.3,
+    0.3,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1125.294,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/04.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "shot",
+   "id": "08-04-1",
+   "sid": "08-04-1",
+   "chapter": "08_disease",
+   "para": 4,
+   "start": 1132.965,
+   "dur": 6.021,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_ishtar",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_ishtar.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Ishtar Gate of Babylon",
+    "Pergamon Museum, Berlin"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-04-2",
+   "sid": "08-04-2",
+   "chapter": "08_disease",
+   "para": 4,
+   "start": 1138.986,
+   "dur": 1.61,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_ishtar.jpg",
+   "crop": [
+    0.24,
+    0.0,
+    0.96,
+    0.73
+   ],
+   "focus": [
+    0.6,
+    0.365
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-04-3",
+   "sid": "08-04-3",
+   "chapter": "08_disease",
+   "para": 4,
+   "start": 1140.596,
+   "dur": 2.263,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_ishtar.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-04-4",
+   "sid": "08-04-4",
+   "chapter": "08_disease",
+   "para": 4,
+   "start": 1142.859,
+   "dur": 6.184,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_ishtar.jpg",
+   "crop": [
+    0.04,
+    0.33,
+    0.76,
+    1.0
+   ],
+   "focus": [
+    0.4,
+    0.665
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-05-0",
+   "sid": "08-05-0",
+   "chapter": "08_disease",
+   "para": 5,
+   "start": 1149.043,
+   "dur": 9.421,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_ishtar.jpg",
+   "crop": [
+    0.24,
+    0.33,
+    0.96,
+    1.0
+   ],
+   "focus": [
+    0.6,
+    0.665
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1149.643,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/05.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "shot",
+   "id": "08-06-0",
+   "sid": "08-06-0",
+   "chapter": "08_disease",
+   "para": 6,
+   "start": 1158.464,
+   "dur": 9.495,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_ishtar.jpg",
+   "crop": [
+    0.04,
+    0.04,
+    0.76,
+    0.76
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1159.064,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/06.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "shot",
+   "id": "08-07-0",
+   "sid": "08-07-0",
+   "chapter": "08_disease",
+   "para": 7,
+   "start": 1167.959,
+   "dur": 7.56,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "theories",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/g_theories.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/g_theories.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1168.559,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/07.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "shot",
+   "id": "08-08-0",
+   "sid": "08-08-0",
+   "chapter": "08_disease",
+   "para": 8,
+   "start": 1175.519,
+   "dur": 13.192,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "n_lecturer",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_lecturer.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1176.119,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/08.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "shot",
+   "id": "08-08-1",
+   "sid": "08-08-1",
+   "chapter": "08_disease",
+   "para": 8,
+   "start": 1188.711,
+   "dur": 8.129,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_lecturer.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-09-0",
+   "sid": "08-09-0",
+   "chapter": "08_disease",
+   "para": 9,
+   "start": 1196.84,
+   "dur": 8.035,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_lecturer.png",
+   "crop": [
+    0.1,
+    0.3,
+    0.7,
+    0.9
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.6
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1197.44,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/09.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "shot",
+   "id": "08-09-1",
+   "sid": "08-09-1",
+   "chapter": "08_disease",
+   "para": 9,
+   "start": 1204.875,
+   "dur": 6.566,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_lecturer.png",
+   "crop": [
+    0.3,
+    0.0,
+    0.9,
+    0.6
+   ],
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-10-0",
+   "sid": "08-10-0",
+   "chapter": "08_disease",
+   "para": 10,
+   "start": 1211.441,
+   "dur": 6.297,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_lecturer.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1212.041,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/08_disease/10.wav",
+   "chapter": "08_disease"
+  },
+  {
+   "type": "card",
+   "start": 1217.738,
+   "dur": 2.0,
+   "line1": "CHAPTER 9",
+   "line2": "THE BODY THAT DID NOT DECAY",
+   "chapter": "09_body",
+   "bg": {
+    "id": "09-05-0",
+    "grade": "night",
+    "desc": "n_nerves",
+    "clip": null,
+    "clip_from": 1273.332,
+    "clip_dur": 13.937
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1219.338,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/00.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-00-0",
+   "sid": "09-00-0",
+   "chapter": "09_body",
+   "para": 0,
+   "start": 1219.338,
+   "dur": 5.162,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_body_fresh",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_body_fresh.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-01-0",
+   "sid": "09-01-0",
+   "chapter": "09_body",
+   "para": 1,
+   "start": 1224.5,
+   "dur": 5.06,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "v_paralysed",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_paralysed.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_paralysed.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1225.1,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/01.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-01-1",
+   "sid": "09-01-1",
+   "chapter": "09_body",
+   "para": 1,
+   "start": 1229.56,
+   "dur": 6.533,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_generals_map",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_generals_map.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-02-0",
+   "sid": "09-02-0",
+   "chapter": "09_body",
+   "para": 2,
+   "start": 1236.093,
+   "dur": 5.984,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_embalmers2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_embalmers2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1236.693,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/02.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-02-1",
+   "sid": "09-02-1",
+   "chapter": "09_body",
+   "para": 2,
+   "start": 1242.077,
+   "dur": 10.288,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_embalmers2.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-03-0",
+   "sid": "09-03-0",
+   "chapter": "09_body",
+   "para": 3,
+   "start": 1252.365,
+   "dur": 6.959,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_embalmers2.png",
+   "crop": [
+    0.3,
+    0.3,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1252.965,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/03.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-04-0",
+   "sid": "09-04-0",
+   "chapter": "09_body",
+   "para": 4,
+   "start": 1259.324,
+   "dur": 6.905,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_embalmers2.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1259.924,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/04.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-04-1",
+   "sid": "09-04-1",
+   "chapter": "09_body",
+   "para": 4,
+   "start": 1266.229,
+   "dur": 7.103,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_embalmers2.png",
+   "crop": [
+    0.23,
+    0.23,
+    0.77,
+    0.77
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-05-0",
+   "sid": "09-05-0",
+   "chapter": "09_body",
+   "para": 5,
+   "start": 1273.332,
+   "dur": 12.837,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_nerves",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_nerves.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1273.932,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/05.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-06-0",
+   "sid": "09-06-0",
+   "chapter": "09_body",
+   "para": 6,
+   "start": 1286.169,
+   "dur": 5.913,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_nerves.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1286.769,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/06.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-06-1",
+   "sid": "09-06-1",
+   "chapter": "09_body",
+   "para": 6,
+   "start": 1292.082,
+   "dur": 6.68,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "v_eyes",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/v_eyes.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/v_eyes.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-07-0",
+   "sid": "09-07-0",
+   "chapter": "09_body",
+   "para": 7,
+   "start": 1298.762,
+   "dur": 11.177,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "ref_alex_coin",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_coin.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Alexander the Great",
+    "coin portrait"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1299.362,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/07.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-08-0",
+   "sid": "09-08-0",
+   "chapter": "09_body",
+   "para": 8,
+   "start": 1309.939,
+   "dur": 7.276,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/photos/ref_alex_coin.jpg",
+   "crop": [
+    0.19,
+    0.19,
+    0.91,
+    0.91
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1310.539,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/08.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-09-0",
+   "sid": "09-09-0",
+   "chapter": "09_body",
+   "para": 9,
+   "start": 1317.215,
+   "dur": 12.252,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_breath",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_breath.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1317.815,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/09.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-10-0",
+   "sid": "09-10-0",
+   "chapter": "09_body",
+   "para": 10,
+   "start": 1329.467,
+   "dur": 10.988,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "n_paralysed",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_paralysed.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1330.067,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/10.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-11-0",
+   "sid": "09-11-0",
+   "chapter": "09_body",
+   "para": 11,
+   "start": 1340.455,
+   "dur": 9.466,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_paralysed.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1341.055,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/09_body/11.wav",
+   "chapter": "09_body"
+  },
+  {
+   "type": "shot",
+   "id": "09-11-1",
+   "sid": "09-11-1",
+   "chapter": "09_body",
+   "para": 11,
+   "start": 1349.921,
+   "dur": 3.326,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_paralysed.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 1353.247,
+   "dur": 2.0,
+   "line1": "CHAPTER 10",
+   "line2": "THE VERDICT",
+   "chapter": "10_verdict",
+   "bg": {
+    "id": "10-07-0",
+    "grade": "gold",
+    "desc": "n_wounded",
+    "clip": null,
+    "clip_from": 1424.322,
+    "clip_dur": 7.846
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1354.847,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/10_verdict/00.wav",
+   "chapter": "10_verdict"
+  },
+  {
+   "type": "shot",
+   "id": "10-00-0",
+   "sid": "10-00-0",
+   "chapter": "10_verdict",
+   "para": 0,
+   "start": 1354.847,
+   "dur": 3.889,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "a_sema_vault",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/a_sema_vault.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-01-0",
+   "sid": "10-01-0",
+   "chapter": "10_verdict",
+   "para": 1,
+   "start": 1358.736,
+   "dur": 4.566,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/a_sema_vault.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1359.336,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/10_verdict/01.wav",
+   "chapter": "10_verdict"
+  },
+  {
+   "type": "shot",
+   "id": "10-02-0",
+   "sid": "10-02-0",
+   "chapter": "10_verdict",
+   "para": 2,
+   "start": 1363.302,
+   "dur": 12.919,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c12",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/g_c12.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/g_c12.mp4",
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1363.902,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/10_verdict/02.wav",
+   "chapter": "10_verdict"
+  },
+  {
+   "type": "shot",
+   "id": "10-03-0",
+   "sid": "10-03-0",
+   "chapter": "10_verdict",
+   "para": 3,
+   "start": 1376.221,
+   "dur": 12.991,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "c_spices",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/c_spices.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1376.821,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/10_verdict/03.wav",
+   "chapter": "10_verdict"
+  },
+  {
+   "type": "shot",
+   "id": "10-04-0",
+   "sid": "10-04-0",
+   "chapter": "10_verdict",
+   "para": 4,
+   "start": 1389.212,
+   "dur": 10.412,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/c_spices.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1389.812,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/10_verdict/04.wav",
+   "chapter": "10_verdict"
+  },
+  {
+   "type": "shot",
+   "id": "10-05-0",
+   "sid": "10-05-0",
+   "chapter": "10_verdict",
+   "para": 5,
+   "start": 1399.624,
+   "dur": 8.119,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/c_spices.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1400.224,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/10_verdict/05.wav",
+   "chapter": "10_verdict"
+  },
+  {
+   "type": "shot",
+   "id": "10-05-1",
+   "sid": "10-05-1",
+   "chapter": "10_verdict",
+   "para": 5,
+   "start": 1407.743,
+   "dur": 5.591,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/c_spices.png",
+   "crop": [
+    0.28,
+    0.28,
+    0.82,
+    0.82
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-06-0",
+   "sid": "10-06-0",
+   "chapter": "10_verdict",
+   "para": 6,
+   "start": 1413.334,
+   "dur": 10.988,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c32",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/g_c32.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/g_c32.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1413.934,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/10_verdict/06.wav",
+   "chapter": "10_verdict"
+  },
+  {
+   "type": "shot",
+   "id": "10-07-0",
+   "sid": "10-07-0",
+   "chapter": "10_verdict",
+   "para": 7,
+   "start": 1424.322,
+   "dur": 6.746,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "n_wounded",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_wounded.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1424.922,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/10_verdict/07.wav",
+   "chapter": "10_verdict"
+  },
+  {
+   "type": "shot",
+   "id": "10-07-1",
+   "sid": "10-07-1",
+   "chapter": "10_verdict",
+   "para": 7,
+   "start": 1431.068,
+   "dur": 6.288,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_wounded.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-07-2",
+   "sid": "10-07-2",
+   "chapter": "10_verdict",
+   "para": 7,
+   "start": 1437.356,
+   "dur": 6.999,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_wounded.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.7,
+    0.7
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.39999999999999997
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-07-3",
+   "sid": "10-07-3",
+   "chapter": "10_verdict",
+   "para": 7,
+   "start": 1444.355,
+   "dur": 7.982,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_wounded.png",
+   "crop": [
+    0.3,
+    0.3,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-08-0",
+   "sid": "10-08-0",
+   "chapter": "10_verdict",
+   "para": 8,
+   "start": 1452.337,
+   "dur": 8.976,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_wounded.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1452.937,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/10_verdict/08.wav",
+   "chapter": "10_verdict"
+  },
+  {
+   "type": "shot",
+   "id": "10-09-0",
+   "sid": "10-09-0",
+   "chapter": "10_verdict",
+   "para": 9,
+   "start": 1461.313,
+   "dur": 11.074,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_wounded.png",
+   "crop": [
+    0.23,
+    0.23,
+    0.77,
+    0.77
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1461.913,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/10_verdict/09.wav",
+   "chapter": "10_verdict"
+  },
+  {
+   "type": "card",
+   "start": 1472.3870000000002,
+   "dur": 2.0,
+   "line1": "CHAPTER 11",
+   "line2": "THE BODY THAT VANISHED",
+   "chapter": "11_ending",
+   "bg": {
+    "id": "11-05-0",
+    "grade": "gold",
+    "desc": "n_empty_tomb",
+    "clip": null,
+    "clip_from": 1508.261,
+    "clip_dur": 10.486
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1473.987,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/11_ending/00.wav",
+   "chapter": "11_ending"
+  },
+  {
+   "type": "shot",
+   "id": "11-00-0",
+   "sid": "11-00-0",
+   "chapter": "11_ending",
+   "para": 0,
+   "start": 1473.987,
+   "dur": 4.394,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "c_carriage",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/c_carriage.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/c_carriage.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-01-0",
+   "sid": "11-01-0",
+   "chapter": "11_ending",
+   "para": 1,
+   "start": 1478.381,
+   "dur": 9.131,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "c_carriage_wide",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/c_carriage_wide.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1478.981,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/11_ending/01.wav",
+   "chapter": "11_ending"
+  },
+  {
+   "type": "shot",
+   "id": "11-02-0",
+   "sid": "11-02-0",
+   "chapter": "11_ending",
+   "para": 2,
+   "start": 1487.512,
+   "dur": 3.432,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/c_carriage_wide.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1488.112,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/11_ending/02.wav",
+   "chapter": "11_ending"
+  },
+  {
+   "type": "shot",
+   "id": "11-03-0",
+   "sid": "11-03-0",
+   "chapter": "11_ending",
+   "para": 3,
+   "start": 1490.944,
+   "dur": 3.742,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "c_sunset",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/c_sunset.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/c_sunset.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1491.544,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/11_ending/03.wav",
+   "chapter": "11_ending"
+  },
+  {
+   "type": "shot",
+   "id": "11-03-1",
+   "sid": "11-03-1",
+   "chapter": "11_ending",
+   "para": 3,
+   "start": 1494.686,
+   "dur": 8.333,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "n_escort",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_escort.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-04-0",
+   "sid": "11-04-0",
+   "chapter": "11_ending",
+   "para": 4,
+   "start": 1503.019,
+   "dur": 5.242,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "c_vault",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/motion/c_vault.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/alexander_death/build/motion/c_vault.mp4",
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1503.619,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/11_ending/04.wav",
+   "chapter": "11_ending"
+  },
+  {
+   "type": "shot",
+   "id": "11-05-0",
+   "sid": "11-05-0",
+   "chapter": "11_ending",
+   "para": 5,
+   "start": 1508.261,
+   "dur": 9.086,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "n_empty_tomb",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/alexander_death/build/gen/n_empty_tomb.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1508.861,
+   "wav": "/home/user/Emilio/production/alexander_death/build/narration/11_ending/05.wav",
+   "chapter": "11_ending"
+  }
+ ],
+ "engine": 2
+}
