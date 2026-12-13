@@ -84,3 +84,7 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
 - **Process:**
   - Background renders stop at 2 h. The video stage finished, but final_check and the encode were cut off.
   - Always resume from the first unfinished stage (resume.sh), not from the start.
+- **Voice (owner, 13 Dec):** the Kokoro bm_lewis voice sounds "bad". For the next film (Hagia Sophia), offer an ElevenLabs voice test through Higgsfield text2speech_v2 before narrating:
+  - test Arthur, Desmond and Fraser on the cold open, about 1.8 credits each;
+  - full narration costs about 0.003 credits per character;
+  - get the owner's budget first.
