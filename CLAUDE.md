@@ -26,7 +26,7 @@ Before any work on a video, load the project skill **`ancientmysteries-productio
    - Investigate new tools when they would materially improve quality.
    - Do not use a tool just because it is installed.
 6. **Credit budget:**
-   - Under 60 credits per day per provider, and within any per-film cap the owner sets (Helike: 60 Higgsfield credits in total).
+   - No daily credit limit (owner, 13 Dec 2026). Stay within the per-film budget the owner sets (e.g. Helike 60, Alexander's death 80 Higgsfield credits).
    - Spend on the scenes that matter.
    - Log every spend per provider in `production/<film>/build/credits_log.json`.
    - Never exceed a budget or incur charges without permission.
