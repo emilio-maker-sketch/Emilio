@@ -492,10 +492,10 @@
   "refs": [],
   "at": "Thousands of workers",
   "crop": [
-   0.25,
-   0.2,
-   0.75,
-   0.75
+   0.14,
+   0.08,
+   0.86,
+   0.87
   ],
   "parent": "01-06-0",
   "desc": "closer view"
@@ -707,7 +707,7 @@
   "grade": "neutral",
   "refs": [],
   "lt": [
-   "The dome after restoration",
+   "The nave of Hagia Sophia",
    "Lithograph after Gaspare Fossati, 1852"
   ],
   "at": "So he built a new one",
@@ -758,10 +758,10 @@
   "refs": [],
   "at": "A court poet",
   "crop": [
-   0.25,
-   0.05,
-   0.75,
-   0.5
+   0.14,
+   0.0,
+   0.86,
+   0.65
   ],
   "parent": "02-06-0",
   "desc": "closer view"
@@ -854,10 +854,10 @@
   "refs": [],
   "at": "The foundations",
   "crop": [
-   0.2,
-   0.4,
-   0.8,
-   0.95
+   0.14,
+   0.33,
+   0.86,
+   1.0
   ],
   "parent": "02-10-0",
   "desc": "closer view"
@@ -1025,11 +1025,31 @@
   "chapter": "03_city_water",
   "para": 6,
   "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.05,
+   0.1,
+   0.65,
+   0.7
+  ],
+  "parent": "03-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-06-1",
+  "chapter": "03_city_water",
+  "para": 6,
+  "idx": 1,
   "kind": "vid",
   "size": "WS",
   "move": "static",
   "grade": "night",
   "refs": [],
+  "at": "He was rowed",
   "src": "build/motion/h_gyllius_boat.mp4",
   "desc": "h_gyllius_boat"
  },
@@ -1061,10 +1081,10 @@
   "grade": "night",
   "refs": [],
   "crop": [
-   0.1,
-   0.1,
-   0.7,
-   0.7
+   0.04,
+   0.04,
+   0.76,
+   0.76
   ],
   "parent": "03-07-0",
   "desc": "closer view"
@@ -1079,8 +1099,32 @@
   "move": "slow push",
   "grade": "neutral",
   "refs": [],
-  "src": "build/photos/p_hs_dusk2.jpg",
-  "desc": "p_hs_dusk2"
+  "lt": [
+   "Constantinople",
+   "The Byzantine city"
+  ],
+  "src": "build/photos/p_const_map.jpg",
+  "desc": "p_const_map"
+ },
+ {
+  "id": "04-00-1",
+  "chapter": "04_doge_grave",
+  "para": 0,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "It came from other Christians",
+  "crop": [
+   0.55,
+   0.38,
+   1.0,
+   0.72
+  ],
+  "parent": "04-00-0",
+  "desc": "closer view"
  },
  {
   "id": "04-01-0",
@@ -1111,10 +1155,10 @@
   "refs": [],
   "at": "In April",
   "crop": [
-   0.3,
-   0.2,
-   0.85,
-   0.75
+   0.21,
+   0.11,
+   0.94,
+   0.84
   ],
   "parent": "04-01-0",
   "desc": "closer view"
@@ -1396,33 +1440,27 @@
   "chapter": "05_legends",
   "para": 4,
   "idx": 0,
-  "kind": "photo",
-  "size": "MS",
+  "kind": "still",
+  "size": "WS",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "night",
   "refs": [],
-  "src": "build/photos/p_nave_east.jpg",
-  "desc": "p_nave_east"
+  "src": "build/gen/h_priest_wallb.png",
+  "desc": "h_priest_wallb"
  },
  {
   "id": "05-04-1",
   "chapter": "05_legends",
   "para": 4,
   "idx": 1,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
   "grade": "night",
   "refs": [],
   "at": "As they came for him",
-  "crop": [
-   0.3,
-   0.3,
-   0.8,
-   0.8
-  ],
-  "parent": "05-04-0",
-  "desc": "closer view"
+  "src": "build/motion/h_priest_wall.mp4",
+  "desc": "h_priest_wall"
  },
  {
   "id": "05-05-0",
@@ -1523,6 +1561,26 @@
   "desc": "p_minarets2"
  },
  {
+  "id": "06-01-1",
+  "chapter": "06_sultans",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "until there were four",
+  "crop": [
+   0.05,
+   0.1,
+   0.75,
+   0.8
+  ],
+  "parent": "06-01-0",
+  "desc": "closer view"
+ },
+ {
   "id": "06-02-0",
   "chapter": "06_sultans",
   "para": 2,
@@ -1548,10 +1606,10 @@
   "refs": [],
   "at": "The walls were leaning",
   "crop": [
-   0.25,
-   0.3,
-   0.75,
-   0.9
+   0.14,
+   0.13,
+   0.86,
+   1.0
   ],
   "parent": "06-02-0",
   "desc": "closer view"
@@ -1656,10 +1714,10 @@
   "grade": "gold",
   "refs": [],
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.02,
+   0.02,
+   0.98,
+   0.98
   ],
   "parent": "06-05-2",
   "desc": "closer view"
@@ -1788,10 +1846,10 @@
   "refs": [],
   "at": "And behind every surface",
   "crop": [
-   0.3,
-   0.1,
-   0.75,
-   0.6
+   0.16,
+   0.0,
+   0.89,
+   0.81
   ],
   "parent": "06-10-0",
   "desc": "closer view"
@@ -1875,12 +1933,32 @@
   "move": "slow push",
   "grade": "warm",
   "refs": [],
+  "at": "one of the Scandinavians",
+  "crop": [
+   0.04,
+   0.27,
+   0.76,
+   1.0
+  ],
+  "parent": "07-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-02-2",
+  "chapter": "07_walls",
+  "para": 2,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
   "at": "Probably bored",
   "crop": [
-   0.2,
-   0.1,
-   0.8,
-   0.7
+   0.14,
+   0.04,
+   0.86,
+   0.76
   ],
   "parent": "07-02-0",
   "desc": "closer view"
@@ -2209,10 +2287,10 @@
   "refs": [],
   "at": "Engineers wanted",
   "crop": [
-   0.25,
-   0.1,
-   0.75,
-   0.6
+   0.14,
+   0.0,
+   0.86,
+   0.73
   ],
   "parent": "09-01-0",
   "desc": "closer view"
@@ -2562,9 +2640,9 @@
   "refs": [],
   "at": "and to keep it",
   "crop": [
-   0.3,
-   0.5,
-   0.8,
+   0.19,
+   0.27,
+   0.91,
    1.0
   ],
   "parent": "11-04-0",
@@ -2608,10 +2686,10 @@
   "refs": [],
   "at": "Where it ends",
   "crop": [
-   0.3,
-   0.2,
-   0.8,
-   0.8
+   0.19,
+   0.06,
+   0.91,
+   0.94
   ],
   "parent": "11-06-0",
   "desc": "closer view"
@@ -3061,10 +3139,10 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "15-00-0",
   "desc": "closer view"
@@ -3108,10 +3186,10 @@
   "refs": [],
   "at": "No hidden treasure",
   "crop": [
-   0.3,
-   0.3,
-   0.7,
-   0.7
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "15-02-0",
   "desc": "closer view"
@@ -3135,6 +3213,26 @@
   "chapter": "15_what_they_are",
   "para": 3,
   "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Foundations of churches",
+  "crop": [
+   0.0,
+   0.2,
+   0.6,
+   0.8
+  ],
+  "parent": "15-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "15-03-2",
+  "chapter": "15_what_they_are",
+  "para": 3,
+  "idx": 2,
   "kind": "detail",
   "size": "CU",
   "move": "slow push",
@@ -3188,10 +3286,10 @@
   "refs": [],
   "at": "And they are considering",
   "crop": [
-   0.3,
-   0.2,
-   0.8,
-   0.7
+   0.19,
+   0.09,
+   0.91,
+   0.81
   ],
   "parent": "15-05-0",
   "desc": "closer view"
@@ -3248,10 +3346,10 @@
   "refs": [],
   "at": "The last Byzantines",
   "crop": [
-   0.2,
-   0.2,
-   0.8,
-   0.8
+   0.14,
+   0.14,
+   0.86,
+   0.86
   ],
   "parent": "16-01-1",
   "desc": "closer view"
@@ -3261,12 +3359,31 @@
   "chapter": "16_ending",
   "para": 2,
   "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.4,
+   0.9,
+   1.0
+  ],
+  "parent": "16-01-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "16-02-1",
+  "chapter": "16_ending",
+  "para": 2,
+  "idx": 1,
   "kind": "vid",
   "size": "WS",
   "move": "static",
   "grade": "gold",
   "refs": [],
-  "at": "And all that time",
+  "at": "water ran quietly",
   "src": "build/motion/t_water.mp4",
   "desc": "t_water"
  },
@@ -3275,19 +3392,13 @@
   "chapter": "16_ending",
   "para": 3,
   "idx": 0,
-  "kind": "detail",
-  "size": "CU",
+  "kind": "photo",
+  "size": "MS",
   "move": "slow push",
-  "grade": "gold",
+  "grade": "neutral",
   "refs": [],
-  "crop": [
-   0.3,
-   0.3,
-   0.75,
-   0.75
-  ],
-  "parent": "16-02-0",
-  "desc": "closer view"
+  "src": "build/photos/p_marble_door.jpg",
+  "desc": "p_marble_door"
  },
  {
   "id": "16-03-1",
@@ -3299,7 +3410,7 @@
   "move": "static",
   "grade": "gold",
   "refs": [],
-  "at": "the tunnels keep going",
+  "at": "Somewhere further in",
   "src": "build/motion/t_lights.mp4",
   "desc": "t_lights"
  },

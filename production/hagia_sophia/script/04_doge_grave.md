@@ -1,11 +1,12 @@
 # CHAPTER 4: THE DOGE'S GRAVE
 
 In twelve hundred and four, the greatest threat to Hagia Sophia did not come from the earth. It came from other Christians.
-> MS | slow push | photo | neutral | | p_hs_dusk2 {src: build/photos/p_hs_dusk2.jpg}
+> MS | slow push | photo | neutral | | p_const_map {src: build/photos/p_const_map.jpg} {LT: Constantinople|The Byzantine city}
+> CU | slow push | detail | warm | | crop=0.55,0.38,1.00,0.72 · closer view {at: It came from other Christians}
 
 The army of the Fourth Crusade, which had set out to fight in the Holy Land, turned instead on Constantinople. In April, the crusaders broke into the city and sacked it.
 > MS | slow push | photo | neutral | | p_crusaders {src: build/photos/p_crusaders.jpg} {LT: The Crusaders enter Constantinople|Eugène Delacroix, 1840}
-> CU | slow push | detail | warm | | crop=0.30,0.20,0.85,0.75 · closer view {at: In April}
+> CU | slow push | detail | warm | | crop=0.21,0.11,0.94,0.84 · closer view {at: In April}
 
 They looted the churches, the palaces and the tombs of the emperors. Hagia Sophia was stripped of its treasures. Gold, silver and holy relics were carried away, many of them by ship to Venice.
 > WS | slow push | still | warm | | h_crusade_sackb {src: build/gen/h_crusade_sackb.png}

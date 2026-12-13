@@ -5,10 +5,11 @@ For almost five hundred years after the conquest, Hagia Sophia was the great imp
 
 They did not tear it down. They added to it. A wooden minaret was raised soon after the conquest. Later, minarets of brick and stone rose at its corners, until there were four, the outline the world knows today.
 > MS | slow push | photo | neutral | | p_minarets2 {src: build/photos/p_minarets2.jpg} {at: Later, minarets}
+> CU | slow push | detail | gold | | crop=0.05,0.10,0.75,0.80 · closer view {at: until there were four}
 
 But by the reign of Sultan Selim the Second, a thousand years after Justinian, the old building was showing its age. The walls were leaning. The great piers were under strain.
 > MS | slow push | photo | neutral | | p_hs_south {src: build/photos/p_hs_south.jpg} {at: But by the reign}
-> CU | slow push | detail | gold | | crop=0.25,0.30,0.75,0.90 · closer view {at: The walls were leaning}
+> CU | slow push | detail | gold | | crop=0.14,0.13,0.86,1.00 · closer view {at: The walls were leaning}
 
 The sultan turned to the greatest architect of the empire, Mimar Sinan. Sinan was not only a builder of mosques. He was, in modern terms, an earthquake engineer. He studied the ancient structure, and he strengthened it from the outside with massive buttresses of stone, pressing against the walls to hold them in place.
 > MS | slow push | photo | neutral | | p_sinan_statue {src: build/photos/p_sinan_statue.jpg} {LT: Mimar Sinan|Statue in Edirne}
@@ -23,7 +24,7 @@ The sultans also chose to be buried beside it. Sinan built a tomb for Selim the 
 > MS | slow push | photo | neutral | | p_baptistery_ext {src: build/photos/p_baptistery_ext.jpg} {at: One sultan}
 
 So around the edges of the old church, a royal cemetery grew. Above ground, domed mausoleums of the sultans. Below ground, the forgotten graves of the Byzantine city.
-> CU | slow push | detail | gold | | crop=0.20,0.20,0.80,0.80 · closer view
+> CU | slow push | detail | gold | | crop=0.02,0.02,0.98,0.98 · closer view
 
 Inside, the golden Christian mosaics did not disappear. Many were simply covered with plaster and paint. The faces of Christ, the Virgin and the emperors stayed hidden under the surface for centuries, waiting.
 > WS | slow push | still | gold | | h_plaster {src: build/gen/h_plaster.png}
@@ -39,4 +40,4 @@ In nineteen thirty-five, Hagia Sophia reopened as a museum, on the orders of the
 
 Again and again, the story of this building is the same. What looks like solid wall turns out to be a surface. And behind every surface, there is something older.
 > MS | slow push | photo | neutral | | p_comnenus {src: build/photos/p_comnenus.jpg} {LT: Emperor John II Komnenos and Empress Irene|Mosaic, 12th century}
-> CU | slow push | detail | gold | | crop=0.30,0.10,0.75,0.60 · closer view {at: And behind every surface}
+> CU | slow push | detail | gold | | crop=0.16,0.00,0.89,0.81 · closer view {at: And behind every surface}

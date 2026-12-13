@@ -23,10 +23,11 @@ Centuries later, a French scholar named Petrus Gyllius came to Constantinople to
 > CU | slow push | detail | night | | crop=0.35,0.35,0.95,0.95 · closer view {at: They drew water}
 
 Gyllius went down through one of those houses. Below, he found a forest of columns standing in black water. He was rowed between them in a boat, with fish swimming in the water below.
-> WS | static | vid | night | | h_gyllius_boat {src: build/motion/h_gyllius_boat.mp4}
+> CU | slow push | detail | night | | crop=0.05,0.10,0.65,0.70 · closer view
+> WS | static | vid | night | | h_gyllius_boat {src: build/motion/h_gyllius_boat.mp4} {at: He was rowed}
 
 A whole palace of water had been hidden under people's homes, and almost no one knew it.
 > MS | slow push | photo | neutral | | p_palace_mosaic {src: build/photos/p_palace_mosaic.jpg} {LT: Mosaic of the Great Palace|6th century, Istanbul}
 
 If a building that large could disappear from memory, what else was waiting under this part of the city?
-> CU | slow push | detail | night | | crop=0.10,0.10,0.70,0.70 · closer view
+> CU | slow push | detail | night | | crop=0.04,0.04,0.76,0.76 · closer view

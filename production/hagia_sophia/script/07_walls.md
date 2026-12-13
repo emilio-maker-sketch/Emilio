@@ -9,7 +9,8 @@ In the stone balustrade of one of the upper galleries, someone once scratched a 
 
 The carving is usually read as "Halvdan was here". It is thought to have been left by a Viking warrior, one of the Scandinavians who travelled down the rivers of Russia to serve the Byzantine emperors as mercenaries. Probably bored during a long service, he left his name in the most famous church in the world.
 > MS | slow push | photo | neutral | | p_obelisk_relief {src: build/photos/p_obelisk_relief.jpg} {at: The carving is usually} {LT: Guards of the emperor|Obelisk base, Hippodrome, 4th century}
-> CU | slow push | detail | warm | | crop=0.20,0.10,0.80,0.70 · closer view {at: Probably bored}
+> CU | slow push | detail | warm | | crop=0.04,0.27,0.76,1.00 · closer view {at: one of the Scandinavians}
+> CU | slow push | detail | warm | | crop=0.14,0.04,0.86,0.76 · closer view {at: Probably bored}
 
 High above the floor, on the pendentives that carry the dome, four enormous angels with six wings watch over the church. When the Swiss-Italian architects Gaspare and Giuseppe Fossati restored the building in the eighteen-forties, they found the face of one of these angels. They recorded it, and then they covered it again.
 > MS | slow push | photo | neutral | | p_seraph {src: build/photos/p_seraph.jpg} {at: High above the floor}

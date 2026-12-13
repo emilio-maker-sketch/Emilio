@@ -27,7 +27,7 @@ PLAN['02_dome_fell'] = [
  ["D 0.20,0.00,0.80,0.50 ; at=It was wide", "D 0.10,0.45,0.70,0.95 ; at=Within twenty years"],
  ["G h_dome_collapse ; at=In five hundred and fifty-three", "D 0.25,0.25,0.75,0.75 ; at=Then, in five hundred and fifty-eight"],
  ["P p_justinian_hs ; lt=Justinian offers the church|Mosaic, southwest entrance, Hagia Sophia"],
- ["D 0.40,0.40,0.95,0.95 ; at=The work was given", "P p_fossati_nave ; at=So he built a new one ; lt=The dome after restoration|Lithograph after Gaspare Fossati, 1852"],
+ ["D 0.40,0.40,0.95,0.95 ; at=The work was given", "P p_fossati_nave ; at=So he built a new one ; lt=The nave of Hagia Sophia|Lithograph after Gaspare Fossati, 1852"],
  ["P p_hs_old ; at=That is the dome"],
  ["P p_virgin_apse ; at=On Christmas Eve ; lt=Virgin and Child|Apse mosaic, 9th century", "D 0.25,0.05,0.75,0.50 ; at=A court poet"],
  ["P p_walls ; lt=Land walls of Constantinople|Istanbul"],
@@ -42,12 +42,12 @@ PLAN['03_city_water'] = [
  ["P p_medusa ; lt=Basilica Cistern|Medusa head column base"],
  ["P p_theodosius_cistern"],
  ["G h_gyllius_floor ; at=Centuries later", "D 0.35,0.35,0.95,0.95 ; at=They drew water"],
- ["C h_gyllius_boat"],
+ ["D 0.05,0.10,0.65,0.70", "C h_gyllius_boat ; at=He was rowed"],
  ["P p_palace_mosaic ; lt=Mosaic of the Great Palace|6th century, Istanbul"],
  ["D 0.10,0.10,0.70,0.70"],
 ]
 PLAN['04_doge_grave'] = [
- ["P p_hs_dusk2"],
+ ["P p_const_map ; lt=Constantinople|The Byzantine city", "D 0.55,0.38,1.00,0.72 ; at=It came from other Christians"],
  ["P p_crusaders ; lt=The Crusaders enter Constantinople|Eugène Delacroix, 1840", "D 0.30,0.20,0.85,0.75 ; at=In April"],
  ["G h_crusade_sackb", "D 0.10,0.20,0.60,0.80 ; at=Gold, silver"],
  ["P p_gallery ; at=For more than fifty years"],
@@ -63,7 +63,7 @@ PLAN['05_legends'] = [
  ["G h_1453_crowd", "D 0.20,0.20,0.80,0.80 ; at=An old prophecy"],
  ["C h_doors"],
  ["P p_mehmed ; lt=Sultan Mehmed II|Gentile Bellini, 1480"],
- ["P p_nave_east", "D 0.30,0.30,0.80,0.80 ; at=As they came for him"],
+ ["G h_priest_wallb", "C h_priest_wall ; at=As they came for him"],
  ["P p_marble_col"],
  ["P p_capital2"],
  ["P p_topkapi ; at=Passages to the sultans ; lt=Topkapı Palace|Istanbul", "G t_corridor2 ; at=Some people swore"],
@@ -71,7 +71,7 @@ PLAN['05_legends'] = [
 ]
 PLAN['06_sultans'] = [
  ["P p_minarets"],
- ["P p_minarets2 ; at=Later, minarets"],
+ ["P p_minarets2 ; at=Later, minarets", "D 0.05,0.10,0.75,0.80 ; at=until there were four"],
  ["P p_hs_south ; at=But by the reign", "D 0.25,0.30,0.75,0.90 ; at=The walls were leaning"],
  ["P p_sinan_statue ; lt=Mimar Sinan|Statue in Edirne", "P p_buttress ; at=and he strengthened it"],
  ["P p_hs_2017"],
@@ -85,7 +85,7 @@ PLAN['06_sultans'] = [
 PLAN['07_walls'] = [
  ["P p_gallery3"],
  ["P p_runes ; at=In the stone balustrade ; lt=Norse runes|Gallery balustrade, Hagia Sophia", "D 0.20,0.20,0.80,0.80 ; at=And they appear"],
- ["P p_obelisk_relief ; at=The carving is usually ; lt=Guards of the emperor|Obelisk base, Hippodrome, 4th century", "D 0.20,0.10,0.80,0.70 ; at=Probably bored"],
+ ["P p_obelisk_relief ; at=The carving is usually ; lt=Guards of the emperor|Obelisk base, Hippodrome, 4th century", "D 0.10,0.40,0.70,1.00 ; at=one of the Scandinavians", "D 0.20,0.10,0.80,0.70 ; at=Probably bored"],
  ["P p_seraph ; at=High above the floor", "G h_fossati ; at=When the Swiss-Italian"],
  ["P p_seraph2 ; lt=The angel's face|Uncovered in 2009"],
  ["P p_sweating ; lt=The wishing column|Hagia Sophia", "D 0.25,0.25,0.75,0.75 ; at=According to legend"],
@@ -159,14 +159,14 @@ PLAN['15_what_they_are'] = [
  ["P p_mihrab"],
  ["D 0.20,0.20,0.80,0.80", "P p_medusa2 ; at=towards the great cistern"],
  ["P p_scaffolding", "D 0.30,0.30,0.70,0.70 ; at=No hidden treasure"],
- ["G t_corridor_end ; at=What the archaeologists", "D 0.20,0.50,0.80,1.00 ; at=A tomb older"],
+ ["G t_corridor_end ; at=What the archaeologists", "D 0.00,0.20,0.60,0.80 ; at=Foundations of churches", "D 0.20,0.50,0.80,1.00 ; at=A tomb older"],
  ["G t_lights3"],
  ["P p_sunset2", "D 0.30,0.20,0.80,0.70 ; at=And they are considering"],
 ]
 PLAN['16_ending'] = [
  ["P p_praying"],
  ["P p_hs_entrance_mosaic", "P p_mihrab2 ; at=Sultans prayed here", "D 0.20,0.20,0.80,0.80 ; at=The last Byzantines"],
- ["C t_water ; at=And all that time"],
- ["D 0.30,0.30,0.75,0.75", "C t_lights ; at=the tunnels keep going"],
+ ["D 0.10,0.40,0.90,1.00", "C t_water ; at=water ran quietly"],
+ ["P p_marble_door", "C t_lights ; at=Somewhere further in"],
  ["P p_hs_night"],
 ]

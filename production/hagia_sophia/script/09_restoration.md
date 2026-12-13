@@ -5,7 +5,7 @@ In two thousand and twenty-five, Turkey began the largest restoration of Hagia S
 
 Istanbul lies close to one of the most dangerous fault lines in the world. Engineers wanted to strengthen the great dome against the next earthquake, to inspect the massive pillars that carry it, and to understand what was under them.
 > MS | slow push | photo | neutral | | p_hs_istanbul {src: build/photos/p_hs_istanbul.jpg}
-> CU | slow push | detail | neutral | | crop=0.25,0.10,0.75,0.60 · closer view {at: Engineers wanted}
+> CU | slow push | detail | neutral | | crop=0.14,0.00,0.86,0.73 · closer view {at: Engineers wanted}
 
 Scaffolding rose inside the building. And down below, teams began to clean the old vaulted cellars under what had once been the church's great courtyard.
 > MS | slow push | photo | neutral | | p_hs_panorama {src: build/photos/p_hs_panorama.jpg}

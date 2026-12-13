@@ -26,7 +26,7 @@ He chose two men who were not ordinary builders: Anthemius of Tralles, a mathema
 
 Columns and marble were brought from across the Mediterranean. Thousands of workers laboured day and night.
 > MS | slow push | photo | neutral | | p_aisle {src: build/photos/p_aisle.jpg}
-> CU | slow push | detail | gold | | crop=0.25,0.20,0.75,0.75 · closer view {at: Thousands of workers}
+> CU | slow push | detail | gold | | crop=0.14,0.08,0.86,0.87 · closer view {at: Thousands of workers}
 
 On the twenty-seventh of December, five hundred and thirty-seven, less than six years after the fire, Justinian walked into his new church. For more than five hundred years, no church in the world was larger.
 > WS | slow push | still | gold | | h_inaugurationb {src: build/gen/h_inaugurationb.png}

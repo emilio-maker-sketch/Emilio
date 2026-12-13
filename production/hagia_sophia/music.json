@@ -4,43 +4,43 @@
   {
    "file": "Score L1 - Cold open.mp3",
    "start": 0,
-   "end": 54.49,
+   "end": 51.18,
    "gain": 0.5,
    "fade_in": 1.0,
    "fade_out": 3.0,
    "offset": 0
   },
   {
+   "file": "Score L2 - Revelation.mp3",
+   "start": 46.18,
+   "end": 83.64,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Eternal Hope.mp3",
+   "start": 81.14,
+   "end": 126.06,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
    "file": "Score L3 - Dread.mp3",
-   "start": 49.49,
-   "end": 97.04,
+   "start": 121.06,
+   "end": 156.36,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
    "offset": 0
   },
   {
-   "file": "Anguish.mp3",
-   "start": 94.54,
-   "end": 204.27,
-   "gain": 0.5,
-   "fade_in": 3.0,
-   "fade_out": 3.0,
-   "offset": 0
-  },
-  {
-   "file": "Echoes of Time v2.mp3",
-   "start": 199.27,
-   "end": 275.75,
-   "gain": 0.5,
-   "fade_in": 3.0,
-   "fade_out": 3.0,
-   "offset": 0
-  },
-  {
-   "file": "Dark Times.mp3",
-   "start": 273.25,
-   "end": 422.99,
+   "file": "Dreams Become Real.mp3",
+   "start": 151.36,
+   "end": 204.84,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
@@ -48,44 +48,17 @@
   },
   {
    "file": "Lightless Dawn.mp3",
-   "start": 420.49,
-   "end": 499.82,
+   "start": 202.34,
+   "end": 276.29,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
    "offset": 0
   },
   {
-   "file": "Ossuary 5 - Rest.mp3",
-   "start": 497.32,
-   "end": 596.33,
-   "gain": 0.5,
-   "fade_in": 3.0,
-   "fade_out": 3.0,
-   "offset": 0
-  },
-  {
-   "file": "Long Note Two.mp3",
-   "start": 591.33,
-   "end": 637.68,
-   "gain": 0.5,
-   "fade_in": 3.0,
-   "fade_out": 3.0,
-   "offset": 0
-  },
-  {
-   "file": "Score L3 - Dread.mp3",
-   "start": 635.18,
-   "end": 834.51,
-   "gain": 0.5,
-   "fade_in": 3.0,
-   "fade_out": 3.0,
-   "offset": 0
-  },
-  {
-   "file": "Lost Frontier.mp3",
-   "start": 832.01,
-   "end": 967.64,
+   "file": "Echoes of Time v2.mp3",
+   "start": 271.29,
+   "end": 334.74,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
@@ -93,8 +66,53 @@
   },
   {
    "file": "Ossuary 6 - Air.mp3",
-   "start": 965.14,
-   "end": 1075.78,
+   "start": 332.24,
+   "end": 429.4,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Dark Times.mp3",
+   "start": 426.9,
+   "end": 495.4,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Two.mp3",
+   "start": 490.4,
+   "end": 539.4,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Anguish.mp3",
+   "start": 536.9,
+   "end": 588.57,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 5 - Rest.mp3",
+   "start": 583.57,
+   "end": 637.74,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Unwritten Return.mp3",
+   "start": 635.24,
+   "end": 793.96,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
@@ -102,8 +120,44 @@
   },
   {
    "file": "Ossuary 1 - A Beginning.mp3",
-   "start": 1073.28,
-   "end": 1220.24,
+   "start": 791.46,
+   "end": 903.2,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Lost Frontier.mp3",
+   "start": 900.7,
+   "end": 1006.36,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note One.mp3",
+   "start": 1003.86,
+   "end": 1060.6,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L3 - Dread.mp3",
+   "start": 1058.1,
+   "end": 1134.96,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 2 - Turn.mp3",
+   "start": 1132.46,
+   "end": 1214.14,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
@@ -111,8 +165,17 @@
   },
   {
    "file": "Long Note Three.mp3",
-   "start": 1217.74,
-   "end": 1287.99,
+   "start": 1211.64,
+   "end": 1275.8,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 5 - Rest.mp3",
+   "start": 1273.3,
+   "end": 1335.72,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
@@ -120,8 +183,8 @@
   },
   {
    "file": "Score L2 - Revelation.mp3",
-   "start": 1282.99,
-   "end": 1355.75,
+   "start": 1333.22,
+   "end": 1407.38,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
@@ -129,8 +192,8 @@
   },
   {
    "file": "Bittersweet.mp3",
-   "start": 1353.25,
-   "end": 1474.89,
+   "start": 1404.88,
+   "end": 1475.14,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
@@ -138,8 +201,8 @@
   },
   {
    "file": "Long Note Four.mp3",
-   "start": 1472.39,
-   "end": 1488.38,
+   "start": 1472.64,
+   "end": 1487.34,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,
@@ -147,8 +210,8 @@
   },
   {
    "file": "Score L4 - Finale.mp3",
-   "start": 1483.38,
-   "end": 1517.35,
+   "start": 1482.34,
+   "end": 1513.3,
    "gain": 0.5,
    "fade_in": 3.0,
    "fade_out": 3.0,

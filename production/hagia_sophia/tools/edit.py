@@ -32,7 +32,7 @@ B = os.path.join(ROOT, 'build'); PREP = os.path.join(B, 'prep'); PARTS = os.path
 FONTS = os.path.join(ROOT, '..', 'assets', 'fonts')
 FPS, W, H = 30, 1920, 1080
 SW, SH = 2304, 1296
-LEAD, GAP = 0.6, 1.4
+LEAD, GAP = 0.6, 0.9   # Hagia Sophia: tighter paragraph pauses (para wavs already carry ~0.4 s of silence)
 _F = json.load(open(os.path.join(ROOT, 'film.json'))); CH_LEAD, CARD = _F.get('chapter_lead', 4.0), _F.get('card_dur', 6.0)   # a longer opener leaves a music-only breath between chapters
 MAX_HOLD = 8.2
 ENGINE = json.load(open(os.path.join(ROOT, 'film.json'))).get('engine', 1)   # 2 = cinematic engine (tools/engine2.py, tools/cine.py)

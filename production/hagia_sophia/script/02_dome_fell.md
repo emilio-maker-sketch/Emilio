@@ -16,14 +16,14 @@ Justinian was now an old man. But he ordered the church to be repaired at once.
 
 The work was given to the nephew of one of the original architects, a young man known as Isidore the Younger. He studied what had gone wrong. The old dome had been too flat and too heavy. So he built a new one with lighter materials, ribbed and steeper, and raised it more than six metres higher than before.
 > CU | slow push | detail | warm | | crop=0.27,0.27,1.00,1.00 · closer view {at: The work was given}
-> MS | slow push | photo | neutral | | p_fossati_nave {src: build/photos/p_fossati_nave.jpg} {at: So he built a new one} {LT: The dome after restoration|Lithograph after Gaspare Fossati, 1852}
+> MS | slow push | photo | neutral | | p_fossati_nave {src: build/photos/p_fossati_nave.jpg} {at: So he built a new one} {LT: The nave of Hagia Sophia|Lithograph after Gaspare Fossati, 1852}
 
 That is the dome we still see today, rising over fifty-five metres above the floor.
 > MS | slow push | photo | neutral | | p_hs_old {src: build/photos/p_hs_old.jpg} {at: That is the dome}
 
 On Christmas Eve, five hundred and sixty-two, the church was dedicated again. A court poet, Paul the Silentiary, wrote a long poem describing its light, its marble and its gold.
 > MS | slow push | photo | neutral | | p_virgin_apse {src: build/photos/p_virgin_apse.jpg} {at: On Christmas Eve} {LT: Virgin and Child|Apse mosaic, 9th century}
-> CU | slow push | detail | warm | | crop=0.25,0.05,0.75,0.50 · closer view {at: A court poet}
+> CU | slow push | detail | warm | | crop=0.14,0.00,0.86,0.65 · closer view {at: A court poet}
 
 But the earth under Constantinople was never quiet for long.
 > MS | slow push | photo | neutral | | p_walls {src: build/photos/p_walls.jpg} {LT: Land walls of Constantinople|Istanbul}
@@ -37,4 +37,4 @@ In thirteen forty-six, after another earthquake, parts of the building collapsed
 
 Each time, the builders went back to the same question: what was holding this giant up, and what was happening beneath it? The foundations, the drains and the hidden spaces under the church were not a curiosity. They were the difference between a building that stood and a building that fell.
 > MS | slow push | photo | neutral | | p_hs_west {src: build/photos/p_hs_west.jpg}
-> CU | slow push | detail | warm | | crop=0.20,0.40,0.80,0.95 · closer view {at: The foundations}
+> CU | slow push | detail | warm | | crop=0.14,0.33,0.86,1.00 · closer view {at: The foundations}

@@ -15,8 +15,8 @@ Days later, Sultan Mehmed the Second prayed in the building, and the Great Churc
 > MS | slow push | photo | neutral | | p_mehmed {src: build/photos/p_mehmed.jpg} {LT: Sultan Mehmed II|Gentile Bellini, 1480}
 
 But a story survived among the Greeks of the city. They said that when the soldiers burst in, a priest was still celebrating the last liturgy at the altar. As they came for him, he took the holy vessels, walked to the wall, and the stone opened and closed behind him.
-> MS | slow push | photo | neutral | | p_nave_east {src: build/photos/p_nave_east.jpg}
-> CU | slow push | detail | night | | crop=0.30,0.30,0.80,0.80 · closer view {at: As they came for him}
+> WS | slow push | still | night | | h_priest_wallb {src: build/gen/h_priest_wallb.png}
+> WS | static | vid | night | | h_priest_wall {src: build/motion/h_priest_wall.mp4} {at: As they came for him}
 
 According to the legend, he is still inside the wall. And he will walk out again, and finish the liturgy, on the day the city becomes Christian once more.
 > MS | slow push | photo | neutral | | p_marble_col {src: build/photos/p_marble_col.jpg}

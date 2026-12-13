@@ -1,7 +1,7 @@
 {
  "m_med": {
   "type": "map",
-  "dur": 7.0,
+  "dur": 8.9,
   "bounds": [
    10.0,
    42.0,
@@ -23,7 +23,7 @@
    }
   ],
   "header": {
-   "kicker": "AD 360",
+   "kicker": "4TH CENTURY AD",
    "title": "THE NEW CAPITAL",
    "t": 0
   },
@@ -52,7 +52,7 @@
  },
  "m_city": {
   "type": "map",
-  "dur": 7.0,
+  "dur": 5.9,
   "bounds": [
    28.955,
    29.003,
@@ -106,7 +106,7 @@
     "t": 1.7
    },
    {
-    "text": "Topkap\u0131 Palace",
+    "text": "Topkapı Palace",
     "lon": 28.9834,
     "lat": 41.0115,
     "style": "minor",
@@ -118,7 +118,7 @@
  },
  "m_churches": {
   "type": "chrono",
-  "dur": 8.0,
+  "dur": 11.8,
   "kicker": "Three churches",
   "title": "ONE HILL, THREE CHURCHES",
   "events": [
@@ -153,7 +153,7 @@
  },
  "m_found": {
   "type": "chrono",
-  "dur": 8.0,
+  "dur": 13.4,
   "kicker": "The discovery",
   "title": "BENEATH HAGIA SOPHIA",
   "events": [
@@ -177,7 +177,7 @@
  },
  "c336": {
   "type": "counter",
-  "dur": 6.0,
+  "dur": 10.8,
   "value": 336,
   "fmt": "{n}",
   "kicker": "Basilica Cistern",
@@ -186,7 +186,7 @@
  },
  "c3000": {
   "type": "counter",
-  "dur": 6.0,
+  "dur": 3.5,
   "value": 3000,
   "fmt": "ABOUT {n}",
   "kicker": "Mud and rubble removed",
@@ -195,7 +195,7 @@
  },
  "c420": {
   "type": "counter",
-  "dur": 6.0,
+  "dur": 12.7,
   "value": 420,
   "fmt": "ABOUT {n}",
   "kicker": "Nine tunnels, six chambers",
