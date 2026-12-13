@@ -88,3 +88,17 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
   - test Arthur, Desmond and Fraser on the cold open, about 1.8 credits each;
   - full narration costs about 0.003 credits per character;
   - get the owner's budget first.
+
+## The Hidden Tunnels Beneath Hagia Sophia (13 Dec 2026)
+- **Worked:**
+  - The ElevenLabs Desmond voice, chosen by the owner from three tests. It used most of the 110-credit budget, so clips were limited to the key scenes.
+  - The tighter paragraph gap (`LEAD, GAP = 0.6, 0.9` in edit.py) cut 26.4 to 25.2 min with no lost words. The paragraph wavs already carry about 0.4 s of silence.
+  - Labels were checked against sources. Two misleading ones were fixed before the render: the map kicker (Constantinople was founded in 330, not 360) and the Fossati lithograph caption next to the line about Justinian's dome.
+- **Weak / recurring:**
+  - **Commons file titles can be wrong.** "Hagia Sophia at dusk" showed the Blue Mosque, with six minarets. Look at every photo before marking it VERIFIED; never trust the title.
+  - The REUSE check counts a D crop of a clip as another showing of that clip. Crop a different source, or move the anchor.
+  - 8 of the 36 Commons downloads failed on the first try. Rerun `getpicks.py`; it only fetches the missing ones.
+- **Process:**
+  - The render hit the 2-hour background limit again, at chapter 13 of 17. engine2 keeps finished segments, so `resume.sh` (render.sh from the video stage on) carries on where it stopped.
+  - For a film over 20 min, start with resume-from-video in mind, or split the video stage across two background tasks.
+  - Low disk: delete only the regenerable `build/audio` of films already delivered, and only with the owner's OK.
