@@ -303,5 +303,220 @@
  "t_arch2": {
   "status": "VERIFIED",
   "kind": "reconstruction"
+ },
+ "p_ataturk": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_nave2": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_hs_dusk": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_valens": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_hs_ext": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_nave3": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_gallery2": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_hs_entrance_mosaic": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_justinian_hs": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_dandolo_print": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_hs_night": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_golden_horn": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_minarets": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_sweating": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_sinan_statue": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_omphalion": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_dandolo_slab": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_const_map": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_walls": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_minarets2": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_runes": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_fall_painting": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_baptistery_ext": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_fossati_nave": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_topkapi": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_virgin_apse": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_scaffold_dome": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_hippodrome": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_capital": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_palace_mosaic": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_fossati_ext": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_buttress": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_justinian_sv": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_dome_int": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_nave": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_mehmed": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_turbe_domes": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_hs_aerial_old": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_imperial_gate": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_gallery": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_obelisk_relief": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_cistern": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
+ },
+ "p_theodosius_cistern": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked on sheet 13 Dec"
  }
 }

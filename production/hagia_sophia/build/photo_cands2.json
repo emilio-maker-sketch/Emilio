@@ -1,42 +1,5 @@
 {
- "theod_ruins": [
-  {
-   "title": "File:Hagia Sophia Theodosian remains detail in 2004 4490.jpg",
-   "w": 2000,
-   "h": 3008,
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "title": "File:Hagia Sophia Theodosian remains detail in 2009 0909.jpg",
-   "w": 4256,
-   "h": 2832,
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "title": "File:Hagia Sophia Theodosian remains detail in 2004 4504.jpg",
-   "w": 3008,
-   "h": 2000,
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "title": "File:Hagia Sophia Theodosian remains detail in 2004 4505.jpg",
-   "w": 3008,
-   "h": 2000,
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "title": "File:Hagia Sophia Theodosian remains detail in 2004 4529.jpg",
-   "w": 3008,
-   "h": 2000,
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "title": "File:Hagia Sophia Theodosian remains capital in 2009 0908.jpg",
-   "w": 2832,
-   "h": 4256,
-   "lic": "CC BY-SA 4.0"
-  }
- ],
+ "theod_ruins": [],
  "lamb": [
   {
    "title": "File:Istanbul.Hagia Sophia010.jpg",
@@ -45,44 +8,7 @@
    "lic": "CC BY-SA 3.0"
   }
  ],
- "deesis": [
-  {
-   "title": "File:Deesis mosaic Hagia Sophia.jpg",
-   "w": 4176,
-   "h": 2429,
-   "lic": "Public domain"
-  },
-  {
-   "title": "File:Deesis mosaic Hagia Sophia 2.jpg",
-   "w": 5999,
-   "h": 3075,
-   "lic": "CC BY-SA 3.0"
-  },
-  {
-   "title": "File:Christ Pantocrator Deesis mosaic Hagia Sophia.jpg",
-   "w": 2430,
-   "h": 3084,
-   "lic": "Public domain"
-  },
-  {
-   "title": "File:Deesis mosaic Hagia Sophia Christ.jpg",
-   "w": 2628,
-   "h": 1752,
-   "lic": "CC BY-SA 3.0"
-  },
-  {
-   "title": "File:Hagia Sophia Deesis mosaic (3).JPG",
-   "w": 2560,
-   "h": 1920,
-   "lic": "Public domain"
-  },
-  {
-   "title": "File:Hagia Sophia Deesis mosaic (2).JPG",
-   "w": 1920,
-   "h": 2560,
-   "lic": "Public domain"
-  }
- ],
+ "deesis": [],
  "seraph": [
   {
    "title": "File:Hagia Sophia Seraphim with face in 2016 9122.jpg",
@@ -257,13 +183,13 @@
    "lic": "CC BY-SA 4.0"
   },
   {
-   "title": "File:Isparta Kutlubey Camii aka Ulu Camii 2463.jpg",
+   "title": "File:Isparta Kutlubey Camii aka Ulu Camii 2455.jpg",
    "w": 4928,
    "h": 3280,
    "lic": "CC BY-SA 4.0"
   },
   {
-   "title": "File:Isparta Kutlubey Camii aka Ulu Camii 2455.jpg",
+   "title": "File:Isparta Kutlubey Camii aka Ulu Camii 2463.jpg",
    "w": 4928,
    "h": 3280,
    "lic": "CC BY-SA 4.0"
