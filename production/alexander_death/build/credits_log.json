@@ -1,6 +1,6 @@
 {
  "budget": {
-  "higgsfield": 44.22,
+  "higgsfield": 80,
   "vidiq": 0
  },
  "spend": [
@@ -28,6 +28,11 @@
    "provider": "higgsfield",
    "what": "8 fill-in stills",
    "credits": 0.96
+  },
+  {
+   "provider": "higgsfield",
+   "what": "6 more clips minimax-2.3 768p 6s (budget raised to 80 by owner 13 Dec)",
+   "credits": 36
   }
  ]
 }
