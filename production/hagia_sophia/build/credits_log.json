@@ -1,5 +1,19 @@
-{"budget": {"higgsfield": 80, "vidiq": 0},
- "note": "Owner, 13 Dec 2026: 80 Higgsfield credits in total, including the ElevenLabs voice (Desmond).",
+{
+ "budget": {
+  "higgsfield": 110,
+  "vidiq": 0
+ },
+ "note": "Owner, 13 Dec 2026: 80 Higgsfield credits in total, including the ElevenLabs voice (Desmond). Raised to 110 on 13 Dec for about 5 clips.",
  "spend": [
- {"provider": "higgsfield", "what": "3 ElevenLabs voice tests (Arthur, Desmond, Fraser), cold open", "credits": 5.4}
-]}
+  {
+   "provider": "higgsfield",
+   "what": "3 ElevenLabs voice tests (Arthur, Desmond, Fraser), cold open",
+   "credits": 5.4
+  },
+  {
+   "provider": "higgsfield",
+   "what": "Full narration, ElevenLabs Desmond, 17 chapters (21.5 min)",
+   "credits": 65.4
+  }
+ ]
+}
