@@ -73,3 +73,19 @@ News sites are blocked from this container, so the figures come from search-engi
 | 35 | It was the largest church in the world for more than 500 years, until Cluny. | Wikipedia | V |
 | 36 | The crowd in 1453 trusted a prophecy that an angel would descend with a sword at the Column of Constantine. | Doukas 39.18 | V |
 | 37 | Istanbul lies near the North Anatolian Fault, so the restoration includes earthquake strengthening. | general; Wikipedia | V |
+
+## Added in script v2 (the 10 extra minutes)
+| # | Claim | Source | Status |
+|---|---|---|---|
+| 38 | Earthquakes in 553 and 557 cracked the dome. In 558 part of the vault collapsed, destroying the ambon, altar and ciborium. | Malalas; Wikipedia | V |
+| 39 | Isidore the Younger (nephew of Isidore of Miletus) rebuilt it with lighter materials, about 6.25 m higher; interior height 55.6 m. Rededicated 24 Dec 562; Paul the Silentiary's ekphrasis. | Wikipedia | V |
+| 40 | 989: an earthquake brought down the western dome arch. Basil II called the Armenian Trdat (builder of Ani cathedral); repairs took six years, reopening in 994. | Wikipedia | V |
+| 41 | 19 May 1346: parts of the building collapsed after the 1344 earthquake damage. | Wikipedia | V |
+| 42 | 1204: the Fourth Crusade sacked the city. The church became a Latin cathedral (1204–1261). Baldwin I was crowned there on 16 May 1204. | Wikipedia | V |
+| 43 | Enrico Dandolo, Doge of Venice, old and nearly blind, led the Venetian fleet. He died in 1205 and was buried in Hagia Sophia, probably in the upper eastern gallery. The marker there is a 19th-century cenotaph placed by Italian restorers; the original tomb was destroyed by the Ottomans. | Wikipedia | V |
+| 44 | Mehmed built a wooden minaret; later minarets were built by Bayezid II and Selim II (Sinan); there are four today. | Wikipedia | V |
+| 45 | Under Selim II (1566–1574), Mimar Sinan strengthened the building with exterior buttresses. He built Selim II's türbe (1576–77). Later came the türbes of Murad III (1594) and Mehmed III (1608); Mustafa I's tomb is in the converted baptistery. | Wikipedia | V |
+| 46 | Mosaics were plastered over. Thomas Whittemore's Byzantine Institute uncovered them in the 1930s. Closed 1931, reopened as a museum in 1935 under Atatürk. | Wikipedia | V |
+| 47 | A 9th-century Norse runic inscription, "Halvdan" (often read as "Halvdan was here"), in a gallery balustrade, probably carved by a Varangian mercenary. | Wikipedia | V |
+| 48 | The Fossati brothers (restoration 1847–49) found and re-covered the face of a hexapterygon (six-winged angel); it was uncovered again in 2009. | Wikipedia | V |
+| 49 | The sweating or wishing column, with a hole covered by bronze plates, is said to cure illness; visitors turn a thumb in the hole. | Wikipedia; common tradition | V (as legend) |
