@@ -482,5 +482,49 @@
  "p_f_sagunto": {
   "title": "File:Legi\u00f3n de Sagunto.jpg",
   "license": "VERIFY"
+ },
+ "p_theatre2": {
+  "title": "File:Teatro romano de Cartagena, Espa\u00f1a, 2022-07-16, DD 02.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "p_scipio_bust2": {
+  "title": "File:Escipi\u00f3n africano.JPG",
+  "license": "CC BY-SA 3.0"
+ },
+ "p_polybius": {
+  "title": "File:Relief aus Kleitor.JPG",
+  "license": "Public domain"
+ },
+ "p_helmet": {
+  "title": "File:Helmet typ Montefortino 01.jpg",
+  "license": "CC BY-SA 3.0 / GFDL"
+ },
+ "p_torres": {
+  "title": "File:Cartagena - Vistas desde el Parque Torres 1.jpg",
+  "license": "VERIFY"
+ },
+ "p_f_asedio": {
+  "title": "File:Asedio Carthagineses Romanos.jpg",
+  "license": "VERIFY"
+ },
+ "p_m_muzzle": {
+  "title": "Bronze horse muzzle",
+  "date": "1st\u20132nd century CE",
+  "artist": "",
+  "license": "CC0 (Met Open Access)",
+  "source": "The Metropolitan Museum of Art",
+  "page": "https://www.metmuseum.org/art/collection/search/248756"
+ },
+ "p_m_greek_helmet": {
+  "title": "Bronze helmet of Corinthian type",
+  "date": "late 6th century BCE",
+  "artist": "",
+  "license": "CC0 (Met Open Access)",
+  "source": "The Metropolitan Museum of Art",
+  "page": "https://www.metmuseum.org/art/collection/search/256133"
+ },
+ "p_f_lanzador": {
+  "title": "File:El lanzador.jpg",
+  "license": "VERIFY"
  }
 }

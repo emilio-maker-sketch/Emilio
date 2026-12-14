@@ -630,5 +630,58 @@
   ],
   "basemap": "satellite",
   "note": "Positions approximate"
+ },
+ "m_site2": {
+  "type": "map",
+  "dur": 9.0,
+  "bounds": [
+   -0.9985,
+   -0.966,
+   37.59,
+   37.6095
+  ],
+  "zmax": 16,
+  "cam": [
+   {
+    "t": 0,
+    "lon": -0.9822,
+    "lat": 37.5996,
+    "z": 1.0
+   },
+   {
+    "t": 8.0,
+    "lon": -0.9822,
+    "lat": 37.5996,
+    "z": 1.12
+   }
+  ],
+  "header": {
+   "kicker": "Cartagena",
+   "title": "THE SKULL DEPOSIT",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "Roman amphitheatre",
+    "lon": -0.9822,
+    "lat": 37.5996,
+    "style": "major",
+    "t": 0.4,
+    "sub": "skulls found in Cuneus 1, June 2026"
+   },
+   {
+    "text": "Cerro de la Concepci\u00f3n",
+    "lon": -0.9842,
+    "lat": 37.5985,
+    "style": "minor",
+    "t": 1.6,
+    "off": [
+     -230,
+     -110
+    ]
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Positions approximate"
  }
 }

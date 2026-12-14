@@ -1,0 +1,8726 @@
+{
+ "duration": 1490.6399999999999,
+ "items": [
+  {
+   "type": "shot",
+   "id": "00-00-0",
+   "sid": "00-00-0",
+   "chapter": "00_cold_open",
+   "para": 0,
+   "start": 0.0,
+   "dur": 7.4,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "c_pit",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/c_pit.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/c_pit.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 0.6,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/00_cold_open/00.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-01-0",
+   "sid": "00-01-0",
+   "chapter": "00_cold_open",
+   "para": 1,
+   "start": 7.4,
+   "dur": 5.84,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c390",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_c390.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_c390.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 8.0,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/00_cold_open/01.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-02-0",
+   "sid": "00-02-0",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 13.24,
+   "dur": 2.62,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_arena  {crop: 0.00,0.35,0.75,1.00}",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_arena.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 13.84,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/00_cold_open/02.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-02-1",
+   "sid": "00-02-1",
+   "chapter": "00_cold_open",
+   "para": 2,
+   "start": 15.86,
+   "dur": 4.38,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_arena.png",
+   "crop": [
+    0.03,
+    0.51,
+    0.57,
+    1.0
+   ],
+   "focus": [
+    0.3,
+    0.755
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-03-0",
+   "sid": "00-03-0",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 20.24,
+   "dur": 4.32,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_arena.png",
+   "crop": [
+    0.4,
+    0.1,
+    1.0,
+    0.7
+   ],
+   "focus": [
+    0.7,
+    0.39999999999999997
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 20.84,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/00_cold_open/03.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-03-1",
+   "sid": "00-03-1",
+   "chapter": "00_cold_open",
+   "para": 3,
+   "start": 24.56,
+   "dur": 3.7,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_arena.png",
+   "crop": [
+    0.0,
+    0.1,
+    0.6,
+    0.7
+   ],
+   "focus": [
+    0.3,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-04-0",
+   "sid": "00-04-0",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 28.26,
+   "dur": 5.14,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_elephants",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_elephants.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 28.86,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/00_cold_open/04.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-04-1",
+   "sid": "00-04-1",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 33.4,
+   "dur": 2.38,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_elephants.png",
+   "crop": [
+    0.35,
+    0.45,
+    0.95,
+    1.0
+   ],
+   "focus": [
+    0.6499999999999999,
+    0.725
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-04-2",
+   "sid": "00-04-2",
+   "chapter": "00_cold_open",
+   "para": 4,
+   "start": 35.78,
+   "dur": 5.5,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_capture",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_capture.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The capture of New Carthage",
+    "Georg Pencz, engraving, 1539"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-05-0",
+   "sid": "00-05-0",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 41.28,
+   "dur": 8.14,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_capture.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    0.55,
+    0.6
+   ],
+   "quote": [
+    "kill all they encountered, sparing none",
+    "Polybius, Histories 10.15"
+   ],
+   "focus": [
+    0.275,
+    0.3
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 41.88,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/00_cold_open/05.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-05-1",
+   "sid": "00-05-1",
+   "chapter": "00_cold_open",
+   "para": 5,
+   "start": 49.42,
+   "dur": 2.14,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_capture.jpg",
+   "crop": [
+    0.45,
+    0.4,
+    1.0,
+    1.0
+   ],
+   "focus": [
+    0.725,
+    0.7
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-06-0",
+   "sid": "00-06-0",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 51.56,
+   "dur": 2.76,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_exec",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_exec.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 52.16,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/00_cold_open/06.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-06-1",
+   "sid": "00-06-1",
+   "chapter": "00_cold_open",
+   "para": 6,
+   "start": 54.32,
+   "dur": 5.99,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_exec.png",
+   "crop": [
+    0.25,
+    0.2,
+    0.85,
+    0.8
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-07-0",
+   "sid": "00-07-0",
+   "chapter": "00_cold_open",
+   "para": 7,
+   "start": 60.31,
+   "dur": 2.21,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_exec.png",
+   "crop": [
+    0.0,
+    0.1,
+    0.6,
+    0.7
+   ],
+   "focus": [
+    0.3,
+    0.39999999999999997
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 60.91,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/00_cold_open/07.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-07-1",
+   "sid": "00-07-1",
+   "chapter": "00_cold_open",
+   "para": 7,
+   "start": 62.52,
+   "dur": 5.24,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_exec.png",
+   "crop": [
+    0.4,
+    0.3,
+    1.0,
+    0.9
+   ],
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "00-08-0",
+   "sid": "00-08-0",
+   "chapter": "00_cold_open",
+   "para": 8,
+   "start": 67.76,
+   "dur": 4.64,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_lab",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_lab.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 68.36,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/00_cold_open/08.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "shot",
+   "id": "00-09-0",
+   "sid": "00-09-0",
+   "chapter": "00_cold_open",
+   "para": 9,
+   "start": 72.4,
+   "dur": 4.52,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_theatre",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_theatre.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "stamp": [
+    "CARTAGENA",
+    "SPAIN"
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 73.0,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/00_cold_open/09.wav",
+   "chapter": "00_cold_open"
+  },
+  {
+   "type": "title",
+   "start": 76.92,
+   "dur": 3.0,
+   "chapter": "00_cold_open",
+   "bg": {
+    "id": "00-01-0",
+    "grade": "map",
+    "desc": "c390",
+    "clip": "/home/user/Emilio/production/cartagena/build/motion/g_c390.mp4",
+    "clip_from": 7.4,
+    "clip_dur": 6.9399999999999995
+   }
+  },
+  {
+   "type": "card",
+   "start": 79.92,
+   "dur": 2.0,
+   "line1": "CHAPTER 1",
+   "line2": "THE HOLLOW UNDER THE SEATS",
+   "chapter": "01_hollow",
+   "bg": {
+    "id": "01-03-0",
+    "grade": "neutral",
+    "desc": "g_dig",
+    "clip": null,
+    "clip_from": 115.87,
+    "clip_dur": 6.603999999999999
+   }
+  },
+  {
+   "type": "voice",
+   "start": 81.52,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/01_hollow/00.wav",
+   "chapter": "01_hollow"
+  },
+  {
+   "type": "shot",
+   "id": "01-00-0",
+   "sid": "01-00-0",
+   "chapter": "01_hollow",
+   "para": 0,
+   "start": 81.52,
+   "dur": 9.86,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_amph_small",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_amph_small.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Roman amphitheatre of Cartagena",
+    "Entrance beneath the old bullring"
+   ],
+   "move": "arc",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-00-1",
+   "sid": "01-00-1",
+   "chapter": "01_hollow",
+   "para": 0,
+   "start": 91.38,
+   "dur": 3.77,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_amph_small.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-01-0",
+   "sid": "01-01-0",
+   "chapter": "01_hollow",
+   "para": 1,
+   "start": 95.15,
+   "dur": 7.97,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_amph3",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_amph3.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The bullring over the amphitheatre",
+    "Cartagena, 2021"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 95.75,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/01_hollow/01.wav",
+   "chapter": "01_hollow"
+  },
+  {
+   "type": "shot",
+   "id": "01-01-1",
+   "sid": "01-01-1",
+   "chapter": "01_hollow",
+   "para": 1,
+   "start": 103.12,
+   "dur": 3.11,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_amph3.jpg",
+   "crop": [
+    0.0,
+    0.09,
+    0.73,
+    1.0
+   ],
+   "focus": [
+    0.365,
+    0.545
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-02-0",
+   "sid": "01-02-0",
+   "chapter": "01_hollow",
+   "para": 2,
+   "start": 106.23,
+   "dur": 9.64,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_site",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_m_site.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_m_site.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 106.83,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/01_hollow/02.wav",
+   "chapter": "01_hollow"
+  },
+  {
+   "type": "shot",
+   "id": "01-03-0",
+   "sid": "01-03-0",
+   "chapter": "01_hollow",
+   "para": 3,
+   "start": 115.87,
+   "dur": 5.504,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_dig",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_dig.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 116.47,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/01_hollow/03.wav",
+   "chapter": "01_hollow"
+  },
+  {
+   "type": "shot",
+   "id": "01-03-1",
+   "sid": "01-03-1",
+   "chapter": "01_hollow",
+   "para": 3,
+   "start": 121.374,
+   "dur": 5.066,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_dig.png",
+   "crop": [
+    0.0,
+    0.3,
+    0.6,
+    0.9
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-04-0",
+   "sid": "01-04-0",
+   "chapter": "01_hollow",
+   "para": 4,
+   "start": 126.44,
+   "dur": 10.64,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_dig.png",
+   "crop": [
+    0.4,
+    0.1,
+    1.0,
+    0.7
+   ],
+   "focus": [
+    0.7,
+    0.39999999999999997
+   ],
+   "stamp": [
+    "CARTAGENA",
+    "24 JUNE 2026"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 127.04,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/01_hollow/04.wav",
+   "chapter": "01_hollow"
+  },
+  {
+   "type": "shot",
+   "id": "01-05-0",
+   "sid": "01-05-0",
+   "chapter": "01_hollow",
+   "para": 5,
+   "start": 137.08,
+   "dur": 4.86,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_pit_close",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_pit_close.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 137.68,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/01_hollow/05.wav",
+   "chapter": "01_hollow"
+  },
+  {
+   "type": "shot",
+   "id": "01-06-0",
+   "sid": "01-06-0",
+   "chapter": "01_hollow",
+   "para": 6,
+   "start": 141.94,
+   "dur": 11.7,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_pit_close.png",
+   "crop": [
+    0.13,
+    0.03,
+    0.67,
+    0.57
+   ],
+   "focus": [
+    0.4,
+    0.3
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 142.54,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/01_hollow/06.wav",
+   "chapter": "01_hollow"
+  },
+  {
+   "type": "shot",
+   "id": "01-07-0",
+   "sid": "01-07-0",
+   "chapter": "01_hollow",
+   "para": 7,
+   "start": 153.64,
+   "dur": 6.2,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_pit_close.png",
+   "crop": [
+    0.45,
+    0.3,
+    1.0,
+    0.85
+   ],
+   "focus": [
+    0.725,
+    0.575
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 154.24,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/01_hollow/07.wav",
+   "chapter": "01_hollow"
+  },
+  {
+   "type": "shot",
+   "id": "01-07-1",
+   "sid": "01-07-1",
+   "chapter": "01_hollow",
+   "para": 7,
+   "start": 159.84,
+   "dur": 8.46,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_pit_close.png",
+   "crop": [
+    0.0,
+    0.37,
+    0.55,
+    0.98
+   ],
+   "focus": [
+    0.275,
+    0.675
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-08-0",
+   "sid": "01-08-0",
+   "chapter": "01_hollow",
+   "para": 8,
+   "start": 168.3,
+   "dur": 4.1,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_layers",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_layers.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 168.9,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/01_hollow/08.wav",
+   "chapter": "01_hollow"
+  },
+  {
+   "type": "shot",
+   "id": "01-08-1",
+   "sid": "01-08-1",
+   "chapter": "01_hollow",
+   "para": 8,
+   "start": 172.4,
+   "dur": 7.55,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_layers.png",
+   "crop": [
+    0.2,
+    0.0,
+    0.9,
+    0.55
+   ],
+   "focus": [
+    0.55,
+    0.275
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-09-0",
+   "sid": "01-09-0",
+   "chapter": "01_hollow",
+   "para": 9,
+   "start": 179.95,
+   "dur": 8.877,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_layers.png",
+   "crop": [
+    0.25,
+    0.5,
+    0.85,
+    1.0
+   ],
+   "focus": [
+    0.55,
+    0.75
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 180.55,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/01_hollow/09.wav",
+   "chapter": "01_hollow"
+  },
+  {
+   "type": "shot",
+   "id": "01-09-1",
+   "sid": "01-09-1",
+   "chapter": "01_hollow",
+   "para": 9,
+   "start": 188.827,
+   "dur": 2.373,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_gate2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_gate2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 191.2,
+   "dur": 2.0,
+   "line1": "CHAPTER 2",
+   "line2": "THE NEW CITY",
+   "chapter": "02_new_city",
+   "bg": {
+    "id": "02-04-0",
+    "grade": "gold",
+    "desc": "g_city",
+    "clip": null,
+    "clip_from": 244.59,
+    "clip_dur": 8.91
+   }
+  },
+  {
+   "type": "voice",
+   "start": 192.8,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/02_new_city/00.wav",
+   "chapter": "02_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "02-00-0",
+   "sid": "02-00-0",
+   "chapter": "02_new_city",
+   "para": 0,
+   "start": 192.8,
+   "dur": 7.767,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_carthage_ruins",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_carthage_ruins.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Carthage",
+    "The ruins today, Tunisia"
+   ],
+   "move": "reveal",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-00-1",
+   "sid": "02-00-1",
+   "chapter": "02_new_city",
+   "para": 0,
+   "start": 200.567,
+   "dur": 2.643,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_hannibal_senate",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_hannibal_senate.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Senate of Carthage",
+    "Etienne Gois, engraving, 1798\u201399"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-01-0",
+   "sid": "02-01-0",
+   "chapter": "02_new_city",
+   "para": 1,
+   "start": 203.21,
+   "dur": 15.2,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_time",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_m_time.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_m_time.mp4",
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 203.81,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/02_new_city/01.wav",
+   "chapter": "02_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "02-02-0",
+   "sid": "02-02-0",
+   "chapter": "02_new_city",
+   "para": 2,
+   "start": 218.41,
+   "dur": 5.43,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "g_hasdrubal2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_hasdrubal2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 219.01,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/02_new_city/02.wav",
+   "chapter": "02_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "02-02-1",
+   "sid": "02-02-1",
+   "chapter": "02_new_city",
+   "para": 2,
+   "start": 223.84,
+   "dur": 6.2,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_hasdrubal2.png",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-03-0",
+   "sid": "02-03-0",
+   "chapter": "02_new_city",
+   "para": 3,
+   "start": 230.04,
+   "dur": 9.56,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_cn_map",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_cn_map.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Carthago Nova",
+    "Bronze scale model, Cartagena"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 230.64,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/02_new_city/03.wav",
+   "chapter": "02_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "02-03-1",
+   "sid": "02-03-1",
+   "chapter": "02_new_city",
+   "para": 3,
+   "start": 239.6,
+   "dur": 4.99,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_cn_map.jpg",
+   "crop": [
+    0.14,
+    0.15,
+    0.86,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.47500000000000003
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-04-0",
+   "sid": "02-04-0",
+   "chapter": "02_new_city",
+   "para": 4,
+   "start": 244.59,
+   "dur": 7.81,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "g_city",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_city.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 245.19,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/02_new_city/04.wav",
+   "chapter": "02_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "02-04-1",
+   "sid": "02-04-1",
+   "chapter": "02_new_city",
+   "para": 4,
+   "start": 252.4,
+   "dur": 6.2,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_city.png",
+   "crop": [
+    0.0,
+    0.45,
+    0.55,
+    1.0
+   ],
+   "focus": [
+    0.275,
+    0.725
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-04-2",
+   "sid": "02-04-2",
+   "chapter": "02_new_city",
+   "para": 4,
+   "start": 258.6,
+   "dur": 3.88,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_city.png",
+   "crop": [
+    0.4,
+    0.0,
+    1.0,
+    0.55
+   ],
+   "focus": [
+    0.7,
+    0.275
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-05-0",
+   "sid": "02-05-0",
+   "chapter": "02_new_city",
+   "para": 5,
+   "start": 262.48,
+   "dur": 6.52,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "g_wall  {crop: 0.00,0.00,0.55,1.00}",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_wall.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 263.08,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/02_new_city/05.wav",
+   "chapter": "02_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "02-05-1",
+   "sid": "02-05-1",
+   "chapter": "02_new_city",
+   "para": 5,
+   "start": 269.0,
+   "dur": 7.68,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_punic_wall2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_punic_wall2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Punic wall",
+    "Remains preserved in Cartagena"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-06-0",
+   "sid": "02-06-0",
+   "chapter": "02_new_city",
+   "para": 6,
+   "start": 276.68,
+   "dur": 3.5,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "g_mine2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_mine2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 277.28,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/02_new_city/06.wav",
+   "chapter": "02_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "02-06-1",
+   "sid": "02-06-1",
+   "chapter": "02_new_city",
+   "para": 6,
+   "start": 280.18,
+   "dur": 6.15,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_mine2.png",
+   "crop": [
+    0.3,
+    0.1,
+    0.9,
+    0.7
+   ],
+   "focus": [
+    0.6,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-07-0",
+   "sid": "02-07-0",
+   "chapter": "02_new_city",
+   "para": 7,
+   "start": 286.33,
+   "dur": 2.73,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_osuna2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_osuna2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Iberian warrior",
+    "Relief from Osuna, Madrid"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 286.93,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/02_new_city/07.wav",
+   "chapter": "02_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "02-07-1",
+   "sid": "02-07-1",
+   "chapter": "02_new_city",
+   "para": 7,
+   "start": 289.06,
+   "dur": 4.52,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_osuna2.jpg",
+   "crop": [
+    0.1,
+    0.05,
+    0.9,
+    0.55
+   ],
+   "focus": [
+    0.5,
+    0.30000000000000004
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-08-0",
+   "sid": "02-08-0",
+   "chapter": "02_new_city",
+   "para": 8,
+   "start": 293.58,
+   "dur": 8.837,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_hannibal_dish",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_hannibal_dish.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Hannibal",
+    "Maiolica dish, workshop of Guido Durantino, c. 1550\u201360"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 294.18,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/02_new_city/08.wav",
+   "chapter": "02_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "02-08-1",
+   "sid": "02-08-1",
+   "chapter": "02_new_city",
+   "para": 8,
+   "start": 302.417,
+   "dur": 2.243,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_f_anibal",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_anibal.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Hannibal",
+    "Modern re-enactment, Cartagena festival"
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 304.6599999999999,
+   "dur": 2.0,
+   "line1": "CHAPTER 3",
+   "line2": "HANNIBAL'S CITY",
+   "chapter": "03_hannibal",
+   "bg": {
+    "id": "03-03-0",
+    "grade": "gold",
+    "desc": "g_cannae",
+    "clip": null,
+    "clip_from": 335.6,
+    "clip_dur": 6.040000000000001
+   }
+  },
+  {
+   "type": "voice",
+   "start": 306.26,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/03_hannibal/00.wav",
+   "chapter": "03_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "03-00-0",
+   "sid": "03-00-0",
+   "chapter": "03_hannibal",
+   "para": 0,
+   "start": 306.26,
+   "dur": 4.72,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_anibal.jpg",
+   "crop": [
+    0.24,
+    0.24,
+    0.96,
+    0.96
+   ],
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-01-0",
+   "sid": "03-01-0",
+   "chapter": "03_hannibal",
+   "para": 1,
+   "start": 310.98,
+   "dur": 6.92,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_sagunto",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_sagunto.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Sagunto",
+    "The hill of ancient Saguntum"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 311.58,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/03_hannibal/01.wav",
+   "chapter": "03_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "03-01-1",
+   "sid": "03-01-1",
+   "chapter": "03_hannibal",
+   "para": 1,
+   "start": 317.9,
+   "dur": 2.32,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_sagunto.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-01-2",
+   "sid": "03-01-2",
+   "chapter": "03_hannibal",
+   "para": 1,
+   "start": 320.22,
+   "dur": 3.79,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_fabius",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_fabius.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Rome declares war",
+    "Fabius before the Senate of Carthage, Fragonard, 1763\u201364"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-02-0",
+   "sid": "03-02-0",
+   "chapter": "03_hannibal",
+   "para": 2,
+   "start": 324.01,
+   "dur": 11.59,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_west",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_m_west.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_m_west.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 324.61,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/03_hannibal/02.wav",
+   "chapter": "03_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "03-03-0",
+   "sid": "03-03-0",
+   "chapter": "03_hannibal",
+   "para": 3,
+   "start": 335.6,
+   "dur": 4.94,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "g_cannae",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_cannae.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 336.2,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/03_hannibal/03.wav",
+   "chapter": "03_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "03-03-1",
+   "sid": "03-03-1",
+   "chapter": "03_hannibal",
+   "para": 3,
+   "start": 340.54,
+   "dur": 6.21,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_cannae.png",
+   "crop": [
+    0.2,
+    0.4,
+    0.8,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-04-0",
+   "sid": "03-04-0",
+   "chapter": "03_hannibal",
+   "para": 4,
+   "start": 346.75,
+   "dur": 8.037,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_cannae.png",
+   "crop": [
+    0.0,
+    0.0,
+    0.6,
+    0.6
+   ],
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 347.35,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/03_hannibal/04.wav",
+   "chapter": "03_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "03-04-1",
+   "sid": "03-04-1",
+   "chapter": "03_hannibal",
+   "para": 4,
+   "start": 354.787,
+   "dur": 4.193,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_cannae.png",
+   "crop": [
+    0.4,
+    0.3,
+    1.0,
+    0.9
+   ],
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-05-0",
+   "sid": "03-05-0",
+   "chapter": "03_hannibal",
+   "para": 5,
+   "start": 358.98,
+   "dur": 9.366,
+   "kind": "still",
+   "size": "WS",
+   "grade": "gold",
+   "desc": "g_hostages",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_hostages.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 359.58,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/03_hannibal/05.wav",
+   "chapter": "03_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "03-05-1",
+   "sid": "03-05-1",
+   "chapter": "03_hannibal",
+   "para": 5,
+   "start": 368.346,
+   "dur": 4.294,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_hostages.png",
+   "crop": [
+    0.3,
+    0.1,
+    0.9,
+    0.7
+   ],
+   "focus": [
+    0.6,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "03-06-0",
+   "sid": "03-06-0",
+   "chapter": "03_hannibal",
+   "para": 6,
+   "start": 372.64,
+   "dur": 11.98,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_hostages.png",
+   "crop": [
+    0.4,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "focus": [
+    0.7,
+    0.3
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 373.24,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/03_hannibal/06.wav",
+   "chapter": "03_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "03-07-0",
+   "sid": "03-07-0",
+   "chapter": "03_hannibal",
+   "para": 7,
+   "start": 384.62,
+   "dur": 4.72,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_hostages.png",
+   "crop": [
+    0.0,
+    0.3,
+    0.6,
+    0.9
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 385.22,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/03_hannibal/07.wav",
+   "chapter": "03_hannibal"
+  },
+  {
+   "type": "card",
+   "start": 389.34,
+   "dur": 2.0,
+   "line1": "CHAPTER 4",
+   "line2": "THE YOUNG GENERAL",
+   "chapter": "04_general",
+   "bg": {
+    "id": "04-07-0",
+    "grade": "warm",
+    "desc": "g_tablet",
+    "clip": null,
+    "clip_from": 453.78,
+    "clip_dur": 6.4
+   }
+  },
+  {
+   "type": "voice",
+   "start": 390.94,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/00.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "shot",
+   "id": "04-00-0",
+   "sid": "04-00-0",
+   "chapter": "04_general",
+   "para": 0,
+   "start": 390.94,
+   "dur": 5.06,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_scipio",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_scipio.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-01-0",
+   "sid": "04-01-0",
+   "chapter": "04_general",
+   "para": 1,
+   "start": 396.0,
+   "dur": 7.49,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_scipio_bust",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_scipio_bust.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Publius Cornelius Scipio",
+    "Bronze head traditionally identified as Scipio, Naples"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 396.6,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/01.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "shot",
+   "id": "04-02-0",
+   "sid": "04-02-0",
+   "chapter": "04_general",
+   "para": 2,
+   "start": 403.49,
+   "dur": 5.598,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_scipio_horse",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_scipio_horse.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Scipio Africanus",
+    "Marcantonio Raimondi, engraving, c. 1500\u201334"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 404.09,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/02.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "shot",
+   "id": "04-02-1",
+   "sid": "04-02-1",
+   "chapter": "04_general",
+   "para": 2,
+   "start": 409.088,
+   "dur": 3.382,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_scipio_horse.jpg",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-03-0",
+   "sid": "04-03-0",
+   "chapter": "04_general",
+   "para": 3,
+   "start": 412.47,
+   "dur": 4.89,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_helmet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_helmet.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Montefortino-type helmet",
+    "Italy, late 4th\u2013early 3rd century BC"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 413.07,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/03.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "shot",
+   "id": "04-03-1",
+   "sid": "04-03-1",
+   "chapter": "04_general",
+   "para": 3,
+   "start": 417.36,
+   "dur": 5.22,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_helmet.jpg",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-04-0",
+   "sid": "04-04-0",
+   "chapter": "04_general",
+   "para": 4,
+   "start": 422.58,
+   "dur": 5.276,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_battle",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_battle.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Roman soldiers in battle",
+    "Engraving, 1553"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 423.18,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/04.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "shot",
+   "id": "04-04-1",
+   "sid": "04-04-1",
+   "chapter": "04_general",
+   "para": 4,
+   "start": 427.856,
+   "dur": 3.134,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_battle.jpg",
+   "crop": [
+    0.25,
+    0.3,
+    0.75,
+    0.95
+   ],
+   "focus": [
+    0.5,
+    0.625
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-05-0",
+   "sid": "04-05-0",
+   "chapter": "04_general",
+   "para": 5,
+   "start": 430.99,
+   "dur": 8.97,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_scipio_inlay",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_scipio_inlay.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Scipio Africanus",
+    "Inlaid panel, Siena, c. 1425\u201330"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 431.59,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/05.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "shot",
+   "id": "04-05-1",
+   "sid": "04-05-1",
+   "chapter": "04_general",
+   "para": 5,
+   "start": 439.96,
+   "dur": 5.32,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_scipio_inlay.jpg",
+   "crop": [
+    0.15,
+    0.1,
+    0.85,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-06-0",
+   "sid": "04-06-0",
+   "chapter": "04_general",
+   "para": 6,
+   "start": 445.28,
+   "dur": 3.36,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_scipio_inlay.jpg",
+   "crop": [
+    0.1,
+    0.45,
+    0.9,
+    0.95
+   ],
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 445.88,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/06.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "shot",
+   "id": "04-06-1",
+   "sid": "04-06-1",
+   "chapter": "04_general",
+   "para": 6,
+   "start": 448.64,
+   "dur": 5.14,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_scipio_inlay.jpg",
+   "crop": [
+    0.15,
+    0.15,
+    0.85,
+    0.85
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-07-0",
+   "sid": "04-07-0",
+   "chapter": "04_general",
+   "para": 7,
+   "start": 453.78,
+   "dur": 5.3,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_tablet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_tablet.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "rack",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 454.38,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/07.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "shot",
+   "id": "04-08-0",
+   "sid": "04-08-0",
+   "chapter": "04_general",
+   "para": 8,
+   "start": 459.08,
+   "dur": 5.12,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_tablet.png",
+   "crop": [
+    0.45,
+    0.05,
+    1.0,
+    0.7
+   ],
+   "focus": [
+    0.725,
+    0.375
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 459.68,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/08.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "shot",
+   "id": "04-08-1",
+   "sid": "04-08-1",
+   "chapter": "04_general",
+   "para": 8,
+   "start": 464.2,
+   "dur": 9.25,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_tablet.png",
+   "crop": [
+    0.0,
+    0.4,
+    0.55,
+    0.95
+   ],
+   "focus": [
+    0.275,
+    0.675
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-09-0",
+   "sid": "04-09-0",
+   "chapter": "04_general",
+   "para": 9,
+   "start": 473.45,
+   "dur": 7.65,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_bay",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_bay.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Cartagena",
+    "The harbour today"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 474.05,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/09.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "shot",
+   "id": "04-09-1",
+   "sid": "04-09-1",
+   "chapter": "04_general",
+   "para": 9,
+   "start": 481.1,
+   "dur": 5.3,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_bay.jpg",
+   "crop": [
+    0.04,
+    0.14,
+    0.76,
+    0.86
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-09-2",
+   "sid": "04-09-2",
+   "chapter": "04_general",
+   "para": 9,
+   "start": 486.4,
+   "dur": 6.0,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_bay.jpg",
+   "crop": [
+    0.27,
+    0.14,
+    1.0,
+    0.86
+   ],
+   "focus": [
+    0.635,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "04-10-0",
+   "sid": "04-10-0",
+   "chapter": "04_general",
+   "para": 10,
+   "start": 492.4,
+   "dur": 8.52,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_fleet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_fleet.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 493.0,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/04_general/10.wav",
+   "chapter": "04_general"
+  },
+  {
+   "type": "card",
+   "start": 500.9200000000001,
+   "dur": 2.0,
+   "line1": "CHAPTER 5",
+   "line2": "SEVEN DAYS",
+   "chapter": "05_seven_days",
+   "bg": {
+    "id": "05-04-0",
+    "grade": "warm",
+    "desc": "g_speech",
+    "clip": null,
+    "clip_from": 541.83,
+    "clip_dur": 7.885
+   }
+  },
+  {
+   "type": "voice",
+   "start": 502.52,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/05_seven_days/00.wav",
+   "chapter": "05_seven_days"
+  },
+  {
+   "type": "shot",
+   "id": "05-00-0",
+   "sid": "05-00-0",
+   "chapter": "05_seven_days",
+   "para": 0,
+   "start": 502.52,
+   "dur": 7.28,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_march",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_m_march.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_m_march.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-00-1",
+   "sid": "05-00-1",
+   "chapter": "05_seven_days",
+   "para": 0,
+   "start": 509.8,
+   "dur": 4.6,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_march",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_march.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Roman army on the march",
+    "Antonio Fantuzzi, etching, 1540\u201345"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-01-0",
+   "sid": "05-01-0",
+   "chapter": "05_seven_days",
+   "para": 1,
+   "start": 514.4,
+   "dur": 4.023,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_camp",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_camp.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 515.0,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/05_seven_days/01.wav",
+   "chapter": "05_seven_days"
+  },
+  {
+   "type": "shot",
+   "id": "05-01-1",
+   "sid": "05-01-1",
+   "chapter": "05_seven_days",
+   "para": 1,
+   "start": 518.423,
+   "dur": 3.457,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_camp",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_camp.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Romans fortifying a camp",
+    "After Trajan's Column, engraving, 16th century"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-02-0",
+   "sid": "05-02-0",
+   "chapter": "05_seven_days",
+   "para": 2,
+   "start": 521.88,
+   "dur": 8.07,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_fishermen",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_fishermen.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 522.48,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/05_seven_days/02.wav",
+   "chapter": "05_seven_days"
+  },
+  {
+   "type": "shot",
+   "id": "05-03-0",
+   "sid": "05-03-0",
+   "chapter": "05_seven_days",
+   "para": 3,
+   "start": 529.95,
+   "dur": 8.55,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_fishermen.png",
+   "crop": [
+    0.3,
+    0.1,
+    0.9,
+    0.7
+   ],
+   "focus": [
+    0.6,
+    0.39999999999999997
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 530.55,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/05_seven_days/03.wav",
+   "chapter": "05_seven_days"
+  },
+  {
+   "type": "shot",
+   "id": "05-03-1",
+   "sid": "05-03-1",
+   "chapter": "05_seven_days",
+   "para": 3,
+   "start": 538.5,
+   "dur": 3.33,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_fishermen.png",
+   "crop": [
+    0.0,
+    0.3,
+    0.6,
+    0.9
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-04-0",
+   "sid": "05-04-0",
+   "chapter": "05_seven_days",
+   "para": 4,
+   "start": 541.83,
+   "dur": 6.785,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_speech",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_speech.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 542.43,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/05_seven_days/04.wav",
+   "chapter": "05_seven_days"
+  },
+  {
+   "type": "shot",
+   "id": "05-04-1",
+   "sid": "05-04-1",
+   "chapter": "05_seven_days",
+   "para": 4,
+   "start": 548.615,
+   "dur": 3.105,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_neptune",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_neptune.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Neptune",
+    "Engraving, c. 1560\u201380"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-04-2",
+   "sid": "05-04-2",
+   "chapter": "05_seven_days",
+   "para": 4,
+   "start": 551.72,
+   "dur": 3.71,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_neptune.jpg",
+   "crop": [
+    0.2,
+    0.05,
+    0.8,
+    0.65
+   ],
+   "focus": [
+    0.5,
+    0.35000000000000003
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-05-0",
+   "sid": "05-05-0",
+   "chapter": "05_seven_days",
+   "para": 5,
+   "start": 555.43,
+   "dur": 5.14,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_neptune.jpg",
+   "crop": [
+    0.4,
+    0.3,
+    1.0,
+    0.9
+   ],
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 556.03,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/05_seven_days/05.wav",
+   "chapter": "05_seven_days"
+  },
+  {
+   "type": "shot",
+   "id": "05-06-0",
+   "sid": "05-06-0",
+   "chapter": "05_seven_days",
+   "para": 6,
+   "start": 560.57,
+   "dur": 7.37,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_mago",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_mago.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 561.17,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/05_seven_days/06.wav",
+   "chapter": "05_seven_days"
+  },
+  {
+   "type": "shot",
+   "id": "05-06-1",
+   "sid": "05-06-1",
+   "chapter": "05_seven_days",
+   "para": 6,
+   "start": 567.94,
+   "dur": 5.24,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_mago.png",
+   "crop": [
+    0.4,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "focus": [
+    0.7,
+    0.3
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-07-0",
+   "sid": "05-07-0",
+   "chapter": "05_seven_days",
+   "para": 7,
+   "start": 573.18,
+   "dur": 6.24,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_f_preparado",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_preparado.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Carthaginian warrior",
+    "Modern re-enactment, Cartagena festival"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 573.78,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/05_seven_days/07.wav",
+   "chapter": "05_seven_days"
+  },
+  {
+   "type": "shot",
+   "id": "05-07-1",
+   "sid": "05-07-1",
+   "chapter": "05_seven_days",
+   "para": 7,
+   "start": 579.42,
+   "dur": 4.64,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_falcata",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_falcata.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Iberian falcata",
+    "Museo Arqueol\u00f3gico Nacional, Madrid"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "05-08-0",
+   "sid": "05-08-0",
+   "chapter": "05_seven_days",
+   "para": 8,
+   "start": 584.06,
+   "dur": 4.24,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_ebb",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_ebb.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 584.66,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/05_seven_days/08.wav",
+   "chapter": "05_seven_days"
+  },
+  {
+   "type": "card",
+   "start": 588.3000000000002,
+   "dur": 2.0,
+   "line1": "CHAPTER 6",
+   "line2": "THE WALLS",
+   "chapter": "06_walls",
+   "bg": {
+    "id": "06-04-0",
+    "grade": "warm",
+    "desc": "g_ladders  {crop: 0.25,0.25,0.85,1.00}",
+    "clip": null,
+    "clip_from": 621.86,
+    "clip_dur": 6.699999999999999
+   }
+  },
+  {
+   "type": "voice",
+   "start": 589.9,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/06_walls/00.wav",
+   "chapter": "06_walls"
+  },
+  {
+   "type": "shot",
+   "id": "06-00-0",
+   "sid": "06-00-0",
+   "chapter": "06_walls",
+   "para": 0,
+   "start": 589.9,
+   "dur": 2.18,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_sally",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_sally.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-01-0",
+   "sid": "06-01-0",
+   "chapter": "06_walls",
+   "para": 1,
+   "start": 592.08,
+   "dur": 4.62,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_naval",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_naval.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Roman warships",
+    "Engraving, 16th century"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 592.68,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/06_walls/01.wav",
+   "chapter": "06_walls"
+  },
+  {
+   "type": "shot",
+   "id": "06-01-1",
+   "sid": "06-01-1",
+   "chapter": "06_walls",
+   "para": 1,
+   "start": 596.7,
+   "dur": 5.54,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_naval.jpg",
+   "crop": [
+    0.4,
+    0.3,
+    1.0,
+    0.9
+   ],
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-02-0",
+   "sid": "06-02-0",
+   "chapter": "06_walls",
+   "para": 2,
+   "start": 602.24,
+   "dur": 3.48,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_f_sagunto",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_sagunto.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Defenders",
+    "Modern re-enactment, Cartagena festival"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 602.84,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/06_walls/02.wav",
+   "chapter": "06_walls"
+  },
+  {
+   "type": "shot",
+   "id": "06-02-1",
+   "sid": "06-02-1",
+   "chapter": "06_walls",
+   "para": 2,
+   "start": 605.72,
+   "dur": 4.79,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_sagunto.jpg",
+   "crop": [
+    0.24,
+    0.09,
+    0.96,
+    0.81
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-03-0",
+   "sid": "06-03-0",
+   "chapter": "06_walls",
+   "para": 3,
+   "start": 610.51,
+   "dur": 4.41,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_fight  {crop: 0.00,0.10,0.55,1.00}",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_fight.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 611.11,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/06_walls/03.wav",
+   "chapter": "06_walls"
+  },
+  {
+   "type": "shot",
+   "id": "06-03-1",
+   "sid": "06-03-1",
+   "chapter": "06_walls",
+   "para": 3,
+   "start": 614.92,
+   "dur": 6.94,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_fight.png",
+   "crop": [
+    0.0,
+    0.12,
+    0.55,
+    0.98
+   ],
+   "focus": [
+    0.275,
+    0.55
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-04-0",
+   "sid": "06-04-0",
+   "chapter": "06_walls",
+   "para": 4,
+   "start": 621.86,
+   "dur": 5.6,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_ladders  {crop: 0.25,0.25,0.85,1.00}",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_ladders.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 622.46,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/06_walls/04.wav",
+   "chapter": "06_walls"
+  },
+  {
+   "type": "shot",
+   "id": "06-05-0",
+   "sid": "06-05-0",
+   "chapter": "06_walls",
+   "para": 5,
+   "start": 627.46,
+   "dur": 4.98,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_walldef",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_walldef.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 628.06,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/06_walls/05.wav",
+   "chapter": "06_walls"
+  },
+  {
+   "type": "shot",
+   "id": "06-05-1",
+   "sid": "06-05-1",
+   "chapter": "06_walls",
+   "para": 5,
+   "start": 632.44,
+   "dur": 3.66,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_walldef.png",
+   "crop": [
+    0.1,
+    0.2,
+    0.7,
+    0.8
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-05-2",
+   "sid": "06-05-2",
+   "chapter": "06_walls",
+   "para": 5,
+   "start": 636.1,
+   "dur": 2.95,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_walldef.png",
+   "crop": [
+    0.3,
+    0.4,
+    0.9,
+    1.0
+   ],
+   "focus": [
+    0.6,
+    0.7
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-06-0",
+   "sid": "06-06-0",
+   "chapter": "06_walls",
+   "para": 6,
+   "start": 639.05,
+   "dur": 3.81,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_shields",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_shields.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 639.65,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/06_walls/06.wav",
+   "chapter": "06_walls"
+  },
+  {
+   "type": "shot",
+   "id": "06-06-1",
+   "sid": "06-06-1",
+   "chapter": "06_walls",
+   "para": 6,
+   "start": 642.86,
+   "dur": 8.86,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_shields.png",
+   "crop": [
+    0.25,
+    0.03,
+    0.8,
+    0.77
+   ],
+   "focus": [
+    0.525,
+    0.4
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-07-0",
+   "sid": "06-07-0",
+   "chapter": "06_walls",
+   "para": 7,
+   "start": 651.72,
+   "dur": 3.38,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "warm",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_shields.png",
+   "crop": [
+    0.1,
+    0.2,
+    0.7,
+    0.8
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 652.32,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/06_walls/07.wav",
+   "chapter": "06_walls"
+  },
+  {
+   "type": "shot",
+   "id": "06-07-1",
+   "sid": "06-07-1",
+   "chapter": "06_walls",
+   "para": 7,
+   "start": 655.1,
+   "dur": 2.61,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_recall",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_recall.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "06-08-0",
+   "sid": "06-08-0",
+   "chapter": "06_walls",
+   "para": 8,
+   "start": 657.71,
+   "dur": 5.01,
+   "kind": "still",
+   "size": "WS",
+   "grade": "warm",
+   "desc": "g_duskwall",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_duskwall.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 658.31,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/06_walls/08.wav",
+   "chapter": "06_walls"
+  },
+  {
+   "type": "card",
+   "start": 662.7200000000001,
+   "dur": 2.0,
+   "line1": "CHAPTER 7",
+   "line2": "THE LAGOON",
+   "chapter": "07_lagoon",
+   "bg": {
+    "id": "07-05-0",
+    "grade": "night",
+    "desc": "g_empty_wall",
+    "clip": null,
+    "clip_from": 700.37,
+    "clip_dur": 5.529999999999999
+   }
+  },
+  {
+   "type": "voice",
+   "start": 664.32,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/07_lagoon/00.wav",
+   "chapter": "07_lagoon"
+  },
+  {
+   "type": "shot",
+   "id": "07-00-0",
+   "sid": "07-00-0",
+   "chapter": "07_lagoon",
+   "para": 0,
+   "start": 664.32,
+   "dur": 3.12,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_duskwall.png",
+   "crop": [
+    0.3,
+    0.2,
+    0.9,
+    0.8
+   ],
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-01-0",
+   "sid": "07-01-0",
+   "chapter": "07_lagoon",
+   "para": 1,
+   "start": 667.44,
+   "dur": 7.6,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_duskwall.png",
+   "crop": [
+    0.0,
+    0.2,
+    0.6,
+    0.8
+   ],
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 668.04,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/07_lagoon/01.wav",
+   "chapter": "07_lagoon"
+  },
+  {
+   "type": "shot",
+   "id": "07-02-0",
+   "sid": "07-02-0",
+   "chapter": "07_lagoon",
+   "para": 2,
+   "start": 675.04,
+   "dur": 8.11,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_f_04",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_04.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Assault on a gate",
+    "Modern re-enactment, Cartagena festival"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 675.64,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/07_lagoon/02.wav",
+   "chapter": "07_lagoon"
+  },
+  {
+   "type": "shot",
+   "id": "07-03-0",
+   "sid": "07-03-0",
+   "chapter": "07_lagoon",
+   "para": 3,
+   "start": 683.15,
+   "dur": 2.393,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_wade",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_wade.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 683.75,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/07_lagoon/03.wav",
+   "chapter": "07_lagoon"
+  },
+  {
+   "type": "shot",
+   "id": "07-03-1",
+   "sid": "07-03-1",
+   "chapter": "07_lagoon",
+   "para": 3,
+   "start": 685.543,
+   "dur": 3.527,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c500",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_c500.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_c500.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-04-0",
+   "sid": "07-04-0",
+   "chapter": "07_lagoon",
+   "para": 4,
+   "start": 689.07,
+   "dur": 8.271,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "c_wade",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/c_wade.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/c_wade.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 689.67,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/07_lagoon/04.wav",
+   "chapter": "07_lagoon"
+  },
+  {
+   "type": "shot",
+   "id": "07-04-1",
+   "sid": "07-04-1",
+   "chapter": "07_lagoon",
+   "para": 4,
+   "start": 697.341,
+   "dur": 3.029,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_neptune2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_neptune2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Neptune calms the sea",
+    "Fran\u00e7ois Antoine Aveline, engraving, 18th century"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-05-0",
+   "sid": "07-05-0",
+   "chapter": "07_lagoon",
+   "para": 5,
+   "start": 700.37,
+   "dur": 4.43,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_empty_wall",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_empty_wall.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 700.97,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/07_lagoon/05.wav",
+   "chapter": "07_lagoon"
+  },
+  {
+   "type": "shot",
+   "id": "07-05-1",
+   "sid": "07-05-1",
+   "chapter": "07_lagoon",
+   "para": 5,
+   "start": 704.8,
+   "dur": 4.36,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_empty_wall.png",
+   "crop": [
+    0.3,
+    0.2,
+    0.9,
+    0.8
+   ],
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-06-0",
+   "sid": "07-06-0",
+   "chapter": "07_lagoon",
+   "para": 6,
+   "start": 709.16,
+   "dur": 8.0,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_empty_wall.png",
+   "crop": [
+    0.0,
+    0.1,
+    0.6,
+    0.7
+   ],
+   "focus": [
+    0.3,
+    0.39999999999999997
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 709.76,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/07_lagoon/06.wav",
+   "chapter": "07_lagoon"
+  },
+  {
+   "type": "shot",
+   "id": "07-06-1",
+   "sid": "07-06-1",
+   "chapter": "07_lagoon",
+   "para": 6,
+   "start": 717.16,
+   "dur": 2.52,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_empty_wall.png",
+   "crop": [
+    0.4,
+    0.4,
+    1.0,
+    1.0
+   ],
+   "focus": [
+    0.7,
+    0.7
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "07-07-0",
+   "sid": "07-07-0",
+   "chapter": "07_lagoon",
+   "para": 7,
+   "start": 719.68,
+   "dur": 4.28,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_streets2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_streets2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 720.28,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/07_lagoon/07.wav",
+   "chapter": "07_lagoon"
+  },
+  {
+   "type": "card",
+   "start": 723.96,
+   "dur": 2.0,
+   "line1": "CHAPTER 8",
+   "line2": "THE ROMAN CUSTOM",
+   "chapter": "08_custom",
+   "bg": {
+    "id": "08-04-0",
+    "grade": "night",
+    "desc": "g_polybius  {crop: 0.00,0.00,0.85,1.00}",
+    "clip": null,
+    "clip_from": 766.3,
+    "clip_dur": 9.82
+   }
+  },
+  {
+   "type": "voice",
+   "start": 725.56,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/08_custom/00.wav",
+   "chapter": "08_custom"
+  },
+  {
+   "type": "shot",
+   "id": "08-00-0",
+   "sid": "08-00-0",
+   "chapter": "08_custom",
+   "para": 0,
+   "start": 725.56,
+   "dur": 4.45,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_sack",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_sack.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The sack of a city",
+    "Italian drawing, 16th century"
+   ],
+   "move": "arc",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-01-0",
+   "sid": "08-01-0",
+   "chapter": "08_custom",
+   "para": 1,
+   "start": 730.01,
+   "dur": 4.073,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_sack.jpg",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 730.61,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/08_custom/01.wav",
+   "chapter": "08_custom"
+  },
+  {
+   "type": "shot",
+   "id": "08-01-1",
+   "sid": "08-01-1",
+   "chapter": "08_custom",
+   "para": 1,
+   "start": 734.083,
+   "dur": 9.427,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_sack.jpg",
+   "crop": [
+    0.1,
+    0.4,
+    0.9,
+    0.95
+   ],
+   "quote": [
+    "as is the Roman custom, against the inhabitants of the city with orders to kill all they encountered, sparing none",
+    "Polybius, Histories 10.15 (trans. Paton)"
+   ],
+   "focus": [
+    0.5,
+    0.675
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-02-0",
+   "sid": "08-02-0",
+   "chapter": "08_custom",
+   "para": 2,
+   "start": 743.51,
+   "dur": 5.706,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_carthage_burn",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_carthage_burn.png",
+   "quote": [
+    "They do this, I think, to inspire terror",
+    "Polybius, Histories 10.15"
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 744.11,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/08_custom/02.wav",
+   "chapter": "08_custom"
+  },
+  {
+   "type": "shot",
+   "id": "08-02-1",
+   "sid": "08-02-1",
+   "chapter": "08_custom",
+   "para": 2,
+   "start": 749.216,
+   "dur": 10.994,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_carthage_burn.png",
+   "crop": [
+    0.0,
+    0.4,
+    0.6,
+    1.0
+   ],
+   "quote": [
+    "dogs cut in half, and the dismembered limbs of other animals",
+    "Polybius, Histories 10.15"
+   ],
+   "focus": [
+    0.3,
+    0.7
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-03-0",
+   "sid": "08-03-0",
+   "chapter": "08_custom",
+   "para": 3,
+   "start": 760.21,
+   "dur": 6.09,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "c_pit",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/c_pit.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/c_pit.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 760.81,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/08_custom/03.wav",
+   "chapter": "08_custom"
+  },
+  {
+   "type": "shot",
+   "id": "08-04-0",
+   "sid": "08-04-0",
+   "chapter": "08_custom",
+   "para": 4,
+   "start": 766.3,
+   "dur": 8.72,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_polybius  {crop: 0.00,0.00,0.85,1.00}",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_polybius.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 766.9,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/08_custom/04.wav",
+   "chapter": "08_custom"
+  },
+  {
+   "type": "shot",
+   "id": "08-04-1",
+   "sid": "08-04-1",
+   "chapter": "08_custom",
+   "para": 4,
+   "start": 775.02,
+   "dur": 6.62,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_tiepolo",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_tiepolo.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The fall of Carthage, 146 BC",
+    "Giovanni Battista Tiepolo, c. 1725\u201329"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-04-2",
+   "sid": "08-04-2",
+   "chapter": "08_custom",
+   "para": 4,
+   "start": 781.64,
+   "dur": 3.22,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_tiepolo.jpg",
+   "crop": [
+    0.3,
+    0.2,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-05-0",
+   "sid": "08-05-0",
+   "chapter": "08_custom",
+   "para": 5,
+   "start": 784.86,
+   "dur": 8.45,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_sack_rome",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_sack_rome.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Roman sack, as imagined in 1824",
+    "Fran\u00e7ois-Joseph Heim (the sack of Jerusalem)"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 785.46,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/08_custom/05.wav",
+   "chapter": "08_custom"
+  },
+  {
+   "type": "shot",
+   "id": "08-06-0",
+   "sid": "08-06-0",
+   "chapter": "08_custom",
+   "para": 6,
+   "start": 793.31,
+   "dur": 6.58,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_sack_rome.jpg",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 793.91,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/08_custom/06.wav",
+   "chapter": "08_custom"
+  },
+  {
+   "type": "shot",
+   "id": "08-07-0",
+   "sid": "08-07-0",
+   "chapter": "08_custom",
+   "para": 7,
+   "start": 799.89,
+   "dur": 7.806,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_livy",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_livy.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Livy",
+    "Engraving, 1582"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 800.49,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/08_custom/07.wav",
+   "chapter": "08_custom"
+  },
+  {
+   "type": "shot",
+   "id": "08-07-1",
+   "sid": "08-07-1",
+   "chapter": "08_custom",
+   "para": 7,
+   "start": 807.696,
+   "dur": 6.304,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_livy.jpg",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.7
+   ],
+   "quote": [
+    "Until the citadel was surrendered the carnage went on everywhere throughout the city",
+    "Livy 26.46 (trans. Roberts)"
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "08-08-0",
+   "sid": "08-08-0",
+   "chapter": "08_custom",
+   "para": 8,
+   "start": 814.0,
+   "dur": 5.1,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_livy.jpg",
+   "crop": [
+    0.14,
+    0.24,
+    0.86,
+    0.96
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 814.6,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/08_custom/08.wav",
+   "chapter": "08_custom"
+  },
+  {
+   "type": "shot",
+   "id": "08-09-0",
+   "sid": "08-09-0",
+   "chapter": "08_custom",
+   "para": 9,
+   "start": 819.1,
+   "dur": 7.275,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_f_12",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_12.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Re-enactment",
+    "Cartagena festival"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 819.7,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/08_custom/09.wav",
+   "chapter": "08_custom"
+  },
+  {
+   "type": "shot",
+   "id": "08-09-1",
+   "sid": "08-09-1",
+   "chapter": "08_custom",
+   "para": 9,
+   "start": 826.375,
+   "dur": 3.745,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_12.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 830.1200000000002,
+   "dur": 2.0,
+   "line1": "CHAPTER 9",
+   "line2": "AFTER THE FALL",
+   "chapter": "09_after",
+   "bg": {
+    "id": "09-06-0",
+    "grade": "neutral",
+    "desc": "g_wife2",
+    "clip": null,
+    "clip_from": 883.28,
+    "clip_dur": 8.28
+   }
+  },
+  {
+   "type": "voice",
+   "start": 831.72,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/00.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-00-0",
+   "sid": "09-00-0",
+   "chapter": "09_after",
+   "para": 0,
+   "start": 831.72,
+   "dur": 3.53,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_prisoners",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_prisoners.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-01-0",
+   "sid": "09-01-0",
+   "chapter": "09_after",
+   "para": 1,
+   "start": 835.25,
+   "dur": 4.13,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c10000",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_c10000.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_c10000.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 835.85,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/01.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-01-1",
+   "sid": "09-01-1",
+   "chapter": "09_after",
+   "para": 1,
+   "start": 839.38,
+   "dur": 6.03,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_clemency",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_clemency.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Scipio grants clemency to the prisoners",
+    "Battista Franco, engraving, 1530\u201361"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-02-0",
+   "sid": "09-02-0",
+   "chapter": "09_after",
+   "para": 2,
+   "start": 845.41,
+   "dur": 8.41,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_clemency.jpg",
+   "crop": [
+    0.45,
+    0.1,
+    1.0,
+    0.75
+   ],
+   "focus": [
+    0.725,
+    0.425
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 846.01,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/02.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-02-1",
+   "sid": "09-02-1",
+   "chapter": "09_after",
+   "para": 2,
+   "start": 853.82,
+   "dur": 3.9,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_clemency.jpg",
+   "crop": [
+    0.0,
+    0.15,
+    0.55,
+    0.8
+   ],
+   "focus": [
+    0.275,
+    0.47500000000000003
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-03-0",
+   "sid": "09-03-0",
+   "chapter": "09_after",
+   "para": 3,
+   "start": 857.72,
+   "dur": 10.22,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_treasure",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_treasure.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 858.32,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/03.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-04-0",
+   "sid": "09-04-0",
+   "chapter": "09_after",
+   "para": 4,
+   "start": 867.94,
+   "dur": 8.86,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_treasure.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 868.54,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/04.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-05-0",
+   "sid": "09-05-0",
+   "chapter": "09_after",
+   "para": 5,
+   "start": 876.8,
+   "dur": 6.48,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_continence",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_continence.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Scipio and the captives",
+    "Michele da Verona, c. 1500"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 877.4,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/05.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-06-0",
+   "sid": "09-06-0",
+   "chapter": "09_after",
+   "para": 6,
+   "start": 883.28,
+   "dur": 7.18,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_wife2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_wife2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 883.88,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/06.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-06-1",
+   "sid": "09-06-1",
+   "chapter": "09_after",
+   "para": 6,
+   "start": 890.46,
+   "dur": 7.82,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_wife2.png",
+   "crop": [
+    0.0,
+    0.2,
+    0.55,
+    0.9
+   ],
+   "focus": [
+    0.275,
+    0.55
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-07-0",
+   "sid": "09-07-0",
+   "chapter": "09_after",
+   "para": 7,
+   "start": 898.28,
+   "dur": 2.227,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_wife2.png",
+   "crop": [
+    0.4,
+    0.1,
+    1.0,
+    0.8
+   ],
+   "focus": [
+    0.7,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 898.88,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/07.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-07-1",
+   "sid": "09-07-1",
+   "chapter": "09_after",
+   "para": 7,
+   "start": 900.507,
+   "dur": 9.493,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_wife2.png",
+   "crop": [
+    0.0,
+    0.0,
+    0.6,
+    0.6
+   ],
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-08-0",
+   "sid": "09-08-0",
+   "chapter": "09_after",
+   "para": 8,
+   "start": 910.0,
+   "dur": 9.54,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_continence2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_continence2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Magnanimity of Scipio",
+    "Antonio Molinari, 17th century"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 910.6,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/08.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-08-1",
+   "sid": "09-08-1",
+   "chapter": "09_after",
+   "para": 8,
+   "start": 919.54,
+   "dur": 6.18,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_continence2.jpg",
+   "crop": [
+    0.14,
+    0.04,
+    0.86,
+    0.76
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-09-0",
+   "sid": "09-09-0",
+   "chapter": "09_after",
+   "para": 9,
+   "start": 925.72,
+   "dur": 5.0,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_cont1",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_cont1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Continence of Scipio",
+    "Drawing, 17th\u201318th century"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 926.32,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/09.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-10-0",
+   "sid": "09-10-0",
+   "chapter": "09_after",
+   "para": 10,
+   "start": 930.72,
+   "dur": 10.64,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_crown",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_crown.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 931.32,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/10.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-10-1",
+   "sid": "09-10-1",
+   "chapter": "09_after",
+   "para": 10,
+   "start": 941.36,
+   "dur": 6.14,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_crown.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-11-0",
+   "sid": "09-11-0",
+   "chapter": "09_after",
+   "para": 11,
+   "start": 947.5,
+   "dur": 8.3,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_captive",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_captive.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 948.1,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/11.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-11-1",
+   "sid": "09-11-1",
+   "chapter": "09_after",
+   "para": 11,
+   "start": 955.8,
+   "dur": 8.78,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_poussin",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_poussin.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Continence of Scipio",
+    "Nicolas Poussin, 1640"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-12-0",
+   "sid": "09-12-0",
+   "chapter": "09_after",
+   "para": 12,
+   "start": 964.58,
+   "dur": 4.38,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_cont_plate",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_cont_plate.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Continence of Scipio",
+    "Maiolica plate, Francesco Durantino, c. 1545"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 965.18,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/12.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-12-1",
+   "sid": "09-12-1",
+   "chapter": "09_after",
+   "para": 12,
+   "start": 968.96,
+   "dur": 4.58,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_cont_plate.jpg",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "09-13-0",
+   "sid": "09-13-0",
+   "chapter": "09_after",
+   "para": 13,
+   "start": 973.54,
+   "dur": 11.06,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_general",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_general.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Roman general before ruins",
+    "Engraving, 16th century"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 974.14,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/09_after/13.wav",
+   "chapter": "09_after"
+  },
+  {
+   "type": "shot",
+   "id": "09-13-1",
+   "sid": "09-13-1",
+   "chapter": "09_after",
+   "para": 13,
+   "start": 984.6,
+   "dur": 1.04,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_general.jpg",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 985.6400000000003,
+   "dur": 2.0,
+   "line1": "CHAPTER 10",
+   "line2": "THE MUTINY",
+   "chapter": "10_mutiny",
+   "bg": {
+    "id": "10-03-1",
+    "grade": "neutral",
+    "desc": "g_mutiny",
+    "clip": null,
+    "clip_from": 1017.02,
+    "clip_dur": 2.9400000000000004
+   }
+  },
+  {
+   "type": "voice",
+   "start": 987.24,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/00.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-00-0",
+   "sid": "10-00-0",
+   "chapter": "10_mutiny",
+   "para": 0,
+   "start": 987.24,
+   "dur": 4.24,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_relief",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_relief.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Roman soldier and a defeated enemy",
+    "Bronze relief, c. AD 200"
+   ],
+   "move": "rack",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-00-1",
+   "sid": "10-00-1",
+   "chapter": "10_mutiny",
+   "para": 0,
+   "start": 991.48,
+   "dur": 2.99,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_relief.jpg",
+   "crop": [
+    0.2,
+    0.0,
+    0.8,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-01-0",
+   "sid": "10-01-0",
+   "chapter": "10_mutiny",
+   "para": 1,
+   "start": 994.47,
+   "dur": 5.91,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_relief.jpg",
+   "crop": [
+    0.1,
+    0.3,
+    0.7,
+    0.9
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.6
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 995.07,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/01.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-02-0",
+   "sid": "10-02-0",
+   "chapter": "10_mutiny",
+   "para": 2,
+   "start": 1000.38,
+   "dur": 8.18,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_mutiny",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_m_mutiny.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_m_mutiny.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1000.98,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/02.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-03-0",
+   "sid": "10-03-0",
+   "chapter": "10_mutiny",
+   "para": 3,
+   "start": 1008.56,
+   "dur": 8.46,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c8000",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_c8000.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_c8000.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1009.16,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/03.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-03-1",
+   "sid": "10-03-1",
+   "chapter": "10_mutiny",
+   "para": 3,
+   "start": 1017.02,
+   "dur": 2.14,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_mutiny",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_mutiny.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-03-2",
+   "sid": "10-03-2",
+   "chapter": "10_mutiny",
+   "para": 3,
+   "start": 1019.16,
+   "dur": 6.48,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_mutiny.png",
+   "crop": [
+    0.3,
+    0.0,
+    0.9,
+    0.6
+   ],
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-04-0",
+   "sid": "10-04-0",
+   "chapter": "10_mutiny",
+   "para": 4,
+   "start": 1025.64,
+   "dur": 8.96,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_mutiny.png",
+   "crop": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1026.24,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/04.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-04-1",
+   "sid": "10-04-1",
+   "chapter": "10_mutiny",
+   "para": 4,
+   "start": 1034.6,
+   "dur": 5.55,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_mutiny.png",
+   "crop": [
+    0.0,
+    0.3,
+    0.6,
+    0.9
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-05-0",
+   "sid": "10-05-0",
+   "chapter": "10_mutiny",
+   "para": 5,
+   "start": 1040.15,
+   "dur": 4.83,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_triumph2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_triumph2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Scipio in triumph",
+    "Engraving, 1530\u201360"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1040.75,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/05.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-06-0",
+   "sid": "10-06-0",
+   "chapter": "10_mutiny",
+   "para": 6,
+   "start": 1044.98,
+   "dur": 13.18,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_supper",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_supper.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1045.58,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/06.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-06-1",
+   "sid": "10-06-1",
+   "chapter": "10_mutiny",
+   "para": 6,
+   "start": 1058.16,
+   "dur": 3.55,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_supper.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-07-0",
+   "sid": "10-07-0",
+   "chapter": "10_mutiny",
+   "para": 7,
+   "start": 1061.71,
+   "dur": 6.03,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_soldiers",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_soldiers.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Roman soldiers before their commander",
+    "Giorgio Ghisi, engraving, before 1540"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1062.31,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/07.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-07-1",
+   "sid": "10-07-1",
+   "chapter": "10_mutiny",
+   "para": 7,
+   "start": 1067.74,
+   "dur": 6.09,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_soldiers.jpg",
+   "crop": [
+    0.0,
+    0.1,
+    0.55,
+    0.9
+   ],
+   "focus": [
+    0.275,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-08-0",
+   "sid": "10-08-0",
+   "chapter": "10_mutiny",
+   "para": 8,
+   "start": 1073.83,
+   "dur": 4.05,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_soldiers.jpg",
+   "crop": [
+    0.5,
+    0.0,
+    1.0,
+    0.8
+   ],
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1074.43,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/08.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-08-1",
+   "sid": "10-08-1",
+   "chapter": "10_mutiny",
+   "para": 8,
+   "start": 1077.88,
+   "dur": 3.82,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_soldiers.jpg",
+   "crop": [
+    0.3,
+    0.1,
+    0.8,
+    0.9
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-09-0",
+   "sid": "10-09-0",
+   "chapter": "10_mutiny",
+   "para": 9,
+   "start": 1081.7,
+   "dur": 8.6,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_f_escipion",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_escipion.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Scipio",
+    "Modern re-enactment, Cartagena festival"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1082.3,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/09.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-10-0",
+   "sid": "10-10-0",
+   "chapter": "10_mutiny",
+   "para": 10,
+   "start": 1090.3,
+   "dur": 8.54,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_execution",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_execution.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "An execution",
+    "Italian drawing, 16th century"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1090.9,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/10.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-10-1",
+   "sid": "10-10-1",
+   "chapter": "10_mutiny",
+   "para": 10,
+   "start": 1098.84,
+   "dur": 6.63,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_execution.jpg",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.8
+   ],
+   "quote": [
+    "they were tied to the stake, scourged and finally beheaded",
+    "Livy 28.29 (trans. Roberts)"
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-11-0",
+   "sid": "10-11-0",
+   "chapter": "10_mutiny",
+   "para": 11,
+   "start": 1105.47,
+   "dur": 7.835,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_execution.jpg",
+   "crop": [
+    0.3,
+    0.2,
+    0.9,
+    0.9
+   ],
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1106.07,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/11.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-12-0",
+   "sid": "10-12-0",
+   "chapter": "10_mutiny",
+   "para": 12,
+   "start": 1113.305,
+   "dur": 6.055,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_execution.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    0.6,
+    0.6
+   ],
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1113.905,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/10_mutiny/12.wav",
+   "chapter": "10_mutiny"
+  },
+  {
+   "type": "shot",
+   "id": "10-12-1",
+   "sid": "10-12-1",
+   "chapter": "10_mutiny",
+   "para": 12,
+   "start": 1119.36,
+   "dur": 3.02,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c35",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_c35.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_c35.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "10-12-2",
+   "sid": "10-12-2",
+   "chapter": "10_mutiny",
+   "para": 12,
+   "start": 1122.38,
+   "dur": 4.72,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c390b",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_c390b.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_c390b.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 1127.1000000000001,
+   "dur": 2.0,
+   "line1": "CHAPTER 11",
+   "line2": "THE ROMAN CITY",
+   "chapter": "11_roman_city",
+   "bg": {
+    "id": "11-04-0",
+    "grade": "neutral",
+    "desc": "p_m_verona",
+    "clip": null,
+    "clip_from": 1164.59,
+    "clip_dur": 9.15
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1128.7,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/11_roman_city/00.wav",
+   "chapter": "11_roman_city"
+  },
+  {
+   "type": "shot",
+   "id": "11-00-0",
+   "sid": "11-00-0",
+   "chapter": "11_roman_city",
+   "para": 0,
+   "start": 1128.7,
+   "dur": 3.33,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_triumph",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_triumph.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The triumph of Scipio",
+    "Engraving, 16th century"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-01-0",
+   "sid": "11-01-0",
+   "chapter": "11_roman_city",
+   "para": 1,
+   "start": 1132.03,
+   "dur": 2.91,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_denarius",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_denarius.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Roman silver",
+    "Denarius, c. 96 BC"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1132.63,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/11_roman_city/01.wav",
+   "chapter": "11_roman_city"
+  },
+  {
+   "type": "shot",
+   "id": "11-01-1",
+   "sid": "11-01-1",
+   "chapter": "11_roman_city",
+   "para": 1,
+   "start": 1134.94,
+   "dur": 5.72,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_mine",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_mine.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A silver mine",
+    "William Hogarth, engraving, 1723\u201324 (Sala, Sweden)"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-02-0",
+   "sid": "11-02-0",
+   "chapter": "11_roman_city",
+   "para": 2,
+   "start": 1140.66,
+   "dur": 8.38,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_mine.jpg",
+   "crop": [
+    0.1,
+    0.4,
+    0.9,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1141.26,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/11_roman_city/02.wav",
+   "chapter": "11_roman_city"
+  },
+  {
+   "type": "shot",
+   "id": "11-03-0",
+   "sid": "11-03-0",
+   "chapter": "11_roman_city",
+   "para": 3,
+   "start": 1149.04,
+   "dur": 8.1,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_theatre3",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_theatre3.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Roman theatre of Cartagena",
+    "Built under Augustus, rediscovered 1988"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1149.64,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/11_roman_city/03.wav",
+   "chapter": "11_roman_city"
+  },
+  {
+   "type": "shot",
+   "id": "11-03-1",
+   "sid": "11-03-1",
+   "chapter": "11_roman_city",
+   "para": 3,
+   "start": 1157.14,
+   "dur": 7.45,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_theatre3.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-04-0",
+   "sid": "11-04-0",
+   "chapter": "11_roman_city",
+   "para": 4,
+   "start": 1164.59,
+   "dur": 8.05,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_verona",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_verona.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Roman amphitheatre",
+    "Verona, etching by Piranesi, c. 1748"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1165.19,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/11_roman_city/04.wav",
+   "chapter": "11_roman_city"
+  },
+  {
+   "type": "shot",
+   "id": "11-05-0",
+   "sid": "11-05-0",
+   "chapter": "11_roman_city",
+   "para": 5,
+   "start": 1172.64,
+   "dur": 3.76,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_verona.jpg",
+   "crop": [
+    0.2,
+    0.4,
+    0.8,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1173.24,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/11_roman_city/05.wav",
+   "chapter": "11_roman_city"
+  },
+  {
+   "type": "shot",
+   "id": "11-05-1",
+   "sid": "11-05-1",
+   "chapter": "11_roman_city",
+   "para": 5,
+   "start": 1176.4,
+   "dur": 7.39,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_verona.jpg",
+   "crop": [
+    0.0,
+    0.3,
+    0.6,
+    0.9
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-06-0",
+   "sid": "11-06-0",
+   "chapter": "11_roman_city",
+   "para": 6,
+   "start": 1183.79,
+   "dur": 6.48,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_amph_ruin",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_amph_ruin.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A ruined amphitheatre",
+    "Wenceslaus Hollar, etching, c. 1650"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1184.39,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/11_roman_city/06.wav",
+   "chapter": "11_roman_city"
+  },
+  {
+   "type": "shot",
+   "id": "11-06-1",
+   "sid": "11-06-1",
+   "chapter": "11_roman_city",
+   "para": 6,
+   "start": 1190.27,
+   "dur": 3.71,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_amph_ruin.jpg",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "11-07-0",
+   "sid": "11-07-0",
+   "chapter": "11_roman_city",
+   "para": 7,
+   "start": 1193.98,
+   "dur": 6.04,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_amph_ruin.jpg",
+   "crop": [
+    0.0,
+    0.3,
+    0.6,
+    0.9
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1194.58,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/11_roman_city/07.wav",
+   "chapter": "11_roman_city"
+  },
+  {
+   "type": "card",
+   "start": 1200.0200000000002,
+   "dur": 2.0,
+   "line1": "CHAPTER 12",
+   "line2": "WHAT THE SKULLS SAY",
+   "chapter": "12_skulls",
+   "bg": {
+    "id": "12-06-0",
+    "grade": "neutral",
+    "desc": "g_lab2",
+    "clip": null,
+    "clip_from": 1252.72,
+    "clip_dur": 10.26
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1201.62,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/00.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-00-0",
+   "sid": "12-00-0",
+   "chapter": "12_skulls",
+   "para": 0,
+   "start": 1201.62,
+   "dur": 4.0,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_evidence",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_m_evidence.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_m_evidence.mp4",
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-01-0",
+   "sid": "12-01-0",
+   "chapter": "12_skulls",
+   "para": 1,
+   "start": 1205.62,
+   "dur": 11.32,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_zama",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_zama.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Hannibal and Scipio",
+    "The Battle of Zama, Cornelis Cort, engraving"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1206.22,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/01.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-02-0",
+   "sid": "12-02-0",
+   "chapter": "12_skulls",
+   "para": 2,
+   "start": 1216.94,
+   "dur": 4.8,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_barcid_coin",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_barcid_coin.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Carthaginian coin",
+    "Minted in Spain, 237\u2013209 BC"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1217.54,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/02.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-02-1",
+   "sid": "12-02-1",
+   "chapter": "12_skulls",
+   "para": 2,
+   "start": 1221.74,
+   "dur": 3.79,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_barcid_coin.jpg",
+   "crop": [
+    0.27,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "focus": [
+    0.635,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-03-0",
+   "sid": "12-03-0",
+   "chapter": "12_skulls",
+   "para": 3,
+   "start": 1225.53,
+   "dur": 9.97,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_horse",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_horse.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1226.13,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/03.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-03-1",
+   "sid": "12-03-1",
+   "chapter": "12_skulls",
+   "para": 3,
+   "start": 1235.5,
+   "dur": 3.28,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_horse.png",
+   "crop": [
+    0.45,
+    0.1,
+    1.0,
+    0.7
+   ],
+   "focus": [
+    0.725,
+    0.39999999999999997
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-04-0",
+   "sid": "12-04-0",
+   "chapter": "12_skulls",
+   "para": 4,
+   "start": 1238.78,
+   "dur": 5.1,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_horse.png",
+   "crop": [
+    0.08,
+    0.27,
+    0.62,
+    0.93
+   ],
+   "focus": [
+    0.35,
+    0.6000000000000001
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1239.38,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/04.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-05-0",
+   "sid": "12-05-0",
+   "chapter": "12_skulls",
+   "para": 5,
+   "start": 1243.88,
+   "dur": 8.84,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_head",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_head.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The age of soldiers",
+    "Marble head of a Roman soldier, AD 69\u201379"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1244.48,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/05.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-06-0",
+   "sid": "12-06-0",
+   "chapter": "12_skulls",
+   "para": 6,
+   "start": 1252.72,
+   "dur": 9.16,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "g_lab2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_lab2.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1253.32,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/06.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-06-1",
+   "sid": "12-06-1",
+   "chapter": "12_skulls",
+   "para": 6,
+   "start": 1261.88,
+   "dur": 2.32,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_lab2.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-06-2",
+   "sid": "12-06-2",
+   "chapter": "12_skulls",
+   "para": 6,
+   "start": 1264.2,
+   "dur": 4.12,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_lab2.png",
+   "crop": [
+    0.0,
+    0.3,
+    0.6,
+    0.9
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-07-0",
+   "sid": "12-07-0",
+   "chapter": "12_skulls",
+   "para": 7,
+   "start": 1268.32,
+   "dur": 10.91,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_lab2.png",
+   "crop": [
+    0.4,
+    0.4,
+    1.0,
+    1.0
+   ],
+   "focus": [
+    0.7,
+    0.7
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1268.92,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/07.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-08-0",
+   "sid": "12-08-0",
+   "chapter": "12_skulls",
+   "para": 8,
+   "start": 1279.23,
+   "dur": 4.77,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c22",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_c22.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_c22.mp4",
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1279.83,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/08.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-08-1",
+   "sid": "12-08-1",
+   "chapter": "12_skulls",
+   "para": 8,
+   "start": 1284.0,
+   "dur": 11.21,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_muzzle",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_muzzle.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Roman horse muzzle",
+    "Bronze, 1st\u20132nd century AD"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "12-09-0",
+   "sid": "12-09-0",
+   "chapter": "12_skulls",
+   "para": 9,
+   "start": 1295.21,
+   "dur": 3.75,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_three",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_m_three.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_m_three.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1295.81,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/09.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-10-0",
+   "sid": "12-10-0",
+   "chapter": "12_skulls",
+   "para": 10,
+   "start": 1298.96,
+   "dur": 7.47,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_famine",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_famine.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Roman soldiers in a besieged city",
+    "Drawing, 1734"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1299.56,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/10.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-11-0",
+   "sid": "12-11-0",
+   "chapter": "12_skulls",
+   "para": 11,
+   "start": 1306.43,
+   "dur": 10.16,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_slingers",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_slingers.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Roman army",
+    "Antonio Fantuzzi, etching, 1540\u201345"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1307.03,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/11.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-12-0",
+   "sid": "12-12-0",
+   "chapter": "12_skulls",
+   "para": 12,
+   "start": 1316.59,
+   "dur": 4.97,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_slingers.jpg",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1317.19,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/12.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-13-0",
+   "sid": "12-13-0",
+   "chapter": "12_skulls",
+   "para": 13,
+   "start": 1321.56,
+   "dur": 6.86,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_slingers.jpg",
+   "crop": [
+    0.1,
+    0.1,
+    0.7,
+    0.7
+   ],
+   "focus": [
+    0.39999999999999997,
+    0.39999999999999997
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1322.16,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/12_skulls/13.wav",
+   "chapter": "12_skulls"
+  },
+  {
+   "type": "shot",
+   "id": "12-13-1",
+   "sid": "12-13-1",
+   "chapter": "12_skulls",
+   "para": 13,
+   "start": 1328.42,
+   "dur": 3.92,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_slingers.jpg",
+   "crop": [
+    0.3,
+    0.3,
+    0.9,
+    0.9
+   ],
+   "quote": [
+    "certainly suggestive and more than plausible",
+    "Jos\u00e9 Miguel Noguera, on the mutiny hypothesis"
+   ],
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 1332.34,
+   "dur": 2.0,
+   "line1": "CHAPTER 13",
+   "line2": "WAITING FOR THE DNA",
+   "chapter": "13_dna",
+   "bg": {
+    "id": "13-11-0",
+    "grade": "night",
+    "desc": "g_zama",
+    "clip": null,
+    "clip_from": 1447.53,
+    "clip_dur": 10.35
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1333.94,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/00.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-00-0",
+   "sid": "13-00-0",
+   "chapter": "13_dna",
+   "para": 0,
+   "start": 1333.94,
+   "dur": 3.3,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_dna_lab",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_dna_lab.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Ancient DNA",
+    "Sampling in a clean laboratory"
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-01-0",
+   "sid": "13-01-0",
+   "chapter": "13_dna",
+   "para": 1,
+   "start": 1337.24,
+   "dur": 7.74,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_mpi",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_mpi.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Max Planck Institute for Evolutionary Anthropology",
+    "Leipzig"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1337.84,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/01.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-01-1",
+   "sid": "13-01-1",
+   "chapter": "13_dna",
+   "para": 1,
+   "start": 1344.98,
+   "dur": 3.13,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c20",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_c20.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_c20.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-02-0",
+   "sid": "13-02-0",
+   "chapter": "13_dna",
+   "para": 2,
+   "start": 1348.11,
+   "dur": 9.53,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_himera",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_m_himera.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_m_himera.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1348.71,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/02.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-02-1",
+   "sid": "13-02-1",
+   "chapter": "13_dna",
+   "para": 2,
+   "start": 1357.64,
+   "dur": 12.85,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_greek_helmet",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_greek_helmet.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Greek bronze helmet",
+    "Corinthian type, late 6th century BC"
+   ],
+   "move": "explore",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-03-0",
+   "sid": "13-03-0",
+   "chapter": "13_dna",
+   "para": 3,
+   "start": 1370.49,
+   "dur": 5.15,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_site2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/g_m_site2.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/g_m_site2.mp4",
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1371.09,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/03.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-04-0",
+   "sid": "13-04-0",
+   "chapter": "13_dna",
+   "para": 4,
+   "start": 1375.64,
+   "dur": 7.3,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_falcata",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_falcata.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Iberian falcata",
+    "Sword, 5th\u20131st century BC"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1376.24,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/04.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-04-1",
+   "sid": "13-04-1",
+   "chapter": "13_dna",
+   "para": 4,
+   "start": 1382.94,
+   "dur": 5.4,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_helmet_ib",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_helmet_ib.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Iberian Montefortino-type helmet",
+    "Museo Arqueol\u00f3gico Nacional, Madrid"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-05-0",
+   "sid": "13-05-0",
+   "chapter": "13_dna",
+   "para": 5,
+   "start": 1388.34,
+   "dur": 7.08,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_helmet_ib.jpg",
+   "crop": [
+    0.14,
+    0.14,
+    0.86,
+    0.86
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1388.94,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/05.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-05-1",
+   "sid": "13-05-1",
+   "chapter": "13_dna",
+   "para": 5,
+   "start": 1395.42,
+   "dur": 5.12,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_helmet_ib.jpg",
+   "crop": [
+    0.04,
+    0.27,
+    0.76,
+    1.0
+   ],
+   "focus": [
+    0.4,
+    0.635
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-06-0",
+   "sid": "13-06-0",
+   "chapter": "13_dna",
+   "para": 6,
+   "start": 1400.54,
+   "dur": 8.09,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_punic_wall",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_punic_wall.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Cartagena",
+    "Punic wall interpretation centre"
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1401.14,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/06.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-07-0",
+   "sid": "13-07-0",
+   "chapter": "13_dna",
+   "para": 7,
+   "start": 1408.63,
+   "dur": 9.323,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_galley",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_galley.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "A Roman galley",
+    "Italian drawing, 16th century"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1409.23,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/07.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-07-1",
+   "sid": "13-07-1",
+   "chapter": "13_dna",
+   "para": 7,
+   "start": 1417.953,
+   "dur": 5.847,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_cont2",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_cont2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The Continence of Scipio",
+    "Drawing, 1646\u201379"
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-08-0",
+   "sid": "13-08-0",
+   "chapter": "13_dna",
+   "para": 8,
+   "start": 1423.8,
+   "dur": 3.067,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_osuna",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_osuna.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Iberians of the time",
+    "Relief from Osuna, Madrid"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1424.4,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/08.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-08-1",
+   "sid": "13-08-1",
+   "chapter": "13_dna",
+   "para": 8,
+   "start": 1426.867,
+   "dur": 3.813,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_osuna.jpg",
+   "crop": [
+    0.14,
+    0.04,
+    0.86,
+    0.76
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-09-0",
+   "sid": "13-09-0",
+   "chapter": "13_dna",
+   "para": 9,
+   "start": 1430.68,
+   "dur": 7.56,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_iberian",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_iberian.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "An Iberian warrior",
+    "Bronze statuette, 5th century BC"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1431.28,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/09.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-09-1",
+   "sid": "13-09-1",
+   "chapter": "13_dna",
+   "para": 9,
+   "start": 1438.24,
+   "dur": 4.21,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_iberian.jpg",
+   "crop": [
+    0.2,
+    0.05,
+    0.8,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.325
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-10-0",
+   "sid": "13-10-0",
+   "chapter": "13_dna",
+   "para": 10,
+   "start": 1442.45,
+   "dur": 5.08,
+   "kind": "photo",
+   "size": "MS",
+   "grade": "neutral",
+   "desc": "p_m_victory",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_victory.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "The victory of Scipio",
+    "Engraving, 16th century"
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1443.05,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/10.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-11-0",
+   "sid": "13-11-0",
+   "chapter": "13_dna",
+   "para": 11,
+   "start": 1447.53,
+   "dur": 9.25,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_zama",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_zama.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1448.13,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/11.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-11-1",
+   "sid": "13-11-1",
+   "chapter": "13_dna",
+   "para": 11,
+   "start": 1456.78,
+   "dur": 9.99,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_zama.png",
+   "crop": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-12-0",
+   "sid": "13-12-0",
+   "chapter": "13_dna",
+   "para": 12,
+   "start": 1466.77,
+   "dur": 7.84,
+   "kind": "footage",
+   "size": "WS",
+   "grade": "night",
+   "desc": "c_wade",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/motion/c_wade.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/cartagena/build/motion/c_wade.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1467.37,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/12.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-13-0",
+   "sid": "13-13-0",
+   "chapter": "13_dna",
+   "para": 13,
+   "start": 1474.61,
+   "dur": 3.747,
+   "kind": "still",
+   "size": "WS",
+   "grade": "night",
+   "desc": "g_pit  {crop: 0.10,0.52,0.90,1.00}",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_pit.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1475.21,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/13.wav",
+   "chapter": "13_dna"
+  },
+  {
+   "type": "shot",
+   "id": "13-13-1",
+   "sid": "13-13-1",
+   "chapter": "13_dna",
+   "para": 13,
+   "start": 1478.357,
+   "dur": 4.253,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_pit.png",
+   "crop": [
+    0.2,
+    0.15,
+    0.8,
+    0.85
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "13-14-0",
+   "sid": "13-14-0",
+   "chapter": "13_dna",
+   "para": 14,
+   "start": 1482.61,
+   "dur": 8.03,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "night",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/cartagena/build/gen/g_pit.png",
+   "crop": [
+    0.23,
+    0.16,
+    0.77,
+    0.84
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "stamp": [
+    "CARTAGENA",
+    "SPAIN"
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 1483.21,
+   "wav": "/home/user/Emilio/production/cartagena/build/narration/13_dna/14.wav",
+   "chapter": "13_dna"
+  }
+ ],
+ "engine": 2
+}

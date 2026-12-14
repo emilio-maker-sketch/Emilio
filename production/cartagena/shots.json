@@ -1,0 +1,4259 @@
+[
+ {
+  "id": "00-00-0",
+  "chapter": "00_cold_open",
+  "para": 0,
+  "idx": 0,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "night",
+  "refs": [],
+  "src": "build/motion/c_pit.mp4",
+  "desc": "c_pit"
+ },
+ {
+  "id": "00-01-0",
+  "chapter": "00_cold_open",
+  "para": 1,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_c390.mp4",
+  "desc": "c390"
+ },
+ {
+  "id": "00-02-0",
+  "chapter": "00_cold_open",
+  "para": 2,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/g_arena.png",
+  "desc": "g_arena  {crop: 0.00,0.35,0.75,1.00}"
+ },
+ {
+  "id": "00-02-1",
+  "chapter": "00_cold_open",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "But these skulls",
+  "crop": [
+   0.03,
+   0.51,
+   0.57,
+   1.0
+  ],
+  "parent": "00-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-03-0",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.4,
+   0.1,
+   1.0,
+   0.7
+  ],
+  "parent": "00-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-03-1",
+  "chapter": "00_cold_open",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "Among the bones",
+  "crop": [
+   0.0,
+   0.1,
+   0.6,
+   0.7
+  ],
+  "parent": "00-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-04-0",
+  "chapter": "00_cold_open",
+  "para": 4,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/g_elephants.png",
+  "desc": "g_elephants"
+ },
+ {
+  "id": "00-04-1",
+  "chapter": "00_cold_open",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "It was Hannibal's capital",
+  "crop": [
+   0.35,
+   0.45,
+   0.95,
+   1.0
+  ],
+  "parent": "00-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-04-2",
+  "chapter": "00_cold_open",
+  "para": 4,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The capture of New Carthage",
+   "Georg Pencz, engraving, 1539"
+  ],
+  "at": "And in two hundred and nine",
+  "src": "build/photos/p_m_capture.jpg",
+  "desc": "p_m_capture"
+ },
+ {
+  "id": "00-05-0",
+  "chapter": "00_cold_open",
+  "para": 5,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "quote": [
+   "kill all they encountered, sparing none",
+   "Polybius, Histories 10.15"
+  ],
+  "crop": [
+   0.0,
+   0.0,
+   0.55,
+   0.6
+  ],
+  "parent": "00-04-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-05-1",
+  "chapter": "00_cold_open",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "Not even the dogs",
+  "crop": [
+   0.45,
+   0.4,
+   1.0,
+   1.0
+  ],
+  "parent": "00-04-2",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-06-0",
+  "chapter": "00_cold_open",
+  "para": 6,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/g_exec.png",
+  "desc": "g_exec"
+ },
+ {
+  "id": "00-06-1",
+  "chapter": "00_cold_open",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "Three years later",
+  "crop": [
+   0.25,
+   0.2,
+   0.85,
+   0.8
+  ],
+  "parent": "00-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-07-0",
+  "chapter": "00_cold_open",
+  "para": 7,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.1,
+   0.6,
+   0.7
+  ],
+  "parent": "00-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-07-1",
+  "chapter": "00_cold_open",
+  "para": 7,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "And there is one detail",
+  "crop": [
+   0.4,
+   0.3,
+   1.0,
+   0.9
+  ],
+  "parent": "00-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "00-08-0",
+  "chapter": "00_cold_open",
+  "para": 8,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/g_lab.png",
+  "desc": "g_lab"
+ },
+ {
+  "id": "00-09-0",
+  "chapter": "00_cold_open",
+  "para": 9,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "stamp": [
+   "CARTAGENA",
+   "SPAIN"
+  ],
+  "src": "build/photos/p_theatre.jpg",
+  "desc": "p_theatre"
+ },
+ {
+  "id": "01-00-0",
+  "chapter": "01_hollow",
+  "para": 0,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Roman amphitheatre of Cartagena",
+   "Entrance beneath the old bullring"
+  ],
+  "src": "build/photos/p_amph_small.jpg",
+  "desc": "p_amph_small"
+ },
+ {
+  "id": "01-00-1",
+  "chapter": "01_hollow",
+  "para": 0,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Then it fell into ruin",
+  "crop": [
+   0.14,
+   0.14,
+   0.86,
+   0.86
+  ],
+  "parent": "01-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-01-0",
+  "chapter": "01_hollow",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The bullring over the amphitheatre",
+   "Cartagena, 2021"
+  ],
+  "src": "build/photos/p_amph3.jpg",
+  "desc": "p_amph3"
+ },
+ {
+  "id": "01-01-1",
+  "chapter": "01_hollow",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Bulls were fought",
+  "crop": [
+   0.0,
+   0.09,
+   0.73,
+   1.0
+  ],
+  "parent": "01-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-02-0",
+  "chapter": "01_hollow",
+  "para": 2,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_m_site.mp4",
+  "desc": "m_site"
+ },
+ {
+  "id": "01-03-0",
+  "chapter": "01_hollow",
+  "para": 3,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_dig.png",
+  "desc": "g_dig"
+ },
+ {
+  "id": "01-03-1",
+  "chapter": "01_hollow",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "and the pit beneath",
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "01-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-04-0",
+  "chapter": "01_hollow",
+  "para": 4,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "stamp": [
+   "CARTAGENA",
+   "24 JUNE 2026"
+  ],
+  "crop": [
+   0.4,
+   0.1,
+   1.0,
+   0.7
+  ],
+  "parent": "01-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-05-0",
+  "chapter": "01_hollow",
+  "para": 5,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_pit_close.png",
+  "desc": "g_pit_close"
+ },
+ {
+  "id": "01-06-0",
+  "chapter": "01_hollow",
+  "para": 6,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.13,
+   0.03,
+   0.67,
+   0.57
+  ],
+  "parent": "01-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-07-0",
+  "chapter": "01_hollow",
+  "para": 7,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.45,
+   0.3,
+   1.0,
+   0.85
+  ],
+  "parent": "01-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-07-1",
+  "chapter": "01_hollow",
+  "para": 7,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Part of the deposit",
+  "crop": [
+   0.0,
+   0.37,
+   0.55,
+   0.98
+  ],
+  "parent": "01-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-08-0",
+  "chapter": "01_hollow",
+  "para": 8,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_layers.png",
+  "desc": "g_layers"
+ },
+ {
+  "id": "01-08-1",
+  "chapter": "01_hollow",
+  "para": 8,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The layers of earth",
+  "crop": [
+   0.2,
+   0.0,
+   0.9,
+   0.55
+  ],
+  "parent": "01-08-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-09-0",
+  "chapter": "01_hollow",
+  "para": 9,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.25,
+   0.5,
+   0.85,
+   1.0
+  ],
+  "parent": "01-08-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "01-09-1",
+  "chapter": "01_hollow",
+  "para": 9,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "and to the day it fell",
+  "src": "build/gen/g_gate2.png",
+  "desc": "g_gate2"
+ },
+ {
+  "id": "02-00-0",
+  "chapter": "02_new_city",
+  "para": 0,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Carthage",
+   "The ruins today, Tunisia"
+  ],
+  "src": "build/photos/p_carthage_ruins.jpg",
+  "desc": "p_carthage_ruins"
+ },
+ {
+  "id": "02-00-1",
+  "chapter": "02_new_city",
+  "para": 0,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Senate of Carthage",
+   "Etienne Gois, engraving, 1798–99"
+  ],
+  "at": "we go back a generation",
+  "src": "build/photos/p_m_hannibal_senate.jpg",
+  "desc": "p_m_hannibal_senate"
+ },
+ {
+  "id": "02-01-0",
+  "chapter": "02_new_city",
+  "para": 1,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_m_time.mp4",
+  "desc": "m_time"
+ },
+ {
+  "id": "02-02-0",
+  "chapter": "02_new_city",
+  "para": 2,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "src": "build/gen/g_hasdrubal2.png",
+  "desc": "g_hasdrubal2"
+ },
+ {
+  "id": "02-02-1",
+  "chapter": "02_new_city",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "And in about two hundred and twenty-seven",
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.7
+  ],
+  "parent": "02-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-03-0",
+  "chapter": "02_new_city",
+  "para": 3,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Carthago Nova",
+   "Bronze scale model, Cartagena"
+  ],
+  "src": "build/photos/p_cn_map.jpg",
+  "desc": "p_cn_map"
+ },
+ {
+  "id": "02-03-1",
+  "chapter": "02_new_city",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "The Romans would later",
+  "crop": [
+   0.14,
+   0.15,
+   0.86,
+   0.8
+  ],
+  "parent": "02-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-04-0",
+  "chapter": "02_new_city",
+  "para": 4,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "src": "build/gen/g_city.png",
+  "desc": "g_city"
+ },
+ {
+  "id": "02-04-1",
+  "chapter": "02_new_city",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "To the south",
+  "crop": [
+   0.0,
+   0.45,
+   0.55,
+   1.0
+  ],
+  "parent": "02-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-04-2",
+  "chapter": "02_new_city",
+  "para": 4,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "Behind the city",
+  "crop": [
+   0.4,
+   0.0,
+   1.0,
+   0.55
+  ],
+  "parent": "02-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-05-0",
+  "chapter": "02_new_city",
+  "para": 5,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "src": "build/gen/g_wall.png",
+  "desc": "g_wall  {crop: 0.00,0.00,0.55,1.00}"
+ },
+ {
+  "id": "02-05-1",
+  "chapter": "02_new_city",
+  "para": 5,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Punic wall",
+   "Remains preserved in Cartagena"
+  ],
+  "at": "Around it all",
+  "src": "build/photos/p_punic_wall2.jpg",
+  "desc": "p_punic_wall2"
+ },
+ {
+  "id": "02-06-0",
+  "chapter": "02_new_city",
+  "para": 6,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "src": "build/gen/g_mine2.png",
+  "desc": "g_mine2"
+ },
+ {
+  "id": "02-06-1",
+  "chapter": "02_new_city",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "Rich mines",
+  "crop": [
+   0.3,
+   0.1,
+   0.9,
+   0.7
+  ],
+  "parent": "02-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-07-0",
+  "chapter": "02_new_city",
+  "para": 7,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Iberian warrior",
+   "Relief from Osuna, Madrid"
+  ],
+  "src": "build/photos/p_osuna2.jpg",
+  "desc": "p_osuna2"
+ },
+ {
+  "id": "02-07-1",
+  "chapter": "02_new_city",
+  "para": 7,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "And armies made",
+  "crop": [
+   0.1,
+   0.05,
+   0.9,
+   0.55
+  ],
+  "parent": "02-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "02-08-0",
+  "chapter": "02_new_city",
+  "para": 8,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Hannibal",
+   "Maiolica dish, workshop of Guido Durantino, c. 1550–60"
+  ],
+  "src": "build/photos/p_m_hannibal_dish.jpg",
+  "desc": "p_m_hannibal_dish"
+ },
+ {
+  "id": "02-08-1",
+  "chapter": "02_new_city",
+  "para": 8,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Hannibal",
+   "Modern re-enactment, Cartagena festival"
+  ],
+  "at": "his name was Hannibal",
+  "src": "build/photos/p_f_anibal.jpg",
+  "desc": "p_f_anibal"
+ },
+ {
+  "id": "03-00-0",
+  "chapter": "03_hannibal",
+  "para": 0,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.24,
+   0.24,
+   0.96,
+   0.96
+  ],
+  "parent": "02-08-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-01-0",
+  "chapter": "03_hannibal",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Sagunto",
+   "The hill of ancient Saguntum"
+  ],
+  "src": "build/photos/p_sagunto.jpg",
+  "desc": "p_sagunto"
+ },
+ {
+  "id": "03-01-1",
+  "chapter": "03_hannibal",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "The siege lasted",
+  "crop": [
+   0.14,
+   0.14,
+   0.86,
+   0.86
+  ],
+  "parent": "03-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-01-2",
+  "chapter": "03_hannibal",
+  "para": 1,
+  "idx": 2,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Rome declares war",
+   "Fabius before the Senate of Carthage, Fragonard, 1763–64"
+  ],
+  "at": "When Saguntum fell",
+  "src": "build/photos/p_m_fabius.jpg",
+  "desc": "p_m_fabius"
+ },
+ {
+  "id": "03-02-0",
+  "chapter": "03_hannibal",
+  "para": 2,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_m_west.mp4",
+  "desc": "m_west"
+ },
+ {
+  "id": "03-03-0",
+  "chapter": "03_hannibal",
+  "para": 3,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "src": "build/gen/g_cannae.png",
+  "desc": "g_cannae"
+ },
+ {
+  "id": "03-03-1",
+  "chapter": "03_hannibal",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "At Cannae",
+  "crop": [
+   0.2,
+   0.4,
+   0.8,
+   1.0
+  ],
+  "parent": "03-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-04-0",
+  "chapter": "03_hannibal",
+  "para": 4,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.0,
+   0.6,
+   0.6
+  ],
+  "parent": "03-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-04-1",
+  "chapter": "03_hannibal",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "its arsenal",
+  "crop": [
+   0.4,
+   0.3,
+   1.0,
+   0.9
+  ],
+  "parent": "03-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-05-0",
+  "chapter": "03_hannibal",
+  "para": 5,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "src": "build/gen/g_hostages.png",
+  "desc": "g_hostages"
+ },
+ {
+  "id": "03-05-1",
+  "chapter": "03_hannibal",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "kept there",
+  "crop": [
+   0.3,
+   0.1,
+   0.9,
+   0.7
+  ],
+  "parent": "03-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-06-0",
+  "chapter": "03_hannibal",
+  "para": 6,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "Remember their names",
+  "crop": [
+   0.4,
+   0.0,
+   1.0,
+   0.6
+  ],
+  "parent": "03-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "03-07-0",
+  "chapter": "03_hannibal",
+  "para": 7,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "03-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-00-0",
+  "chapter": "04_general",
+  "para": 0,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_scipio.png",
+  "desc": "g_scipio"
+ },
+ {
+  "id": "04-01-0",
+  "chapter": "04_general",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Publius Cornelius Scipio",
+   "Bronze head traditionally identified as Scipio, Naples"
+  ],
+  "src": "build/photos/p_scipio_bust.jpg",
+  "desc": "p_scipio_bust"
+ },
+ {
+  "id": "04-02-0",
+  "chapter": "04_general",
+  "para": 2,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Scipio Africanus",
+   "Marcantonio Raimondi, engraving, c. 1500–34"
+  ],
+  "src": "build/photos/p_m_scipio_horse.jpg",
+  "desc": "p_m_scipio_horse"
+ },
+ {
+  "id": "04-02-1",
+  "chapter": "04_general",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "and that he saved",
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.7
+  ],
+  "parent": "04-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-03-0",
+  "chapter": "04_general",
+  "para": 3,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Montefortino-type helmet",
+   "Italy, late 4th–early 3rd century BC"
+  ],
+  "src": "build/photos/p_m_helmet.jpg",
+  "desc": "p_m_helmet"
+ },
+ {
+  "id": "04-03-1",
+  "chapter": "04_general",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "For years they held",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "04-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-04-0",
+  "chapter": "04_general",
+  "para": 4,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Roman soldiers in battle",
+   "Engraving, 1553"
+  ],
+  "src": "build/photos/p_m_battle.jpg",
+  "desc": "p_m_battle"
+ },
+ {
+  "id": "04-04-1",
+  "chapter": "04_general",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "and their armies were broken",
+  "crop": [
+   0.25,
+   0.3,
+   0.75,
+   0.95
+  ],
+  "parent": "04-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-05-0",
+  "chapter": "04_general",
+  "para": 5,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Scipio Africanus",
+   "Inlaid panel, Siena, c. 1425–30"
+  ],
+  "src": "build/photos/p_m_scipio_inlay.jpg",
+  "desc": "p_m_scipio_inlay"
+ },
+ {
+  "id": "04-05-1",
+  "chapter": "04_general",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Polybius says that when he took",
+  "crop": [
+   0.15,
+   0.1,
+   0.85,
+   0.7
+  ],
+  "parent": "04-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-06-0",
+  "chapter": "04_general",
+  "para": 6,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.45,
+   0.9,
+   0.95
+  ],
+  "parent": "04-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-06-1",
+  "chapter": "04_general",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "He faced three",
+  "crop": [
+   0.15,
+   0.15,
+   0.85,
+   0.85
+  ],
+  "parent": "04-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-07-0",
+  "chapter": "04_general",
+  "para": 7,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_tablet.png",
+  "desc": "g_tablet"
+ },
+ {
+  "id": "04-08-0",
+  "chapter": "04_general",
+  "para": 8,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.45,
+   0.05,
+   1.0,
+   0.7
+  ],
+  "parent": "04-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-08-1",
+  "chapter": "04_general",
+  "para": 8,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Their great base",
+  "crop": [
+   0.0,
+   0.4,
+   0.55,
+   0.95
+  ],
+  "parent": "04-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-09-0",
+  "chapter": "04_general",
+  "para": 9,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Cartagena",
+   "The harbour today"
+  ],
+  "src": "build/photos/p_bay.jpg",
+  "desc": "p_bay"
+ },
+ {
+  "id": "04-09-1",
+  "chapter": "04_general",
+  "para": 9,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "It was the only harbour",
+  "crop": [
+   0.04,
+   0.14,
+   0.76,
+   0.86
+  ],
+  "parent": "04-09-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-09-2",
+  "chapter": "04_general",
+  "para": 9,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "If Scipio could take it",
+  "crop": [
+   0.27,
+   0.14,
+   1.0,
+   0.86
+  ],
+  "parent": "04-09-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "04-10-0",
+  "chapter": "04_general",
+  "para": 10,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_fleet.png",
+  "desc": "g_fleet"
+ },
+ {
+  "id": "05-00-0",
+  "chapter": "05_seven_days",
+  "para": 0,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_m_march.mp4",
+  "desc": "m_march"
+ },
+ {
+  "id": "05-00-1",
+  "chapter": "05_seven_days",
+  "para": 0,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Roman army on the march",
+   "Antonio Fantuzzi, etching, 1540–45"
+  ],
+  "at": "Laelius sailed",
+  "src": "build/photos/p_m_march.jpg",
+  "desc": "p_m_march"
+ },
+ {
+  "id": "05-01-0",
+  "chapter": "05_seven_days",
+  "para": 1,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_camp.png",
+  "desc": "g_camp"
+ },
+ {
+  "id": "05-01-1",
+  "chapter": "05_seven_days",
+  "para": 1,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Romans fortifying a camp",
+   "After Trajan's Column, engraving, 16th century"
+  ],
+  "at": "and made camp",
+  "src": "build/photos/p_m_camp.jpg",
+  "desc": "p_m_camp"
+ },
+ {
+  "id": "05-02-0",
+  "chapter": "05_seven_days",
+  "para": 2,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_fishermen.png",
+  "desc": "g_fishermen"
+ },
+ {
+  "id": "05-03-0",
+  "chapter": "05_seven_days",
+  "para": 3,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.1,
+   0.9,
+   0.7
+  ],
+  "parent": "05-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-03-1",
+  "chapter": "05_seven_days",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "And in the evening",
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "05-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-04-0",
+  "chapter": "05_seven_days",
+  "para": 4,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_speech.png",
+  "desc": "g_speech"
+ },
+ {
+  "id": "05-04-1",
+  "chapter": "05_seven_days",
+  "para": 4,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Neptune",
+   "Engraving, c. 1560–80"
+  ],
+  "at": "from Neptune",
+  "src": "build/photos/p_m_neptune.jpg",
+  "desc": "p_m_neptune"
+ },
+ {
+  "id": "05-04-2",
+  "chapter": "05_seven_days",
+  "para": 4,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Neptune, he said",
+  "crop": [
+   0.2,
+   0.05,
+   0.8,
+   0.65
+  ],
+  "parent": "05-04-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-05-0",
+  "chapter": "05_seven_days",
+  "para": 5,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.4,
+   0.3,
+   1.0,
+   0.9
+  ],
+  "parent": "05-04-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-06-0",
+  "chapter": "05_seven_days",
+  "para": 6,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_mago.png",
+  "desc": "g_mago"
+ },
+ {
+  "id": "05-06-1",
+  "chapter": "05_seven_days",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "He split them",
+  "crop": [
+   0.4,
+   0.0,
+   1.0,
+   0.6
+  ],
+  "parent": "05-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "05-07-0",
+  "chapter": "05_seven_days",
+  "para": 7,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Carthaginian warrior",
+   "Modern re-enactment, Cartagena festival"
+  ],
+  "src": "build/photos/p_f_preparado.jpg",
+  "desc": "p_f_preparado"
+ },
+ {
+  "id": "05-07-1",
+  "chapter": "05_seven_days",
+  "para": 7,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Iberian falcata",
+   "Museo Arqueológico Nacional, Madrid"
+  ],
+  "at": "The rest of the townspeople",
+  "src": "build/photos/p_falcata.jpg",
+  "desc": "p_falcata"
+ },
+ {
+  "id": "05-08-0",
+  "chapter": "05_seven_days",
+  "para": 8,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_ebb.png",
+  "desc": "g_ebb"
+ },
+ {
+  "id": "06-00-0",
+  "chapter": "06_walls",
+  "para": 0,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_sally.png",
+  "desc": "g_sally"
+ },
+ {
+  "id": "06-01-0",
+  "chapter": "06_walls",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Roman warships",
+   "Engraving, 16th century"
+  ],
+  "src": "build/photos/p_m_naval.jpg",
+  "desc": "p_m_naval"
+ },
+ {
+  "id": "06-01-1",
+  "chapter": "06_walls",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "On land",
+  "crop": [
+   0.4,
+   0.3,
+   1.0,
+   0.9
+  ],
+  "parent": "06-01-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-02-0",
+  "chapter": "06_walls",
+  "para": 2,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Defenders",
+   "Modern re-enactment, Cartagena festival"
+  ],
+  "src": "build/photos/p_f_sagunto.jpg",
+  "desc": "p_f_sagunto"
+ },
+ {
+  "id": "06-02-1",
+  "chapter": "06_walls",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "He opened the gate",
+  "crop": [
+   0.24,
+   0.09,
+   0.96,
+   0.81
+  ],
+  "parent": "06-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-03-0",
+  "chapter": "06_walls",
+  "para": 3,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_fight.png",
+  "desc": "g_fight  {crop: 0.00,0.10,0.55,1.00}"
+ },
+ {
+  "id": "06-03-1",
+  "chapter": "06_walls",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Then the Romans",
+  "crop": [
+   0.0,
+   0.12,
+   0.55,
+   0.98
+  ],
+  "parent": "06-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-04-0",
+  "chapter": "06_walls",
+  "para": 4,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_ladders.png",
+  "desc": "g_ladders  {crop: 0.25,0.25,0.85,1.00}"
+ },
+ {
+  "id": "06-05-0",
+  "chapter": "06_walls",
+  "para": 5,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_walldef.png",
+  "desc": "g_walldef"
+ },
+ {
+  "id": "06-05-1",
+  "chapter": "06_walls",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Defenders hurled",
+  "crop": [
+   0.1,
+   0.2,
+   0.7,
+   0.8
+  ],
+  "parent": "06-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-05-2",
+  "chapter": "06_walls",
+  "para": 5,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Men fell back",
+  "crop": [
+   0.3,
+   0.4,
+   0.9,
+   1.0
+  ],
+  "parent": "06-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-06-0",
+  "chapter": "06_walls",
+  "para": 6,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_shields.png",
+  "desc": "g_shields"
+ },
+ {
+  "id": "06-06-1",
+  "chapter": "06_walls",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Polybius says",
+  "crop": [
+   0.25,
+   0.03,
+   0.8,
+   0.77
+  ],
+  "parent": "06-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-07-0",
+  "chapter": "06_walls",
+  "para": 7,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.2,
+   0.7,
+   0.8
+  ],
+  "parent": "06-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "06-07-1",
+  "chapter": "06_walls",
+  "para": 7,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "at": "Scipio sounded the recall",
+  "src": "build/gen/g_recall.png",
+  "desc": "g_recall"
+ },
+ {
+  "id": "06-08-0",
+  "chapter": "06_walls",
+  "para": 8,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "warm",
+  "refs": [],
+  "src": "build/gen/g_duskwall.png",
+  "desc": "g_duskwall"
+ },
+ {
+  "id": "07-00-0",
+  "chapter": "07_lagoon",
+  "para": 0,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.2,
+   0.9,
+   0.8
+  ],
+  "parent": "06-08-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-01-0",
+  "chapter": "07_lagoon",
+  "para": 1,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.2,
+   0.6,
+   0.8
+  ],
+  "parent": "06-08-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-02-0",
+  "chapter": "07_lagoon",
+  "para": 2,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Assault on a gate",
+   "Modern re-enactment, Cartagena festival"
+  ],
+  "src": "build/photos/p_f_04.jpg",
+  "desc": "p_f_04"
+ },
+ {
+  "id": "07-03-0",
+  "chapter": "07_lagoon",
+  "para": 3,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/g_wade.png",
+  "desc": "g_wade"
+ },
+ {
+  "id": "07-03-1",
+  "chapter": "07_lagoon",
+  "para": 3,
+  "idx": 1,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "five hundred men",
+  "src": "build/motion/g_c500.mp4",
+  "desc": "c500"
+ },
+ {
+  "id": "07-04-0",
+  "chapter": "07_lagoon",
+  "para": 4,
+  "idx": 0,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "night",
+  "refs": [],
+  "src": "build/motion/c_wade.mp4",
+  "desc": "c_wade"
+ },
+ {
+  "id": "07-04-1",
+  "chapter": "07_lagoon",
+  "para": 4,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Neptune calms the sea",
+   "François Antoine Aveline, engraving, 18th century"
+  ],
+  "at": "Neptune was with them",
+  "src": "build/photos/p_m_neptune2.jpg",
+  "desc": "p_m_neptune2"
+ },
+ {
+  "id": "07-05-0",
+  "chapter": "07_lagoon",
+  "para": 5,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/g_empty_wall.png",
+  "desc": "g_empty_wall"
+ },
+ {
+  "id": "07-05-1",
+  "chapter": "07_lagoon",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "No one was guarding",
+  "crop": [
+   0.3,
+   0.2,
+   0.9,
+   0.8
+  ],
+  "parent": "07-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-06-0",
+  "chapter": "07_lagoon",
+  "para": 6,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.1,
+   0.6,
+   0.7
+  ],
+  "parent": "07-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-06-1",
+  "chapter": "07_lagoon",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "They opened it",
+  "crop": [
+   0.4,
+   0.4,
+   1.0,
+   1.0
+  ],
+  "parent": "07-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "07-07-0",
+  "chapter": "07_lagoon",
+  "para": 7,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/g_streets2.png",
+  "desc": "g_streets2"
+ },
+ {
+  "id": "08-00-0",
+  "chapter": "08_custom",
+  "para": 0,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The sack of a city",
+   "Italian drawing, 16th century"
+  ],
+  "src": "build/photos/p_m_sack.jpg",
+  "desc": "p_m_sack"
+ },
+ {
+  "id": "08-01-0",
+  "chapter": "08_custom",
+  "para": 1,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.1,
+   0.9,
+   0.6
+  ],
+  "parent": "08-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-01-1",
+  "chapter": "08_custom",
+  "para": 1,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "quote": [
+   "as is the Roman custom, against the inhabitants of the city with orders to kill all they encountered, sparing none",
+   "Polybius, Histories 10.15 (trans. Paton)"
+  ],
+  "at": "as Polybius puts it",
+  "crop": [
+   0.1,
+   0.4,
+   0.9,
+   0.95
+  ],
+  "parent": "08-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-02-0",
+  "chapter": "08_custom",
+  "para": 2,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "quote": [
+   "They do this, I think, to inspire terror",
+   "Polybius, Histories 10.15"
+  ],
+  "src": "build/gen/g_carthage_burn.png",
+  "desc": "g_carthage_burn"
+ },
+ {
+  "id": "08-02-1",
+  "chapter": "08_custom",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "quote": [
+   "dogs cut in half, and the dismembered limbs of other animals",
+   "Polybius, Histories 10.15"
+  ],
+  "at": "In cities taken",
+  "crop": [
+   0.0,
+   0.4,
+   0.6,
+   1.0
+  ],
+  "parent": "08-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-03-0",
+  "chapter": "08_custom",
+  "para": 3,
+  "idx": 0,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "night",
+  "refs": [],
+  "src": "build/motion/c_pit.mp4",
+  "desc": "c_pit"
+ },
+ {
+  "id": "08-04-0",
+  "chapter": "08_custom",
+  "para": 4,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/g_polybius.png",
+  "desc": "g_polybius  {crop: 0.00,0.00,0.85,1.00}"
+ },
+ {
+  "id": "08-04-1",
+  "chapter": "08_custom",
+  "para": 4,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The fall of Carthage, 146 BC",
+   "Giovanni Battista Tiepolo, c. 1725–29"
+  ],
+  "at": "Decades later",
+  "src": "build/photos/p_m_tiepolo.jpg",
+  "desc": "p_m_tiepolo"
+ },
+ {
+  "id": "08-04-2",
+  "chapter": "08_custom",
+  "para": 4,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "He knew what a Roman sack",
+  "crop": [
+   0.3,
+   0.2,
+   0.9,
+   0.9
+  ],
+  "parent": "08-04-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-05-0",
+  "chapter": "08_custom",
+  "para": 5,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Roman sack, as imagined in 1824",
+   "François-Joseph Heim (the sack of Jerusalem)"
+  ],
+  "src": "build/photos/p_m_sack_rome.jpg",
+  "desc": "p_m_sack_rome"
+ },
+ {
+  "id": "08-06-0",
+  "chapter": "08_custom",
+  "para": 6,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.7
+  ],
+  "parent": "08-05-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-07-0",
+  "chapter": "08_custom",
+  "para": 7,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Livy",
+   "Engraving, 1582"
+  ],
+  "src": "build/photos/p_livy.jpg",
+  "desc": "p_livy"
+ },
+ {
+  "id": "08-07-1",
+  "chapter": "08_custom",
+  "para": 7,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "quote": [
+   "Until the citadel was surrendered the carnage went on everywhere throughout the city",
+   "Livy 26.46 (trans. Roberts)"
+  ],
+  "at": "until the citadel",
+  "crop": [
+   0.1,
+   0.1,
+   0.9,
+   0.7
+  ],
+  "parent": "08-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-08-0",
+  "chapter": "08_custom",
+  "para": 8,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.14,
+   0.24,
+   0.86,
+   0.96
+  ],
+  "parent": "08-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "08-09-0",
+  "chapter": "08_custom",
+  "para": 9,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Re-enactment",
+   "Cartagena festival"
+  ],
+  "src": "build/photos/p_f_12.jpg",
+  "desc": "p_f_12"
+ },
+ {
+  "id": "08-09-1",
+  "chapter": "08_custom",
+  "para": 9,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "men, women, children",
+  "crop": [
+   0.14,
+   0.14,
+   0.86,
+   0.86
+  ],
+  "parent": "08-09-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-00-0",
+  "chapter": "09_after",
+  "para": 0,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_prisoners.png",
+  "desc": "g_prisoners"
+ },
+ {
+  "id": "09-01-0",
+  "chapter": "09_after",
+  "para": 1,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_c10000.mp4",
+  "desc": "c10000"
+ },
+ {
+  "id": "09-01-1",
+  "chapter": "09_after",
+  "para": 1,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Scipio grants clemency to the prisoners",
+   "Battista Franco, engraving, 1530–61"
+  ],
+  "at": "Scipio freed the citizens",
+  "src": "build/photos/p_m_clemency.jpg",
+  "desc": "p_m_clemency"
+ },
+ {
+  "id": "09-02-0",
+  "chapter": "09_after",
+  "para": 2,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.45,
+   0.1,
+   1.0,
+   0.75
+  ],
+  "parent": "09-01-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-02-1",
+  "chapter": "09_after",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The strongest",
+  "crop": [
+   0.0,
+   0.15,
+   0.55,
+   0.8
+  ],
+  "parent": "09-01-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-03-0",
+  "chapter": "09_after",
+  "para": 3,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_treasure.png",
+  "desc": "g_treasure"
+ },
+ {
+  "id": "09-04-0",
+  "chapter": "09_after",
+  "para": 4,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "09-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-05-0",
+  "chapter": "09_after",
+  "para": 5,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Scipio and the captives",
+   "Michele da Verona, c. 1500"
+  ],
+  "src": "build/photos/p_continence.jpg",
+  "desc": "p_continence"
+ },
+ {
+  "id": "09-06-0",
+  "chapter": "09_after",
+  "para": 6,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_wife2.png",
+  "desc": "g_wife2"
+ },
+ {
+  "id": "09-06-1",
+  "chapter": "09_after",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Polybius says she threw",
+  "crop": [
+   0.0,
+   0.2,
+   0.55,
+   0.9
+  ],
+  "parent": "09-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-07-0",
+  "chapter": "09_after",
+  "para": 7,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.4,
+   0.1,
+   1.0,
+   0.8
+  ],
+  "parent": "09-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-07-1",
+  "chapter": "09_after",
+  "para": 7,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "She was asking",
+  "crop": [
+   0.0,
+   0.0,
+   0.6,
+   0.6
+  ],
+  "parent": "09-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-08-0",
+  "chapter": "09_after",
+  "para": 8,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Magnanimity of Scipio",
+   "Antonio Molinari, 17th century"
+  ],
+  "src": "build/photos/p_continence2.jpg",
+  "desc": "p_continence2"
+ },
+ {
+  "id": "09-08-1",
+  "chapter": "09_after",
+  "para": 8,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "To the chiefs of Spain",
+  "crop": [
+   0.14,
+   0.04,
+   0.86,
+   0.76
+  ],
+  "parent": "09-08-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-09-0",
+  "chapter": "09_after",
+  "para": 9,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Continence of Scipio",
+   "Drawing, 17th–18th century"
+  ],
+  "src": "build/photos/p_m_cont1.jpg",
+  "desc": "p_m_cont1"
+ },
+ {
+  "id": "09-10-0",
+  "chapter": "09_after",
+  "para": 10,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_crown.png",
+  "desc": "g_crown"
+ },
+ {
+  "id": "09-10-1",
+  "chapter": "09_after",
+  "para": 10,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Scipio declared",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "09-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-11-0",
+  "chapter": "09_after",
+  "para": 11,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_captive.png",
+  "desc": "g_captive"
+ },
+ {
+  "id": "09-11-1",
+  "chapter": "09_after",
+  "para": 11,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Continence of Scipio",
+   "Nicolas Poussin, 1640"
+  ],
+  "at": "Livy adds",
+  "src": "build/photos/p_poussin.jpg",
+  "desc": "p_poussin"
+ },
+ {
+  "id": "09-12-0",
+  "chapter": "09_after",
+  "para": 12,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Continence of Scipio",
+   "Maiolica plate, Francesco Durantino, c. 1545"
+  ],
+  "src": "build/photos/p_m_cont_plate.jpg",
+  "desc": "p_m_cont_plate"
+ },
+ {
+  "id": "09-12-1",
+  "chapter": "09_after",
+  "para": 12,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Of the people who died",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "09-12-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "09-13-0",
+  "chapter": "09_after",
+  "para": 13,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Roman general before ruins",
+   "Engraving, 16th century"
+  ],
+  "src": "build/photos/p_m_general.jpg",
+  "desc": "p_m_general"
+ },
+ {
+  "id": "09-13-1",
+  "chapter": "09_after",
+  "para": 13,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "But the city's violent years",
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.7
+  ],
+  "parent": "09-13-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-00-0",
+  "chapter": "10_mutiny",
+  "para": 0,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Roman soldier and a defeated enemy",
+   "Bronze relief, c. AD 200"
+  ],
+  "src": "build/photos/p_m_relief.jpg",
+  "desc": "p_m_relief"
+ },
+ {
+  "id": "10-00-1",
+  "chapter": "10_mutiny",
+  "para": 0,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "And Scipio fell",
+  "crop": [
+   0.2,
+   0.0,
+   0.8,
+   0.6
+  ],
+  "parent": "10-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-01-0",
+  "chapter": "10_mutiny",
+  "para": 1,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.3,
+   0.7,
+   0.9
+  ],
+  "parent": "10-00-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-02-0",
+  "chapter": "10_mutiny",
+  "para": 2,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_m_mutiny.mp4",
+  "desc": "m_mutiny"
+ },
+ {
+  "id": "10-03-0",
+  "chapter": "10_mutiny",
+  "para": 3,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_c8000.mp4",
+  "desc": "c8000"
+ },
+ {
+  "id": "10-03-1",
+  "chapter": "10_mutiny",
+  "para": 3,
+  "idx": 1,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Their pay was in arrears",
+  "src": "build/gen/g_mutiny.png",
+  "desc": "g_mutiny"
+ },
+ {
+  "id": "10-03-2",
+  "chapter": "10_mutiny",
+  "para": 3,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Livy says",
+  "crop": [
+   0.3,
+   0.0,
+   0.9,
+   0.6
+  ],
+  "parent": "10-03-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-04-0",
+  "chapter": "10_mutiny",
+  "para": 4,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.1,
+   0.8,
+   0.7
+  ],
+  "parent": "10-03-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-04-1",
+  "chapter": "10_mutiny",
+  "para": 4,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Then the mutineers marched",
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "10-03-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-05-0",
+  "chapter": "10_mutiny",
+  "para": 5,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Scipio in triumph",
+   "Engraving, 1530–60"
+  ],
+  "src": "build/photos/p_m_triumph2.jpg",
+  "desc": "p_m_triumph2"
+ },
+ {
+  "id": "10-06-0",
+  "chapter": "10_mutiny",
+  "para": 6,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_supper.png",
+  "desc": "g_supper"
+ },
+ {
+  "id": "10-06-1",
+  "chapter": "10_mutiny",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "After supper",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "10-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-07-0",
+  "chapter": "10_mutiny",
+  "para": 7,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Roman soldiers before their commander",
+   "Giorgio Ghisi, engraving, before 1540"
+  ],
+  "src": "build/photos/p_m_soldiers.jpg",
+  "desc": "p_m_soldiers"
+ },
+ {
+  "id": "10-07-1",
+  "chapter": "10_mutiny",
+  "para": 7,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Around them",
+  "crop": [
+   0.0,
+   0.1,
+   0.55,
+   0.9
+  ],
+  "parent": "10-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-08-0",
+  "chapter": "10_mutiny",
+  "para": 8,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.5,
+   0.0,
+   1.0,
+   0.8
+  ],
+  "parent": "10-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-08-1",
+  "chapter": "10_mutiny",
+  "para": 8,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "The soldiers who had believed",
+  "crop": [
+   0.3,
+   0.1,
+   0.8,
+   0.9
+  ],
+  "parent": "10-07-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-09-0",
+  "chapter": "10_mutiny",
+  "para": 9,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Scipio",
+   "Modern re-enactment, Cartagena festival"
+  ],
+  "src": "build/photos/p_f_escipion.jpg",
+  "desc": "p_f_escipion"
+ },
+ {
+  "id": "10-10-0",
+  "chapter": "10_mutiny",
+  "para": 10,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "An execution",
+   "Italian drawing, 16th century"
+  ],
+  "src": "build/photos/p_m_execution.jpg",
+  "desc": "p_m_execution"
+ },
+ {
+  "id": "10-10-1",
+  "chapter": "10_mutiny",
+  "para": 10,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "quote": [
+   "they were tied to the stake, scourged and finally beheaded",
+   "Livy 28.29 (trans. Roberts)"
+  ],
+  "at": "Livy writes",
+  "crop": [
+   0.1,
+   0.1,
+   0.9,
+   0.8
+  ],
+  "parent": "10-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-11-0",
+  "chapter": "10_mutiny",
+  "para": 11,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.3,
+   0.2,
+   0.9,
+   0.9
+  ],
+  "parent": "10-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-12-0",
+  "chapter": "10_mutiny",
+  "para": 12,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.0,
+   0.6,
+   0.6
+  ],
+  "parent": "10-10-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "10-12-1",
+  "chapter": "10_mutiny",
+  "para": 12,
+  "idx": 1,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "Polybius counts",
+  "src": "build/motion/g_c35.mp4",
+  "desc": "c35"
+ },
+ {
+  "id": "10-12-2",
+  "chapter": "10_mutiny",
+  "para": 12,
+  "idx": 2,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "Under the amphitheatre",
+  "src": "build/motion/g_c390b.mp4",
+  "desc": "c390b"
+ },
+ {
+  "id": "11-00-0",
+  "chapter": "11_roman_city",
+  "para": 0,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The triumph of Scipio",
+   "Engraving, 16th century"
+  ],
+  "src": "build/photos/p_m_triumph.jpg",
+  "desc": "p_m_triumph"
+ },
+ {
+  "id": "11-01-0",
+  "chapter": "11_roman_city",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Roman silver",
+   "Denarius, c. 96 BC"
+  ],
+  "src": "build/photos/p_m_denarius.jpg",
+  "desc": "p_m_denarius"
+ },
+ {
+  "id": "11-01-1",
+  "chapter": "11_roman_city",
+  "para": 1,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A silver mine",
+   "William Hogarth, engraving, 1723–24 (Sala, Sweden)"
+  ],
+  "at": "Polybius, who visited",
+  "src": "build/photos/p_m_mine.jpg",
+  "desc": "p_m_mine"
+ },
+ {
+  "id": "11-02-0",
+  "chapter": "11_roman_city",
+  "para": 2,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.4,
+   0.9,
+   1.0
+  ],
+  "parent": "11-01-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "11-03-0",
+  "chapter": "11_roman_city",
+  "para": 3,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Roman theatre of Cartagena",
+   "Built under Augustus, rediscovered 1988"
+  ],
+  "src": "build/photos/p_theatre3.jpg",
+  "desc": "p_theatre3"
+ },
+ {
+  "id": "11-03-1",
+  "chapter": "11_roman_city",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "It was lost",
+  "crop": [
+   0.14,
+   0.14,
+   0.86,
+   0.86
+  ],
+  "parent": "11-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "11-04-0",
+  "chapter": "11_roman_city",
+  "para": 4,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Roman amphitheatre",
+   "Verona, etching by Piranesi, c. 1748"
+  ],
+  "src": "build/photos/p_m_verona.jpg",
+  "desc": "p_m_verona"
+ },
+ {
+  "id": "11-05-0",
+  "chapter": "11_roman_city",
+  "para": 5,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.4,
+   0.8,
+   1.0
+  ],
+  "parent": "11-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "11-05-1",
+  "chapter": "11_roman_city",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "Beneath its seats",
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "11-04-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "11-06-0",
+  "chapter": "11_roman_city",
+  "para": 6,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A ruined amphitheatre",
+   "Wenceslaus Hollar, etching, c. 1650"
+  ],
+  "src": "build/photos/p_m_amph_ruin.jpg",
+  "desc": "p_m_amph_ruin"
+ },
+ {
+  "id": "11-06-1",
+  "chapter": "11_roman_city",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "at": "and finally built over",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "11-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "11-07-0",
+  "chapter": "11_roman_city",
+  "para": 7,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "gold",
+  "refs": [],
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "11-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-00-0",
+  "chapter": "12_skulls",
+  "para": 0,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_m_evidence.mp4",
+  "desc": "m_evidence"
+ },
+ {
+  "id": "12-01-0",
+  "chapter": "12_skulls",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Hannibal and Scipio",
+   "The Battle of Zama, Cornelis Cort, engraving"
+  ],
+  "src": "build/photos/p_m_zama.jpg",
+  "desc": "p_m_zama"
+ },
+ {
+  "id": "12-02-0",
+  "chapter": "12_skulls",
+  "para": 2,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Carthaginian coin",
+   "Minted in Spain, 237–209 BC"
+  ],
+  "src": "build/photos/p_barcid_coin.jpg",
+  "desc": "p_barcid_coin"
+ },
+ {
+  "id": "12-02-1",
+  "chapter": "12_skulls",
+  "para": 2,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "One report says",
+  "crop": [
+   0.27,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "parent": "12-02-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-03-0",
+  "chapter": "12_skulls",
+  "para": 3,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_horse.png",
+  "desc": "g_horse"
+ },
+ {
+  "id": "12-03-1",
+  "chapter": "12_skulls",
+  "para": 3,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "And it dates the horse",
+  "crop": [
+   0.45,
+   0.1,
+   1.0,
+   0.7
+  ],
+  "parent": "12-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-04-0",
+  "chapter": "12_skulls",
+  "para": 4,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.08,
+   0.27,
+   0.62,
+   0.93
+  ],
+  "parent": "12-03-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-05-0",
+  "chapter": "12_skulls",
+  "para": 5,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The age of soldiers",
+   "Marble head of a Roman soldier, AD 69–79"
+  ],
+  "src": "build/photos/p_m_head.jpg",
+  "desc": "p_m_head"
+ },
+ {
+  "id": "12-06-0",
+  "chapter": "12_skulls",
+  "para": 6,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "src": "build/gen/g_lab2.png",
+  "desc": "g_lab2"
+ },
+ {
+  "id": "12-06-1",
+  "chapter": "12_skulls",
+  "para": 6,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Not from a massacre",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "12-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-06-2",
+  "chapter": "12_skulls",
+  "para": 6,
+  "idx": 2,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "at": "Noguera has urged",
+  "crop": [
+   0.0,
+   0.3,
+   0.6,
+   0.9
+  ],
+  "parent": "12-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-07-0",
+  "chapter": "12_skulls",
+  "para": 7,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.4,
+   0.4,
+   1.0,
+   1.0
+  ],
+  "parent": "12-06-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-08-0",
+  "chapter": "12_skulls",
+  "para": 8,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_c22.mp4",
+  "desc": "c22"
+ },
+ {
+  "id": "12-08-1",
+  "chapter": "12_skulls",
+  "para": 8,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Roman horse muzzle",
+   "Bronze, 1st–2nd century AD"
+  ],
+  "at": "Cavalry mounts",
+  "src": "build/photos/p_m_muzzle.jpg",
+  "desc": "p_m_muzzle"
+ },
+ {
+  "id": "12-09-0",
+  "chapter": "12_skulls",
+  "para": 9,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_m_three.mp4",
+  "desc": "m_three"
+ },
+ {
+  "id": "12-10-0",
+  "chapter": "12_skulls",
+  "para": 10,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Roman soldiers in a besieged city",
+   "Drawing, 1734"
+  ],
+  "src": "build/photos/p_m_famine.jpg",
+  "desc": "p_m_famine"
+ },
+ {
+  "id": "12-11-0",
+  "chapter": "12_skulls",
+  "para": 11,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Roman army",
+   "Antonio Fantuzzi, etching, 1540–45"
+  ],
+  "src": "build/photos/p_m_slingers.jpg",
+  "desc": "p_m_slingers"
+ },
+ {
+  "id": "12-12-0",
+  "chapter": "12_skulls",
+  "para": 12,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "12-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-13-0",
+  "chapter": "12_skulls",
+  "para": 13,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "crop": [
+   0.1,
+   0.1,
+   0.7,
+   0.7
+  ],
+  "parent": "12-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "12-13-1",
+  "chapter": "12_skulls",
+  "para": 13,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "quote": [
+   "certainly suggestive and more than plausible",
+   "José Miguel Noguera, on the mutiny hypothesis"
+  ],
+  "at": "But he has not chosen",
+  "crop": [
+   0.3,
+   0.3,
+   0.9,
+   0.9
+  ],
+  "parent": "12-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "13-00-0",
+  "chapter": "13_dna",
+  "para": 0,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Ancient DNA",
+   "Sampling in a clean laboratory"
+  ],
+  "src": "build/photos/p_dna_lab.jpg",
+  "desc": "p_dna_lab"
+ },
+ {
+  "id": "13-01-0",
+  "chapter": "13_dna",
+  "para": 1,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Max Planck Institute for Evolutionary Anthropology",
+   "Leipzig"
+  ],
+  "src": "build/photos/p_mpi.jpg",
+  "desc": "p_mpi"
+ },
+ {
+  "id": "13-01-1",
+  "chapter": "13_dna",
+  "para": 1,
+  "idx": 1,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "at": "There, a team",
+  "src": "build/motion/g_c20.mp4",
+  "desc": "c20"
+ },
+ {
+  "id": "13-02-0",
+  "chapter": "13_dna",
+  "para": 2,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_m_himera.mp4",
+  "desc": "m_himera"
+ },
+ {
+  "id": "13-02-1",
+  "chapter": "13_dna",
+  "para": 2,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Greek bronze helmet",
+   "Corinthian type, late 6th century BC"
+  ],
+  "at": "The teeth and DNA",
+  "src": "build/photos/p_m_greek_helmet.jpg",
+  "desc": "p_m_greek_helmet"
+ },
+ {
+  "id": "13-03-0",
+  "chapter": "13_dna",
+  "para": 3,
+  "idx": 0,
+  "kind": "vid",
+  "size": "MAP",
+  "move": "static",
+  "grade": "map",
+  "refs": [],
+  "src": "build/motion/g_m_site2.mp4",
+  "desc": "m_site2"
+ },
+ {
+  "id": "13-04-0",
+  "chapter": "13_dna",
+  "para": 4,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Iberian falcata",
+   "Sword, 5th–1st century BC"
+  ],
+  "src": "build/photos/p_m_falcata.jpg",
+  "desc": "p_m_falcata"
+ },
+ {
+  "id": "13-04-1",
+  "chapter": "13_dna",
+  "para": 4,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Iberian Montefortino-type helmet",
+   "Museo Arqueológico Nacional, Madrid"
+  ],
+  "at": "It can show where",
+  "src": "build/photos/p_helmet_ib.jpg",
+  "desc": "p_helmet_ib"
+ },
+ {
+  "id": "13-05-0",
+  "chapter": "13_dna",
+  "para": 5,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "crop": [
+   0.14,
+   0.14,
+   0.86,
+   0.86
+  ],
+  "parent": "13-04-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "13-05-1",
+  "chapter": "13_dna",
+  "para": 5,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "And a closer study",
+  "crop": [
+   0.04,
+   0.27,
+   0.76,
+   1.0
+  ],
+  "parent": "13-04-1",
+  "desc": "closer view"
+ },
+ {
+  "id": "13-06-0",
+  "chapter": "13_dna",
+  "para": 6,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Cartagena",
+   "Punic wall interpretation centre"
+  ],
+  "src": "build/photos/p_punic_wall.jpg",
+  "desc": "p_punic_wall"
+ },
+ {
+  "id": "13-07-0",
+  "chapter": "13_dna",
+  "para": 7,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "A Roman galley",
+   "Italian drawing, 16th century"
+  ],
+  "src": "build/photos/p_m_galley.jpg",
+  "desc": "p_m_galley"
+ },
+ {
+  "id": "13-07-1",
+  "chapter": "13_dna",
+  "para": 7,
+  "idx": 1,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The Continence of Scipio",
+   "Drawing, 1646–79"
+  ],
+  "at": "and the young captive",
+  "src": "build/photos/p_m_cont2.jpg",
+  "desc": "p_m_cont2"
+ },
+ {
+  "id": "13-08-0",
+  "chapter": "13_dna",
+  "para": 8,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "Iberians of the time",
+   "Relief from Osuna, Madrid"
+  ],
+  "src": "build/photos/p_osuna.jpg",
+  "desc": "p_osuna"
+ },
+ {
+  "id": "13-08-1",
+  "chapter": "13_dna",
+  "para": 8,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "those people",
+  "crop": [
+   0.14,
+   0.04,
+   0.86,
+   0.76
+  ],
+  "parent": "13-08-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "13-09-0",
+  "chapter": "13_dna",
+  "para": 9,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "An Iberian warrior",
+   "Bronze statuette, 5th century BC"
+  ],
+  "src": "build/photos/p_m_iberian.jpg",
+  "desc": "p_m_iberian"
+ },
+ {
+  "id": "13-09-1",
+  "chapter": "13_dna",
+  "para": 9,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "beneath the city",
+  "crop": [
+   0.2,
+   0.05,
+   0.8,
+   0.6
+  ],
+  "parent": "13-09-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "13-10-0",
+  "chapter": "13_dna",
+  "para": 10,
+  "idx": 0,
+  "kind": "photo",
+  "size": "MS",
+  "move": "slow push",
+  "grade": "neutral",
+  "refs": [],
+  "lt": [
+   "The victory of Scipio",
+   "Engraving, 16th century"
+  ],
+  "src": "build/photos/p_m_victory.jpg",
+  "desc": "p_m_victory"
+ },
+ {
+  "id": "13-11-0",
+  "chapter": "13_dna",
+  "para": 11,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/g_zama.png",
+  "desc": "g_zama"
+ },
+ {
+  "id": "13-11-1",
+  "chapter": "13_dna",
+  "para": 11,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "And in two hundred and two",
+  "crop": [
+   0.2,
+   0.2,
+   0.8,
+   0.8
+  ],
+  "parent": "13-11-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "13-12-0",
+  "chapter": "13_dna",
+  "para": 12,
+  "idx": 0,
+  "kind": "vid",
+  "size": "WS",
+  "move": "static",
+  "grade": "night",
+  "refs": [],
+  "src": "build/motion/c_wade.mp4",
+  "desc": "c_wade"
+ },
+ {
+  "id": "13-13-0",
+  "chapter": "13_dna",
+  "para": 13,
+  "idx": 0,
+  "kind": "still",
+  "size": "WS",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "src": "build/gen/g_pit.png",
+  "desc": "g_pit  {crop: 0.10,0.52,0.90,1.00}"
+ },
+ {
+  "id": "13-13-1",
+  "chapter": "13_dna",
+  "para": 13,
+  "idx": 1,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "at": "whose skulls",
+  "crop": [
+   0.2,
+   0.15,
+   0.8,
+   0.85
+  ],
+  "parent": "13-13-0",
+  "desc": "closer view"
+ },
+ {
+  "id": "13-14-0",
+  "chapter": "13_dna",
+  "para": 14,
+  "idx": 0,
+  "kind": "detail",
+  "size": "CU",
+  "move": "slow push",
+  "grade": "night",
+  "refs": [],
+  "stamp": [
+   "CARTAGENA",
+   "SPAIN"
+  ],
+  "crop": [
+   0.23,
+   0.16,
+   0.77,
+   0.84
+  ],
+  "parent": "13-13-0",
+  "desc": "closer view"
+ }
+]

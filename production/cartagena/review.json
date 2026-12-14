@@ -532,9 +532,9 @@
   "note": "Met CC0 artwork; title/date checked on sheet"
  },
  "p_m_cont3": {
-  "status": "VERIFIED",
+  "status": "REJECTED",
   "kind": "photo",
-  "note": "Met CC0 artwork; title/date checked on sheet"
+  "note": "not the Continence: youth receiving armour (van Bree); unclear subject"
  },
  "p_m_cont_plate": {
   "status": "VERIFIED",
@@ -700,5 +700,125 @@
   "status": "VERIFIED",
   "kind": "photo",
   "note": "Met CC0; title/date checked"
+ },
+ "m_site2": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "frame checked; amphitheatre position approx"
+ },
+ "p_carthage_ruins": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size"
+ },
+ "p_f_anibal": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size"
+ },
+ "p_f_sagunto": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size"
+ },
+ "p_punic_wall": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size"
+ },
+ "g_m_west": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_m_march": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_m_site": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_m_mutiny": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_c390": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_c35": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_c10000": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_m_time": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_m_evidence": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_c500": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_c8000": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_c22": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_c20": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_c390b": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_m_three": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_m_himera": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "g_m_site2": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "frame checked; amphitheatre position approx"
+ },
+ "p_m_muzzle": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0"
+ },
+ "p_m_greek_helmet": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0"
  }
 }
