@@ -1,30 +1,28 @@
 # 390 Skulls Under a Roman Amphitheatre: Who Were They? (script for approval)
 
-Length: about 3,560 words, about 20–21 minutes of narration and about 23–25 minutes of film.
+Length: about 3,620 words, about 21 minutes of narration and about 24 minutes of film. The cold open was rewritten on 14 Dec for retention (hook, mystery, stakes, open loop).
 
 Every fact is listed with its source in `research.md`. Claim numbers are in brackets for checking and are not spoken. The find is preliminary, so the narration keeps every hedge the archaeologists use. Ancient quotations are from the Paton (Loeb) translation of Polybius and the Roberts translation of Livy.
 
 ## COLD OPEN
 
-Cartagena, on the south-east coast of Spain. June, twenty twenty-six.
+Under the seats of a Roman arena in Spain, archaeologists have found a hole in the ground packed with human skulls. [N1, N2, N3]
 
-Under an old bullring, archaeologists are clearing the seats of a Roman amphitheatre that has been buried for centuries. [N2, A2]
+About three hundred and ninety of them. And the skulls of twenty-two horses. [N1]
 
-Beneath the seating, they reach a hollow in the ground. And in the hollow, packed together, are skulls. [N2, N3]
+You might think of gladiators. But these skulls were buried before the arena was ever built. [N4, A3]
 
-Not one. Not ten. By December, they have counted about three hundred and ninety human skulls, and the skulls of twenty-two horses. And the count is not finished. [N1]
+Most of those examined so far appear to be young men. Among the bones lies a Carthaginian coin. [N6, N7]
 
-Most of those examined so far appear to belong to young men. [N6]
+Two thousand two hundred years ago, this city was not Roman. It was Hannibal's capital in Spain. And in two hundred and nine before Christ, a Roman army broke through its walls. [C6, H7]
 
-The earth above them is older than the amphitheatre itself. And among the bones lies a Carthaginian coin. [N4, N7]
+The Greek historian Polybius wrote down the order the soldiers were given: kill all they encountered, sparing none. Not even the dogs. [H8]
 
-Two thousand two hundred years ago, this was not a Roman city. It was the capital of Carthage in Spain, the city from which Hannibal marched on Rome. And in the spring of two hundred and nine before Christ, a Roman army of twenty-five thousand men stood outside its walls. [C6, H5]
+But there is a second story. Three years later, in the same city, Roman soldiers were beheaded in front of their own army. [M2, M4]
 
-The Greek historian Polybius wrote down what happened when those walls fell. The Roman soldiers, he says, were sent into the city with orders to kill all they encountered, sparing none. [H8]
+So which is it? And there is one detail in the skulls that does not yet fit either story. [N8]
 
-Are these the dead of that day? Or of something that came after it?
-
-The archaeologists do not know yet. But for the first time, the evidence is coming out of the ground.
+Some of the answers are already in a laboratory in Germany. [N11]
 
 This is the story of the buried army of Cartagena.
 
@@ -48,9 +46,11 @@ The skulls are so fragile that each one is numbered and photographed before it i
 
 And these skulls were not put here by the people who built the amphitheatre. The layers of earth above them, and the remains of an older wall, were already there when the arena was raised. [N4]
 
-Whatever happened here happened earlier. To understand what it might have been, we have to go back to the city that stood here before Rome.
+Whatever happened here happened earlier. And to understand what it might have been, we have to go back to the city that stood here before Rome, and to the day it fell.
 
 ## CHAPTER 2: THE NEW CITY
+
+The coin found among the skulls was struck by Carthage, in the years when this city was its capital in Spain. To see why Carthage was here at all, we go back a generation. [N7, C1]
 
 In two hundred and forty-one before Christ, Carthage lost its first great war against Rome. It lost Sicily, and then Sardinia. Its greatest general, Hamilcar Barca, turned to a new frontier: Spain. [C1]
 
@@ -87,6 +87,8 @@ Among them were the wife of a chief named Mandonius, and the daughters of his br
 Whoever held New Carthage held the key to Spain.
 
 ## CHAPTER 4: THE YOUNG GENERAL
+
+The man who would come for New Carthage had already survived the worst day in Roman history.
 
 Among the Romans who survived Cannae was a young officer named Publius Cornelius Scipio. [S3]
 
@@ -173,6 +175,8 @@ What happened next, Polybius describes without looking away.
 When enough men were inside, Scipio sent most of them, as Polybius puts it, "as is the Roman custom, against the inhabitants of the city with orders to kill all they encountered, sparing none". [H8]
 
 Polybius explains why. "They do this, I think, to inspire terror." In cities taken by the Romans, he writes, one may see not only the corpses of human beings, but "dogs cut in half, and the dismembered limbs of other animals". [H8]
+
+In the hollow under the amphitheatre lie the skulls of twenty-two horses. [N1]
 
 Polybius was not a Roman. He was a Greek, brought to Rome as a hostage, who became the friend and adviser of the Scipio family. Decades later, he would stand beside Scipio's adopted grandson and watch Carthage itself burn. He knew what a Roman sack looked like. [P1]
 
@@ -278,7 +282,7 @@ The human skulls themselves have not yet been dated. [N7]
 
 Second, the dead. Most of those examined so far appear to be young adult men: the age of soldiers. [N6]
 
-But so far, the team has found no signs of injury and no evidence of beheading. Noguera has urged caution. [N8]
+And here is the detail that does not yet fit. So far, the team has found no signs of injury on the skulls, and no evidence of beheading. Not from a massacre. Not from an execution. Noguera has urged caution. [N8]
 
 The moment these people died, he points out, may not be the moment their skulls were placed in the hollow. And the deposit may hold the remains of more than one event. [N8]
 
