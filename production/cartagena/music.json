@@ -1,0 +1,223 @@
+{
+ "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0",
+ "cues": [
+  {
+   "file": "Score L1 - Cold open.mp3",
+   "start": 0,
+   "end": 51.18,
+   "gain": 0.5,
+   "fade_in": 1.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L2 - Revelation.mp3",
+   "start": 46.18,
+   "end": 83.64,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Eternal Hope.mp3",
+   "start": 81.14,
+   "end": 126.06,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L3 - Dread.mp3",
+   "start": 121.06,
+   "end": 156.36,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Dreams Become Real.mp3",
+   "start": 151.36,
+   "end": 204.84,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Lightless Dawn.mp3",
+   "start": 202.34,
+   "end": 276.29,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Echoes of Time v2.mp3",
+   "start": 271.29,
+   "end": 334.74,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 6 - Air.mp3",
+   "start": 332.24,
+   "end": 429.4,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Dark Times.mp3",
+   "start": 426.9,
+   "end": 495.4,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Two.mp3",
+   "start": 490.4,
+   "end": 539.4,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Anguish.mp3",
+   "start": 536.9,
+   "end": 588.57,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 5 - Rest.mp3",
+   "start": 583.57,
+   "end": 637.74,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Unwritten Return.mp3",
+   "start": 635.24,
+   "end": 793.96,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 1 - A Beginning.mp3",
+   "start": 791.46,
+   "end": 903.2,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Lost Frontier.mp3",
+   "start": 900.7,
+   "end": 1006.36,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note One.mp3",
+   "start": 1003.86,
+   "end": 1060.6,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L3 - Dread.mp3",
+   "start": 1058.1,
+   "end": 1134.96,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 2 - Turn.mp3",
+   "start": 1132.46,
+   "end": 1214.14,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Three.mp3",
+   "start": 1211.64,
+   "end": 1275.8,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Ossuary 5 - Rest.mp3",
+   "start": 1273.3,
+   "end": 1335.72,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L2 - Revelation.mp3",
+   "start": 1333.22,
+   "end": 1407.38,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Bittersweet.mp3",
+   "start": 1404.88,
+   "end": 1475.14,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Long Note Four.mp3",
+   "start": 1472.64,
+   "end": 1487.34,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Score L4 - Finale.mp3",
+   "start": 1482.34,
+   "end": 1513.3,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  }
+ ],
+ "sfx": [],
+ "ducks": []
+}

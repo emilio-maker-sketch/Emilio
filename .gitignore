@@ -156,3 +156,8 @@ production/alexander_death/build/narration/*.wav
 production/alexander_death/build/narration/*/
 production/alexander_death/build/audio/
 production/alexander_death/build/ct/
+production/cartagena/build/photos/
+production/cartagena/build/parts/
+production/cartagena/build/prep/
+production/cartagena/build/audio/
+production/cartagena/build/*.log
