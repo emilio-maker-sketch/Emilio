@@ -305,5 +305,50 @@
   "status": "VERIFIED",
   "kind": "photo",
   "note": "viewed; content matches"
+ },
+ "m_west": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "m_march": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "m_site": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "m_mutiny": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "c390": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "checked at full size"
+ },
+ "c35": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "checked at full size"
+ },
+ "c10000": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "checked at full size"
+ },
+ "m_time": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "m_evidence": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
  }
 }
