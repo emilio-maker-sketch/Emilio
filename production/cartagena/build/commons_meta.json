@@ -1,47 +1,47 @@
 {
  "p_theatre": {
   "title": "File:Teatro romano de Cartagena, Espa\u00f1a, 2022-07-16, DD 05.jpg",
-  "license": "CC BY-SA 4.0"
+  "license": "CC BY-SA 4.0 (Diego Delso, delso.photo)"
  },
  "p_cn_map": {
   "title": "File:Mapa de Carthago Nova (20200624 110629).jpg",
-  "license": "CC BY-SA 4.0"
+  "license": "CC BY-SA 4.0 (P4K1T0)"
  },
  "p_bay": {
   "title": "File:Bah\u00eda de Cartagena (20200624 101308).jpg",
-  "license": "CC BY-SA 4.0"
+  "license": "CC BY-SA 4.0 (P4K1T0)"
  },
  "p_theatre3": {
   "title": "File:The Roman Theatre, Cartagena (Qart Hadasht - Carthago Nova) (6240967769).jpg",
-  "license": "CC BY-SA 2.0"
+  "license": "CC BY-SA 2.0 (Carole Raddato)"
  },
  "p_amph_small": {
   "title": "File:Anfiteatro cartagena.jpg",
-  "license": "VERIFY"
+  "license": "Public domain (Nanosanchez)"
  },
  "p_barcid_coin": {
   "title": "File:Carthage, quarter shekel, 237-209 BC, SNG BM Spain 102.jpg",
-  "license": "VERIFY"
+  "license": "CC BY-SA 2.5 (Classical Numismatic Group)"
  },
  "p_mpi": {
   "title": "File:Leipzig MPI-EVA.JPG",
-  "license": "VERIFY"
+  "license": "CC BY-SA 3.0 (Janwo)"
  },
  "p_scipio_bust": {
   "title": "File:Scipio Africanus the Elder.jpg",
-  "license": "CC BY-SA 2.0 it"
+  "license": "CC BY-SA 2.0 it (Massimo Finizio)"
  },
  "p_continence": {
   "title": "File:Michele da Verona - The Magnanimity of Scipio - Walters 371118.jpg",
-  "license": "Public domain"
+  "license": "Public domain (Walters Art Museum)"
  },
  "p_continence2": {
   "title": "File:Antonio Molinari - Magnanimity of Scipio - M.Ob.937 MNW - National Museum in Warsaw.jpg",
-  "license": "Public domain"
+  "license": "Public domain (National Museum in Warsaw)"
  },
  "p_punic_wall2": {
   "title": "File:Muralla P\u00fanica de Cartagena.jpg",
-  "license": "VERIFY"
+  "license": "CC BY-SA 4.0 (Dorieo, Wikimedia Commons)"
  },
  "p_poussin": {
   "title": "File:Nicolas Poussin - The continence of Scipio - Google Art Project.jpg",
@@ -49,10 +49,42 @@
  },
  "p_livy": {
   "title": "File:Speculum Romanae Magnificentiae- Bust of Livy MET DP870214.jpg",
-  "license": "Public domain (CC0, Met)"
+  "license": "CC0 (Metropolitan Museum of Art)"
  },
  "p_livy_page": {
   "title": "File:Tite Live - Histoire romaine (volume 1), traduction Nisard, 1864 (page 11 crop).jpg",
   "license": "Public domain"
+ },
+ "p_brenet": {
+  "title": "File:Niccol\u00f2 dell'abate, contingenza di scipione, 1555 ca..JPG",
+  "license": "VERIFY"
+ },
+ "p_helmet_ib": {
+  "title": "File:Casco ibero de tipo Montefortino - M.A.N. 01.jpg",
+  "license": "VERIFY"
+ },
+ "p_falcata": {
+  "title": "File:Falcata \u00edbera - M.A.N. 01.jpg",
+  "license": "VERIFY"
+ },
+ "p_osuna": {
+  "title": "File:Guerrero Relieve de Osuna B (M.A.N. Inv.38428) 01.jpg",
+  "license": "VERIFY"
+ },
+ "p_bullring": {
+  "title": "File:Bullring Cartagena.jpg",
+  "license": "CC BY-SA 2.0 (\u00d8yvind Holmstad)"
+ },
+ "p_hannibal_cartagena": {
+  "title": "File:Hannibal bust Cartagena.jpg",
+  "license": "CC BY-SA 2.0 (Carole Raddato)"
+ },
+ "p_dna_lab": {
+  "title": "File:Neanderthal DNA extraction.jpg",
+  "license": "VERIFY"
+ },
+ "p_sagunto": {
+  "title": "File:Castillo de Sagunto, Valencia, Espa\u00f1a, 2015-01-03, DD 09-11 HDR.JPG",
+  "license": "VERIFY"
  }
 }

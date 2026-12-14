@@ -488,5 +488,147 @@
     "fire": true
    }
   ]
+ },
+ "c500": {
+  "type": "counter",
+  "dur": 5.0,
+  "value": 500,
+  "fmt": "{n}",
+  "kicker": "Into the lagoon",
+  "sub": "men with ladders",
+  "source": "Polybius, Histories 10.14"
+ },
+ "c8000": {
+  "type": "counter",
+  "dur": 6.0,
+  "value": 8000,
+  "fmt": "ABOUT {n}",
+  "kicker": "The camp at Sucro, 206 BC",
+  "sub": "soldiers in mutiny",
+  "source": "Livy 28.24"
+ },
+ "c22": {
+  "type": "counter",
+  "dur": 5.0,
+  "value": 22,
+  "fmt": "{n}",
+  "kicker": "Also in the hollow",
+  "sub": "horse skulls",
+  "source": "Cartagena city council, December 2026"
+ },
+ "c20": {
+  "type": "counter",
+  "dur": 5.0,
+  "value": 20,
+  "fmt": "ABOUT {n}",
+  "kicker": "Sent for ancient DNA",
+  "sub": "samples to the Max Planck Institute, Leipzig",
+  "source": "Reports, December 2026"
+ },
+ "c390b": {
+  "type": "counter",
+  "dur": 5.0,
+  "value": 390,
+  "fmt": "ABOUT {n}",
+  "kicker": "Against about 35 ringleaders",
+  "sub": "skulls under the amphitheatre",
+  "source": "Polybius 11.26; Cartagena city council"
+ },
+ "m_three": {
+  "type": "chrono",
+  "dur": 12.0,
+  "kicker": "Who were they?",
+  "title": "THREE POSSIBILITIES",
+  "events": [
+   {
+    "date": "209 BC",
+    "label": "Dead of the sack",
+    "t": 0.4
+   },
+   {
+    "date": "206 BC",
+    "label": "Executed mutineers",
+    "t": 4.0,
+    "fire": true
+   },
+   {
+    "date": "LATER",
+    "label": "Several events mixed",
+    "t": 8.0
+   }
+  ]
+ },
+ "m_himera": {
+  "type": "map",
+  "dur": 10.0,
+  "bounds": [
+   -6.0,
+   20.0,
+   34.5,
+   54.0
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "lon": 7.0,
+    "lat": 44.0,
+    "z": 1.0
+   },
+   {
+    "t": 9.0,
+    "lon": 8.0,
+    "lat": 45.0,
+    "z": 1.06
+   }
+  ],
+  "header": {
+   "kicker": "Ancient DNA",
+   "title": "FROM THE PIT TO THE LAB",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "Cartagena",
+    "lon": -0.98,
+    "lat": 37.6,
+    "style": "major",
+    "t": 0.3
+   },
+   {
+    "text": "Leipzig",
+    "lon": 12.37,
+    "lat": 51.34,
+    "style": "major",
+    "t": 1.2
+   },
+   {
+    "text": "Himera",
+    "lon": 13.82,
+    "lat": 37.97,
+    "style": "minor",
+    "t": 2.4,
+    "sub": "mass graves, 480 and 409 BC"
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      -0.98,
+      37.6
+     ],
+     [
+      12.37,
+      51.34
+     ]
+    ],
+    "bend": 0.25,
+    "style": "sea",
+    "t": 0.8,
+    "len": 2.5
+   }
+  ],
+  "basemap": "satellite",
+  "note": "Positions approximate"
  }
 }

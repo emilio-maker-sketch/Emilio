@@ -350,5 +350,100 @@
   "status": "VERIFIED",
   "kind": "graphic",
   "note": "checked at full size"
+ },
+ "p_continence": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_continence2": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_livy": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_poussin": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_punic_wall2": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_scipio_bust": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_livy_page": {
+  "status": "REJECTED",
+  "kind": "photo",
+  "note": "shows a building, not relevant"
+ },
+ "c500": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "checked at full size"
+ },
+ "c8000": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "checked at full size"
+ },
+ "c22": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "checked at full size"
+ },
+ "c20": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "checked at full size"
+ },
+ "c390b": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "checked at full size"
+ },
+ "m_three": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "m_himera": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "checked at full size"
+ },
+ "p_dna_lab": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; licence to confirm before delivery"
+ },
+ "p_falcata": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; licence to confirm before delivery"
+ },
+ "p_helmet_ib": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; licence to confirm before delivery"
+ },
+ "p_osuna": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; licence to confirm before delivery"
+ },
+ "p_brenet": {
+  "status": "REJECTED",
+  "kind": "photo",
+  "note": "off-tone nude allegory; not needed"
  }
 }
