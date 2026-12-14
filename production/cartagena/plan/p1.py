@@ -1,0 +1,103 @@
+PLAN = {}
+PLAN['00_cold_open'] = [
+ ["C c_pit"],
+ ["M c390"],
+ ["G g_arena ; crop=0.00,0.35,0.75,1.00", "D 0.05,0.55,0.55,1.00 ; at=But these skulls"],
+ ["G g_lab2", "P p_barcid_coin ; at=Among the bones ; lt=Carthaginian silver coin|Struck in Spain, 237–209 BC"],
+ ["G g_elephants", "D 0.35,0.45,0.95,1.00 ; at=It was Hannibal's capital", "G g_gate2 ; at=And in two hundred and nine"],
+ ["P p_polybius ; lt=Polybius|Relief from Kleitor (cast), 2nd century BC", "G g_streets2 ; at=kill all they encountered"],
+ ["G g_mutiny", "D 0.30,0.00,0.90,0.60 ; at=Three years later"],
+ ["G g_horse", "D 0.45,0.10,1.00,0.70 ; at=And there is one detail"],
+ ["G g_lab"],
+ ["P p_theatre ; stamp=CARTAGENA|SPAIN"],
+]
+PLAN['01_hollow'] = [
+ ["P p_amph_small ; lt=Roman amphitheatre of Cartagena|Remains under the old bullring", "D 0.20,0.20,0.80,0.80 ; at=Then it fell into ruin"],
+ ["P p_bullring ; lt=The old bullring|Cartagena, 1854–1986", "D 0.25,0.25,0.75,0.75 ; at=Bulls were fought"],
+ ["M m_site"],
+ ["G g_dig", "D 0.00,0.00,0.60,0.45 ; at=its seating"],
+ ["D 0.40,0.40,1.00,1.00 ; stamp=CARTAGENA|24 JUNE 2026"],
+ ["G g_pit_close"],
+ ["D 0.15,0.05,0.65,0.55"],
+ ["D 0.45,0.30,1.00,0.85", "D 0.00,0.40,0.50,0.95 ; at=Part of the deposit"],
+ ["G g_layers", "D 0.20,0.00,0.90,0.55 ; at=The layers of earth"],
+ ["D 0.25,0.50,0.85,1.00", "D 0.00,0.20,0.60,0.80 ; at=to understand what it might have been"],
+]
+PLAN['02_new_city'] = [
+ ["P p_carthage_ruins ; lt=Carthage|Ruins on the Byrsa hill, Tunisia", "D 0.30,0.30,0.80,0.80 ; at=To see why"],
+ ["M m_time"],
+ ["G g_hasdrubal2", "D 0.25,0.10,0.85,0.70 ; at=And in about two hundred and twenty-seven"],
+ ["P p_cn_map ; lt=Carthago Nova|Model in a Cartagena museum", "D 0.25,0.20,0.75,0.70 ; at=The Romans would later"],
+ ["G g_city", "D 0.00,0.45,0.55,1.00 ; at=To the south", "D 0.40,0.00,1.00,0.55 ; at=Behind the city"],
+ ["G g_wall ; crop=0.00,0.00,0.55,1.00", "P p_punic_wall ; at=Around it all ; lt=The Punic wall|Cartagena, 3rd century BC"],
+ ["G g_mine2", "D 0.30,0.10,0.90,0.70 ; at=Rich mines"],
+ ["P p_mine ; lt=Sierra Minera|Old mines near Cartagena", "D 0.20,0.20,0.80,0.80 ; at=And armies"],
+ ["P p_hannibal_cartagena ; lt=Hannibal|Modern bust, Cartagena", "D 0.25,0.05,0.75,0.55 ; at=his name was Hannibal"],
+]
+PLAN['03_hannibal'] = [
+ ["D 0.30,0.10,0.80,0.60"],
+ ["P p_sagunto ; lt=Sagunto|The hill of ancient Saguntum", "D 0.20,0.20,0.80,0.80 ; at=The siege lasted"],
+ ["M m_west"],
+ ["G g_cannae", "D 0.20,0.40,0.80,1.00 ; at=At Cannae"],
+ ["G g_treasure", "D 0.10,0.20,0.60,0.75 ; at=its arsenal"],
+ ["G g_hostages", "D 0.30,0.10,0.90,0.70 ; at=kept there"],
+ ["D 0.00,0.20,0.55,0.80", "D 0.40,0.30,1.00,0.90 ; at=Remember their names"],
+ ["P p_theatre2"],
+]
+PLAN['04_general'] = [
+ ["G g_scipio"],
+ ["P p_scipio_bust ; lt=Publius Cornelius Scipio|Bust traditionally identified as Scipio, Naples"],
+ ["D 0.20,0.00,0.80,0.60"],
+ ["G g_fleet", "D 0.05,0.30,0.55,0.80 ; at=For years they held"],
+ ["D 0.45,0.25,1.00,0.80"],
+ ["P p_scipio_bust2 ; lt=Scipio Africanus|Bust, Naples", "D 0.20,0.05,0.80,0.65 ; at=Polybius says that when he took"],
+ ["D 0.10,0.30,0.70,0.90"],
+ ["G g_tablet"],
+ ["D 0.45,0.05,1.00,0.70", "G g_walldef ; at=Their great base"],
+ ["D 0.00,0.30,0.55,0.90", "P p_bay ; at=It was the only harbour ; lt=The harbour of Cartagena|Today", "D 0.20,0.20,0.80,0.80 ; at=If Scipio could take it"],
+ ["D 0.40,0.00,1.00,0.60"],
+]
+PLAN['05_seven_days'] = [
+ ["M m_march"],
+ ["G g_camp"],
+ ["G g_fishermen"],
+ ["D 0.30,0.10,0.90,0.70", "D 0.00,0.30,0.60,0.90 ; at=And in the evening"],
+ ["G g_speech", "D 0.20,0.00,0.70,0.50 ; at=Neptune, he said"],
+ ["G g_crown"],
+ ["G g_mago", "D 0.40,0.00,1.00,0.60 ; at=He split them"],
+ ["D 0.00,0.20,0.60,0.80", "D 0.30,0.40,0.90,1.00 ; at=The rest of the townspeople"],
+ ["G g_ebb"],
+]
+PLAN['06_walls'] = [
+ ["G g_sally"],
+ ["D 0.00,0.00,0.60,0.60", "D 0.40,0.30,1.00,0.90 ; at=On land"],
+ ["G g_fight ; crop=0.00,0.10,0.55,1.00"],
+ ["D 0.00,0.40,0.50,1.00", "D 0.20,0.00,0.70,0.50 ; at=Then the Romans"],
+ ["G g_ladders ; crop=0.25,0.25,0.85,1.00"],
+ ["D 0.40,0.40,0.80,1.00", "D 0.20,0.00,0.80,0.60 ; at=Defenders hurled"],
+ ["G g_shields", "D 0.30,0.10,0.75,0.70 ; at=Polybius says"],
+ ["G g_recall"],
+ ["G g_duskwall"],
+]
+PLAN['07_lagoon'] = [
+ ["D 0.30,0.20,0.90,0.80"],
+ ["D 0.00,0.20,0.60,0.80"],
+ ["D 0.40,0.30,1.00,0.90"],
+ ["G g_wade"],
+ ["C c_wade"],
+ ["G g_empty_wall", "D 0.30,0.20,0.90,0.80 ; at=No one was guarding"],
+ ["D 0.00,0.10,0.60,0.70", "D 0.40,0.40,1.00,1.00 ; at=They opened it"],
+ ["D 0.20,0.00,0.80,0.60"],
+]
+PLAN['08_custom'] = [
+ ["P p_polybius2 ; lt=Polybius|Histories, Book 10"],
+ ["G g_streets2b ; at=as is the Roman custom"],
+ ["D 0.00,0.30,0.55,0.90", "D 0.40,0.20,1.00,0.80 ; at=In cities taken"],
+ ["G g_horse2"],
+ ["G g_polybius ; crop=0.00,0.00,0.85,1.00", "G g_carthage_burn ; at=Decades later"],
+ ["G g_citadel_none"],
+ ["D 0.20,0.20,0.80,0.80"],
+ ["G g_prisoners_x"],
+ ["D 0.00,0.00,0.60,0.60"],
+ ["D 0.30,0.30,0.90,0.90"],
+]

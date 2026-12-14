@@ -270,5 +270,40 @@
   "status": "VERIFIED",
   "kind": "reconstruction",
   "note": "bound group in a square, distant; no gore"
+ },
+ "p_amph_small": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_barcid_coin": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_bay": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_cn_map": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_mpi": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_theatre": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
+ },
+ "p_theatre3": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "viewed; content matches"
  }
 }
