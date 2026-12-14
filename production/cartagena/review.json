@@ -46,9 +46,9 @@
   "note": "crop to the left towers; marks on the middle wall"
  },
  "g_pit": {
-  "status": "REJECTED",
+  "status": "VERIFIED",
   "kind": "reconstruction",
-  "note": "floating fires, unrealistic"
+  "note": "lower crop only (0.10,0.52,0.90,1.00): fires excluded"
  },
  "g_palace": {
   "status": "REJECTED",
@@ -445,5 +445,260 @@
   "status": "REJECTED",
   "kind": "photo",
   "note": "off-tone nude allegory; not needed"
+ },
+ "p_amph3": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size; real photo"
+ },
+ "p_f_04": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size; real photo"
+ },
+ "p_f_12": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size; real photo"
+ },
+ "p_f_escipion": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size; real photo"
+ },
+ "p_f_preparado": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size; real photo"
+ },
+ "p_osuna2": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size; real photo"
+ },
+ "p_sagunto": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "checked full size; real photo"
+ },
+ "p_f_panorama": {
+  "status": "REJECTED",
+  "kind": "photo",
+  "note": "too thin/low-res"
+ },
+ "p_m_amph_ruin": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_arles": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_battle": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_camp": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_capture": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_clemency": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_colosseum": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_cont1": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_cont2": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_cont3": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_cont_plate": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_fabius": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_falcata": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_famine": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_general": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_hannibal_dish": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_hannibal_senate": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_helmet": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_iberian": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_nimes": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_pozzuoli": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_sack": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_sack_rome": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_scipio_horse": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_scipio_inlay": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_soldiers": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_tiepolo": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_triumph": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_triumph2": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_verona": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_victory": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_zama": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0 artwork; title/date checked on sheet"
+ },
+ "p_m_neptune": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
+ },
+ "p_m_neptune2": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
+ },
+ "p_m_galley": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
+ },
+ "p_m_naval": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
+ },
+ "p_m_relief": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
+ },
+ "p_m_head": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
+ },
+ "p_m_march": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
+ },
+ "p_m_slingers": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
+ },
+ "p_m_execution": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
+ },
+ "p_m_mine": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
+ },
+ "p_m_denarius": {
+  "status": "VERIFIED",
+  "kind": "photo",
+  "note": "Met CC0; title/date checked"
  }
 }

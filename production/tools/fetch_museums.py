@@ -36,6 +36,12 @@ TOPICS = {
     'k_thebes_photos': ['Deir el-Bahari', 'Deir el Bahri', 'Valley of the Kings photograph', 'Thebes necropolis', 'Gournah', 'Qurna', 'Theban mountain', 'Colossi of Memnon', 'Luxor photograph'],
     'k_officials': ['official New Kingdom statue', 'Ramesside official', 'stela New Kingdom', 'block statue New Kingdom', 'soldier New Kingdom', 'archer Egypt', 'Nubian'],
     'k_death': ['coffin Dynasty 20', 'canopic Dynasty 20', 'shabti Dynasty 20', 'funerary papyrus', 'Book of the Dead', 'embalming', 'Anubis'],
+    'cg_coins': ['Carthaginian coin', 'Punic coin', 'Carthage shekel', 'Siculo-Punic', 'Roman Republican denarius', 'Roman Republic coin', 'Iberian coin', 'Hispania coin', 'Tanit'],
+    'cg_arms': ['Montefortino helmet', 'Roman Republican helmet', 'Celtiberian', 'Iberian', 'Roman sword', 'Roman spearhead', 'Roman bronze helmet', 'Etruscan helmet', 'pilum'],
+    'cg_art': ['Continence of Scipio', 'Scipio Africanus', 'Scipio', 'Hannibal', 'Carthage', 'sack of a city', 'Roman soldiers', 'Roman triumph', 'Polybius', 'Livy'],
+    'cg_ruins': ['Roman amphitheater', 'Roman theater', 'Colosseum', 'Piranesi amphitheater', 'Roman ruins', 'Cartagena', 'Spain coast', 'Mediterranean harbor', 'Roman arena'],
+    'cg_bones': ['skull', 'memento mori', 'ossuary', 'catacombs', 'charnel'],
+    'cg_more': ['Neptune', 'Neptune engraving', 'trireme', 'Roman galley', 'Hannibal elephant', 'Roman legionary', 'Roman soldier relief', 'mine shaft', 'silver mining', 'Spanish coast', 'beheading', 'decapitation', 'lagoon', 'Roman general', 'Roman army'],
     'archaeology': ['excavation photograph', 'archaeological excavation', 'Schliemann', 'Egypt Exploration', 'archaeologists'],
 }
 MAX_PER_TERM = 10

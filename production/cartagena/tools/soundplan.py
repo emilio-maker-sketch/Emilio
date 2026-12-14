@@ -1,4 +1,4 @@
-"""Sound plan for Who Killed Alexander the Great? (music.json).
+"""Sound plan for 390 Skulls (Cartagena) (music.json).
 Music: one or two tracks per chapter chosen for its mood, crossfaded; a silence under the nose-break.
 Effects: only where the picture makes the sound (bells, splash, crack, door, fire, wave, marching), each under 3 s.
 No ambience beds, no chapter stings, no transition whooshes.   python3 tools/soundplan.py"""
@@ -7,23 +7,20 @@ d = json.load(open('build/timeline.json')); items = d['items']; D = d['duration'
 cards = {x['chapter']: x['start'] for x in items if x['type'] == 'card'}
 starts = {'00_cold_open': 0.0, **cards}; order = sorted(starts, key=starts.get)
 bounds = [(c, starts[c], starts[order[i + 1]] if i + 1 < len(order) else D) for i, c in enumerate(order)]
-PLAN = {'00_cold_open': [('Score L1 - Cold open', 0.0), ('Score L2 - Revelation', 0.6)],
-        '01_great_church': [('Eternal Hope', 0.0), ('Score L3 - Dread', 0.35), ('Dreams Become Real', 0.6)],
-        '02_dome_fell': [('Lightless Dawn', 0.0), ('Echoes of Time v2', 0.55)],
-        '03_city_water': [('Ossuary 6 - Air', 0.0)],
-        '04_doge_grave': [('Dark Times', 0.0), ('Long Note Two', 0.6)],
-        '05_legends': [('Anguish', 0.0), ('Ossuary 5 - Rest', 0.5)],
-        '06_sultans': [('Unwritten Return', 0.0)],
-        '07_walls': [('Ossuary 1 - A Beginning', 0.0)],
-        '08_first_looks': [('Lost Frontier', 0.0)],
-        '09_restoration': [('Long Note One', 0.0)],
-        '10_mud': [('Score L3 - Dread', 0.0)],
-        '11_water_beneath': [('Ossuary 2 - Turn', 0.0)],
-        '12_older': [('Long Note Three', 0.0)],
-        '13_tomb': [('Ossuary 5 - Rest', 0.0)],
-        '14_structure_six': [('Score L2 - Revelation', 0.0)],
-        '15_what_they_are': [('Bittersweet', 0.0)],
-        '16_ending': [('Long Note Four', 0.0), ('Score L4 - Finale', 0.3)]}
+PLAN = {'00_cold_open': [('Score L1 - Cold open', 0.0), ('Score L2 - Revelation', 0.62)],
+        '01_hollow': [('Ossuary 6 - Air', 0.0), ('Score L3 - Dread', 0.5)],
+        '02_new_city': [('Eternal Hope', 0.0), ('Dreams Become Real', 0.5)],
+        '03_hannibal': [('Lost Frontier', 0.0)],
+        '04_general': [('Unwritten Return', 0.0), ('Long Note One', 0.6)],
+        '05_seven_days': [('Echoes of Time v2', 0.0), ('Ossuary 2 - Turn', 0.6)],
+        '06_walls': [('Despair and Triumph', 0.0)],
+        '07_lagoon': [('Lightless Dawn', 0.0)],
+        '08_custom': [('Dark Times', 0.0), ('Anguish', 0.55)],
+        '09_after': [('Long Note Two', 0.0), ('Bittersweet', 0.45), ('Score L3 - Dread', 0.88)],
+        '10_mutiny': [('Ossuary 1 - A Beginning', 0.0), ('Dark Times', 0.62)],
+        '11_roman_city': [('Ossuary 5 - Rest', 0.0)],
+        '12_skulls': [('Long Note Three', 0.0), ('Score L2 - Revelation', 0.6)],
+        '13_dna': [('Long Note Four', 0.0), ('Score L4 - Finale', 0.55)]}
 cues, fx, ducks = [], [], []
 for ch, a, b in bounds:
     plan = PLAN.get(ch, [('Long Note Three', 0.0)])
