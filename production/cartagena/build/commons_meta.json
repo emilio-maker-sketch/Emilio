@@ -73,7 +73,7 @@
  },
  "p_bullring": {
   "title": "File:Bullring Cartagena.jpg",
-  "license": "CC BY-SA 2.0 (\u00d8yvind Holmstad)"
+  "license": "VERIFY"
  },
  "p_hannibal_cartagena": {
   "title": "File:Hannibal bust Cartagena.jpg",
@@ -525,6 +525,18 @@
  },
  "p_f_lanzador": {
   "title": "File:El lanzador.jpg",
+  "license": "VERIFY"
+ },
+ "p_jinete": {
+  "title": "File:Jinete Relieve de Osuna A (M.A.N. Inv.38418) 01.jpg",
+  "license": "VERIFY"
+ },
+ "p_mine2": {
+  "title": "File:Mina Cabezo Rajao La Union 02.jpg",
+  "license": "VERIFY"
+ },
+ "p_amph_old": {
+  "title": "File:Amphiteatro y c\u00e1rcel que la Antig\u00fcedad ten\u00eda en Cartagena.jpg",
   "license": "VERIFY"
  }
 }
