@@ -1,0 +1,255 @@
+{
+ "id": "10_mutiny",
+ "title": "THE MUTINY",
+ "paras": [
+  {
+   "wav": "build/narration/10_mutiny/00.wav",
+   "dur": 6.33,
+   "sentences": [
+    {
+     "text": "In two hundred and six before Christ, the war in Spain was all but won.",
+     "start": 0,
+     "end": 3.28
+    },
+    {
+     "text": "And Scipio fell seriously ill.",
+     "start": 4.36,
+     "end": 5.94
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/01.wav",
+   "dur": 4.41,
+   "sentences": [
+    {
+     "text": "Rumour made the illness worse.",
+     "start": 0.39,
+     "end": 1.57
+    },
+    {
+     "text": "Soon it was said that the general was dead.",
+     "start": 2.33,
+     "end": 4.01
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/02.wav",
+   "dur": 6.68,
+   "sentences": [
+    {
+     "text": "Far to the north, the two chiefs Mandonius and Indibilis saw their chance, and rose against Rome.",
+     "start": 0.4,
+     "end": 6.14
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/03.wav",
+   "dur": 15.58,
+   "sentences": [
+    {
+     "text": "And in a Roman camp at a place called Sucro, about eight thousand soldiers had been waiting for months with nothing to do.",
+     "start": 0.54,
+     "end": 7.1
+    },
+    {
+     "text": "Their pay was in arrears.",
+     "start": 7.98,
+     "end": 9.38
+    },
+    {
+     "text": "Livy says the rumour was not the real cause of what followed.",
+     "start": 10.12,
+     "end": 12.68
+    },
+    {
+     "text": "Idleness and grievance were.",
+     "start": 13.42,
+     "end": 15.16
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/04.wav",
+   "dur": 13.01,
+   "sentences": [
+    {
+     "text": "The camp rose in mutiny.",
+     "start": 0.42,
+     "end": 1.68
+    },
+    {
+     "text": "Two common soldiers, Albius of Cales and Atrius of Umbria, became its leaders.",
+     "start": 2.44,
+     "end": 7.5
+    },
+    {
+     "text": "Then the mutineers marched to New Carthage, to demand the money they were owed.",
+     "start": 8.48,
+     "end": 12.54
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/05.wav",
+   "dur": 3.33,
+   "sentences": [
+    {
+     "text": "Scipio was alive.",
+     "start": 0.47,
+     "end": 1.31
+    },
+    {
+     "text": "And he was ready for them.",
+     "start": 2.05,
+     "end": 2.99
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/06.wav",
+   "dur": 15.23,
+   "sentences": [
+    {
+     "text": "He let it be known that the soldiers would be paid.",
+     "start": 0.34,
+     "end": 2.34
+    },
+    {
+     "text": "Then he gave secret orders.",
+     "start": 3.3,
+     "end": 4.38
+    },
+    {
+     "text": "The ringleaders, about thirty-five men according to Polybius, were invited by the officers to supper, a few at a time.",
+     "start": 5.22,
+     "end": 12.02
+    },
+    {
+     "text": "After supper, they were seized and bound.",
+     "start": 12.7,
+     "end": 14.82
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/07.wav",
+   "dur": 10.62,
+   "sentences": [
+    {
+     "text": "The next morning, the mutineers gathered in the town's assembly place, expecting their pay.",
+     "start": 0.41,
+     "end": 4.69
+    },
+    {
+     "text": "Around them, quietly, Scipio's loyal troops took up their positions, armed.",
+     "start": 5.55,
+     "end": 10.15
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/08.wav",
+   "dur": 6.37,
+   "sentences": [
+    {
+     "text": "Then Scipio appeared before them, in full health.",
+     "start": 0.47,
+     "end": 2.69
+    },
+    {
+     "text": "The soldiers who had believed him dead fell silent.",
+     "start": 3.57,
+     "end": 5.91
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/09.wav",
+   "dur": 7.1,
+   "sentences": [
+    {
+     "text": "He spoke to them of loyalty and betrayal.",
+     "start": 0.46,
+     "end": 2.08
+    },
+    {
+     "text": "He offered pardon to the many.",
+     "start": 3.02,
+     "end": 4.22
+    },
+    {
+     "text": "For the leaders, there would be none.",
+     "start": 4.92,
+     "end": 6.56
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/10.wav",
+   "dur": 13.67,
+   "sentences": [
+    {
+     "text": "At a signal, the loyal troops struck their swords against their shields.",
+     "start": 0.54,
+     "end": 3.84
+    },
+    {
+     "text": "The ringleaders were brought out, bound and stripped.",
+     "start": 4.68,
+     "end": 7.14
+    },
+    {
+     "text": "Livy writes that they were tied to the stake, scourged, and finally beheaded, before the whole army.",
+     "start": 8.06,
+     "end": 13.28
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/11.wav",
+   "dur": 6.335,
+   "sentences": [
+    {
+     "text": "Their bodies were dragged away.",
+     "start": 0.39,
+     "end": 1.69
+    },
+    {
+     "text": "The rest swore a new oath of obedience, and received their pay.",
+     "start": 2.47,
+     "end": 5.95
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_mutiny/12.wav",
+   "dur": 12.295,
+   "sentences": [
+    {
+     "text": "That too happened in New Carthage.",
+     "start": 0.385,
+     "end": 2.115
+    },
+    {
+     "text": "But here, one number matters.",
+     "start": 2.735,
+     "end": 4.475
+    },
+    {
+     "text": "Polybius counts about thirty-five ringleaders.",
+     "start": 5.575,
+     "end": 7.495
+    },
+    {
+     "text": "Under the amphitheatre, there are about three hundred and ninety skulls.",
+     "start": 8.595,
+     "end": 11.855
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "03_hannibal",
+ "title": "HANNIBAL'S CITY",
+ "paras": [
+  {
+   "wav": "build/narration/03_hannibal/00.wav",
+   "dur": 3.82,
+   "sentences": [
+    {
+     "text": "From New Carthage, Hannibal prepared the war his father had dreamed of.",
+     "start": 0,
+     "end": 3.56
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hannibal/01.wav",
+   "dur": 11.53,
+   "sentences": [
+    {
+     "text": "In two hundred and nineteen before Christ, he laid siege to Saguntum, a Spanish city allied to Rome.",
+     "start": 0.26,
+     "end": 5.58
+    },
+    {
+     "text": "The siege lasted about eight months.",
+     "start": 6.44,
+     "end": 7.94
+    },
+    {
+     "text": "When Saguntum fell, Rome declared war.",
+     "start": 8.76,
+     "end": 11.02
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hannibal/02.wav",
+   "dur": 10.09,
+   "sentences": [
+    {
+     "text": "In the spring of two hundred and eighteen, Hannibal set out from New Carthage with his army and his elephants.",
+     "start": 0.51,
+     "end": 5.15
+    },
+    {
+     "text": "He crossed the Ebro, the Pyrenees and the Alps, and came down into Italy.",
+     "start": 5.83,
+     "end": 9.75
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hannibal/03.wav",
+   "dur": 9.65,
+   "sentences": [
+    {
+     "text": "There, in three years, he destroyed three Roman armies.",
+     "start": 0.34,
+     "end": 3.64
+    },
+    {
+     "text": "At Cannae, in two hundred and sixteen, tens of thousands of Romans died in a single afternoon.",
+     "start": 4.46,
+     "end": 9.14
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hannibal/04.wav",
+   "dur": 10.73,
+   "sentences": [
+    {
+     "text": "But Hannibal had left his base behind him.",
+     "start": 0.51,
+     "end": 2.27
+    },
+    {
+     "text": "For the next nine years, New Carthage was the heart of Carthaginian Spain: its arsenal, its treasury, its port to Africa.",
+     "start": 2.97,
+     "end": 10.37
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hannibal/05.wav",
+   "dur": 12.16,
+   "sentences": [
+    {
+     "text": "And it held something else.",
+     "start": 0.36,
+     "end": 1.58
+    },
+    {
+     "text": "In the city were the hostages Carthage had taken from the peoples of Spain, the sons, daughters and wives of chiefs, kept there to make sure their tribes stayed loyal.",
+     "start": 2.3,
+     "end": 11.7
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hannibal/06.wav",
+   "dur": 10.48,
+   "sentences": [
+    {
+     "text": "Among them were the wife of a chief named Mandonius, and the daughters of his brother, Indibilis, rulers of the Ilergetes in the north-east.",
+     "start": 0.46,
+     "end": 7.66
+    },
+    {
+     "text": "Remember their names.",
+     "start": 8.94,
+     "end": 9.92
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_hannibal/07.wav",
+   "dur": 3.22,
+   "sentences": [
+    {
+     "text": "Whoever held New Carthage held the key to Spain.",
+     "start": 0.56,
+     "end": 3.0
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

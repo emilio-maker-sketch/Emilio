@@ -1,0 +1,241 @@
+{
+ "id": "12_skulls",
+ "title": "WHAT THE SKULLS SAY",
+ "paras": [
+  {
+   "wav": "build/narration/12_skulls/00.wav",
+   "dur": 3.1,
+   "sentences": [
+    {
+     "text": "Now the archaeologists are trying to read the evidence.",
+     "start": 0,
+     "end": 2.62
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/01.wav",
+   "dur": 9.82,
+   "sentences": [
+    {
+     "text": "First, the date.",
+     "start": 0.48,
+     "end": 1.4
+    },
+    {
+     "text": "The pottery in the deposit belongs to the late third and early second centuries before Christ: the time of Hannibal, and of Scipio.",
+     "start": 2.22,
+     "end": 9.26
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/02.wav",
+   "dur": 7.09,
+   "sentences": [
+    {
+     "text": "Among the bones lies a Carthaginian coin from the same years.",
+     "start": 0.56,
+     "end": 3.46
+    },
+    {
+     "text": "One report says it was found inside one of the skulls.",
+     "start": 4.32,
+     "end": 6.58
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/03.wav",
+   "dur": 11.75,
+   "sentences": [
+    {
+     "text": "One horse bone has been radiocarbon dated.",
+     "start": 0.51,
+     "end": 2.41
+    },
+    {
+     "text": "But the result is wide: a span of more than a century, beginning around the time of the conquest.",
+     "start": 3.13,
+     "end": 8.41
+    },
+    {
+     "text": "And it dates the horse, not the people.",
+     "start": 9.49,
+     "end": 11.33
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/04.wav",
+   "dur": 3.6,
+   "sentences": [
+    {
+     "text": "The human skulls themselves have not yet been dated.",
+     "start": 0.42,
+     "end": 3.14
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/05.wav",
+   "dur": 7.34,
+   "sentences": [
+    {
+     "text": "Second, the dead.",
+     "start": 0.46,
+     "end": 1.52
+    },
+    {
+     "text": "Most of those examined so far appear to be young adult men: the age of soldiers.",
+     "start": 2.32,
+     "end": 6.86
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/06.wav",
+   "dur": 14.1,
+   "sentences": [
+    {
+     "text": "And here is the detail that does not yet fit.",
+     "start": 0.48,
+     "end": 2.38
+    },
+    {
+     "text": "So far, the team has found no signs of injury on the skulls, and no evidence of beheading.",
+     "start": 3.14,
+     "end": 7.98
+    },
+    {
+     "text": "Not from a massacre.",
+     "start": 8.68,
+     "end": 9.44
+    },
+    {
+     "text": "Not from an execution.",
+     "start": 10.22,
+     "end": 11.0
+    },
+    {
+     "text": "Noguera has urged caution.",
+     "start": 11.0,
+     "end": 13.62
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/07.wav",
+   "dur": 9.41,
+   "sentences": [
+    {
+     "text": "The moment these people died, he points out, may not be the moment their skulls were placed in the hollow.",
+     "start": 0.48,
+     "end": 5.5
+    },
+    {
+     "text": "And the deposit may hold the remains of more than one event.",
+     "start": 6.4,
+     "end": 8.76
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/08.wav",
+   "dur": 14.48,
+   "sentences": [
+    {
+     "text": "Third, the horses.",
+     "start": 0.65,
+     "end": 1.83
+    },
+    {
+     "text": "Twenty-two of them.",
+     "start": 1.83,
+     "end": 3.59
+    },
+    {
+     "text": "Cavalry mounts killed in the fighting?",
+     "start": 4.29,
+     "end": 5.73
+    },
+    {
+     "text": "Animals cut down in the sack, as Polybius describes?",
+     "start": 7.01,
+     "end": 9.35
+    },
+    {
+     "text": "Or something else entirely?",
+     "start": 10.21,
+     "end": 11.29
+    },
+    {
+     "text": "For now, no one can say.",
+     "start": 11.95,
+     "end": 14.01
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/09.wav",
+   "dur": 2.25,
+   "sentences": [
+    {
+     "text": "So there are three possibilities.",
+     "start": 0.47,
+     "end": 1.63
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/10.wav",
+   "dur": 5.97,
+   "sentences": [
+    {
+     "text": "The dead of two hundred and nine before Christ, when the Romans were ordered to kill everyone they met.",
+     "start": 0.62,
+     "end": 5.48
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/11.wav",
+   "dur": 8.66,
+   "sentences": [
+    {
+     "text": "The ringleaders of the mutiny of two hundred and six, beheaded before the army, though the ancient count of leaders is far smaller than the count of skulls.",
+     "start": 0.49,
+     "end": 8.13
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/12.wav",
+   "dur": 3.47,
+   "sentences": [
+    {
+     "text": "Or the remains of several events, gathered together later.",
+     "start": 0.53,
+     "end": 3.47
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_skulls/13.wav",
+   "dur": 9.28,
+   "sentences": [
+    {
+     "text": "Noguera has called the mutiny idea \"certainly suggestive and more than plausible\".",
+     "start": 0,
+     "end": 5.3
+    },
+    {
+     "text": "But he has not chosen between them, and neither should we.",
+     "start": 6.38,
+     "end": 9.08
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

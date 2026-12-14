@@ -1,1 +1,274 @@
-{}
+{
+ "g_pit_close": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_dig": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_horse": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_layers": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_lab": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_lab2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_coin": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "invented coin design, not Carthaginian; use a real Barcid coin photo"
+ },
+ "g_city": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_hostages": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_elephants": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_wall": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "crop to the left towers; marks on the middle wall"
+ },
+ "g_pit": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "floating fires, unrealistic"
+ },
+ "g_palace": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "shows ruins and a modern town"
+ },
+ "g_mine": {
+  "status": "REJECTED",
+  "kind": "graphic",
+  "note": "chaotic, floating lamps"
+ },
+ "g_hasdrubal": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "figure holding a camera-like object"
+ },
+ "g_cannae": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_scipio": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_tablet": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_fishermen": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_fleet": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_camp": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_saguntum": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "medieval round towers"
+ },
+ "g_march": {
+  "status": "REJECTED",
+  "kind": "graphic",
+  "note": "round hoplite shields, wrong for Republican legion"
+ },
+ "g_speech": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_mago": {
+  "status": "VERIFIED",
+  "kind": "graphic"
+ },
+ "g_sally": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_shields": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_ebb": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_wade": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_empty_wall": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_ladders": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "crop to the ladder and wall; figures on top look Roman"
+ },
+ "g_prisoners": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_treasure": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_crown": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_gate": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "segmented plate shoulder armour, anachronistic"
+ },
+ "g_streets": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "pitched tiled roofs, cypress, looks modern"
+ },
+ "g_citadel": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "medieval castle"
+ },
+ "g_surrender": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "handshake, wrong mood and costume mix"
+ },
+ "g_wife": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "women smiling, woman not kneeling; wrong tone"
+ },
+ "g_captive": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_mutiny": {
+  "status": "VERIFIED",
+  "kind": "graphic"
+ },
+ "g_supper": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_carthage_burn": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_polybius": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "crop off the glass lantern at the right edge"
+ },
+ "g_arena": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "crop to the lower arena only; modern harbour at top left"
+ },
+ "g_assembly": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "segmented plate armour"
+ },
+ "g_stakes": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "dozens of figures on high poles; wrong and gruesome"
+ },
+ "g_zama": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_gate2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_streets2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_wife2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "c_wade": {
+  "status": "VERIFIED",
+  "kind": "clip",
+  "note": "frame strip checked; no morphing"
+ },
+ "c_pit": {
+  "status": "VERIFIED",
+  "kind": "clip",
+  "note": "frame strip checked; lamp sweep"
+ },
+ "g_walldef": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_recall": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_duskwall": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_mine2": {
+  "status": "VERIFIED",
+  "kind": "graphic"
+ },
+ "g_hasdrubal2": {
+  "status": "VERIFIED",
+  "kind": "reconstruction"
+ },
+ "g_fight": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "crop to the left half (defenders); Roman shields read rectangular"
+ },
+ "g_citadel2": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "crenellated medieval look, tiled roofs"
+ },
+ "g_assembly2": {
+  "status": "REJECTED",
+  "kind": "reconstruction",
+  "note": "segmented plate armour again"
+ },
+ "g_exec": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "bound group in a square, distant; no gore"
+ }
+}

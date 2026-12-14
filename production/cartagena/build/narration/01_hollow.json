@@ -1,0 +1,147 @@
+{
+ "id": "01_hollow",
+ "title": "THE HOLLOW UNDER THE SEATS",
+ "paras": [
+  {
+   "wav": "build/narration/01_hollow/00.wav",
+   "dur": 12.73,
+   "sentences": [
+    {
+     "text": "The amphitheatre of Cartagena was built by the Romans more than a century after the city became theirs.",
+     "start": 0,
+     "end": 4.28
+    },
+    {
+     "text": "For generations it held gladiators, wild beasts and roaring crowds.",
+     "start": 5.0,
+     "end": 8.94
+    },
+    {
+     "text": "Then it fell into ruin, and the city grew over it.",
+     "start": 9.98,
+     "end": 12.38
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_hollow/01.wav",
+   "dur": 9.58,
+   "sentences": [
+    {
+     "text": "In eighteen fifty-four, the people of Cartagena built a bullring on top of it, resting its foundations on the old Roman walls.",
+     "start": 0.35,
+     "end": 6.69
+    },
+    {
+     "text": "Bulls were fought there until nineteen eighty-six.",
+     "start": 7.49,
+     "end": 8.61
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_hollow/02.wav",
+   "dur": 8.14,
+   "sentences": [
+    {
+     "text": "Since two thousand and nine, archaeologists have been uncovering the Roman building piece by piece, while keeping the bullring standing above it.",
+     "start": 0.97,
+     "end": 7.79
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_hollow/03.wav",
+   "dur": 9.07,
+   "sentences": [
+    {
+     "text": "Year by year, the Roman building has come back into the light: its walls, its seating, and the pit beneath the arena floor where the shows were prepared.",
+     "start": 0.35,
+     "end": 8.57
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_hollow/04.wav",
+   "dur": 9.14,
+   "sentences": [
+    {
+     "text": "On the twenty-fourth of June, twenty twenty-six, in a sector of the seating the team calls Cuneus One, they found something no one had expected.",
+     "start": 0.5,
+     "end": 8.66
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_hollow/05.wav",
+   "dur": 3.36,
+   "sentences": [
+    {
+     "text": "A hollow a few metres across, filled with human skulls.",
+     "start": 0.48,
+     "end": 3.36
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_hollow/06.wav",
+   "dur": 10.2,
+   "sentences": [
+    {
+     "text": "The scientific director of the excavation, Jos\u00e9 Miguel Noguera of the University of Murcia, has called it a find without parallel anywhere in the Iberian Peninsula.",
+     "start": 0,
+     "end": 9.56
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_hollow/07.wav",
+   "dur": 13.16,
+   "sentences": [
+    {
+     "text": "The skulls are so fragile that each one is numbered and photographed before it is lifted.",
+     "start": 0.64,
+     "end": 4.82
+    },
+    {
+     "text": "Part of the deposit still runs under ancient walls that cannot yet be removed, so no one knows how many more lie out of reach.",
+     "start": 5.72,
+     "end": 12.6
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_hollow/08.wav",
+   "dur": 10.15,
+   "sentences": [
+    {
+     "text": "And these skulls were not put here by the people who built the amphitheatre.",
+     "start": 0.56,
+     "end": 3.62
+    },
+    {
+     "text": "The layers of earth above them, and the remains of an older wall, were already there when the arena was raised.",
+     "start": 3.62,
+     "end": 9.64
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_hollow/09.wav",
+   "dur": 9.75,
+   "sentences": [
+    {
+     "text": "Whatever happened here happened earlier.",
+     "start": 0.51,
+     "end": 2.35
+    },
+    {
+     "text": "And to understand what it might have been, we have to go back to the city that stood here before Rome, and to the day it fell.",
+     "start": 3.41,
+     "end": 9.51
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

@@ -1,0 +1,178 @@
+{
+ "id": "04_general",
+ "title": "THE YOUNG GENERAL",
+ "paras": [
+  {
+   "wav": "build/narration/04_general/00.wav",
+   "dur": 4.16,
+   "sentences": [
+    {
+     "text": "The man who would come for New Carthage had already survived the worst day in Roman history.",
+     "start": 0,
+     "end": 3.64
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_general/01.wav",
+   "dur": 5.99,
+   "sentences": [
+    {
+     "text": "Among the Romans who survived Cannae was a young officer named Publius Cornelius Scipio.",
+     "start": 0.52,
+     "end": 5.48
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_general/02.wav",
+   "dur": 7.48,
+   "sentences": [
+    {
+     "text": "Polybius says he had first fought at seventeen, beside his father, against Hannibal, and that he saved his father's life.",
+     "start": 0.51,
+     "end": 7.07
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_general/03.wav",
+   "dur": 8.61,
+   "sentences": [
+    {
+     "text": "Now his father and his uncle were commanding Rome's armies in Spain.",
+     "start": 0.41,
+     "end": 3.43
+    },
+    {
+     "text": "For years they held the Carthaginians there, so that no help could reach Hannibal in Italy.",
+     "start": 4.41,
+     "end": 8.35
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_general/04.wav",
+   "dur": 6.91,
+   "sentences": [
+    {
+     "text": "In two hundred and eleven, both brothers were killed, within days of each other, and their armies were broken.",
+     "start": 0.26,
+     "end": 6.42
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_general/05.wav",
+   "dur": 12.79,
+   "sentences": [
+    {
+     "text": "Rome needed a new commander in Spain.",
+     "start": 0.49,
+     "end": 2.21
+    },
+    {
+     "text": "It gave the command to the dead general's son, a young man who had never held high office.",
+     "start": 3.11,
+     "end": 7.59
+    },
+    {
+     "text": "Polybius says that when he took New Carthage, he was only twenty-seven years old.",
+     "start": 8.49,
+     "end": 12.39
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_general/06.wav",
+   "dur": 7.0,
+   "sentences": [
+    {
+     "text": "He arrived late in two hundred and ten.",
+     "start": 0.4,
+     "end": 1.4
+    },
+    {
+     "text": "He faced three Carthaginian armies, any one of which could match his own.",
+     "start": 2.88,
+     "end": 6.48
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_general/07.wav",
+   "dur": 3.8,
+   "sentences": [
+    {
+     "text": "Scipio did not march against the armies.",
+     "start": 0.52,
+     "end": 2.16
+    },
+    {
+     "text": "He studied the map.",
+     "start": 2.76,
+     "end": 3.42
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_general/08.wav",
+   "dur": 12.87,
+   "sentences": [
+    {
+     "text": "The three Carthaginian armies were far apart, and far from the coast.",
+     "start": 0.38,
+     "end": 3.82
+    },
+    {
+     "text": "Their great base, New Carthage, was guarded by a small garrison.",
+     "start": 4.64,
+     "end": 8.14
+    },
+    {
+     "text": "According to Polybius, it held only about a thousand trained soldiers.",
+     "start": 9.1,
+     "end": 12.36
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_general/09.wav",
+   "dur": 17.45,
+   "sentences": [
+    {
+     "text": "Inside the walls lay the enemy's money, his weapons, his naval stores and the hostages of Spain.",
+     "start": 0.51,
+     "end": 6.37
+    },
+    {
+     "text": "It was the only harbour on this coast fit for a fleet, and the shortest crossing to Africa.",
+     "start": 7.17,
+     "end": 11.45
+    },
+    {
+     "text": "If Scipio could take it before any army came to save it, he would take the war in Spain with it.",
+     "start": 12.47,
+     "end": 17.03
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_general/10.wav",
+   "dur": 7.02,
+   "sentences": [
+    {
+     "text": "He told almost no one.",
+     "start": 0.42,
+     "end": 1.52
+    },
+    {
+     "text": "Only his closest friend, Gaius Laelius, the commander of the fleet, knew the target.",
+     "start": 2.3,
+     "end": 6.74
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

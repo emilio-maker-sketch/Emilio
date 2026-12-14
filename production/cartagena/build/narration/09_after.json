@@ -1,0 +1,226 @@
+{
+ "id": "09_after",
+ "title": "AFTER THE FALL",
+ "paras": [
+  {
+   "wav": "build/narration/09_after/00.wav",
+   "dur": 2.63,
+   "sentences": [
+    {
+     "text": "The next morning, the survivors were brought before Scipio.",
+     "start": 0,
+     "end": 2.26
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/01.wav",
+   "dur": 8.66,
+   "sentences": [
+    {
+     "text": "Polybius says there were little less than ten thousand prisoners.",
+     "start": 0.37,
+     "end": 2.81
+    },
+    {
+     "text": "Scipio freed the citizens, with their wives and children, and let them go home.",
+     "start": 3.65,
+     "end": 8.17
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/02.wav",
+   "dur": 10.81,
+   "sentences": [
+    {
+     "text": "About two thousand craftsmen were made public slaves of Rome, promised their freedom if they worked well for the war.",
+     "start": 0.49,
+     "end": 6.87
+    },
+    {
+     "text": "The strongest of the rest were sent to row in the Roman ships.",
+     "start": 7.93,
+     "end": 10.33
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/03.wav",
+   "dur": 8.72,
+   "sentences": [
+    {
+     "text": "The treasure was immense: more than six hundred talents of silver, and the weapons, stores and ships of a whole Carthaginian province.",
+     "start": 0.48,
+     "end": 8.18
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/04.wav",
+   "dur": 7.36,
+   "sentences": [
+    {
+     "text": "Mago, two members of the Carthaginian council of elders and fifteen senators were sent to Rome as prisoners.",
+     "start": 0.54,
+     "end": 6.8
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/05.wav",
+   "dur": 4.98,
+   "sentences": [
+    {
+     "text": "Then Scipio turned to the hostages of Spain, more than three hundred of them.",
+     "start": 0.56,
+     "end": 4.52
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/06.wav",
+   "dur": 13.5,
+   "sentences": [
+    {
+     "text": "Among them was the wife of Mandonius, an elderly woman, with the daughters of Indibilis.",
+     "start": 0.46,
+     "end": 5.7
+    },
+    {
+     "text": "Polybius says she threw herself at Scipio's feet and begged him to treat the women better than the Carthaginians had.",
+     "start": 6.7,
+     "end": 13.08
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/07.wav",
+   "dur": 10.22,
+   "sentences": [
+    {
+     "text": "At first, Scipio thought she was asking for food.",
+     "start": 0.42,
+     "end": 3.02
+    },
+    {
+     "text": "Then he understood.",
+     "start": 3.76,
+     "end": 4.44
+    },
+    {
+     "text": "She was asking for their safety, their honour, in a city that had just been sacked.",
+     "start": 5.5,
+     "end": 9.68
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/08.wav",
+   "dur": 14.22,
+   "sentences": [
+    {
+     "text": "Scipio promised to protect them as if they were his own family, and placed them in the care of trusted men.",
+     "start": 0.54,
+     "end": 6.14
+    },
+    {
+     "text": "He would later send them home.",
+     "start": 6.98,
+     "end": 8.12
+    },
+    {
+     "text": "To the chiefs of Spain, it was a message: Rome could be a better master than Carthage.",
+     "start": 9.06,
+     "end": 13.86
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/09.wav",
+   "dur": 3.5,
+   "sentences": [
+    {
+     "text": "Then came the stories that would make Scipio famous.",
+     "start": 0.36,
+     "end": 2.94
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/10.wav",
+   "dur": 15.28,
+   "sentences": [
+    {
+     "text": "Two soldiers, a centurion and a marine, each claimed to have been first over the wall.",
+     "start": 0.56,
+     "end": 5.62
+    },
+    {
+     "text": "The quarrel grew so bitter that it threatened to split the army.",
+     "start": 6.5,
+     "end": 9.26
+    },
+    {
+     "text": "Scipio declared that both had reached the top at the same moment, and gave a golden crown to each.",
+     "start": 10.16,
+     "end": 14.86
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/11.wav",
+   "dur": 15.58,
+   "sentences": [
+    {
+     "text": "And when his officers brought him a beautiful young captive as a gift, Scipio refused her, and returned her to her family.",
+     "start": 0.42,
+     "end": 6.94
+    },
+    {
+     "text": "Livy adds that she was promised to a Celtiberian prince named Aluccius, who later came back with fourteen hundred horsemen to fight for Rome.",
+     "start": 7.82,
+     "end": 15.02
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/12.wav",
+   "dur": 7.46,
+   "sentences": [
+    {
+     "text": "These are the stories the Romans chose to remember.",
+     "start": 0.56,
+     "end": 2.78
+    },
+    {
+     "text": "Of the people who died in the streets, they wrote one sentence.",
+     "start": 3.9,
+     "end": 6.84
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_after/13.wav",
+   "dur": 10.6,
+   "sentences": [
+    {
+     "text": "New Carthage became Rome's great base in Spain.",
+     "start": 0.62,
+     "end": 2.94
+    },
+    {
+     "text": "Within a few years, the Carthaginians were driven out of the peninsula altogether.",
+     "start": 3.94,
+     "end": 10.58
+    },
+    {
+     "text": "But the city's violent years were not over.",
+     "start": 10.58,
+     "end": 10.58
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

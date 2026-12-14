@@ -1,0 +1,115 @@
+{
+ "id": "11_roman_city",
+ "title": "THE ROMAN CITY",
+ "paras": [
+  {
+   "wav": "build/narration/11_roman_city/00.wav",
+   "dur": 2.43,
+   "sentences": [
+    {
+     "text": "After the war, New Carthage stayed Roman.",
+     "start": 0,
+     "end": 2.1
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_roman_city/01.wav",
+   "dur": 7.13,
+   "sentences": [
+    {
+     "text": "Its silver mines made it rich.",
+     "start": 0.33,
+     "end": 1.79
+    },
+    {
+     "text": "Polybius, who visited Spain, described tens of thousands of people working in them.",
+     "start": 2.43,
+     "end": 6.79
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_roman_city/02.wav",
+   "dur": 6.88,
+   "sentences": [
+    {
+     "text": "In the time of Julius Caesar, it became a Roman colony, with a new name: Colonia Urbs Iulia Nova Carthago.",
+     "start": 0.34,
+     "end": 5.48
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_roman_city/03.wav",
+   "dur": 14.05,
+   "sentences": [
+    {
+     "text": "Under the emperor Augustus, the city built a great stone theatre on the hillside, for about six thousand spectators.",
+     "start": 1.4,
+     "end": 7.62
+    },
+    {
+     "text": "It was lost for almost two thousand years, until it was rediscovered in nineteen eighty-eight under the old town.",
+     "start": 7.62,
+     "end": 13.62
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_roman_city/04.wav",
+   "dur": 6.55,
+   "sentences": [
+    {
+     "text": "And on the slope of the Cerro de la Concepci\u00f3n, the highest of the five hills, the Romans built their amphitheatre.",
+     "start": 0.43,
+     "end": 6.31
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_roman_city/05.wav",
+   "dur": 9.65,
+   "sentences": [
+    {
+     "text": "They built it on ground that already had a past.",
+     "start": 0.24,
+     "end": 2.38
+    },
+    {
+     "text": "Beneath its seats lay layers of earth, an older wall, and a hollow full of skulls that no one living remembered.",
+     "start": 3.28,
+     "end": 9.28
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_roman_city/06.wav",
+   "dur": 8.69,
+   "sentences": [
+    {
+     "text": "Over the centuries, the Roman city shrank and decayed.",
+     "start": 0.37,
+     "end": 3.33
+    },
+    {
+     "text": "The amphitheatre was quarried, buried, and finally built over by the bullring.",
+     "start": 3.97,
+     "end": 8.03
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_roman_city/07.wav",
+   "dur": 4.54,
+   "sentences": [
+    {
+     "text": "For two thousand years, people walked above the hollow without knowing it was there.",
+     "start": 0.66,
+     "end": 4.34
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

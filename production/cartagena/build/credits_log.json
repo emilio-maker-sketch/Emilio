@@ -1,1 +1,29 @@
-{"budget": {"higgsfield": null, "vidiq": 0}, "note": "Budget not yet set by the owner (asked 14 Dec 2026). No spending until set.", "spend": []}
+{
+ "budget": {
+  "higgsfield": 80,
+  "vidiq": 0
+ },
+ "note": "Owner, 14 Dec 2026: 80 Higgsfield credits in total for this film, including the voice.",
+ "spend": [
+  {
+   "provider": "higgsfield",
+   "what": "Full narration, ElevenLabs Desmond, 14 chapters (20,236 characters)",
+   "credits": 60.7
+  },
+  {
+   "provider": "higgsfield",
+   "what": "51 Soul Cinema stills (48 + 3 replacements) at 0.12",
+   "credits": 6.12
+  },
+  {
+   "provider": "higgsfield",
+   "what": "2 Hailuo 2.3 clips, 6 s, 768p (lagoon crossing, skulls)",
+   "credits": 12
+  },
+  {
+   "provider": "higgsfield",
+   "what": "9 gap-filling Soul Cinema stills at 0.12",
+   "credits": 1.08
+  }
+ ]
+}

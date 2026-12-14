@@ -1,0 +1,242 @@
+[
+ {
+  "name": "g_pit",
+  "prompt": "Looking down into a torch-lit hollow in the earth beneath the curved stone seating of a ruined Roman amphitheatre, the hollow densely packed with hundreds of ancient human skulls, warm lamp light, deep shadows, present-day archaeological excavation, realistic documentary photograph, no text, no logos"
+ },
+ {
+  "name": "g_pit_close",
+  "prompt": "Close-up of many ancient human skulls lying packed together in dark earth, small numbered paper tags beside some, soft side light, present-day archaeological excavation, realistic documentary photograph, no text, no logos"
+ },
+ {
+  "name": "g_dig",
+  "prompt": "Archaeologists in white protective suits and masks kneeling in a trench beneath ruined curved Roman stone seating, photographing and measuring ancient skulls in the soil, work lamps, present-day archaeological excavation, realistic documentary photograph, no text, no logos"
+ },
+ {
+  "name": "g_horse",
+  "prompt": "An ancient horse skull lying in dark soil among human skulls, close-up, raking side light, present-day archaeological excavation, realistic documentary photograph, no text, no logos"
+ },
+ {
+  "name": "g_coin",
+  "prompt": "Macro close-up of a small corroded bronze ancient coin lying in soil beside the eye socket of an ancient human skull, shallow depth of field, present-day archaeological excavation, realistic documentary photograph, no text, no logos"
+ },
+ {
+  "name": "g_layers",
+  "prompt": "A vertical excavation section showing stratified layers of earth and the stone foundations of an ancient wall above a dark pit containing skulls, archaeologist's scale bar, present-day archaeological excavation, realistic documentary photograph, no text, no logos"
+ },
+ {
+  "name": "g_lab",
+  "prompt": "A scientist in a full white clean-room suit, mask and hood using a small drill on an ancient tooth inside a sterile ancient-DNA laboratory, blue-white light, realistic documentary photograph, no text"
+ },
+ {
+  "name": "g_lab2",
+  "prompt": "Sterile laboratory bench with small sample tubes, bone powder and an ancient human skull fragment under bright clean light, realistic documentary photograph, no text"
+ },
+ {
+  "name": "g_city",
+  "prompt": "Aerial view at golden hour of an ancient walled port city on a peninsula of five hills, a deep harbour with a small island at its mouth to the south, a wide shallow lagoon behind the city, Hellenistic-Punic city of flat-roofed whitewashed mudbrick and stone houses, no domes, no minarets, no gothic towers, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_palace",
+  "prompt": "An ancient Punic palace complex of stone and plaster on a hilltop above a harbour, columns with simple capitals, Hellenistic-Punic city of flat-roofed whitewashed mudbrick and stone houses, no domes, no minarets, no gothic towers, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_wall",
+  "prompt": "A massive ancient city wall of dressed stone and mud brick with square towers on a narrow neck of land, guards on top, Hellenistic-Punic city of flat-roofed whitewashed mudbrick and stone houses, no domes, no minarets, no gothic towers, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_mine",
+  "prompt": "Ancient silver mine gallery lit by small clay oil lamps, enslaved workers with picks and baskets, wooden props, dust, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_hasdrubal",
+  "prompt": "A Carthaginian general in bronze cuirass and cloak seen from behind on a hill looking over a natural harbour and coast, surveyors with him, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_hostages",
+  "prompt": "Young Iberian noblewomen and children, hostages, in a stone courtyard of an ancient Punic city under guard, Iberian dress with jewellery, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_elephants",
+  "prompt": "A Carthaginian army with African war elephants and cavalry leaving a coastal city at dawn, dust, banners, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_saguntum",
+  "prompt": "An ancient army besieging a walled Iberian hilltop town, siege towers and fires, dusk, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_cannae",
+  "prompt": "Aftermath of an ancient battle on a wide plain at dusk, fallen shields and spears, crows, distant figures, no gore, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_scipio",
+  "prompt": "Portrait of a young Roman officer in his mid-twenties, clean-shaven, bronze Montefortino helmet under his arm, mail shirt, red cloak, serious expression, lamp-lit tent, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_tablet",
+  "prompt": "A young Roman commander studying a wax tablet and a map painted on leather by oil lamp light in a tent at night, winter, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_fishermen",
+  "prompt": "Iberian fishermen in small wooden boats on a shallow lagoon at dusk, a Roman officer questioning them from the shore, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_march",
+  "prompt": "A long column of Roman Republican legionaries of 209 BC with bronze Montefortino helmets with horsehair crests, mail shirts, large curved oval shields, short swords; no segmented plate armour, no rectangular shields marching along a coastal road in spring, dust, mountains, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_fleet",
+  "prompt": "Ancient Roman oared warships with rams sailing along a rocky Mediterranean coast, square sails, morning, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_camp",
+  "prompt": "A Roman marching camp with leather tents and a ditch on high ground north of a walled ancient city at dusk, campfires, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_speech",
+  "prompt": "A young Roman general addressing his assembled legionaries from a raised platform at dawn, Roman Republican legionaries of 209 BC with bronze Montefortino helmets with horsehair crests, mail shirts, large curved oval shields, short swords; no segmented plate armour, no rectangular shields, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_mago",
+  "prompt": "A Carthaginian commander on a city wall handing out shields and spears to armed citizens, Punic and Iberian defenders with round shields, curved falcata swords, linen tunics, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_sally",
+  "prompt": "Armed citizens rushing out of a city gate to fight Roman soldiers on a narrow neck of land, dust and chaos, Punic and Iberian defenders with round shields, curved falcata swords, linen tunics, Roman Republican legionaries of 209 BC with bronze Montefortino helmets with horsehair crests, mail shirts, large curved oval shields, short swords; no segmented plate armour, no rectangular shields, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_ladders",
+  "prompt": "Roman soldiers climbing wooden siege ladders against a high stone city wall, a ladder snapping, defenders hurling stones and beams from above, Roman Republican legionaries of 209 BC with bronze Montefortino helmets with horsehair crests, mail shirts, large curved oval shields, short swords; no segmented plate armour, no rectangular shields, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_shields",
+  "prompt": "A young Roman general standing behind three soldiers holding large oval shields over him, watching an assault on a city wall, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_ebb",
+  "prompt": "A wide shallow lagoon at sunset with the water drawing back to expose mudflats, an ancient city wall on the far side, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_wade",
+  "prompt": "Five hundred Roman soldiers wading waist-deep through a shallow lagoon at dusk carrying wooden ladders on their shoulders toward a dark city wall, Roman Republican legionaries of 209 BC with bronze Montefortino helmets with horsehair crests, mail shirts, large curved oval shields, short swords; no segmented plate armour, no rectangular shields, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_empty_wall",
+  "prompt": "Roman soldiers climbing over an unguarded section of a city wall beside a lagoon at dusk, no defenders in sight, Roman Republican legionaries of 209 BC with bronze Montefortino helmets with horsehair crests, mail shirts, large curved oval shields, short swords; no segmented plate armour, no rectangular shields, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_gate",
+  "prompt": "A massive wooden city gate swung open from the inside as Roman legionaries pour through, torchlight, Roman Republican legionaries of 209 BC with bronze Montefortino helmets with horsehair crests, mail shirts, large curved oval shields, short swords; no segmented plate armour, no rectangular shields, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_streets",
+  "prompt": "Roman soldiers storming narrow streets of an ancient city at dusk, smoke and fires, frightened civilians fleeing in the distance, no gore, Hellenistic-Punic city of flat-roofed whitewashed mudbrick and stone houses, no domes, no minarets, no gothic towers, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_citadel",
+  "prompt": "A fortified citadel on a hilltop inside an ancient city under assault by Roman soldiers at night, torches, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_surrender",
+  "prompt": "A Carthaginian commander handing over his sword to Roman officers at the gate of a citadel, defeated soldiers behind him, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_prisoners",
+  "prompt": "Thousands of civilian prisoners, men women and children, gathered in an open square at morning before a Roman general on a platform, guarded by legionaries, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_treasure",
+  "prompt": "Piles of silver ingots, coins in amphorae, bundled spears and shields captured in an ancient storehouse, Roman clerks counting, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_wife",
+  "prompt": "An elderly Iberian noblewoman kneeling before a young Roman general, pleading, younger noblewomen behind her, stone courtyard, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_crown",
+  "prompt": "A Roman golden mural crown shaped like a ring of city battlements, resting on a wooden table in lamplight, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_captive",
+  "prompt": "A young Celtiberian woman being returned to her family and her betrothed by a Roman general, courtyard, gentle light, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_mutiny",
+  "prompt": "Angry Roman soldiers idle in a dusty military camp, arguing, gesturing, tents behind them, Roman Republican legionaries of 209 BC with bronze Montefortino helmets with horsehair crests, mail shirts, large curved oval shields, short swords; no segmented plate armour, no rectangular shields, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_supper",
+  "prompt": "Roman officers dining with a few common soldiers by oil lamp in a tent, guards waiting in the shadows by the entrance, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_assembly",
+  "prompt": "A Roman army assembly in the square of an ancient town surrounded by ranks of armed legionaries, tense atmosphere, morning, Roman Republican legionaries of 209 BC with bronze Montefortino helmets with horsehair crests, mail shirts, large curved oval shields, short swords; no segmented plate armour, no rectangular shields, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_stakes",
+  "prompt": "From behind a Roman army, rows of soldiers watching bound and stripped men tied to wooden stakes in an open square, distant, no blood, no gore, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_polybius",
+  "prompt": "An elderly Greek historian writing on a papyrus scroll with a reed pen by lamp light, scrolls on shelves, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_carthage_burn",
+  "prompt": "The great city of Carthage burning at night seen from a hill, Roman soldiers silhouetted in the foreground, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_arena",
+  "prompt": "A Roman amphitheatre of stone on a hillside above a harbour city in the first century, crowds in the seats, gladiators on sand, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_zama",
+  "prompt": "Battle of Zama: Roman legionaries opening lanes as African war elephants charge, dust, 202 BC, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_gate2",
+  "prompt": "Night: a heavy timber city gate in a mudbrick wall being pushed open from the inside by a few soldiers, outside a dense crowd of Roman Republican legionaries of 209 BC wearing bronze Montefortino helmets, mail shirts and carrying large curved oval shields; absolutely no segmented plate armour rushing in with torches, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_streets2",
+  "prompt": "Dusk in a narrow lane of an ancient North African style city with flat roofs and whitewashed mudbrick walls, smoke and burning doorways, Roman soldiers with oval shields running through, an overturned basket and a dropped amphora, no bodies, no gore, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_wife2",
+  "prompt": "An elderly Iberian noblewoman in a dark veil kneeling with clasped hands before a seated young Roman general, frightened young noblewomen standing behind her, serious solemn mood, stone courtyard after a sack, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_fight",
+  "prompt": "Close fighting on a narrow strip of land in front of a mudbrick city gate, Punic and Iberian defenders in linen tunics with round shields and curved swords clashing with Roman Republican legionaries of 209 BC wearing bronze Montefortino helmets, mail shirts and large curved oval shields; absolutely no segmented plate armour, no rectangular shields, dust, morning light, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_walldef",
+  "prompt": "On top of a mudbrick and stone city wall, Punic and Iberian defenders in linen tunics with round shields and curved swords hurling rocks and wooden beams down at attackers below, seen from behind the defenders, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_recall",
+  "prompt": "A Roman trumpeter raising a long straight bronze war trumpet to sound the recall, soldiers falling back from a city wall behind him, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_duskwall",
+  "prompt": "Tired Punic and Iberian defenders in linen tunics with round shields and curved swords resting on a city wall at dusk, looking out at a retreating enemy, a shallow lagoon glinting behind them, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_mine2",
+  "prompt": "Ancient silver mine: enslaved miners carrying baskets of ore out of a narrow rock tunnel into daylight, small clay oil lamps, hillside spoil heaps, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_citadel2",
+  "prompt": "Night assault on a fortified hilltop citadel of mudbrick and stone with square towers inside an ancient Punic city, Roman soldiers with torches climbing the slope, flat-roofed houses below, no medieval castle, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_hasdrubal2",
+  "prompt": "A Carthaginian general in a bronze cuirass and red cloak, seen from behind, standing on a rocky hill above a deep natural harbour with an island at its mouth, his officers beside him, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_assembly2",
+  "prompt": "A tense assembly of Roman soldiers in the square of an ancient town, ringed by ranks of Roman Republican legionaries of 209 BC wearing bronze Montefortino helmets, mail shirts and large curved oval shields; absolutely no segmented plate armour, no rectangular shields, a young general on a platform, morning, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ },
+ {
+  "name": "g_exec",
+  "prompt": "Seen from far behind ranks of Roman soldiers, a small group of bound men led into the centre of an open square, overcast morning, no blood, no gore, realistic cinematic documentary still, 3rd century BC, historically accurate, natural light, no text, no logos, no modern objects"
+ }
+]

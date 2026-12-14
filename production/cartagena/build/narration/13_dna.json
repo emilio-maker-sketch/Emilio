@@ -1,0 +1,237 @@
+{
+ "id": "13_dna",
+ "title": "WAITING FOR THE DNA",
+ "paras": [
+  {
+   "wav": "build/narration/13_dna/00.wav",
+   "dur": 2.4,
+   "sentences": [
+    {
+     "text": "The answers will come from the bones themselves.",
+     "start": 0,
+     "end": 1.78
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/01.wav",
+   "dur": 9.37,
+   "sentences": [
+    {
+     "text": "About twenty samples are on their way to the Max Planck Institute for Evolutionary Anthropology in Leipzig, in Germany.",
+     "start": 0.62,
+     "end": 6.4
+    },
+    {
+     "text": "There, a team will look for ancient DNA.",
+     "start": 7.26,
+     "end": 8.92
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/02.wav",
+   "dur": 20.88,
+   "sentences": [
+    {
+     "text": "It has been done before.",
+     "start": 0.45,
+     "end": 1.37
+    },
+    {
+     "text": "At Himera, in Sicily, scientists studied soldiers buried in mass graves after two battles, seventy years apart.",
+     "start": 2.17,
+     "end": 8.27
+    },
+    {
+     "text": "The teeth and DNA of the dead of the first battle showed that many had come from far away, probably hired soldiers.",
+     "start": 9.05,
+     "end": 14.55
+    },
+    {
+     "text": "The dead of the second battle were local men.",
+     "start": 15.35,
+     "end": 17.31
+    },
+    {
+     "text": "The bones matched what the ancient historians had written.",
+     "start": 17.31,
+     "end": 20.45
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/03.wav",
+   "dur": 3.65,
+   "sentences": [
+    {
+     "text": "In Cartagena, the same tests could tell a great deal.",
+     "start": 0.43,
+     "end": 3.19
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/04.wav",
+   "dur": 11.2,
+   "sentences": [
+    {
+     "text": "DNA can show whether the dead were related to each other, which would point to the families of a city rather than an army.",
+     "start": 0.46,
+     "end": 6.04
+    },
+    {
+     "text": "It can show where their ancestors came from: Italy, North Africa, or Spain.",
+     "start": 6.82,
+     "end": 11.2
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/05.wav",
+   "dur": 10.7,
+   "sentences": [
+    {
+     "text": "Radiocarbon dates on the human bones will show whether they died in the same years, or across a century.",
+     "start": 0,
+     "end": 6.12
+    },
+    {
+     "text": "And a closer study of each skull may still find wounds the first look missed.",
+     "start": 6.6,
+     "end": 10.4
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/06.wav",
+   "dur": 6.59,
+   "sentences": [
+    {
+     "text": "In January, the city plans to open a visitor building, so that people can watch the excavation as it continues.",
+     "start": 0.3,
+     "end": 6.1
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/07.wav",
+   "dur": 13.67,
+   "sentences": [
+    {
+     "text": "For two thousand years, the story of New Carthage was told by the winners.",
+     "start": 0.49,
+     "end": 4.01
+    },
+    {
+     "text": "Polybius gave us the lagoon, the dream of Neptune, the golden crowns and the young captive.",
+     "start": 4.87,
+     "end": 10.11
+    },
+    {
+     "text": "He gave us one sentence about the people in the streets.",
+     "start": 10.97,
+     "end": 13.27
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/08.wav",
+   "dur": 5.38,
+   "sentences": [
+    {
+     "text": "Now, under the seats of an amphitheatre, those people may finally speak for themselves.",
+     "start": 0.4,
+     "end": 5.04
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/09.wav",
+   "dur": 10.27,
+   "sentences": [
+    {
+     "text": "Whoever they were, they were young, there were hundreds of them, and someone gathered their heads into a hollow in the ground, beneath the city that Hannibal left and Scipio took.",
+     "start": 0.34,
+     "end": 9.84
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/10.wav",
+   "dur": 3.58,
+   "sentences": [
+    {
+     "text": "As for Scipio, New Carthage was only the beginning.",
+     "start": 0.43,
+     "end": 3.17
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/11.wav",
+   "dur": 17.74,
+   "sentences": [
+    {
+     "text": "Three years later, at Ilipa, he broke the last Carthaginian army in Spain.",
+     "start": 0.41,
+     "end": 4.63
+    },
+    {
+     "text": "In two hundred and four, he crossed to Africa.",
+     "start": 5.55,
+     "end": 7.87
+    },
+    {
+     "text": "And in two hundred and two before Christ, at Zama, he faced Hannibal himself, and defeated him.",
+     "start": 8.77,
+     "end": 14.49
+    },
+    {
+     "text": "Rome gave him a new name: Africanus.",
+     "start": 14.99,
+     "end": 16.61
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/12.wav",
+   "dur": 6.34,
+   "sentences": [
+    {
+     "text": "The road to Zama began at the walls of New Carthage, on the day the water went down in the lagoon.",
+     "start": 1.13,
+     "end": 6.01
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/13.wav",
+   "dur": 6.5,
+   "sentences": [
+    {
+     "text": "And somewhere on that road, perhaps, are the hundreds of young men whose skulls now lie beneath the seats of an amphitheatre.",
+     "start": 0.33,
+     "end": 5.81
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_dna/14.wav",
+   "dur": 6.53,
+   "sentences": [
+    {
+     "text": "We will know more soon.",
+     "start": 0.69,
+     "end": 1.63
+    },
+    {
+     "text": "For now, the buried army of Cartagena keeps its secret a little longer.",
+     "start": 2.33,
+     "end": 6.31
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

@@ -1,0 +1,142 @@
+{
+ "id": "08_custom",
+ "title": "THE ROMAN CUSTOM",
+ "paras": [
+  {
+   "wav": "build/narration/08_custom/00.wav",
+   "dur": 3.55,
+   "sentences": [
+    {
+     "text": "What happened next, Polybius describes without looking away.",
+     "start": 0,
+     "end": 3.12
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_custom/01.wav",
+   "dur": 12.0,
+   "sentences": [
+    {
+     "text": "When enough men were inside, Scipio sent most of them, as Polybius puts it, \"as is the Roman custom, against the inhabitants of the city with orders to kill all they encountered, sparing none\".",
+     "start": 0.43,
+     "end": 11.53
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_custom/02.wav",
+   "dur": 15.2,
+   "sentences": [
+    {
+     "text": "Polybius explains why.",
+     "start": 0.47,
+     "end": 1.61
+    },
+    {
+     "text": "\"They do this, I think, to inspire terror.\" In cities taken by the Romans, he writes, one may see not only the corpses of human beings, but \"dogs cut in half, and the dismembered limbs of other animals\".",
+     "start": 2.59,
+     "end": 14.75
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_custom/03.wav",
+   "dur": 4.59,
+   "sentences": [
+    {
+     "text": "In the hollow under the amphitheatre lie the skulls of twenty-two horses.",
+     "start": 0.45,
+     "end": 4.15
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_custom/04.wav",
+   "dur": 17.06,
+   "sentences": [
+    {
+     "text": "Polybius was not a Roman.",
+     "start": 0.44,
+     "end": 1.5
+    },
+    {
+     "text": "He was a Greek, brought to Rome as a hostage, who became the friend and adviser of the Scipio family.",
+     "start": 2.06,
+     "end": 7.36
+    },
+    {
+     "text": "Decades later, he would stand beside Scipio's adopted grandson and watch Carthage itself burn.",
+     "start": 8.24,
+     "end": 14.0
+    },
+    {
+     "text": "He knew what a Roman sack looked like.",
+     "start": 14.86,
+     "end": 16.7
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_custom/05.wav",
+   "dur": 6.95,
+   "sentences": [
+    {
+     "text": "The killing went on while Scipio himself led a thousand men against the citadel, where Mago still held out.",
+     "start": 0.36,
+     "end": 6.5
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_custom/06.wav",
+   "dur": 5.08,
+   "sentences": [
+    {
+     "text": "At last Mago sent a message begging for his life, and surrendered the citadel.",
+     "start": 0.45,
+     "end": 4.67
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_custom/07.wav",
+   "dur": 12.61,
+   "sentences": [
+    {
+     "text": "At the signal, the massacre ceased, and the looting began.",
+     "start": 0.41,
+     "end": 3.53
+    },
+    {
+     "text": "Livy, writing two centuries later, says the same: until the citadel was surrendered, the carnage went on everywhere throughout the city.",
+     "start": 4.51,
+     "end": 12.17
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_custom/08.wav",
+   "dur": 3.6,
+   "sentences": [
+    {
+     "text": "No ancient writer tells us how many people died that day.",
+     "start": 0.44,
+     "end": 3.3
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_custom/09.wav",
+   "dur": 9.52,
+   "sentences": [
+    {
+     "text": "But a crowded city had been stormed, and for hours the soldiers had been ordered to kill everyone they met: men, women, children, even the animals.",
+     "start": 0.3,
+     "end": 9.14
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

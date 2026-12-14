@@ -1,0 +1,120 @@
+{
+ "id": "07_lagoon",
+ "title": "THE LAGOON",
+ "paras": [
+  {
+   "wav": "build/narration/07_lagoon/00.wav",
+   "dur": 2.22,
+   "sentences": [
+    {
+     "text": "But Scipio was waiting for the evening.",
+     "start": 0,
+     "end": 1.78
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_lagoon/01.wav",
+   "dur": 6.1,
+   "sentences": [
+    {
+     "text": "As the hours passed, the water of the lagoon began to fall, just as the fishermen had said.",
+     "start": 0.44,
+     "end": 5.6
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_lagoon/02.wav",
+   "dur": 6.61,
+   "sentences": [
+    {
+     "text": "Scipio renewed the attack at the gate, with more men and more ladders, to draw every defender to that side.",
+     "start": 0.5,
+     "end": 6.24
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_lagoon/03.wav",
+   "dur": 4.42,
+   "sentences": [
+    {
+     "text": "And at the same moment, he sent five hundred men with ladders into the lagoon.",
+     "start": 0.37,
+     "end": 4.13
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_lagoon/04.wav",
+   "dur": 9.8,
+   "sentences": [
+    {
+     "text": "They waded through the shallow water, along a route the guides had shown them.",
+     "start": 0.29,
+     "end": 3.89
+    },
+    {
+     "text": "The soldiers, Polybius says, remembered the promise: Neptune was with them.",
+     "start": 3.89,
+     "end": 9.41
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_lagoon/05.wav",
+   "dur": 7.29,
+   "sentences": [
+    {
+     "text": "They reached the wall on the lagoon side without striking a blow.",
+     "start": 0.39,
+     "end": 3.23
+    },
+    {
+     "text": "No one was guarding it.",
+     "start": 3.95,
+     "end": 4.97
+    },
+    {
+     "text": "Every defender was at the gate.",
+     "start": 5.53,
+     "end": 6.79
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_lagoon/06.wav",
+   "dur": 9.02,
+   "sentences": [
+    {
+     "text": "The five hundred climbed the empty wall.",
+     "start": 0.5,
+     "end": 2.18
+    },
+    {
+     "text": "They ran along the top, and down into the city, and cut their way to the gate.",
+     "start": 2.92,
+     "end": 6.74
+    },
+    {
+     "text": "They opened it from the inside.",
+     "start": 7.52,
+     "end": 8.5
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_lagoon/07.wav",
+   "dur": 2.78,
+   "sentences": [
+    {
+     "text": "The Roman army poured into New Carthage.",
+     "start": 0.52,
+     "end": 2.66
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}
