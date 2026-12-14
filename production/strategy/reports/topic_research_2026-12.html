@@ -1,0 +1,269 @@
+<title>Next 30 documentary topics</title>
+<meta name="claude:search" content="A research report ranking thirty documentary topics for an ancient-history YouTube channel. It shows a ranked bar chart of weighted scores, a table of every idea with evidence and competition, ten developed video plans with titles and thumbnail ideas, a competitor review and final picks. Styled like a newspaper graphics desk report.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a strategy report for the channel owner
+   IDEA a newspaper graphics-desk research brief
+   PICTURE ranked bar chart of all 30 ideas, each bar split into its weighted parts
+   COLOUR pale pink ground, ink, teal leads, claret marks the top picks
+   TYPE Libre Franklin 800 + Libre Franklin
+   LAYOUT finding + key figures top, full-width ranked chart beneath; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#fff1ec,#1c1512);--card:light-dark(#fffaf7,#261d19);--ink:light-dark(#1a1817,#f2e9e4);--mute:light-dark(#5e5552,#b5a9a3);--rule:light-dark(#e6cfc6,#3d302a);--teal:light-dark(#0d7680,#3fb3bd);--claret:light-dark(#990f3d,#e0567f);--c3:light-dark(#7fb5ba,#2c6b70);--c4:light-dark(#c9a99c,#6d5248);--c5:light-dark(#e3cdc4,#4a3b34)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0 0 14px;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,32px);line-height:1.1;letter-spacing:-.015em;font-weight:800;margin:0 0 12px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px;font-weight:800}
+p{margin:0 0 12px;max-width:72ch}
+a{color:var(--teal)}
+.lede{font-size:18px;max-width:68ch}
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fg{border-top:3px solid var(--teal);padding-top:8px}
+.fg b{display:block;font-size:30px;font-weight:800;line-height:1.05;white-space:nowrap}
+.fg span{font-size:14px;color:var(--mute)}
+.chart{margin-top:22px;border-top:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:2.2em minmax(0,15em) minmax(0,1fr) 3.2em;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.row .n{color:var(--mute);font-variant-numeric:tabular-nums}
+.row .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row.pick .t{font-weight:600}
+.bar{display:flex;height:14px}
+.bar i{display:block;height:100%}
+.row .v{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:10px}
+.key i{display:inline-block;width:12px;height:12px;margin-right:5px;vertical-align:-1px}
+.note{font-size:14px;color:var(--mute)}
+.scroll{overflow-x:auto;border:1px solid var(--rule);background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:800;background:var(--card);white-space:nowrap}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:center}
+.alt{background:var(--card)}
+.ten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.idea{background:var(--card);border:1px solid var(--rule);padding:18px 20px}
+.idea h3 span{color:var(--claret)}
+.idea dl{margin:8px 0 0;display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:6px 12px;font-size:15px}
+.idea dt{font-weight:600;color:var(--mute)}
+.idea dd{margin:0}
+.idea ol,.idea ul{margin:0;padding-left:1.2em}
+.thumb{font-weight:800;color:var(--claret)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px}
+.pk{border-top:3px solid var(--claret);padding-top:10px}
+.pk b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.pk h3{margin-top:4px}
+ul.tight{margin:0 0 12px;padding-left:1.2em}
+ul.tight li{margin-bottom:6px}
+@media(max-width:900px){.top,.ten,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row{grid-template-columns:1.8em minmax(0,1fr) 2.8em}.row .bar{grid-column:2/4;grid-row:2}.idea dl{grid-template-columns:minmax(0,1fr)}.idea dt{margin-top:6px}table{font-size:13px}th,td{padding:6px 5px}}
+</style>
+
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Start with Cartagena's buried army and Tutankhamun's hidden rooms</h1>
+      <p class="lede">These are 30 documentary topics for Ancient World Files, ranked from YouTube data and archaeology news collected on 14 December 2026. The best openings pair a story in the news this month with an audience YouTube has already shown it has. Cartagena's 390 skulls, Tutankhamun's new scans and the Alexandria building claimed as Alexander's tomb lead the list.</p>
+    </div>
+    <div class="figs">
+      <div class="fg"><b>2,500</b><span>search results read (50 topics, this month and this year, sorted by views)</span></div>
+      <div class="fg"><b>580</b><span>channels measured for their usual views</span></div>
+      <div class="fg"><b>60</b><span>topics checked for competition</span></div>
+      <div class="fg"><b>168</b><span>subscribers on the channel today</span></div>
+    </div>
+  </div>
+  <div class="chart" id="chart" aria-label="Ranked weighted scores of 30 ideas"></div>
+  <div class="key"><span><i style="background:var(--teal)"></i>Viral 35%</span><span><i style="background:var(--claret)"></i>Trend momentum 25%</span><span><i style="background:var(--c3)"></i>CTR 20%</span><span><i style="background:var(--c4)"></i>Competition opportunity 10%</span><span><i style="background:var(--c5)"></i>Evergreen 10%</span></div>
+  <p class="note" style="margin-top:10px">Scores are my judgement, out of 10, based on the evidence in the table below. The weighted score uses the weights you set. Bold rows are the ten developed further down.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>How the research was done, and its limits</h2>
+  <div class="cols">
+    <div>
+      <ul class="tight">
+        <li><b>YouTube:</b> I read YouTube's public search pages for 50 niche topics, filtered to long videos from the last month and the last year and sorted by views. To find breakout videos, I divided each video's views by its channel's median views over its last 30 uploads. That gives a figure like "45×". This is the same idea as vidIQ's outlier score.</li>
+        <li><b>Competition:</b> for 60 candidate topics I recorded the most-viewed video of all time, the 5th most-viewed, the top video this year, and how many videos this year passed 100,000 views.</li>
+        <li><b>News:</b> I collected archaeology news from September to December 2026 (Archaeology Magazine, Live Science, HeritageDaily, Greek Reporter, Ahram, PNAS coverage, and Wikipedia's "2026 in archaeology").</li>
+      </ul>
+    </div>
+    <div>
+      <ul class="tight">
+        <li><b>Not available:</b>
+          <ul class="tight">
+            <li>vidIQ has 3 credits left and needs 5 per call, so there was no vidIQ keyword volume. It renews on 27 December.</li>
+            <li>The Composio wallet is empty, so there was no Google Trends, Reddit or TikTok data.</li>
+            <li>"Search potential" is therefore estimated from YouTube results, not measured search volume.</li>
+          </ul>
+        </li>
+        <li><b>Breakout caution:</b> a channel with a tiny median (under about 2,000 views) can show ratios in the hundreds from one lucky video. Many of those channels use misleading titles ("Scientists finally enter Noah's Ark"). I treat them as proof that a topic has demand, not as titles to copy.</li>
+        <li>Every view count below is as read on 14 December 2026.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>What the data says</h2>
+  <div class="cols">
+    <ul class="tight">
+      <li><b>New finds and "they found" titles break out hardest.</b>
+        <ul class="tight">
+          <li><a href="https://www.youtube.com/watch?v=HHoXmLpQiTs">"Archaeologists Found 41 Vikings – and Knew at Once: Something Is Wrong Here"</a>: 2.35M views, 45× its channel's median, uploaded this month.</li>
+          <li><a href="https://www.youtube.com/watch?v=NwKMMCP-iZ4">TBS's Tutankhamun hidden-chamber report</a>: 1.74M views, 97× its channel's median.</li>
+        </ul>
+      </li>
+      <li><b>DNA, scans and decoding are the strongest hooks for small channels.</b>
+        <ul class="tight">
+          <li><a href="https://www.youtube.com/watch?v=3eqRpzDBbxI">"Cleopatra's DNA Tells a Terrifying Story"</a>: 1.13M views on a channel whose median is about 1,000.</li>
+          <li><a href="https://www.youtube.com/watch?v=3fvUgjgq2rE">"They DNA Tested the Dead Sea Scrolls"</a>: 350k views.</li>
+          <li><a href="https://www.youtube.com/watch?v=D2WeK1eFc0Y">"A New Scan of Nefertiti's Bust"</a>: 309k views.</li>
+        </ul>
+      </li>
+      <li><b>Collapse and "erased" stories pull millions.</b>
+        <ul class="tight">
+          <li><a href="https://www.youtube.com/watch?v=2aS4-W6-07c">"How Did a 5000-Year-Old Superpower Suddenly Collapse"</a> (Harappan): 3.55M views.</li>
+          <li><a href="https://www.youtube.com/watch?v=-dDh1nL4P7Q">Nineveh "Erased From History"</a>: 552k views.</li>
+          <li>Big Think's "1177 BC": 2.0M views this year.</li>
+        </ul>
+      </li>
+    </ul>
+    <ul class="tight">
+      <li><b>Viewers are reacting against "AI slop", and the biggest channels are using that.</b>
+        <ul class="tight">
+          <li>Historically labels its videos "[No AI]"; <a href="https://www.youtube.com/watch?v=EHLI2WZUtXs">The ENTIRE History of ROME</a> has 11.5M views.</li>
+          <li>Nils History and Serious History do the same.</li>
+          <li>WIRED's <a href="https://www.youtube.com/watch?v=2-8DSSlZoHg">"Professor Fact Checks Ancient Greece Slop"</a> has 1.3M views.</li>
+          <li>For a channel that uses reconstructions, accuracy is a selling point. Real photos, real maps and real sources should be visible on screen.</li>
+        </ul>
+      </li>
+      <li><b>Your own channel:</b>
+        <ul class="tight">
+          <li>"Hidden or underground place" videos have done best: Malta Hypogeum 3.6k, Longyou caves 3.5k, Edinburgh vaults 1.1k.</li>
+          <li>Straight history films have mostly stayed under 600 views.</li>
+          <li>The best recent history upload was "China's Bronze Age Civilization No One Knew Existed" (822 views).</li>
+          <li>Lean into "hidden / found / beneath".</li>
+        </ul>
+      </li>
+      <li><b>Already covered:</b> Alexander's tomb, Pompeii, the Bronze Age collapse, Göbekli Tepe, Mohenjo-daro, Derinkuyu, Constantinople and Carthage. Ideas that touch these need a new angle, and the table says so where it applies.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>All 30 ideas, ranked</h2>
+  <p class="note">V = viral potential, S = search potential, C = CTR potential, E = evergreen potential, M = trend momentum, O = competition opportunity (10 means wide open). All scores are out of 10.</p>
+  <div class="scroll"><table id="tbl"><thead><tr><th>#</th><th>Title and topic</th><th>Why now</th><th>Evidence</th><th>Competition</th><th>V</th><th>S</th><th>C</th><th>E</th><th>M</th><th>O</th><th>Score</th><th>Difficulty</th><th>Length</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>The top 10, developed</h2>
+  <div class="ten" id="ten"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Competitors worth studying</h2>
+  <div class="scroll"><table><thead><tr><th>Channel</th><th>Video and result</th><th>What works</th><th>The gap for you</th></tr></thead><tbody>
+    <tr><td>Professor Momento</td><td><a href="https://www.youtube.com/watch?v=HHoXmLpQiTs">41 Vikings</a>: 2.35M views, 45× its median of 52k, this month</td><td>"Archaeologists found X, and knew at once something was wrong" makes a mystery out of a real find</td><td>Use the same hook on fresh 2026 finds (Cartagena, Ridgeway Hill), backed by real sources</td></tr>
+    <tr><td>Historically / Nils History / Serious History</td><td>Rome 11.5M; Babylon 2.6M and the Library of Alexandria 3.1M this year</td><td>Broad "entire history" and "weirder than you think" titles, with "No AI" in the title</td><td>Don't compete on broad overviews. Win on specific mysteries with on-screen evidence</td></tr>
+    <tr><td>History Unwalled</td><td>Cyrus 1.26M and Nineveh 552k, on a median of about 1.7k</td><td>Near Eastern empires told as one dramatic event</td><td>Babylon in 1587 BC, the Hittites and Nineveh are barely covered, with new 2026 science</td></tr>
+    <tr><td>Ancient Warfare History</td><td><a href="https://www.youtube.com/watch?v=qdpfrHfYwWk">Battle of Dara</a>: 1.05M views on a median of about 600</td><td>One battle, one clever trick, maps</td><td>You already have the animated maps that battle stories need</td></tr>
+    <tr><td>Zona Curiosa</td><td>Egypt daily-life videos of 0.7–1.06M each, on a median of 202k</td><td>Gross or intimate everyday details ("why they wore wigs")</td><td>The "what life was really like" angle is a strong secondary format</td></tr>
+    <tr><td>Sleepy Secrets of History</td><td>Derinkuyu 508k and 1177 BC 335k (2–2.5 h)</td><td>"History for sleep" at long runtimes</td><td>You already make sleep compilations. Repackage each new film as a sleep version</td></tr>
+    <tr><td>HISTORY / National Geographic</td><td>"Most Shocking Discoveries of 2026" 1.27M; Tut-era tomb 689k; Maya city 941k</td><td>Year-end roundups, and old TV shows re-uploaded as mega-episodes</td><td>A "discoveries of 2026" film in the last two weeks of December is still open for a small channel</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>Final recommendations</h2>
+  <div class="picks">
+    <div class="pk"><b>Publish immediately (in order)</b><h3>1. Cartagena's buried army · 2. Tutankhamun's hidden rooms · 3. Alexander's tomb found? · 4. Ridgeway Hill's beheaded Vikings · 5. The Inca children</h3><p>The first three are in the news right now, so speed matters more than length: 30 minutes is enough. The last two are proven formats that keep for months.</p></div>
+    <div class="pk"><b>Highest viral potential</b><h3>Tutankhamun's hidden rooms</h3><p>Two breakouts this month (97× and 493× their channels' usual views), fresh scan evidence from September 2026, and the biggest name in Egyptology. Be clear that the chambers are unconfirmed and that the 2018 radar study disagreed. That honesty is also your edge over the hype channels.</p></div>
+    <div class="pk"><b>Best low-competition opportunity</b><h3>Cartagena's buried army</h3><p>It was announced 3–9 December. The top YouTube video ever on a "Punic war mass grave" has 29k views. It links to your Carthage film and to Scipio, and the evidence is easy to show (skulls, the amphitheatre, maps of 209 BC).</p></div>
+    <div class="pk"><b>Best evergreen topic</b><h3>The first emperor's unopened tomb</h3><p>It is searched every year, nine videos passed 100k views this year, and the mystery cannot go out of date: the tomb is still sealed. It is crowded, so win with a precise, sourced film that sticks to what Sima Qian actually wrote and what the mercury studies actually measured.</p></div>
+    <div class="pk"><b>Best for a small channel to own</b><h3>The Purépecha, the empire the Aztecs never beat</h3><p>A 1.4k-median channel got 1.07M views with it. There are few English videos, and the story (Tzintzuntzan, the 1479 defeat of Axayácatl's army, metalworking) is vivid and true.</p></div>
+  </div>
+  <h3 style="margin-top:24px">Why these, and how to sequence them</h3>
+  <ul class="tight">
+    <li>With 168 subscribers, the channel's views come from search and suggested videos, not from subscribers. News topics get indexed early, and evergreen topics keep earning. Alternate one of each.</li>
+    <li>Use the "they found / beneath / hidden" wording that already works for this channel, but never promise a result the film doesn't deliver. Viewers punish that, and the "No AI" trend shows they're watching for it.</li>
+    <li>Keep films at 30–45 minutes until watch time is proven. Turn each finished film into a 2-hour sleep compilation, which costs nothing extra.</li>
+    <li>Top up vidIQ after 27 December and check keyword volume for the top five before scripting. These rankings would get sharper.</li>
+  </ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Sources</h2>
+  <p class="note" id="src"></p>
+</div></section>
+
+<script>
+{
+const D=[
+// title, topic, whyNow, evidence(html), competition, V,S,C,E,M,O, difficulty, length, pick, note
+["The Buried Army Beneath a Roman Arena: 390 Skulls from the Fall of New Carthage","About 390 skulls and 22 horse skulls found under Cartagena's Roman amphitheatre, possibly the men killed when Scipio stormed New Carthage in 209 BC","Announced 3–9 Dec 2026; dating and DNA still under way","<a href='https://archaeology.org/news/2026/12/07/archaeologists-may-have-identified-mass-grave-dating-to-the-second-punic-war/'>Archaeology</a>, <a href='https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars'>Live Science</a>","Almost none: top 'punic war mass grave' video ever has 29k views",8,5,9,6,9,9,"Medium","30–45",1,"Link to the Punic War is provisional: say so"],
+["Tutankhamun's Tomb Has Hidden Rooms? What the New Scans Found","The 2026 radar and microgravity study, Reeves' Nefertiti theory, the 2018 study that said no","September 2026 study (Eldamaty et al.); breakouts this month","<a href='https://www.youtube.com/watch?v=NwKMMCP-iZ4'>TBS 1.74M (97×)</a>, <a href='https://www.youtube.com/watch?v=o58yIORqp_8'>309k (493×)</a>, <a href='https://www.heritagedaily.com/2026/09/new-evidence-points-to-possible-hidden-chambers-beyond-tutankhamuns-tomb/159329'>HeritageDaily</a>","Crowded: 14 videos passed 100k this year; NatGeo 4.8M",9,9,9,8,8,4,"Low","30–45",1,"Unconfirmed: present both sides"],
+["They May Have Found Alexander the Great's Tomb","The 41 × 37 m building at Shallalat Gardens, Alexandria, claimed as part of the Sema","Egyptian ministry announcement 24 Nov 2026; press 2–5 Dec","<a href='https://greekreporter.com/2026/12/03/alexander-the-great-tomb-greek-archaeologist-alexandria/'>Greek Reporter</a>, <a href='https://english.ahram.org.eg/News/584985.aspx'>Ahram</a>, <a href='https://www.youtube.com/watch?v=PM0MOqX-tmc'>Kingsmap Alexander 1.63M this month</a>","Alexander is crowded; this news angle is not yet covered",8,8,9,6,9,5,"Low (reuse your Sema film's assets)","30",1,"Your 'Lost Tomb of Alexander' exists: make this the news follow-up and link the two"],
+["500 Years Frozen: The Inca Children of Llullaillaco","Three children found on a 6,700 m summit in 1999: the capacocha ritual, the science of the mummies, the debate over displaying them","Proven demand this year (TV re-uploads breaking out)","<a href='https://www.youtube.com/watch?v=iHoSH8WJ0pw'>Naked Science 18.2M</a>, <a href='https://www.youtube.com/watch?v=aWao35yct-g'>Journal 6.9M</a>","Few recent original films; the hits are old TV documentaries",9,7,9,9,6,5,"Medium","45",1,"Treat the children with dignity; no gore"],
+["The Tomb No One Dares to Open: China's First Emperor","Qin Shi Huang's mound, Sima Qian's rivers of mercury, the soil mercury surveys, why China won't excavate","Steady demand all year","Nine videos ≥100k this year; Terracotta Army scan video 2.7M","Crowded",9,8,9,9,6,4,"Medium","45–60",1,""],
+["50 Vikings, 50 Heads: The Mass Grave at Ridgeway Hill","About 50 young Scandinavian men, beheaded c. 970–1025 AD and found in Dorset in 2009; plus the 2026 Wandlebury 'execution pit'","The '41 Vikings' breakout this month shows this exact hook working","<a href='https://www.youtube.com/watch?v=HHoXmLpQiTs'>2.35M (45×)</a>, <a href='https://archaeology.org/news/2026/02/05/1100-year-old-burial-pit-unearthed-in-cambridgeshire/'>Wandlebury pit</a>","Moderate: top 'viking mass grave' video 1.38M",8,6,9,8,6,7,"Medium","30–45",1,""],
+["Was Sodom Destroyed by a Blast from the Sky?","Tall el-Hammam, the 2021 'cosmic airburst' paper, the criticism and corrections that followed","Biblical archaeology is a large, steady audience","Top video this year 529k; 7 videos ≥100k this year","Moderate",9,7,9,8,5,6,"Medium","45",1,"Contested science: present the critics fully"],
+["The Real Face of Cleopatra: What the Evidence Shows","Coins, the Berlin bust, the Ephesus skull (identified as a boy in 2025) and why no Cleopatra DNA exists","Several small channels broke out with misleading 'Cleopatra DNA' titles this year","<a href='https://www.youtube.com/watch?v=3eqRpzDBbxI'>1.13M on a ~1k median</a>, <a href='https://www.youtube.com/watch?v=Je7T9I7cnn4'>300k</a>","Moderate; most videos are inaccurate",8,9,8,9,7,5,"Low","45",1,"Your edge: correct the myths with sources"],
+["The City of Skulls: China's 4,000-Year-Old Lost Pyramid City","Shimao: the stepped pyramid, the skulls beneath the east gate, the July 2026 DNA study of its rulers","2026 DNA study; your China video is your best recent history film","<a href='https://www.sciencedaily.com/releases/2026/07/260721000828.htm'>ScienceDaily</a>; 'Discoveries in China' 1.27M this year","Low: top 'Shimao' videos are short news clips",8,4,8,8,6,8,"Medium","45",1,""],
+["The AI That Re-Dated the Dead Sea Scrolls","Qumran, the Enoch dating model (2025), what really changed and what didn't","Two small channels broke out this year (350k, 329k)","<a href='https://www.youtube.com/watch?v=3ny_rxpwPpQ'>329k (365×)</a>, <a href='https://www.youtube.com/watch?v=3fvUgjgq2rE'>350k</a>","Crowded (15 ≥100k this year)",8,8,8,8,7,5,"Low","45",1,""],
+["The World's Oldest Shipwreck","The 4,400–4,700-year-old wreck off Kekova, Turkey: its jars, anchors and the Early Bronze Age sea trade","Announced 14–15 Oct 2026","<a href='https://archaeology.org/news/2026/10/15/worlds-oldest-shipwreck-discovered-in-the-mediterranean/'>Archaeology</a>, <a href='https://www.guinnessworldrecords.com/news/2026/11/how-the-salvaged-cargo-of-worlds-oldest-shipwreck-helped-reveal-its-secrets'>Guinness</a>","No dedicated YouTube film found",7,6,8,7,7,8,"Medium","30",0,"'Oldest' is not yet settled"],
+["The Roman Object No One Can Explain","The Roman dodecahedron: over 100 found, dozens of theories, the evidence for each","Steady breakouts","<a href='https://www.youtube.com/watch?v=i6zc5QDeqn4'>186k (245×)</a>; Ambrose 449k this year","Moderate",8,7,9,9,5,5,"Low","30",0,""],
+["The Empire the Aztecs Could Never Conquer","The Purépecha of Tzintzuntzan, the 1479 war, metal and the Spanish arrival","Breakout this year","<a href='https://www.youtube.com/watch?v=GaHEgBfhmN4'>1.07M on a ~1.4k median</a>","Low",7,4,8,8,6,9,"Medium","45",0,""],
+["Genghis Khan's Lost Tomb","The legends, the surveys, and the December 2026 birch-bark manuscript with a saying attributed to him","Mongolia find in December 2026","1.45M this year; 15 videos ≥100k","Crowded",8,8,8,9,6,4,"Medium","45",0,""],
+["Reading the Library That Vesuvius Burned","The Villa of the Papyri, the 2026 first full read of PHerc. 1667, Philodemus","First full scroll read, June 2026","<a href='https://archaeology.org/news/2026/06/29/entire-carbonized-herculaneum-scroll-virtually-unwrapped/'>Archaeology</a>; Sideprojects 972k","Moderate",7,6,8,8,6,7,"Medium","45",0,"New angle on your Pompeii audience"],
+["Easter Island: The Collapse That Never Happened","How new studies overturned the 'ecocide' story","Recent studies","Top 1.04M this year; 3 ≥100k","Moderate",8,7,8,9,5,5,"Medium","45",0,""],
+["The Day Babylon Fell: 1587 BC","The Hittite raid of Mursili I, re-dated with tree rings and ice cores","PNAS study, Nov 2026","<a href='https://archaeology.org/news/2026/11/17/mesopotamian-chronology-refined-with-tree-rings-and-ice-cores/'>Archaeology</a>; top YouTube result this year only 20k","Low",6,6,7,8,7,8,"Medium","45",0,""],
+["The Hittites, in Their Own Words","184 tablets from Šamuḫa: a dying princess, an epidemic, generals begging for help","Archive announced Oct 2026","<a href='https://www.heritagedaily.com/2026/10/184-cuneiform-tablets-discovered-in-hittite-royal-archive/159533'>HeritageDaily</a>; 1177 BC 2.0M this year","Low",6,4,7,7,7,9,"Medium","45",0,"Could combine with Babylon 1587 BC"],
+["Nineveh: The Largest City on Earth, Erased","Sennacherib's palace, the 612 BC sack, the 2026 Shamash Gate stele","Breakouts this year","<a href='https://www.youtube.com/watch?v=-dDh1nL4P7Q'>552k (325×)</a>, <a href='https://www.youtube.com/watch?v=aFmpmbkVXYQ'>321k (929×)</a>","Moderate",7,7,7,8,6,7,"Medium","45",0,""],
+["The Trench That Broke Persia: Battle of Dara, 530 AD","Belisarius's ditch trap explained with animated maps","Breakout this year","<a href='https://www.youtube.com/watch?v=qdpfrHfYwWk'>1.05M on a ~600 median</a>","Moderate",7,6,7,9,6,6,"Medium","30",0,""],
+["What Really Destroyed the Library of Alexandria","Caesar's fire, Aurelian, the Serapeum, the myth of one burning","Evergreen","Nils History 3.1M this year","Crowded",8,9,8,9,5,3,"Low","45",0,""],
+["The Black Pharaohs Who Conquered Egypt","Kush, Piye's conquest, the pyramids of Nubia","Evergreen","PBS 3.37M this year","Moderate",7,7,7,9,6,6,"Medium","45–60",0,""],
+["The Massacre of Gomolava","A 2,800-year-old grave of 77 people, mostly women and children (Nature Human Behaviour, 2026)","Published Feb 2026","<a href='https://arkeonews.net/serbia-mass-grave-shock-2800-year-old-burial-reveals-targeted-killing-of-women-and-children/'>Arkeonews</a>; no YouTube film found","Open",7,3,8,6,5,9,"Medium","30",0,"Handle with care"],
+["How Cyrus Took Babylon Without a Battle","539 BC, the Cyrus Cylinder, Herodotus vs the Nabonidus Chronicle","Breakout this year","<a href='https://www.youtube.com/watch?v=upygWhAnjJQ'>1.26M (739×)</a>","Moderate",7,7,7,9,6,5,"Medium","45",0,""],
+["The First Pandemic: The Plague of Justinian","Yersinia pestis in 541, its DNA confirmation, Procopius","Evergreen","7 ≥100k this year","Moderate",7,7,7,9,5,6,"Medium","45",0,""],
+["The Etruscans: The People Rome Erased","Origins, language, tombs, absorption by Rome","Evergreen","Tempora 464k this year","Moderate",7,6,7,9,5,6,"Medium","45",0,""],
+["Why the Indus Cities Were Abandoned","The failing monsoon and the Oct 2026 Mohenjo-daro inequality study","Breakout this year","<a href='https://www.youtube.com/watch?v=2aS4-W6-07c'>3.55M (2,151×)</a>","Crowded; you already have a Mohenjo-daro film",7,7,7,8,6,4,"Medium","45",0,"Needs a clearly new angle"],
+["The Lighthouse of Alexandria","How it worked, how it fell, the 2026 engraved image","Evergreen","1.5M this year (mostly Alexander videos)","Moderate",7,7,7,8,5,5,"Medium","30",0,""],
+["The Lost Alexandria on the Tigris","Charax Spasinou, founded by Alexander, rediscovered by satellite in 2026","Feb 2026 news","<a href='https://arkeonews.net/archaeologists-rediscover-alexandria-on-the-tigris-a-lost-city-founded-by-alexander-the-great/'>Arkeonews</a>","Open",6,4,7,7,5,9,"Medium","30",0,""],
+["Did Nero Really Burn Rome?","AD 64, Tacitus, the Golden House","Evergreen","15 ≥100k this year","Very crowded",7,9,7,9,4,3,"Low","45",0,""]
+];
+const sc=r=>.35*r[5]+.25*r[9]+.20*r[7]+.10*r[10]+.10*r[8];
+D.forEach(r=>r.s=Math.round(sc(r)*100)/100);D.sort((a,b)=>b.s-a.s);
+const seg=(r)=>[[.35*r[5],'teal'],[.25*r[9],'claret'],[.20*r[7],'c3'],[.10*r[10],'c4'],[.10*r[8],'c5']].map(([w,c])=>`<i style="width:${w*10}%;background:var(--${c})"></i>`).join('');
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+document.getElementById('chart').innerHTML=D.map((r,i)=>`<div class="row${r[13]?' pick':''}"><span class="n">${i+1}</span><span class="t" title="${esc(r[0])}">${esc(r[0])}</span><span class="bar">${seg(r)}</span><span class="v">${r.s.toFixed(2)}</span></div>`).join('');
+document.querySelector('#tbl tbody').innerHTML=D.map((r,i)=>`<tr><td class="num">${i+1}</td><td><b>${esc(r[0])}</b><br>${esc(r[1])}${r[14]?`<br><i>${esc(r[14])}</i>`:''}</td><td>${esc(r[2])}</td><td>${r[3]}</td><td>${esc(r[4])}</td>${[5,6,7,8,9,10].map(k=>`<td class="num">${r[k]}</td>`).join('')}<td class="num"><b>${r.s.toFixed(2)}</b></td><td>${esc(r[11])}</td><td class="num">${esc(r[12])}</td></tr>`).join('');
+const T=[
+{t:"Cartagena's buried army",alts:["The Buried Army Beneath a Roman Arena","390 Skulls Under a Roman Amphitheatre — Who Were They?","They Dug Under a Roman Arena and Found an Army"],best:"390 Skulls Under a Roman Amphitheatre — Who Were They?",why:"The number creates the shock, the question creates the curiosity, and it is honest while the dating is unconfirmed.",thumb:"A torch-lit trench packed with skulls, the arena's curved seating above, a Roman legionary silhouette on the rim",txt:"390 SKULLS",q:"Who were the 390 men buried beneath the arena, and did Scipio kill them in 209 BC?",st:["Cold open: the dig in 2026, the first skulls","New Carthage, Hannibal's family capital (map)","209 BC: Scipio's surprise attack across the lagoon","Polybius on the slaughter after the fall","The amphitheatre built on top, two centuries later","The evidence: pottery, a coin, carbon dates, ages","What would prove or disprove it: DNA and isotopes","What it means for the Punic Wars"],k:["The first skull count on screen","The lagoon crossing at low tide (animated map)","Polybius' line on Roman sack custom","The horse skulls: cavalry?","The open question: Punic defenders, or someone else?"],click:"A huge, concrete number in a place nobody expects bodies.",end:"The identity is withheld until the evidence chapter, and the DNA verdict is still pending."},
+{t:"Tutankhamun's hidden rooms",alts:["Tutankhamun's Tomb Has Hidden Rooms? What the New Scans Found","Is Nefertiti Behind Tutankhamun's Wall?","The Wall in Tutankhamun's Tomb That Egypt Won't Open"],best:"Is Nefertiti Behind Tutankhamun's Wall?",why:"Two famous names and one wall: a yes or no question the film can answer honestly with \"not yet\".",thumb:"The painted north wall of the burial chamber, half cut away to show a dark corridor and a faint gold mask beyond",txt:"BEHIND THE WALL",q:"Is Tutankhamun's small tomb the outer part of a bigger one, and whose?",st:["Cold open: 1922 and the small, rushed tomb","Reeves' 2015 theory: the lines in the plaster","2015–2018: three radar surveys, three answers","The 2026 radar, gravity and resistivity study","Nefertiti: why her burial is missing","The case against","What it would take to know"],k:["High-resolution scan lines on the north wall","The 2018 'no hidden chamber' verdict","The 2026 microgravity map","Nefertiti's disappearance from the record","What Egypt has said about drilling"],click:"The most famous tomb, a hidden door, the most famous queen.",end:"Each survey reverses the last; the newest one is saved for late in the film."},
+{t:"Alexander's tomb found?",alts:["They May Have Found Alexander the Great's Tomb","The 2,200-Year-Old Building That Could Be Alexander's Tomb","Alexander the Great's Tomb: The New Discovery in Alexandria"],best:"They May Have Found Alexander the Great's Tomb",why:"Plain, searchable and honest (\"may\"), and it fits the news cycle.",thumb:"Aerial excavation of large limestone foundations in Alexandria with a translucent golden sarcophagus outline floating above",txt:"FOUND?",q:"Is the Shallalat building the Sema, and if so, where is Alexander?",st:["Cold open: 323 BC, a body that never decayed","The Sema: Ptolemy IV's tomb in the city centre","Visitors: Caesar, Augustus, Caracalla","Vanishing in late antiquity","2007–2026 at Shallalat: the 41-metre building","The case for, the case against","If it is the Sema, where is the body?"],k:["The 41.05 × 37.42 m outline drawn on the map","Zenobius' sentence about Ptolemy IV","Augustus breaking the nose of the mummy","The committee's cautious ruling","Erskine's point: the building may not be the chamber"],click:"The most-searched lost tomb, with real news behind it.",end:"The final chapter answers 'what next' with the excavation plan."},
+{t:"The Inca children",alts:["500 Years Frozen: The Inca Children of Llullaillaco","The Children on the Mountain","The Inca Children Found on a 6,700 m Volcano"],best:"500 Years Frozen: The Children on the Mountain",why:"Proven framing, with the human side first rather than horror.",thumb:"Snowy summit of Llullaillaco at dusk, a small stone platform and a feathered headdress on the snow",txt:"500 YEARS FROZEN",q:"Why did the Inca send children to die on a volcano, and what did science learn from them?",st:["Cold open: 1999, the summit platform","The Inca world and capacocha","The year-long journey to Cuzco and back","The ascent to 6,739 m","What the hair and scans revealed","Debate: science, display and the descendants"],k:["The hair isotope timeline of the last year","The lightning-struck girl","How the cold preserved them","The museum's rotation rule","What the Inca believed they were doing"],click:"An unforgettable image and a proven audience of millions.",end:"The science chapter keeps revealing new details, month by month, from their hair."},
+{t:"The first emperor's tomb",alts:["The Tomb No One Dares to Open","Rivers of Mercury: China's Sealed Tomb","Why China Won't Open the First Emperor's Tomb"],best:"Why China Won't Open the First Emperor's Tomb",why:"A clear question with a real, layered answer (preservation, mercury, politics).",thumb:"The tree-covered mound in mist, a cross-section beneath showing a silver mercury river glowing in the dark",txt:"NEVER OPENED",q:"What did Sima Qian say is inside, and how much of it is real?",st:["Cold open: 1974, farmers digging a well","Qin Shi Huang unifies China","Sima Qian's description","The Terracotta Army: what has been found","Mercury in the soil: the measurements","Why not dig? The lessons of past excavations","What remote sensing can do"],k:["The well that found the army","Crossbows rigged to fire","The mercury readings","Colours fading in minutes on dug-up warriors","The emperor's search for immortality"],click:"A sealed tomb with legendary traps.",end:"The 'why not open it' answer is built up step by step."},
+{t:"Ridgeway Hill Vikings",alts:["50 Vikings, 50 Heads","Archaeologists Found 50 Beheaded Vikings — and Something Was Wrong","The Viking Execution Pit Beneath an English Road"],best:"Archaeologists Found 50 Beheaded Vikings — and Something Was Wrong",why:"Matches the format breaking out this month, and the 'something wrong' (the heads piled apart from the bodies) is real.",thumb:"A chalk pit with a pile of skulls on one side and bodies on the other, a road-building digger at the top",txt:"50 HEADS",q:"Who executed about fifty young Scandinavian men on a Dorset hill around AD 1000, and why?",st:["Cold open: 2009, building a relief road","The pit: heads to one side","Isotopes: men from Scandinavia","England around 1000: raids and the Danegeld","The St Brice's Day order of 1002","The 2026 Wandlebury pit: a pattern?","Who did it: theories"],k:["Many cuts per neck","The heads counted against the bodies","Isotope maps to Scandinavia","St Brice's Day 1002","The 'giant' in the 2026 pit"],click:"Severed heads, Vikings, and a mystery.",end:"Who did it remains a contest between theories until the last chapter."},
+{t:"Sodom and the blast from the sky",alts:["Was Sodom Destroyed by a Blast from the Sky?","The City That Burned Like Sodom","A Bronze Age City Destroyed in Seconds?"],best:"Was Sodom Destroyed by a Blast from the Sky?",why:"Bible plus science is a huge audience, and the question mark keeps it honest.",thumb:"A Bronze Age mudbrick city on a plain with a white flash above and the Dead Sea in the background",txt:"FIRE FROM THE SKY?",q:"Did a cosmic airburst destroy Tall el-Hammam around 1650 BC, and is it Sodom?",st:["Cold open: Genesis 19","Tall el-Hammam: the city","The 2021 airburst paper","Melted pottery and shocked quartz","The critics and the corrections","Sodom? What the identification rests on","What we can say"],k:["The melted pottery under a microscope","Tunguska as a comparison","The criticism","The salt layer","The final verdict on both questions"],click:"Faith, catastrophe and science in one title.",end:"Both questions (airburst? Sodom?) are answered separately at the end."},
+{t:"The real face of Cleopatra",alts:["The Real Face of Cleopatra","What Did Cleopatra Really Look Like?","Cleopatra's DNA Doesn't Exist — Here's What We Do Know"],best:"What Did Cleopatra Really Look Like?",why:"The highest-volume Cleopatra question, answered with evidence.",thumb:"Cleopatra's coin portrait enlarged beside a sculpted head, a question mark between",txt:"HER REAL FACE",q:"What can coins, statues and bones honestly tell us about Cleopatra?",st:["Cold open: the Hollywood face","Her family: the Ptolemies","Coins she approved","The Berlin and Vatican heads","The Ephesus skull and its 2025 surprise","Her mother: the unknown","Why there is no DNA, and why that matters"],k:["Her own coin image","Plutarch on her looks","The skull that turned out to be a boy","Her tomb is still lost","The best evidence-based face"],click:"Everyone has seen a version of her; few have seen the evidence.",end:"The reconstruction is built step by step and revealed at the end."},
+{t:"Shimao",alts:["The City of Skulls","China's 4,000-Year-Old Pyramid City","The Lost City China Didn't Know It Had"],best:"China's 4,000-Year-Old Pyramid City",why:"'China + pyramid + 4,000 years' is surprising and searchable, and it matches your best recent upload.",thumb:"A stepped stone pyramid on the Loess plateau with carved stone faces lit in torchlight",txt:"CHINA'S PYRAMID",q:"Who ruled Shimao, and why are skulls buried under its gate?",st:["Cold open: the gate and the skulls","A city older than any Chinese dynasty","The stepped pyramid and carved faces","The 2026 DNA: who ruled","Sacrifice, power and the end","How it changed the story of China"],k:["The carved stone faces","The skull pits","The jade in the walls","The DNA family tree","Its sudden end"],click:"A pyramid where viewers don't expect one.",end:"The DNA reveal is placed late."},
+{t:"Dead Sea Scrolls",alts:["The AI That Re-Dated the Dead Sea Scrolls","The Dead Sea Scrolls Are Older Than We Thought","What AI Just Revealed About the Dead Sea Scrolls"],best:"What AI Just Revealed About the Dead Sea Scrolls",why:"Topical phrasing, with an honest scope: dating, not new text.",thumb:"Unrolled scroll fragment under a glowing scan grid, with the Qumran caves behind",txt:"AI REVEALED",q:"What did the 2025 AI dating show, and what does it change?",st:["Cold open: 1947, the shepherd and the cave","Qumran and who wrote the scrolls","How scrolls were dated before","Enoch: radiocarbon plus handwriting AI","Scrolls older than thought","What it changes for the Bible's history"],k:["The jar in the cave","The handwriting model","The oldest dates","Daniel and Ecclesiastes","What remains unknown"],click:"The most famous manuscripts, plus a new method.",end:"The headline results are saved for the second half."}
+];
+document.getElementById('ten').innerHTML=T.map((x,i)=>`<article class="idea"><h3><span>${i+1}.</span> ${esc(x.t)}</h3><dl>
+<dt>Titles</dt><dd><ol>${x.alts.map(a=>`<li>${esc(a)}</li>`).join('')}</ol></dd>
+<dt>Best title</dt><dd><b>${esc(x.best)}</b>: ${esc(x.why)}</dd>
+<dt>Thumbnail</dt><dd>${esc(x.thumb)}. Text: <span class="thumb">${esc(x.txt)}</span></dd>
+<dt>Central question</dt><dd>${esc(x.q)}</dd>
+<dt>Structure</dt><dd><ol>${x.st.map(a=>`<li>${esc(a)}</li>`).join('')}</ol></dd>
+<dt>Retention moments</dt><dd><ul>${x.k.map(a=>`<li>${esc(a)}</li>`).join('')}</ul></dd>
+<dt>Why click</dt><dd>${esc(x.click)}</dd>
+<dt>Why stay</dt><dd>${esc(x.end)}</dd></dl></article>`).join('');
+const S=[["Archaeology: Cartagena mass grave","https://archaeology.org/news/2026/12/07/archaeologists-may-have-identified-mass-grave-dating-to-the-second-punic-war/"],["Live Science: Cartagena skulls","https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"],["Greek Reporter: Alexander's tomb claim","https://greekreporter.com/2026/12/03/alexander-the-great-tomb-greek-archaeologist-alexandria/"],["Ahram: Alexandria dig","https://english.ahram.org.eg/News/584985.aspx"],["Egyptian Streets: Alexander's tomb","https://egyptianstreets.com/2026/12/04/has-alexander-the-greats-lost-tomb-been-discovered/"],["HeritageDaily: Tutankhamun hidden chambers","https://www.heritagedaily.com/2026/09/new-evidence-points-to-possible-hidden-chambers-beyond-tutankhamuns-tomb/159329"],["Archaeology: oldest shipwreck","https://archaeology.org/news/2026/10/15/worlds-oldest-shipwreck-discovered-in-the-mediterranean/"],["Archaeology: Mesopotamian chronology","https://archaeology.org/news/2026/11/17/mesopotamian-chronology-refined-with-tree-rings-and-ice-cores/"],["HeritageDaily: Hittite archive","https://www.heritagedaily.com/2026/10/184-cuneiform-tablets-discovered-in-hittite-royal-archive/159533"],["Archaeology: Herculaneum scroll","https://archaeology.org/news/2026/06/29/entire-carbonized-herculaneum-scroll-virtually-unwrapped/"],["ScienceDaily: Shimao DNA","https://www.sciencedaily.com/releases/2026/07/260721000828.htm"],["Archaeology: Wandlebury pit","https://archaeology.org/news/2026/02/05/1100-year-old-burial-pit-unearthed-in-cambridgeshire/"],["Archaeology: Top 10 discoveries of 2026","https://archaeology.org/collection/top-10-discoveries-of-2026/"],["The National: Middle East discoveries 2026","https://www.thenationalnews.com/arts-culture/2026/11/01/middle-east-2026-biggest-archaeology-discoveries/"],["Wikipedia: 2026 in archaeology","https://en.wikipedia.org/wiki/2026_in_archaeology"],["Arkeonews: Gomolava","https://arkeonews.net/serbia-mass-grave-shock-2800-year-old-burial-reveals-targeted-killing-of-women-and-children/"],["Arkeonews: Alexandria on the Tigris","https://arkeonews.net/archaeologists-rediscover-alexandria-on-the-tigris-a-lost-city-founded-by-alexander-the-great/"]];
+document.getElementById('src').innerHTML='YouTube figures: public YouTube search and channel pages, read 14 Dec 2026. News: '+S.map(([n,u])=>`<a href="${u}">${esc(n)}</a>`).join(' · ');
+}
+</script>
