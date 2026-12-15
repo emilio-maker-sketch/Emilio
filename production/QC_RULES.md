@@ -99,3 +99,9 @@ Each rule exists because a mistake happened. The tools enforce the rules; the ey
 - Anchors inside a paragraph must follow the narration order (`tools/scriptedit.check_order`). An out-of-order anchor silently gives a shot 0 s, which then makes its neighbour a long hold.
 - Frame QC means watching motion (`tools/annot.py`, clip strips at playback rate), not only sampled stills.
 - Tall pictures (narrower than 1.2:1: statues, paintings, manuscript pages, tondos) are shown whole, centred at 92% of frame height over a blurred, darkened copy of themselves, with a slow straight push. They are never cropped to a widescreen strip (`edit.prep_image`, `engine2.Shot2`). Before 1 Dec, 40% of the shots in Ancient Legends were cropped this way.
+
+## Added 15 Dec (Cartagena)
+- **Pre-render frame check is mandatory.** After `edit.py prep`, build a contact sheet of every prepared frame (build/prep/*.npz `img`) and review it before the video stage. Crops, faces cut at the chin, blank paper and anachronisms are caught here, not in the 2-hour render.
+- **Protective crops go in review.json (`crop`)**, never only in the plan: edit.py ignores plan `crop=` on G/P shots.
+- A closer view (D) of a cropped still must be ≥0.85 of its parent, or it drops below 900 px.
+- Never run two renders/encodes at once on this disk; check `df` (≥3 GB free) before the mux.

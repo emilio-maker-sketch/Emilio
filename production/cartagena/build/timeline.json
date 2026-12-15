@@ -6619,14 +6619,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_execution.jpg",
    "crop": [
-    0.0,
-    0.0,
-    0.6,
-    0.6
+    0.22,
+    0.3,
+    0.88,
+    0.92
    ],
    "focus": [
-    0.3,
-    0.3
+    0.55,
+    0.61
    ],
    "move": "dolly_in",
    "tr": [

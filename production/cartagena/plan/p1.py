@@ -131,7 +131,7 @@ PLAN['10_mutiny'] = [
  ["P p_f_escipion ; lt=Scipio|Modern re-enactment, Cartagena festival"],
  ["P p_m_execution ; lt=An execution|Italian drawing, 16th century", "D 0.10,0.10,0.90,0.80 ; at=Livy writes ; q=they were tied to the stake, scourged and finally beheaded|Livy 28.29 (trans. Roberts)"],
  ["D 0.10,0.10,0.75,0.75"],
- ["D 0.00,0.00,0.60,0.60", "M c35 ; at=Polybius counts", "M c390b ; at=Under the amphitheatre"],
+ ["D 0.22,0.30,0.88,0.92", "M c35 ; at=Polybius counts", "M c390b ; at=Under the amphitheatre"],
 ]
 PLAN['11_roman_city'] = [
  ["P p_m_triumph ; lt=The triumph of Scipio|Engraving, 16th century"],

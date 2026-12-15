@@ -45,6 +45,6 @@ Their bodies were dragged away. The rest swore a new oath of obedience, and rece
 > CU | slow push | detail | neutral | | crop=0.10,0.10,0.75,0.75 · closer view
 
 That too happened in New Carthage. But here, one number matters. Polybius counts about thirty-five ringleaders. Under the amphitheatre, there are about three hundred and ninety skulls.
-> CU | slow push | detail | neutral | | crop=0.00,0.00,0.60,0.60 · closer view
+> CU | slow push | detail | neutral | | crop=0.22,0.30,0.88,0.92 · closer view
 > MAP | static | vid | map | | c35 {src: build/motion/g_c35.mp4} {at: Polybius counts}
 > MAP | static | vid | map | | c390b {src: build/motion/g_c390b.mp4} {at: Under the amphitheatre}

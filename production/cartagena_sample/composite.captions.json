@@ -1,0 +1,1423 @@
+{
+ "version": 1,
+ "video": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "durationMs": 60000
+ },
+ "style": "hype",
+ "language": "en",
+ "pages": [
+  {
+   "startMs": 566,
+   "endMs": 1433,
+   "words": [
+    {
+     "text": "Under",
+     "startMs": 560,
+     "endMs": 840,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "the",
+     "startMs": 840,
+     "endMs": 960,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "seats",
+     "startMs": 960,
+     "endMs": 1180,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "of",
+     "startMs": 1180,
+     "endMs": 1320,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "a",
+     "startMs": 1320,
+     "endMs": 1420,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 1433,
+   "endMs": 3033,
+   "words": [
+    {
+     "text": "Roman",
+     "startMs": 1420,
+     "endMs": 1660,
+     "line": 0,
+     "emphasis": true,
+     "reason": "name"
+    },
+    {
+     "text": "arena",
+     "startMs": 1660,
+     "endMs": 1960,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "in",
+     "startMs": 1960,
+     "endMs": 2140,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "Spain,",
+     "startMs": 2140,
+     "endMs": 2500,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 3066,
+   "endMs": 3933,
+   "words": [
+    {
+     "text": "archaeologists",
+     "startMs": 3060,
+     "endMs": 3620,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "have",
+     "startMs": 3620,
+     "endMs": 3740,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "found",
+     "startMs": 3740,
+     "endMs": 3920,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 3933,
+   "endMs": 4833,
+   "words": [
+    {
+     "text": "a",
+     "startMs": 3920,
+     "endMs": 4040,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "hole",
+     "startMs": 4040,
+     "endMs": 4280,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "in",
+     "startMs": 4280,
+     "endMs": 4440,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "the",
+     "startMs": 4440,
+     "endMs": 4520,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "ground",
+     "startMs": 4520,
+     "endMs": 4840,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 4833,
+   "endMs": 7000,
+   "words": [
+    {
+     "text": "packed",
+     "startMs": 4840,
+     "endMs": 5180,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "with",
+     "startMs": 5180,
+     "endMs": 5360,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "human",
+     "startMs": 5360,
+     "endMs": 5680,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "skulls.",
+     "startMs": 5680,
+     "endMs": 6320,
+     "line": 0,
+     "emphasis": true,
+     "reason": "long word (a guess)"
+    }
+   ]
+  },
+  {
+   "startMs": 8633,
+   "endMs": 10466,
+   "words": [
+    {
+     "text": "About",
+     "startMs": 8620,
+     "endMs": 9180,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "390",
+     "startMs": 9180,
+     "endMs": 9740,
+     "line": 0,
+     "emphasis": true,
+     "reason": "count"
+    },
+    {
+     "text": "of",
+     "startMs": 9740,
+     "endMs": 9960,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "them.",
+     "startMs": 9960,
+     "endMs": 10140,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 10466,
+   "endMs": 11466,
+   "words": [
+    {
+     "text": "And",
+     "startMs": 10480,
+     "endMs": 10980,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "the",
+     "startMs": 10980,
+     "endMs": 11080,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "skulls",
+     "startMs": 11080,
+     "endMs": 11460,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 11466,
+   "endMs": 12733,
+   "words": [
+    {
+     "text": "of",
+     "startMs": 11460,
+     "endMs": 11560,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "22",
+     "startMs": 11560,
+     "endMs": 11900,
+     "line": 0,
+     "emphasis": true
+    },
+    {
+     "text": "horses.",
+     "startMs": 11900,
+     "endMs": 12340,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 13966,
+   "endMs": 15866,
+   "words": [
+    {
+     "text": "You",
+     "startMs": 13960,
+     "endMs": 14520,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "might",
+     "startMs": 14520,
+     "endMs": 14680,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "think",
+     "startMs": 14680,
+     "endMs": 14900,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "of",
+     "startMs": 14900,
+     "endMs": 15020,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "gladiators.",
+     "startMs": 15020,
+     "endMs": 15660,
+     "line": 0,
+     "emphasis": true,
+     "reason": "long word (a guess)"
+    }
+   ]
+  },
+  {
+   "startMs": 15866,
+   "endMs": 17100,
+   "words": [
+    {
+     "text": "But",
+     "startMs": 15860,
+     "endMs": 16520,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "these",
+     "startMs": 16520,
+     "endMs": 16720,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "skulls",
+     "startMs": 16720,
+     "endMs": 17100,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 17100,
+   "endMs": 18266,
+   "words": [
+    {
+     "text": "were",
+     "startMs": 17100,
+     "endMs": 17220,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "buried",
+     "startMs": 17220,
+     "endMs": 17520,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "before",
+     "startMs": 17520,
+     "endMs": 17820,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "the",
+     "startMs": 17820,
+     "endMs": 18000,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "arena",
+     "startMs": 18000,
+     "endMs": 18280,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 18266,
+   "endMs": 19333,
+   "words": [
+    {
+     "text": "was",
+     "startMs": 18280,
+     "endMs": 18460,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "ever",
+     "startMs": 18460,
+     "endMs": 18640,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "built.",
+     "startMs": 18640,
+     "endMs": 18940,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 20866,
+   "endMs": 22100,
+   "words": [
+    {
+     "text": "Most",
+     "startMs": 20880,
+     "endMs": 21440,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "of",
+     "startMs": 21440,
+     "endMs": 21540,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "those",
+     "startMs": 21540,
+     "endMs": 21720,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "examined",
+     "startMs": 21720,
+     "endMs": 22100,
+     "line": 0,
+     "emphasis": true,
+     "reason": "long word (a guess)"
+    }
+   ]
+  },
+  {
+   "startMs": 22100,
+   "endMs": 22900,
+   "words": [
+    {
+     "text": "so",
+     "startMs": 22100,
+     "endMs": 22380,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "far",
+     "startMs": 22380,
+     "endMs": 22580,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "appear",
+     "startMs": 22580,
+     "endMs": 22900,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 22900,
+   "endMs": 24066,
+   "words": [
+    {
+     "text": "to",
+     "startMs": 22900,
+     "endMs": 23020,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "be",
+     "startMs": 23020,
+     "endMs": 23160,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "young",
+     "startMs": 23160,
+     "endMs": 23360,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "men.",
+     "startMs": 23360,
+     "endMs": 23680,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 24567,
+   "endMs": 26000,
+   "words": [
+    {
+     "text": "Among",
+     "startMs": 24320,
+     "endMs": 24880,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "the",
+     "startMs": 24880,
+     "endMs": 25060,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "bones",
+     "startMs": 25060,
+     "endMs": 25440,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "lies",
+     "startMs": 25440,
+     "endMs": 26000,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 26000,
+   "endMs": 27900,
+   "words": [
+    {
+     "text": "a",
+     "startMs": 26000,
+     "endMs": 26160,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "Carthaginian",
+     "startMs": 26160,
+     "endMs": 26820,
+     "line": 0,
+     "emphasis": true,
+     "reason": "name"
+    },
+    {
+     "text": "coin.",
+     "startMs": 26820,
+     "endMs": 27220,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 29400,
+   "endMs": 31500,
+   "words": [
+    {
+     "text": "2,200",
+     "startMs": 29400,
+     "endMs": 30640,
+     "line": 0,
+     "emphasis": true,
+     "reason": "count"
+    },
+    {
+     "text": "years",
+     "startMs": 30640,
+     "endMs": 31000,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "ago,",
+     "startMs": 31000,
+     "endMs": 31320,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 31500,
+   "endMs": 33366,
+   "words": [
+    {
+     "text": "this",
+     "startMs": 31500,
+     "endMs": 31940,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "city",
+     "startMs": 31940,
+     "endMs": 32220,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "was",
+     "startMs": 32220,
+     "endMs": 32400,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "not",
+     "startMs": 32400,
+     "endMs": 32580,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "Roman.",
+     "startMs": 32580,
+     "endMs": 32920,
+     "line": 0,
+     "emphasis": true,
+     "reason": "name"
+    }
+   ]
+  },
+  {
+   "startMs": 33400,
+   "endMs": 34200,
+   "words": [
+    {
+     "text": "It",
+     "startMs": 33220,
+     "endMs": 33620,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "was",
+     "startMs": 33620,
+     "endMs": 33760,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "Hannibal's",
+     "startMs": 33760,
+     "endMs": 34200,
+     "line": 0,
+     "emphasis": true,
+     "reason": "name"
+    }
+   ]
+  },
+  {
+   "startMs": 34200,
+   "endMs": 35480,
+   "words": [
+    {
+     "text": "capital",
+     "startMs": 34200,
+     "endMs": 34500,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "in",
+     "startMs": 34500,
+     "endMs": 34740,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "Spain.",
+     "startMs": 34740,
+     "endMs": 35140,
+     "line": 0,
+     "emphasis": true,
+     "reason": "name"
+    }
+   ]
+  },
+  {
+   "startMs": 35480,
+   "endMs": 37066,
+   "words": [
+    {
+     "text": "And",
+     "startMs": 35480,
+     "endMs": 36100,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "in",
+     "startMs": 36100,
+     "endMs": 36220,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "209",
+     "startMs": 36220,
+     "endMs": 37060,
+     "line": 0,
+     "emphasis": true
+    }
+   ]
+  },
+  {
+   "startMs": 37066,
+   "endMs": 38100,
+   "words": [
+    {
+     "text": "before",
+     "startMs": 37060,
+     "endMs": 37300,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "Christ,",
+     "startMs": 37300,
+     "endMs": 37840,
+     "line": 0,
+     "emphasis": true,
+     "reason": "name"
+    }
+   ]
+  },
+  {
+   "startMs": 38100,
+   "endMs": 39366,
+   "words": [
+    {
+     "text": "a",
+     "startMs": 38100,
+     "endMs": 38520,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "Roman",
+     "startMs": 38520,
+     "endMs": 38780,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "army",
+     "startMs": 38780,
+     "endMs": 39100,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "broke",
+     "startMs": 39100,
+     "endMs": 39380,
+     "line": 0,
+     "emphasis": true,
+     "reason": "contrast word"
+    }
+   ]
+  },
+  {
+   "startMs": 39366,
+   "endMs": 40533,
+   "words": [
+    {
+     "text": "through",
+     "startMs": 39380,
+     "endMs": 39580,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "its",
+     "startMs": 39580,
+     "endMs": 39760,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "walls.",
+     "startMs": 39760,
+     "endMs": 40120,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 41800,
+   "endMs": 43733,
+   "words": [
+    {
+     "text": "The",
+     "startMs": 41800,
+     "endMs": 42420,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "Greek",
+     "startMs": 42420,
+     "endMs": 42600,
+     "line": 0,
+     "emphasis": true,
+     "reason": "name"
+    },
+    {
+     "text": "historian",
+     "startMs": 42600,
+     "endMs": 43120,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "Polybius",
+     "startMs": 43120,
+     "endMs": 43720,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 43733,
+   "endMs": 44866,
+   "words": [
+    {
+     "text": "wrote",
+     "startMs": 43720,
+     "endMs": 44300,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "down",
+     "startMs": 44300,
+     "endMs": 44520,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "the",
+     "startMs": 44520,
+     "endMs": 44640,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "order",
+     "startMs": 44640,
+     "endMs": 44860,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 44866,
+   "endMs": 46233,
+   "words": [
+    {
+     "text": "the",
+     "startMs": 44860,
+     "endMs": 45040,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "soldiers",
+     "startMs": 45040,
+     "endMs": 45340,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "were",
+     "startMs": 45340,
+     "endMs": 45540,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "given:",
+     "startMs": 45540,
+     "endMs": 45820,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 49433,
+   "endMs": 50900,
+   "words": [
+    {
+     "text": "Not",
+     "startMs": 49420,
+     "endMs": 49840,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "even",
+     "startMs": 49840,
+     "endMs": 50040,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "the",
+     "startMs": 50040,
+     "endMs": 50180,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "dogs.",
+     "startMs": 50180,
+     "endMs": 50500,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 52233,
+   "endMs": 52866,
+   "words": [
+    {
+     "text": "But",
+     "startMs": 52240,
+     "endMs": 52700,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "there",
+     "startMs": 52700,
+     "endMs": 52860,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 52866,
+   "endMs": 54166,
+   "words": [
+    {
+     "text": "is",
+     "startMs": 52860,
+     "endMs": 52980,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "a",
+     "startMs": 52980,
+     "endMs": 53080,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "second",
+     "startMs": 53080,
+     "endMs": 53360,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "story.",
+     "startMs": 53360,
+     "endMs": 53780,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 54333,
+   "endMs": 55266,
+   "words": [
+    {
+     "text": "Three",
+     "startMs": 54280,
+     "endMs": 54740,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "years",
+     "startMs": 54740,
+     "endMs": 54960,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "later,",
+     "startMs": 54960,
+     "endMs": 55260,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 55266,
+   "endMs": 56333,
+   "words": [
+    {
+     "text": "in",
+     "startMs": 55260,
+     "endMs": 55420,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "the",
+     "startMs": 55420,
+     "endMs": 55500,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "same",
+     "startMs": 55500,
+     "endMs": 55720,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "city,",
+     "startMs": 55720,
+     "endMs": 56100,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 56333,
+   "endMs": 58133,
+   "words": [
+    {
+     "text": "Roman",
+     "startMs": 56340,
+     "endMs": 56940,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "soldiers",
+     "startMs": 56940,
+     "endMs": 57340,
+     "line": 0,
+     "emphasis": true,
+     "reason": "long word (a guess)"
+    },
+    {
+     "text": "were",
+     "startMs": 57340,
+     "endMs": 57580,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "beheaded",
+     "startMs": 57580,
+     "endMs": 57920,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "in",
+     "startMs": 57920,
+     "endMs": 58120,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  },
+  {
+   "startMs": 58133,
+   "endMs": 59466,
+   "words": [
+    {
+     "text": "front",
+     "startMs": 58120,
+     "endMs": 58280,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "of",
+     "startMs": 58280,
+     "endMs": 58420,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "their",
+     "startMs": 58420,
+     "endMs": 58560,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "own",
+     "startMs": 58560,
+     "endMs": 58740,
+     "line": 0,
+     "emphasis": false
+    },
+    {
+     "text": "army.",
+     "startMs": 58740,
+     "endMs": 59060,
+     "line": 0,
+     "emphasis": false
+    }
+   ]
+  }
+ ],
+ "cuts": [
+  7400,
+  20233,
+  24567,
+  28267,
+  33400,
+  35800,
+  41300,
+  49433,
+  51567,
+  54333
+ ],
+ "palette": {
+  "accent": "#FFC799",
+  "accent2": "#99FFFC",
+  "ink": "#FFFBF8",
+  "shade": "#17100A",
+  "bg": "#666665",
+  "contrast": 7.23
+ },
+ "legibility": [
+  {
+   "page": 0,
+   "contrast": 11.93,
+   "busy": 0.137,
+   "bg": "#252520",
+   "boost": 0.0
+  },
+  {
+   "page": 1,
+   "contrast": 7.2,
+   "busy": 0.169,
+   "bg": "#2B2A21",
+   "boost": 0.0
+  },
+  {
+   "page": 2,
+   "contrast": 5.93,
+   "busy": 0.349,
+   "bg": "#4D4333",
+   "boost": 0.169
+  },
+  {
+   "page": 3,
+   "contrast": 2.87,
+   "busy": 0.57,
+   "bg": "#876F57",
+   "boost": 0.785
+  },
+  {
+   "page": 4,
+   "contrast": 1.64,
+   "busy": 0.801,
+   "bg": "#A5876C",
+   "boost": 0.954
+  },
+  {
+   "page": 5,
+   "contrast": 1.01,
+   "busy": 0.741,
+   "bg": "#AF9879",
+   "boost": 1.0
+  },
+  {
+   "page": 6,
+   "contrast": 1.5,
+   "busy": 0.513,
+   "bg": "#D4C29E",
+   "boost": 0.96
+  },
+  {
+   "page": 7,
+   "contrast": 1.01,
+   "busy": 0.284,
+   "bg": "#DAC9A5",
+   "boost": 1.0
+  },
+  {
+   "page": 8,
+   "contrast": 1.64,
+   "busy": 0.739,
+   "bg": "#837056",
+   "boost": 0.952
+  },
+  {
+   "page": 9,
+   "contrast": 4.14,
+   "busy": 0.159,
+   "bg": "#6E563C",
+   "boost": 0.369
+  },
+  {
+   "page": 10,
+   "contrast": 3.78,
+   "busy": 0.287,
+   "bg": "#957955",
+   "boost": 0.541
+  },
+  {
+   "page": 11,
+   "contrast": 4.11,
+   "busy": 0.142,
+   "bg": "#957753",
+   "boost": 0.359
+  },
+  {
+   "page": 12,
+   "contrast": 2.39,
+   "busy": 0.781,
+   "bg": "#5D585C",
+   "boost": 0.872
+  },
+  {
+   "page": 13,
+   "contrast": 4.07,
+   "busy": 0.777,
+   "bg": "#565157",
+   "boost": 0.684
+  },
+  {
+   "page": 14,
+   "contrast": 4.04,
+   "busy": 0.78,
+   "bg": "#504C52",
+   "boost": 0.688
+  },
+  {
+   "page": 15,
+   "contrast": 6.62,
+   "busy": 0.783,
+   "bg": "#423F45",
+   "boost": 0.382
+  },
+  {
+   "page": 16,
+   "contrast": 4.43,
+   "busy": 0.783,
+   "bg": "#413E45",
+   "boost": 0.645
+  },
+  {
+   "page": 17,
+   "contrast": 9.63,
+   "busy": 0.238,
+   "bg": "#232228",
+   "boost": 0.0
+  },
+  {
+   "page": 18,
+   "contrast": 9.23,
+   "busy": 0.183,
+   "bg": "#222128",
+   "boost": 0.0
+  },
+  {
+   "page": 19,
+   "contrast": 9.36,
+   "busy": 0.064,
+   "bg": "#22242B",
+   "boost": 0.0
+  },
+  {
+   "page": 20,
+   "contrast": 9.42,
+   "busy": 0.063,
+   "bg": "#22232B",
+   "boost": 0.0
+  },
+  {
+   "page": 21,
+   "contrast": 2.5,
+   "busy": 0.746,
+   "bg": "#666665",
+   "boost": 0.856
+  },
+  {
+   "page": 22,
+   "contrast": 2.58,
+   "busy": 0.748,
+   "bg": "#636463",
+   "boost": 0.848
+  },
+  {
+   "page": 23,
+   "contrast": 2.66,
+   "busy": 0.746,
+   "bg": "#626362",
+   "boost": 0.838
+  },
+  {
+   "page": 24,
+   "contrast": 3.89,
+   "busy": 0.716,
+   "bg": "#656564",
+   "boost": 0.689
+  },
+  {
+   "page": 25,
+   "contrast": 4.89,
+   "busy": 0.306,
+   "bg": "#343B46",
+   "boost": 0.34
+  },
+  {
+   "page": 26,
+   "contrast": 7.67,
+   "busy": 0.291,
+   "bg": "#323945",
+   "boost": 0.0
+  },
+  {
+   "page": 27,
+   "contrast": 7.6,
+   "busy": 0.268,
+   "bg": "#323A45",
+   "boost": 0.0
+  },
+  {
+   "page": 28,
+   "contrast": 4.78,
+   "busy": 0.558,
+   "bg": "#525864",
+   "boost": 0.518
+  },
+  {
+   "page": 29,
+   "contrast": 9.3,
+   "busy": 0.266,
+   "bg": "#2E2E30",
+   "boost": 0.0
+  },
+  {
+   "page": 30,
+   "contrast": 8.33,
+   "busy": 0.304,
+   "bg": "#393638",
+   "boost": 0.0
+  },
+  {
+   "page": 31,
+   "contrast": 4.79,
+   "busy": 0.447,
+   "bg": "#635C5A",
+   "boost": 0.458
+  },
+  {
+   "page": 32,
+   "contrast": 4.75,
+   "busy": 0.451,
+   "bg": "#635C5A",
+   "boost": 0.468
+  },
+  {
+   "page": 33,
+   "contrast": 3.03,
+   "busy": 0.438,
+   "bg": "#67605F",
+   "boost": 0.73
+  },
+  {
+   "page": 34,
+   "contrast": 4.43,
+   "busy": 0.473,
+   "bg": "#665F5D",
+   "boost": 0.53
+  }
+ ],
+ "legibilitySummary": {
+  "mode": "halo",
+  "pages": 35,
+  "boosted": 25,
+  "meanBoost": 0.475,
+  "maxBoost": 1.0,
+  "minContrast": 1.01,
+  "meanBusy": 0.46
+ }
+}

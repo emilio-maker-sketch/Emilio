@@ -1,0 +1,978 @@
+{
+ "version": 1,
+ "source": {
+  "sha256": "ccc3ab0c091483cfa5e56e68851407c79f6b1ba77e18c7d057b527b631edcbe2",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "durationMs": 60000
+ },
+ "language": "en",
+ "model": "large-v3-turbo",
+ "engine": "whisper",
+ "backend": "faster",
+ "script": "native",
+ "words": [
+  {
+   "text": "Under",
+   "startMs": 560,
+   "endMs": 840,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "the",
+   "startMs": 840,
+   "endMs": 960,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "seats",
+   "startMs": 960,
+   "endMs": 1180,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "of",
+   "startMs": 1180,
+   "endMs": 1320,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "a",
+   "startMs": 1320,
+   "endMs": 1420,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "Roman",
+   "startMs": 1420,
+   "endMs": 1660,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "arena",
+   "startMs": 1660,
+   "endMs": 1960,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "in",
+   "startMs": 1960,
+   "endMs": 2140,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "Spain,",
+   "startMs": 2140,
+   "endMs": 2500,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "archaeologists",
+   "startMs": 3060,
+   "endMs": 3620,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "have",
+   "startMs": 3620,
+   "endMs": 3740,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "found",
+   "startMs": 3740,
+   "endMs": 3920,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "a",
+   "startMs": 3920,
+   "endMs": 4040,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "hole",
+   "startMs": 4040,
+   "endMs": 4280,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "in",
+   "startMs": 4280,
+   "endMs": 4440,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "the",
+   "startMs": 4440,
+   "endMs": 4520,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "ground",
+   "startMs": 4520,
+   "endMs": 4840,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "packed",
+   "startMs": 4840,
+   "endMs": 5180,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "with",
+   "startMs": 5180,
+   "endMs": 5360,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "human",
+   "startMs": 5360,
+   "endMs": 5680,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "skulls.",
+   "startMs": 5680,
+   "endMs": 6320,
+   "prob": null,
+   "lyricLine": 0
+  },
+  {
+   "text": "About",
+   "startMs": 8620,
+   "endMs": 9180,
+   "prob": null,
+   "lyricLine": 1
+  },
+  {
+   "text": "three",
+   "startMs": 9180,
+   "endMs": 9740,
+   "prob": null,
+   "lyricLine": 1
+  },
+  {
+   "text": "of",
+   "startMs": 9740,
+   "endMs": 9960,
+   "prob": null,
+   "lyricLine": 1
+  },
+  {
+   "text": "them.",
+   "startMs": 9960,
+   "endMs": 10140,
+   "prob": null,
+   "lyricLine": 1
+  },
+  {
+   "text": "And",
+   "startMs": 10480,
+   "endMs": 10980,
+   "prob": null,
+   "lyricLine": 2
+  },
+  {
+   "text": "the",
+   "startMs": 10980,
+   "endMs": 11080,
+   "prob": null,
+   "lyricLine": 2
+  },
+  {
+   "text": "skulls",
+   "startMs": 11080,
+   "endMs": 11460,
+   "prob": null,
+   "lyricLine": 2
+  },
+  {
+   "text": "of",
+   "startMs": 11460,
+   "endMs": 11560,
+   "prob": null,
+   "lyricLine": 2
+  },
+  {
+   "text": "twenty-two",
+   "startMs": 11560,
+   "endMs": 11900,
+   "prob": null,
+   "lyricLine": 2
+  },
+  {
+   "text": "horses.",
+   "startMs": 11900,
+   "endMs": 12340,
+   "prob": null,
+   "lyricLine": 2
+  },
+  {
+   "text": "You",
+   "startMs": 13960,
+   "endMs": 14520,
+   "prob": null,
+   "lyricLine": 3
+  },
+  {
+   "text": "might",
+   "startMs": 14520,
+   "endMs": 14680,
+   "prob": null,
+   "lyricLine": 3
+  },
+  {
+   "text": "think",
+   "startMs": 14680,
+   "endMs": 14900,
+   "prob": null,
+   "lyricLine": 3
+  },
+  {
+   "text": "of",
+   "startMs": 14900,
+   "endMs": 15020,
+   "prob": null,
+   "lyricLine": 3
+  },
+  {
+   "text": "gladiators.",
+   "startMs": 15020,
+   "endMs": 15660,
+   "prob": null,
+   "lyricLine": 3
+  },
+  {
+   "text": "But",
+   "startMs": 15860,
+   "endMs": 16520,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "these",
+   "startMs": 16520,
+   "endMs": 16720,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "skulls",
+   "startMs": 16720,
+   "endMs": 17100,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "were",
+   "startMs": 17100,
+   "endMs": 17220,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "buried",
+   "startMs": 17220,
+   "endMs": 17520,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "before",
+   "startMs": 17520,
+   "endMs": 17820,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "the",
+   "startMs": 17820,
+   "endMs": 18000,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "arena",
+   "startMs": 18000,
+   "endMs": 18280,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "was",
+   "startMs": 18280,
+   "endMs": 18460,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "ever",
+   "startMs": 18460,
+   "endMs": 18640,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "built.",
+   "startMs": 18640,
+   "endMs": 18940,
+   "prob": null,
+   "lyricLine": 4
+  },
+  {
+   "text": "Most",
+   "startMs": 20880,
+   "endMs": 21440,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "of",
+   "startMs": 21440,
+   "endMs": 21540,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "those",
+   "startMs": 21540,
+   "endMs": 21720,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "examined",
+   "startMs": 21720,
+   "endMs": 22100,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "so",
+   "startMs": 22100,
+   "endMs": 22380,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "far",
+   "startMs": 22380,
+   "endMs": 22580,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "appear",
+   "startMs": 22580,
+   "endMs": 22900,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "to",
+   "startMs": 22900,
+   "endMs": 23020,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "be",
+   "startMs": 23020,
+   "endMs": 23160,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "young",
+   "startMs": 23160,
+   "endMs": 23360,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "men.",
+   "startMs": 23360,
+   "endMs": 23680,
+   "prob": null,
+   "lyricLine": 5
+  },
+  {
+   "text": "Among",
+   "startMs": 24320,
+   "endMs": 24880,
+   "prob": null,
+   "lyricLine": 6
+  },
+  {
+   "text": "the",
+   "startMs": 24880,
+   "endMs": 25060,
+   "prob": null,
+   "lyricLine": 6
+  },
+  {
+   "text": "bones",
+   "startMs": 25060,
+   "endMs": 25440,
+   "prob": null,
+   "lyricLine": 6
+  },
+  {
+   "text": "lies",
+   "startMs": 25440,
+   "endMs": 26000,
+   "prob": null,
+   "lyricLine": 6
+  },
+  {
+   "text": "a",
+   "startMs": 26000,
+   "endMs": 26160,
+   "prob": null,
+   "lyricLine": 6
+  },
+  {
+   "text": "Carthaginian",
+   "startMs": 26160,
+   "endMs": 26820,
+   "prob": null,
+   "lyricLine": 6
+  },
+  {
+   "text": "coin.",
+   "startMs": 26820,
+   "endMs": 27220,
+   "prob": null,
+   "lyricLine": 6
+  },
+  {
+   "text": "Two",
+   "startMs": 29400,
+   "endMs": 30640,
+   "prob": null,
+   "lyricLine": 7
+  },
+  {
+   "text": "years",
+   "startMs": 30640,
+   "endMs": 31000,
+   "prob": null,
+   "lyricLine": 7
+  },
+  {
+   "text": "ago,",
+   "startMs": 31000,
+   "endMs": 31320,
+   "prob": null,
+   "lyricLine": 7
+  },
+  {
+   "text": "this",
+   "startMs": 31500,
+   "endMs": 31940,
+   "prob": null,
+   "lyricLine": 7
+  },
+  {
+   "text": "city",
+   "startMs": 31940,
+   "endMs": 32220,
+   "prob": null,
+   "lyricLine": 7
+  },
+  {
+   "text": "was",
+   "startMs": 32220,
+   "endMs": 32400,
+   "prob": null,
+   "lyricLine": 7
+  },
+  {
+   "text": "not",
+   "startMs": 32400,
+   "endMs": 32580,
+   "prob": null,
+   "lyricLine": 7
+  },
+  {
+   "text": "Roman.",
+   "startMs": 32580,
+   "endMs": 32920,
+   "prob": null,
+   "lyricLine": 7
+  },
+  {
+   "text": "It",
+   "startMs": 33220,
+   "endMs": 33620,
+   "prob": null,
+   "lyricLine": 8
+  },
+  {
+   "text": "was",
+   "startMs": 33620,
+   "endMs": 33760,
+   "prob": null,
+   "lyricLine": 8
+  },
+  {
+   "text": "Hannibal's",
+   "startMs": 33760,
+   "endMs": 34200,
+   "prob": null,
+   "lyricLine": 8
+  },
+  {
+   "text": "capital",
+   "startMs": 34200,
+   "endMs": 34500,
+   "prob": null,
+   "lyricLine": 8
+  },
+  {
+   "text": "in",
+   "startMs": 34500,
+   "endMs": 34740,
+   "prob": null,
+   "lyricLine": 8
+  },
+  {
+   "text": "Spain.",
+   "startMs": 34740,
+   "endMs": 35140,
+   "prob": null,
+   "lyricLine": 8
+  },
+  {
+   "text": "And",
+   "startMs": 35480,
+   "endMs": 36100,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "in",
+   "startMs": 36100,
+   "endMs": 36220,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "two",
+   "startMs": 36220,
+   "endMs": 37060,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "before",
+   "startMs": 37060,
+   "endMs": 37300,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "Christ,",
+   "startMs": 37300,
+   "endMs": 37840,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "a",
+   "startMs": 38100,
+   "endMs": 38520,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "Roman",
+   "startMs": 38520,
+   "endMs": 38780,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "army",
+   "startMs": 38780,
+   "endMs": 39100,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "broke",
+   "startMs": 39100,
+   "endMs": 39380,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "through",
+   "startMs": 39380,
+   "endMs": 39580,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "its",
+   "startMs": 39580,
+   "endMs": 39760,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "walls.",
+   "startMs": 39760,
+   "endMs": 40120,
+   "prob": null,
+   "lyricLine": 9
+  },
+  {
+   "text": "The",
+   "startMs": 41800,
+   "endMs": 42420,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "Greek",
+   "startMs": 42420,
+   "endMs": 42600,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "historian",
+   "startMs": 42600,
+   "endMs": 43120,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "Polybius",
+   "startMs": 43120,
+   "endMs": 43720,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "wrote",
+   "startMs": 43720,
+   "endMs": 44300,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "down",
+   "startMs": 44300,
+   "endMs": 44520,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "the",
+   "startMs": 44520,
+   "endMs": 44640,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "order",
+   "startMs": 44640,
+   "endMs": 44860,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "the",
+   "startMs": 44860,
+   "endMs": 45040,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "soldiers",
+   "startMs": 45040,
+   "endMs": 45340,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "were",
+   "startMs": 45340,
+   "endMs": 45540,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "given:",
+   "startMs": 45540,
+   "endMs": 45820,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "kill",
+   "startMs": 46320,
+   "endMs": 46860,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "all",
+   "startMs": 46860,
+   "endMs": 47080,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "they",
+   "startMs": 47080,
+   "endMs": 47280,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "encountered,",
+   "startMs": 47280,
+   "endMs": 47820,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "sparing",
+   "startMs": 48340,
+   "endMs": 48640,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "none.",
+   "startMs": 48640,
+   "endMs": 48980,
+   "prob": null,
+   "lyricLine": 10
+  },
+  {
+   "text": "Not",
+   "startMs": 49420,
+   "endMs": 49840,
+   "prob": null,
+   "lyricLine": 11
+  },
+  {
+   "text": "even",
+   "startMs": 49840,
+   "endMs": 50040,
+   "prob": null,
+   "lyricLine": 11
+  },
+  {
+   "text": "the",
+   "startMs": 50040,
+   "endMs": 50180,
+   "prob": null,
+   "lyricLine": 11
+  },
+  {
+   "text": "dogs.",
+   "startMs": 50180,
+   "endMs": 50500,
+   "prob": null,
+   "lyricLine": 11
+  },
+  {
+   "text": "But",
+   "startMs": 52240,
+   "endMs": 52700,
+   "prob": null,
+   "lyricLine": 12
+  },
+  {
+   "text": "there",
+   "startMs": 52700,
+   "endMs": 52860,
+   "prob": null,
+   "lyricLine": 12
+  },
+  {
+   "text": "is",
+   "startMs": 52860,
+   "endMs": 52980,
+   "prob": null,
+   "lyricLine": 12
+  },
+  {
+   "text": "a",
+   "startMs": 52980,
+   "endMs": 53080,
+   "prob": null,
+   "lyricLine": 12
+  },
+  {
+   "text": "second",
+   "startMs": 53080,
+   "endMs": 53360,
+   "prob": null,
+   "lyricLine": 12
+  },
+  {
+   "text": "story.",
+   "startMs": 53360,
+   "endMs": 53780,
+   "prob": null,
+   "lyricLine": 12
+  },
+  {
+   "text": "Three",
+   "startMs": 54280,
+   "endMs": 54740,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "years",
+   "startMs": 54740,
+   "endMs": 54960,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "later,",
+   "startMs": 54960,
+   "endMs": 55260,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "in",
+   "startMs": 55260,
+   "endMs": 55420,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "the",
+   "startMs": 55420,
+   "endMs": 55500,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "same",
+   "startMs": 55500,
+   "endMs": 55720,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "city,",
+   "startMs": 55720,
+   "endMs": 56100,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "Roman",
+   "startMs": 56340,
+   "endMs": 56940,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "soldiers",
+   "startMs": 56940,
+   "endMs": 57340,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "were",
+   "startMs": 57340,
+   "endMs": 57580,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "beheaded",
+   "startMs": 57580,
+   "endMs": 57920,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "in",
+   "startMs": 57920,
+   "endMs": 58120,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "front",
+   "startMs": 58120,
+   "endMs": 58280,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "of",
+   "startMs": 58280,
+   "endMs": 58420,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "their",
+   "startMs": 58420,
+   "endMs": 58560,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "own",
+   "startMs": 58560,
+   "endMs": 58740,
+   "prob": null,
+   "lyricLine": 13
+  },
+  {
+   "text": "army.",
+   "startMs": 58740,
+   "endMs": 59060,
+   "prob": null,
+   "lyricLine": 13
+  }
+ ],
+ "lyrics": {
+  "lyricWords": 145,
+  "matched": 132,
+  "placedBetween": 4,
+  "notHeard": 9,
+  "keptAsHeard": 0,
+  "droppedHeard": 0,
+  "coverage": 0.91
+ }
+}

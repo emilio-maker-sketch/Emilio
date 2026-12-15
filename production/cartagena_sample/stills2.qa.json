@@ -1,0 +1,54 @@
+{
+  "file": "/home/user/Emilio/production/cartagena_sample/stills2",
+  "kind": "stills",
+  "width": 1920,
+  "height": 1080,
+  "duration": 12.84,
+  "ok": true,
+  "warnings": [],
+  "notes": [],
+  "metrics": {
+    "textContrast": {
+      "AMPHITHEATRE": 17.12,
+      "built more than a century later": 13.26,
+      "OLDER WALL": 18.55,
+      "already here": 14.93,
+      "THE SKULL DEPOSIT": 10.42,
+      "under sector \"Cuneus 1\"": 12.53,
+      "Schematic reconstruction · positions and": 7.42
+    }
+  },
+  "checks": [
+    "blank",
+    "blown-out",
+    "text",
+    "contrast"
+  ],
+  "safeArea": "5% on every side",
+  "thresholds": {
+    "size": 320,
+    "blankRange": 8,
+    "darkMax": 40,
+    "whiteShare": 0.2,
+    "staticDiff": 0.1,
+    "flashSec": 0.2,
+    "staticSec": 1,
+    "flicker": 12,
+    "flickerReturn": 0.5,
+    "fadeSec": 1,
+    "gapSec": 0.5,
+    "textSec": 0.25,
+    "textOpacity": 0.3,
+    "contrastSmall": 4.5,
+    "contrastLarge": 3,
+    "contrastShare": 0.2,
+    "contrastStep": 0.5,
+    "contrastMax": 40,
+    "loopRatio": 3,
+    "loopMin": 1,
+    "loopRepeat": 0.5,
+    "loopMoving": 0.6,
+    "white": 0.98
+  },
+  "ms": 1260
+}

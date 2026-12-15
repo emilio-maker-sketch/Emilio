@@ -69,12 +69,13 @@ const serveUrl = await bundle({
   // Independent renders may run concurrently from this package.
   enableCaching: false,
 });
-const composition = await selectComposition({serveUrl, id: 'Captions', inputProps, logLevel: 'error'});
+const browserExecutable = process.env.SUBTLE_CHROME || null; // local Chromium (this environment blocks Remotion's browser download)
+const composition = await selectComposition({serveUrl, id: 'Captions', inputProps, logLevel: 'error', browserExecutable});
 
 if (args.still != null) {
   const out = rp(args.png ?? args.out);
   fs.mkdirSync(path.dirname(out), {recursive: true});
-  await renderStill({composition, serveUrl, inputProps, frame: Number(args.still), imageFormat: 'png', output: out, logLevel: 'error'});
+  await renderStill({composition, serveUrl, inputProps, frame: Number(args.still), imageFormat: 'png', output: out, logLevel: 'error', browserExecutable});
   console.log(JSON.stringify({out, frames: 1, seconds: +((Date.now() - t0) / 1000).toFixed(1)}));
 } else {
   const out = rp(args.out);
@@ -84,21 +85,29 @@ if (args.still != null) {
     const [a, b] = args.frames.split('-').map(Number);
     frameRange = [a, b ?? a];
   }
+  // Local patch: SUBTLE_COMPACT=1 renders VP9+alpha, then converts to lossless QuickTime RLE (small for sparse captions)
+  const compact = !!process.env.SUBTLE_COMPACT;
+  const target = compact ? out.replace(/\.mov$/, '') + '.vp9.webm' : out;
   await renderMedia({
     composition,
     serveUrl,
     inputProps,
-    codec: 'prores',
-    proResProfile: '4444',
-    pixelFormat: 'yuva444p10le',
+    ...(compact ? {codec: 'vp9', pixelFormat: 'yuva420p'} : {codec: 'prores', proResProfile: '4444', pixelFormat: 'yuva444p10le'}),
     imageFormat: 'png',
     muted: true,
     overwrite: true,
-    outputLocation: out,
+    outputLocation: target,
     concurrency: args.concurrency ? Number(args.concurrency) : null,
     frameRange,
     logLevel: 'error',
+    browserExecutable,
   });
+  if (compact) {
+    const {spawnSync} = await import('node:child_process');
+    const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-c:v', 'libvpx-vp9', '-i', target, '-c:v', 'qtrle', '-pix_fmt', 'argb', out], {stdio: 'inherit'});
+    fs.rmSync(target, {force: true});
+    if (r.status !== 0) throw new Error('vp9 -> qtrle conversion failed');
+  }
   const frames = frameRange ? frameRange[1] - frameRange[0] + 1 : composition.durationInFrames;
   console.log(JSON.stringify({out, frames, seconds: +((Date.now() - t0) / 1000).toFixed(1)}));
 }
