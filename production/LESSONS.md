@@ -121,3 +121,19 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
   - Chapter titles in narration json need the "CHAPTER N: NAME" form for the cards.
   - A Commons file title that 404s on its description page means the licence can't be confirmed. Drop that photo (the Hannibal re-enactor photo was removed).
 - **Budget:** narration took 60.7 of 80 Higgsfield credits. Plan picture sources assuming no more than about 20 credits for stills and clips when the voice is ElevenLabs.
+
+## The Battle No One Wrote Down (Tollense, 15 Dec 2026), first continuous-3D film
+- **Worked:**
+  - One Three.js world (valley, studio, map zones chosen by camera height) rendered frame by frame for the whole 11:57 timeline. No slideshow stills: the camera never stops being in a 3D space, which answers the owner's "3d animation should be continuous" note.
+  - Every label, pin and counter is keyed to aligned sentence times (`S(ch, i)`), so narration sync is exact by construction. Chunk drift across 13 chunks stayed within ±1 frame.
+  - Chapter chunks (`tools/render3d.sh N ...`) make fixes cheap: re-render only the chapter you touched (≈10 min per chapter at 2 fps, 4 workers).
+  - `final_check.py` freezedetect caught three 7–11 s camera holds that the contact sheets did not show. Run it before calling a 3D film done.
+- **Weak / recurring (fix before the next 3D film):**
+  - **Procedural organic models are the ceiling.** Skull (side view), horse and figurine warriors read as stylised/low-poly. With no 3D credits, keep organic hero objects off-screen or in silhouette, or budget ~3–12 credits per hero model (Higgsfield text-to-3D) next time.
+  - **Camera holds:** a gap of more than ~6 s between keys leaves the camera nearly still (the past-last-key drift decays). Rule: no key gap over 6 s inside a shot; add a slow push-in key.
+  - **Empty openings:** an object that "appears on" a later sentence leaves the first sentence over empty frame. Bring the subject in on the sentence that names it.
+  - Shading: `merge()` must keep the source normals; instanced crowds that move need `frustumCulled = false`; valley camera must be clamped above the terrain.
+- **Process:**
+  - The 2-hour background limit stopped the full render at chunk 11 of 13. Render in two background jobs (chunks 0–6, 7–12) from the start.
+  - Disk is the constraint (≈1.3 GB free): delete `build/r3d/video.mp4` after the encode; never commit `mix3d.wav` (131 MB, rejected by GitHub).
+- **Budget:** narration 35.25 Higgsfield credits (ElevenLabs Desmond); everything visual was free (procedural 3D, Natural Earth map, Kevin MacLeod / original score).

@@ -85,3 +85,9 @@ Fill in `production/PREPRO_TEMPLATE.md` as `production/<film>/PREPRO.md`:
   - the scorecard
   - credits used per provider
   - whether the film meets the standard.
+
+## Continuous-3D films (Tollense pattern, `production/tollense/world/`)
+- One Three.js page for the whole timeline; key every label and camera move to aligned sentence times; render per chapter with `tools/render3d.sh N ...` (two background jobs for a film over ~6 min of chunks, because of the 2-hour limit).
+- Camera: no gap over 6 s between keys inside a shot (add a slow push-in); clamp the camera above terrain; the subject named in a sentence must be on screen during that sentence.
+- Models: `merge()` keeps source normals; moving instanced meshes need `frustumCulled = false`. Keep weak procedural organic models (skulls, animals, people) small, distant or brief.
+- Before delivery: frame counts against `round(total*30)`, contact sheet per chunk, then `final_check.py` (its freeze test catches camera holds the sheets miss).
