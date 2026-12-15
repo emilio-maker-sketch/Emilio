@@ -232,7 +232,7 @@ export function buildStudio(scene) {
     const top = plinth(SX.skull, 2.4, 1.2), M = A.mat.boneV, SG = [A.skullGeometry(), A.skullGeometry({ crack: true }), A.skullGeometry({ dent: true })];
     let sgI = 0; const mk = (x, ry) => { const m = new THREE.Mesh(SG[sgI++], M); m.position.set(SX.skull + x, top + 0.02, 0); m.rotation.y = ry; m.castShadow = true; G.add(m); return m; };
     out.skullA = mk(0, 0.0); out.skullB = mk(-0.7, 0.5); out.skullC = mk(0.7, -0.5);
-    const ah = new THREE.Mesh(A.bronzeArrowhead(1.1), A.mat.bronzeOld); ah.position.set(0.078, 0.12, 0.01); ah.rotation.set(0, 0.2, 2.1); out.skullA.add(ah); out.skullArrow = ah;
+    const ah = new THREE.Mesh(A.bronzeArrowhead(1.1), A.mat.bronzeOld); ah.position.set(0.052, 0.142, 0.062); ah.rotation.set(0.5, 0.6, 2.3); out.skullA.add(ah); out.skullArrow = ah;
     // fracture lines (dark) on skull B, healed depression (lighter ring) on skull C
     out.skullTop = top;
   }

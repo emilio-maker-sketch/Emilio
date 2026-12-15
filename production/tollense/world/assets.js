@@ -49,7 +49,7 @@ export const mat = {
 export function skullGeometry(opts = {}) {
   const g = new THREE.SphereGeometry(1, 120, 90), p = g.attributes.position, n = p.count, col = new Float32Array(n * 3);
   const base = new THREE.Color(0x6a5034), dark = new THREE.Color(0x1a110a), tooth = new THREE.Color(0xa8946c), light = new THREE.Color(0x86694a), c = new THREE.Color();
-  const dirs = { oL: new THREE.Vector3(-0.4, 0.0, 0.92).normalize(), oR: new THREE.Vector3(0.4, 0.0, 0.92).normalize(), nas: new THREE.Vector3(0, -0.3, 0.95).normalize(),
+  const dirs = { oL: new THREE.Vector3(-0.44, 0.1, 0.9).normalize(), oR: new THREE.Vector3(0.44, 0.1, 0.9).normalize(), nas: new THREE.Vector3(0, -0.36, 0.93).normalize(),
     dent: new THREE.Vector3(-0.55, 0.62, 0.55).normalize(), crack: new THREE.Vector3(0.35, 0.75, 0.2).normalize() };
   const v = new THREE.Vector3(), q = new THREE.Vector3();
   const sst = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -59,13 +59,13 @@ export function skullGeometry(opts = {}) {
     // cranium: long ellipsoid; the face narrower and lower at the front
     let px = x * 0.071, py = y * 0.078, pz = z * 0.097;
     const face = sst(-0.05, -0.55, y) * sst(0.15, 0.75, z);
-    px *= 1 - 0.3 * face; py -= face * 0.018; pz += face * 0.004;
+    px *= 1 - 0.26 * face; py -= face * 0.012; pz += face * 0.012;
     if (y < -0.35) py = -0.35 * 0.078 + (py + 0.35 * 0.078) * (0.55 + 0.45 * face);         // flatter base behind the face
     const brow = Math.exp(-((y - 0.16) ** 2) / 0.006) * sst(0.6, 0.9, z) * 0.005; pz += brow;  // brow ridge
     const zyg = Math.exp(-((y + 0.1) ** 2) / 0.01) * sst(0.55, 0.85, Math.abs(x)) * sst(-0.2, 0.4, z) * 0.006; px += Math.sign(x) * zyg; // cheekbones
     let darkK = 0, depth = 0;
-    for (const o of [dirs.oL, dirs.oR]) { const a = Math.acos(Math.min(1, v.dot(o))); if (a < 0.36) { const k = 1 - (a / 0.36) ** 2; depth = Math.max(depth, 0.016 * k); darkK = Math.max(darkK, sst(0.0, 0.55, k)); } }
-    { q.copy(v).sub(dirs.nas); const a = Math.hypot(q.x * 2.4, q.y * 1.0, q.z); if (a < 0.26) { const k = 1 - (a / 0.26) ** 2; depth = Math.max(depth, 0.011 * k); darkK = Math.max(darkK, sst(0.0, 0.5, k)); } }
+    for (const o of [dirs.oL, dirs.oR]) { const a = Math.acos(Math.min(1, v.dot(o))); if (a < 0.27) { const k = 1 - (a / 0.27) ** 2; depth = Math.max(depth, 0.015 * k); darkK = Math.max(darkK, sst(0.15, 0.6, k)); } }
+    { q.copy(v).sub(dirs.nas); const a = Math.hypot(q.x * 2.6, q.y * 1.1, q.z); if (a < 0.17) { const k = 1 - (a / 0.17) ** 2; depth = Math.max(depth, 0.009 * k); darkK = Math.max(darkK, sst(0.1, 0.55, k)); } }
     const len = Math.hypot(px, py, pz), s = (len - depth) / len; px *= s; py *= s; pz *= s;
     c.copy(base).lerp(light, 0.25 * Math.max(0, y));
     // teeth row (upper jaw) at the lower front
@@ -84,10 +84,14 @@ export function skullGeometry(opts = {}) {
   g.setAttribute('color', new THREE.BufferAttribute(col, 3)); g.deleteAttribute('uv'); g.computeVertexNormals();
   // mandible: a U-shaped arc with two rising branches and a few lower teeth
   const parts = [[g]];
-  const arc = new THREE.TorusGeometry(0.04, 0.0085, 10, 28, Math.PI * 1.08); arc.deleteAttribute('uv');
-  parts.push([T(arc, { p: [0, 0.03, 0.052], r: [Math.PI / 2 + 0.22, 0, Math.PI + Math.PI * 0.04], s: [1.08, 1.25, 1] }), 0x6a5034]);
-  for (const sx of [-1, 1]) parts.push([T(new THREE.BoxGeometry(0.007, 0.042, 0.022), { p: [sx * 0.046, 0.052, 0.022], r: [0.3, 0, 0] }), 0x6a5034]);
-  for (let k = 0; k < 8; k++) { const a = (k - 3.5) / 3.5 * 1.0; parts.push([T(new THREE.BoxGeometry(0.0045, 0.005, 0.004), { p: [Math.sin(a) * 0.036, 0.04, 0.05 + Math.cos(a) * 0.036 * 1.1], r: [0, a, 0] }), 0x9c8862]); }
+  const jaw = new THREE.Shape(); jaw.absarc(0, 0, 0.043, 0, Math.PI, false); jaw.absarc(0, 0, 0.034, Math.PI, 0, true);
+  const jg = new THREE.ExtrudeGeometry(jaw, { depth: 0.02, bevelEnabled: true, bevelThickness: 0.003, bevelSize: 0.003, bevelSegments: 2, curveSegments: 24 }); jg.deleteAttribute('uv');
+  jg.rotateX(Math.PI / 2); jg.scale(1.0, 1, 1.25);                     // U opening to the back, lying flat
+  parts.push([T(jg, { p: [0, 0.022, 0.028] }), 0x6a5034]);
+  for (const sx of [-1, 1]) parts.push([T(new THREE.BoxGeometry(0.008, 0.05, 0.02), { p: [sx * 0.041, 0.036, 0.024], r: [0.2, 0, 0] }), 0x6a5034]);  // rising branches
+  parts.push([T(new THREE.SphereGeometry(0.012, 12, 8), { p: [0, 0.01, 0.08], s: [1.3, 0.8, 0.8] }), 0x6a5034]);                                    // chin
+  for (let k = 0; k < 10; k++) { const a = (k - 4.5) / 4.5 * 1.15; parts.push([T(new THREE.BoxGeometry(0.0045, 0.006, 0.004), { p: [Math.sin(a) * 0.0385, 0.0245, 0.028 + Math.cos(a) * 0.0385 * 1.25], r: [0, a, 0] }), 0x9c8862]);
+    parts.push([T(new THREE.BoxGeometry(0.005, 0.007, 0.004), { p: [Math.sin(a) * 0.0385, 0.031, 0.03 + Math.cos(a) * 0.0385 * 1.25], r: [0, a, 0] }), 0xa8946c]); }
   return merge(parts);
 }
 // a simpler skull for instancing in piles

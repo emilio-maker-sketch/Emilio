@@ -599,6 +599,7 @@ scene.fog = new THREE.Fog(0xd9d2bd, 60, 600);
 function update(t) {
   const cam = camAt(t);
   if (cam.p.y > -1000) cam.p.y = Math.max(cam.p.y, Math.max(W.h(cam.p.x, cam.p.z), W.WATER) + 0.25); // never inside the ground
+  const QC = new URLSearchParams(location.search).get('cam'); if (QC) { const q = QC.split(',').map(Number); cam.p.set(q[0], q[1], q[2]); cam.l.set(q[3], q[4], q[5]); cam.fov = q[6] || cam.fov; }
   camera.position.copy(cam.p); camera.lookAt(cam.l); if (camera.fov !== cam.fov) { camera.fov = cam.fov; camera.updateProjectionMatrix(); } camera.updateMatrixWorld(true);
   const zone = cam.p.y < -3000 ? 'map' : cam.p.y < -1000 ? 'studio' : 'valley';
   const { e, d } = valleyState(t); studioState(t); fieldColours(t); mapState(t);
@@ -624,9 +625,10 @@ function update(t) {
   }
   V.G.visible = zone === 'valley'; P.G.visible = zone === 'valley'; ST.G.visible = zone === 'studio'; MP.G.visible = zone === 'map';
   overlays(t);
+  if (new URLSearchParams(location.search).has('clean')) { OV.style.display = 'none'; ['card', 'title', 'dip', 'tl'].forEach((id) => { document.getElementById(id).style.display = 'none'; }); }
 }
 
-window.__keys = KEYS; window.__cuts = CUTS; window.__dbg = () => ({ cam: camera.position.toArray().map((x) => +x.toFixed(1)), farmsVis: farms.visible, fs: farms.scale.x, f0: farms.children[0].position.toArray().map((x) => +x.toFixed(1)), n: farms.children.length });
+window.__keys = KEYS; window.__cuts = CUTS; window.__on = ON; window.__dbg = () => ({ cam: camera.position.toArray().map((x) => +x.toFixed(1)), farmsVis: farms.visible, fs: farms.scale.x, f0: farms.children[0].position.toArray().map((x) => +x.toFixed(1)), n: farms.children.length });
 await document.fonts.ready;
 await Promise.all(['IDB', 'IDX', 'ISB', 'CIN'].map((f) => document.fonts.load(`20px ${f}`)));
 await MP.texReady;
