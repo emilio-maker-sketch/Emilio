@@ -211,8 +211,9 @@ K(S(8, 10), add3(kt(0.3, 0.05), [-0.4, 0.6, 0.9]), kt(0.4, 0.05), { cut: true, f
 K(S(8, 12), add3(mp(14, 51), [0, 34, 22]), mp(14, 49), { cut: true, fov: 40, sh: 70 });
 K(CE(8) + 0.6, add3(mp(14, 50), [0, 28, 16]), mp(14, 48.5));
 // ---- 09 WARRIORS FROM THE SOUTH
-K(GAPS[9] + 1.2, [SX.arrows - 2, SY + 3.5, 4.5], [SX.arrows - 2, SY, 0], { cut: true, fov: 38, sh: 10 });
-K(S(9, 1), [SX.arrows + 1.5, SY + 6, 6.5], [SX.arrows + 2, SY, 0.5]);
+K(GAPS[9] + 1.2, [SX.arrows - 2, SY + 3.4, 3.6], [SX.arrows - 2, SY, -0.9], { cut: true, fov: 38, sh: 10 });
+K(S(9, 1) + 0.5, [SX.arrows - 1.6, SY + 2.9, 2.7], [SX.arrows - 1.8, SY, -0.9]);
+K(S(9, 1) + 4.2, [SX.arrows + 1.5, SY + 6, 6.5], [SX.arrows + 2, SY, 0.5]);
 K(S(9, 2), [SX.arrows - 2.0, SY + 2.0, 2.4], [SX.arrows - 2.0, SY, 0]);
 K(S(9, 4), add3(mp(13, 51), [-4, 26, 22]), mp(13.5, 50.5), { cut: true, fov: 40, sh: 70 });
 K(S(9, 5), add3(mp(13.5, 51.5), [3, 22, 18]), mp(13.5, 51));
@@ -536,8 +537,8 @@ function studioState(t) {
     it.o.position.set(lerp(b.x, tx, k), lerp(b.y + 0.05, ty, k) + Math.sin(k * Math.PI) * 0.12, lerp(b.z, tz, k)); it.o.rotation.set(it.r[0] * k, it.r[1], it.r[2] + (1 - k) * 2);
     it.o.scale.setScalar(t < S(8, 1) + 0.2 ? 0.0001 : 1); });
   // arrowheads study (ch 9)
-  ST.n54.count = Math.max(1, Math.round(54 * seg(t, S(9, 1), 1.4)));
-  ST.dots.count = Math.max(1, Math.round(4700 * seg(t, S(9, 1) + 2.6, 2.4, ease.inOutSine)));
+  ST.n54.count = Math.max(1, Math.round(54 * seg(t, S(9, 0) + 0.4, 1.8)));
+  ST.dots.count = Math.max(1, Math.round(4700 * seg(t, S(9, 1) + 2.0, 2.4, ease.inOutSine)));
   ST.helix.rotation.y = t * 0.4;
   ST.women.material.opacity = seg(t, S(9, 15), 0.5);
   // the peat block: bodies drift in the channel and settle; the peat grows (ch 6), again in ch 11-12
