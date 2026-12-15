@@ -1,0 +1,120 @@
+{
+ "id": "08_toolkit",
+ "title": "THE TOOLKIT IN THE RIVER",
+ "paras": [
+  {
+   "wav": "build/narration/08_toolkit/00.wav",
+   "dur": 4.2,
+   "sentences": [
+    {
+     "text": "In 2016, divers searching the riverbed found something that the looters had missed.",
+     "start": 0,
+     "end": 4.2
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_toolkit/01.wav",
+   "dur": 7.06,
+   "sentences": [
+    {
+     "text": "Thirty-one bronze objects, lying close together, as if they had once been inside a bag or a small box.",
+     "start": 0,
+     "end": 6.64
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_toolkit/02.wav",
+   "dur": 13.41,
+   "sentences": [
+    {
+     "text": "A chisel.",
+     "start": 0.42,
+     "end": 0.86
+    },
+    {
+     "text": "An awl, its handle of birch wood still preserved.",
+     "start": 1.82,
+     "end": 4.42
+    },
+    {
+     "text": "A knife.",
+     "start": 5.36,
+     "end": 5.72
+    },
+    {
+     "text": "Three small bronze cylinders.",
+     "start": 6.56,
+     "end": 7.9
+    },
+    {
+     "text": "And pieces of broken bronze, scrap metal, cut up into small fragments.",
+     "start": 8.88,
+     "end": 13.02
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_toolkit/03.wav",
+   "dur": 9.33,
+   "sentences": [
+    {
+     "text": "The researchers who published the find in 2019 interpreted it as the personal kit of a warrior, lost in the river during the fighting.",
+     "start": 0.39,
+     "end": 8.85
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_toolkit/04.wav",
+   "dur": 6.12,
+   "sentences": [
+    {
+     "text": "And the scrap bronze may have been a kind of money, carried by someone travelling far from home.",
+     "start": 0.48,
+     "end": 5.62
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_toolkit/05.wav",
+   "dur": 3.84,
+   "sentences": [
+    {
+     "text": "They suggested that the owner may have come from southern Central Europe.",
+     "start": 0.5,
+     "end": 3.44
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_toolkit/06.wav",
+   "dur": 8.03,
+   "sentences": [
+    {
+     "text": "Not every archaeologist is convinced.",
+     "start": 0.4,
+     "end": 1.92
+    },
+    {
+     "text": "One specialist asked why a warrior would carry a bag of scrap metal into battle at all.",
+     "start": 2.88,
+     "end": 7.48
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_toolkit/07.wav",
+   "dur": 3.53,
+   "sentences": [
+    {
+     "text": "But this bag was only the first clue pointing south.",
+     "start": 0.55,
+     "end": 3.23
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

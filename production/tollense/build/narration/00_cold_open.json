@@ -1,0 +1,153 @@
+{
+ "id": "00_cold_open",
+ "title": "COLD OPEN",
+ "paras": [
+  {
+   "wav": "build/narration/00_cold_open/00.wav",
+   "dur": 5.62,
+   "sentences": [
+    {
+     "text": "In the summer of 1996, the water in a small river in northern Germany was unusually low.",
+     "start": 0,
+     "end": 5.24
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/01.wav",
+   "dur": 5.64,
+   "sentences": [
+    {
+     "text": "A volunteer walking the bank noticed something sticking out of the mud.",
+     "start": 0.38,
+     "end": 3.26
+    },
+    {
+     "text": "It was a human arm bone.",
+     "start": 4.08,
+     "end": 5.22
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/02.wav",
+   "dur": 6.08,
+   "sentences": [
+    {
+     "text": "And lodged in it, still sharp after more than three thousand years, was the tip of a flint arrow.",
+     "start": 0.42,
+     "end": 5.44
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/03.wav",
+   "dur": 5.03,
+   "sentences": [
+    {
+     "text": "One bone.",
+     "start": 0.64,
+     "end": 1.06
+    },
+    {
+     "text": "One arrowhead.",
+     "start": 1.72,
+     "end": 2.38
+    },
+    {
+     "text": "It could have been a single unlucky hunter.",
+     "start": 3.0,
+     "end": 4.66
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/04.wav",
+   "dur": 1.22,
+   "sentences": [
+    {
+     "text": "It wasn't.",
+     "start": 0.37,
+     "end": 0.83
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/05.wav",
+   "dur": 6.1,
+   "sentences": [
+    {
+     "text": "Over the next three decades, archaeologists would pull more than twelve thousand human bones out of this valley.",
+     "start": 0.39,
+     "end": 5.73
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/06.wav",
+   "dur": 4.89,
+   "sentences": [
+    {
+     "text": "About a hundred and fifty men.",
+     "start": 0.37,
+     "end": 1.63
+    },
+    {
+     "text": "Most of them young.",
+     "start": 2.03,
+     "end": 2.97
+    },
+    {
+     "text": "Many with their skulls broken.",
+     "start": 3.41,
+     "end": 4.53
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/07.wav",
+   "dur": 6.77,
+   "sentences": [
+    {
+     "text": "They had all died here, around 1250 before Christ, at a time when no one in northern Europe could write.",
+     "start": 0.36,
+     "end": 6.22
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/08.wav",
+   "dur": 3.91,
+   "sentences": [
+    {
+     "text": "And then the evidence started to say something that shouldn't have been possible.",
+     "start": 0.55,
+     "end": 3.43
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/09.wav",
+   "dur": 4.65,
+   "sentences": [
+    {
+     "text": "Some of the men who fought here may have come from more than five hundred kilometres away.",
+     "start": 0.48,
+     "end": 4.18
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/10.wav",
+   "dur": 7.53,
+   "sentences": [
+    {
+     "text": "This is the story of a battle that history forgot, and of how archaeologists are reconstructing it, one bone at a time.",
+     "start": 0.47,
+     "end": 7.33
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

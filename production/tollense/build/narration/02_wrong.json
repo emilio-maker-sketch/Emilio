@@ -1,0 +1,199 @@
+{
+ "id": "02_wrong",
+ "title": "SOMETHING IS WRONG",
+ "paras": [
+  {
+   "wav": "build/narration/02_wrong/00.wav",
+   "dur": 7.2,
+   "sentences": [
+    {
+     "text": "At first, a pile of ancient bones in a riverbank has an obvious explanation.",
+     "start": 0,
+     "end": 3.24
+    },
+    {
+     "text": "A cemetery.",
+     "start": 3.92,
+     "end": 4.28
+    },
+    {
+     "text": "A burial ground, washed out by the river.",
+     "start": 4.8,
+     "end": 6.82
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/01.wav",
+   "dur": 6.51,
+   "sentences": [
+    {
+     "text": "But a cemetery looks a certain way.",
+     "start": 0.38,
+     "end": 1.98
+    },
+    {
+     "text": "Bodies are laid out.",
+     "start": 2.16,
+     "end": 3.08
+    },
+    {
+     "text": "They are buried with things: pottery, jewellery, tools.",
+     "start": 3.58,
+     "end": 6.1
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/02.wav",
+   "dur": 1.86,
+   "sentences": [
+    {
+     "text": "This was nothing like that.",
+     "start": 0.41,
+     "end": 1.57
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/03.wav",
+   "dur": 10.6,
+   "sentences": [
+    {
+     "text": "The bones were jumbled together, skulls apart from the bodies they belonged to.",
+     "start": 0.29,
+     "end": 3.69
+    },
+    {
+     "text": "In one spot, just twelve square metres, the excavators counted one thousand four hundred and seventy-eight bones.",
+     "start": 4.31,
+     "end": 10.35
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/04.wav",
+   "dur": 2.73,
+   "sentences": [
+    {
+     "text": "There were almost no grave goods at all.",
+     "start": 0.25,
+     "end": 2.37
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/05.wav",
+   "dur": 8.77,
+   "sentences": [
+    {
+     "text": "And the dead were not a cross-section of a village.",
+     "start": 0.36,
+     "end": 2.24
+    },
+    {
+     "text": "There were no old people, few if any children.",
+     "start": 2.88,
+     "end": 4.98
+    },
+    {
+     "text": "Most were men between about twenty and forty years old.",
+     "start": 5.76,
+     "end": 8.36
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/06.wav",
+   "dur": 2.35,
+   "sentences": [
+    {
+     "text": "Then the specialists looked at the skulls.",
+     "start": 0.41,
+     "end": 1.91
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/07.wav",
+   "dur": 9.38,
+   "sentences": [
+    {
+     "text": "More than forty skulls have been found.",
+     "start": 0.44,
+     "end": 1.88
+    },
+    {
+     "text": "Many of them carry wounds.",
+     "start": 2.62,
+     "end": 3.58
+    },
+    {
+     "text": "Some were smashed by heavy blows.",
+     "start": 4.3,
+     "end": 5.76
+    },
+    {
+     "text": "One still has a bronze arrowhead stuck in the bone.",
+     "start": 6.58,
+     "end": 8.9
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/08.wav",
+   "dur": 4.61,
+   "sentences": [
+    {
+     "text": "None of these wounds had healed.",
+     "start": 0.48,
+     "end": 1.58
+    },
+    {
+     "text": "Whatever happened to these men, it killed them.",
+     "start": 2.32,
+     "end": 4.38
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/09.wav",
+   "dur": 8.09,
+   "sentences": [
+    {
+     "text": "But some of them had healed wounds too, from earlier in their lives.",
+     "start": 0.23,
+     "end": 3.35
+    },
+    {
+     "text": "About a quarter of the skeletons show old injuries that had knitted back together.",
+     "start": 4.35,
+     "end": 7.59
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/10.wav",
+   "dur": 2.9,
+   "sentences": [
+    {
+     "text": "These were not farmers who had been unlucky once.",
+     "start": 0.5,
+     "end": 2.52
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_wrong/11.wav",
+   "dur": 1.96,
+   "sentences": [
+    {
+     "text": "These were men who had fought before.",
+     "start": 0.38,
+     "end": 1.62
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

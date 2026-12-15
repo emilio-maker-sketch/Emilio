@@ -1,0 +1,114 @@
+{
+ "id": "06_dead",
+ "title": "THE DEAD",
+ "paras": [
+  {
+   "wav": "build/narration/06_dead/00.wav",
+   "dur": 7.8,
+   "sentences": [
+    {
+     "text": "Today, the count stands at about a hundred and fifty people, from roughly twelve and a half thousand bones, along with around three hundred metal finds.",
+     "start": 0,
+     "end": 7.32
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_dead/01.wav",
+   "dur": 12.13,
+   "sentences": [
+    {
+     "text": "And the excavated area is tiny.",
+     "start": 0.48,
+     "end": 2.28
+    },
+    {
+     "text": "By 2017, the archaeologists had dug about four hundred and sixty square metres.",
+     "start": 3.24,
+     "end": 8.08
+    },
+    {
+     "text": "They estimate the battlefield is at least ten times bigger.",
+     "start": 8.82,
+     "end": 11.66
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_dead/02.wav",
+   "dur": 3.46,
+   "sentences": [
+    {
+     "text": "So the hundred and fifty are only the ones they have reached.",
+     "start": 0.47,
+     "end": 2.95
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_dead/03.wav",
+   "dur": 2.54,
+   "sentences": [
+    {
+     "text": "What happened to the bodies after the battle?",
+     "start": 0.51,
+     "end": 2.21
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_dead/04.wav",
+   "dur": 6.83,
+   "sentences": [
+    {
+     "text": "Almost nothing valuable was found with them.",
+     "start": 0.33,
+     "end": 2.49
+    },
+    {
+     "text": "The dead seem to have been stripped of weapons, ornaments and metal.",
+     "start": 2.49,
+     "end": 6.39
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_dead/05.wav",
+   "dur": 13.58,
+   "sentences": [
+    {
+     "text": "Many of the bones are no longer joined together.",
+     "start": 0.44,
+     "end": 2.34
+    },
+    {
+     "text": "One explanation is that the winners threw the bodies into the river, where they drifted, came apart, and settled into a quieter stretch of water, to be covered slowly by peat.",
+     "start": 3.16,
+     "end": 13.2
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_dead/06.wav",
+   "dur": 8.62,
+   "sentences": [
+    {
+     "text": "Researchers considered whether this could be a mass sacrifice instead of a battle.",
+     "start": 0.38,
+     "end": 4.12
+    },
+    {
+     "text": "They concluded it was unlikely.",
+     "start": 4.74,
+     "end": 5.92
+    },
+    {
+     "text": "These were men who died fighting.",
+     "start": 6.48,
+     "end": 8.36
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

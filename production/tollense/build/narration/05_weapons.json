@@ -1,0 +1,140 @@
+{
+ "id": "05_weapons",
+ "title": "THE WEAPONS",
+ "paras": [
+  {
+   "wav": "build/narration/05_weapons/00.wav",
+   "dur": 1.6,
+   "sentences": [
+    {
+     "text": "So how did they fight?",
+     "start": 0,
+     "end": 0.98
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_weapons/01.wav",
+   "dur": 8.06,
+   "sentences": [
+    {
+     "text": "The finds give us an unusually detailed answer.",
+     "start": 0.62,
+     "end": 3.24
+    },
+    {
+     "text": "Spears.",
+     "start": 3.78,
+     "end": 4.02
+    },
+    {
+     "text": "Knives.",
+     "start": 4.68,
+     "end": 4.9
+    },
+    {
+     "text": "Wooden clubs.",
+     "start": 5.72,
+     "end": 6.14
+    },
+    {
+     "text": "Arrows, many of them.",
+     "start": 6.58,
+     "end": 7.78
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_weapons/02.wav",
+   "dur": 4.94,
+   "sentences": [
+    {
+     "text": "Bronze arrowheads, and arrowheads made of flint, the much older technology.",
+     "start": 0.28,
+     "end": 4.32
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_weapons/03.wav",
+   "dur": 6.61,
+   "sentences": [
+    {
+     "text": "No complete sword has been found in the river section.",
+     "start": 0.62,
+     "end": 2.82
+    },
+    {
+     "text": "But some of the cuts on the bones look like sword wounds.",
+     "start": 3.44,
+     "end": 6.14
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_weapons/04.wav",
+   "dur": 5.79,
+   "sentences": [
+    {
+     "text": "And there were horses.",
+     "start": 0.47,
+     "end": 1.09
+    },
+    {
+     "text": "The remains of at least five horses lie among the human bones.",
+     "start": 2.13,
+     "end": 5.35
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_weapons/05.wav",
+   "dur": 10.03,
+   "sentences": [
+    {
+     "text": "Horses in a battle like this were not cheap.",
+     "start": 0.44,
+     "end": 2.64
+    },
+    {
+     "text": "Some researchers think they point to a small group of mounted warriors, perhaps leaders, fighting alongside men on foot.",
+     "start": 3.4,
+     "end": 9.62
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_weapons/06.wav",
+   "dur": 12.84,
+   "sentences": [
+    {
+     "text": "The very first bone, the arm bone found in 1996, may even tell part of that story.",
+     "start": 0.41,
+     "end": 6.17
+    },
+    {
+     "text": "The arrow went in at an angle that some researchers think fits an archer on the ground hitting a man on horseback.",
+     "start": 7.01,
+     "end": 12.49
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_weapons/07.wav",
+   "dur": 7.41,
+   "sentences": [
+    {
+     "text": "It is an interpretation, not a certainty.",
+     "start": 0.35,
+     "end": 2.81
+    },
+    {
+     "text": "But it is the kind of detail that a written record would never have kept.",
+     "start": 3.35,
+     "end": 7.13
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

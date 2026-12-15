@@ -1,0 +1,113 @@
+{
+ "id": "03_world",
+ "title": "A WORLD WITHOUT WRITING",
+ "paras": [
+  {
+   "wav": "build/narration/03_world/00.wav",
+   "dur": 5.35,
+   "sentences": [
+    {
+     "text": "To understand why this matters, we need to picture northern Europe around 1250 before Christ.",
+     "start": 0,
+     "end": 4.88
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_world/01.wav",
+   "dur": 14.06,
+   "sentences": [
+    {
+     "text": "Far to the south, this was the age of great written kingdoms.",
+     "start": 0.47,
+     "end": 3.59
+    },
+    {
+     "text": "In Egypt, Ramesses the Second was on the throne.",
+     "start": 4.49,
+     "end": 6.91
+    },
+    {
+     "text": "The Hittites ruled in Anatolia.",
+     "start": 7.75,
+     "end": 9.29
+    },
+    {
+     "text": "In Greece, the palaces of Mycenae kept their records on clay tablets.",
+     "start": 9.99,
+     "end": 13.51
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_world/02.wav",
+   "dur": 8.16,
+   "sentences": [
+    {
+     "text": "But in the north, there was no writing at all.",
+     "start": 0.55,
+     "end": 2.85
+    },
+    {
+     "text": "No kings' lists.",
+     "start": 3.49,
+     "end": 4.07
+    },
+    {
+     "text": "No chronicles.",
+     "start": 4.69,
+     "end": 5.37
+    },
+    {
+     "text": "Nothing that could tell us who fought whom.",
+     "start": 6.17,
+     "end": 7.85
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_world/03.wav",
+   "dur": 12.16,
+   "sentences": [
+    {
+     "text": "There were no towns here either.",
+     "start": 0.31,
+     "end": 1.65
+    },
+    {
+     "text": "People lived in small farms and hamlets, scattered across a landscape of forest, heath and wetland.",
+     "start": 2.21,
+     "end": 7.81
+    },
+    {
+     "text": "Researchers estimate there were only a few people per square kilometre.",
+     "start": 8.53,
+     "end": 11.83
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_world/04.wav",
+   "dur": 9.52,
+   "sentences": [
+    {
+     "text": "For a long time, historians imagined Bronze Age warfare in a place like this as small-scale: a raid, a feud, a few dozen men.",
+     "start": 0.33,
+     "end": 9.07
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_world/05.wav",
+   "dur": 3.87,
+   "sentences": [
+    {
+     "text": "What the Tollense Valley shows is something else entirely.",
+     "start": 0.45,
+     "end": 3.55
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

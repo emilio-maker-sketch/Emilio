@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tollense</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  @font-face { font-family: IDB; src: url(./fonts/InterDisplay-Black.otf); }
+  @font-face { font-family: IDX; src: url(./fonts/InterDisplay-ExtraBold.otf); }
+  @font-face { font-family: ISB; src: url(./fonts/Inter-SemiBold.otf); }
+  @font-face { font-family: CIN; src: url(./fonts/Cinzel.ttf); }
+  html, body { margin: 0; height: 100%; background: #0d0a08; overflow: hidden; font-family: ISB, Arial, sans-serif; }
+  canvas { display: block; }
+  #ov { position: absolute; inset: 0; pointer-events: none; }
+  .l { position: absolute; opacity: 0; white-space: nowrap; color: #fff; text-shadow: 0 .25vh 1.2vh rgba(0,0,0,.85), 0 0 .4vh rgba(0,0,0,.6); }
+  .pin { transform: translate(-50%, -100%); text-align: center; }
+  .pin b { display: block; font-family: IDX; font-size: 3.3vh; letter-spacing: .04em; }
+  .pin i { display: block; font-style: normal; font-size: 1.9vh; letter-spacing: .14em; text-transform: uppercase; color: #ffd37a; margin-top: .3vh; }
+  .pin:after { content: ""; display: block; width: .18vh; height: 4.5vh; margin: .8vh auto 0; background: linear-gradient(#ffd37a, rgba(255,211,122,0)); }
+  .pin.nostem:after { display: none; }
+  .lt { left: 6vw; bottom: 9vh; }
+  .lt i { display: block; font-style: normal; font-size: 2vh; letter-spacing: .32em; color: #ffc640; text-transform: uppercase; }
+  .lt b { display: block; font-family: IDX; font-size: 4.4vh; margin-top: .6vh; }
+  .lt s { display: block; text-decoration: none; font-size: 2.1vh; color: #eadfcb; margin-top: .6vh; }
+  .lt:before { content: ""; position: absolute; left: -1.6vw; top: .2vh; bottom: .2vh; width: .35vh; background: #ffc640; }
+  .big { left: 50%; top: 50%; transform: translate(-50%, -50%); text-align: center; }
+  .big b { display: block; font-family: IDB; font-size: 12vh; line-height: 1; letter-spacing: .01em; }
+  .big i { display: block; font-style: normal; font-size: 2.6vh; letter-spacing: .3em; color: #ffd37a; text-transform: uppercase; margin-top: 1.2vh; }
+  .big.mid b { font-size: 8vh; }
+  .stamp { left: 6vw; top: 7vh; }
+  .stamp i { display: block; font-style: normal; font-size: 2vh; letter-spacing: .34em; color: #ffc640; }
+  .stamp b { display: block; font-family: IDX; font-size: 3.6vh; margin-top: .4vh; letter-spacing: .03em; }
+  .note { right: 4vw; bottom: 4.5vh; font-size: 1.7vh; letter-spacing: .08em; background: rgba(0,0,0,.45); padding: .45vh .9vw; border-radius: .5vh; text-shadow: none; color: #e9e1d2; }
+  #card { position: absolute; left: 6vw; top: 50%; transform: translateY(-50%); opacity: 0; color: #fff; text-shadow: 0 .3vh 1.6vh rgba(0,0,0,.9); }
+  #card i { display: block; font-style: normal; font-size: 2.2vh; letter-spacing: .5em; color: #ffc640; }
+  #card b { display: block; font-family: CIN; font-weight: 700; font-size: 7.2vh; margin-top: 1vh; letter-spacing: .04em; }
+  #card u { display: block; height: .3vh; background: #ffc640; margin-top: 1.6vh; transform-origin: left; }
+  #title { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); opacity: 0; text-align: center; color: #fff; text-shadow: 0 .3vh 2vh rgba(0,0,0,.9); }
+  #title b { display: block; font-family: CIN; font-weight: 700; font-size: 13vh; letter-spacing: .12em; }
+  #title i { display: block; font-style: normal; font-size: 2.6vh; letter-spacing: .5em; color: #ffc640; margin-top: 1vh; }
+  #dip { position: absolute; inset: 0; background: #000; opacity: 0; }
+  #vig { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,.42) 100%); }
+  svg#tl { position: absolute; left: 0; top: 0; width: 100vw; height: 100vh; opacity: 0; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/build/three.module.min.js", "three/addons/": "./vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="ov"></div>
+<div id="vig"></div>
+<svg id="tl" viewBox="0 0 1920 1080"></svg>
+<div id="card"><i id="cardK"></i><b id="cardT"></b><u id="cardU"></u></div>
+<div id="title"><b>TOLLENSE</b><i>THE BATTLE NO ONE WROTE DOWN</i></div>
+<div id="dip"></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+{
+ "id": "11_changes",
+ "title": "WHAT IT CHANGES",
+ "paras": [
+  {
+   "wav": "build/narration/11_changes/00.wav",
+   "dur": 8.97,
+   "sentences": [
+    {
+     "text": "For a long time, prehistoric Europe was imagined as a world of small, peaceful farming communities, with war as something that came later, with cities and states.",
+     "start": 0,
+     "end": 8.4
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_changes/01.wav",
+   "dur": 2.53,
+   "sentences": [
+    {
+     "text": "The Tollense Valley breaks that picture.",
+     "start": 0.57,
+     "end": 2.27
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_changes/02.wav",
+   "dur": 13.74,
+   "sentences": [
+    {
+     "text": "Here, in a land without towns or writing, thousands of men gathered, some of them from far away.",
+     "start": 0.26,
+     "end": 5.78
+    },
+    {
+     "text": "They were organised.",
+     "start": 6.5,
+     "end": 6.8
+    },
+    {
+     "text": "Some had fought before.",
+     "start": 7.66,
+     "end": 8.44
+    },
+    {
+     "text": "Some rode horses.",
+     "start": 9.06,
+     "end": 9.88
+    },
+    {
+     "text": "They used bows, spears, clubs and bronze.",
+     "start": 10.6,
+     "end": 13.28
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_changes/03.wav",
+   "dur": 3.18,
+   "sentences": [
+    {
+     "text": "And in perhaps a single day, hundreds of them died.",
+     "start": 0.46,
+     "end": 2.94
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_changes/04.wav",
+   "dur": 4.27,
+   "sentences": [
+    {
+     "text": "The site is often called the oldest known battlefield in Europe.",
+     "start": 0.24,
+     "end": 3.78
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_changes/05.wav",
+   "dur": 12.59,
+   "sentences": [
+    {
+     "text": "What makes it extraordinary is not only its age.",
+     "start": 0.49,
+     "end": 2.55
+    },
+    {
+     "text": "It is that it was never meant to be remembered.",
+     "start": 3.21,
+     "end": 4.85
+    },
+    {
+     "text": "No one carved it in stone.",
+     "start": 5.71,
+     "end": 6.81
+    },
+    {
+     "text": "No one wrote it down.",
+     "start": 7.51,
+     "end": 8.45
+    },
+    {
+     "text": "It survived only because the river and the peat kept the dead.",
+     "start": 9.27,
+     "end": 12.39
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

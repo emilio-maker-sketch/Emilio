@@ -1,0 +1,12 @@
+{
+ "budget": {
+  "higgsfield": 76
+ },
+ "spend": [
+  {
+   "provider": "higgsfield",
+   "what": "narration 13 chapters, 11.4k chars (ElevenLabs Desmond)",
+   "credits": 34.0
+  }
+ ]
+}

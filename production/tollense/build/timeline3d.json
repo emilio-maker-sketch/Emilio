@@ -1,0 +1,1607 @@
+{
+ "lead": 0.8,
+ "gap": 2.4,
+ "total": 717.08,
+ "chapters": [
+  {
+   "id": "00_cold_open",
+   "title": "COLD OPEN",
+   "t0": 0.8,
+   "paras": [
+    {
+     "wav": "build/narration/00_cold_open/00.wav",
+     "t0": 0.8,
+     "dur": 5.62
+    },
+    {
+     "wav": "build/narration/00_cold_open/01.wav",
+     "t0": 6.42,
+     "dur": 5.64
+    },
+    {
+     "wav": "build/narration/00_cold_open/02.wav",
+     "t0": 12.06,
+     "dur": 6.08
+    },
+    {
+     "wav": "build/narration/00_cold_open/03.wav",
+     "t0": 18.14,
+     "dur": 5.03
+    },
+    {
+     "wav": "build/narration/00_cold_open/04.wav",
+     "t0": 23.17,
+     "dur": 1.22
+    },
+    {
+     "wav": "build/narration/00_cold_open/05.wav",
+     "t0": 24.39,
+     "dur": 6.1
+    },
+    {
+     "wav": "build/narration/00_cold_open/06.wav",
+     "t0": 30.49,
+     "dur": 4.89
+    },
+    {
+     "wav": "build/narration/00_cold_open/07.wav",
+     "t0": 35.38,
+     "dur": 6.77
+    },
+    {
+     "wav": "build/narration/00_cold_open/08.wav",
+     "t0": 42.15,
+     "dur": 3.91
+    },
+    {
+     "wav": "build/narration/00_cold_open/09.wav",
+     "t0": 46.06,
+     "dur": 4.65
+    },
+    {
+     "wav": "build/narration/00_cold_open/10.wav",
+     "t0": 50.71,
+     "dur": 7.53
+    }
+   ],
+   "s": [
+    [
+     0.8,
+     6.04,
+     "In the summer of 1996, the water in a small river in northern Germany was unusually low."
+    ],
+    [
+     6.8,
+     9.68,
+     "A volunteer walking the bank noticed something sticking out of the mud."
+    ],
+    [
+     10.5,
+     11.64,
+     "It was a human arm bone."
+    ],
+    [
+     12.48,
+     17.5,
+     "And lodged in it, still sharp after more than three thousand years, was the tip of a flint arrow."
+    ],
+    [
+     18.78,
+     19.2,
+     "One bone."
+    ],
+    [
+     19.86,
+     20.52,
+     "One arrowhead."
+    ],
+    [
+     21.14,
+     22.8,
+     "It could have been a single unlucky hunter."
+    ],
+    [
+     23.54,
+     24.0,
+     "It wasn't."
+    ],
+    [
+     24.78,
+     30.12,
+     "Over the next three decades, archaeologists would pull more than twelve thousand human bones out of this valley."
+    ],
+    [
+     30.86,
+     32.12,
+     "About a hundred and fifty men."
+    ],
+    [
+     32.52,
+     33.46,
+     "Most of them young."
+    ],
+    [
+     33.9,
+     35.02,
+     "Many with their skulls broken."
+    ],
+    [
+     35.74,
+     41.6,
+     "They had all died here, around 1250 before Christ, at a time when no one in northern Europe could write."
+    ],
+    [
+     42.7,
+     45.58,
+     "And then the evidence started to say something that shouldn't have been possible."
+    ],
+    [
+     46.54,
+     50.24,
+     "Some of the men who fought here may have come from more than five hundred kilometres away."
+    ],
+    [
+     51.18,
+     58.04,
+     "This is the story of a battle that history forgot, and of how archaeologists are reconstructing it, one bone at a time."
+    ]
+   ],
+   "dur": 57.44
+  },
+  {
+   "id": "01_bone",
+   "title": "THE BONE IN THE RIVERBANK",
+   "t0": 60.64,
+   "paras": [
+    {
+     "wav": "build/narration/01_bone/00.wav",
+     "t0": 60.64,
+     "dur": 7.34
+    },
+    {
+     "wav": "build/narration/01_bone/01.wav",
+     "t0": 67.98,
+     "dur": 6.09
+    },
+    {
+     "wav": "build/narration/01_bone/02.wav",
+     "t0": 74.07,
+     "dur": 6.61
+    },
+    {
+     "wav": "build/narration/01_bone/03.wav",
+     "t0": 80.68,
+     "dur": 12.0
+    },
+    {
+     "wav": "build/narration/01_bone/04.wav",
+     "t0": 92.68,
+     "dur": 3.16
+    },
+    {
+     "wav": "build/narration/01_bone/05.wav",
+     "t0": 95.84,
+     "dur": 12.18
+    },
+    {
+     "wav": "build/narration/01_bone/06.wav",
+     "t0": 108.02,
+     "dur": 6.62
+    }
+   ],
+   "s": [
+    [
+     60.64,
+     62.22,
+     "The Tollense is a quiet river."
+    ],
+    [
+     62.94,
+     67.48,
+     "It winds through wet meadows and low hills, about a hundred and forty kilometres north of Berlin."
+    ],
+    [
+     68.48,
+     71.54,
+     "Today there are cows, reeds, and a few anglers."
+    ],
+    [
+     72.12,
+     73.48,
+     "Nothing about it says battlefield."
+    ],
+    [
+     74.66,
+     80.24,
+     "The man who found the arm bone in 1996 reported it, and the state archaeologists came to look."
+    ],
+    [
+     81.12,
+     82.8,
+     "What they found next made them dig."
+    ],
+    [
+     83.68,
+     85.02,
+     "More bones came out of the bank."
+    ],
+    [
+     85.8,
+     87.72,
+     "Then a wooden club, carved from ash."
+    ],
+    [
+     87.72,
+     92.06,
+     "Then a second one, shaped like a hammer, made from the hard wood of the blackthorn."
+    ],
+    [
+     93.3,
+     94.2,
+     "Clubs are not tools."
+    ],
+    [
+     94.82,
+     95.3,
+     "They are weapons."
+    ],
+    [
+     96.38,
+     97.9,
+     "For years, the work went on slowly."
+    ],
+    [
+     98.82,
+     107.36,
+     "Then, from 2007, the site was excavated systematically, by the heritage office of Mecklenburg-Western Pomerania and the University of Greifswald."
+    ],
+    [
+     108.68,
+     110.22,
+     "Divers searched the riverbed."
+    ],
+    [
+     111.0,
+     112.36,
+     "Excavators cut into the banks."
+    ],
+    [
+     113.16,
+     114.42,
+     "And the numbers kept rising."
+    ]
+   ],
+   "dur": 54.0
+  },
+  {
+   "id": "02_wrong",
+   "title": "SOMETHING IS WRONG",
+   "t0": 117.04,
+   "paras": [
+    {
+     "wav": "build/narration/02_wrong/00.wav",
+     "t0": 117.04,
+     "dur": 7.2
+    },
+    {
+     "wav": "build/narration/02_wrong/01.wav",
+     "t0": 124.24,
+     "dur": 6.51
+    },
+    {
+     "wav": "build/narration/02_wrong/02.wav",
+     "t0": 130.75,
+     "dur": 1.86
+    },
+    {
+     "wav": "build/narration/02_wrong/03.wav",
+     "t0": 132.61,
+     "dur": 10.6
+    },
+    {
+     "wav": "build/narration/02_wrong/04.wav",
+     "t0": 143.21,
+     "dur": 2.73
+    },
+    {
+     "wav": "build/narration/02_wrong/05.wav",
+     "t0": 145.94,
+     "dur": 8.77
+    },
+    {
+     "wav": "build/narration/02_wrong/06.wav",
+     "t0": 154.71,
+     "dur": 2.35
+    },
+    {
+     "wav": "build/narration/02_wrong/07.wav",
+     "t0": 157.06,
+     "dur": 9.38
+    },
+    {
+     "wav": "build/narration/02_wrong/08.wav",
+     "t0": 166.44,
+     "dur": 4.61
+    },
+    {
+     "wav": "build/narration/02_wrong/09.wav",
+     "t0": 171.05,
+     "dur": 8.09
+    },
+    {
+     "wav": "build/narration/02_wrong/10.wav",
+     "t0": 179.14,
+     "dur": 2.9
+    },
+    {
+     "wav": "build/narration/02_wrong/11.wav",
+     "t0": 182.04,
+     "dur": 1.96
+    }
+   ],
+   "s": [
+    [
+     117.04,
+     120.28,
+     "At first, a pile of ancient bones in a riverbank has an obvious explanation."
+    ],
+    [
+     120.96,
+     121.32,
+     "A cemetery."
+    ],
+    [
+     121.84,
+     123.86,
+     "A burial ground, washed out by the river."
+    ],
+    [
+     124.62,
+     126.22,
+     "But a cemetery looks a certain way."
+    ],
+    [
+     126.4,
+     127.32,
+     "Bodies are laid out."
+    ],
+    [
+     127.82,
+     130.34,
+     "They are buried with things: pottery, jewellery, tools."
+    ],
+    [
+     131.16,
+     132.32,
+     "This was nothing like that."
+    ],
+    [
+     132.9,
+     136.3,
+     "The bones were jumbled together, skulls apart from the bodies they belonged to."
+    ],
+    [
+     136.92,
+     142.96,
+     "In one spot, just twelve square metres, the excavators counted one thousand four hundred and seventy-eight bones."
+    ],
+    [
+     143.46,
+     145.58,
+     "There were almost no grave goods at all."
+    ],
+    [
+     146.3,
+     148.18,
+     "And the dead were not a cross-section of a village."
+    ],
+    [
+     148.82,
+     150.92,
+     "There were no old people, few if any children."
+    ],
+    [
+     151.7,
+     154.3,
+     "Most were men between about twenty and forty years old."
+    ],
+    [
+     155.12,
+     156.62,
+     "Then the specialists looked at the skulls."
+    ],
+    [
+     157.5,
+     158.94,
+     "More than forty skulls have been found."
+    ],
+    [
+     159.68,
+     160.64,
+     "Many of them carry wounds."
+    ],
+    [
+     161.36,
+     162.82,
+     "Some were smashed by heavy blows."
+    ],
+    [
+     163.64,
+     165.96,
+     "One still has a bronze arrowhead stuck in the bone."
+    ],
+    [
+     166.92,
+     168.02,
+     "None of these wounds had healed."
+    ],
+    [
+     168.76,
+     170.82,
+     "Whatever happened to these men, it killed them."
+    ],
+    [
+     171.28,
+     174.4,
+     "But some of them had healed wounds too, from earlier in their lives."
+    ],
+    [
+     175.4,
+     178.64,
+     "About a quarter of the skeletons show old injuries that had knitted back together."
+    ],
+    [
+     179.64,
+     181.66,
+     "These were not farmers who had been unlucky once."
+    ],
+    [
+     182.42,
+     183.66,
+     "These were men who had fought before."
+    ]
+   ],
+   "dur": 66.96
+  },
+  {
+   "id": "03_world",
+   "title": "A WORLD WITHOUT WRITING",
+   "t0": 186.4,
+   "paras": [
+    {
+     "wav": "build/narration/03_world/00.wav",
+     "t0": 186.4,
+     "dur": 5.35
+    },
+    {
+     "wav": "build/narration/03_world/01.wav",
+     "t0": 191.75,
+     "dur": 14.06
+    },
+    {
+     "wav": "build/narration/03_world/02.wav",
+     "t0": 205.81,
+     "dur": 8.16
+    },
+    {
+     "wav": "build/narration/03_world/03.wav",
+     "t0": 213.97,
+     "dur": 12.16
+    },
+    {
+     "wav": "build/narration/03_world/04.wav",
+     "t0": 226.13,
+     "dur": 9.52
+    },
+    {
+     "wav": "build/narration/03_world/05.wav",
+     "t0": 235.65,
+     "dur": 3.87
+    }
+   ],
+   "s": [
+    [
+     186.4,
+     191.28,
+     "To understand why this matters, we need to picture northern Europe around 1250 before Christ."
+    ],
+    [
+     192.22,
+     195.34,
+     "Far to the south, this was the age of great written kingdoms."
+    ],
+    [
+     196.24,
+     198.66,
+     "In Egypt, Ramesses the Second was on the throne."
+    ],
+    [
+     199.5,
+     201.04,
+     "The Hittites ruled in Anatolia."
+    ],
+    [
+     201.74,
+     205.26,
+     "In Greece, the palaces of Mycenae kept their records on clay tablets."
+    ],
+    [
+     206.36,
+     208.66,
+     "But in the north, there was no writing at all."
+    ],
+    [
+     209.3,
+     209.88,
+     "No kings' lists."
+    ],
+    [
+     210.5,
+     211.18,
+     "No chronicles."
+    ],
+    [
+     211.98,
+     213.66,
+     "Nothing that could tell us who fought whom."
+    ],
+    [
+     214.28,
+     215.62,
+     "There were no towns here either."
+    ],
+    [
+     216.18,
+     221.78,
+     "People lived in small farms and hamlets, scattered across a landscape of forest, heath and wetland."
+    ],
+    [
+     222.5,
+     225.8,
+     "Researchers estimate there were only a few people per square kilometre."
+    ],
+    [
+     226.46,
+     235.2,
+     "For a long time, historians imagined Bronze Age warfare in a place like this as small-scale: a raid, a feud, a few dozen men."
+    ],
+    [
+     236.1,
+     239.2,
+     "What the Tollense Valley shows is something else entirely."
+    ]
+   ],
+   "dur": 53.12
+  },
+  {
+   "id": "04_crossing",
+   "title": "THE CROSSING",
+   "t0": 241.92,
+   "paras": [
+    {
+     "wav": "build/narration/04_crossing/00.wav",
+     "t0": 241.92,
+     "dur": 5.94
+    },
+    {
+     "wav": "build/narration/04_crossing/01.wav",
+     "t0": 247.86,
+     "dur": 7.96
+    },
+    {
+     "wav": "build/narration/04_crossing/02.wav",
+     "t0": 255.82,
+     "dur": 10.5
+    },
+    {
+     "wav": "build/narration/04_crossing/03.wav",
+     "t0": 266.32,
+     "dur": 6.47
+    },
+    {
+     "wav": "build/narration/04_crossing/04.wav",
+     "t0": 272.79,
+     "dur": 3.39
+    },
+    {
+     "wav": "build/narration/04_crossing/05.wav",
+     "t0": 276.18,
+     "dur": 4.03
+    },
+    {
+     "wav": "build/narration/04_crossing/06.wav",
+     "t0": 280.21,
+     "dur": 8.89
+    },
+    {
+     "wav": "build/narration/04_crossing/07.wav",
+     "t0": 289.1,
+     "dur": 3.38
+    }
+   ],
+   "s": [
+    [
+     241.92,
+     247.46,
+     "In 2013, researchers surveyed the valley floor with instruments that can see under the ground."
+    ],
+    [
+     248.26,
+     250.56,
+     "They found a line running straight across the wetland."
+    ],
+    [
+     251.18,
+     255.82,
+     "A causeway, about a hundred and twenty metres long, built of wooden posts and stone."
+    ],
+    [
+     255.82,
+     262.76,
+     "Radiocarbon dates showed that much of it was already old when the battle happened, more than five hundred years older."
+    ],
+    [
+     263.42,
+     266.02,
+     "Parts of it may have been repaired around the time of the fighting."
+    ],
+    [
+     266.62,
+     269.06,
+     "For centuries, this was a way across the valley."
+    ],
+    [
+     269.06,
+     272.3,
+     "A fixed point in a landscape of marsh and water."
+    ],
+    [
+     273.28,
+     275.68,
+     "And the bones lie along the river, close to it."
+    ],
+    [
+     276.68,
+     279.72,
+     "Archaeologists think the fighting may have started here, at the crossing."
+    ],
+    [
+     280.7,
+     281.28,
+     "Picture it."
+    ],
+    [
+     281.78,
+     283.58,
+     "A narrow track across the wet ground."
+    ],
+    [
+     284.14,
+     284.5,
+     "A river."
+    ],
+    [
+     285.42,
+     286.68,
+     "One group trying to get across."
+    ],
+    [
+     287.38,
+     288.64,
+     "Another trying to stop them."
+    ],
+    [
+     289.56,
+     292.3,
+     "Whoever controlled this crossing controlled the way through the valley."
+    ]
+   ],
+   "dur": 50.56
+  },
+  {
+   "id": "05_weapons",
+   "title": "THE WEAPONS",
+   "t0": 294.88,
+   "paras": [
+    {
+     "wav": "build/narration/05_weapons/00.wav",
+     "t0": 294.88,
+     "dur": 1.6
+    },
+    {
+     "wav": "build/narration/05_weapons/01.wav",
+     "t0": 296.48,
+     "dur": 8.06
+    },
+    {
+     "wav": "build/narration/05_weapons/02.wav",
+     "t0": 304.54,
+     "dur": 4.94
+    },
+    {
+     "wav": "build/narration/05_weapons/03.wav",
+     "t0": 309.48,
+     "dur": 6.61
+    },
+    {
+     "wav": "build/narration/05_weapons/04.wav",
+     "t0": 316.09,
+     "dur": 5.79
+    },
+    {
+     "wav": "build/narration/05_weapons/05.wav",
+     "t0": 321.88,
+     "dur": 10.03
+    },
+    {
+     "wav": "build/narration/05_weapons/06.wav",
+     "t0": 331.91,
+     "dur": 12.84
+    },
+    {
+     "wav": "build/narration/05_weapons/07.wav",
+     "t0": 344.75,
+     "dur": 7.41
+    }
+   ],
+   "s": [
+    [
+     294.88,
+     295.86,
+     "So how did they fight?"
+    ],
+    [
+     297.1,
+     299.72,
+     "The finds give us an unusually detailed answer."
+    ],
+    [
+     300.26,
+     300.5,
+     "Spears."
+    ],
+    [
+     301.16,
+     301.38,
+     "Knives."
+    ],
+    [
+     302.2,
+     302.62,
+     "Wooden clubs."
+    ],
+    [
+     303.06,
+     304.26,
+     "Arrows, many of them."
+    ],
+    [
+     304.82,
+     308.86,
+     "Bronze arrowheads, and arrowheads made of flint, the much older technology."
+    ],
+    [
+     310.1,
+     312.3,
+     "No complete sword has been found in the river section."
+    ],
+    [
+     312.92,
+     315.62,
+     "But some of the cuts on the bones look like sword wounds."
+    ],
+    [
+     316.56,
+     317.18,
+     "And there were horses."
+    ],
+    [
+     318.22,
+     321.44,
+     "The remains of at least five horses lie among the human bones."
+    ],
+    [
+     322.32,
+     324.52,
+     "Horses in a battle like this were not cheap."
+    ],
+    [
+     325.28,
+     331.5,
+     "Some researchers think they point to a small group of mounted warriors, perhaps leaders, fighting alongside men on foot."
+    ],
+    [
+     332.32,
+     338.08,
+     "The very first bone, the arm bone found in 1996, may even tell part of that story."
+    ],
+    [
+     338.92,
+     344.4,
+     "The arrow went in at an angle that some researchers think fits an archer on the ground hitting a man on horseback."
+    ],
+    [
+     345.1,
+     347.56,
+     "It is an interpretation, not a certainty."
+    ],
+    [
+     348.1,
+     351.88,
+     "But it is the kind of detail that a written record would never have kept."
+    ]
+   ],
+   "dur": 57.28
+  },
+  {
+   "id": "06_dead",
+   "title": "THE DEAD",
+   "t0": 354.56,
+   "paras": [
+    {
+     "wav": "build/narration/06_dead/00.wav",
+     "t0": 354.56,
+     "dur": 7.8
+    },
+    {
+     "wav": "build/narration/06_dead/01.wav",
+     "t0": 362.36,
+     "dur": 12.13
+    },
+    {
+     "wav": "build/narration/06_dead/02.wav",
+     "t0": 374.49,
+     "dur": 3.46
+    },
+    {
+     "wav": "build/narration/06_dead/03.wav",
+     "t0": 377.95,
+     "dur": 2.54
+    },
+    {
+     "wav": "build/narration/06_dead/04.wav",
+     "t0": 380.49,
+     "dur": 6.83
+    },
+    {
+     "wav": "build/narration/06_dead/05.wav",
+     "t0": 387.32,
+     "dur": 13.58
+    },
+    {
+     "wav": "build/narration/06_dead/06.wav",
+     "t0": 400.9,
+     "dur": 8.62
+    }
+   ],
+   "s": [
+    [
+     354.56,
+     361.88,
+     "Today, the count stands at about a hundred and fifty people, from roughly twelve and a half thousand bones, along with around three hundred metal finds."
+    ],
+    [
+     362.84,
+     364.64,
+     "And the excavated area is tiny."
+    ],
+    [
+     365.6,
+     370.44,
+     "By 2017, the archaeologists had dug about four hundred and sixty square metres."
+    ],
+    [
+     371.18,
+     374.02,
+     "They estimate the battlefield is at least ten times bigger."
+    ],
+    [
+     374.96,
+     377.44,
+     "So the hundred and fifty are only the ones they have reached."
+    ],
+    [
+     378.46,
+     380.16,
+     "What happened to the bodies after the battle?"
+    ],
+    [
+     380.82,
+     382.98,
+     "Almost nothing valuable was found with them."
+    ],
+    [
+     382.98,
+     386.88,
+     "The dead seem to have been stripped of weapons, ornaments and metal."
+    ],
+    [
+     387.76,
+     389.66,
+     "Many of the bones are no longer joined together."
+    ],
+    [
+     390.48,
+     400.52,
+     "One explanation is that the winners threw the bodies into the river, where they drifted, came apart, and settled into a quieter stretch of water, to be covered slowly by peat."
+    ],
+    [
+     401.28,
+     405.02,
+     "Researchers considered whether this could be a mass sacrifice instead of a battle."
+    ],
+    [
+     405.64,
+     406.82,
+     "They concluded it was unlikely."
+    ],
+    [
+     407.38,
+     409.26,
+     "These were men who died fighting."
+    ]
+   ],
+   "dur": 54.96
+  },
+  {
+   "id": "07_how_many",
+   "title": "HOW MANY FOUGHT?",
+   "t0": 411.92,
+   "paras": [
+    {
+     "wav": "build/narration/07_how_many/00.wav",
+     "t0": 411.92,
+     "dur": 5.15
+    },
+    {
+     "wav": "build/narration/07_how_many/01.wav",
+     "t0": 417.07,
+     "dur": 5.66
+    },
+    {
+     "wav": "build/narration/07_how_many/02.wav",
+     "t0": 422.73,
+     "dur": 9.67
+    },
+    {
+     "wav": "build/narration/07_how_many/03.wav",
+     "t0": 432.4,
+     "dur": 3.11
+    },
+    {
+     "wav": "build/narration/07_how_many/04.wav",
+     "t0": 435.51,
+     "dur": 6.58
+    },
+    {
+     "wav": "build/narration/07_how_many/05.wav",
+     "t0": 442.09,
+     "dur": 2.38
+    },
+    {
+     "wav": "build/narration/07_how_many/06.wav",
+     "t0": 444.47,
+     "dur": 2.01
+    }
+   ],
+   "s": [
+    [
+     411.92,
+     416.46,
+     "If a hundred and fifty bodies have been found in such a small area, how many died in total?"
+    ],
+    [
+     417.68,
+     422.32,
+     "The researchers' estimates run from about seven hundred and fifty to more than a thousand dead."
+    ],
+    [
+     423.14,
+     427.66,
+     "And if those were only part of the men who took part, the battle may have involved thousands of fighters."
+    ],
+    [
+     428.18,
+     431.96,
+     "Published estimates range from about two thousand to five thousand or more."
+    ],
+    [
+     432.84,
+     435.1,
+     "Remember how thinly populated this land was."
+    ],
+    [
+     435.92,
+     439.58,
+     "To put thousands of armed men in one place, someone had to gather them."
+    ],
+    [
+     439.7,
+     440.26,
+     "Feed them."
+    ],
+    [
+     440.5,
+     441.02,
+     "Move them."
+    ],
+    [
+     441.32,
+     441.84,
+     "Lead them."
+    ],
+    [
+     442.34,
+     443.98,
+     "That is not a feud between two villages."
+    ],
+    [
+     444.96,
+     445.96,
+     "That is an army."
+    ]
+   ],
+   "dur": 34.56
+  },
+  {
+   "id": "08_toolkit",
+   "title": "THE TOOLKIT IN THE RIVER",
+   "t0": 448.88,
+   "paras": [
+    {
+     "wav": "build/narration/08_toolkit/00.wav",
+     "t0": 448.88,
+     "dur": 4.2
+    },
+    {
+     "wav": "build/narration/08_toolkit/01.wav",
+     "t0": 453.08,
+     "dur": 7.06
+    },
+    {
+     "wav": "build/narration/08_toolkit/02.wav",
+     "t0": 460.14,
+     "dur": 13.41
+    },
+    {
+     "wav": "build/narration/08_toolkit/03.wav",
+     "t0": 473.55,
+     "dur": 9.33
+    },
+    {
+     "wav": "build/narration/08_toolkit/04.wav",
+     "t0": 482.88,
+     "dur": 6.12
+    },
+    {
+     "wav": "build/narration/08_toolkit/05.wav",
+     "t0": 489.0,
+     "dur": 3.84
+    },
+    {
+     "wav": "build/narration/08_toolkit/06.wav",
+     "t0": 492.84,
+     "dur": 8.03
+    },
+    {
+     "wav": "build/narration/08_toolkit/07.wav",
+     "t0": 500.87,
+     "dur": 3.53
+    }
+   ],
+   "s": [
+    [
+     448.88,
+     453.08,
+     "In 2016, divers searching the riverbed found something that the looters had missed."
+    ],
+    [
+     453.08,
+     459.72,
+     "Thirty-one bronze objects, lying close together, as if they had once been inside a bag or a small box."
+    ],
+    [
+     460.56,
+     461.0,
+     "A chisel."
+    ],
+    [
+     461.96,
+     464.56,
+     "An awl, its handle of birch wood still preserved."
+    ],
+    [
+     465.5,
+     465.86,
+     "A knife."
+    ],
+    [
+     466.7,
+     468.04,
+     "Three small bronze cylinders."
+    ],
+    [
+     469.02,
+     473.16,
+     "And pieces of broken bronze, scrap metal, cut up into small fragments."
+    ],
+    [
+     473.94,
+     482.4,
+     "The researchers who published the find in 2019 interpreted it as the personal kit of a warrior, lost in the river during the fighting."
+    ],
+    [
+     483.36,
+     488.5,
+     "And the scrap bronze may have been a kind of money, carried by someone travelling far from home."
+    ],
+    [
+     489.5,
+     492.44,
+     "They suggested that the owner may have come from southern Central Europe."
+    ],
+    [
+     493.24,
+     494.76,
+     "Not every archaeologist is convinced."
+    ],
+    [
+     495.72,
+     500.32,
+     "One specialist asked why a warrior would carry a bag of scrap metal into battle at all."
+    ],
+    [
+     501.42,
+     504.1,
+     "But this bag was only the first clue pointing south."
+    ]
+   ],
+   "dur": 55.52
+  },
+  {
+   "id": "09_south",
+   "title": "WARRIORS FROM THE SOUTH",
+   "t0": 506.8,
+   "paras": [
+    {
+     "wav": "build/narration/09_south/00.wav",
+     "t0": 506.8,
+     "dur": 4.35
+    },
+    {
+     "wav": "build/narration/09_south/01.wav",
+     "t0": 511.15,
+     "dur": 8.08
+    },
+    {
+     "wav": "build/narration/09_south/02.wav",
+     "t0": 519.23,
+     "dur": 4.96
+    },
+    {
+     "wav": "build/narration/09_south/03.wav",
+     "t0": 524.19,
+     "dur": 9.45
+    },
+    {
+     "wav": "build/narration/09_south/04.wav",
+     "t0": 533.64,
+     "dur": 2.84
+    },
+    {
+     "wav": "build/narration/09_south/05.wav",
+     "t0": 536.48,
+     "dur": 8.26
+    },
+    {
+     "wav": "build/narration/09_south/06.wav",
+     "t0": 544.74,
+     "dur": 7.58
+    },
+    {
+     "wav": "build/narration/09_south/07.wav",
+     "t0": 552.32,
+     "dur": 4.54
+    },
+    {
+     "wav": "build/narration/09_south/08.wav",
+     "t0": 556.86,
+     "dur": 7.32
+    },
+    {
+     "wav": "build/narration/09_south/09.wav",
+     "t0": 564.18,
+     "dur": 4.54
+    },
+    {
+     "wav": "build/narration/09_south/10.wav",
+     "t0": 568.72,
+     "dur": 9.0
+    },
+    {
+     "wav": "build/narration/09_south/11.wav",
+     "t0": 577.72,
+     "dur": 9.13
+    },
+    {
+     "wav": "build/narration/09_south/12.wav",
+     "t0": 586.85,
+     "dur": 2.77
+    },
+    {
+     "wav": "build/narration/09_south/13.wav",
+     "t0": 589.62,
+     "dur": 5.58
+    }
+   ],
+   "s": [
+    [
+     506.8,
+     510.76,
+     "In 2024, a team of researchers published a study of the arrowheads."
+    ],
+    [
+     511.54,
+     518.82,
+     "They compared fifty-four bronze arrowheads from the Tollense Valley with more than four thousand seven hundred arrowheads from across Central Europe."
+    ],
+    [
+     519.64,
+     523.86,
+     "Some of the Tollense arrowheads were local types, the kind found in this part of Germany."
+    ],
+    [
+     524.52,
+     525.26,
+     "But others were different."
+    ],
+    [
+     525.96,
+     533.36,
+     "They matched types found far to the south, in the regions that are today Bavaria and Moravia, more than five hundred kilometres away."
+    ],
+    [
+     533.92,
+     536.08,
+     "And those southern types do not turn up in local graves."
+    ],
+    [
+     536.88,
+     541.06,
+     "If they had arrived through trade, you would expect to find them in the north in other places too."
+    ],
+    [
+     541.82,
+     544.2,
+     "Instead, they appear here, on a battlefield."
+    ],
+    [
+     545.28,
+     551.88,
+     "The researchers' conclusion: at least some of the fighters probably came from that distant southern region, and brought their arrows with them."
+    ],
+    [
+     552.76,
+     556.48,
+     "Other evidence points in the same direction, though not every study agrees."
+    ],
+    [
+     557.24,
+     563.58,
+     "Chemical signatures in the teeth and bones suggested two main groups among the dead, and that some of them had grown up elsewhere."
+    ],
+    [
+     564.78,
+     568.22,
+     "But for most individuals, no place of origin could be pinned down."
+    ],
+    [
+     569.22,
+     577.42,
+     "And when the DNA of fourteen of the dead was studied, they turned out to be genetically similar to each other, part of the broad population of central and northern Europe."
+    ],
+    [
+     578.02,
+     579.48,
+     "That study found something else, too."
+    ],
+    [
+     580.16,
+     586.32,
+     "None of them carried the genetic variant that lets adults digest milk, something most people in the region carry today."
+    ],
+    [
+     587.38,
+     589.16,
+     "And at least two of those fourteen were women."
+    ],
+    [
+     590.08,
+     591.26,
+     "So the picture is not simple."
+    ],
+    [
+     592.02,
+     594.94,
+     "But the arrowheads say clearly that this was not only a local quarrel."
+    ]
+   ],
+   "dur": 88.4
+  },
+  {
+   "id": "10_why",
+   "title": "WHY HERE?",
+   "t0": 597.6,
+   "paras": [
+    {
+     "wav": "build/narration/10_why/00.wav",
+     "t0": 597.6,
+     "dur": 4.09
+    },
+    {
+     "wav": "build/narration/10_why/01.wav",
+     "t0": 601.69,
+     "dur": 3.25
+    },
+    {
+     "wav": "build/narration/10_why/02.wav",
+     "t0": 604.94,
+     "dur": 10.93
+    },
+    {
+     "wav": "build/narration/10_why/03.wav",
+     "t0": 615.87,
+     "dur": 4.85
+    },
+    {
+     "wav": "build/narration/10_why/04.wav",
+     "t0": 620.72,
+     "dur": 7.55
+    },
+    {
+     "wav": "build/narration/10_why/05.wav",
+     "t0": 628.27,
+     "dur": 6.77
+    }
+   ],
+   "s": [
+    [
+     597.6,
+     601.24,
+     "Why would an army march hundreds of kilometres to fight in a northern river valley?"
+    ],
+    [
+     602.14,
+     602.9,
+     "We don't know."
+    ],
+    [
+     603.24,
+     604.64,
+     "And it is important to say so."
+    ],
+    [
+     605.24,
+     605.66,
+     "There are theories."
+    ],
+    [
+     606.76,
+     609.32,
+     "The causeway was a crossing point on a route through the valley."
+    ],
+    [
+     610.08,
+     615.4,
+     "Some researchers think the fighting was about control of that route, and of the goods that moved along it, such as metal."
+    ],
+    [
+     616.34,
+     620.38,
+     "Others see it as a raid that went wrong, or an invasion that was stopped at the river."
+    ],
+    [
+     621.06,
+     622.18,
+     "And it was a time of upheaval."
+    ],
+    [
+     623.04,
+     627.8,
+     "Within a few generations, many of the great written kingdoms of the eastern Mediterranean would collapse."
+    ],
+    [
+     628.74,
+     631.16,
+     "But nothing written links those events to this valley."
+    ],
+    [
+     632.04,
+     634.82,
+     "What we have are the bones, the weapons, and the river."
+    ]
+   ],
+   "dur": 37.44
+  },
+  {
+   "id": "11_changes",
+   "title": "WHAT IT CHANGES",
+   "t0": 637.44,
+   "paras": [
+    {
+     "wav": "build/narration/11_changes/00.wav",
+     "t0": 637.44,
+     "dur": 8.97
+    },
+    {
+     "wav": "build/narration/11_changes/01.wav",
+     "t0": 646.41,
+     "dur": 2.53
+    },
+    {
+     "wav": "build/narration/11_changes/02.wav",
+     "t0": 648.94,
+     "dur": 13.74
+    },
+    {
+     "wav": "build/narration/11_changes/03.wav",
+     "t0": 662.68,
+     "dur": 3.18
+    },
+    {
+     "wav": "build/narration/11_changes/04.wav",
+     "t0": 665.86,
+     "dur": 4.27
+    },
+    {
+     "wav": "build/narration/11_changes/05.wav",
+     "t0": 670.13,
+     "dur": 12.59
+    }
+   ],
+   "s": [
+    [
+     637.44,
+     645.84,
+     "For a long time, prehistoric Europe was imagined as a world of small, peaceful farming communities, with war as something that came later, with cities and states."
+    ],
+    [
+     646.98,
+     648.68,
+     "The Tollense Valley breaks that picture."
+    ],
+    [
+     649.2,
+     654.72,
+     "Here, in a land without towns or writing, thousands of men gathered, some of them from far away."
+    ],
+    [
+     655.44,
+     655.74,
+     "They were organised."
+    ],
+    [
+     656.6,
+     657.38,
+     "Some had fought before."
+    ],
+    [
+     658.0,
+     658.82,
+     "Some rode horses."
+    ],
+    [
+     659.54,
+     662.22,
+     "They used bows, spears, clubs and bronze."
+    ],
+    [
+     663.14,
+     665.62,
+     "And in perhaps a single day, hundreds of them died."
+    ],
+    [
+     666.1,
+     669.64,
+     "The site is often called the oldest known battlefield in Europe."
+    ],
+    [
+     670.62,
+     672.68,
+     "What makes it extraordinary is not only its age."
+    ],
+    [
+     673.34,
+     674.98,
+     "It is that it was never meant to be remembered."
+    ],
+    [
+     675.84,
+     676.94,
+     "No one carved it in stone."
+    ],
+    [
+     677.64,
+     678.58,
+     "No one wrote it down."
+    ],
+    [
+     679.4,
+     682.52,
+     "It survived only because the river and the peat kept the dead."
+    ]
+   ],
+   "dur": 45.28
+  },
+  {
+   "id": "12_peat",
+   "title": "STILL UNDER THE PEAT",
+   "t0": 685.12,
+   "paras": [
+    {
+     "wav": "build/narration/12_peat/00.wav",
+     "t0": 685.12,
+     "dur": 2.47
+    },
+    {
+     "wav": "build/narration/12_peat/01.wav",
+     "t0": 687.59,
+     "dur": 6.73
+    },
+    {
+     "wav": "build/narration/12_peat/02.wav",
+     "t0": 694.32,
+     "dur": 4.22
+    },
+    {
+     "wav": "build/narration/12_peat/03.wav",
+     "t0": 698.54,
+     "dur": 5.92
+    },
+    {
+     "wav": "build/narration/12_peat/04.wav",
+     "t0": 704.46,
+     "dur": 7.62
+    }
+   ],
+   "s": [
+    [
+     685.12,
+     687.1,
+     "Most of the battlefield has never been excavated."
+    ],
+    [
+     688.08,
+     693.82,
+     "Under a metre of peat, along a quiet river in northern Germany, there are probably hundreds more of the dead still waiting."
+    ],
+    [
+     694.82,
+     698.1,
+     "Every new season adds bones, arrowheads, and questions."
+    ],
+    [
+     698.98,
+     699.44,
+     "Who led them?"
+    ],
+    [
+     699.98,
+     700.3,
+     "Who won?"
+    ],
+    [
+     701.08,
+     703.98,
+     "And what was worth marching five hundred kilometres to fight for?"
+    ],
+    [
+     704.94,
+     711.86,
+     "The answers may still be down there, beneath the meadows, where the water was low one summer, and a single bone came out of the mud."
+    ]
+   ],
+   "dur": 26.96
+  }
+ ]
+}

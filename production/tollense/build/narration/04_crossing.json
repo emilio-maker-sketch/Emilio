@@ -1,0 +1,130 @@
+{
+ "id": "04_crossing",
+ "title": "THE CROSSING",
+ "paras": [
+  {
+   "wav": "build/narration/04_crossing/00.wav",
+   "dur": 5.94,
+   "sentences": [
+    {
+     "text": "In 2013, researchers surveyed the valley floor with instruments that can see under the ground.",
+     "start": 0,
+     "end": 5.54
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_crossing/01.wav",
+   "dur": 7.96,
+   "sentences": [
+    {
+     "text": "They found a line running straight across the wetland.",
+     "start": 0.4,
+     "end": 2.7
+    },
+    {
+     "text": "A causeway, about a hundred and twenty metres long, built of wooden posts and stone.",
+     "start": 3.32,
+     "end": 7.96
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_crossing/02.wav",
+   "dur": 10.5,
+   "sentences": [
+    {
+     "text": "Radiocarbon dates showed that much of it was already old when the battle happened, more than five hundred years older.",
+     "start": 0,
+     "end": 6.94
+    },
+    {
+     "text": "Parts of it may have been repaired around the time of the fighting.",
+     "start": 7.6,
+     "end": 10.2
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_crossing/03.wav",
+   "dur": 6.47,
+   "sentences": [
+    {
+     "text": "For centuries, this was a way across the valley.",
+     "start": 0.3,
+     "end": 2.74
+    },
+    {
+     "text": "A fixed point in a landscape of marsh and water.",
+     "start": 2.74,
+     "end": 5.98
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_crossing/04.wav",
+   "dur": 3.39,
+   "sentences": [
+    {
+     "text": "And the bones lie along the river, close to it.",
+     "start": 0.49,
+     "end": 2.89
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_crossing/05.wav",
+   "dur": 4.03,
+   "sentences": [
+    {
+     "text": "Archaeologists think the fighting may have started here, at the crossing.",
+     "start": 0.5,
+     "end": 3.54
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_crossing/06.wav",
+   "dur": 8.89,
+   "sentences": [
+    {
+     "text": "Picture it.",
+     "start": 0.49,
+     "end": 1.07
+    },
+    {
+     "text": "A narrow track across the wet ground.",
+     "start": 1.57,
+     "end": 3.37
+    },
+    {
+     "text": "A river.",
+     "start": 3.93,
+     "end": 4.29
+    },
+    {
+     "text": "One group trying to get across.",
+     "start": 5.21,
+     "end": 6.47
+    },
+    {
+     "text": "Another trying to stop them.",
+     "start": 7.17,
+     "end": 8.43
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_crossing/07.wav",
+   "dur": 3.38,
+   "sentences": [
+    {
+     "text": "Whoever controlled this crossing controlled the way through the valley.",
+     "start": 0.46,
+     "end": 3.2
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

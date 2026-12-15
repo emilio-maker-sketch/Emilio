@@ -1,0 +1,98 @@
+{
+ "id": "10_why",
+ "title": "WHY HERE?",
+ "paras": [
+  {
+   "wav": "build/narration/10_why/00.wav",
+   "dur": 4.09,
+   "sentences": [
+    {
+     "text": "Why would an army march hundreds of kilometres to fight in a northern river valley?",
+     "start": 0,
+     "end": 3.64
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_why/01.wav",
+   "dur": 3.25,
+   "sentences": [
+    {
+     "text": "We don't know.",
+     "start": 0.45,
+     "end": 1.21
+    },
+    {
+     "text": "And it is important to say so.",
+     "start": 1.55,
+     "end": 2.95
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_why/02.wav",
+   "dur": 10.93,
+   "sentences": [
+    {
+     "text": "There are theories.",
+     "start": 0.3,
+     "end": 0.72
+    },
+    {
+     "text": "The causeway was a crossing point on a route through the valley.",
+     "start": 1.82,
+     "end": 4.38
+    },
+    {
+     "text": "Some researchers think the fighting was about control of that route, and of the goods that moved along it, such as metal.",
+     "start": 5.14,
+     "end": 10.46
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_why/03.wav",
+   "dur": 4.85,
+   "sentences": [
+    {
+     "text": "Others see it as a raid that went wrong, or an invasion that was stopped at the river.",
+     "start": 0.47,
+     "end": 4.51
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_why/04.wav",
+   "dur": 7.55,
+   "sentences": [
+    {
+     "text": "And it was a time of upheaval.",
+     "start": 0.34,
+     "end": 1.46
+    },
+    {
+     "text": "Within a few generations, many of the great written kingdoms of the eastern Mediterranean would collapse.",
+     "start": 2.32,
+     "end": 7.08
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_why/05.wav",
+   "dur": 6.77,
+   "sentences": [
+    {
+     "text": "But nothing written links those events to this valley.",
+     "start": 0.47,
+     "end": 2.89
+    },
+    {
+     "text": "What we have are the bones, the weapons, and the river.",
+     "start": 3.77,
+     "end": 6.55
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

@@ -1,0 +1,181 @@
+{
+ "id": "09_south",
+ "title": "WARRIORS FROM THE SOUTH",
+ "paras": [
+  {
+   "wav": "build/narration/09_south/00.wav",
+   "dur": 4.35,
+   "sentences": [
+    {
+     "text": "In 2024, a team of researchers published a study of the arrowheads.",
+     "start": 0,
+     "end": 3.96
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/01.wav",
+   "dur": 8.08,
+   "sentences": [
+    {
+     "text": "They compared fifty-four bronze arrowheads from the Tollense Valley with more than four thousand seven hundred arrowheads from across Central Europe.",
+     "start": 0.39,
+     "end": 7.67
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/02.wav",
+   "dur": 4.96,
+   "sentences": [
+    {
+     "text": "Some of the Tollense arrowheads were local types, the kind found in this part of Germany.",
+     "start": 0.41,
+     "end": 4.63
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/03.wav",
+   "dur": 9.45,
+   "sentences": [
+    {
+     "text": "But others were different.",
+     "start": 0.33,
+     "end": 1.07
+    },
+    {
+     "text": "They matched types found far to the south, in the regions that are today Bavaria and Moravia, more than five hundred kilometres away.",
+     "start": 1.77,
+     "end": 9.17
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/04.wav",
+   "dur": 2.84,
+   "sentences": [
+    {
+     "text": "And those southern types do not turn up in local graves.",
+     "start": 0.28,
+     "end": 2.44
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/05.wav",
+   "dur": 8.26,
+   "sentences": [
+    {
+     "text": "If they had arrived through trade, you would expect to find them in the north in other places too.",
+     "start": 0.4,
+     "end": 4.58
+    },
+    {
+     "text": "Instead, they appear here, on a battlefield.",
+     "start": 5.34,
+     "end": 7.72
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/06.wav",
+   "dur": 7.58,
+   "sentences": [
+    {
+     "text": "The researchers' conclusion: at least some of the fighters probably came from that distant southern region, and brought their arrows with them.",
+     "start": 0.54,
+     "end": 7.14
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/07.wav",
+   "dur": 4.54,
+   "sentences": [
+    {
+     "text": "Other evidence points in the same direction, though not every study agrees.",
+     "start": 0.44,
+     "end": 4.16
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/08.wav",
+   "dur": 7.32,
+   "sentences": [
+    {
+     "text": "Chemical signatures in the teeth and bones suggested two main groups among the dead, and that some of them had grown up elsewhere.",
+     "start": 0.38,
+     "end": 6.72
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/09.wav",
+   "dur": 4.54,
+   "sentences": [
+    {
+     "text": "But for most individuals, no place of origin could be pinned down.",
+     "start": 0.6,
+     "end": 4.04
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/10.wav",
+   "dur": 9.0,
+   "sentences": [
+    {
+     "text": "And when the DNA of fourteen of the dead was studied, they turned out to be genetically similar to each other, part of the broad population of central and northern Europe.",
+     "start": 0.5,
+     "end": 8.7
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/11.wav",
+   "dur": 9.13,
+   "sentences": [
+    {
+     "text": "That study found something else, too.",
+     "start": 0.3,
+     "end": 1.76
+    },
+    {
+     "text": "None of them carried the genetic variant that lets adults digest milk, something most people in the region carry today.",
+     "start": 2.44,
+     "end": 8.6
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/12.wav",
+   "dur": 2.77,
+   "sentences": [
+    {
+     "text": "And at least two of those fourteen were women.",
+     "start": 0.53,
+     "end": 2.31
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_south/13.wav",
+   "dur": 5.58,
+   "sentences": [
+    {
+     "text": "So the picture is not simple.",
+     "start": 0.46,
+     "end": 1.64
+    },
+    {
+     "text": "But the arrowheads say clearly that this was not only a local quarrel.",
+     "start": 2.4,
+     "end": 5.32
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

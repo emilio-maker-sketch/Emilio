@@ -1,0 +1,72 @@
+{
+ "id": "12_peat",
+ "title": "STILL UNDER THE PEAT",
+ "paras": [
+  {
+   "wav": "build/narration/12_peat/00.wav",
+   "dur": 2.47,
+   "sentences": [
+    {
+     "text": "Most of the battlefield has never been excavated.",
+     "start": 0,
+     "end": 1.98
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_peat/01.wav",
+   "dur": 6.73,
+   "sentences": [
+    {
+     "text": "Under a metre of peat, along a quiet river in northern Germany, there are probably hundreds more of the dead still waiting.",
+     "start": 0.49,
+     "end": 6.23
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_peat/02.wav",
+   "dur": 4.22,
+   "sentences": [
+    {
+     "text": "Every new season adds bones, arrowheads, and questions.",
+     "start": 0.5,
+     "end": 3.78
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_peat/03.wav",
+   "dur": 5.92,
+   "sentences": [
+    {
+     "text": "Who led them?",
+     "start": 0.44,
+     "end": 0.9
+    },
+    {
+     "text": "Who won?",
+     "start": 1.44,
+     "end": 1.76
+    },
+    {
+     "text": "And what was worth marching five hundred kilometres to fight for?",
+     "start": 2.54,
+     "end": 5.44
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/12_peat/04.wav",
+   "dur": 7.62,
+   "sentences": [
+    {
+     "text": "The answers may still be down there, beneath the meadows, where the water was low one summer, and a single bone came out of the mud.",
+     "start": 0.48,
+     "end": 7.4
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}
