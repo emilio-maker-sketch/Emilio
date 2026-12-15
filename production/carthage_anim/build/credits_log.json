@@ -1,0 +1,23 @@
+{
+ "budget": {
+  "higgsfield": 5
+ },
+ "spend": [
+  {
+   "provider": "higgsfield",
+   "what": "style test 2 z_image + 2 soul_cinematic",
+   "credits": 0.54
+  },
+  {
+   "provider": "higgsfield",
+   "what": "14 z_image illustrations",
+   "credits": 2.1
+  },
+  {
+   "provider": "higgsfield",
+   "what": "Saguntum redo",
+   "credits": 0.15
+  }
+ ],
+ "total": 2.79
+}
