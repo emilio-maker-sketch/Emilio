@@ -184,3 +184,4 @@ production/cartagena_sample/*.srt
 production/cartagena_sample/stills*/
 production/cartagena_sample/*.qa.json
 production/cartagena_sample/composite.captions.json
+production/cartagena/build/render.out
