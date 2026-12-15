@@ -171,3 +171,16 @@ production/carthage_anim/build/full.mp4
 production/carthage_anim/build/full_check/
 production/carthage_anim/build/*.log
 production/carthage_anim/build/render.out
+delivery/cartagena/Cartagena_full_check/
+production/cartagena_sample/.remotion/
+production/cartagena_sample/.subtle/
+production/cartagena_sample/ann/
+production/cartagena_sample/*.mov
+production/cartagena_sample/*.mp4
+production/cartagena_sample/*.jpg
+production/cartagena_sample/*.out
+production/cartagena_sample/*.log
+production/cartagena_sample/*.srt
+production/cartagena_sample/stills*/
+production/cartagena_sample/*.qa.json
+production/cartagena_sample/composite.captions.json
