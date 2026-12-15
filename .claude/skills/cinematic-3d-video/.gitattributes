@@ -1,0 +1,5 @@
+# Repository tooling, not part of the skill: left out of release zips (git archive).
+evals export-ignore
+# Preview GIFs are for the README on GitHub; the skill does not need them, so the release zip stays small.
+examples/*/preview.gif export-ignore
+templates/blender/preview.gif export-ignore

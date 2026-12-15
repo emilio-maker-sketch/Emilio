@@ -1,0 +1,4 @@
+interface:
+  display_name: "True Story Video"
+  short_description: "Make a factual short and its editable production pack"
+  default_prompt: "Use $true-story-video to turn my selected story into a verified local MP4 and a separate edit ZIP I can reopen and recut."

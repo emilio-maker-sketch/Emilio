@@ -1,0 +1,387 @@
+// Self-test: command line: options, errors, --doctor, --serve, --check. Run all files with: node scripts/selftest.mjs
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { spawn, spawnSync } from 'node:child_process';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { BT709, EXAMPLES, SIZE, canvasScene, colorTags, evalScript, evals, firstFrameRGBA, hasEncoder, here, meanVolume, ok, probe, qaChecks, qaJson, render, root, run, runEval, smoke, tmp, writeScene } from './helpers.mjs';
+
+test('toolchain doctor passes and lists ffprobe, encoders and drawtext', () => {
+  const out = ok(['--doctor']);
+  // Blender is optional: where it is missing (as on CI) the doctor still passes.
+  for (const label of ['ffprobe', 'ffmpeg encoder libx264', 'ffmpeg encoder libvpx-vp9', 'ffmpeg encoder prores_ks', 'ffmpeg filter drawtext', 'Blender']) {
+    assert.match(out, new RegExp(`^(OK|MISSING \\(optional\\))  ${label} `, 'm'), label);
+  }
+});
+
+test('doctor skips .cmd wrappers Node.js cannot start and says so when only those are found (#45)', { skip: process.platform !== 'win32' && 'Windows only' }, () => {
+  const dir = path.join(tmp, 'cmd-shim');
+  fs.mkdirSync(dir, { recursive: true });
+  for (const name of ['ffmpeg', 'ffprobe']) fs.writeFileSync(path.join(dir, `${name}.cmd`), `@echo off\r\n${name}.exe %*\r\n`);
+  // The wrapper comes first on PATH: the real ffmpeg.exe behind it is used, with all its encoders.
+  const both = run(['--doctor'], { env: { ...process.env, PATH: dir + path.delimiter + process.env.PATH } }).out;
+  assert.match(both, /^OK {2}FFmpeg — .*ffmpeg\.exe$/m);
+  assert.match(both, /^OK {2}ffmpeg encoder libx264/m);
+  // Only the wrapper: FFmpeg is missing, and the detail names the wrapper instead of every encoder.
+  const only = run(['--doctor'], { env: { ...process.env, PATH: dir } });
+  assert.equal(only.code, 1);
+  assert.match(only.out, /MISSING {2}FFmpeg — only .*ffmpeg\.cmd was found, a wrapper script Node\.js cannot start; put the folder with ffmpeg\.exe on PATH/);
+  assert.doesNotMatch(only.out, /encoder libx264/);
+});
+
+test('doctor finds Blender where the Windows installer puts it, off PATH, and names the newest (#83)', { skip: process.platform !== 'win32' && 'Windows only' }, () => {
+  const pf = fs.mkdtempSync(path.join(tmp, 'program-files-'));
+  for (const name of ['Blender 4.9', 'Blender 4.10', 'Blender Launcher']) {
+    fs.mkdirSync(path.join(pf, 'Blender Foundation', name), { recursive: true });
+    fs.writeFileSync(path.join(pf, 'Blender Foundation', name, 'blender.exe'), '');
+  }
+  // No real Blender on PATH, and Program Files pointed at the fake one (Chrome is passed with CHROME_PATH).
+  const chrome = /^OK {2}Chrome or Edge — (.+)$/m.exec(ok(['--doctor']))[1];
+  const PATH = process.env.PATH.split(path.delimiter).filter((d) => d && !fs.existsSync(path.join(d, 'blender.exe'))).join(path.delimiter);
+  // Windows names are case-insensitive: drop ProgramFiles, Path and the like before setting them, or both copies reach
+  // the child. A 64-bit process also gets ProgramFiles reset from ProgramW6432 when it starts, so that is set too.
+  const withEnv = (vars) => ({ ...Object.fromEntries(Object.entries(process.env).filter(([k]) => !Object.keys(vars).some((v) => v.toUpperCase() === k.toUpperCase()))), ...vars });
+  const programFiles = (dir) => ({ PROGRAMFILES: dir, PROGRAMW6432: dir, 'PROGRAMFILES(X86)': dir });
+  const env = withEnv({ PATH, ...programFiles(pf), CHROME_PATH: chrome });
+  const found = run(['--doctor'], { env });
+  assert.equal(found.code, 0, found.out);
+  const dir = path.join(pf, 'Blender Foundation', 'Blender 4.10');
+  assert.ok(found.out.includes(`OK  Blender — Blender 4.10 at ${path.join(dir, 'blender.exe')}, not on PATH`), found.out);
+  assert.ok(found.out.includes(`$env:Path = "${dir};$env:Path"`), found.out);
+  // Nothing installed: an optional warning, and the toolchain still passes.
+  const none = run(['--doctor'], { env: withEnv({ PATH, ...programFiles(tmp), CHROME_PATH: chrome }) });
+  assert.equal(none.code, 0, none.out);
+  assert.match(none.out, /^MISSING \(optional\) {2}Blender — only needed for the Blender template/m);
+});
+
+test('doctor reads the version of the Blender on PATH, and warns when it does not start (#83)', { skip: process.platform === 'win32' && 'needs a shell-script blender' }, () => {
+  const dir = fs.mkdtempSync(path.join(tmp, 'fake-blender-'));
+  fs.writeFileSync(path.join(dir, 'blender'), '#!/bin/sh\n[ -n "$FAKE_FAIL" ] && exit 1\nprintf "Blender 4.2.3 LTS\\n\\tbuild date: 2024-10-21\\n"\n', { mode: 0o755 });
+  const doctor = (extra = {}) => run(['--doctor'], { env: { ...process.env, PATH: dir + path.delimiter + process.env.PATH, ...extra } });
+  const good = doctor();
+  assert.equal(good.code, 0, good.out);
+  assert.ok(good.out.includes(`OK  Blender — Blender 4.2.3 (${path.join(dir, 'blender')})`), good.out);
+  const bad = doctor({ FAKE_FAIL: '1' });
+  assert.equal(bad.code, 0, bad.out);
+  assert.match(bad.out, /^MISSING \(optional\) {2}Blender — .*did not start/m);
+});
+
+test('doctor fails without libx264 and only warns about optional encoders and drawtext', { skip: process.platform === 'win32' && 'needs a shell-script ffmpeg' }, () => {
+  const dir = fs.mkdtempSync(path.join(tmp, 'fake-ffmpeg-'));
+  fs.writeFileSync(path.join(dir, 'ffmpeg'), '#!/bin/sh\ncase "$*" in *-encoders*) printf "%s\\n" "$FAKE_ENCODERS";; *-filters*) printf "%s\\n" "$FAKE_FILTERS";; esac\n', { mode: 0o755 });
+  const doctor = (encoders) => run(['--doctor'], { env: { ...process.env, PATH: dir + path.delimiter + process.env.PATH, FAKE_ENCODERS: encoders, FAKE_FILTERS: ' .. scale  V->V  Scale' } });
+
+  const x264only = doctor(' V....D libx264              libx264 H.264\n V....D libx264rgb           libx264 H.264 RGB');
+  assert.equal(x264only.code, 0, x264only.out);
+  assert.match(x264only.out, /^OK  ffmpeg encoder libx264 /m);
+  for (const name of ['encoder libvpx-vp9', 'encoder prores_ks', 'filter drawtext']) assert.match(x264only.out, new RegExp(`^MISSING \\(optional\\)  ffmpeg ${name} `, 'm'));
+  assert.match(x264only.out, /optional features marked above are unavailable/);
+
+  const none = doctor(' V....D libx264rgb           libx264 H.264 RGB\n VFS... prores_ks_vulkan     Apple ProRes');
+  assert.notEqual(none.code, 0, none.out);
+  assert.match(none.out, /^MISSING  ffmpeg encoder libx264 /m);
+  assert.match(none.out, /^MISSING \(optional\)  ffmpeg encoder prores_ks /m);
+  assert.match(none.out, /Toolchain is incomplete/);
+});
+
+test('--start past the scene end, --end before --start and --end with --duration are reported clearly', () => {
+  const scene = writeScene('range-errors', '<!doctype html><script>window.__duration=1;window.seek=()=>{};window.__ready=true;</script>');
+  const past = run([scene, '--out', path.join(tmp, 'past.mp4'), '--start', '5', ...SIZE]);
+  assert.notEqual(past.code, 0);
+  assert.match(past.out, /--start 5s is at or past the end of the scene \(window\.__duration = 1s\)/);
+  assert.doesNotMatch(past.out, /Unknown duration/);
+  const backwards = run([scene, '--out', path.join(tmp, 'back.mp4'), '--start', '0.8', '--end', '0.5', ...SIZE]);
+  assert.notEqual(backwards.code, 0);
+  assert.match(backwards.out, /--end \(0\.5s\) must be after --start \(0\.8s\)/);
+  const f = path.join(tmp, 'end-and-duration.mp4');
+  const both = ok([smoke, '--out', f, '--end', '0.5', '--duration', '2', ...SIZE]);
+  assert.match(both, /using --end 0\.5s and ignoring --duration 2s/);
+  assert.equal(probe(f).video.nb_read_frames, '15');
+});
+
+test('stills whose times round to the same two decimals get different files', () => {
+  const d = path.join(tmp, 'stills-close');
+  ok([smoke, '--stills', '0.001,0.004,0.5', '--out', d, ...SIZE]);
+  assert.deepEqual(fs.readdirSync(d).sort(), ['frame_000.001s.png', 'frame_000.004s.png', 'frame_000.50s.png']);
+});
+
+test('progress is printed line by line when stderr is not a terminal', () => {
+  const out = ok([smoke, '--out', path.join(tmp, 'progress.mp4'), '--duration', '1', ...SIZE]);
+  assert.doesNotMatch(out, /\r/);
+  const lines = out.split('\n').filter((l) => /^\s*frame \d+\/30 /.test(l));
+  assert.ok(lines.length >= 5 && lines.length <= 11, lines.join('\n'));
+  assert.match(lines.at(-1), /frame 30\/30 /);
+});
+
+test('--version prints the newest released version from the CHANGELOG', () => {
+  const r = run(['--version']);
+  assert.equal(r.code, 0, r.out);
+  const released = /^## \[(\d+\.\d+\.\d+)\]/m.exec(fs.readFileSync(path.join(root, 'CHANGELOG.md'), 'utf8'))[1];
+  assert.equal(r.out.trim(), released);
+});
+
+test('the output is written in the format its extension names, and other extensions are refused', () => {
+  const info = (file) => {
+    const r = spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=format_name:stream=codec_name', '-of', 'json', file], { encoding: 'utf8' });
+    const j = JSON.parse(r.stdout);
+    return { format: j.format.format_name, codec: j.streams[0].codec_name };
+  };
+  const mov = path.join(tmp, 'ext.mov');
+  ok([smoke, '--out', mov, '--duration', '0.5', ...SIZE]);
+  assert.deepEqual(info(mov), { format: 'mov,mp4,m4a,3gp,3g2,mj2', codec: 'h264' });
+  if (hasEncoder('libvpx-vp9')) {
+    // It used to be an H.264 MP4 named .webm, which browsers may refuse to play.
+    const webm = path.join(tmp, 'ext.webm');
+    ok([smoke, '--out', webm, '--duration', '0.5', '--workers', '2', ...SIZE]);
+    assert.deepEqual(info(webm), { format: 'matroska,webm', codec: 'vp9' });
+    assert.equal(probe(webm).video.nb_read_frames, '15');
+    assert.deepEqual(colorTags(webm), { pix_fmt: 'yuv420p', ...BT709 });
+  }
+  for (const [name, msg] of [['ext.gif', /cannot be a \.gif: render an \.mp4 and add --gif/], ['ext.avi', /must end in \.mp4, \.m4v, \.mov or \.webm/], ['noext', /must end in/]]) {
+    const r = run([smoke, '--out', path.join(tmp, name), '--duration', '0.5', ...SIZE]);
+    assert.equal(r.code, 1, r.out);
+    assert.match(r.out, msg);
+    assert.ok(!fs.existsSync(path.join(tmp, name)), `${name} was written`);
+  }
+});
+
+test('--stills with --out name.png writes that one file', () => {
+  const f = path.join(tmp, 'single', 'cover.png');
+  ok([smoke, '--stills', '1', '--out', f, ...SIZE]);
+  assert.ok(fs.statSync(f).isFile(), 'a file, not a folder');
+  for (const [args, msg] of [
+    [['--stills', '1,2', '--out', path.join(tmp, 'two.png')], /holds one still, but --stills lists 2/],
+    [['--stills', '1', '--out', path.join(tmp, 'one.jpg')], /--stills writes PNG files/],
+    [['--stills', '1', '--sheet', '--out', path.join(tmp, 'sheet.png')], /--sheet needs a folder/],
+  ]) {
+    const r = run([smoke, ...args, ...SIZE]);
+    assert.equal(r.code, 1, r.out);
+    assert.match(r.out, msg);
+  }
+});
+
+test('scene folders with #, % and non-ASCII names load under --root', () => {
+  for (const name of ['video #2', '100% done', 'çalışma klasörü']) {
+    const dir = path.join(tmp, 'names', name);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.copyFileSync(smoke, path.join(dir, 'index.html'));
+    const out = ok([path.join(dir, 'index.html'), '--root', path.join(tmp, 'names'), '--check', ...SIZE]);
+    assert.match(out, /OK  No page errors or failed loads/, name);
+  }
+});
+
+test('--alpha rejects an mp4 output', () => {
+  const r = run([smoke, '--out', path.join(tmp, 'x.mp4'), '--alpha', ...SIZE]);
+  assert.notEqual(r.code, 0);
+  assert.match(r.out, /webm|mov/);
+});
+
+test('too-short viewports are rejected instead of hanging', () => {
+  const r = run([smoke, '--out', path.join(tmp, 'tiny.mp4'), '--width', '320', '--height', '120']);
+  assert.notEqual(r.code, 0);
+  assert.match(r.out, /at least 160/);
+});
+
+test('CLI validates numeric and enum options and supports --flag=value', () => {
+  const cases = [
+    [['--width=320', '--height=120'], /at least 160/],
+    [['--width', 'abc'], /--width must be a finite number/],
+    [['--width', '0'], /--width must be at least 2/],
+    [['--fps', '0'], /--fps must be greater than 0/],
+    [['--scale', '-1'], /--scale must be greater than 0/],
+    [['--blur', '0'], /--blur must be at least 1/],
+    [['--shutter', '0'], /--shutter must be greater than 0/],
+    [['--workers', 'abc'], /--workers must be a finite number/],
+    [['--timeout', 'abc'], /--timeout must be a finite number/],
+    [['--crf', '99'], /--crf must be at most 51/],
+    [['--duration', '0'], /--duration must be greater than 0/],
+    [['--gl', 'vulkan'], /--gl must be one of/],
+    [['--stills', '0,,2'], /--stills must be/],
+    [['--check', '--stills', '0'], /--check cannot be combined with --stills/],
+    [['--size', 'unknown'], /--size must be one of/],
+    [['--size', '0x360'], /--size dimensions must be at least 2/],
+    [['--size', '320x120'], /at least 160/],
+    [['--size', '321x180'], /even numbers/],
+    [['--widht', '1280'], /Unknown option --widht \(did you mean --width\?\)/],
+    [['--not-a-flag'], /Unknown option --not-a-flag/],
+  ];
+  for (const [args, pattern] of cases) {
+    const r = run([smoke, ...args]);
+    assert.notEqual(r.code, 0, args.join(' '));
+    assert.match(r.out, pattern, args.join(' '));
+  }
+  const badChrome = run(['--doctor'], { env: { ...process.env, CHROME_PATH: path.join(tmp, 'missing-chrome.exe') } });
+  assert.notEqual(badChrome.code, 0);
+  assert.match(badChrome.out, /CHROME_PATH does not exist/);
+});
+
+test('switches before the scene path do not swallow it; a missing scene fails', () => {
+  // --check / --verbose / --sheet take no value, so the next argument is still the scene
+  assert.match(ok(['--check', smoke, ...SIZE]), /OK\s+Contract:/);
+  assert.match(ok(['--verbose', '--check', smoke, ...SIZE]), /OK\s+Contract:/);
+  const d = path.join(tmp, 'switch-first');
+  ok(['--sheet', smoke, '--stills', '0,0.5', '--out', d, ...SIZE]);
+  assert.ok(fs.existsSync(path.join(d, 'sheet.png')), 'sheet.png written');
+  for (const args of [[], ['--check'], ['--alpha', '--out', path.join(tmp, 'x.webm')], ['--out', path.join(tmp, 'x.mp4')]]) {
+    const r = run(args);
+    assert.notEqual(r.code, 0, args.join(' ') || '(no arguments)');
+    assert.match(r.out, /no scene file given/, args.join(' ') || '(no arguments)');
+  }
+  const help = run(['--help']);
+  assert.equal(help.code, 0, help.out);
+  assert.match(help.out, /Usage/);
+  // Every flag the parser accepts is documented, so none is left accepted but unused.
+  const src = fs.readFileSync(render, 'utf8');
+  const known = [...src.match(/const KNOWN_FLAGS = new Set\(\[([\s\S]*?)\]\)/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
+  assert.ok(known.length > 20, 'KNOWN_FLAGS parsed');
+  for (const flag of known) assert.match(help.out, new RegExp(`--${flag}(?![\\w-])`), `--${flag} is in --help`);
+  const cache = run([smoke, '--cache', '--check', ...SIZE]); // the cache is on by default; --cache was accepted and ignored
+  assert.notEqual(cache.code, 0);
+  assert.match(cache.out, /Unknown option --cache\b/);
+});
+
+test('--size presets and WxH set output dimensions and allow --width/--height overrides', () => {
+  const checks = [
+    [['--size', '400x200'], 400, 200],
+    [['--size', '720p'], 1280, 720],
+    [['--size', 'vertical', '--width', '360'], 360, 1920],
+    [['--size', 'portrait'], 1080, 1350],
+    [['--size', '1440p'], 2560, 1440],
+  ];
+  for (const [idx, [args, ew, eh]] of checks.entries()) {
+    const outDir = path.join(tmp, `size-${idx}`);
+    ok([smoke, '--stills', '0', '--out', outDir, ...args]);
+    const png = fs.readFileSync(path.join(outDir, 'frame_000.00s.png'));
+    assert.equal(png.readUInt32BE(16), ew, args.join(' '));
+    assert.equal(png.readUInt32BE(20), eh, args.join(' '));
+  }
+});
+
+test('--serve validates --port and reports EADDRINUSE cleanly', async () => {
+  for (const bad of ['abc', '-1', '70000']) {
+    const r = run([smoke, '--serve', '--port', bad]);
+    assert.notEqual(r.code, 0, bad);
+    assert.match(r.out, /--port must be an integer/, bad);
+  }
+  const { createServer } = await import('node:http');
+  const blocker = createServer();
+  await new Promise((resolve) => blocker.listen(0, '127.0.0.1', resolve));
+  try {
+    const busyPort = blocker.address().port;
+    const r = run([smoke, '--serve', '--port', String(busyPort)]);
+    assert.notEqual(r.code, 0);
+    assert.match(r.out, /already in use/);
+  } finally {
+    await new Promise((resolve) => blocker.close(resolve));
+  }
+});
+
+test('--serve serves media MIME types and HTTP Range requests', async () => {
+  const dir = path.join(tmp, 'serve-range');
+  fs.mkdirSync(dir, { recursive: true });
+  const scene = path.join(dir, 'index.html');
+  fs.writeFileSync(scene, '<!doctype html><h1>ok</h1>');
+  fs.writeFileSync(path.join(dir, 'clip.mp4'), '0123456789');
+  fs.writeFileSync(path.join(dir, 'mesh.bin'), 'abcd');
+  const srv = spawn(process.execPath, [render, scene, '--serve', '--port', '0'], { stdio: ['ignore', 'pipe', 'pipe'] });
+  try {
+    const port = await new Promise((resolve, reject) => {
+      let buf = '';
+      const timer = setTimeout(() => reject(new Error('serve did not print URL')), 10000);
+      srv.stdout.on('data', (d) => {
+        buf += d;
+        const m = /http:\/\/localhost:(\d+)\//.exec(buf);
+        if (m) { clearTimeout(timer); resolve(Number(m[1])); }
+      });
+      srv.on('exit', (c) => { clearTimeout(timer); reject(new Error(`serve exited ${c}`)); });
+    });
+    const full = await fetch(`http://127.0.0.1:${port}/clip.mp4`);
+    assert.equal(full.status, 200);
+    assert.equal(full.headers.get('content-type'), 'video/mp4');
+    assert.equal(full.headers.get('accept-ranges'), 'bytes');
+    assert.equal(await full.text(), '0123456789');
+
+    const part = await fetch(`http://127.0.0.1:${port}/clip.mp4`, { headers: { Range: 'bytes=2-5' } });
+    assert.equal(part.status, 206);
+    assert.equal(part.headers.get('content-range'), 'bytes 2-5/10');
+    assert.equal(await part.text(), '2345');
+
+    const oob = await fetch(`http://127.0.0.1:${port}/clip.mp4`, { headers: { Range: 'bytes=99-' } });
+    assert.equal(oob.status, 416);
+    assert.equal(oob.headers.get('content-range'), 'bytes */10');
+
+    const bin = await fetch(`http://127.0.0.1:${port}/mesh.bin`);
+    assert.equal(bin.status, 200);
+    assert.equal(bin.headers.get('content-type'), 'application/octet-stream');
+  } finally {
+    srv.kill();
+    await new Promise((resolve) => srv.once('exit', resolve));
+  }
+});
+
+test('--check verifies valid scenes and fails on contract or page errors', () => {
+  const good = ok([smoke, '--check', ...SIZE]);
+  assert.match(good, /OK\s+WebGL:/);
+  assert.match(good, /OK\s+Contract:/);
+  assert.match(good, /OK\s+No page errors/);
+
+  const noSeek = writeScene('check-no-seek', '<!doctype html><script>window.__duration=1;window.__ready=true;</script>');
+  const r1 = run([noSeek, '--check', ...SIZE]);
+  assert.notEqual(r1.code, 0);
+  assert.match(r1.out, /window\.seek/);
+
+  const throwsInSeek = writeScene('check-throw', '<!doctype html><script>window.__duration=1;window.seek=(t)=>{if(t>0)throw new Error("boom")};window.__ready=true;</script>');
+  const r2 = run([throwsInSeek, '--check', ...SIZE]);
+  assert.notEqual(r2.code, 0);
+  assert.match(r2.out, /boom/);
+
+  const logsErr = writeScene('check-console-err', '<!doctype html><script>console.error("bad asset");window.__duration=1;window.seek=()=>{};window.__ready=true;</script>');
+  const r3 = run([logsErr, '--check', ...SIZE]);
+  assert.notEqual(r3.code, 0);
+  assert.match(r3.out, /bad asset/);
+});
+
+test('a scene stuck in an endless loop fails after --timeout instead of hanging', () => {
+  const scene = writeScene('endless', '<!doctype html><body><script>window.__duration = 1; window.seek = () => {}; for (;;) {}</script>');
+  const started = Date.now();
+  const r = run([scene, '--check', '--timeout', '3', ...SIZE], { timeout: 60000 });
+  assert.notEqual(r.code, null, 'the renderer hung');
+  assert.equal(r.code, 1, r.out);
+  assert.match(r.out, /did not answer within --timeout 3s/);
+  assert.ok(Date.now() - started < 30000, 'gave up long after --timeout');
+});
+
+test('page errors during a render exit non-zero unless --allow-errors', () => {
+  // Errors thrown outside seek() and console.error do not stop the render, so they used to pass silently.
+  const scene = writeScene('render-errors', `<!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c></canvas><script>
+    const c = document.getElementById('c'); c.width = innerWidth; c.height = innerHeight; const g = c.getContext('2d');
+    window.__duration = 1;
+    window.seek = (t) => {
+      g.fillStyle = '#08f'; g.fillRect(0, 0, c.width, c.height);
+      if (t >= 0.5 && !window.__failed) { window.__failed = true; console.error('texture missing'); setTimeout(() => { throw new Error('async boom'); }); }
+    };
+    window.seek(0); window.__ready = true;</script>`);
+  const f = path.join(tmp, 'errors.mp4');
+  const r = run([scene, '--out', f, ...SIZE]);
+  assert.notEqual(r.code, 0, r.out);
+  assert.match(r.out, /reported 2 error\(s\) during the render/);
+  assert.match(r.out, /texture missing/);
+  assert.match(r.out, /async boom/);
+  assert.match(r.out, /--allow-errors/);
+  assert.ok(fs.existsSync(f), 'the video is still written');
+  assert.equal(probe(f).video.nb_read_frames, '30');
+
+  const allowed = run([scene, '--out', path.join(tmp, 'errors-allowed.mp4'), '--allow-errors', ...SIZE]);
+  assert.equal(allowed.code, 0, allowed.out);
+  assert.match(allowed.out, /Warning: the scene reported 2 error/);
+
+  const d = path.join(tmp, 'errors-stills');
+  const s = run([scene, '--stills', '0,0.6', '--out', d, ...SIZE]);
+  assert.notEqual(s.code, 0, s.out);
+  assert.match(s.out, /texture missing/);
+  assert.ok(fs.existsSync(path.join(d, 'frame_000.60s.png')), 'stills are still written');
+  ok([scene, '--stills', '0,0.6', '--out', path.join(tmp, 'errors-stills-ok'), '--allow-errors', ...SIZE]);
+  ok([scene, '--stills', '0.2', '--out', path.join(tmp, 'errors-stills-clean'), ...SIZE]); // no error before t = 0.5
+});

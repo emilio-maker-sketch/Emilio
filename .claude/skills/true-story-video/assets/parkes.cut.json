@@ -1,0 +1,211 @@
+{
+  "title": "Parkes, the microwave door and a separate repeating fast radio burst",
+  "language": "zh-CN",
+  "purpose": "A worked edit handoff and optional technical review contract. The timeline covers the full cut. The review markers sample its riskiest frames.",
+  "delivery_state": "Local review master. Audience results unavailable.",
+  "export_check": "The initial master contained an audio timestamp gap from 82.240 to 82.320 seconds. A continuous re-encode of the original mix, remuxed with the same encoded picture, passed the declared contract.",
+  "expected": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 25,
+    "duration_s": 85.12,
+    "audio": "required",
+    "continuous_audio": true
+  },
+  "selected_opening": "The creator selected the microwave-door opening. Its first 3.52 seconds were retained. The choice was editorial.",
+  "sources": {
+    "experiment": {
+      "author": "Petroff et al.",
+      "url": "https://arxiv.org/pdf/1504.02165",
+      "locator": "Section 3.4 and figures 3 and 5. Section 4 gives the proposed shutdown mechanism."
+    },
+    "hourly": {
+      "author": "Petroff et al.",
+      "url": "https://arxiv.org/pdf/1504.02165#page=8",
+      "locator": "Figure 7, local-time count histogram. The noon-to-one bin contains 26 detections."
+    },
+    "vla": {
+      "author": "Chatterjee et al.",
+      "url": "https://arxiv.org/pdf/1701.01098#page=23",
+      "locator": "Extended Data Table 1, dates and positions from nine bursts"
+    },
+    "distance": {
+      "author": "Tendulkar et al.",
+      "url": "https://arxiv.org/pdf/1701.01100#page=1",
+      "locator": "Abstract and host spectroscopy, luminosity distance 972 Mpc"
+    },
+    "dish-photo": {
+      "credit": "David McClenaghan / CSIRO, ScienceImage 3632",
+      "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3632_The_CSIRO_Parkes_radio_telescope.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "treatment": "Cropped and animated camera move"
+    },
+    "host-photo": {
+      "credit": "Gemini Observatory/AURA/NSF/NRC",
+      "url": "https://noirlab.edu/public/images/gemini1701a/",
+      "download": "https://storage.noirlab.edu/media/archives/images/large/gemini1701a.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "treatment": "Cropped and enlarged. The original publisher supplied the red circle."
+    },
+    "reconstruction": {
+      "origin": "Original illustration and generated microwave close-up made for the film",
+      "label": "AI 情景示意 / 实验情景示意",
+      "scope": "Reconstructs the door action. The historical observation is supplied by the paper."
+    }
+  },
+  "beats": [
+    {
+      "in_s": 0,
+      "out_s": 3.52,
+      "edit": "Open on the approved kitchen question. The on-screen oven illustrates the action.",
+      "source_ids": [
+        "reconstruction"
+      ]
+    },
+    {
+      "in_s": 3.52,
+      "out_s": 7.36,
+      "edit": "Show the real telescope at Parkes. Identify what receives the radio waves.",
+      "source_ids": [
+        "dish-photo"
+      ]
+    },
+    {
+      "in_s": 7.36,
+      "out_s": 13,
+      "edit": "Let the lunchtime bin rise before saying 26. This is a count in the records.",
+      "source_ids": [
+        "hourly"
+      ]
+    },
+    {
+      "in_s": 13,
+      "out_s": 21.92,
+      "edit": "Show the telescope and interference monitor frequency bands separately. The monitor had ten-second sampling.",
+      "source_ids": [
+        "experiment"
+      ]
+    },
+    {
+      "in_s": 21.92,
+      "out_s": 26.64,
+      "edit": "Show the team allowing the cycle to finish. No such pulse was seen in that round.",
+      "source_ids": [
+        "experiment",
+        "reconstruction"
+      ]
+    },
+    {
+      "in_s": 26.64,
+      "out_s": 31.64,
+      "edit": "Show the changed action five days later. The door is opened during heating.",
+      "source_ids": [
+        "experiment",
+        "reconstruction"
+      ]
+    },
+    {
+      "in_s": 31.64,
+      "out_s": 42.28,
+      "edit": "Show one real profile and identify three successful detections. Make the observed amplitude audible during the marked interval.",
+      "source_ids": [
+        "experiment"
+      ]
+    },
+    {
+      "in_s": 42.28,
+      "out_s": 50.08,
+      "edit": "Attribute the magnetron shutdown explanation to the researchers. Keep the physical details appropriately qualified.",
+      "source_ids": [
+        "experiment"
+      ]
+    },
+    {
+      "in_s": 50.08,
+      "out_s": 56.6,
+      "edit": "Draw the direct path from the kitchen to the receiver at a suitable pointing angle. Kitchen to telescope was about 100 metres.",
+      "source_ids": [
+        "experiment"
+      ]
+    },
+    {
+      "in_s": 56.6,
+      "out_s": 63.04,
+      "edit": "Explicitly introduce a separate celestial source, FRB 121102.",
+      "source_ids": [
+        "vla",
+        "host-photo"
+      ]
+    },
+    {
+      "in_s": 63.04,
+      "out_s": 70.2,
+      "edit": "Plot the nine VLA burst dates. Two fall on 2 September 2016.",
+      "source_ids": [
+        "vla"
+      ]
+    },
+    {
+      "in_s": 70.2,
+      "out_s": 77.8,
+      "edit": "Start with the full Gemini optical image and push into the red circle. The optical smudge is the host galaxy.",
+      "source_ids": [
+        "host-photo",
+        "vla"
+      ]
+    },
+    {
+      "in_s": 77.8,
+      "out_s": 85.12,
+      "edit": "Return to the kitchen and put the two distances side by side. Round the luminosity distance to about three billion light-years.",
+      "source_ids": [
+        "experiment",
+        "distance",
+        "host-photo"
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "at_s": 0.88,
+      "look_for": "The selected opening question and a readable oven on the muted first shot."
+    },
+    {
+      "at_s": 29.96,
+      "look_for": "Door opens during heating. Check the reconstruction label and the timing of the narration."
+    },
+    {
+      "at_s": 40.96,
+      "look_for": "Cursor and audible amplitude use the same data. The on-screen text identifies sonification."
+    },
+    {
+      "at_s": 54.76,
+      "look_for": "The direct sight line ends at the receiver above the dish."
+    },
+    {
+      "at_s": 74.96,
+      "look_for": "Locate the faint host at the red circle's centre. The brighter star close to the lower rim is a different object."
+    },
+    {
+      "at_s": 82.24,
+      "look_for": "Check that the two distances, units, and two different sources remain clear without sound."
+    }
+  ],
+  "sound_mapping": {
+    "start_s": 40.296,
+    "end_s": 42.046,
+    "input": "Relative intensity digitized from the dedispersed upper profile in Figure 5, horizontal axis 100 to 800 ms.",
+    "output": "Amplitude of a chosen 440 Hz carrier. The 0.7-second interval is presented over 1.75 seconds with the other tracks silent."
+  },
+  "photo_target": {
+    "asset_id": "host-photo",
+    "original_size": [
+      1800,
+      1594
+    ],
+    "origin": "top left",
+    "x": 1318,
+    "y": 320,
+    "interpretation": "Approximate centre of the publisher's red circle in its upper-right inset."
+  }
+}
