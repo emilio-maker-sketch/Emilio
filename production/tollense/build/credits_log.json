@@ -6,7 +6,13 @@
   {
    "provider": "higgsfield",
    "what": "narration 13 chapters, 11.4k chars (ElevenLabs Desmond)",
-   "credits": 34.0
+   "credits": 35.25,
+   "note": "balance check: estimate was 34.0, actual drawdown 35.25"
   }
- ]
+ ],
+ "other_providers": {
+  "vidiq": 0,
+  "elevenlabs_direct": 0
+ },
+ "total_higgsfield": 35.25
 }
