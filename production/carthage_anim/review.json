@@ -1,0 +1,119 @@
+{
+ "a_carthage": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_hamilcar": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_hasdrubal": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_build": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_peninsula": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_palace": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_mine": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_silver": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_hannibal": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_tent": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_saguntum": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "crop lower: church with cross at top excluded",
+  "crop": [
+   0.25,
+   0.42,
+   0.83,
+   1.0
+  ]
+ },
+ "a_alps": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_cannae": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_arsenal": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "crop right: medieval-looking tower at left excluded",
+  "crop": [
+   0.3,
+   0.15,
+   1.0,
+   0.94
+  ]
+ },
+ "a_hostages": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "a_key": {
+  "status": "VERIFIED",
+  "kind": "reconstruction",
+  "note": "illustration checked at sheet size"
+ },
+ "g_m_lost": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "frames checked"
+ },
+ "g_m_route": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "frames checked"
+ },
+ "g_m_key": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "frames checked"
+ },
+ "g_c40000": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "frames checked"
+ },
+ "g_m_time": {
+  "status": "VERIFIED",
+  "kind": "graphic",
+  "note": "frames checked"
+ }
+}

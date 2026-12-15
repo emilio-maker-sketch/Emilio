@@ -1,0 +1,43 @@
+{
+ "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0",
+ "cues": [
+  {
+   "file": "Long Note Three.mp3",
+   "start": 0,
+   "end": 2.5,
+   "gain": 0.5,
+   "fade_in": 1.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Eternal Hope.mp3",
+   "start": 0,
+   "end": 59.23,
+   "gain": 0.5,
+   "fade_in": 1.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Dreams Become Real.mp3",
+   "start": 54.23,
+   "end": 115.96,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  },
+  {
+   "file": "Lost Frontier.mp3",
+   "start": 113.46,
+   "end": 198.14,
+   "gain": 0.5,
+   "fade_in": 3.0,
+   "fade_out": 3.0,
+   "offset": 0
+  }
+ ],
+ "sfx": [],
+ "ducks": []
+}

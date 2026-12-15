@@ -1,0 +1,186 @@
+{
+ "id": "01_new_city",
+ "title": "CHAPTER 1: THE NEW CITY",
+ "paras": [
+  {
+   "wav": "build/narration/01_new_city/00.wav",
+   "dur": 9.51,
+   "sentences": [
+    {
+     "text": "The coin found among the skulls was struck by Carthage, in the years when this city was its capital in Spain.",
+     "start": 0,
+     "end": 5.1
+    },
+    {
+     "text": "To see why Carthage was here at all, we go back a generation.",
+     "start": 6.14,
+     "end": 9.02
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_new_city/01.wav",
+   "dur": 13.7,
+   "sentences": [
+    {
+     "text": "In two hundred and forty-one before Christ, Carthage lost its first great war against Rome.",
+     "start": 0.49,
+     "end": 5.07
+    },
+    {
+     "text": "It lost Sicily, and then Sardinia.",
+     "start": 5.83,
+     "end": 7.85
+    },
+    {
+     "text": "Its greatest general, Hamilcar Barca, turned to a new frontier: Spain.",
+     "start": 8.67,
+     "end": 13.23
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_new_city/02.wav",
+   "dur": 10.13,
+   "sentences": [
+    {
+     "text": "Hamilcar died in Spain.",
+     "start": 0.47,
+     "end": 1.65
+    },
+    {
+     "text": "His son-in-law, Hasdrubal, took his place.",
+     "start": 2.31,
+     "end": 4.19
+    },
+    {
+     "text": "And in about two hundred and twenty-seven before Christ, Hasdrubal chose this coast for a new capital.",
+     "start": 4.95,
+     "end": 9.67
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_new_city/03.wav",
+   "dur": 13.05,
+   "sentences": [
+    {
+     "text": "He called it Qart Hadasht.",
+     "start": 0.46,
+     "end": 0.88
+    },
+    {
+     "text": "In the Punic language, it means simply \"New City\", the very same name as Carthage itself.",
+     "start": 2.74,
+     "end": 8.12
+    },
+    {
+     "text": "The Romans would later call it Carthago Nova: New Carthage.",
+     "start": 9.08,
+     "end": 12.86
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_new_city/04.wav",
+   "dur": 16.39,
+   "sentences": [
+    {
+     "text": "The place was made for war.",
+     "start": 0.19,
+     "end": 1.41
+    },
+    {
+     "text": "The city stood on a peninsula of five hills, joined to the mainland by a narrow neck of land.",
+     "start": 2.21,
+     "end": 6.77
+    },
+    {
+     "text": "To the south lay one of the finest harbours in the western Mediterranean, its mouth sheltered by an island.",
+     "start": 7.33,
+     "end": 12.63
+    },
+    {
+     "text": "Behind the city lay a wide, shallow lagoon.",
+     "start": 13.53,
+     "end": 16.03
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_new_city/05.wav",
+   "dur": 12.7,
+   "sentences": [
+    {
+     "text": "On the hill to the west stood Hasdrubal's palace.",
+     "start": 0.36,
+     "end": 2.7
+    },
+    {
+     "text": "On the hill to the east, a temple.",
+     "start": 3.62,
+     "end": 5.18
+    },
+    {
+     "text": "Around it all, the Carthaginians built a wall of stone and mud brick, and a stretch of it can still be seen in Cartagena today.",
+     "start": 6.04,
+     "end": 12.32
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_new_city/06.wav",
+   "dur": 8.15,
+   "sentences": [
+    {
+     "text": "And in the mountains nearby lay silver.",
+     "start": 0.38,
+     "end": 2.34
+    },
+    {
+     "text": "Rich mines that would one day be worked, it was said, by forty thousand people.",
+     "start": 3.02,
+     "end": 7.78
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_new_city/07.wav",
+   "dur": 5.75,
+   "sentences": [
+    {
+     "text": "Silver paid for armies.",
+     "start": 0.37,
+     "end": 1.49
+    },
+    {
+     "text": "And armies made the Barca family the masters of southern Spain.",
+     "start": 2.25,
+     "end": 5.29
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_new_city/08.wav",
+   "dur": 9.58,
+   "sentences": [
+    {
+     "text": "In two hundred and twenty-one, Hasdrubal was murdered.",
+     "start": 0.46,
+     "end": 2.88
+    },
+    {
+     "text": "The army chose a new commander, Hamilcar's son.",
+     "start": 3.82,
+     "end": 6.2
+    },
+    {
+     "text": "He was twenty-five years old, and his name was Hannibal.",
+     "start": 6.9,
+     "end": 9.3
+    }
+   ]
+  }
+ ],
+ "voice": "ElevenLabs Desmond (Higgsfield)"
+}

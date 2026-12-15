@@ -1,0 +1,375 @@
+{
+ "m_lost": {
+  "type": "map",
+  "dur": 10.0,
+  "bounds": [
+   -10.0,
+   19.0,
+   33.0,
+   45.5
+  ],
+  "basemap": "painted",
+  "cam": [
+   {
+    "t": 0,
+    "lon": 4.5,
+    "lat": 39.0,
+    "z": 1.0
+   },
+   {
+    "t": 9.0,
+    "lon": 4.0,
+    "lat": 38.8,
+    "z": 1.05
+   }
+  ],
+  "header": {
+   "kicker": "241\u2013237 BC",
+   "title": "CARTHAGE TURNS TO SPAIN",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "Carthage",
+    "lon": 10.32,
+    "lat": 36.85,
+    "style": "major",
+    "t": 0.3
+   },
+   {
+    "text": "Sicily (lost 241 BC)",
+    "lon": 14.0,
+    "lat": 37.5,
+    "style": "minor",
+    "t": 1.0,
+    "off": [
+     -60,
+     -70
+    ]
+   },
+   {
+    "text": "Sardinia (lost 238 BC)",
+    "lon": 9.0,
+    "lat": 40.0,
+    "style": "minor",
+    "t": 1.8
+   },
+   {
+    "text": "Gades",
+    "lon": -6.29,
+    "lat": 36.53,
+    "style": "minor",
+    "t": 2.8
+   }
+  ],
+  "regions": [
+   {
+    "text": "Iberia",
+    "lon": -4.5,
+    "lat": 40.0
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      10.32,
+      36.85
+     ],
+     [
+      8.5,
+      36.9
+     ],
+     [
+      6.0,
+      36.9
+     ],
+     [
+      3.0,
+      36.7
+     ],
+     [
+      0.0,
+      35.8
+     ],
+     [
+      -2.5,
+      35.3
+     ],
+     [
+      -5.3,
+      35.85
+     ],
+     [
+      -5.6,
+      36.0
+     ],
+     [
+      -6.29,
+      36.53
+     ]
+    ],
+    "bend": 0.0,
+    "style": "land",
+    "t": 3.0,
+    "len": 4.0
+   }
+  ],
+  "note": "Route simplified (Hamilcar marched along the African coast and crossed at the straits); positions approximate"
+ },
+ "m_route": {
+  "type": "map",
+  "dur": 12.0,
+  "bounds": [
+   -10.0,
+   19.0,
+   35.0,
+   48.0
+  ],
+  "basemap": "painted",
+  "cam": [
+   {
+    "t": 0,
+    "lon": 3.5,
+    "lat": 41.5,
+    "z": 1.0
+   },
+   {
+    "t": 11.0,
+    "lon": 4.5,
+    "lat": 42.0,
+    "z": 1.05
+   }
+  ],
+  "header": {
+   "kicker": "218 BC",
+   "title": "HANNIBAL MARCHES ON ITALY",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "New Carthage",
+    "lon": -0.98,
+    "lat": 37.6,
+    "style": "major",
+    "t": 0.3
+   },
+   {
+    "text": "Saguntum",
+    "lon": -0.27,
+    "lat": 39.68,
+    "style": "minor",
+    "t": 1.0,
+    "off": [
+     80,
+     0
+    ]
+   },
+   {
+    "text": "Cannae",
+    "lon": 16.13,
+    "lat": 41.3,
+    "style": "minor",
+    "t": 7.5,
+    "off": [
+     -90,
+     40
+    ]
+   },
+   {
+    "text": "Rome",
+    "lon": 12.5,
+    "lat": 41.9,
+    "style": "minor",
+    "t": 0.8
+   }
+  ],
+  "regions": [
+   {
+    "text": "Iberia",
+    "lon": -4.5,
+    "lat": 40.0
+   },
+   {
+    "text": "Alps",
+    "lon": 7.4,
+    "lat": 45.9,
+    "size": 30
+   },
+   {
+    "text": "Pyrenees",
+    "lon": 0.8,
+    "lat": 42.9,
+    "size": 26
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      -0.98,
+      37.6
+     ],
+     [
+      -0.4,
+      39.4
+     ],
+     [
+      0.8,
+      40.7
+     ],
+     [
+      2.2,
+      41.6
+     ],
+     [
+      3.0,
+      42.6
+     ],
+     [
+      4.8,
+      43.6
+     ],
+     [
+      6.6,
+      44.5
+     ],
+     [
+      7.7,
+      45.1
+     ],
+     [
+      8.5,
+      45.0
+     ],
+     [
+      10.5,
+      44.6
+     ],
+     [
+      12.2,
+      43.1
+     ],
+     [
+      14.5,
+      42.2
+     ],
+     [
+      16.1,
+      41.3
+     ]
+    ],
+    "bend": 0.0,
+    "style": "land",
+    "t": 2.0,
+    "len": 7.0
+   }
+  ],
+  "note": "Route simplified; positions approximate"
+ },
+ "m_key": {
+  "type": "map",
+  "dur": 9.0,
+  "bounds": [
+   -10.0,
+   5.0,
+   35.5,
+   44.5
+  ],
+  "basemap": "painted",
+  "cam": [
+   {
+    "t": 0,
+    "lon": -3.0,
+    "lat": 40.0,
+    "z": 1.0
+   },
+   {
+    "t": 8.0,
+    "lon": -1.5,
+    "lat": 38.6,
+    "z": 1.12
+   }
+  ],
+  "header": {
+   "kicker": "218\u2013209 BC",
+   "title": "THE KEY TO SPAIN",
+   "t": 0
+  },
+  "places": [
+   {
+    "text": "New Carthage",
+    "lon": -0.98,
+    "lat": 37.6,
+    "style": "major",
+    "t": 0.4,
+    "sub": "arsenal, treasury, hostages"
+   },
+   {
+    "text": "Gades",
+    "lon": -6.29,
+    "lat": 36.53,
+    "style": "minor",
+    "t": 1.4
+   },
+   {
+    "text": "Ebro",
+    "lon": 0.8,
+    "lat": 40.75,
+    "style": "minor",
+    "t": 2.0
+   }
+  ],
+  "regions": [
+   {
+    "text": "Iberia",
+    "lon": -4.0,
+    "lat": 40.3
+   }
+  ],
+  "note": "Positions approximate"
+ },
+ "c40000": {
+  "type": "counter",
+  "dur": 6.0,
+  "value": 40000,
+  "fmt": "{n}",
+  "kicker": "The silver mines",
+  "sub": "workers, it was said",
+  "source": "Polybius, in Strabo 3.2.10"
+ },
+ "m_time": {
+  "type": "chrono",
+  "dur": 12.0,
+  "kicker": "Carthage and Spain",
+  "title": "FROM DEFEAT TO WAR",
+  "events": [
+   {
+    "date": "241 BC",
+    "label": "First war lost",
+    "t": 0.4
+   },
+   {
+    "date": "237 BC",
+    "label": "Hamilcar to Spain",
+    "t": 1.4
+   },
+   {
+    "date": "227 BC",
+    "label": "New Carthage founded",
+    "t": 2.4
+   },
+   {
+    "date": "221 BC",
+    "label": "Hannibal in command",
+    "t": 3.4
+   },
+   {
+    "date": "218 BC",
+    "label": "War with Rome",
+    "t": 4.4,
+    "fire": true
+   }
+  ]
+ }
+}

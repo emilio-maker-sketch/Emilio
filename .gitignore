@@ -164,3 +164,10 @@ production/cartagena/build/*.log
 production/cartagena/build/full.mp4
 production/cartagena/build/full_check/
 production/cartagena/build/render.out
+production/carthage_anim/build/prep/
+production/carthage_anim/build/parts/
+production/carthage_anim/build/audio/
+production/carthage_anim/build/full.mp4
+production/carthage_anim/build/full_check/
+production/carthage_anim/build/*.log
+production/carthage_anim/build/render.out

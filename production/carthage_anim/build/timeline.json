@@ -1,0 +1,1124 @@
+{
+ "duration": 198.14,
+ "items": [
+  {
+   "type": "card",
+   "start": 0.0,
+   "dur": 2.0,
+   "line1": "CHAPTER 1",
+   "line2": "THE NEW CITY",
+   "chapter": "01_new_city",
+   "bg": {
+    "id": "01-03-0",
+    "grade": "neutral",
+    "desc": "a_build",
+    "clip": null,
+    "clip_from": 38.84,
+    "clip_dur": 10.66
+   }
+  },
+  {
+   "type": "voice",
+   "start": 1.6,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/01_new_city/00.wav",
+   "chapter": "01_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "01-00-0",
+   "sid": "01-00-0",
+   "chapter": "01_new_city",
+   "para": 0,
+   "start": 1.6,
+   "dur": 6.02,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_carthage",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_carthage.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "discovery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-00-1",
+   "sid": "01-00-1",
+   "chapter": "01_new_city",
+   "para": 0,
+   "start": 7.62,
+   "dur": 4.39,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_carthage.png",
+   "crop": [
+    0.1,
+    0.15,
+    0.8,
+    0.85
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "move": "reveal",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "discovery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-01-0",
+   "sid": "01-01-0",
+   "chapter": "01_new_city",
+   "para": 1,
+   "start": 12.01,
+   "dur": 6.31,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_time",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/motion/g_m_time.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/carthage_anim/build/motion/g_m_time.mp4",
+   "tone": "mystery",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 12.61,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/01_new_city/01.wav",
+   "chapter": "01_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "01-01-1",
+   "sid": "01-01-1",
+   "chapter": "01_new_city",
+   "para": 1,
+   "start": 18.32,
+   "dur": 2.84,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_lost",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/motion/g_m_lost.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/carthage_anim/build/motion/g_m_lost.mp4",
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-01-2",
+   "sid": "01-01-2",
+   "chapter": "01_new_city",
+   "para": 1,
+   "start": 21.16,
+   "dur": 6.05,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_hamilcar",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_hamilcar.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "mystery",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-02-0",
+   "sid": "01-02-0",
+   "chapter": "01_new_city",
+   "para": 2,
+   "start": 27.21,
+   "dur": 5.43,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_hasdrubal",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_hasdrubal.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 27.81,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/01_new_city/02.wav",
+   "chapter": "01_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "01-02-1",
+   "sid": "01-02-1",
+   "chapter": "01_new_city",
+   "para": 2,
+   "start": 32.64,
+   "dur": 6.2,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_hasdrubal.png",
+   "crop": [
+    0.35,
+    0.15,
+    0.95,
+    0.85
+   ],
+   "focus": [
+    0.6499999999999999,
+    0.5
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-03-0",
+   "sid": "01-03-0",
+   "chapter": "01_new_city",
+   "para": 3,
+   "start": 38.84,
+   "dur": 9.56,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_build",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_build.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lt": [
+    "Qart Hadasht",
+    "\u201cNew City\u201d in Punic"
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 39.44,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/01_new_city/03.wav",
+   "chapter": "01_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "01-03-1",
+   "sid": "01-03-1",
+   "chapter": "01_new_city",
+   "para": 3,
+   "start": 48.4,
+   "dur": 4.99,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_build.png",
+   "crop": [
+    0.2,
+    0.4,
+    0.9,
+    1.0
+   ],
+   "focus": [
+    0.55,
+    0.7
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-04-0",
+   "sid": "01-04-0",
+   "chapter": "01_new_city",
+   "para": 4,
+   "start": 53.39,
+   "dur": 7.81,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_peninsula",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_peninsula.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 53.99,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/01_new_city/04.wav",
+   "chapter": "01_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "01-04-1",
+   "sid": "01-04-1",
+   "chapter": "01_new_city",
+   "para": 4,
+   "start": 61.2,
+   "dur": 10.08,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_peninsula.png",
+   "crop": [
+    0.0,
+    0.3,
+    0.7,
+    1.0
+   ],
+   "focus": [
+    0.35,
+    0.65
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-05-0",
+   "sid": "01-05-0",
+   "chapter": "01_new_city",
+   "para": 5,
+   "start": 71.28,
+   "dur": 6.52,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_palace",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_palace.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 71.88,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/01_new_city/05.wav",
+   "chapter": "01_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "01-05-1",
+   "sid": "01-05-1",
+   "chapter": "01_new_city",
+   "para": 5,
+   "start": 77.8,
+   "dur": 7.68,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_palace.png",
+   "crop": [
+    0.0,
+    0.35,
+    0.7,
+    1.0
+   ],
+   "focus": [
+    0.35,
+    0.675
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-06-0",
+   "sid": "01-06-0",
+   "chapter": "01_new_city",
+   "para": 6,
+   "start": 85.48,
+   "dur": 3.5,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_mine",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_mine.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "crane",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "wonder",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 86.08,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/01_new_city/06.wav",
+   "chapter": "01_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "01-06-1",
+   "sid": "01-06-1",
+   "chapter": "01_new_city",
+   "para": 6,
+   "start": 88.98,
+   "dur": 6.15,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "c40000",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/motion/g_c40000.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/carthage_anim/build/motion/g_c40000.mp4",
+   "tone": "wonder",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-07-0",
+   "sid": "01-07-0",
+   "chapter": "01_new_city",
+   "para": 7,
+   "start": 95.13,
+   "dur": 2.73,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_silver",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_silver.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 95.73,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/01_new_city/07.wav",
+   "chapter": "01_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "01-07-1",
+   "sid": "01-07-1",
+   "chapter": "01_new_city",
+   "para": 7,
+   "start": 97.86,
+   "dur": 4.52,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_silver.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.75,
+    0.8
+   ],
+   "focus": [
+    0.425,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "01-08-0",
+   "sid": "01-08-0",
+   "chapter": "01_new_city",
+   "para": 8,
+   "start": 102.38,
+   "dur": 8.837,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_hannibal",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_hannibal.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 102.98,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/01_new_city/08.wav",
+   "chapter": "01_new_city"
+  },
+  {
+   "type": "shot",
+   "id": "01-08-1",
+   "sid": "01-08-1",
+   "chapter": "01_new_city",
+   "para": 8,
+   "start": 111.217,
+   "dur": 2.243,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_hannibal.png",
+   "crop": [
+    0.2,
+    0.0,
+    0.85,
+    0.7
+   ],
+   "focus": [
+    0.525,
+    0.35
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "card",
+   "start": 113.46000000000001,
+   "dur": 2.0,
+   "line1": "CHAPTER 2",
+   "line2": "HANNIBAL'S CITY",
+   "chapter": "02_hannibal",
+   "bg": {
+    "id": "02-03-0",
+    "grade": "neutral",
+    "desc": "a_cannae",
+    "clip": null,
+    "clip_from": 144.4,
+    "clip_dur": 6.040000000000001
+   }
+  },
+  {
+   "type": "voice",
+   "start": 115.06,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/02_hannibal/00.wav",
+   "chapter": "02_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "02-00-0",
+   "sid": "02-00-0",
+   "chapter": "02_hannibal",
+   "para": 0,
+   "start": 115.06,
+   "dur": 4.72,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_tent",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_tent.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "dissolve",
+    0.8
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-01-0",
+   "sid": "02-01-0",
+   "chapter": "02_hannibal",
+   "para": 1,
+   "start": 119.78,
+   "dur": 9.24,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_saguntum",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_saguntum.png",
+   "crop": [
+    0.25,
+    0.42,
+    0.83,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 120.38,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/02_hannibal/01.wav",
+   "chapter": "02_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "02-01-1",
+   "sid": "02-01-1",
+   "chapter": "02_hannibal",
+   "para": 1,
+   "start": 129.02,
+   "dur": 3.79,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_saguntum.png",
+   "crop": [
+    0.308,
+    0.478,
+    0.772,
+    0.9420000000000002
+   ],
+   "focus": [
+    0.54,
+    0.7100000000000001
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-02-0",
+   "sid": "02-02-0",
+   "chapter": "02_hannibal",
+   "para": 2,
+   "start": 132.81,
+   "dur": 8.136,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_route",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/motion/g_m_route.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/carthage_anim/build/motion/g_m_route.mp4",
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 133.41,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/02_hannibal/02.wav",
+   "chapter": "02_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "02-02-1",
+   "sid": "02-02-1",
+   "chapter": "02_hannibal",
+   "para": 2,
+   "start": 140.946,
+   "dur": 3.454,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_alps",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_alps.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-03-0",
+   "sid": "02-03-0",
+   "chapter": "02_hannibal",
+   "para": 3,
+   "start": 144.4,
+   "dur": 4.94,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_cannae",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_cannae.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 145.0,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/02_hannibal/03.wav",
+   "chapter": "02_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "02-03-1",
+   "sid": "02-03-1",
+   "chapter": "02_hannibal",
+   "para": 3,
+   "start": 149.34,
+   "dur": 6.21,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_cannae.png",
+   "crop": [
+    0.15,
+    0.2,
+    0.85,
+    0.95
+   ],
+   "focus": [
+    0.5,
+    0.575
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "tension",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-04-0",
+   "sid": "02-04-0",
+   "chapter": "02_hannibal",
+   "para": 4,
+   "start": 155.55,
+   "dur": 3.45,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_arsenal",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_arsenal.png",
+   "crop": [
+    0.3,
+    0.15,
+    1.0,
+    0.94
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 156.15,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/02_hannibal/04.wav",
+   "chapter": "02_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "02-04-1",
+   "sid": "02-04-1",
+   "chapter": "02_hannibal",
+   "para": 4,
+   "start": 159.0,
+   "dur": 8.78,
+   "kind": "footage",
+   "size": "MAP",
+   "grade": "map",
+   "desc": "m_key",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/motion/g_m_key.mp4",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "footage",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "clip": "/home/user/Emilio/production/carthage_anim/build/motion/g_m_key.mp4",
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-05-0",
+   "sid": "02-05-0",
+   "chapter": "02_hannibal",
+   "para": 5,
+   "start": 167.78,
+   "dur": 9.366,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_hostages",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_hostages.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "track",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 168.38,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/02_hannibal/05.wav",
+   "chapter": "02_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "02-05-1",
+   "sid": "02-05-1",
+   "chapter": "02_hannibal",
+   "para": 5,
+   "start": 177.146,
+   "dur": 4.294,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_hostages.png",
+   "crop": [
+    0.0,
+    0.3,
+    0.7,
+    1.0
+   ],
+   "focus": [
+    0.35,
+    0.65
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-06-0",
+   "sid": "02-06-0",
+   "chapter": "02_hannibal",
+   "para": 6,
+   "start": 181.44,
+   "dur": 9.42,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_hostages.png",
+   "crop": [
+    0.3,
+    0.2,
+    1.0,
+    0.95
+   ],
+   "focus": [
+    0.65,
+    0.575
+   ],
+   "move": "arc",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 182.04,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/02_hannibal/06.wav",
+   "chapter": "02_hannibal"
+  },
+  {
+   "type": "shot",
+   "id": "02-06-1",
+   "sid": "02-06-1",
+   "chapter": "02_hannibal",
+   "para": 6,
+   "start": 190.86,
+   "dur": 2.56,
+   "kind": "detail",
+   "size": "CU",
+   "grade": "neutral",
+   "desc": "closer view",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_hostages.png",
+   "crop": [
+    0.0,
+    0.25,
+    0.65,
+    0.95
+   ],
+   "focus": [
+    0.325,
+    0.6
+   ],
+   "move": "dolly_in",
+   "tr": [
+    "cut",
+    0.0
+   ],
+   "tone": "explain",
+   "anchored": true,
+   "lb": 0
+  },
+  {
+   "type": "shot",
+   "id": "02-07-0",
+   "sid": "02-07-0",
+   "chapter": "02_hannibal",
+   "para": 7,
+   "start": 193.42,
+   "dur": 4.72,
+   "kind": "still",
+   "size": "WS",
+   "grade": "neutral",
+   "desc": "a_key",
+   "beat": 0,
+   "src": "/home/user/Emilio/production/carthage_anim/build/gen/a_key.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "move": "dolly_out",
+   "tr": [
+    "dissolve",
+    0.9
+   ],
+   "tone": "explain",
+   "anchored": false,
+   "lb": 0
+  },
+  {
+   "type": "voice",
+   "start": 194.02,
+   "wav": "/home/user/Emilio/production/carthage_anim/build/narration/02_hannibal/07.wav",
+   "chapter": "02_hannibal"
+  }
+ ],
+ "engine": 2
+}
