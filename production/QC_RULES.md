@@ -101,6 +101,7 @@ Each rule exists because a mistake happened. The tools enforce the rules; the ey
 - Tall pictures (narrower than 1.2:1: statues, paintings, manuscript pages, tondos) are shown whole, centred at 92% of frame height over a blurred, darkened copy of themselves, with a slow straight push. They are never cropped to a widescreen strip (`edit.prep_image`, `engine2.Shot2`). Before 1 Dec, 40% of the shots in Ancient Legends were cropped this way.
 
 ## Added 15 Dec (Cartagena)
+- **No burned-in captions** (owner, 15 Dec: the reference channel uses YouTube subtitles). Deliver `build/captions.srt` as `<Film>_subtitles_en.srt` and upload it to YouTube instead of relying on auto-captions.
 - **Pre-render frame check is mandatory.** After `edit.py prep`, build a contact sheet of every prepared frame (build/prep/*.npz `img`) and review it before the video stage. Crops, faces cut at the chin, blank paper and anachronisms are caught here, not in the 2-hour render.
 - **Protective crops go in review.json (`crop`)**, never only in the plan: edit.py ignores plan `crop=` on G/P shots.
 - A closer view (D) of a cropped still must be ≥0.85 of its parent, or it drops below 900 px.
