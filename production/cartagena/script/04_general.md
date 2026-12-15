@@ -30,8 +30,8 @@ Scipio did not march against the armies. He studied the map.
 > WS | slow push | still | warm | | g_tablet {src: build/gen/g_tablet.png}
 
 The three Carthaginian armies were far apart, and far from the coast. Their great base, New Carthage, was guarded by a small garrison. According to Polybius, it held only about a thousand trained soldiers.
-> CU | slow push | detail | warm | | crop=0.45,0.05,1.00,0.70 · closer view
-> CU | slow push | detail | warm | | crop=0.00,0.40,0.55,0.95 · closer view {at: Their great base}
+> CU | slow push | detail | warm | | crop=0.45,0.00,1.00,0.66 · closer view
+> CU | slow push | detail | warm | | crop=0.45,0.24,1.00,0.91 · closer view {at: Their great base}
 
 Inside the walls lay the enemy's money, his weapons, his naval stores and the hostages of Spain. It was the only harbour on this coast fit for a fleet, and the shortest crossing to Africa. If Scipio could take it before any army came to save it, he would take the war in Spain with it.
 > MS | slow push | photo | neutral | | p_bay {src: build/photos/p_bay.jpg} {LT: Cartagena|The harbour today}

@@ -161,3 +161,6 @@ production/cartagena/build/parts/
 production/cartagena/build/prep/
 production/cartagena/build/audio/
 production/cartagena/build/*.log
+production/cartagena/build/full.mp4
+production/cartagena/build/full_check/
+production/cartagena/build/render.out

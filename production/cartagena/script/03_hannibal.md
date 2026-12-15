@@ -1,7 +1,7 @@
 # HANNIBAL'S CITY
 
 From New Carthage, Hannibal prepared the war his father had dreamed of.
-> CU | slow push | detail | gold | | crop=0.24,0.24,0.96,0.96 · closer view
+> CU | slow push | detail | gold | | crop=0.30,0.30,0.90,0.90 · closer view
 
 In two hundred and nineteen before Christ, he laid siege to Saguntum, a Spanish city allied to Rome. The siege lasted about eight months. When Saguntum fell, Rome declared war.
 > MS | slow push | photo | neutral | | p_sagunto {src: build/photos/p_sagunto.jpg} {LT: Sagunto|The hill of ancient Saguntum}

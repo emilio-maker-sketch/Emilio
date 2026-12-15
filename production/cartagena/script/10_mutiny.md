@@ -42,7 +42,7 @@ At a signal, the loyal troops struck their swords against their shields. The rin
 > CU | slow push | detail | neutral | | crop=0.10,0.10,0.90,0.80 · closer view {at: Livy writes} {QUOTE: they were tied to the stake, scourged and finally beheaded|Livy 28.29 (trans. Roberts)}
 
 Their bodies were dragged away. The rest swore a new oath of obedience, and received their pay.
-> CU | slow push | detail | neutral | | crop=0.30,0.20,0.90,0.90 · closer view
+> CU | slow push | detail | neutral | | crop=0.10,0.10,0.75,0.75 · closer view
 
 That too happened in New Carthage. But here, one number matters. Polybius counts about thirty-five ringleaders. Under the amphitheatre, there are about three hundred and ninety skulls.
 > CU | slow push | detail | neutral | | crop=0.00,0.00,0.60,0.60 · closer view

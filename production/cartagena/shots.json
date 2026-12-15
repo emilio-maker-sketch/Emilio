@@ -36,7 +36,7 @@
   "grade": "night",
   "refs": [],
   "src": "build/gen/g_arena.png",
-  "desc": "g_arena  {crop: 0.00,0.35,0.75,1.00}"
+  "desc": "g_arena"
  },
  {
   "id": "00-02-1",
@@ -50,9 +50,9 @@
   "refs": [],
   "at": "But these skulls",
   "crop": [
-   0.03,
-   0.51,
-   0.57,
+   0.1,
+   0.14,
+   0.96,
    1.0
   ],
   "parent": "00-02-0",
@@ -69,10 +69,10 @@
   "grade": "night",
   "refs": [],
   "crop": [
-   0.4,
-   0.1,
-   1.0,
-   0.7
+   0.0,
+   0.0,
+   0.86,
+   0.86
   ],
   "parent": "00-02-0",
   "desc": "closer view"
@@ -89,10 +89,10 @@
   "refs": [],
   "at": "Among the bones",
   "crop": [
-   0.0,
-   0.1,
-   0.6,
-   0.7
+   0.14,
+   0.14,
+   1.0,
+   1.0
   ],
   "parent": "00-02-0",
   "desc": "closer view"
@@ -755,7 +755,7 @@
   "grade": "gold",
   "refs": [],
   "src": "build/gen/g_wall.png",
-  "desc": "g_wall  {crop: 0.00,0.00,0.55,1.00}"
+  "desc": "g_wall"
  },
  {
   "id": "02-05-1",
@@ -867,18 +867,20 @@
   "chapter": "02_new_city",
   "para": 8,
   "idx": 1,
-  "kind": "photo",
-  "size": "MS",
+  "kind": "detail",
+  "size": "CU",
   "move": "slow push",
-  "grade": "neutral",
+  "grade": "gold",
   "refs": [],
-  "lt": [
-   "Hannibal",
-   "Modern re-enactment, Cartagena festival"
-  ],
   "at": "his name was Hannibal",
-  "src": "build/photos/p_f_anibal.jpg",
-  "desc": "p_f_anibal"
+  "crop": [
+   0.2,
+   0.15,
+   0.8,
+   0.75
+  ],
+  "parent": "02-08-0",
+  "desc": "closer view"
  },
  {
   "id": "03-00-0",
@@ -891,12 +893,12 @@
   "grade": "gold",
   "refs": [],
   "crop": [
-   0.24,
-   0.24,
-   0.96,
-   0.96
+   0.3,
+   0.3,
+   0.9,
+   0.9
   ],
-  "parent": "02-08-1",
+  "parent": "02-08-0",
   "desc": "closer view"
  },
  {
@@ -1353,9 +1355,9 @@
   "refs": [],
   "crop": [
    0.45,
-   0.05,
+   0.0,
    1.0,
-   0.7
+   0.66
   ],
   "parent": "04-07-0",
   "desc": "closer view"
@@ -1372,10 +1374,10 @@
   "refs": [],
   "at": "Their great base",
   "crop": [
-   0.0,
-   0.4,
-   0.55,
-   0.95
+   0.45,
+   0.24,
+   1.0,
+   0.91
   ],
   "parent": "04-07-0",
   "desc": "closer view"
@@ -1813,27 +1815,7 @@
   "grade": "warm",
   "refs": [],
   "src": "build/gen/g_fight.png",
-  "desc": "g_fight  {crop: 0.00,0.10,0.55,1.00}"
- },
- {
-  "id": "06-03-1",
-  "chapter": "06_walls",
-  "para": 3,
-  "idx": 1,
-  "kind": "detail",
-  "size": "CU",
-  "move": "slow push",
-  "grade": "warm",
-  "refs": [],
-  "at": "Then the Romans",
-  "crop": [
-   0.0,
-   0.12,
-   0.55,
-   0.98
-  ],
-  "parent": "06-03-0",
-  "desc": "closer view"
+  "desc": "g_fight"
  },
  {
   "id": "06-04-0",
@@ -1846,7 +1828,7 @@
   "grade": "warm",
   "refs": [],
   "src": "build/gen/g_ladders.png",
-  "desc": "g_ladders  {crop: 0.25,0.25,0.85,1.00}"
+  "desc": "g_ladders"
  },
  {
   "id": "06-05-0",
@@ -2303,7 +2285,7 @@
   "grade": "night",
   "refs": [],
   "src": "build/gen/g_polybius.png",
-  "desc": "g_polybius  {crop: 0.00,0.00,0.85,1.00}"
+  "desc": "g_polybius"
  },
  {
   "id": "08-04-1",
@@ -3222,10 +3204,10 @@
   "grade": "neutral",
   "refs": [],
   "crop": [
-   0.3,
-   0.2,
-   0.9,
-   0.9
+   0.1,
+   0.1,
+   0.75,
+   0.75
   ],
   "parent": "10-10-0",
   "desc": "closer view"
@@ -4211,7 +4193,7 @@
   "grade": "night",
   "refs": [],
   "src": "build/gen/g_pit.png",
-  "desc": "g_pit  {crop: 0.10,0.52,0.90,1.00}"
+  "desc": "g_pit"
  },
  {
   "id": "13-13-1",
@@ -4225,10 +4207,10 @@
   "refs": [],
   "at": "whose skulls",
   "crop": [
-   0.2,
-   0.15,
-   0.8,
-   0.85
+   0.05,
+   0.05,
+   0.95,
+   0.95
   ],
   "parent": "13-13-0",
   "desc": "closer view"
@@ -4248,10 +4230,10 @@
    "SPAIN"
   ],
   "crop": [
-   0.23,
-   0.16,
-   0.77,
-   0.84
+   0.1,
+   0.0,
+   1.0,
+   0.9
   ],
   "parent": "13-13-0",
   "desc": "closer view"

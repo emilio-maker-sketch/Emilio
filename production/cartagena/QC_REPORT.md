@@ -1,12 +1,12 @@
 # Scene-by-scene QC report
 
-Runtime 24.8 min · 245 shots · 156/245 cuts on a sentence boundary · 0 shots failing
+Runtime 24.8 min · 244 shots · 156/244 cuts on a sentence boundary · 0 shots failing
 
 | Time | Shot | Narration at the cut | Visual | Image | Zoom | Text | Sync | Status |
 |---|---|---|---|---|---|---|---|---|
 | 00:00–00:07 | 00-00-0 | Under the seats of a Roman arena in Spain, archaeologists have found a | footage: c_pit | pass | pass | pass | pass | Approved |
 | 00:07–00:13 | 00-01-0 |  | footage: c390 | pass | pass | pass | pass | Approved |
-| 00:13–00:15 | 00-02-0 | You might think of gladiators. | still: g_arena  {crop: 0.00,0.35,0.75,1.00} | pass | pass | pass | pass | Approved |
+| 00:13–00:15 | 00-02-0 | You might think of gladiators. | still: g_arena | pass | pass | pass | pass | Approved |
 | 00:15–00:20 | 00-02-1 | But these skulls were buried before the arena was ever built. | detail: closer view | pass | pass | pass | pass | Approved |
 | 00:20–00:24 | 00-03-0 |  | detail: closer view | pass | pass | pass | pass | Approved |
 | 00:24–00:28 | 00-03-1 | Among the bones lies a Carthaginian coin. | detail: closer view | pass | pass | pass | pass | Approved |
@@ -47,14 +47,14 @@ Runtime 24.8 min · 245 shots · 156/245 cuts on a sentence boundary · 0 shots 
 | 04:04–04:12 | 02-04-0 | The place was made for war. | still: g_city | pass | pass | pass | pass | Approved |
 | 04:12–04:18 | 02-04-1 | To the south lay one of the finest harbours in the western Mediterrane | detail: closer view | pass | pass | pass | pass | Approved |
 | 04:18–04:22 | 02-04-2 | Behind the city lay a wide, shallow lagoon. | detail: closer view | pass | pass | pass | pass | Approved |
-| 04:22–04:29 | 02-05-0 |  | still: g_wall  {crop: 0.00,0.00,0.55,1.00} | pass | pass | pass | pass | Approved |
+| 04:22–04:29 | 02-05-0 |  | still: g_wall | pass | pass | pass | pass | Approved |
 | 04:29–04:36 | 02-05-1 | Around it all, the Carthaginians built a wall of stone and mud brick,  | photo: p_punic_wall2 | pass | pass | pass | pass | Approved |
 | 04:36–04:40 | 02-06-0 |  | still: g_mine2 | pass | pass | pass | pass | Approved |
 | 04:40–04:46 | 02-06-1 | Rich mines that would one day be worked, it was said, by forty thousan | detail: closer view | pass | pass | pass | pass | Approved |
 | 04:46–04:49 | 02-07-0 |  | photo: p_osuna2 | pass | pass | pass | pass | Approved |
 | 04:49–04:53 | 02-07-1 | And armies made the Barca family the masters of southern Spain. | detail: closer view | pass | pass | pass | pass | Approved |
 | 04:53–05:02 | 02-08-0 |  | photo: p_m_hannibal_dish | pass | pass | pass | pass | Approved |
-| 05:02–05:04 | 02-08-1 | He was twenty-five years old, and his name was Hannibal. | photo: p_f_anibal | pass | pass | pass | pass | Approved |
+| 05:02–05:04 | 02-08-1 | He was twenty-five years old, and his name was Hannibal. | detail: closer view | pass | pass | pass | pass | Approved |
 | 05:06–05:10 | 03-00-0 | From New Carthage, Hannibal prepared the war his father had dreamed of | detail: closer view | pass | pass | pass | pass | Approved |
 | 05:10–05:17 | 03-01-0 |  | photo: p_sagunto | pass | pass | pass | pass | Approved |
 | 05:17–05:20 | 03-01-1 | The siege lasted about eight months. | detail: closer view | pass | pass | pass | pass | Approved |
@@ -108,9 +108,8 @@ Runtime 24.8 min · 245 shots · 156/245 cuts on a sentence boundary · 0 shots 
 | 09:56–10:02 | 06-01-1 | On land, two thousand Roman soldiers advanced across the narrow neck o | detail: closer view | pass | pass | pass | pass | Approved |
 | 10:02–10:05 | 06-02-0 | Mago struck first. | photo: p_f_sagunto | pass | pass | pass | pass | Approved |
 | 10:05–10:10 | 06-02-1 | He opened the gate and sent his armed citizens out against the Romans. | detail: closer view | pass | pass | pass | pass | Approved |
-| 10:10–10:14 | 06-03-0 |  | still: g_fight  {crop: 0.00,0.10,0.55,1.00} | pass | pass | pass | pass | Approved |
-| 10:14–10:21 | 06-03-1 | Then the Romans, with more men behind them, drove the townsmen back to | detail: closer view | pass | pass | pass | pass | Approved |
-| 10:21–10:27 | 06-04-0 | The Roman soldiers set their ladders against the wall and climbed. | still: g_ladders  {crop: 0.25,0.25,0.85,1.00} | pass | pass | pass | pass | Approved |
+| 10:10–10:21 | 06-03-0 |  | still: g_fight | pass | pass | pass | pass | Approved |
+| 10:21–10:27 | 06-04-0 | The Roman soldiers set their ladders against the wall and climbed. | still: g_ladders | pass | pass | pass | pass | Approved |
 | 10:27–10:32 | 06-05-0 |  | still: g_walldef | pass | pass | pass | pass | Approved |
 | 10:32–10:36 | 06-05-1 | Defenders hurled stones and beams onto the climbers below. | detail: closer view | pass | pass | pass | pass | Approved |
 | 10:36–10:39 | 06-05-2 | Men fell back onto their comrades. | detail: closer view | pass | pass | pass | pass | Approved |
@@ -137,7 +136,7 @@ Runtime 24.8 min · 245 shots · 156/245 cuts on a sentence boundary · 0 shots 
 | 12:23–12:29 | 08-02-0 |  | still: g_carthage_burn | pass | pass | pass | pass | Approved |
 | 12:29–12:40 | 08-02-1 | "They do this, I think, to inspire terror." In cities taken by the Rom | detail: closer view | pass | pass | pass | pass | Approved |
 | 12:40–12:46 | 08-03-0 |  | footage: c_pit | pass | pass | pass | pass | Approved |
-| 12:46–12:55 | 08-04-0 |  | still: g_polybius  {crop: 0.00,0.00,0.85,1.00} | pass | pass | pass | pass | Approved |
+| 12:46–12:55 | 08-04-0 |  | still: g_polybius | pass | pass | pass | pass | Approved |
 | 12:55–13:01 | 08-04-1 | Decades later, he would stand beside Scipio's adopted grandson and wat | photo: p_m_tiepolo | pass | pass | pass | pass | Approved |
 | 13:01–13:04 | 08-04-2 | He knew what a Roman sack looked like. | detail: closer view | pass | pass | pass | pass | Approved |
 | 13:04–13:13 | 08-05-0 |  | photo: p_m_sack_rome | pass | pass | pass | pass | Approved |
@@ -246,7 +245,7 @@ Runtime 24.8 min · 245 shots · 156/245 cuts on a sentence boundary · 0 shots 
 | 24:07–24:16 | 13-11-0 |  | still: g_zama | pass | pass | pass | pass | Approved |
 | 24:16–24:26 | 13-11-1 | And in two hundred and two before Christ, at Zama, he faced Hannibal h | detail: closer view | pass | pass | pass | pass | Approved |
 | 24:26–24:34 | 13-12-0 |  | footage: c_wade | pass | pass | pass | pass | Approved |
-| 24:34–24:38 | 13-13-0 |  | still: g_pit  {crop: 0.10,0.52,0.90,1.00} | pass | pass | pass | pass | Approved |
+| 24:34–24:38 | 13-13-0 |  | still: g_pit | pass | pass | pass | pass | Approved |
 | 24:38–24:42 | 13-13-1 | And somewhere on that road, perhaps, are the hundreds of young men who | detail: closer view | pass | pass | pass | pass | Approved |
 | 24:42–24:50 | 13-14-0 |  | detail: closer view | pass | pass | pass | pass | Approved |
 

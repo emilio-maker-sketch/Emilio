@@ -102,3 +102,22 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
   - The render hit the 2-hour background limit again, at chapter 13 of 17. engine2 keeps finished segments, so `resume.sh` (render.sh from the video stage on) carries on where it stopped.
   - For a film over 20 min, start with resume-from-video in mind, or split the video stage across two background tasks.
   - Low disk: delete only the regenerable `build/audio` of films already delivered, and only with the owner's OK.
+
+## 390 Skulls Under a Roman Arena (Cartagena, 15 Dec 2026)
+- **Worked:**
+  - The Met Open Access API (`tools/fetch_museums.py` with new `cg_*` topics) filled the picture gaps for free, with no rate limit. It found a 1539 engraving of the actual capture of Cartagena (Pencz), Continence of Scipio prints and plates, Fantuzzi's Roman army on the march, Neptune prints and real Roman and Iberian objects.
+  - Each label was checked against the museum record.
+  - The free graphics carried the numbers: counters (390, 22, 35, 8,000, 500, 20), a three-possibilities timeline and an amphitheatre close-up map.
+- **Weak / recurring (fix in tools before the next film):**
+  - **`crop=` in plan/p1.py is ignored.** edit.py reads crops only from review.json (`crop` field). Three rejected regions reached the first render:
+    - the modern harbour in the arena still;
+    - imperial rectangular shields in the battle still;
+    - the fires in the skull pit, at the very end.
+    - Rule: put every protective crop in review.json and check the frame at that time on the sheet.
+  - **A closer view (D) of a cropped still is low-res.** apply.py sizes D against the full source width, but edit.py applies it inside the parent crop. After a protective crop, use D widths of 0.85 or more, or no D.
+  - **commons_meta.json race:** a background `upget.py` loop rewrites the file from a stale copy. Do not edit it while `retryget.sh` runs, or re-add entries afterwards.
+  - **Wikimedia 429 (rate limit):** only standard-width thumbnails (1280px) on upload.wikimedia.org came through, about 30% per round, and a container restart killed the loop. Start the slow retry loop on day one. Use The Met / AIC for anything that does not need to show the real place.
+  - Graphic review keys must be `g_<id>` (the motion filename), not `<id>`; otherwise every M shot is skipped as unreviewed.
+  - Chapter titles in narration json need the "CHAPTER N: NAME" form for the cards.
+  - A Commons file title that 404s on its description page means the licence can't be confirmed. Drop that photo (the Hannibal re-enactor photo was removed).
+- **Budget:** narration took 60.7 of 80 Higgsfield credits. Plan picture sources assuming no more than about 20 credits for stills and clips when the voice is ElevenLabs.

@@ -7,12 +7,12 @@ About three hundred and ninety of them. And the skulls of twenty-two horses.
 > MAP | static | vid | map | | c390 {src: build/motion/g_c390.mp4}
 
 You might think of gladiators. But these skulls were buried before the arena was ever built.
-> WS | slow push | still | night | | g_arena {src: build/gen/g_arena.png} {crop: 0.00,0.35,0.75,1.00}
-> CU | slow push | detail | night | | crop=0.03,0.51,0.57,1.00 · closer view {at: But these skulls}
+> WS | slow push | still | night | | g_arena {src: build/gen/g_arena.png}
+> CU | slow push | detail | night | | crop=0.10,0.14,0.96,1.00 · closer view {at: But these skulls}
 
 Most of those examined so far appear to be young men. Among the bones lies a Carthaginian coin.
-> CU | slow push | detail | night | | crop=0.40,0.10,1.00,0.70 · closer view
-> CU | slow push | detail | night | | crop=0.00,0.10,0.60,0.70 · closer view {at: Among the bones}
+> CU | slow push | detail | night | | crop=0.00,0.00,0.86,0.86 · closer view
+> CU | slow push | detail | night | | crop=0.14,0.14,1.00,1.00 · closer view {at: Among the bones}
 
 Two thousand two hundred years ago, this city was not Roman. It was Hannibal's capital in Spain. And in two hundred and nine before Christ, a Roman army broke through its walls.
 > WS | slow push | still | night | | g_elephants {src: build/gen/g_elephants.png}

@@ -48,8 +48,8 @@ The road to Zama began at the walls of New Carthage, on the day the water went d
 > WS | static | vid | night | | c_wade {src: build/motion/c_wade.mp4}
 
 And somewhere on that road, perhaps, are the hundreds of young men whose skulls now lie beneath the seats of an amphitheatre.
-> WS | slow push | still | night | | g_pit {src: build/gen/g_pit.png} {crop: 0.10,0.52,0.90,1.00}
-> CU | slow push | detail | night | | crop=0.20,0.15,0.80,0.85 · closer view {at: whose skulls}
+> WS | slow push | still | night | | g_pit {src: build/gen/g_pit.png}
+> CU | slow push | detail | night | | crop=0.05,0.05,0.95,0.95 · closer view {at: whose skulls}
 
 We will know more soon. For now, the buried army of Cartagena keeps its secret a little longer.
-> CU | slow push | detail | night | | crop=0.23,0.16,0.77,0.84 · closer view {STAMP: CARTAGENA|SPAIN}
+> CU | slow push | detail | night | | crop=0.10,0.00,1.00,0.90 · closer view {STAMP: CARTAGENA|SPAIN}

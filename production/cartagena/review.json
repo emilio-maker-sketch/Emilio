@@ -43,12 +43,24 @@
  "g_wall": {
   "status": "VERIFIED",
   "kind": "reconstruction",
-  "note": "crop to the left towers; marks on the middle wall"
+  "note": "crop to the left towers; marks on the middle wall",
+  "crop": [
+   0.0,
+   0.0,
+   0.55,
+   1.0
+  ]
  },
  "g_pit": {
   "status": "VERIFIED",
   "kind": "reconstruction",
-  "note": "lower crop only (0.10,0.52,0.90,1.00): fires excluded"
+  "note": "lower crop only (0.10,0.52,0.90,1.00): fires excluded",
+  "crop": [
+   0.2,
+   0.4,
+   0.8,
+   1.0
+  ]
  },
  "g_palace": {
   "status": "REJECTED",
@@ -130,7 +142,13 @@
  "g_ladders": {
   "status": "VERIFIED",
   "kind": "reconstruction",
-  "note": "crop to the ladder and wall; figures on top look Roman"
+  "note": "crop to the ladder and wall; figures on top look Roman",
+  "crop": [
+   0.25,
+   0.25,
+   0.85,
+   1.0
+  ]
  },
  "g_prisoners": {
   "status": "VERIFIED",
@@ -188,12 +206,24 @@
  "g_polybius": {
   "status": "VERIFIED",
   "kind": "reconstruction",
-  "note": "crop off the glass lantern at the right edge"
+  "note": "crop off the glass lantern at the right edge",
+  "crop": [
+   0.0,
+   0.0,
+   0.85,
+   1.0
+  ]
  },
  "g_arena": {
   "status": "VERIFIED",
   "kind": "reconstruction",
-  "note": "crop to the lower arena only; modern harbour at top left"
+  "note": "crop to the lower arena only; modern harbour at top left",
+  "crop": [
+   0.3,
+   0.37,
+   0.934,
+   1.0
+  ]
  },
  "g_assembly": {
   "status": "REJECTED",
@@ -254,7 +284,13 @@
  "g_fight": {
   "status": "VERIFIED",
   "kind": "reconstruction",
-  "note": "crop to the left half (defenders); Roman shields read rectangular"
+  "note": "crop to the left half (defenders); Roman shields read rectangular",
+  "crop": [
+   0.0,
+   0.1,
+   0.55,
+   1.0
+  ]
  },
  "g_citadel2": {
   "status": "REJECTED",
@@ -712,9 +748,9 @@
   "note": "checked full size"
  },
  "p_f_anibal": {
-  "status": "VERIFIED",
+  "status": "REJECTED",
   "kind": "photo",
-  "note": "checked full size"
+  "note": "licence unconfirmed: Commons page not found (404)"
  },
  "p_f_sagunto": {
   "status": "VERIFIED",

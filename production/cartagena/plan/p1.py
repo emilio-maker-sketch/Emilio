@@ -3,8 +3,8 @@ Q_KILL = "kill all they encountered, sparing none|Polybius, Histories 10.15"
 PLAN['00_cold_open'] = [
  ["C c_pit"],
  ["M c390"],
- ["G g_arena ; crop=0.00,0.35,0.75,1.00", "D 0.05,0.55,0.55,1.00 ; at=But these skulls"],
- ["D 0.40,0.10,1.00,0.70", "D 0.00,0.10,0.60,0.70 ; at=Among the bones"],
+ ["G g_arena", "D 0.10,0.14,0.96,1.00 ; at=But these skulls"],
+ ["D 0.00,0.00,0.86,0.86", "D 0.14,0.14,1.00,1.00 ; at=Among the bones"],
  ["G g_elephants", "D 0.35,0.45,0.95,1.00 ; at=It was Hannibal's capital", "P p_m_capture ; at=And in two hundred and nine ; lt=The capture of New Carthage|Georg Pencz, engraving, 1539"],
  ["D 0.00,0.00,0.55,0.60 ; q=" + Q_KILL, "D 0.45,0.40,1.00,1.00 ; at=Not even the dogs"],
  ["G g_exec", "D 0.25,0.20,0.85,0.80 ; at=Three years later"],
@@ -30,10 +30,10 @@ PLAN['02_new_city'] = [
  ["G g_hasdrubal2", "D 0.20,0.10,0.80,0.70 ; at=And in about two hundred and twenty-seven"],
  ["P p_cn_map ; lt=Carthago Nova|Bronze scale model, Cartagena", "D 0.25,0.25,0.75,0.70 ; at=The Romans would later"],
  ["G g_city", "D 0.00,0.45,0.55,1.00 ; at=To the south", "D 0.40,0.00,1.00,0.55 ; at=Behind the city"],
- ["G g_wall ; crop=0.00,0.00,0.55,1.00", "P p_punic_wall2 ; at=Around it all ; lt=The Punic wall|Remains preserved in Cartagena"],
+ ["G g_wall", "P p_punic_wall2 ; at=Around it all ; lt=The Punic wall|Remains preserved in Cartagena"],
  ["G g_mine2", "D 0.30,0.10,0.90,0.70 ; at=Rich mines"],
  ["P p_osuna2 ; lt=Iberian warrior|Relief from Osuna, Madrid", "D 0.10,0.05,0.90,0.55 ; at=And armies made"],
- ["P p_m_hannibal_dish ; lt=Hannibal|Maiolica dish, workshop of Guido Durantino, c. 1550–60", "P p_f_anibal ; at=his name was Hannibal ; lt=Hannibal|Modern re-enactment, Cartagena festival"],
+ ["P p_m_hannibal_dish ; lt=Hannibal|Maiolica dish, workshop of Guido Durantino, c. 1550–60", "D 0.20,0.15,0.80,0.75 ; at=his name was Hannibal"],
 ]
 PLAN['03_hannibal'] = [
  ["D 0.30,0.30,0.90,0.90"],
@@ -54,7 +54,7 @@ PLAN['04_general'] = [
  ["P p_m_scipio_inlay ; lt=Scipio Africanus|Inlaid panel, Siena, c. 1425–30", "D 0.15,0.10,0.85,0.70 ; at=Polybius says that when he took"],
  ["D 0.10,0.45,0.90,0.95", "D 0.20,0.20,0.80,0.80 ; at=He faced three"],
  ["G g_tablet"],
- ["D 0.45,0.05,1.00,0.70", "D 0.00,0.40,0.55,0.95 ; at=Their great base"],
+ ["D 0.50,0.00,1.00,0.60", "D 0.55,0.30,1.00,0.85 ; at=Their great base"],
  ["P p_bay ; lt=Cartagena|The harbour today", "D 0.10,0.20,0.70,0.80 ; at=It was the only harbour", "D 0.40,0.20,1.00,0.80 ; at=If Scipio could take it"],
  ["G g_fleet"],
 ]
@@ -73,8 +73,8 @@ PLAN['06_walls'] = [
  ["G g_sally"],
  ["P p_m_naval ; lt=Roman warships|Engraving, 16th century", "D 0.40,0.30,1.00,0.90 ; at=On land"],
  ["P p_f_sagunto ; lt=Defenders|Modern re-enactment, Cartagena festival", "D 0.30,0.15,0.90,0.75 ; at=He opened the gate"],
- ["G g_fight ; crop=0.00,0.10,0.55,1.00", "D 0.05,0.20,0.50,0.90 ; at=Then the Romans"],
- ["G g_ladders ; crop=0.25,0.25,0.85,1.00"],
+ ["G g_fight"],
+ ["G g_ladders"],
  ["G g_walldef", "D 0.10,0.20,0.70,0.80 ; at=Defenders hurled", "D 0.30,0.40,0.90,1.00 ; at=Men fell back"],
  ["G g_shields", "D 0.30,0.10,0.75,0.70 ; at=Polybius says"],
  ["D 0.10,0.20,0.70,0.80", "G g_recall ; at=Scipio sounded the recall"],
@@ -95,7 +95,7 @@ PLAN['08_custom'] = [
  ["D 0.10,0.10,0.90,0.60", "D 0.10,0.40,0.90,0.95 ; at=as Polybius puts it ; q=as is the Roman custom, against the inhabitants of the city with orders to kill all they encountered, sparing none|Polybius, Histories 10.15 (trans. Paton)"],
  ["G g_carthage_burn ; q=They do this, I think, to inspire terror|Polybius, Histories 10.15", "D 0.00,0.40,0.60,1.00 ; at=In cities taken ; q=dogs cut in half, and the dismembered limbs of other animals|Polybius, Histories 10.15"],
  ["C c_pit"],
- ["G g_polybius ; crop=0.00,0.00,0.85,1.00", "P p_m_tiepolo ; at=Decades later ; lt=The fall of Carthage, 146 BC|Giovanni Battista Tiepolo, c. 1725–29", "D 0.30,0.20,0.90,0.90 ; at=He knew what a Roman sack"],
+ ["G g_polybius", "P p_m_tiepolo ; at=Decades later ; lt=The fall of Carthage, 146 BC|Giovanni Battista Tiepolo, c. 1725–29", "D 0.30,0.20,0.90,0.90 ; at=He knew what a Roman sack"],
  ["P p_m_sack_rome ; lt=A Roman sack, as imagined in 1824|François-Joseph Heim (the sack of Jerusalem)"],
  ["D 0.20,0.10,0.80,0.70"],
  ["P p_livy ; lt=Livy|Engraving, 1582", "D 0.10,0.10,0.90,0.70 ; at=until the citadel ; q=Until the citadel was surrendered the carnage went on everywhere throughout the city|Livy 26.46 (trans. Roberts)"],
@@ -130,7 +130,7 @@ PLAN['10_mutiny'] = [
  ["D 0.50,0.00,1.00,0.80", "D 0.30,0.10,0.80,0.90 ; at=The soldiers who had believed"],
  ["P p_f_escipion ; lt=Scipio|Modern re-enactment, Cartagena festival"],
  ["P p_m_execution ; lt=An execution|Italian drawing, 16th century", "D 0.10,0.10,0.90,0.80 ; at=Livy writes ; q=they were tied to the stake, scourged and finally beheaded|Livy 28.29 (trans. Roberts)"],
- ["D 0.30,0.20,0.90,0.90"],
+ ["D 0.10,0.10,0.75,0.75"],
  ["D 0.00,0.00,0.60,0.60", "M c35 ; at=Polybius counts", "M c390b ; at=Under the amphitheatre"],
 ]
 PLAN['11_roman_city'] = [
@@ -173,6 +173,6 @@ PLAN['13_dna'] = [
  ["P p_m_victory ; lt=The victory of Scipio|Engraving, 16th century"],
  ["G g_zama", "D 0.20,0.20,0.80,0.80 ; at=And in two hundred and two"],
  ["C c_wade"],
- ["G g_pit ; crop=0.10,0.52,0.90,1.00", "D 0.20,0.15,0.80,0.85 ; at=whose skulls"],
- ["D 0.30,0.25,0.70,0.75 ; stamp=CARTAGENA|SPAIN"],
+ ["G g_pit", "D 0.05,0.05,0.95,0.95 ; at=whose skulls"],
+ ["D 0.10,0.00,1.00,0.90 ; stamp=CARTAGENA|SPAIN"],
 ]

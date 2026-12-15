@@ -21,7 +21,7 @@ The place was made for war. The city stood on a peninsula of five hills, joined 
 > CU | slow push | detail | gold | | crop=0.40,0.00,1.00,0.55 · closer view {at: Behind the city}
 
 On the hill to the west stood Hasdrubal's palace. On the hill to the east, a temple. Around it all, the Carthaginians built a wall of stone and mud brick, and a stretch of it can still be seen in Cartagena today.
-> WS | slow push | still | gold | | g_wall {src: build/gen/g_wall.png} {crop: 0.00,0.00,0.55,1.00}
+> WS | slow push | still | gold | | g_wall {src: build/gen/g_wall.png}
 > MS | slow push | photo | neutral | | p_punic_wall2 {src: build/photos/p_punic_wall2.jpg} {at: Around it all} {LT: The Punic wall|Remains preserved in Cartagena}
 
 And in the mountains nearby lay silver. Rich mines that would one day be worked, it was said, by forty thousand people.
@@ -34,4 +34,4 @@ Silver paid for armies. And armies made the Barca family the masters of southern
 
 In two hundred and twenty-one, Hasdrubal was murdered. The army chose a new commander, Hamilcar's son. He was twenty-five years old, and his name was Hannibal.
 > MS | slow push | photo | neutral | | p_m_hannibal_dish {src: build/photos/p_m_hannibal_dish.jpg} {LT: Hannibal|Maiolica dish, workshop of Guido Durantino, c. 1550–60}
-> MS | slow push | photo | neutral | | p_f_anibal {src: build/photos/p_f_anibal.jpg} {at: his name was Hannibal} {LT: Hannibal|Modern re-enactment, Cartagena festival}
+> CU | slow push | detail | gold | | crop=0.20,0.15,0.80,0.75 · closer view {at: his name was Hannibal}

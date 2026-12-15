@@ -12,11 +12,10 @@ Mago struck first. He opened the gate and sent his armed citizens out against th
 > CU | slow push | detail | warm | | crop=0.24,0.09,0.96,0.81 · closer view {at: He opened the gate}
 
 For a while, the fight on the narrow ground was even. Then the Romans, with more men behind them, drove the townsmen back towards the gate, killing many as they fled.
-> WS | slow push | still | warm | | g_fight {src: build/gen/g_fight.png} {crop: 0.00,0.10,0.55,1.00}
-> CU | slow push | detail | warm | | crop=0.00,0.12,0.55,0.98 · closer view {at: Then the Romans}
+> WS | slow push | still | warm | | g_fight {src: build/gen/g_fight.png}
 
 The Roman soldiers set their ladders against the wall and climbed.
-> WS | slow push | still | warm | | g_ladders {src: build/gen/g_ladders.png} {crop: 0.25,0.25,0.85,1.00}
+> WS | slow push | still | warm | | g_ladders {src: build/gen/g_ladders.png}
 
 The wall was high. Ladders broke under the weight of the men. Defenders hurled stones and beams onto the climbers below. Men fell back onto their comrades.
 > WS | slow push | still | warm | | g_walldef {src: build/gen/g_walldef.png}

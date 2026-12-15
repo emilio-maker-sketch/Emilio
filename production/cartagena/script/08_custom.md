@@ -15,7 +15,7 @@ In the hollow under the amphitheatre lie the skulls of twenty-two horses.
 > WS | static | vid | night | | c_pit {src: build/motion/c_pit.mp4}
 
 Polybius was not a Roman. He was a Greek, brought to Rome as a hostage, who became the friend and adviser of the Scipio family. Decades later, he would stand beside Scipio's adopted grandson and watch Carthage itself burn. He knew what a Roman sack looked like.
-> WS | slow push | still | night | | g_polybius {src: build/gen/g_polybius.png} {crop: 0.00,0.00,0.85,1.00}
+> WS | slow push | still | night | | g_polybius {src: build/gen/g_polybius.png}
 > MS | slow push | photo | neutral | | p_m_tiepolo {src: build/photos/p_m_tiepolo.jpg} {at: Decades later} {LT: The fall of Carthage, 146 BC|Giovanni Battista Tiepolo, c. 1725–29}
 > CU | slow push | detail | night | | crop=0.30,0.20,0.90,0.90 · closer view {at: He knew what a Roman sack}
 

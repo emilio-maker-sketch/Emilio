@@ -80,9 +80,15 @@
    "kind": "still",
    "size": "WS",
    "grade": "night",
-   "desc": "g_arena  {crop: 0.00,0.35,0.75,1.00}",
+   "desc": "g_arena",
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_arena.png",
+   "crop": [
+    0.3,
+    0.37,
+    0.934,
+    1.0
+   ],
    "focus": [
     0.5,
     0.45
@@ -117,14 +123,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_arena.png",
    "crop": [
-    0.03,
-    0.51,
-    0.57,
+    0.3634,
+    0.4582,
+    0.9086400000000001,
     1.0
    ],
    "focus": [
-    0.3,
-    0.755
+    0.63602,
+    0.7291
    ],
    "move": "dolly_in",
    "tr": [
@@ -150,14 +156,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_arena.png",
    "crop": [
-    0.4,
-    0.1,
-    1.0,
-    0.7
+    0.3,
+    0.37,
+    0.84524,
+    0.9117999999999999
    ],
    "focus": [
-    0.7,
-    0.39999999999999997
+    0.57262,
+    0.6409
    ],
    "move": "arc",
    "tr": [
@@ -189,14 +195,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_arena.png",
    "crop": [
-    0.0,
-    0.1,
-    0.6,
-    0.7
+    0.38876,
+    0.4582,
+    0.9340000000000002,
+    1.0
    ],
    "focus": [
-    0.3,
-    0.39999999999999997
+    0.6613800000000001,
+    0.7291
    ],
    "move": "dolly_in",
    "tr": [
@@ -1541,9 +1547,15 @@
    "kind": "still",
    "size": "WS",
    "grade": "gold",
-   "desc": "g_wall  {crop: 0.00,0.00,0.55,1.00}",
+   "desc": "g_wall",
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_wall.png",
+   "crop": [
+    0.0,
+    0.0,
+    0.55,
+    1.0
+   ],
    "focus": [
     0.5,
     0.45
@@ -1775,19 +1787,21 @@
    "para": 8,
    "start": 302.417,
    "dur": 2.243,
-   "kind": "photo",
-   "size": "MS",
-   "grade": "neutral",
-   "desc": "p_f_anibal",
+   "kind": "detail",
+   "size": "CU",
+   "grade": "gold",
+   "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_anibal.jpg",
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_hannibal_dish.jpg",
+   "crop": [
+    0.2,
+    0.15,
+    0.8,
+    0.75
+   ],
    "focus": [
     0.5,
     0.45
-   ],
-   "lt": [
-    "Hannibal",
-    "Modern re-enactment, Cartagena festival"
    ],
    "move": "dolly_out",
    "tr": [
@@ -1833,12 +1847,12 @@
    "grade": "gold",
    "desc": "closer view",
    "beat": 0,
-   "src": "/home/user/Emilio/production/cartagena/build/photos/p_f_anibal.jpg",
+   "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_hannibal_dish.jpg",
    "crop": [
-    0.24,
-    0.24,
-    0.96,
-    0.96
+    0.3,
+    0.3,
+    0.9,
+    0.9
    ],
    "focus": [
     0.6,
@@ -2757,13 +2771,13 @@
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_tablet.png",
    "crop": [
     0.45,
-    0.05,
+    0.0,
     1.0,
-    0.7
+    0.66
    ],
    "focus": [
     0.725,
-    0.375
+    0.33
    ],
    "move": "track",
    "tr": [
@@ -2795,14 +2809,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_tablet.png",
    "crop": [
-    0.0,
-    0.4,
-    0.55,
-    0.95
+    0.45,
+    0.24,
+    1.0,
+    0.91
    ],
    "focus": [
-    0.275,
-    0.675
+    0.725,
+    0.575
    ],
    "move": "dolly_in",
    "tr": [
@@ -3512,7 +3526,7 @@
    "bg": {
     "id": "06-04-0",
     "grade": "warm",
-    "desc": "g_ladders  {crop: 0.25,0.25,0.85,1.00}",
+    "desc": "g_ladders",
     "clip": null,
     "clip_from": 621.86,
     "clip_dur": 6.699999999999999
@@ -3698,13 +3712,19 @@
    "chapter": "06_walls",
    "para": 3,
    "start": 610.51,
-   "dur": 4.41,
+   "dur": 11.35,
    "kind": "still",
    "size": "WS",
    "grade": "warm",
-   "desc": "g_fight  {crop: 0.00,0.10,0.55,1.00}",
+   "desc": "g_fight",
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_fight.png",
+   "crop": [
+    0.0,
+    0.1,
+    0.55,
+    1.0
+   ],
    "focus": [
     0.5,
     0.45
@@ -3726,39 +3746,6 @@
   },
   {
    "type": "shot",
-   "id": "06-03-1",
-   "sid": "06-03-1",
-   "chapter": "06_walls",
-   "para": 3,
-   "start": 614.92,
-   "dur": 6.94,
-   "kind": "detail",
-   "size": "CU",
-   "grade": "warm",
-   "desc": "closer view",
-   "beat": 0,
-   "src": "/home/user/Emilio/production/cartagena/build/gen/g_fight.png",
-   "crop": [
-    0.0,
-    0.12,
-    0.55,
-    0.98
-   ],
-   "focus": [
-    0.275,
-    0.55
-   ],
-   "move": "arc",
-   "tr": [
-    "cut",
-    0.0
-   ],
-   "tone": "tension",
-   "anchored": true,
-   "lb": 0
-  },
-  {
-   "type": "shot",
    "id": "06-04-0",
    "sid": "06-04-0",
    "chapter": "06_walls",
@@ -3768,9 +3755,15 @@
    "kind": "still",
    "size": "WS",
    "grade": "warm",
-   "desc": "g_ladders  {crop: 0.25,0.25,0.85,1.00}",
+   "desc": "g_ladders",
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_ladders.png",
+   "crop": [
+    0.25,
+    0.25,
+    0.85,
+    1.0
+   ],
    "focus": [
     0.5,
     0.45
@@ -4492,7 +4485,7 @@
    "bg": {
     "id": "08-04-0",
     "grade": "night",
-    "desc": "g_polybius  {crop: 0.00,0.00,0.85,1.00}",
+    "desc": "g_polybius",
     "clip": null,
     "clip_from": 766.3,
     "clip_dur": 9.82
@@ -4730,9 +4723,15 @@
    "kind": "still",
    "size": "WS",
    "grade": "night",
-   "desc": "g_polybius  {crop: 0.00,0.00,0.85,1.00}",
+   "desc": "g_polybius",
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_polybius.png",
+   "crop": [
+    0.0,
+    0.0,
+    0.85,
+    1.0
+   ],
    "focus": [
     0.5,
     0.45
@@ -6581,14 +6580,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/photos/p_m_execution.jpg",
    "crop": [
-    0.3,
-    0.2,
-    0.9,
-    0.9
+    0.1,
+    0.1,
+    0.75,
+    0.75
    ],
    "focus": [
-    0.6,
-    0.55
+    0.425,
+    0.425
    ],
    "move": "arc",
    "tr": [
@@ -8623,9 +8622,15 @@
    "kind": "still",
    "size": "WS",
    "grade": "night",
-   "desc": "g_pit  {crop: 0.10,0.52,0.90,1.00}",
+   "desc": "g_pit",
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_pit.png",
+   "crop": [
+    0.2,
+    0.4,
+    0.8,
+    1.0
+   ],
    "focus": [
     0.5,
     0.45
@@ -8660,14 +8665,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_pit.png",
    "crop": [
-    0.2,
-    0.15,
-    0.8,
-    0.85
+    0.23,
+    0.43000000000000005,
+    0.77,
+    0.97
    ],
    "focus": [
     0.5,
-    0.5
+    0.7
    ],
    "move": "dolly_in",
    "tr": [
@@ -8693,14 +8698,14 @@
    "beat": 0,
    "src": "/home/user/Emilio/production/cartagena/build/gen/g_pit.png",
    "crop": [
-    0.23,
-    0.16,
-    0.77,
-    0.84
+    0.26,
+    0.4,
+    0.8,
+    0.9400000000000001
    ],
    "focus": [
-    0.5,
-    0.5
+    0.53,
+    0.67
    ],
    "stamp": [
     "CARTAGENA",
