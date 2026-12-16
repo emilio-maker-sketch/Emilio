@@ -200,7 +200,7 @@ class MapPro:
         self.places = []
         for L in spec.get('places', []):
             st = L.get('style', 'place')
-            spr = D.pill(L['text'], 30, fg=(20, 20, 30), bg=ACC, pad=(13, 7), fpath=D.F_BOLD) if st == 'num' else D.pill(L['text'], 40 if st == 'major' else 32, sub=L.get('sub'))
+            spr = D.pill(L['text'], 30, fg=(20, 20, 30), bg=ACC, pad=(13, 7), fpath=D.F_BOLD) if st == 'num' else D.pill(L['text'], 46 if st == 'major' else 40, sub=L.get('sub'))
             self.places.append((L, spr, self.proj(L['lon'], L['lat'])))
         self.areas = []
         for A in spec.get('areas', []):
@@ -220,7 +220,7 @@ class MapPro:
                 dd.rounded_rectangle([20, y, 64, y + 32], 16, fill=ACC + (255,)); dd.text((42, y + 16), n_, font=D.font(D.F_BOLD, 20), fill=(20, 20, 30, 255), anchor='mm')
                 dd.text((80, y + 16), name, font=D.font(D.F_SEMI, 25), fill=(245, 245, 250, 255), anchor='lm')
             self.legend = (np.asarray(im, np.float32), tm(spec.get('legend_at'), times, 1.5))
-        self.note = D.rgba_text(spec['note'], D.F_MED, 21, (235, 238, 245, 215), shadow=4) if spec.get('note') else None
+        self.note = D.rgba_text(spec['note'], D.F_MED, 24, (235, 238, 245, 215), shadow=4) if spec.get('note') else None
         cam = spec.get('cam') or [{'t': 0, 'lon': (lon0 + lon1) / 2, 'lat': (lat0 + lat1) / 2, 'z': 1.0}]
         self.cam = sorted([(tm(c, times), self.proj(c['lon'], c['lat']), c['z']) for c in cam], key=lambda c: c[0])
 
@@ -290,7 +290,7 @@ class MapPro:
                 lay2 = np.zeros((H, W), np.uint8); cv2.fillConvexPoly(lay2, tri, 255, cv2.LINE_AA); m2 = lay2.astype(np.float32) / 255
                 ov = ov * (1 - m2[..., None]) + np.array(col, np.float32) * m2[..., None]; al = np.maximum(al, m2)
             if R.get('label') and pr > 0.35:
-                lab = R.setdefault('_spr', D.pill(R['label'], 24, fg=(20, 24, 40), bg=(255, 255, 255), pad=(14, 6)))
+                lab = R.setdefault('_spr', D.pill(R['label'], 36, fg=(20, 24, 40), bg=(255, 255, 255), pad=(16, 7)))
                 mid = sp[int(len(sp) * R.get('lpos', 0.5))]; k = sstep((pr - 0.35) / 0.3)
                 a = a * 1; a = D.paste(a, lab, mid[0] - lab.shape[1] / 2, mid[1] - lab.shape[0] - 14, k)
         a = a * (1 - al[..., None]) + ov * al[..., None]

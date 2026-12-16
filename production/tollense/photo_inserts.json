@@ -43,6 +43,11 @@
   "credit": "Photo: Gary Todd, CC0"
  },
  {
+  "clip": "build/maps/m00.mp4",
+  "t0": 46.24,
+  "t1": 51.18
+ },
+ {
   "img": "photos/valley_alttellin.jpg",
   "t0": 62.9,
   "t1": 68.3,
@@ -127,6 +132,11 @@
   "credit": "Photo: Gary Todd, CC0"
  },
  {
+  "clip": "build/maps/m01.mp4",
+  "t0": 185.2,
+  "t1": 214.28
+ },
+ {
   "img": "photos/arrow_oxon.jpg",
   "t0": 304.8,
   "t1": 309.2,
@@ -169,6 +179,26 @@
   "credit": "Photo: Wikimedia Commons, CC BY-SA"
  },
  {
+  "clip": "build/maps/m02.mp4",
+  "t0": 489.5,
+  "t1": 493.24
+ },
+ {
+  "clip": "build/maps/m03.mp4",
+  "t0": 501.42,
+  "t1": 505.6
+ },
+ {
+  "clip": "build/maps/m04.mp4",
+  "t0": 525.96,
+  "t1": 541.82
+ },
+ {
+  "clip": "build/maps/m05.mp4",
+  "t0": 545.28,
+  "t1": 557.24
+ },
+ {
   "img": "photos/egtved_dress.jpg",
   "t0": 587.0,
   "t1": 591.3,
@@ -188,6 +218,21 @@
   "title": "Egtved, Denmark",
   "sub": "about 1370 BC, National Museum of Denmark",
   "credit": "Photo: Roberto Fortuna & Kira Ursem, CC BY-SA"
+ },
+ {
+  "clip": "build/maps/m06.mp4",
+  "t0": 590.08,
+  "t1": 596.4
+ },
+ {
+  "clip": "build/maps/m07.mp4",
+  "t0": 596.4,
+  "t1": 605.24
+ },
+ {
+  "clip": "build/maps/m08.mp4",
+  "t0": 621.06,
+  "t1": 632.04
  },
  {
   "img": "photos/valley_georg.jpg",

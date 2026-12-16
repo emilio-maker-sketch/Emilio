@@ -108,14 +108,14 @@ def load():
 
 
 def composite():
-    items = load(); v = os.path.join(ROOT, 'build', 'r3d', 'video.mp4')
-    if not os.path.exists(v):
-        subprocess.run(['bash', '-c', f"cd {ROOT} && ls build/r3d/c??.mp4 | sort | sed \"s#^build/r3d/#file '#; s#\\$#'#\" > build/r3d/list.txt && "
-                        "ffmpeg -v error -y -f concat -safe 0 -i build/r3d/list.txt -c copy build/r3d/video.mp4"], check=True)
-    args = ['ffmpeg', '-v', 'error', '-y', '-i', v, '-i', os.path.join(ROOT, 'build', 'mix3d.wav')]
+    items = load(); lst = os.path.join(ROOT, 'build', 'r3d', 'list.txt')
+    import glob
+    with open(lst, 'w') as f:                       # read the chapter chunks directly: no 430 MB joined copy on a full disk
+        for c in sorted(glob.glob(os.path.join(ROOT, 'build', 'r3d', 'c??.mp4'))): f.write(f"file '{c}'\n")
+    args = ['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', os.path.join(ROOT, 'build', 'mix3d.wav')]
     fl, last = [], '0:v'
     for i, it in enumerate(items):
-        args += ['-i', os.path.join(OUT, f'{i:02d}.mp4')]
+        args += ['-i', os.path.join(ROOT, it['clip']) if 'clip' in it else os.path.join(OUT, f'{i:02d}.mp4')]
         d = it['t1'] - it['t0'] + XF; t0 = it['t0'] - XF / 2
         fin = f"fade=t=in:st=0:d={XF}:alpha=1,"
         if it.get('hard_in'):  # opaque from its first frame (film start): no 3D flash before it
@@ -132,8 +132,11 @@ if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True); cmd = sys.argv[1]; items = load()
     if cmd == 'render':
         only = [int(x) for x in sys.argv[2:]] or range(len(items))
-        for i in only: print(render_one(i, items[i]), flush=True)
+        for i in only:
+            if 'clip' in items[i]: continue   # a ready-made clip (e.g. maps2.py), used as it is
+            print(render_one(i, items[i]), flush=True)
     elif cmd == 'stills':
+        items = [it for it in items if 'clip' not in it]
         tiles = [cv2.resize(render_one(i, it, still=True), (640, 360)) for i, it in enumerate(items)]
         for i, t in enumerate(tiles): cv2.putText(t, f"{i} {items[i]['t0']:.1f}s", (8, 26), cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 255, 255), 2)
         while len(tiles) % 3: tiles.append(np.zeros_like(tiles[0]))
