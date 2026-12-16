@@ -137,3 +137,7 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
   - The 2-hour background limit stopped the full render at chunk 11 of 13. Render in two background jobs (chunks 0–6, 7–12) from the start.
   - Disk is the constraint (≈1.3 GB free): delete `build/r3d/video.mp4` after the encode; never commit `mix3d.wav` (131 MB, rejected by GitHub).
 - **Budget:** narration 35.25 Higgsfield credits (ElevenLabs Desmond); everything visual was free (procedural 3D, Natural Earth map, Kevin MacLeod / original score).
+- **Owner feedback after delivery (16 Dec):** "the skull still is fake animated, looks terrible" and "in the beginning you show animation for 0.5 sec then show real photo".
+  - Rule: never show a weak procedural model of a famous object when a real, openly licensed photo of a comparable object exists. Search Openverse first (`api.openverse.org`; Wikimedia and Flickr results with licences); label it "for comparison".
+  - Rule: an insert at the film start must be opaque from frame 0 (`hard_in` in tools/photo_inserts.py), never a cross-fade over a fraction of a second of something else.
+  - Flickr's image host blocks this server (403/429); use the Wikimedia copy of the same file when Openverse lists one.

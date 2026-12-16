@@ -1,7 +1,7 @@
 [
  {
   "img": "photos/valley_georg.jpg",
-  "t0": 1.0,
+  "t0": 0.0,
   "t1": 6.1,
   "a": [
    0.0,
@@ -18,7 +18,29 @@
   "kicker": "The real river",
   "title": "The Tollense",
   "sub": "Mecklenburg-Western Pomerania, Germany",
-  "credit": "Photo: Georgloessnitz, CC BY-SA"
+  "credit": "Photo: Georgloessnitz, CC BY-SA",
+  "hard_in": true
+ },
+ {
+  "img": "photos/shang_skull.jpg",
+  "t0": 33.9,
+  "t1": 35.9,
+  "a": [
+   0.12,
+   0.15,
+   0.72,
+   0.95
+  ],
+  "b": [
+   0.16,
+   0.2,
+   0.66,
+   0.9
+  ],
+  "kicker": "Real skull, for comparison",
+  "title": "Broken in battle",
+  "sub": "a soldier of Bronze Age China",
+  "credit": "Photo: Gary Todd, CC0"
  },
  {
   "img": "photos/valley_alttellin.jpg",
@@ -84,19 +106,40 @@
   "credit": "Diagram: Gżdacz, CC BY-SA"
  },
  {
+  "img": "photos/shang_skull.jpg",
+  "t0": 163.4,
+  "t1": 175.3,
+  "a": [
+   0.34,
+   0.08,
+   0.6,
+   0.4
+  ],
+  "b": [
+   0.1,
+   0.1,
+   0.86,
+   0.98
+  ],
+  "kicker": "Real skull, for comparison",
+  "title": "A bronze arrowhead, still in the bone",
+  "sub": "a soldier of the Shang kingdom, China, more than 3,000 years ago",
+  "credit": "Photo: Gary Todd, CC0"
+ },
+ {
   "img": "photos/arrow_oxon.jpg",
   "t0": 304.8,
   "t1": 309.2,
   "a": [
-   0.22,
+   0.27,
    0.05,
    1.0,
    0.8
   ],
   "b": [
-   0.28,
+   0.31,
    0.1,
-   0.96,
+   0.97,
    0.74
   ],
   "kicker": "Real find, for comparison",

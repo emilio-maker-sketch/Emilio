@@ -93,8 +93,10 @@ def render_one(i, it, still=False):
         fr = cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_CUBIC if s > 1 else cv2.INTER_AREA, borderMode=cv2.BORDER_REFLECT)
         fr = grade(fr).astype(np.float32)
         tin = min(max((k / FPS - 0.5) / 0.5, 0), 1)  # text fades in after the cross-fade
+        if it.get('hard_in'): fr0 = min(k / (FPS * 0.6), 1.0)  # fade up from black at the film start
+        else: fr0 = 1.0
         fr = fr * (1 - ta * tin) + trgb * ta * tin
-        fr = np.clip(fr, 0, 255).astype(np.uint8)
+        fr = np.clip(fr * fr0, 0, 255).astype(np.uint8)
         if still: return fr
         p.stdin.write(fr.tobytes())
     p.stdin.close(); p.wait()
@@ -115,7 +117,10 @@ def composite():
     for i, it in enumerate(items):
         args += ['-i', os.path.join(OUT, f'{i:02d}.mp4')]
         d = it['t1'] - it['t0'] + XF; t0 = it['t0'] - XF / 2
-        fl.append(f"[{i + 2}:v]format=yuva420p,fade=t=in:st=0:d={XF}:alpha=1,fade=t=out:st={d - XF:.3f}:d={XF}:alpha=1,setpts=PTS-STARTPTS+{t0:.3f}/TB[p{i}]")
+        fin = f"fade=t=in:st=0:d={XF}:alpha=1,"
+        if it.get('hard_in'):  # opaque from its first frame (film start): no 3D flash before it
+            t0 = it['t0']; fin = ''
+        fl.append(f"[{i + 2}:v]format=yuva420p,{fin}fade=t=out:st={d - XF:.3f}:d={XF}:alpha=1,setpts=PTS-STARTPTS+{t0:.3f}/TB[p{i}]")
         fl.append(f"[{last}][p{i}]overlay=eof_action=pass:enable='between(t,{t0:.3f},{t0 + d:.3f})'[o{i}]"); last = f'o{i}'
     out = os.path.join(ROOT, '..', '..', 'delivery', 'tollense', 'Tollense_full.mp4')
     args += ['-filter_complex', ';'.join(fl), '-map', f'[{last}]', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-b:v', '3400k', '-maxrate', '6000k',
