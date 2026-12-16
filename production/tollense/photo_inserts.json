@@ -1,12 +1,191 @@
 [
- {"img": "photos/valley_weltzin.jpg", "t0": 1.2, "t1": 6.2, "a": [0.30, 0.15, 0.62, 0.95], "b": [0.40, 0.20, 0.66, 0.90],
-  "kicker": "The real place", "title": "The Tollense Valley", "sub": "near Weltzin, northern Germany, today", "credit": "Photo: Erell, CC BY-SA 4.0"},
- {"img": "photos/valley_weltzin.jpg", "t0": 62.9, "t1": 71.5, "a": [0.05, 0.10, 0.40, 0.95], "b": [0.20, 0.12, 0.52, 0.92],
-  "kicker": "Today", "title": "Wet meadows and low hills", "sub": "about 140 km north of Berlin", "credit": "Photo: Erell, CC BY-SA 4.0"},
- {"img": "photos/arrow_wyorks.jpg", "t0": 304.8, "t1": 309.4, "a": [0.25, 0.00, 0.95, 0.85], "b": [0.33, 0.02, 0.88, 0.75],
-  "kicker": "Real find, for comparison", "title": "Flint arrowhead", "sub": "Bronze Age, found in England", "credit": "Photo: West Yorkshire Archaeology Advisory Service, CC BY 2.0"},
- {"img": "photos/swords_hungary.jpg", "t0": 310.1, "t1": 315.6, "a": [0.05, 0.15, 0.95, 0.70], "b": [0.15, 0.25, 0.85, 0.62],
-  "kicker": "For comparison", "title": "Bronze Age swords", "sub": "from Hungary, British Museum", "credit": "Photo: Wikimedia Commons, CC BY-SA"},
- {"img": "photos/valley_weltzin.jpg", "t0": 679.4, "t1": 682.8, "a": [0.55, 0.10, 0.90, 0.95], "b": [0.48, 0.12, 0.80, 0.92],
-  "kicker": "", "title": "", "sub": "", "credit": "Photo: Erell, CC BY-SA 4.0"}
+ {
+  "img": "photos/valley_georg.jpg",
+  "t0": 1.0,
+  "t1": 6.1,
+  "a": [
+   0.0,
+   0.25,
+   1.0,
+   0.8
+  ],
+  "b": [
+   0.08,
+   0.3,
+   0.92,
+   0.78
+  ],
+  "kicker": "The real river",
+  "title": "The Tollense",
+  "sub": "Mecklenburg-Western Pomerania, Germany",
+  "credit": "Photo: Georgloessnitz, CC BY-SA"
+ },
+ {
+  "img": "photos/valley_alttellin.jpg",
+  "t0": 62.9,
+  "t1": 68.3,
+  "a": [
+   0.2,
+   0.0,
+   0.62,
+   1.0
+  ],
+  "b": [
+   0.36,
+   0.05,
+   0.74,
+   0.98
+  ],
+  "kicker": "The Tollense Valley today",
+  "title": "Wet meadows and low hills",
+  "sub": "west of Alt Tellin",
+  "credit": "Photo: Erell, CC BY-SA"
+ },
+ {
+  "img": "photos/skeleton_macellum.jpg",
+  "t0": 126.4,
+  "t1": 130.6,
+  "a": [
+   0.1,
+   0.25,
+   0.8,
+   1.0
+  ],
+  "b": [
+   0.18,
+   0.32,
+   0.74,
+   0.98
+  ],
+  "kicker": "For comparison",
+  "title": "Bronze Age graves",
+  "sub": "bodies laid out, one by one",
+  "credit": "Photo: Yair Haklai, CC BY-SA"
+ },
+ {
+  "img": "photos/lesions.jpg",
+  "t0": 157.5,
+  "t1": 163.3,
+  "a": [
+   0.0,
+   0.0,
+   1.0,
+   0.62
+  ],
+  "b": [
+   0.05,
+   0.0,
+   0.55,
+   0.42
+  ],
+  "kicker": "Tollense Valley",
+  "title": "Wounds on the dead",
+  "sub": "injuries recorded on the skeletons, by type",
+  "credit": "Diagram: Gżdacz, CC BY-SA"
+ },
+ {
+  "img": "photos/arrow_oxon.jpg",
+  "t0": 304.8,
+  "t1": 309.2,
+  "a": [
+   0.22,
+   0.05,
+   1.0,
+   0.8
+  ],
+  "b": [
+   0.28,
+   0.1,
+   0.96,
+   0.74
+  ],
+  "kicker": "Real find, for comparison",
+  "title": "Flint arrowheads",
+  "sub": "Bronze Age, found in England",
+  "credit": "Photo: Oxfordshire County Council, CC BY 2.0"
+ },
+ {
+  "img": "photos/swords_hungary.jpg",
+  "t0": 310.1,
+  "t1": 315.6,
+  "a": [
+   0.05,
+   0.2,
+   0.95,
+   0.7
+  ],
+  "b": [
+   0.12,
+   0.26,
+   0.88,
+   0.66
+  ],
+  "kicker": "For comparison",
+  "title": "Bronze Age swords",
+  "sub": "from Hungary, British Museum",
+  "credit": "Photo: Wikimedia Commons, CC BY-SA"
+ },
+ {
+  "img": "photos/egtved_dress.jpg",
+  "t0": 587.0,
+  "t1": 591.3,
+  "a": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "b": [
+   0.0,
+   0.0,
+   1.0,
+   0.82
+  ],
+  "kicker": "A Bronze Age woman's clothes",
+  "title": "Egtved, Denmark",
+  "sub": "about 1370 BC, National Museum of Denmark",
+  "credit": "Photo: Roberto Fortuna & Kira Ursem, CC BY-SA"
+ },
+ {
+  "img": "photos/valley_georg.jpg",
+  "t0": 679.4,
+  "t1": 682.8,
+  "a": [
+   0.0,
+   0.45,
+   1.0,
+   1.0
+  ],
+  "b": [
+   0.05,
+   0.38,
+   0.95,
+   0.92
+  ],
+  "kicker": "",
+  "title": "",
+  "sub": "",
+  "credit": "Photo: Georgloessnitz, CC BY-SA"
+ },
+ {
+  "img": "photos/valley_alttellin.jpg",
+  "t0": 688.1,
+  "t1": 694.0,
+  "a": [
+   0.52,
+   0.0,
+   0.92,
+   1.0
+  ],
+  "b": [
+   0.45,
+   0.05,
+   0.82,
+   0.98
+  ],
+  "kicker": "The Tollense Valley today",
+  "title": "Still under the meadows",
+  "sub": "most of the battlefield is unexcavated",
+  "credit": "Photo: Erell, CC BY-SA"
+ }
 ]
