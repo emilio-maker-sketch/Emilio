@@ -1,7 +1,7 @@
 # POV: You Live in Pompeii. You Have 18 Hours Left. (script for approval)
 
 Series: **POV: Ancient Deaths**.
-Length: about 2,450 words, about 16–17 minutes of narration and about 18 minutes of film.
+Length: about 1,900 words, about 13 minutes of narration and about 14–15 minutes of film.
 
 Style (no 3D animation):
 - Every shot is real material:
