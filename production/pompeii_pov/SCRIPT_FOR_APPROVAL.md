@@ -1,7 +1,7 @@
 # POV: You Live in Pompeii. You Have 18 Hours Left. (script for approval)
 
 Series: **POV: Ancient Deaths**.
-Length: about 1,900 words, about 13 minutes of narration and about 14–15 minutes of film.
+Length: about 2,740 words of narration. At the free voice's pace (speed 0.88, about 141 words per minute) plus the paragraph and chapter pauses, the film runs about 21 minutes.
 
 Style (no 3D animation):
 - Every shot is real material:
@@ -43,13 +43,35 @@ Your town wakes up early. Carts rattle over stone streets, and pedestrians cross
 
 On the walls, people have scratched messages: election slogans, insults, love notes, jokes. Thousands of them survive.
 
+In a bakery near the centre of town, a baker named Modestus has loaves in his oven. Round loaves, scored into eight portions so they can be broken by hand. Eighteen centuries later, excavators will open that oven and find eighty-one of them, turned to charcoal. [A28]
+
+At the edge of town stands the amphitheatre, the oldest surviving stone amphitheatre in the Roman world. Twenty years ago, a fight broke out there during the gladiator games between the people of Pompeii and visitors from the neighbouring town of Nuceria. It turned into a massacre. The Senate in Rome punished Pompeii by banning such games for ten years. Someone in town even painted the riot on the wall of their house. [A27]
+
+This is a proud, noisy, ordinary town. And it has no idea what it is sitting next to.
+
 The ground has been trembling for days. Nobody is very worried. Small tremors are common here. Seventeen years ago, a real earthquake shook this region and badly damaged the town, and some buildings are still being rebuilt. [A4, A12]
 
 Across the bay, at the naval base of Misenum, a seventeen-year-old boy named Gaius Plinius is studying. His uncle, also named Pliny, is the admiral of the Roman fleet, and one of the most famous scholars alive. [A5]
 
 That boy is about to write the only eyewitness account of what happens next. [A5]
 
-## CHAPTER 2: THE CLOUD SHAPED LIKE A TREE (1 PM)
+## CHAPTER 2: THE WARNING NOBODY UNDERSTOOD
+
+[Clock: 17 YEARS EARLIER. The earthquake relief from the house of Caecilius Iucundus; cracked walls; repairs.]
+
+Go back seventeen years.
+
+On a winter day, the ground under Pompeii heaves. Buildings crack and fall. Statues split. The philosopher Seneca, writing about it in Rome, says that near Pompeii a flock of six hundred sheep dropped dead, as if from poisoned air. [A4, A29]
+
+In the house of a banker named Caecilius Iucundus, someone later carved the moment into stone: a relief showing the town's temple and gate leaning over as the earthquake strikes. [A30]
+
+Pompeii rebuilt. Seventeen years later, it is still rebuilding: walls being replastered, temples restored, pipes relaid. [A4]
+
+Nobody connects the earthquake to the mountain. To the Romans, Vesuvius is not a volcano. It is a fertile green hill. A geographer named Strabo noticed that the rock near its summit looked burnt, as if fire had once been there. But no one alive has ever seen it erupt. [A25]
+
+So when the tremors start again in August, people shrug. [A12]
+
+## CHAPTER 3: THE CLOUD SHAPED LIKE A TREE (1 PM)
 
 [Clock: 24 AUGUST · ABOUT 1 PM. Vesuvius today; a painting of the eruption column.]
 
@@ -63,7 +85,7 @@ The mountain has torn itself open. A column of gas, ash and rock is rising many 
 
 And then, from that cloud, things begin to fall.
 
-## CHAPTER 3: THE STONES THAT FELL LIKE HAIL
+## CHAPTER 4: THE STONES THAT FELL LIKE HAIL
 
 [Clock: 24 AUGUST · AFTERNOON. Pumice close-ups, darkening sky, roof beams.]
 
@@ -83,11 +105,15 @@ Many of the people found later in this layer of pumice were killed indoors, when
 
 But the worst has not happened yet.
 
-## CHAPTER 4: THE ADMIRAL SAILS INTO THE CLOUD
+## CHAPTER 5: THE ADMIRAL SAILS INTO THE CLOUD
 
 [Map: Bay of Naples, Misenum, Herculaneum, Pompeii, Stabiae. Painting of Roman warships.]
 
-Across the bay, the admiral is curious. He's a scholar. He orders a fast ship to be made ready, so he can see this thing up close. [A7]
+Across the bay, the admiral is curious.
+
+Pliny the Elder is fifty-five or so, and one of the most famous minds in the empire. He has written an encyclopedia of the entire natural world in thirty-seven books: the stars, the seas, animals, plants, metals, medicines. His nephew says he hardly slept. He had books read to him while he ate, while he bathed, even while he was carried through the streets. [A31]
+
+He has spent his life describing nature. Now nature is doing something he has never seen. He's a scholar. He orders a fast ship to be made ready, so he can see this thing up close. [A7]
 
 Then a message arrives from a woman named Rectina. Her villa is at the foot of the mountain. There is no escape for her except by sea. She begs him to come. [A7]
 
@@ -101,7 +127,7 @@ He answers: Fortune helps the brave. Head for Pomponianus. [A8]
 
 His friend Pomponianus has a villa at Stabiae, a few kilometres south of Pompeii. The admiral lands there, and finds everyone terrified.
 
-## CHAPTER 5: THE ADMIRAL WHO FELL ASLEEP
+## CHAPTER 6: THE ADMIRAL WHO FELL ASLEEP
 
 [Clock: 24 AUGUST · EVENING. Stabiae villa ruins, lamplight, a fresco of a dining room.]
 
@@ -119,7 +145,7 @@ So they choose the stones. They tie pillows onto their heads with cloth, and wal
 
 Elsewhere, it is already morning. Here, it is darker than any night. [A10]
 
-## CHAPTER 6: MIDNIGHT AT HERCULANEUM
+## CHAPTER 7: MIDNIGHT AT HERCULANEUM
 
 [Clock: 25 AUGUST · AROUND MIDNIGHT. Herculaneum boat sheds, skeletons on the ancient beach.]
 
@@ -139,7 +165,13 @@ In one man found in the town, scientists say part of his brain had turned to gla
 
 What is not debated is that none of them got away.
 
-## CHAPTER 7: DAWN (25 AUGUST)
+The same flows buried something else at Herculaneum: a grand seaside villa with a library. Hundreds of papyrus scrolls, the only library to survive from the ancient world, carbonized by the heat into lumps of black charcoal. [A32]
+
+For centuries, they were impossible to open without destroying them. Then, in 2025, researchers scanned one with X-rays, used artificial intelligence to find the ink inside the rolled, burned layers, and read its title for the first time in nearly two thousand years: On Vices, by the philosopher Philodemus. [A32]
+
+The library is still being read, one scroll at a time.
+
+## CHAPTER 8: DAWN (25 AUGUST)
 
 [Clock: 25 AUGUST · DAWN. Misenum; a black cloud over the sea; Pompeii streets.]
 
@@ -165,7 +197,21 @@ And on the beach at Stabiae, the admiral lies down on a sheet and asks for water
 
 When the light finally comes back, two days later, they find his body untouched, uninjured, looking more like a man asleep than a man who died. [A11]
 
-## CHAPTER 8: THE TOWN THAT DISAPPEARED
+## CHAPTER 9: THE ONES WHO GOT OUT
+
+[Map: the Bay of Naples, Naples, Cumae, Puteoli, Ostia. Coins of Titus.]
+
+Not everyone died.
+
+The emperor in Rome, Titus, had been on the throne only two months. The historian Suetonius writes that he treated the disaster like a father: he sent senators to organise relief, and used the property of victims who died without heirs to help the survivors rebuild. [A33]
+
+Where did the survivors go? Ancient writers barely say. But a historian, Steven Tuck, went looking for family names found almost only in Pompeii, and traced them in inscriptions in the towns around the bay after 79: Naples, Cumae, Puteoli, and as far north as Ostia, the port of Rome. [A24]
+
+Families who had fled with what they could carry, starting their lives again a few miles away. Marrying other refugees from the same town.
+
+Pompeii itself was never rebuilt.
+
+## CHAPTER 10: THE TOWN THAT DISAPPEARED
 
 [Painting: Pompeii buried; then 18th-century engravings of the excavations.]
 
@@ -175,7 +221,7 @@ Over the centuries, even its name is forgotten. Farmers plant vineyards over the
 
 Then, in 1738, workers digging near the site of Herculaneum hit ancient buildings. In 1748, digging begins at Pompeii, but for years no one is sure which town it is. Only in 1763 does an inscription confirm it: this is Pompeii. [A21]
 
-## CHAPTER 9: THE HOLLOWS IN THE ASH
+## CHAPTER 11: THE HOLLOWS IN THE ASH
 
 [Body casts, the excavations, Fiorelli.]
 
@@ -187,9 +233,17 @@ In 1863, an archaeologist named Giuseppe Fiorelli has an idea. He pours liquid p
 
 What comes out is a person. In the exact position they died. Hands over faces. Curled on their sides. A dog twisting on its chain.
 
+In one orchard near the edge of town, now called the Garden of the Fugitives, the excavators found thirteen people together: adults and children, who had made it out of their houses and almost to the city gate. They lay down in the ash, some of them close together, and did not get up again. [A36]
+
+One of them, a study suggested in 2026, was carrying a small case of medical instruments. A doctor, still trying to reach somewhere, or someone. [A36]
+
+And the casts are still being made. In 2020, in a villa just outside the walls, archaeologists found two more men in the ash and filled their hollows with plaster. One was older, wrapped in a woollen cloak, probably the owner. The other was a young man with a crushed spine, the kind of injury that comes from years of heavy labour. Most likely, a slave. [A37]
+
+They died side by side, in the same moment. Equal at the end, after lives a world apart.
+
 So far, more than a thousand victims have been found at Pompeii, as bodies or as casts. About a third of the town has never been dug at all. How many really died in the region, no one knows. [A17]
 
-## CHAPTER 10: WHAT THE DNA SAID
+## CHAPTER 12: WHAT THE DNA SAID
 
 [Casts from the House of the Golden Bracelet; laboratory images.]
 
@@ -209,7 +263,7 @@ The researchers also warned that the casts have been restored and moved around o
 
 The stories were comforting. The truth is that we don't know who these people were to each other. We only know how they died.
 
-## CHAPTER 11: THE DAY WE STILL DON'T KNOW
+## CHAPTER 13: THE DAY WE STILL DON'T KNOW
 
 [The 2018 charcoal inscription; Pliny manuscript; autumn fruit in frescoes.]
 
@@ -231,7 +285,13 @@ If you looked up at that cloud and ran, out of the gates and down the road, you 
 
 If you stayed to wait it out, you became one of the hollows in the ash.
 
+Vesuvius has erupted many times since. The last time was in March 1944, in the middle of the Second World War. At an airfield at its foot, an American bomber group watched hot ash and stones rain down on their planes. Dozens of B-25 bombers were wrecked by the volcano, not the enemy. [A34]
+
 Today, about three million people live in the shadow of Vesuvius. It is still an active volcano.
+
+Italy has drawn a red zone around it: twenty-five towns, home to roughly seven hundred thousand people. If the volcano shows signs of waking up, the plan is to move all of them out within seventy-two hours. [A35]
+
+The people of Pompeii had about eighteen.
 
 And somewhere under the parts of Pompeii that have never been excavated, there are still people lying in the dark, in the exact moment the morning came. [A17]
 
@@ -244,6 +304,19 @@ And somewhere under the parts of Pompeii that have never been excavated, there a
 |---|---|---|---|
 | A25 | Before 79, Vesuvius was not known as an active volcano; Strabo noted its burnt-looking rock, but there was no living memory of an eruption | Strabo 5.4.8 | K |
 | A26 | About 3 million people live in the area around Vesuvius today | Italian civil protection figures (often quoted as about 3 million in the wider area) | check before recording |
+
+| A27 | Riot between Pompeians and Nucerians at the amphitheatre in AD 59; the Senate banned such gatherings at Pompeii for ten years; a fresco of the riot survives (now in the Naples museum); the amphitheatre (c. 70 BC) is the oldest surviving stone amphitheatre | Tacitus, *Annals* 14.17; fresco from house I.3.23 | K |
+| A28 | 81 carbonized loaves found in the oven of the bakery of Modestus | Archaeology magazine 2019; National Geographic | V |
+| A29 | Seneca: a flock of 600 sheep died near Pompeii in the earthquake | Seneca, *NQ* 6.27 | K |
+| A30 | Lararium relief from the house of Caecilius Iucundus showing the earthquake (temple of Jupiter, a gate) | standard | K |
+| A31 | Pliny the Elder's *Natural History*, 37 books; read to while eating, bathing and being carried (Pliny the Younger, *Letters* 3.5); aged about 56 in 79 | Pliny, *Ep.* 3.5 | K |
+| A32 | Villa of the Papyri library: hundreds of carbonized scrolls; in 2025 the title of a still-rolled scroll (PHerc. 172) was read with X-ray scanning and machine learning: Philodemus, *On Vices* | Smithsonian 2025; Vesuvius Challenge | V |
+| A33 | Titus showed "a father's care", sent consulars to Campania, and used the goods of those who died without heirs to restore the stricken towns | Suetonius, *Titus* 8; Dio 66.24 | K |
+| A34 | The 1944 eruption badly damaged or destroyed dozens (about 75–88) of the 340th Bombardment Group's B-25s at Pompeii/Terzigno airfield | Pompeii Airfield records, historynet | V: say "dozens" |
+| A35 | Vesuvius red zone: 25 municipalities, about 700,000 people, planned evacuation within 72 hours | Italian Civil Protection; Wikipedia | V |
+
+| A36 | Garden of the Fugitives: casts of 13 victims (adults and children) near the Nocera gate; a 2026 study identified one as probably a doctor carrying a medical case | Wikipedia; Archaeology magazine, 18 May 2026; artnet | V |
+| A37 | Civita Giuliana, November 2020: casts of two men, probably a wealthy man (aged about 30–40, woollen cloak) and a young enslaved man (18–23, compressed vertebrae from heavy labour) | Pompeii archaeological park; The Art Newspaper, 23 Nov 2020 | V (check the ages before recording) |
 
 ## Checks before recording
 - Read Pliny *Letters* 6.16 and 6.20 (Loeb) against chapters 2, 4, 5 and 7.
