@@ -101,6 +101,11 @@ def shot_frame(g, t):
         return clip_frame(g['clip'], int(round((t - g['t0']) * FPS))).astype(np.float32)
     src = img(g['img']); ih, iw = src.shape[:2]
     A = rect16x9(g.get('a', [0, 0, 1, 1]), iw, ih); B = rect16x9(g.get('b', g.get('a', [0.04, 0.04, 0.96, 0.96])), iw, ih)
+    # never a near-static hold: at least ~12% zoom change plus a small drift over the shot
+    r = B[2] / A[2]
+    if 0.88 < r < 1.0: B = (B[0], B[1], A[2] * 0.88)
+    elif 1.0 <= r < 1.12: B = (B[0], B[1], A[2] * 1.12) if A[2] * 1.12 <= min(iw, ih * 16 / 9) else (B[0], B[1], A[2] * 0.88)
+    B = (min(max(B[0] + A[2] * 0.03, B[2] / 2), iw - B[2] / 2), B[1], B[2])
     e = ease((t - g['t0']) / max(0.5, g['t1'] - g['t0']))
     cx, cy, w = [a + (b - a) * e for a, b in zip(A, B)]
     s = W / w

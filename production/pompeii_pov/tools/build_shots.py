@@ -154,7 +154,8 @@ PLAN = [
 ]
 
 def main():
-    shots, seen = [], set()
+    shots, seen, used = [], set(), {}
+    VAR = [(0.0, 0.0, 0.62, 0.62), (0.38, 0.38, 1.0, 1.0), (0.38, 0.0, 1.0, 0.62), (0.0, 0.38, 0.62, 1.0), (0.15, 0.25, 0.75, 0.85)]
     for row in PLAN:
         s, key = row[0], row[1]; mv = row[2] if len(row) > 2 else IN; n = row[3] if len(row) > 3 else 1
         extra = row[4] if len(row) > 4 else {}
@@ -168,6 +169,10 @@ def main():
                 m = COMMONS[name]; path, lab = p, (m.get('kick', ''), m.get('title', ''), m.get('sub', ''), m['credit']); key = 'C:' + name
             else: key = fb
         if lab is None: path, *lab = IMG[key]
+        sig = (path, tuple(mv[0]), tuple(mv[1]))
+        if sig in used:                       # the same image with the same framing again: reframe on another region
+            q = VAR[used[sig] % len(VAR)]; used[sig] += 1; mv = C(*q)
+        else: used[sig] = 0
         sh = {'s': s, 'img': path, 'a': mv[0], 'b': mv[1], 'n': n, 'credit': lab[3]}
         if key not in seen and not extra.get('big'): sh.update(kick=lab[0], title=lab[1], sub=lab[2]); seen.add(key)
         sh.update(extra); shots.append(sh)

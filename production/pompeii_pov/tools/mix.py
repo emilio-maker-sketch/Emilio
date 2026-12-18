@@ -87,9 +87,9 @@ sfx *= (1 - 0.35 * sm)[:, None]
 mix = music + sfx + np.repeat(voice[:, None], 2, 1)
 f = int(0.8 * SR); mix[:f] *= np.linspace(0, 1, f)[:, None]; f = int(2.5 * SR); mix[-f:] *= np.linspace(1, 0, f)[:, None]
 pre = os.path.join(R, 'build', '_mix_pre.wav'); sf.write(pre, mix, SR, subtype='FLOAT')
-m = subprocess.run(['ffmpeg', '-v', 'info', '-i', pre, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+m = subprocess.run(['ffmpeg', '-v', 'info', '-i', pre, '-af', 'loudnorm=I=-14:TP=-2.0:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
 j = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
-af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:"
-      f"measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,alimiter=limit=0.84:level=false")
+af = (f"loudnorm=I=-14:TP=-2.0:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:"
+      f"measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,alimiter=limit=0.76:level=false")
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', pre, '-af', af, '-ar', str(SR), '-c:a', 'pcm_s16le', os.path.join(R, 'build', 'mix.wav')], check=True)
 os.remove(pre); print('mix.wav', round(N / SR, 2), 's; measured', j['input_i'], 'LUFS')
