@@ -141,3 +141,16 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
   - Rule: never show a weak procedural model of a famous object when a real, openly licensed photo of a comparable object exists. Search Openverse first (`api.openverse.org`; Wikimedia and Flickr results with licences); label it "for comparison".
   - Rule: an insert at the film start must be opaque from frame 0 (`hard_in` in tools/photo_inserts.py), never a cross-fade over a fraction of a second of something else.
   - Flickr's image host blocks this server (403/429); use the Wikimedia copy of the same file when Openverse lists one.
+
+## POV: You Live in Pompeii (18 Dec 2026), first "POV: Ancient Deaths" episode, real images only
+- **Worked:**
+  - Owner said 3D hurt retention, so this film uses only real material. The Met Open Access and the Art Institute of Chicago (api.artic.edu, IIIF at www.artic.edu) gave public-domain photos of the casts, paintings of eruptions, villa frescoes buried in 79, coins minted in 79 and Roman objects, with no rate limits.
+  - New engine `pompeii_pov/tools/film.py`:
+    - shots keyed to sentence indices; sub-pixel Ken Burns; running clock; number cards; chapter cards; lower thirds with credits;
+    - automatic split of holds over 5.2 s; motion floor; automatic reframing of repeated image+framing.
+  - Local Kokoro narration at speed 0.85 gives the length exactly; timeline.py measures it before any image work.
+- **Weak / recurring:**
+  - Wikimedia, Openverse and Flickr all rate-limited this server (429/403) for a whole day. Plan without Commons: museum APIs first.
+  - Disk filled twice (full-resolution museum downloads). Always resize on download (2400 px) and keep at least 2 GB free before a render.
+  - **GitHub LFS budget exceeded on 18 Dec:** the final mp4 could not be pushed. It was sent to the owner directly and kept locally (ignored in git). The owner must raise the LFS budget, or deliveries move elsewhere.
+  - A satellite zoom closer than about zoom 12 (Sentinel-2) is blurry: do not use it for a single building.
