@@ -14,7 +14,7 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = 1920, 1080, 30
-LEADIN, XF = 0.12, 0.30                      # cut slightly before the words; short dissolve between shots
+LEADIN, XF, MAXHOLD = 0.12, 0.30, 5.2                      # cut slightly before the words; short dissolve between shots
 FONTS = os.path.join(ROOT, '..', 'tollense', 'world', 'fonts')
 F_K = ImageFont.truetype(os.path.join(FONTS, 'Inter-SemiBold.otf'), 22)
 F_T = ImageFont.truetype(os.path.join(FONTS, 'InterDisplay-ExtraBold.otf'), 48)
@@ -23,6 +23,8 @@ F_C = ImageFont.truetype(os.path.join(FONTS, 'Inter-SemiBold.otf'), 17)
 F_CLK = ImageFont.truetype(os.path.join(FONTS, 'InterDisplay-ExtraBold.otf'), 30)
 F_CLKS = ImageFont.truetype(os.path.join(FONTS, 'Inter-SemiBold.otf'), 18)
 F_CIN = ImageFont.truetype(os.path.join(FONTS, 'Cinzel.ttf'), 80)
+F_BIG = ImageFont.truetype(os.path.join(FONTS, 'InterDisplay-Black.otf'), 190)
+F_BIGS = ImageFont.truetype(os.path.join(FONTS, 'Inter-SemiBold.otf'), 34)
 GOLD = (255, 198, 64)
 TL = json.load(open(os.path.join(ROOT, 'build', 'timeline.json')))
 SENTS = [(s[0], s[1], s[2], ci) for ci, c in enumerate(TL['chapters']) for p in c['paras'] for s in p['s']]
@@ -45,7 +47,22 @@ def segments():
     for i, g in enumerate(seq):
         g['t1'] = seq[i + 1]['t0'] if i + 1 < len(seq) else TL['total']
     if seq: seq[0]['t0'] = 0.0
-    return seq
+    # retention: no still image holds longer than MAXHOLD; split it into reframed halves (alternate detail crops)
+    out = []
+    ALT = [[0.0, 0.0, 0.62, 0.62], [0.38, 0.38, 1.0, 1.0], [0.38, 0.0, 1.0, 0.62], [0.0, 0.38, 0.62, 1.0], [0.18, 0.18, 0.82, 0.82]]
+    for k, g in enumerate(seq):
+        d = g['t1'] - g['t0']
+        if 'img' in g and d > MAXHOLD:
+            parts = int(math.ceil(d / MAXHOLD)); step = d / parts
+            for j in range(parts):
+                h = dict(g, t0=g['t0'] + j * step, t1=g['t0'] + (j + 1) * step)
+                if j:
+                    a = ALT[(k + j) % len(ALT)]; cx, cy = (a[0] + a[2]) / 2, (a[1] + a[3]) / 2
+                    h['a'] = a; h['b'] = [cx - 0.27, cy - 0.27, cx + 0.27, cy + 0.27]
+                    for key in ('kick', 'title', 'sub', 'big', 'bigsub'): h.pop(key, None)
+                out.append(h)
+        else: out.append(g)
+    return out
 
 # ---------------------------------------------------------------- image cache
 _IMG = {}
@@ -127,6 +144,18 @@ def lower_third(g):
     a = np.array(im).astype(np.float32); out = (a[..., 2::-1].copy(), a[..., 3:4] / 255)
     _LT[key] = out; return out
 
+_BG = {}
+def big_layer(text, sub):
+    key = (text, sub)
+    if key in _BG: return _BG[key]
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    tw = d.textlength(text, font=F_BIG); d.text(((W - tw) / 2, H / 2 - 150), text, font=F_BIG, fill=(255, 255, 255, 255))
+    if sub:
+        cx = W / 2 - (sum(d.textlength(ch, font=F_BIGS) + 9 for ch in sub.upper()) - 9) / 2
+        for ch in sub.upper(): d.text((cx, H / 2 + 70), ch, font=F_BIGS, fill=GOLD + (255,)); cx += d.textlength(ch, font=F_BIGS) + 9
+    a = np.array(im).astype(np.float32); sh = cv2.GaussianBlur(a[..., 3], (0, 0), 18)[..., None] / 255 * 0.9
+    out = (a[..., 2::-1].copy(), a[..., 3:4] / 255, sh); _BG[key] = out; return out
+
 _CK = {}
 def clock_layer(text, sub):
     key = (text, sub)
@@ -172,6 +201,10 @@ def frame(t):
     if i + 1 < len(SEG) and t > SEG[i + 1]['t0'] - XF and 'clip' not in SEG[i + 1]:   # dissolve into the next shot
         k = ease((t - (SEG[i + 1]['t0'] - XF)) / XF); f = f * (1 - k) + shot_frame(SEG[i + 1], t) * k
     f = grade(f) if 'clip' not in g else f
+    if g.get('big'):
+        k = ease((t - g['t0']) / 0.5) * (1 - ease((t - (g['t1'] - 0.35)) / 0.35))
+        rgb, al, sh = big_layer(g['big'], g.get('bigsub', ''))
+        f = f * (1 - 0.5 * k); f = f * (1 - sh * k); f = f * (1 - al * k) + rgb * al * k
     tin = min(1.0, (t - g['t0']) / 0.45)
     if any(g.get(k) for k in ('kick', 'title', 'sub', 'credit')): f = comp(f, lower_third(g), ease(tin))
     # chapter card in the gap before each chapter (and 1.6 s into it)
@@ -192,7 +225,7 @@ def frame(t):
 
 def render_part(a, b, path):
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                          '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', path], stdin=subprocess.PIPE)
+                          '-c:v', 'libx264', '-crf', '19', '-preset', 'faster', '-pix_fmt', 'yuv420p', path], stdin=subprocess.PIPE)
     for k in range(a, b): p.stdin.write(frame(k / FPS).tobytes())
     p.stdin.close(); p.wait()
 

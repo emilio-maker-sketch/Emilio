@@ -1,0 +1,87 @@
+[
+ {
+  "t": 0.3,
+  "text": "24 AUGUST, AD 79 \u00b7 12:55 PM",
+  "sub": "POMPEII"
+ },
+ {
+  "t": 58.204,
+  "text": "24 AUGUST \u00b7 MORNING",
+  "sub": "POMPEII"
+ },
+ {
+  "t": 157.079,
+  "text": "24 AUGUST \u00b7 MORNING",
+  "sub": "MISENUM, ACROSS THE BAY"
+ },
+ {
+  "t": 181.868,
+  "text": "17 YEARS EARLIER",
+  "sub": "AD 62 OR 63"
+ },
+ {
+  "t": 254.234,
+  "text": "24 AUGUST \u00b7 ABOUT 1 PM",
+  "sub": "ABOUT 18 HOURS LEFT"
+ },
+ {
+  "t": 301.054,
+  "text": "24 AUGUST \u00b7 AFTERNOON",
+  "sub": "POMPEII"
+ },
+ {
+  "t": 381.033,
+  "text": "24 AUGUST \u00b7 AFTERNOON",
+  "sub": "MISENUM"
+ },
+ {
+  "t": 486.678,
+  "text": "24 AUGUST \u00b7 EVENING",
+  "sub": "STABIAE"
+ },
+ {
+  "t": 552.684,
+  "text": "25 AUGUST \u00b7 AROUND MIDNIGHT",
+  "sub": "HERCULANEUM"
+ },
+ {
+  "t": 632.626,
+  "hide": true,
+  "text": ""
+ },
+ {
+  "t": 681.776,
+  "text": "25 AUGUST \u00b7 DAWN",
+  "sub": "MISENUM"
+ },
+ {
+  "t": 749.817,
+  "text": "25 AUGUST \u00b7 EARLY MORNING",
+  "sub": "POMPEII"
+ },
+ {
+  "t": 764.726,
+  "text": "25 AUGUST \u00b7 MORNING",
+  "sub": "STABIAE"
+ },
+ {
+  "t": 779.546,
+  "hide": true,
+  "text": ""
+ },
+ {
+  "t": 1158.542,
+  "text": "MARCH 1944",
+  "sub": "VESUVIUS ERUPTS AGAIN"
+ },
+ {
+  "t": 1178.067,
+  "text": "TODAY",
+  "sub": "THE BAY OF NAPLES"
+ },
+ {
+  "t": 1201.558,
+  "hide": true,
+  "text": ""
+ }
+]

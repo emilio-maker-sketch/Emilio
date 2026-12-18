@@ -1,0 +1,4706 @@
+[
+{
+"s": 0,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real photograph, about 1853",
+"title": "A street in Pompeii",
+"sub": "by Firmin-Eug\u00e8ne Le Dien"
+},
+{
+"s": 1,
+"clip": "build/maps/bay.mp4",
+"n": 1
+},
+{
+"s": 2,
+"img": "build/images/museum/pp_photos/met408046.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Engraving, 1804",
+"title": "A row of shops",
+"sub": "Francesco Piranesi"
+},
+{
+"s": 3,
+"img": "build/images/aic/pompeian_court.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"kick": "19th-century reconstruction",
+"title": "Inside a Pompeian house",
+"sub": "the Pompeian Court, London, about 1854"
+},
+{
+"s": 4,
+"img": "build/images/museum/pp_photos/met893901.jpg",
+"a": [
+0.1,
+0.1,
+0.8,
+0.8
+],
+"b": [
+0.13499999999999995,
+0.13499999999999995,
+0.7650000000000001,
+0.7650000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Watercolour, 1853",
+"title": "Ruins at Pompeii",
+"sub": "Gabriel-Auguste Ancelet"
+},
+{
+"s": 5,
+"img": "build/images/museum/pp_photos/met437427.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Painting, 1881",
+"title": "The Bay of Naples",
+"sub": "Auguste Renoir"
+},
+{
+"s": 6,
+"img": "build/images/museum/pp_photos/met286574.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real photograph, about 1855",
+"title": "Vesuvius from Naples",
+"sub": "by Giacomo Caneva"
+},
+{
+"s": 7,
+"img": "build/images/museum/pp_eruption/met16073.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Drawing, 1904",
+"title": "Vesuvius",
+"sub": "Mary Newbold Sargent"
+},
+{
+"s": 8,
+"img": "build/images/aic/volaire.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"big": "18 HOURS",
+"bigsub": "until almost everyone who stays is dead"
+},
+{
+"s": 8,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.1,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.13999999999999996,
+0.22999999999999993,
+0.8600000000000001,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real photograph, about 1875",
+"title": "Plaster casts of victims",
+"sub": "Pompeii, photographed by Giorgio Sommer"
+},
+{
+"s": 9,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 10,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 11,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.05,
+0.15,
+0.55,
+0.6
+],
+"b": [
+0.07500000000000004,
+0.17250000000000001,
+0.525,
+0.5775
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 12,
+"img": "build/images/museum/pp_photos/met408026.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Engraving, 1804",
+"title": "Entering Pompeii",
+"sub": "Francesco Piranesi"
+},
+{
+"s": 13,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 13,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.2,
+0.45,
+0.8,
+0.95
+],
+"b": [
+0.22999999999999993,
+0.475,
+0.77,
+0.9249999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 14,
+"img": "build/images/museum/pp_fresco/met247016.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real Roman fresco",
+"title": "Painted wall, Boscoreale",
+"sub": "buried in AD 79"
+},
+{
+"s": 15,
+"img": "build/images/museum/pp_fresco/met247015.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "",
+"title": "",
+"sub": ""
+},
+{
+"s": 16,
+"img": "build/images/museum/pp_photos/met408046.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 17,
+"img": "build/images/aic/lamp1c.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"kick": "Real object",
+"title": "Roman bronze lamp",
+"sub": "mid-1st century AD"
+},
+{
+"s": 18,
+"img": "build/images/museum/pp_photos/met893901.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.9
+],
+"b": [
+0.22999999999999993,
+0.3299999999999999,
+0.77,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "81 LOAVES",
+"bigsub": "found carbonized in the oven of Modestus"
+},
+{
+"s": 19,
+"clip": "build/maps/amph.mp4",
+"n": 1
+},
+{
+"s": 20,
+"img": "build/images/aic/pompeian_court.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"big": "AD 59",
+"bigsub": "a riot at the gladiator games"
+},
+{
+"s": 20,
+"img": "build/images/aic/spout.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"kick": "Real object from Pompeii",
+"title": "A fountain spout",
+"sub": "1st century AD"
+},
+{
+"s": 21,
+"img": "build/images/aic/volaire.jpg",
+"a": [
+0.0,
+0.5,
+0.5,
+1.0
+],
+"b": [
+0.024999999999999994,
+0.525,
+0.475,
+0.975
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"kick": "Painting, 1771",
+"title": "The eruption of Vesuvius",
+"sub": "Pierre-Jacques Volaire"
+},
+{
+"s": 22,
+"img": "build/images/museum/pp_mood/met408024.jpg",
+"a": [
+0.3,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.32500000000000007,
+0.22999999999999993,
+0.775,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "10 YEARS",
+"bigsub": "games banned at Pompeii by the Senate"
+},
+{
+"s": 23,
+"img": "build/images/museum/pp_fresco/met247010.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real Roman fresco",
+"title": "Villa at Boscoreale",
+"sub": "near Pompeii, buried in AD 79"
+},
+{
+"s": 24,
+"img": "build/images/aic/pompeian_court.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 25,
+"img": "build/images/museum/pp_photos/met341667.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Painting, 1871",
+"title": "A land of smouldering fire",
+"sub": "Alfred William Hunt"
+},
+{
+"s": 26,
+"img": "build/images/aic/spout.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 27,
+"img": "build/images/museum/pp_fresco/met247010.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 28,
+"img": "build/images/museum/pp_eruption/met16073.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 29,
+"img": "build/images/museum/pp_mood/met408024.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Engraving, 1804",
+"title": "Inside the excavated city",
+"sub": "Francesco Piranesi"
+},
+{
+"s": 29,
+"img": "build/images/museum/pp_photos/met893901.jpg",
+"a": [
+0.4,
+0.1,
+1.0,
+0.7
+],
+"b": [
+0.42999999999999994,
+0.12999999999999995,
+0.97,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 30,
+"clip": "build/maps/misenum.mp4",
+"n": 1
+},
+{
+"s": 32,
+"img": "build/images/museum/pp_objects/met252501.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real objects",
+"title": "Roman inkwell and stylus",
+"sub": "1st\u20132nd century AD"
+},
+{
+"s": 33,
+"img": "build/images/museum/pp_photos/met893901.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 34,
+"img": "build/images/aic/kilburn.jpg",
+"a": [
+0.05,
+0.1,
+0.5,
+0.9
+],
+"b": [
+0.07250000000000001,
+0.13999999999999996,
+0.47750000000000004,
+0.8600000000000001
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"kick": "Real photograph, 1891",
+"title": "Excavations at Pompeii",
+"sub": "B. W. Kilburn"
+},
+{
+"s": 35,
+"img": "build/images/museum/pp_photos/met459659.jpg",
+"a": [
+0.1,
+0.1,
+0.7,
+0.8
+],
+"b": [
+0.12999999999999995,
+0.13499999999999995,
+0.6699999999999999,
+0.7650000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Etching, 1778",
+"title": "The Herculaneum Gate, Pompeii",
+"sub": "Giovanni Battista Piranesi"
+},
+{
+"s": 36,
+"img": "build/images/museum/pp_photos/met390202.jpg",
+"a": [
+0.3,
+0.2,
+0.8,
+0.7
+],
+"b": [
+0.32500000000000007,
+0.22499999999999998,
+0.775,
+0.6749999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Engraving, about 1781",
+"title": "The Temple of Isis, Pompeii",
+"sub": ""
+},
+{
+"s": 37,
+"img": "build/images/museum/pp_photos/met395504.jpg",
+"a": [
+0.0,
+0.3,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.3299999999999999,
+0.5700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "600 SHEEP",
+"bigsub": "dead near Pompeii, according to Seneca"
+},
+{
+"s": 38,
+"img": "build/images/museum/pp_mood/met408024.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 38,
+"img": "build/images/museum/pp_photos/met334337.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Watercolour, about 1824",
+"title": "A Pompeian dining room",
+"sub": "House of Actaeon"
+},
+{
+"s": 39,
+"img": "build/images/museum/pp_photos/met334337.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 40,
+"img": "build/images/museum/pp_fresco/met247016.jpg",
+"a": [
+0.1,
+0.1,
+0.9,
+0.6
+],
+"b": [
+0.13999999999999996,
+0.12499999999999997,
+0.8600000000000001,
+0.575
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 40,
+"img": "build/images/museum/pp_fresco/met247014.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "",
+"title": "",
+"sub": ""
+},
+{
+"s": 41,
+"img": "build/images/museum/pp_photos/met286574.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 42,
+"img": "build/images/museum/pp_photos/met395504.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Painting, about 1821",
+"title": "The Bay of Naples and Vesuvius",
+"sub": "Franz Ludwig Catel"
+},
+{
+"s": 43,
+"img": "build/images/museum/pp_photos/met437427.jpg",
+"a": [
+0.3,
+0.0,
+0.9,
+0.6
+],
+"b": [
+0.3299999999999999,
+0.02999999999999997,
+0.8700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 44,
+"img": "build/images/museum/pp_eruption/met16073.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 44,
+"img": "build/images/museum/pp_eruption/met812174.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.6
+],
+"b": [
+0.22999999999999993,
+0.12499999999999997,
+0.77,
+0.575
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Print, 1762",
+"title": "Vesuvius as it was in 1757",
+"sub": ""
+},
+{
+"s": 45,
+"img": "build/images/museum/pp_eruption/met461529.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Painting, about 1820",
+"title": "Naples and Vesuvius",
+"sub": "from San Martino"
+},
+{
+"s": 46,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 47,
+"img": "build/images/museum/pp_eruption/met631849.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Print, 1779",
+"title": "Vesuvius erupting, 8 August 1779",
+"sub": "Louis Boily"
+},
+{
+"s": 48,
+"img": "build/images/museum/pp_eruption/met631849.jpg",
+"a": [
+0.25,
+0.0,
+0.85,
+0.6
+],
+"b": [
+0.28,
+0.02999999999999997,
+0.8200000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 49,
+"img": "build/images/museum/pp_photos/met287956.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real photograph, 19th century",
+"title": "Italian stone pines",
+"sub": "the \"umbrella pine\""
+},
+{
+"s": 49,
+"img": "build/images/museum/pp_photos/met287956.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 50,
+"img": "build/images/museum/pp_photos/met461568.jpg",
+"a": [
+0.3,
+0.0,
+0.9,
+0.7
+],
+"b": [
+0.3299999999999999,
+0.034999999999999976,
+0.8700000000000001,
+0.665
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Painting, 19th century",
+"title": "Vesuvius erupting at night",
+"sub": "Naples souvenir sketchbook"
+},
+{
+"s": 51,
+"img": "build/images/museum/pp_eruption/met631849.jpg",
+"a": [
+0.3,
+0.0,
+0.7,
+0.4
+],
+"b": [
+0.32,
+0.01999999999999999,
+0.6799999999999999,
+0.38
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 52,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.1,
+0.0,
+0.6,
+0.5
+],
+"b": [
+0.12499999999999997,
+0.024999999999999994,
+0.575,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Painting, 1824",
+"title": "An eruption of Vesuvius",
+"sub": "Johan Christian Dahl"
+},
+{
+"s": 53,
+"img": "build/images/aic/volaire.jpg",
+"a": [
+0.3,
+0.0,
+0.9,
+0.6
+],
+"b": [
+0.3299999999999999,
+0.02999999999999997,
+0.8700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 54,
+"img": "build/images/museum/pp_photos/met461568.jpg",
+"a": [
+0.5,
+0.1,
+1.0,
+0.7
+],
+"b": [
+0.525,
+0.12999999999999995,
+0.975,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 55,
+"img": "build/images/museum/pp_eruption/met631849.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 56,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.9
+],
+"b": [
+0.22999999999999993,
+0.3299999999999999,
+0.77,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 57,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.4,
+0.1,
+1.0,
+0.6
+],
+"b": [
+0.42999999999999994,
+0.12499999999999997,
+0.97,
+0.575
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 58,
+"img": "build/images/aic/bradstreet.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"kick": "Print, early 19th century",
+"title": "Vesuvius erupting at night",
+"sub": "Robert Bradstreet"
+},
+{
+"s": 59,
+"img": "build/images/museum/pp_photos/met408026.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 60,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.1,
+0.5,
+0.7,
+1.0
+],
+"b": [
+0.12999999999999995,
+0.525,
+0.6699999999999999,
+0.975
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 61,
+"img": "build/images/museum/pp_fresco/met247009.jpg",
+"a": [
+0.3,
+0.05,
+0.7,
+0.45
+],
+"b": [
+0.32,
+0.06999999999999998,
+0.6799999999999999,
+0.43000000000000005
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real Roman fresco",
+"title": "A woman with a kithara",
+"sub": "villa at Boscoreale, buried in AD 79"
+},
+{
+"s": 62,
+"img": "build/images/museum/pp_photos/met341667.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 62,
+"img": "build/images/museum/pp_photos/met341667.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 63,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.4,
+0.1,
+1.0,
+0.7
+],
+"b": [
+0.42999999999999994,
+0.12999999999999995,
+0.97,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 64,
+"img": "build/images/museum/pp_photos/met459659.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 65,
+"img": "build/images/museum/pp_photos/met408026.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 66,
+"img": "build/images/museum/pp_objects/met246877.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real coin",
+"title": "Gold coin of Vespasian",
+"sub": "AD 77\u201378"
+},
+{
+"s": 66,
+"img": "build/images/museum/pp_objects/met246270.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Roman oil lamp",
+"sub": "1st century AD"
+},
+{
+"s": 66,
+"img": "build/images/museum/pp_objects/met244238.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Roman key",
+"sub": "1st century AD"
+},
+{
+"s": 67,
+"clip": "build/maps/roads.mp4",
+"n": 1
+},
+{
+"s": 68,
+"img": "build/images/museum/pp_photos/met334337.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.9
+],
+"b": [
+0.22999999999999993,
+0.3299999999999999,
+0.77,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 69,
+"img": "build/images/museum/pp_fresco/met247011.jpg",
+"a": [
+0.0,
+0.0,
+0.7,
+0.7
+],
+"b": [
+0.034999999999999976,
+0.034999999999999976,
+0.665,
+0.665
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real Roman fresco",
+"title": "Villa at Boscoreale",
+"sub": "buried in AD 79"
+},
+{
+"s": 70,
+"img": "build/images/museum/pp_eruption/met247017.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real Roman bedroom",
+"title": "From a villa at Boscoreale",
+"sub": "near Pompeii, buried in AD 79"
+},
+{
+"s": 71,
+"img": "build/images/aic/volaire.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 72,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 73,
+"img": "build/images/museum/pp_photos/met363330.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Watercolour, 1829",
+"title": "The baths of Pompeii",
+"sub": "the tepidarium, by Robert Wetten"
+},
+{
+"s": 74,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.4,
+0.3,
+1.0,
+0.9
+],
+"b": [
+0.42999999999999994,
+0.3299999999999999,
+0.97,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 74,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 75,
+"img": "build/images/museum/pp_photos/met461568.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 76,
+"img": "build/images/museum/pp_eruption/met206913.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Mosaic, 1783",
+"title": "\"The Doves of Pliny\"",
+"sub": "after an ancient mosaic Pliny described"
+},
+{
+"s": 77,
+"img": "build/images/museum/pp_eruption/met206913.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 78,
+"img": "build/images/museum/pp_objects/met252501.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "37 BOOKS",
+"bigsub": "the Natural History of Pliny the Elder"
+},
+{
+"s": 78,
+"img": "build/images/museum/pp_objects/met252502.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "",
+"title": "",
+"sub": ""
+},
+{
+"s": 79,
+"img": "build/images/aic/lamp1c.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 80,
+"img": "build/images/museum/pp_photos/met363330.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 81,
+"img": "build/images/museum/pp_fresco/met250939.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real Roman fresco",
+"title": "The \"black room\", Boscotrecase",
+"sub": "villa buried in AD 79"
+},
+{
+"s": 82,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 83,
+"img": "build/images/museum/pp_objects/met252501.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 84,
+"img": "build/images/museum/pp_mood/met342210.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Drawing, 16th century",
+"title": "A Roman galley",
+"sub": ""
+},
+{
+"s": 85,
+"img": "build/images/museum/pp_objects/met252502.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.32,
+0.77,
+0.6799999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 86,
+"img": "build/images/museum/pp_photos/met395504.jpg",
+"a": [
+0.4,
+0.1,
+1.0,
+0.7
+],
+"b": [
+0.42999999999999994,
+0.12999999999999995,
+0.97,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 87,
+"img": "build/images/museum/pp_photos/met460707.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Painting, about 1835",
+"title": "The Bay of Naples",
+"sub": ""
+},
+{
+"s": 88,
+"img": "build/images/museum/pp_fresco/met247009.jpg",
+"a": [
+0.25,
+0.1,
+0.75,
+0.55
+],
+"b": [
+0.275,
+0.12249999999999997,
+0.725,
+0.5275000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 89,
+"img": "build/images/museum/pp_mood/met342210.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.12999999999999995,
+0.77,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 90,
+"clip": "build/maps/voyage.mp4",
+"n": 1
+},
+{
+"s": 91,
+"img": "build/images/museum/pp_photos/met461568.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 92,
+"img": "build/images/museum/pp_eruption/met631849.jpg",
+"a": [
+0.4,
+0.2,
+1.0,
+0.8
+],
+"b": [
+0.42999999999999994,
+0.22999999999999993,
+0.97,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 93,
+"img": "build/images/museum/pp_photos/met341667.jpg",
+"a": [
+0.3,
+0.3,
+1.0,
+0.9
+],
+"b": [
+0.335,
+0.3299999999999999,
+0.9650000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 94,
+"img": "build/images/museum/pp_mood/met342210.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 95,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 96,
+"img": "build/images/museum/pp_mood/met342210.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 97,
+"clip": "build/maps/stabiae.mp4",
+"n": 1
+},
+{
+"s": 98,
+"img": "build/images/museum/pp_fresco/met247014.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 99,
+"img": "build/images/museum/pp_photos/met334337.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 100,
+"img": "build/images/museum/pp_photos/met363330.jpg",
+"a": [
+0.3,
+0.3,
+0.9,
+0.9
+],
+"b": [
+0.3299999999999999,
+0.3299999999999999,
+0.8700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 101,
+"img": "build/images/museum/pp_photos/met334337.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.8
+],
+"b": [
+0.02999999999999997,
+0.22999999999999993,
+0.5700000000000001,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 102,
+"img": "build/images/museum/pp_photos/met461568.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 103,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.0,
+0.4,
+0.6,
+1.0
+],
+"b": [
+0.02999999999999997,
+0.42999999999999994,
+0.5700000000000001,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 104,
+"img": "build/images/museum/pp_eruption/met247017.jpg",
+"a": [
+0.1,
+0.2,
+0.9,
+1.0
+],
+"b": [
+0.13999999999999996,
+0.23999999999999994,
+0.8600000000000001,
+0.96
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 105,
+"img": "build/images/museum/pp_eruption/met247017.jpg",
+"a": [
+0.3,
+0.3,
+0.8,
+0.8
+],
+"b": [
+0.32500000000000007,
+0.32500000000000007,
+0.775,
+0.775
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 106,
+"img": "build/images/museum/pp_fresco/met247008.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real Roman fresco",
+"title": "Garlands, Boscoreale",
+"sub": "buried in AD 79"
+},
+{
+"s": 107,
+"img": "build/images/museum/pp_fresco/met247005.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real Roman fresco",
+"title": "From a villa courtyard",
+"sub": "Boscoreale"
+},
+{
+"s": 108,
+"img": "build/images/museum/pp_eruption/met247017.jpg",
+"a": [
+0.35,
+0.1,
+0.65,
+0.6
+],
+"b": [
+0.365,
+0.12499999999999997,
+0.635,
+0.575
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 109,
+"img": "build/images/museum/pp_fresco/met247010.jpg",
+"a": [
+0.3,
+0.2,
+1.0,
+0.9
+],
+"b": [
+0.335,
+0.23500000000000004,
+0.9650000000000001,
+0.865
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 110,
+"img": "build/images/museum/pp_photos/met459659.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 111,
+"img": "build/images/museum/pp_eruption/met631849.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 112,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 113,
+"img": "build/images/museum/pp_fresco/met250939.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 114,
+"img": "build/images/museum/pp_photos/met437427.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 115,
+"img": "build/images/museum/pp_fresco/met250940.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "",
+"title": "",
+"sub": ""
+},
+{
+"s": 116,
+"clip": "build/maps/hercmap.mp4",
+"n": 1
+},
+{
+"s": 118,
+"img": "build/images/aic/bradstreet.jpg",
+"a": [
+0.0,
+0.3,
+0.7,
+1.0
+],
+"b": [
+0.034999999999999976,
+0.335,
+0.665,
+0.9650000000000001
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 118,
+"img": "build/images/museum/pp_photos/met460707.jpg",
+"a": [
+0.0,
+0.4,
+0.6,
+1.0
+],
+"b": [
+0.02999999999999997,
+0.42999999999999994,
+0.5700000000000001,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 119,
+"img": "build/images/museum/pp_photos/met460707.jpg",
+"a": [
+0.0,
+0.3,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.3299999999999999,
+0.5700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 120,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.3,
+0.0,
+0.9,
+0.6
+],
+"b": [
+0.3299999999999999,
+0.02999999999999997,
+0.8700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 121,
+"img": "build/images/museum/pp_photos/met461568.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 121,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 122,
+"img": "build/images/aic/volaire.jpg",
+"a": [
+0.0,
+0.3,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.3299999999999999,
+0.5700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 123,
+"img": "build/images/aic/kilburn.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"big": "\u2248 300",
+"bigsub": "skeletons found on the ancient beach of Herculaneum"
+},
+{
+"s": 123,
+"img": "build/images/aic/kilburn.jpg",
+"a": [
+0.5,
+0.1,
+1.0,
+0.8
+],
+"b": [
+0.525,
+0.13499999999999995,
+0.975,
+0.7650000000000001
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 124,
+"img": "build/images/aic/flight.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.6
+],
+"b": [
+0.22999999999999993,
+0.02999999999999997,
+0.77,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"kick": "Sculpture, 1873",
+"title": "Flight from Pompeii",
+"sub": "Giovanni Maria Benzoni"
+},
+{
+"s": 125,
+"img": "build/images/aic/flight.jpg",
+"a": [
+0.3,
+0.3,
+0.8,
+0.8
+],
+"b": [
+0.32500000000000007,
+0.32500000000000007,
+0.775,
+0.775
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 126,
+"img": "build/images/aic/lamp1c.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 127,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.5,
+0.2,
+1.0,
+0.8
+],
+"b": [
+0.525,
+0.22999999999999993,
+0.975,
+0.77
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"kick": "Real photograph, 1880",
+"title": "Plaster cast of a victim",
+"sub": "Pompeii, by Giorgio Sommer"
+},
+{
+"s": 128,
+"img": "build/images/aic/bradstreet.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 130,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 131,
+"img": "build/images/museum/pp_eruption/met247017.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 132,
+"img": "build/images/museum/pp_fresco/met250939.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "HUNDREDS",
+"bigsub": "of papyrus scrolls, turned to charcoal"
+},
+{
+"s": 132,
+"img": "build/images/museum/pp_fresco/met250940.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 133,
+"img": "build/images/museum/pp_objects/met252501.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 134,
+"img": "build/images/museum/pp_fresco/met250939.jpg",
+"a": [
+0.1,
+0.1,
+0.6,
+0.6
+],
+"b": [
+0.12499999999999997,
+0.12499999999999997,
+0.575,
+0.575
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 134,
+"img": "build/images/museum/pp_objects/met252502.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 134,
+"img": "build/images/museum/pp_fresco/met250940.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "ON VICES",
+"bigsub": "Philodemus - title read in 2025"
+},
+{
+"s": 135,
+"img": "build/images/museum/pp_fresco/met250939.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 136,
+"img": "build/images/museum/pp_photos/met460707.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 137,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 138,
+"img": "build/images/museum/pp_photos/met395504.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 139,
+"img": "build/images/museum/pp_photos/met461568.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 139,
+"img": "build/images/aic/volaire.jpg",
+"a": [
+0.4,
+0.0,
+1.0,
+0.6
+],
+"b": [
+0.42999999999999994,
+0.02999999999999997,
+0.97,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 140,
+"img": "build/images/aic/flight.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 141,
+"clip": "build/maps/capri.mp4",
+"n": 1
+},
+{
+"s": 142,
+"img": "build/images/museum/pp_fresco/met250940.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 143,
+"img": "build/images/museum/pp_objects/met246270.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 144,
+"img": "build/images/aic/flight.jpg",
+"a": [
+0.1,
+0.0,
+0.9,
+0.7
+],
+"b": [
+0.13999999999999996,
+0.034999999999999976,
+0.8600000000000001,
+0.665
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 144,
+"img": "build/images/museum/pp_fresco/met247011.jpg",
+"a": [
+0.4,
+0.3,
+1.0,
+0.9
+],
+"b": [
+0.42999999999999994,
+0.3299999999999999,
+0.97,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 145,
+"img": "build/images/museum/pp_fresco/met247009.jpg",
+"a": [
+0.3,
+0.1,
+0.7,
+0.5
+],
+"b": [
+0.32,
+0.11999999999999997,
+0.6799999999999999,
+0.48
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 146,
+"img": "build/images/museum/pp_photos/met390202.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 147,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.0,
+0.0,
+0.5,
+0.5
+],
+"b": [
+0.024999999999999994,
+0.024999999999999994,
+0.475,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 148,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.6
+],
+"b": [
+0.22999999999999993,
+0.02999999999999997,
+0.77,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 149,
+"img": "build/images/museum/pp_photos/met461568.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.9
+],
+"b": [
+0.22999999999999993,
+0.3299999999999999,
+0.77,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 150,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.0,
+0.3,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.3299999999999999,
+0.5700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 151,
+"img": "build/images/museum/pp_photos/met341667.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 152,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 153,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.3,
+0.0,
+0.9,
+0.5
+],
+"b": [
+0.3299999999999999,
+0.024999999999999994,
+0.8700000000000001,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 154,
+"img": "build/images/museum/pp_photos/met460707.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 154,
+"img": "build/images/museum/pp_eruption/met247017.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 155,
+"img": "build/images/museum/pp_photos/met459659.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 156,
+"img": "build/images/museum/pp_objects/met246878.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real coin, minted AD 79",
+"title": "Gold coin of Titus",
+"sub": ""
+},
+{
+"s": 157,
+"img": "build/images/museum/pp_eruption/met762332.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Print, about 1588",
+"title": "The emperor Titus",
+"sub": "Adriaen Collaert"
+},
+{
+"s": 157,
+"img": "build/images/museum/pp_objects/met248039.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real coin",
+"title": "Bronze coin of Titus",
+"sub": "AD 80\u201381"
+},
+{
+"s": 157,
+"img": "build/images/museum/pp_objects/met246878.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 158,
+"img": "build/images/museum/pp_photos/met408026.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 159,
+"img": "build/images/museum/pp_objects/met252502.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 160,
+"clip": "build/maps/survivors.mp4",
+"n": 1
+},
+{
+"s": 161,
+"img": "build/images/museum/pp_objects/met244238.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 162,
+"img": "build/images/museum/pp_fresco/met247011.jpg",
+"a": [
+0.3,
+0.1,
+1.0,
+0.8
+],
+"b": [
+0.335,
+0.13499999999999995,
+0.9650000000000001,
+0.7650000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 163,
+"img": "build/images/museum/pp_photos/met893901.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 164,
+"img": "build/images/museum/pp_mood/met408020.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Engraving, 1804",
+"title": "Plan of the excavations",
+"sub": "Francesco Piranesi"
+},
+{
+"s": 165,
+"img": "build/images/museum/pp_mood/met408024.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 166,
+"img": "build/images/museum/pp_eruption/met812174.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 167,
+"img": "build/images/museum/pp_photos/met437427.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 168,
+"img": "build/images/museum/pp_photos/met459659.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 169,
+"img": "build/images/museum/pp_photos/met408026.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 170,
+"img": "build/images/museum/pp_mood/met408020.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 171,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 172,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.1,
+0.1,
+0.7,
+0.7
+],
+"b": [
+0.12999999999999995,
+0.12999999999999995,
+0.6699999999999999,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 173,
+"img": "build/images/aic/kilburn.jpg",
+"a": [
+0.0,
+0.0,
+0.5,
+1.0
+],
+"b": [
+0.024999999999999994,
+0.04999999999999999,
+0.475,
+0.95
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 174,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 175,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.0,
+0.1,
+0.55,
+0.6
+],
+"b": [
+0.027499999999999997,
+0.12499999999999997,
+0.5225000000000001,
+0.575
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 176,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.45,
+0.3,
+1.0,
+0.9
+],
+"b": [
+0.4774999999999999,
+0.3299999999999999,
+0.9725,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 177,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.5,
+0.2,
+1.0,
+0.8
+],
+"b": [
+0.525,
+0.22999999999999993,
+0.975,
+0.77
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 178,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.1,
+0.2,
+0.7,
+0.9
+],
+"b": [
+0.12999999999999995,
+0.23500000000000004,
+0.6699999999999999,
+0.865
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 179,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.3,
+0.4,
+0.9,
+1.0
+],
+"b": [
+0.3299999999999999,
+0.42999999999999994,
+0.8700000000000001,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 180,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "13",
+"bigsub": "people in the Garden of the Fugitives"
+},
+{
+"s": 180,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 180,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 181,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 182,
+"img": "build/images/museum/pp_objects/met244206.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real Roman instruments",
+"title": "A scalpel",
+"sub": "1st\u20132nd century AD, for comparison"
+},
+{
+"s": 182,
+"img": "build/images/museum/pp_objects/met244314.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "",
+"title": "Forceps",
+"sub": ""
+},
+{
+"s": 183,
+"img": "build/images/museum/pp_objects/met250623.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "",
+"title": "A probe",
+"sub": ""
+},
+{
+"s": 184,
+"img": "build/images/aic/kilburn.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 185,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.1,
+0.1,
+0.7,
+0.7
+],
+"b": [
+0.12999999999999995,
+0.12999999999999995,
+0.6699999999999999,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "2020",
+"bigsub": "two new casts, at Civita Giuliana"
+},
+{
+"s": 185,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 186,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 187,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.4,
+0.2,
+1.0,
+0.9
+],
+"b": [
+0.42999999999999994,
+0.23500000000000004,
+0.97,
+0.865
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 188,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 189,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 190,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 191,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "1,000+",
+"bigsub": "victims found so far at Pompeii"
+},
+{
+"s": 192,
+"img": "build/images/museum/pp_mood/met408020.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 193,
+"img": "build/images/museum/pp_eruption/met16073.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 194,
+"img": "build/images/aic/flight.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 195,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 196,
+"img": "build/images/aic/flight.jpg",
+"a": [
+0.3,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.32500000000000007,
+0.024999999999999994,
+0.775,
+0.475
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 197,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.1,
+0.2,
+0.9,
+0.9
+],
+"b": [
+0.13999999999999996,
+0.23500000000000004,
+0.8600000000000001,
+0.865
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "DNA",
+"bigsub": "from 14 casts - published 2024"
+},
+{
+"s": 197,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 198,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "A MAN",
+"bigsub": "the adult wearing the gold bracelet"
+},
+{
+"s": 199,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.4,
+0.3,
+1.0,
+0.9
+],
+"b": [
+0.42999999999999994,
+0.3299999999999999,
+0.97,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "NOT RELATED",
+"bigsub": "to the child"
+},
+{
+"s": 200,
+"img": "build/images/museum/pp_fresco/met247009.jpg",
+"a": [
+0.2,
+0.0,
+0.9,
+0.6
+],
+"b": [
+0.23500000000000004,
+0.02999999999999997,
+0.865,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 201,
+"img": "build/images/museum/pp_fresco/met247011.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 202,
+"img": "build/images/museum/pp_objects/met246877.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 203,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 203,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 204,
+"img": "build/images/aic/flight.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 205,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.1,
+0.1,
+0.7,
+0.7
+],
+"b": [
+0.12999999999999995,
+0.12999999999999995,
+0.6699999999999999,
+0.6699999999999999
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0"
+},
+{
+"s": 206,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 207,
+"img": "build/images/museum/pp_eruption/met631849.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 208,
+"img": "build/images/museum/pp_objects/met252501.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "24 AUGUST",
+"bigsub": "in the manuscripts of Pliny\u2019s letter"
+},
+{
+"s": 209,
+"img": "build/images/museum/pp_fresco/met247016.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 209,
+"img": "build/images/museum/pp_fresco/met247016.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "XVI K NOV",
+"bigsub": "17 October - charcoal writing found in 2018"
+},
+{
+"s": 210,
+"img": "build/images/museum/pp_photos/met437427.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 211,
+"img": "build/images/museum/pp_objects/met252502.jpg",
+"a": [
+0.1,
+0.3,
+0.9,
+0.7
+],
+"b": [
+0.13999999999999996,
+0.32,
+0.8600000000000001,
+0.6799999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 212,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 213,
+"img": "build/images/museum/pp_eruption/met438159.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 214,
+"img": "build/images/museum/pp_photos/met629811.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 215,
+"img": "build/images/museum/pp_photos/met459659.jpg",
+"a": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"b": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 215,
+"img": "build/images/museum/pp_photos/met408026.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 216,
+"img": "build/images/museum/pp_eruption/met461529.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 217,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 218,
+"img": "build/images/museum/pp_eruption/met631849.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 219,
+"img": "build/images/aic/bradstreet.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"big": "MARCH 1944",
+"bigsub": "the last eruption of Vesuvius"
+},
+{
+"s": 220,
+"img": "build/images/museum/pp_eruption/met812174.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 221,
+"img": "build/images/museum/pp_photos/met461568.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "DOZENS",
+"bigsub": "of American B-25 bombers wrecked"
+},
+{
+"s": 222,
+"img": "build/images/aic/vonalt.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"kick": "Watercolour, 1835",
+"title": "Naples with Vesuvius",
+"sub": "Rudolf von Alt"
+},
+{
+"s": 223,
+"img": "build/images/museum/pp_photos/met286574.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 224,
+"clip": "build/maps/redzone.mp4",
+"n": 1
+},
+{
+"s": 226,
+"img": "build/images/aic/sommer_cast.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Art Institute of Chicago, CC0",
+"big": "18 HOURS",
+"bigsub": "the people of Pompeii"
+},
+{
+"s": 227,
+"img": "build/images/museum/pp_photos/met299472.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 227,
+"img": "build/images/museum/pp_photos/met286574.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+}
+]
