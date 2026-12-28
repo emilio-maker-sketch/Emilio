@@ -1,0 +1,29 @@
+{
+ "budget": {
+  "composio_usd": 50.0,
+  "higgsfield": 0,
+  "vidiq": 0
+ },
+ "spend": [
+  {
+   "provider": "composio_usd",
+   "what": "GetAnyAPI: Momento channel list + 4 transcripts (research)",
+   "credits": 0.0018
+  },
+  {
+   "provider": "composio_usd",
+   "what": "ElevenLabs voice test (George, Daniel)",
+   "credits": 0.0286
+  },
+  {
+   "provider": "composio_usd",
+   "what": "ElevenLabs narration, 186 paragraphs, 24,285 chars, voice Daniel",
+   "credits": 1.943
+  },
+  {
+   "provider": "composio_usd",
+   "what": "Gemini Omni Flash 720p 8s clips: 1 test + 44 submitted (0.556 each)",
+   "credits": 25.02
+  }
+ ]
+}

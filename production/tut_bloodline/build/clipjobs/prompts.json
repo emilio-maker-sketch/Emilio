@@ -1,0 +1,266 @@
+{
+ "c01_valley_dawn": {
+  "prompt": "Slow aerial push over the Valley of the Kings near Luxor at dawn: bare limestone cliffs and rocky wadis, a few canvas excavation tents and spoil heaps of the 1920s, soft pink light. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c02_workmen_1922": {
+  "prompt": "Egyptian workmen in 1920s galabiyas and turbans carry baskets of rubble on their shoulders up a dusty slope in the Valley of the Kings, bright sun, dust in the air, handheld documentary camera. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c03_step_reveal": {
+  "prompt": "Close shot: workers' hands brush sand away to reveal a stone step cut into the bedrock, then a second step below it, bright desert light, dust drifting. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c04_candle_hole": {
+  "prompt": "Inside a dark rock-cut corridor, a man's hand in a 1920s shirt sleeve holds a candle up to a small hole in an ancient plastered doorway; flickering warm light; beyond the hole, faint glints of gold in the darkness. Shallow depth of field. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c05_antechamber_glint": {
+  "prompt": "Candlelight slowly moving across a dark, crowded ancient Egyptian tomb chamber filled with gilded wooden furniture, chests and stacked chariot wheels, everything covered in fine dust, glints of gold. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c06_cairo_night": {
+  "prompt": "A dim 1920s hotel bedroom in Cairo at night, a mosquito net over a brass bed, an oil lamp on the bedside table, curtains moving in the warm wind, a single mosquito in the lamplight. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c07_press": {
+  "prompt": "A 1920s newspaper printing press running at speed, sheets of newsprint flying through rollers, ink, close shots, no readable text. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c08_resin": {
+  "prompt": "Ancient Egyptian embalmer-priests in white linen kilts, one wearing a jackal mask of Anubis, pour thick black resin from clay jars over a linen-wrapped mummy lying in a gilded anthropoid coffin, lamp light in a dark chamber. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c09_lab1925": {
+  "prompt": "A dim rock-cut tomb used as a workroom in 1925: electric lamps on cables, wooden trestles, men in white shirts and waistcoats seen from behind leaning over a long table with instruments, a gilded coffin lid leaning against the wall. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c10_tools": {
+  "prompt": "Close-up of hands in a 1920s shirt laying out old surgical instruments, scalpels and a small saw, on a white cloth, lamplight. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c11_nile_dawn": {
+  "prompt": "Wide shot of the Nile at sunrise with papyrus reeds in the foreground and an ancient Egyptian wooden boat with a single square linen sail drifting past, mist on the water. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c12_ahmose_army": {
+  "prompt": "An ancient Egyptian army of the early New Kingdom marching through desert dust: foot soldiers with shields and spears, light two-wheeled chariots pulled by horses, wide shot. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c13_harem_garden": {
+  "prompt": "A palace garden in ancient Egypt: a rectangular pool with blue lotus, sycamore and palm trees, women in fine white pleated linen dresses and black wigs walking under a columned portico, warm light. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c14_smash_statues": {
+  "prompt": "Ancient Egyptian workmen with stone hammers smash limestone and granite statues of a pharaoh in a quarry beside a cliff, chips and dust fly, broken statue pieces scattered, harsh sunlight. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c15_thutmose_march": {
+  "prompt": "A long column of ancient Egyptian infantry and chariots crossing the Sinai desert at sunrise, dust clouds, seen from a hilltop. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c16_tribute": {
+  "prompt": "Nubian tribute bearers carrying gold rings, ebony logs and leopard skins in a procession through the columned court of an ancient Egyptian palace, officials in white linen watching. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c17_tablet": {
+  "prompt": "A foreign messenger in a long fringed Near Eastern robe kneels in a painted ancient Egyptian palace hall and offers a clay cuneiform tablet to an Egyptian scribe, warm light from high windows. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c18_aten_rays": {
+  "prompt": "Sunrise over an open-air ancient Egyptian temple with rows of offering tables piled with bread and lotus flowers, priests raising their arms toward the rising sun, long rays of light. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c19_chisel_amun": {
+  "prompt": "A stonemason with a copper chisel and wooden mallet hacks away the figure of a god from a painted temple relief, close shot, chips falling, ancient Egypt. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c20_cache_priests": {
+  "prompt": "At night, ancient Egyptian priests carry linen-wrapped mummies on poles by torchlight along a rocky cliff path towards a narrow shaft in the cliff face. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c21_shaft_rope": {
+  "prompt": "Late 19th century, Egypt: men in galabiyas lower a lantern on a rope down a deep rock shaft in a cliff; the light swings over rough stone walls. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c22_side_room": {
+  "prompt": "An oil lantern pushed slowly into a small, dark rock-cut side chamber, its light revealing rough walls and a dusty floor, suspense, nothing else visible. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c23_boy_throne": {
+  "prompt": "Low-angle wide shot of a great columned hall in ancient Egypt: a small boy king in a blue crown sits on a gilded throne far away, courtiers in white linen bow low before him, incense smoke, shafts of light; the boy is small in frame, face not visible. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c24_amarna_empty": {
+  "prompt": "An abandoned ancient Egyptian mudbrick city in the desert, empty doorways and roofless rooms, wind blowing sand through the streets, late afternoon. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c25_cane_walk": {
+  "prompt": "Seen from behind, a slim young man in a pleated white linen kilt and a striped royal headcloth walks slowly through a sunlit columned hall, leaning on a long wooden walking staff, limping slightly, long shadows. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c26_archer_seated": {
+  "prompt": "In a reed marsh by the Nile, a young Egyptian noble sitting on a low stool draws a bow and releases an arrow towards waterbirds, attendants beside him, morning light, seen from the side at a distance. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c27_mosquito": {
+  "prompt": "Macro shot of mosquitoes hovering over still river water at dusk, reeds silhouetted, golden backlight. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c28_ct_scan": {
+  "prompt": "A modern CT scanner gantry glowing in a dark room as the patient table slides slowly through it, blue and white light, cinematic, the table is empty. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c29_chariot": {
+  "prompt": "A light two-wheeled ancient Egyptian chariot pulled by two horses races across the desert at speed, wheels kicking up dust, low tracking shot. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c30_painters": {
+  "prompt": "By the light of oil lamps, ancient Egyptian painters quickly brush ochre and yellow paint onto a tomb wall with painted figures, wet paint glistening, hurried movement. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c31_sealing": {
+  "prompt": "Ancient Egyptian workmen plaster over a stone doorway inside a tomb and press clay seals into the wet plaster, lamp light, close shots of hands. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c32_messenger": {
+  "prompt": "A messenger on horseback rides across a dry Anatolian landscape at dusk, carrying a leather case for a clay tablet, Late Bronze Age, wide shot. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c33_hattusa": {
+  "prompt": "Massive stone walls and a gate flanked by two carved stone lions in a Bronze Age hilltop city in Anatolia at sunset, guards with spears on the walls. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c34_caravan": {
+  "prompt": "A small Bronze Age caravan of horsemen and a wagon travels along a dusty road through dry hills at dusk, seen from far away; the dust slowly settles. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c35_chisel_cartouche": {
+  "prompt": "Extreme close-up: a copper chisel strikes an oval royal name cartouche carved in a sandstone wall, stone chips flying, the hieroglyphs inside are destroyed, low raking light. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c36_sand_tomb": {
+  "prompt": "Wind blows sand and limestone chips down over a stone staircase leading into a rock-cut tomb entrance, gradually burying the steps, desert valley. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c37_alexandria": {
+  "prompt": "Aerial view of Ptolemaic Alexandria at sunset: a harbour full of ancient sailing ships, the tall stone lighthouse of Pharos with a fire at its top, Greek-style temples along the shore. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c38_papyrus": {
+  "prompt": "Close shot of a scribe's hand writing Greek letters on papyrus with a reed pen, ink, warm light. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c39_corridor_fade": {
+  "prompt": "Slow push into a dark rock-cut tomb corridor with painted walls as the torchlight slowly fades to black. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c40_dust_motes": {
+  "prompt": "Dust motes drifting in a single beam of light in a dark ancient rock-cut tomb corridor, slow camera drift, mystery. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c44_dna_lab": {
+  "prompt": "A modern ancient-DNA clean laboratory: a scientist in a full white protective suit, mask and gloves pipettes a sample into a tube under a clean hood, blue light. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c45_bone_drill": {
+  "prompt": "Close-up in a sterile laboratory: a gloved hand uses a small dental drill to take powder from an ancient brown bone fragment, fine dust, white light. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c46_queen_letter": {
+  "prompt": "An ancient Egyptian queen in fine pleated linen and a tall crown, seen from behind, dictates to a kneeling scribe in a dark palace room at night, lamplight flickering. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ },
+ "c47_tomb_light": {
+  "prompt": "Torchlight sweeps across a painted ancient Egyptian tomb wall with yellow-ochre background and figures of gods, slow lateral camera move. Realistic cinematic documentary reconstruction, natural colours, no text, no captions, no logos, no modern objects.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8
+ }
+}

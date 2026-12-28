@@ -1,0 +1,222 @@
+{
+ "id": "00_cold_open",
+ "title": "COLD OPEN",
+ "paras": [
+  {
+   "wav": "build/narration/00_cold_open/00.wav",
+   "dur": 9.014,
+   "sentences": [
+    {
+     "text": "Look at this face.",
+     "start": 0,
+     "end": 0.83
+    },
+    {
+     "text": "Gold, blue glass, and the calm eyes of a young god.",
+     "start": 1.65,
+     "end": 5.35
+    },
+    {
+     "text": "It is probably the most famous face in the world.",
+     "start": 5.93,
+     "end": 9.014
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/01.wav",
+   "dur": 3.909,
+   "sentences": [
+    {
+     "text": "But it's a mask.",
+     "start": 0,
+     "end": 0.85
+    },
+    {
+     "text": "And under it lay a nineteen-year-old boy.",
+     "start": 1.37,
+     "end": 3.909
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/02.wav",
+   "dur": 14.055,
+   "sentences": [
+    {
+     "text": "His left foot was twisted inward.",
+     "start": 0,
+     "end": 1.63
+    },
+    {
+     "text": "Inside that foot, two bones were slowly dying.",
+     "start": 2.51,
+     "end": 5.85
+    },
+    {
+     "text": "In his blood there was the parasite of the deadliest malaria on Earth.",
+     "start": 6.65,
+     "end": 11.11
+    },
+    {
+     "text": "And his left thigh bone was broken.",
+     "start": 11.69,
+     "end": 14.055
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/03.wav",
+   "dur": 4.966,
+   "sentences": [
+    {
+     "text": "In his tomb, the archaeologists counted about a hundred and thirty walking sticks.",
+     "start": 0,
+     "end": 4.966
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/04.wav",
+   "dur": 9.583,
+   "sentences": [
+    {
+     "text": "And in a plain wooden box, two tiny coffins.",
+     "start": 0,
+     "end": 3.23
+    },
+    {
+     "text": "Inside them, his two daughters.",
+     "start": 4.21,
+     "end": 5.89
+    },
+    {
+     "text": "Neither of them was ever born alive.",
+     "start": 6.81,
+     "end": 9.583
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/05.wav",
+   "dur": 7.784,
+   "sentences": [
+    {
+     "text": "This boy is not bad luck.",
+     "start": 0,
+     "end": 1.95
+    },
+    {
+     "text": "He is the end result of a plan, a plan two hundred and fifty years in the making.",
+     "start": 2.39,
+     "end": 7.784
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/06.wav",
+   "dur": 12.152,
+   "sentences": [
+    {
+     "text": "In 2010, scientists took DNA from the royal mummies of Egypt.",
+     "start": 0,
+     "end": 4.79
+    },
+    {
+     "text": "And they announced something that sounds impossible.",
+     "start": 5.35,
+     "end": 8.17
+    },
+    {
+     "text": "Tutankhamun's mother and father were brother and sister.",
+     "start": 8.95,
+     "end": 12.152
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/07.wav",
+   "dur": 17.559,
+   "sentences": [
+    {
+     "text": "Geneticists have a number for this.",
+     "start": 0,
+     "end": 2.23
+    },
+    {
+     "text": "The Habsburg king Charles the Second of Spain is usually called the most inbred ruler in European history.",
+     "start": 2.85,
+     "end": 9.99
+    },
+    {
+     "text": "His number: twenty-five point four per cent.",
+     "start": 10.71,
+     "end": 11.27
+    },
+    {
+     "text": "It took his family two hundred years of weddings to get there.",
+     "start": 14.34,
+     "end": 17.559
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/08.wav",
+   "dur": 5.505,
+   "sentences": [
+    {
+     "text": "Tutankhamun, if the DNA is right, reached the same number in a single generation.",
+     "start": 0,
+     "end": 5.505
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/09.wav",
+   "dur": 13.348,
+   "sentences": [
+    {
+     "text": "How does a family get there?",
+     "start": 0,
+     "end": 1.47
+    },
+    {
+     "text": "Why would the richest dynasty in the world marry its own sisters, again and again, when it could have had any bride it wanted?",
+     "start": 1.87,
+     "end": 9.99
+    },
+    {
+     "text": "And did it kill the boy behind the mask?",
+     "start": 10.65,
+     "end": 13.348
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/10.wav",
+   "dur": 7.155,
+   "sentences": [
+    {
+     "text": "This is Ancient World Files.",
+     "start": 0,
+     "end": 1.43
+    },
+    {
+     "text": "Let's go through the family tree.",
+     "start": 2.07,
+     "end": 3.67
+    },
+    {
+     "text": "Wedding by wedding.",
+     "start": 4.45,
+     "end": 5.29
+    },
+    {
+     "text": "Body by body.",
+     "start": 5.97,
+     "end": 7.155
+    }
+   ]
+  }
+ ]
+}

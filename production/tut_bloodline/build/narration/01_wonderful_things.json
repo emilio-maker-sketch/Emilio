@@ -1,0 +1,242 @@
+{
+ "id": "01_wonderful_things",
+ "title": "WONDERFUL THINGS",
+ "paras": [
+  {
+   "wav": "build/narration/01_wonderful_things/00.wav",
+   "dur": 4.111,
+   "sentences": [
+    {
+     "text": "Valley of the Kings, the fourth of November, 1922.",
+     "start": 0,
+     "end": 4.111
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_wonderful_things/01.wav",
+   "dur": 14.521,
+   "sentences": [
+    {
+     "text": "For five seasons, the English archaeologist Howard Carter has dug in this valley and found almost nothing.",
+     "start": 0,
+     "end": 7.09
+    },
+    {
+     "text": "His sponsor, Lord Carnarvon, is ready to stop paying.",
+     "start": 7.93,
+     "end": 11.85
+    },
+    {
+     "text": "This is the last season.",
+     "start": 12.67,
+     "end": 14.521
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_wonderful_things/02.wav",
+   "dur": 12.77,
+   "sentences": [
+    {
+     "text": "Then a water boy, or a workman, depending on who tells the story, uncovers a step cut into the rock.",
+     "start": 0,
+     "end": 6.69
+    },
+    {
+     "text": "Then a second.",
+     "start": 7.23,
+     "end": 7.99
+    },
+    {
+     "text": "Then sixteen.",
+     "start": 8.53,
+     "end": 8.95
+    },
+    {
+     "text": "At the bottom, a sealed door.",
+     "start": 10.29,
+     "end": 12.77
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_wonderful_things/03.wav",
+   "dur": 7.231,
+   "sentences": [
+    {
+     "text": "Carter covers it all up again and sends a telegram to England.",
+     "start": 0,
+     "end": 4.37
+    },
+    {
+     "text": "Carnarvon takes the next ship.",
+     "start": 5.13,
+     "end": 7.231
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_wonderful_things/04.wav",
+   "dur": 12.752,
+   "sentences": [
+    {
+     "text": "On the twenty-sixth of November, Carter makes a small hole in the second door.",
+     "start": 0,
+     "end": 4.79
+    },
+    {
+     "text": "Hot air rushes out.",
+     "start": 5.39,
+     "end": 6.63
+    },
+    {
+     "text": "He holds up a candle.",
+     "start": 7.21,
+     "end": 8.25
+    },
+    {
+     "text": "Behind him, Carnarvon asks if he can see anything.",
+     "start": 9.21,
+     "end": 12.752
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_wonderful_things/05.wav",
+   "dur": 2.386,
+   "sentences": [
+    {
+     "text": "\"Yes,\" Carter says.",
+     "start": 0,
+     "end": 1.07
+    },
+    {
+     "text": "\"Wonderful things.\"",
+     "start": 1.49,
+     "end": 2.386
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_wonderful_things/06.wav",
+   "dur": 12.157,
+   "sentences": [
+    {
+     "text": "Gilded beds in the shape of animals.",
+     "start": 0,
+     "end": 1.89
+    },
+    {
+     "text": "Chariots.",
+     "start": 2.47,
+     "end": 2.93
+    },
+    {
+     "text": "Chests.",
+     "start": 3.39,
+     "end": 3.85
+    },
+    {
+     "text": "Statues.",
+     "start": 4.23,
+     "end": 4.91
+    },
+    {
+     "text": "More than five thousand objects.",
+     "start": 5.67,
+     "end": 7.55
+    },
+    {
+     "text": "The only royal tomb in the valley found almost intact.",
+     "start": 8.31,
+     "end": 12.157
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_wonderful_things/07.wav",
+   "dur": 19.397,
+   "sentences": [
+    {
+     "text": "And now a detail that will matter later.",
+     "start": 0,
+     "end": 2.61
+    },
+    {
+     "text": "A few months after the opening, Lord Carnarvon is bitten on the cheek by a mosquito.",
+     "start": 3.35,
+     "end": 8.65
+    },
+    {
+     "text": "Shaving, he cuts the bite open.",
+     "start": 9.71,
+     "end": 11.67
+    },
+    {
+     "text": "It gets infected.",
+     "start": 12.17,
+     "end": 13.21
+    },
+    {
+     "text": "Blood poisoning.",
+     "start": 13.87,
+     "end": 14.51
+    },
+    {
+     "text": "In April 1923 he dies in Cairo.",
+     "start": 15.45,
+     "end": 19.397
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_wonderful_things/08.wav",
+   "dur": 3.772,
+   "sentences": [
+    {
+     "text": "The newspapers have their story: the curse of the pharaoh.",
+     "start": 0,
+     "end": 3.772
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_wonderful_things/09.wav",
+   "dur": 16.084,
+   "sentences": [
+    {
+     "text": "For the record: in 2002, a doctor checked what happened to the Europeans who were there when the tomb and the coffins were opened.",
+     "start": 0,
+     "end": 9.57
+    },
+    {
+     "text": "They did not die any sooner than other people of their time.",
+     "start": 10.25,
+     "end": 14.19
+    },
+    {
+     "text": "There was no curse.",
+     "start": 14.73,
+     "end": 16.084
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/01_wonderful_things/10.wav",
+   "dur": 2.731,
+   "sentences": [
+    {
+     "text": "Just a mosquito.",
+     "start": 0,
+     "end": 0.73
+    },
+    {
+     "text": "Remember that mosquito.",
+     "start": 1.35,
+     "end": 2.731
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3878 @@
+{
+ "total": 1970.372,
+ "cgap": 3.0,
+ "chapters": [
+  {
+   "id": "00_cold_open",
+   "title": "COLD OPEN",
+   "t0": 0.6,
+   "paras": [
+    {
+     "t0": 0.6,
+     "dur": 9.014,
+     "s": [
+      [
+       0.6,
+       1.43,
+       "Look at this face."
+      ],
+      [
+       2.25,
+       5.95,
+       "Gold, blue glass, and the calm eyes of a young god."
+      ],
+      [
+       6.53,
+       9.614,
+       "It is probably the most famous face in the world."
+      ]
+     ]
+    },
+    {
+     "t0": 10.264,
+     "dur": 3.909,
+     "s": [
+      [
+       10.264,
+       11.114,
+       "But it's a mask."
+      ],
+      [
+       11.634,
+       14.173,
+       "And under it lay a nineteen-year-old boy."
+      ]
+     ]
+    },
+    {
+     "t0": 14.823,
+     "dur": 14.055,
+     "s": [
+      [
+       14.823,
+       16.453,
+       "His left foot was twisted inward."
+      ],
+      [
+       17.333,
+       20.673,
+       "Inside that foot, two bones were slowly dying."
+      ],
+      [
+       21.473,
+       25.933,
+       "In his blood there was the parasite of the deadliest malaria on Earth."
+      ],
+      [
+       26.513,
+       28.878,
+       "And his left thigh bone was broken."
+      ]
+     ]
+    },
+    {
+     "t0": 29.528,
+     "dur": 4.966,
+     "s": [
+      [
+       29.528,
+       34.494,
+       "In his tomb, the archaeologists counted about a hundred and thirty walking sticks."
+      ]
+     ]
+    },
+    {
+     "t0": 35.144,
+     "dur": 9.583,
+     "s": [
+      [
+       35.144,
+       38.374,
+       "And in a plain wooden box, two tiny coffins."
+      ],
+      [
+       39.354,
+       41.034,
+       "Inside them, his two daughters."
+      ],
+      [
+       41.954,
+       44.727,
+       "Neither of them was ever born alive."
+      ]
+     ]
+    },
+    {
+     "t0": 45.377,
+     "dur": 7.784,
+     "s": [
+      [
+       45.377,
+       47.327,
+       "This boy is not bad luck."
+      ],
+      [
+       47.767,
+       53.161,
+       "He is the end result of a plan, a plan two hundred and fifty years in the making."
+      ]
+     ]
+    },
+    {
+     "t0": 53.811,
+     "dur": 12.152,
+     "s": [
+      [
+       53.811,
+       58.601,
+       "In 2010, scientists took DNA from the royal mummies of Egypt."
+      ],
+      [
+       59.161,
+       61.981,
+       "And they announced something that sounds impossible."
+      ],
+      [
+       62.761,
+       65.963,
+       "Tutankhamun's mother and father were brother and sister."
+      ]
+     ]
+    },
+    {
+     "t0": 66.613,
+     "dur": 17.559,
+     "s": [
+      [
+       66.613,
+       68.843,
+       "Geneticists have a number for this."
+      ],
+      [
+       69.463,
+       76.603,
+       "The Habsburg king Charles the Second of Spain is usually called the most inbred ruler in European history."
+      ],
+      [
+       77.323,
+       77.883,
+       "His number: twenty-five point four per cent."
+      ],
+      [
+       80.953,
+       84.172,
+       "It took his family two hundred years of weddings to get there."
+      ]
+     ]
+    },
+    {
+     "t0": 84.822,
+     "dur": 5.505,
+     "s": [
+      [
+       84.822,
+       90.327,
+       "Tutankhamun, if the DNA is right, reached the same number in a single generation."
+      ]
+     ]
+    },
+    {
+     "t0": 90.977,
+     "dur": 13.348,
+     "s": [
+      [
+       90.977,
+       92.447,
+       "How does a family get there?"
+      ],
+      [
+       92.847,
+       100.967,
+       "Why would the richest dynasty in the world marry its own sisters, again and again, when it could have had any bride it wanted?"
+      ],
+      [
+       101.627,
+       104.325,
+       "And did it kill the boy behind the mask?"
+      ]
+     ]
+    },
+    {
+     "t0": 104.975,
+     "dur": 7.155,
+     "s": [
+      [
+       104.975,
+       106.405,
+       "This is Ancient World Files."
+      ],
+      [
+       107.045,
+       108.645,
+       "Let's go through the family tree."
+      ],
+      [
+       109.425,
+       110.265,
+       "Wedding by wedding."
+      ],
+      [
+       110.945,
+       112.13,
+       "Body by body."
+      ]
+     ]
+    }
+   ],
+   "t1": 112.13
+  },
+  {
+   "id": "01_wonderful_things",
+   "title": "WONDERFUL THINGS",
+   "t0": 115.13,
+   "paras": [
+    {
+     "t0": 115.13,
+     "dur": 4.111,
+     "s": [
+      [
+       115.13,
+       119.241,
+       "Valley of the Kings, the fourth of November, 1922."
+      ]
+     ]
+    },
+    {
+     "t0": 119.891,
+     "dur": 14.521,
+     "s": [
+      [
+       119.891,
+       126.981,
+       "For five seasons, the English archaeologist Howard Carter has dug in this valley and found almost nothing."
+      ],
+      [
+       127.821,
+       131.741,
+       "His sponsor, Lord Carnarvon, is ready to stop paying."
+      ],
+      [
+       132.561,
+       134.412,
+       "This is the last season."
+      ]
+     ]
+    },
+    {
+     "t0": 135.062,
+     "dur": 12.77,
+     "s": [
+      [
+       135.062,
+       141.752,
+       "Then a water boy, or a workman, depending on who tells the story, uncovers a step cut into the rock."
+      ],
+      [
+       142.292,
+       143.052,
+       "Then a second."
+      ],
+      [
+       143.592,
+       144.012,
+       "Then sixteen."
+      ],
+      [
+       145.352,
+       147.832,
+       "At the bottom, a sealed door."
+      ]
+     ]
+    },
+    {
+     "t0": 148.482,
+     "dur": 7.231,
+     "s": [
+      [
+       148.482,
+       152.852,
+       "Carter covers it all up again and sends a telegram to England."
+      ],
+      [
+       153.612,
+       155.713,
+       "Carnarvon takes the next ship."
+      ]
+     ]
+    },
+    {
+     "t0": 156.363,
+     "dur": 12.752,
+     "s": [
+      [
+       156.363,
+       161.153,
+       "On the twenty-sixth of November, Carter makes a small hole in the second door."
+      ],
+      [
+       161.753,
+       162.993,
+       "Hot air rushes out."
+      ],
+      [
+       163.573,
+       164.613,
+       "He holds up a candle."
+      ],
+      [
+       165.573,
+       169.115,
+       "Behind him, Carnarvon asks if he can see anything."
+      ]
+     ]
+    },
+    {
+     "t0": 169.765,
+     "dur": 2.386,
+     "s": [
+      [
+       169.765,
+       170.835,
+       "\"Yes,\" Carter says."
+      ],
+      [
+       171.255,
+       172.151,
+       "\"Wonderful things.\""
+      ]
+     ]
+    },
+    {
+     "t0": 172.801,
+     "dur": 12.157,
+     "s": [
+      [
+       172.801,
+       174.691,
+       "Gilded beds in the shape of animals."
+      ],
+      [
+       175.271,
+       175.731,
+       "Chariots."
+      ],
+      [
+       176.191,
+       176.651,
+       "Chests."
+      ],
+      [
+       177.031,
+       177.711,
+       "Statues."
+      ],
+      [
+       178.471,
+       180.351,
+       "More than five thousand objects."
+      ],
+      [
+       181.111,
+       184.958,
+       "The only royal tomb in the valley found almost intact."
+      ]
+     ]
+    },
+    {
+     "t0": 185.608,
+     "dur": 19.397,
+     "s": [
+      [
+       185.608,
+       188.218,
+       "And now a detail that will matter later."
+      ],
+      [
+       188.958,
+       194.258,
+       "A few months after the opening, Lord Carnarvon is bitten on the cheek by a mosquito."
+      ],
+      [
+       195.318,
+       197.278,
+       "Shaving, he cuts the bite open."
+      ],
+      [
+       197.778,
+       198.818,
+       "It gets infected."
+      ],
+      [
+       199.478,
+       200.118,
+       "Blood poisoning."
+      ],
+      [
+       201.058,
+       205.005,
+       "In April 1923 he dies in Cairo."
+      ]
+     ]
+    },
+    {
+     "t0": 205.655,
+     "dur": 3.772,
+     "s": [
+      [
+       205.655,
+       209.427,
+       "The newspapers have their story: the curse of the pharaoh."
+      ]
+     ]
+    },
+    {
+     "t0": 210.077,
+     "dur": 16.084,
+     "s": [
+      [
+       210.077,
+       219.647,
+       "For the record: in 2002, a doctor checked what happened to the Europeans who were there when the tomb and the coffins were opened."
+      ],
+      [
+       220.327,
+       224.267,
+       "They did not die any sooner than other people of their time."
+      ],
+      [
+       224.807,
+       226.161,
+       "There was no curse."
+      ]
+     ]
+    },
+    {
+     "t0": 226.811,
+     "dur": 2.731,
+     "s": [
+      [
+       226.811,
+       227.541,
+       "Just a mosquito."
+      ],
+      [
+       228.161,
+       229.542,
+       "Remember that mosquito."
+      ]
+     ]
+    }
+   ],
+   "t1": 229.542
+  },
+  {
+   "id": "02_the_autopsy",
+   "title": "THE AUTOPSY",
+   "t0": 232.542,
+   "paras": [
+    {
+     "t0": 232.542,
+     "dur": 10.863,
+     "s": [
+      [
+       232.542,
+       237.232,
+       "The eleventh of November, 1925, at a quarter to ten in the morning."
+      ],
+      [
+       238.052,
+       243.405,
+       "Three years after the discovery, the king himself is finally about to be examined."
+      ]
+     ]
+    },
+    {
+     "t0": 244.054,
+     "dur": 14.827,
+     "s": [
+      [
+       244.054,
+       250.744,
+       "The coffin has been carried into a neighbouring tomb, the tomb of Seti the Second, where there is room to work."
+      ],
+      [
+       251.404,
+       258.881,
+       "Beside it stand an anatomist from Cairo, Douglas Derry, and an Egyptian doctor, Saleh Bey Hamdi."
+      ]
+     ]
+    },
+    {
+     "t0": 259.531,
+     "dur": 11.512,
+     "s": [
+      [
+       259.531,
+       261.501,
+       "The innermost coffin is not wood."
+      ],
+      [
+       262.021,
+       263.281,
+       "It is solid gold."
+      ],
+      [
+       263.821,
+       265.861,
+       "About a hundred and ten kilos of it."
+      ],
+      [
+       266.381,
+       271.043,
+       "Today that much gold would be worth more than ten million dollars."
+      ]
+     ]
+    },
+    {
+     "t0": 271.693,
+     "dur": 17.661,
+     "s": [
+      [
+       271.693,
+       272.563,
+       "And there is a problem."
+      ],
+      [
+       273.463,
+       278.443,
+       "At the funeral, the priests poured buckets of sacred black resin over the body."
+      ],
+      [
+       279.203,
+       282.403,
+       "In three thousand years it set like tar."
+      ],
+      [
+       283.163,
+       285.503,
+       "The king is glued to the bottom of his coffin."
+      ],
+      [
+       286.183,
+       289.354,
+       "And the gold mask is glued to his face."
+      ]
+     ]
+    },
+    {
+     "t0": 290.004,
+     "dur": 4.398,
+     "s": [
+      [
+       290.004,
+       291.414,
+       "They try leaving it in the sun."
+      ],
+      [
+       292.114,
+       292.754,
+       "They try heat."
+      ],
+      [
+       293.334,
+       294.402,
+       "They try knives."
+      ]
+     ]
+    },
+    {
+     "t0": 295.052,
+     "dur": 1.292,
+     "s": [
+      [
+       295.052,
+       296.344,
+       "Nothing comes loose."
+      ]
+     ]
+    },
+    {
+     "t0": 296.994,
+     "dur": 3.407,
+     "s": [
+      [
+       296.994,
+       298.364,
+       "So the decision is made."
+      ],
+      [
+       298.824,
+       300.401,
+       "The body comes apart."
+      ]
+     ]
+    },
+    {
+     "t0": 301.05,
+     "dur": 14.568,
+     "s": [
+      [
+       301.05,
+       302.82,
+       "The head is separated from the neck."
+      ],
+      [
+       303.34,
+       306.06,
+       "The arms and legs are detached at the joints."
+      ],
+      [
+       306.54,
+       309.28,
+       "The torso is cut free of the coffin."
+      ],
+      [
+       310.04,
+       315.618,
+       "And then, piece by piece, the king is laid back together on a tray of sand."
+      ]
+     ]
+    },
+    {
+     "t0": 316.268,
+     "dur": 10.878,
+     "s": [
+      [
+       316.268,
+       322.478,
+       "Forty-three years later, in 1968, a team from Liverpool X-rays what is left."
+      ],
+      [
+       323.018,
+       324.338,
+       "The breastbone is gone."
+      ],
+      [
+       324.878,
+       327.146,
+       "The front of the ribcage is gone."
+      ]
+     ]
+    },
+    {
+     "t0": 327.796,
+     "dur": 13.456,
+     "s": [
+      [
+       327.796,
+       331.286,
+       "And inside the skull they see loose fragments of bone."
+      ],
+      [
+       332.026,
+       341.252,
+       "For decades this is Egyptology's favourite clue: the boy king, some say, was murdered with a blow to the back of the head."
+      ]
+     ]
+    },
+    {
+     "t0": 341.902,
+     "dur": 2.963,
+     "s": [
+      [
+       341.902,
+       343.072,
+       "Remember those fragments."
+      ],
+      [
+       343.712,
+       344.865,
+       "We'll come back to them."
+      ]
+     ]
+    },
+    {
+     "t0": 345.515,
+     "dur": 8.456,
+     "s": [
+      [
+       345.515,
+       349.185,
+       "Because the story of this body doesn't start in 1925."
+      ],
+      [
+       350.005,
+       353.971,
+       "It starts two hundred and fifty years before the boy was born."
+      ]
+     ]
+    },
+    {
+     "t0": 354.621,
+     "dur": 0.78,
+     "s": [
+      [
+       354.621,
+       355.401,
+       "With a wedding."
+      ]
+     ]
+    }
+   ],
+   "t1": 355.401
+  },
+  {
+   "id": "03_the_gods_married_their",
+   "title": "THE GODS MARRIED THEIR SISTERS",
+   "t0": 358.401,
+   "paras": [
+    {
+     "t0": 358.401,
+     "dur": 5.819,
+     "s": [
+      [
+       358.401,
+       364.22,
+       "To understand this family, you have to understand who the Egyptians thought their kings were."
+      ]
+     ]
+    },
+    {
+     "t0": 364.87,
+     "dur": 6.014,
+     "s": [
+      [
+       364.87,
+       366.48,
+       "A pharaoh was not just a man."
+      ],
+      [
+       366.96,
+       368.18,
+       "He was the living Horus."
+      ],
+      [
+       368.84,
+       370.884,
+       "The son of the gods, on earth."
+      ]
+     ]
+    },
+    {
+     "t0": 371.533,
+     "dur": 13.063,
+     "s": [
+      [
+       371.533,
+       373.623,
+       "And the gods kept marriage in the family."
+      ],
+      [
+       374.223,
+       379.643,
+       "Osiris, the first king of Egypt in Egyptian myth, married his sister Isis."
+      ],
+      [
+       380.283,
+       381.443,
+       "Their son was Horus."
+      ],
+      [
+       382.103,
+       384.596,
+       "And every pharaoh claimed to be that son."
+      ]
+     ]
+    },
+    {
+     "t0": 385.247,
+     "dur": 17.925,
+     "s": [
+      [
+       385.247,
+       395.637,
+       "Around 1550 BC, a prince from Thebes called Ahmose drives out the foreign kings who have ruled the north of Egypt for a century."
+      ],
+      [
+       396.377,
+       397.937,
+       "The eighteenth dynasty begins."
+      ],
+      [
+       398.517,
+       403.172,
+       "The richest and most powerful family ancient Egypt ever produced."
+      ]
+     ]
+    },
+    {
+     "t0": 403.821,
+     "dur": 3.817,
+     "s": [
+      [
+       403.821,
+       405.011,
+       "And who does Ahmose marry?"
+      ],
+      [
+       405.811,
+       406.591,
+       "Ahmose-Nefertari."
+      ],
+      [
+       406.931,
+       407.638,
+       "His sister."
+      ]
+     ]
+    },
+    {
+     "t0": 408.288,
+     "dur": 7.529,
+     "s": [
+      [
+       408.288,
+       413.538,
+       "Before we follow this family any further, you need to know what that does to a body."
+      ],
+      [
+       414.098,
+       415.817,
+       "It's simpler than it sounds."
+      ]
+     ]
+    },
+    {
+     "t0": 416.467,
+     "dur": 18.997,
+     "s": [
+      [
+       416.467,
+       419.337,
+       "Every gene you have comes in two copies."
+      ],
+      [
+       419.757,
+       422.637,
+       "One from your mother, one from your father."
+      ],
+      [
+       423.357,
+       427.377,
+       "If one copy is broken, the other usually does the job."
+      ],
+      [
+       427.817,
+       428.737,
+       "You never notice."
+      ],
+      [
+       429.137,
+       432.217,
+       "It's like having two keys to the same door."
+      ],
+      [
+       432.717,
+       435.464,
+       "Lose one, and you still get in."
+      ]
+     ]
+    },
+    {
+     "t0": 436.114,
+     "dur": 11.484,
+     "s": [
+      [
+       436.114,
+       442.404,
+       "The danger comes when both parents carry the same broken copy, because they got it from the same ancestor."
+      ],
+      [
+       443.224,
+       444.784,
+       "Then both keys are broken."
+      ],
+      [
+       445.404,
+       447.598,
+       "And the door stays shut."
+      ]
+     ]
+    },
+    {
+     "t0": 448.248,
+     "dur": 6.943,
+     "s": [
+      [
+       448.248,
+       455.191,
+       "Geneticists call this the inbreeding coefficient: the chance that both copies of a gene come from the same ancestor."
+      ]
+     ]
+    },
+    {
+     "t0": 455.841,
+     "dur": 15.634,
+     "s": [
+      [
+       455.841,
+       457.851,
+       "For most of us it's close to zero."
+      ],
+      [
+       458.551,
+       460.891,
+       "A child of first cousins: about six per cent."
+      ],
+      [
+       462.011,
+       466.651,
+       "A child of an uncle and his niece: twelve and a half."
+      ],
+      [
+       467.351,
+       471.475,
+       "A child of a brother and a sister: twenty-five."
+      ]
+     ]
+    },
+    {
+     "t0": 472.125,
+     "dur": 3.99,
+     "s": [
+      [
+       472.125,
+       473.415,
+       "Twenty-five per cent."
+      ],
+      [
+       473.315,
+       474.815,
+       "That is our red line."
+      ],
+      [
+       475.195,
+       476.115,
+       "Keep it in mind."
+      ]
+     ]
+    }
+   ],
+   "t1": 476.115
+  },
+  {
+   "id": "04_the_harem_that_saved_t",
+   "title": "THE HAREM THAT SAVED THE DYNASTY",
+   "t0": 479.115,
+   "paras": [
+    {
+     "t0": 479.115,
+     "dur": 9.323,
+     "s": [
+      [
+       479.115,
+       482.825,
+       "So the first royal couple of the new dynasty are brother and sister."
+      ],
+      [
+       483.465,
+       488.438,
+       "Their son, Amenhotep the First, starts life right on the red line."
+      ]
+     ]
+    },
+    {
+     "t0": 489.088,
+     "dur": 21.862,
+     "s": [
+      [
+       489.088,
+       490.418,
+       "We can actually look at him."
+      ],
+      [
+       491.018,
+       495.838,
+       "His mummy is one of the very few royal mummies that has never been unwrapped."
+      ],
+      [
+       496.378,
+       504.018,
+       "In 2021, scientists scanned it digitally, layer by layer, without touching the bandages."
+      ],
+      [
+       504.618,
+       505.558,
+       "A man of about thirty-five."
+      ],
+      [
+       507.218,
+       507.858,
+       "Curly hair."
+      ],
+      [
+       508.358,
+       510.95,
+       "A narrow chin, like his father's."
+      ]
+     ]
+    },
+    {
+     "t0": 511.601,
+     "dur": 5.499,
+     "s": [
+      [
+       511.601,
+       512.431,
+       "And here's the thing."
+      ],
+      [
+       513.151,
+       517.1,
+       "Amenhotep the First left no son who succeeded him."
+      ]
+     ]
+    },
+    {
+     "t0": 517.75,
+     "dur": 9.402,
+     "s": [
+      [
+       517.75,
+       521.08,
+       "The next king, Thutmose the First, is probably a general."
+      ],
+      [
+       521.88,
+       523.42,
+       "His mother is not a princess."
+      ],
+      [
+       524.2,
+       527.152,
+       "She is a woman of no royal family at all."
+      ]
+     ]
+    },
+    {
+     "t0": 527.802,
+     "dur": 15.649,
+     "s": [
+      [
+       527.802,
+       531.952,
+       "Thutmose the First has a daughter by his queen: Hatshepsut."
+      ],
+      [
+       532.432,
+       535.772,
+       "And a son by a lesser wife: Thutmose the Second."
+      ],
+      [
+       536.712,
+       538.312,
+       "And what does the family do?"
+      ],
+      [
+       538.912,
+       540.672,
+       "It marries them to each other."
+      ],
+      [
+       541.372,
+       543.451,
+       "Half-brother and half-sister."
+      ]
+     ]
+    },
+    {
+     "t0": 544.101,
+     "dur": 7.947,
+     "s": [
+      [
+       544.101,
+       545.471,
+       "Now watch what happens."
+      ],
+      [
+       546.171,
+       548.091,
+       "Same king, two wives."
+      ],
+      [
+       548.611,
+       552.048,
+       "An experiment no laboratory could set up more neatly."
+      ]
+     ]
+    },
+    {
+     "t0": 552.698,
+     "dur": 5.902,
+     "s": [
+      [
+       552.698,
+       557.208,
+       "With Hatshepsut, his half-sister, Thutmose the Second has a daughter."
+      ],
+      [
+       557.648,
+       558.6,
+       "Only a daughter."
+      ]
+     ]
+    },
+    {
+     "t0": 559.25,
+     "dur": 6.101,
+     "s": [
+      [
+       559.25,
+       563.52,
+       "With a woman of the harem, a minor wife called Iset, he has a son."
+      ],
+      [
+       564.14,
+       565.351,
+       "Thutmose the Third."
+      ]
+     ]
+    },
+    {
+     "t0": 566.001,
+     "dur": 11.338,
+     "s": [
+      [
+       566.001,
+       571.271,
+       "And Thutmose the Third becomes the greatest warrior king Egypt ever had."
+      ],
+      [
+       572.171,
+       573.831,
+       "Seventeen campaigns into Syria."
+      ],
+      [
+       574.351,
+       577.339,
+       "An empire from the Euphrates to Nubia."
+      ]
+     ]
+    },
+    {
+     "t0": 577.989,
+     "dur": 17.197,
+     "s": [
+      [
+       577.989,
+       581.819,
+       "But first, Hatshepsut does something no one expects."
+      ],
+      [
+       582.639,
+       585.879,
+       "When her husband dies, she rules for the little boy."
+      ],
+      [
+       586.479,
+       588.919,
+       "And then she simply crowns herself."
+      ],
+      [
+       588.819,
+       589.959,
+       "Pharaoh."
+      ],
+      [
+       590.959,
+       595.186,
+       "A woman in the false beard of a king, for more than twenty years."
+      ]
+     ]
+    },
+    {
+     "t0": 595.836,
+     "dur": 9.051,
+     "s": [
+      [
+       595.836,
+       602.426,
+       "She builds one of the most beautiful temples in Egypt, at Deir el-Bahari, in terraces against the cliffs."
+      ],
+      [
+       603.146,
+       604.887,
+       "You can still walk through it today."
+      ]
+     ]
+    },
+    {
+     "t0": 605.537,
+     "dur": 10.359,
+     "s": [
+      [
+       605.537,
+       606.827,
+       "And now look at these statues."
+      ],
+      [
+       607.487,
+       611.047,
+       "They belong to the Metropolitan Museum in New York."
+      ],
+      [
+       611.707,
+       615.896,
+       "They were found smashed to pieces in a quarry next to that temple."
+      ]
+     ]
+    },
+    {
+     "t0": 616.546,
+     "dur": 12.691,
+     "s": [
+      [
+       616.546,
+       624.756,
+       "Some twenty years after her death, under Thutmose the Third, her statues are broken up and her name is cut out of the walls."
+      ],
+      [
+       625.676,
+       629.237,
+       "The woman pharaoh is removed from the record of kings."
+      ]
+     ]
+    },
+    {
+     "t0": 629.887,
+     "dur": 15.207,
+     "s": [
+      [
+       629.887,
+       632.257,
+       "Why exactly, no one knows."
+      ],
+      [
+       632.777,
+       637.137,
+       "Perhaps it was politics: to make sure the throne passed down his own line."
+      ],
+      [
+       637.557,
+       641.457,
+       "But remember what this family does to its own when it wants them forgotten."
+      ],
+      [
+       642.097,
+       643.157,
+       "It erases them."
+      ],
+      [
+       643.497,
+       645.094,
+       "It won't be the last time."
+      ]
+     ]
+    },
+    {
+     "t0": 645.744,
+     "dur": 18.193,
+     "s": [
+      [
+       645.744,
+       648.434,
+       "Now look at the mothers of the kings who came next."
+      ],
+      [
+       649.114,
+       652.294,
+       "Thutmose the Third: son of a minor wife."
+      ],
+      [
+       653.134,
+       658.334,
+       "Amenhotep the Second: as far as we know, his mother was not a king's daughter either."
+      ],
+      [
+       659.214,
+       663.937,
+       "Amenhotep the Third: son of a minor wife called Mutemwiya."
+      ]
+     ]
+    },
+    {
+     "t0": 664.587,
+     "dur": 11.206,
+     "s": [
+      [
+       664.587,
+       667.977,
+       "The sister marriages produce the queens and the titles."
+      ],
+      [
+       668.377,
+       675.793,
+       "But again and again, the boys who actually grow up and rule are the sons of women from outside."
+      ]
+     ]
+    },
+    {
+     "t0": 676.443,
+     "dur": 4.945,
+     "s": [
+      [
+       676.443,
+       678.873,
+       "The harem kept bringing fresh blood into the family."
+      ],
+      [
+       679.373,
+       681.388,
+       "And that kept the dynasty alive."
+      ]
+     ]
+    },
+    {
+     "t0": 682.038,
+     "dur": 2.749,
+     "s": [
+      [
+       682.038,
+       684.787,
+       "Until one king decided to do things differently."
+      ]
+     ]
+    }
+   ],
+   "t1": 684.787
+  },
+  {
+   "id": "05_the_king_who_married_a",
+   "title": "THE KING WHO MARRIED A COMMONER",
+   "t0": 687.787,
+   "paras": [
+    {
+     "t0": 687.787,
+     "dur": 8.958,
+     "s": [
+      [
+       687.787,
+       692.357,
+       "Around 1390 BC, Amenhotep the Third takes the throne."
+      ],
+      [
+       692.937,
+       696.745,
+       "And Egypt is the richest country on Earth."
+      ]
+     ]
+    },
+    {
+     "t0": 697.394,
+     "dur": 11.938,
+     "s": [
+      [
+       697.394,
+       698.524,
+       "Gold from Nubia."
+      ],
+      [
+       699.024,
+       700.004,
+       "Tribute from Syria."
+      ],
+      [
+       700.764,
+       709.332,
+       "Kings in Babylon and in Mitanni write him letters asking for gold, because in Egypt, they say, gold is as common as dust."
+      ]
+     ]
+    },
+    {
+     "t0": 709.982,
+     "dur": 12.78,
+     "s": [
+      [
+       709.982,
+       714.972,
+       "And as his Great Royal Wife, the most important woman in the land, he chooses Tiye."
+      ],
+      [
+       715.932,
+       716.872,
+       "Not his sister."
+      ],
+      [
+       717.372,
+       718.152,
+       "Not a princess."
+      ],
+      [
+       718.952,
+       722.762,
+       "The daughter of a courtier called Yuya and his wife Thuya."
+      ]
+     ]
+    },
+    {
+     "t0": 723.412,
+     "dur": 10.08,
+     "s": [
+      [
+       723.412,
+       725.362,
+       "You can look her parents in the face today."
+      ],
+      [
+       725.982,
+       729.422,
+       "Their tomb was found almost untouched in 1905."
+      ],
+      [
+       730.302,
+       733.492,
+       "They are among the best-preserved mummies ever found."
+      ]
+     ]
+    },
+    {
+     "t0": 734.142,
+     "dur": 9.318,
+     "s": [
+      [
+       734.142,
+       734.752,
+       "Fresh blood."
+      ],
+      [
+       735.372,
+       737.952,
+       "For this family tree, that's good news."
+      ],
+      [
+       738.532,
+       743.46,
+       "The children of Amenhotep and Tiye start with a number close to zero."
+      ]
+     ]
+    },
+    {
+     "t0": 744.11,
+     "dur": 16.741,
+     "s": [
+      [
+       744.11,
+       747.54,
+       "But late in his reign, Amenhotep does something else."
+      ],
+      [
+       748.1,
+       750.76,
+       "He takes his own daughter Sitamun as a wife."
+      ],
+      [
+       751.38,
+       757.12,
+       "And she receives the highest title a woman could hold: Great Royal Wife."
+      ],
+      [
+       758.08,
+       760.851,
+       "Another daughter, Iset, may have followed."
+      ]
+     ]
+    },
+    {
+     "t0": 761.501,
+     "dur": 3.633,
+     "s": [
+      [
+       761.501,
+       762.331,
+       "This is her chair."
+      ],
+      [
+       762.891,
+       765.134,
+       "It was found in her grandparents' tomb."
+      ]
+     ]
+    },
+    {
+     "t0": 765.784,
+     "dur": 11.737,
+     "s": [
+      [
+       765.784,
+       767.974,
+       "Tiye herself has several children."
+      ],
+      [
+       768.594,
+       772.714,
+       "One of them is a son who will turn the world upside down."
+      ],
+      [
+       773.234,
+       777.521,
+       "And at least one is a daughter whose name we still can't be sure of."
+      ]
+     ]
+    },
+    {
+     "t0": 778.171,
+     "dur": 17.578,
+     "s": [
+      [
+       778.171,
+       778.641,
+       "Remember Tiye."
+      ],
+      [
+       779.681,
+       787.881,
+       "When Carter emptied Tutankhamun's tomb, he found a set of miniature coffins, one inside the other, like Russian dolls."
+      ],
+      [
+       788.601,
+       791.641,
+       "In the smallest lay a single lock of hair."
+      ],
+      [
+       791.861,
+       795.749,
+       "And on it was written the name of Queen Tiye."
+      ]
+     ]
+    },
+    {
+     "t0": 796.398,
+     "dur": 3.899,
+     "s": [
+      [
+       796.398,
+       800.297,
+       "Why would a boy king be buried with a lock of his grandmother's hair?"
+      ]
+     ]
+    }
+   ],
+   "t1": 800.297
+  },
+  {
+   "id": "06_the_heretic",
+   "title": "THE HERETIC",
+   "t0": 803.297,
+   "paras": [
+    {
+     "t0": 803.297,
+     "dur": 7.963,
+     "s": [
+      [
+       803.297,
+       806.107,
+       "Tiye's son becomes king as Amenhotep the Fourth."
+      ],
+      [
+       807.387,
+       811.26,
+       "A few years later he changes his name to Akhenaten."
+      ]
+     ]
+    },
+    {
+     "t0": 811.91,
+     "dur": 1.607,
+     "s": [
+      [
+       811.91,
+       813.517,
+       "And he tears his country apart."
+      ]
+     ]
+    },
+    {
+     "t0": 814.167,
+     "dur": 16.191,
+     "s": [
+      [
+       814.167,
+       818.297,
+       "For two thousand years, Egypt has worshipped hundreds of gods."
+      ],
+      [
+       819.177,
+       823.997,
+       "Akhenaten pushes them aside for one: the Aten, the disc of the sun."
+      ],
+      [
+       824.817,
+       826.517,
+       "The temples of Amun are closed."
+      ],
+      [
+       827.077,
+       830.358,
+       "The god's name is chiselled off monuments up and down the country."
+      ]
+     ]
+    },
+    {
+     "t0": 831.008,
+     "dur": 17.737,
+     "s": [
+      [
+       831.008,
+       831.918,
+       "And then he leaves."
+      ],
+      [
+       832.838,
+       840.798,
+       "Around two hundred and eighty kilometres north, as the crow flies, he builds a brand-new capital in the empty desert."
+      ],
+      [
+       842.978,
+       844.678,
+       "Akhetaten, \"Horizon of the Aten\"."
+      ],
+      [
+       845.898,
+       848.745,
+       "Today we call the place Amarna."
+      ]
+     ]
+    },
+    {
+     "t0": 849.394,
+     "dur": 5.357,
+     "s": [
+      [
+       849.394,
+       852.884,
+       "Palaces, temples open to the sky, whole districts."
+      ],
+      [
+       853.304,
+       854.751,
+       "Built in just a few years."
+      ]
+     ]
+    },
+    {
+     "t0": 855.401,
+     "dur": 13.042,
+     "s": [
+      [
+       855.401,
+       858.751,
+       "And he has himself shown like no pharaoh before him."
+      ],
+      [
+       859.371,
+       860.391,
+       "Look at these statues."
+      ],
+      [
+       860.991,
+       862.431,
+       "A long, drooping face."
+      ],
+      [
+       862.891,
+       863.871,
+       "A narrow chest."
+      ],
+      [
+       864.411,
+       865.451,
+       "A swollen belly."
+      ],
+      [
+       865.911,
+       868.443,
+       "Wide hips, almost like a woman's."
+      ]
+     ]
+    },
+    {
+     "t0": 869.093,
+     "dur": 15.945,
+     "s": [
+      [
+       869.093,
+       873.843,
+       "For a hundred years, doctors looked at these statues and made diagnoses."
+      ],
+      [
+       874.763,
+       875.583,
+       "Marfan syndrome."
+      ],
+      [
+       876.163,
+       877.383,
+       "A hormone disorder."
+      ],
+      [
+       878.083,
+       879.883,
+       "Some inherited deformity."
+      ],
+      [
+       880.503,
+       885.038,
+       "Proof, they said, of what generations of inbreeding had done to the family."
+      ]
+     ]
+    },
+    {
+     "t0": 885.689,
+     "dur": 11.635,
+     "s": [
+      [
+       885.689,
+       888.419,
+       "In 2010, scientists checked."
+      ],
+      [
+       889.039,
+       891.859,
+       "They found no sign of any of those diseases."
+      ],
+      [
+       892.519,
+       895.559,
+       "Not in the body they believe is Akhenaten's."
+      ],
+      [
+       895.879,
+       897.324,
+       "And not in his son's."
+      ]
+     ]
+    },
+    {
+     "t0": 897.973,
+     "dur": 8.725,
+     "s": [
+      [
+       897.973,
+       899.703,
+       "The strange body was a style."
+      ],
+      [
+       900.263,
+       906.698,
+       "A message: a king who was neither man nor woman, but something closer to his god."
+      ]
+     ]
+    },
+    {
+     "t0": 907.348,
+     "dur": 10.653,
+     "s": [
+      [
+       907.348,
+       909.458,
+       "Akhenaten wanted a whole country to worship one sun."
+      ],
+      [
+       910.838,
+       912.298,
+       "I'm asking for a lot less."
+      ],
+      [
+       912.958,
+       915.498,
+       "If you're enjoying this, one like is enough."
+      ],
+      [
+       916.038,
+       918.001,
+       "No temples need to be closed."
+      ]
+     ]
+    },
+    {
+     "t0": 918.651,
+     "dur": 8.106,
+     "s": [
+      [
+       918.651,
+       920.821,
+       "His Great Royal Wife is Nefertiti."
+      ],
+      [
+       921.421,
+       924.041,
+       "Probably the most famous queen of the ancient world."
+      ],
+      [
+       924.681,
+       926.757,
+       "Together they have six daughters."
+      ]
+     ]
+    },
+    {
+     "t0": 927.407,
+     "dur": 1.91,
+     "s": [
+      [
+       927.407,
+       928.097,
+       "Six daughters."
+      ],
+      [
+       927.997,
+       929.317,
+       "And no son."
+      ]
+     ]
+    },
+    {
+     "t0": 929.967,
+     "dur": 3.535,
+     "s": [
+      [
+       929.967,
+       932.197,
+       "None of those six girls is Tutankhamun's mother."
+      ],
+      [
+       932.637,
+       933.502,
+       "So who was?"
+      ]
+     ]
+    }
+   ],
+   "t1": 933.502
+  },
+  {
+   "id": "07_the_woman_with_no_name",
+   "title": "THE WOMAN WITH NO NAME",
+   "t0": 936.502,
+   "paras": [
+    {
+     "t0": 936.502,
+     "dur": 7.943,
+     "s": [
+      [
+       936.502,
+       938.512,
+       "To find her, we need the mummies."
+      ],
+      [
+       939.032,
+       944.445,
+       "And the story of how Egypt's kings ended up in two hiding places."
+      ]
+     ]
+    },
+    {
+     "t0": 945.095,
+     "dur": 9.53,
+     "s": [
+      [
+       945.095,
+       950.485,
+       "Around 1000 BC, the Valley of the Kings had been robbed again and again."
+      ],
+      [
+       951.165,
+       954.625,
+       "So the priests gathered up the royal mummies and hid them."
+      ]
+     ]
+    },
+    {
+     "t0": 955.275,
+     "dur": 16.626,
+     "s": [
+      [
+       955.275,
+       959.385,
+       "One hiding place was a shaft in the cliffs at Deir el-Bahari."
+      ],
+      [
+       959.985,
+       962.185,
+       "It came to light in 1881."
+      ],
+      [
+       963.125,
+       965.465,
+       "Inside were dozens of kings and queens."
+      ],
+      [
+       965.365,
+       967.705,
+       "Ahmose."
+      ],
+      [
+       967.605,
+       968.425,
+       "Ahmose-Nefertari."
+      ],
+      [
+       968.985,
+       969.505,
+       "Thutmose the Third."
+      ],
+      [
+       970.865,
+       971.901,
+       "Ramesses the Great."
+      ]
+     ]
+    },
+    {
+     "t0": 972.551,
+     "dur": 17.671,
+     "s": [
+      [
+       972.551,
+       977.681,
+       "The second hiding place was found in 1898, in the tomb of Amenhotep the Second."
+      ],
+      [
+       978.881,
+       987.501,
+       "And in a side room, the French archaeologist Victor Loret found three unwrapped bodies, lying side by side on the floor."
+      ],
+      [
+       988.161,
+       988.921,
+       "No coffins."
+      ],
+      [
+       989.301,
+       990.222,
+       "No names."
+      ]
+     ]
+    },
+    {
+     "t0": 990.872,
+     "dur": 5.976,
+     "s": [
+      [
+       990.872,
+       993.842,
+       "One is an older woman with long, wavy hair."
+      ],
+      [
+       994.362,
+       996.848,
+       "She becomes known as the Elder Lady."
+      ]
+     ]
+    },
+    {
+     "t0": 997.498,
+     "dur": 18.444,
+     "s": [
+      [
+       997.498,
+       1000.248,
+       "Do you remember the lock of hair in the miniature coffin?"
+      ],
+      [
+       1000.968,
+       1004.908,
+       "In the 1970s, scientists compared it with her hair."
+      ],
+      [
+       1005.408,
+       1006.108,
+       "It matched."
+      ],
+      [
+       1006.688,
+       1012.748,
+       "And in 2010 the DNA confirmed it: she is a daughter of Yuya and Thuya."
+      ],
+      [
+       1013.028,
+       1015.942,
+       "The Elder Lady is Queen Tiye."
+      ]
+     ]
+    },
+    {
+     "t0": 1016.591,
+     "dur": 5.81,
+     "s": [
+      [
+       1016.591,
+       1018.661,
+       "Next to her lies a younger woman."
+      ],
+      [
+       1019.381,
+       1022.401,
+       "She's known only as the Younger Lady."
+      ]
+     ]
+    },
+    {
+     "t0": 1023.051,
+     "dur": 11.776,
+     "s": [
+      [
+       1023.051,
+       1025.681,
+       "The left side of her face is smashed in."
+      ],
+      [
+       1026.121,
+       1029.561,
+       "A terrible wound across the mouth and jaw."
+      ],
+      [
+       1030.201,
+       1034.827,
+       "Whether it happened before or after her death is still argued."
+      ]
+     ]
+    },
+    {
+     "t0": 1035.478,
+     "dur": 8.85,
+     "s": [
+      [
+       1035.478,
+       1036.748,
+       "Now a third body."
+      ],
+      [
+       1037.388,
+       1041.948,
+       "In January 1907, a small, messy tomb is found in the valley."
+      ],
+      [
+       1042.548,
+       1044.328,
+       "It's numbered fifty-five."
+      ]
+     ]
+    },
+    {
+     "t0": 1044.978,
+     "dur": 11.768,
+     "s": [
+      [
+       1044.978,
+       1046.748,
+       "Inside lies a coffin."
+      ],
+      [
+       1047.608,
+       1053.048,
+       "In ancient times someone ripped the gold face off it and cut the names out of the inscriptions."
+      ],
+      [
+       1053.828,
+       1056.746,
+       "Whoever lay inside was meant to be forgotten."
+      ]
+     ]
+    },
+    {
+     "t0": 1057.396,
+     "dur": 15.068,
+     "s": [
+      [
+       1057.396,
+       1060.186,
+       "The bones have been argued over for more than a century."
+      ],
+      [
+       1060.746,
+       1063.326,
+       "A man of about twenty, say some experts."
+      ],
+      [
+       1063.986,
+       1066.786,
+       "A man in his thirties or forties, say others."
+      ],
+      [
+       1067.726,
+       1072.464,
+       "Akhenaten himself, or a mysterious short-lived king called Smenkhkare."
+      ]
+     ]
+    },
+    {
+     "t0": 1073.114,
+     "dur": 15.227,
+     "s": [
+      [
+       1073.114,
+       1076.664,
+       "In 2010, the DNA team gave their answer."
+      ],
+      [
+       1077.264,
+       1082.404,
+       "The man in tomb fifty-five is a son of Amenhotep the Third and Tiye."
+      ],
+      [
+       1083.164,
+       1084.804,
+       "He is Tutankhamun's father."
+      ],
+      [
+       1085.404,
+       1088.341,
+       "And most probably, they say, he is Akhenaten."
+      ]
+     ]
+    },
+    {
+     "t0": 1088.991,
+     "dur": 1.002,
+     "s": [
+      [
+       1088.991,
+       1089.993,
+       "And the Younger Lady?"
+      ]
+     ]
+    },
+    {
+     "t0": 1090.643,
+     "dur": 1.507,
+     "s": [
+      [
+       1090.643,
+       1092.15,
+       "She is Tutankhamun's mother."
+      ]
+     ]
+    },
+    {
+     "t0": 1092.8,
+     "dur": 3.407,
+     "s": [
+      [
+       1092.8,
+       1096.207,
+       "She is a daughter of Amenhotep the Third and Tiye."
+      ]
+     ]
+    },
+    {
+     "t0": 1096.857,
+     "dur": 3.544,
+     "s": [
+      [
+       1096.857,
+       1100.401,
+       "And she is the full sister of the man in tomb fifty-five."
+      ]
+     ]
+    },
+    {
+     "t0": 1101.052,
+     "dur": 8.646,
+     "s": [
+      [
+       1101.052,
+       1101.882,
+       "Brother and sister."
+      ],
+      [
+       1102.482,
+       1104.462,
+       "Same mother, same father."
+      ],
+      [
+       1105.042,
+       1108.042,
+       "Their son starts life exactly on our red line."
+      ],
+      [
+       1107.942,
+       1109.698,
+       "Twenty-five per cent."
+      ]
+     ]
+    },
+    {
+     "t0": 1110.348,
+     "dur": 16.719,
+     "s": [
+      [
+       1110.348,
+       1115.238,
+       "Amenhotep the Third had several daughters whose names we know."
+      ],
+      [
+       1115.718,
+       1117.598,
+       "One of them may be this woman."
+      ],
+      [
+       1118.038,
+       1120.378,
+       "But which one, no one can say."
+      ],
+      [
+       1121.118,
+       1124.958,
+       "Tutankhamun's mother lies in a museum in Cairo."
+      ],
+      [
+       1125.498,
+       1127.067,
+       "And she has no name."
+      ]
+     ]
+    },
+    {
+     "t0": 1127.717,
+     "dur": 19.529,
+     "s": [
+      [
+       1127.717,
+       1134.627,
+       "In April 2021, twenty-two royal mummies were driven through Cairo in a parade, to a new museum."
+      ],
+      [
+       1135.687,
+       1139.067,
+       "Kings and queens of this same family went with them."
+      ],
+      [
+       1139.727,
+       1140.987,
+       "Tutankhamun did not."
+      ],
+      [
+       1141.687,
+       1147.246,
+       "He still lies in his own tomb, in the valley, in a glass case."
+      ]
+     ]
+    }
+   ],
+   "t1": 1147.246
+  },
+  {
+   "id": "08_the_boy_king",
+   "title": "THE BOY KING",
+   "t0": 1150.246,
+   "paras": [
+    {
+     "t0": 1150.246,
+     "dur": 9.14,
+     "s": [
+      [
+       1150.246,
+       1154.416,
+       "The boy is born around 1342 BC, probably at Amarna."
+      ],
+      [
+       1155.316,
+       1159.386,
+       "His name is Tutankhaten, \"the living image of the Aten\"."
+      ]
+     ]
+    },
+    {
+     "t0": 1160.036,
+     "dur": 21.246,
+     "s": [
+      [
+       1160.036,
+       1162.606,
+       "When he is about eight or nine, he becomes king."
+      ],
+      [
+       1163.346,
+       1166.246,
+       "And the men around him undo everything his father did."
+      ],
+      [
+       1166.966,
+       1168.806,
+       "The old gods come back."
+      ],
+      [
+       1169.506,
+       1171.726,
+       "The city in the desert is abandoned."
+      ],
+      [
+       1172.626,
+       1174.626,
+       "The boy changes his name."
+      ],
+      [
+       1175.626,
+       1181.282,
+       "Tutankhaten becomes Tutankhamun, \"the living image of Amun\"."
+      ]
+     ]
+    },
+    {
+     "t0": 1181.932,
+     "dur": 9.157,
+     "s": [
+      [
+       1181.932,
+       1183.142,
+       "He also gets a wife."
+      ],
+      [
+       1185.242,
+       1186.102,
+       "Ankhesenpaaten, soon renamed Ankhesenamun."
+      ],
+      [
+       1187.962,
+       1191.089,
+       "The third daughter of Akhenaten and Nefertiti."
+      ]
+     ]
+    },
+    {
+     "t0": 1191.739,
+     "dur": 7.845,
+     "s": [
+      [
+       1191.739,
+       1194.109,
+       "So the new queen is his half-sister."
+      ],
+      [
+       1194.649,
+       1196.749,
+       "Same father, different mother."
+      ],
+      [
+       1197.609,
+       1199.584,
+       "Another loop in the family tree."
+      ]
+     ]
+    },
+    {
+     "t0": 1200.234,
+     "dur": 10.165,
+     "s": [
+      [
+       1200.234,
+       1203.184,
+       "On the back of his golden throne they're shown together."
+      ],
+      [
+       1203.804,
+       1206.244,
+       "She is rubbing ointment onto his shoulder."
+      ],
+      [
+       1206.904,
+       1210.399,
+       "It's one of the tenderest pictures in all of Egyptian art."
+      ]
+     ]
+    },
+    {
+     "t0": 1211.049,
+     "dur": 2.226,
+     "s": [
+      [
+       1211.049,
+       1211.999,
+       "Now forget the art."
+      ],
+      [
+       1212.499,
+       1213.275,
+       "Look at the body."
+      ]
+     ]
+    },
+    {
+     "t0": 1213.926,
+     "dur": 2.418,
+     "s": [
+      [
+       1213.926,
+       1216.344,
+       "His left foot is a clubfoot, turned inward."
+      ]
+     ]
+    },
+    {
+     "t0": 1216.994,
+     "dur": 16.071,
+     "s": [
+      [
+       1216.994,
+       1220.284,
+       "In the same foot, two of the long bones are dying."
+      ],
+      [
+       1220.824,
+       1224.944,
+       "Their blood supply has failed and the bone is breaking down."
+      ],
+      [
+       1225.984,
+       1227.864,
+       "Doctors call it K\u00f6hler disease."
+      ],
+      [
+       1228.544,
+       1229.404,
+       "It is painful."
+      ],
+      [
+       1230.164,
+       1233.065,
+       "Every step on that foot would have hurt."
+      ]
+     ]
+    },
+    {
+     "t0": 1233.714,
+     "dur": 20.942,
+     "s": [
+      [
+       1233.714,
+       1236.484,
+       "And now the walking sticks make sense."
+      ],
+      [
+       1237.104,
+       1239.784,
+       "About a hundred and thirty were buried with him."
+      ],
+      [
+       1240.144,
+       1241.024,
+       "Plain ones."
+      ],
+      [
+       1241.644,
+       1242.664,
+       "Gilded ones."
+      ],
+      [
+       1242.824,
+       1251.964,
+       "One with bound enemies carved into the curved handle, so that every time the king leaned on it, he pressed his enemies into the ground."
+      ],
+      [
+       1252.424,
+       1254.656,
+       "And some of them show wear."
+      ]
+     ]
+    },
+    {
+     "t0": 1255.306,
+     "dur": 2.952,
+     "s": [
+      [
+       1255.306,
+       1256.876,
+       "These weren't just symbols of power."
+      ],
+      [
+       1257.336,
+       1258.258,
+       "He used them."
+      ]
+     ]
+    },
+    {
+     "t0": 1258.908,
+     "dur": 4.32,
+     "s": [
+      [
+       1258.908,
+       1261.838,
+       "In some scenes, Tutankhamun hunts with his bow."
+      ],
+      [
+       1262.318,
+       1263.228,
+       "Sitting down."
+      ]
+     ]
+    },
+    {
+     "t0": 1263.878,
+     "dur": 11.443,
+     "s": [
+      [
+       1263.878,
+       1264.588,
+       "And there's more."
+      ],
+      [
+       1265.148,
+       1270.008,
+       "In his body, the scientists found the DNA of Plasmodium falciparum."
+      ],
+      [
+       1270.468,
+       1275.321,
+       "The parasite of malaria tropica, the most dangerous form of malaria."
+      ]
+     ]
+    },
+    {
+     "t0": 1275.971,
+     "dur": 2.247,
+     "s": [
+      [
+       1275.971,
+       1278.218,
+       "Do you remember Lord Carnarvon's mosquito?"
+      ]
+     ]
+    },
+    {
+     "t0": 1278.868,
+     "dur": 8.691,
+     "s": [
+      [
+       1278.868,
+       1279.738,
+       "Mosquitoes."
+      ],
+      [
+       1280.258,
+       1287.559,
+       "The insect that brought down the man who opened the tomb had, three thousand years earlier, already got to the king."
+      ]
+     ]
+    },
+    {
+     "t0": 1288.209,
+     "dur": 13.073,
+     "s": [
+      [
+       1288.209,
+       1289.479,
+       "He wasn't the only one."
+      ],
+      [
+       1289.959,
+       1295.999,
+       "The same parasite was found in three other mummies of the family, including Tiye's parents."
+      ],
+      [
+       1296.979,
+       1301.282,
+       "Malaria was a disease of the Nile, not of the bloodline."
+      ]
+     ]
+    },
+    {
+     "t0": 1301.932,
+     "dur": 4.363,
+     "s": [
+      [
+       1301.932,
+       1306.295,
+       "But in a body already struggling, it was one more weight to carry."
+      ]
+     ]
+    },
+    {
+     "t0": 1306.945,
+     "dur": 2.446,
+     "s": [
+      [
+       1306.945,
+       1309.391,
+       "So how much of this came from the family tree?"
+      ]
+     ]
+    },
+    {
+     "t0": 1310.041,
+     "dur": 13.969,
+     "s": [
+      [
+       1310.041,
+       1313.391,
+       "The honest answer: no one can say for certain."
+      ],
+      [
+       1314.071,
+       1315.831,
+       "A clubfoot can have many causes."
+      ],
+      [
+       1316.471,
+       1324.01,
+       "But a body that cannot heal, from a family that had closed itself off, is exactly what a geneticist would expect."
+      ]
+     ]
+    }
+   ],
+   "t1": 1324.01
+  },
+  {
+   "id": "09_the_two_daughters",
+   "title": "THE TWO DAUGHTERS",
+   "t0": 1327.01,
+   "paras": [
+    {
+     "t0": 1327.01,
+     "dur": 9.469,
+     "s": [
+      [
+       1327.01,
+       1332.38,
+       "Behind the burial chamber lies a small room the excavators called the Treasury."
+      ],
+      [
+       1333.16,
+       1336.479,
+       "And there, Carter found a plain wooden box."
+      ]
+     ]
+    },
+    {
+     "t0": 1337.129,
+     "dur": 6.938,
+     "s": [
+      [
+       1337.129,
+       1339.539,
+       "Inside it, two small coffins."
+      ],
+      [
+       1339.959,
+       1342.679,
+       "Inside those, two mummified babies."
+      ],
+      [
+       1343.119,
+       1344.067,
+       "Both girls."
+      ]
+     ]
+    },
+    {
+     "t0": 1344.717,
+     "dur": 3.525,
+     "s": [
+      [
+       1344.717,
+       1348.242,
+       "One was born after about five or six months of pregnancy."
+      ]
+     ]
+    },
+    {
+     "t0": 1348.892,
+     "dur": 1.949,
+     "s": [
+      [
+       1348.892,
+       1350.841,
+       "The other at or near full term."
+      ]
+     ]
+    },
+    {
+     "t0": 1351.491,
+     "dur": 6.429,
+     "s": [
+      [
+       1351.491,
+       1355.621,
+       "In 2010 the DNA confirmed what many had suspected."
+      ],
+      [
+       1356.241,
+       1357.92,
+       "Tutankhamun was their father."
+      ]
+     ]
+    },
+    {
+     "t0": 1358.57,
+     "dur": 15.441,
+     "s": [
+      [
+       1358.57,
+       1360.2,
+       "The mother is less certain."
+      ],
+      [
+       1360.86,
+       1364.48,
+       "The scientists pointed to an unnamed woman from tomb KV21."
+      ],
+      [
+       1366.7,
+       1370.64,
+       "They suggested she might be Ankhesenamun, his half-sister and wife."
+      ],
+      [
+       1371.42,
+       1374.011,
+       "But the evidence is too thin to be sure."
+      ]
+     ]
+    },
+    {
+     "t0": 1374.661,
+     "dur": 9.676,
+     "s": [
+      [
+       1374.661,
+       1378.031,
+       "If that's right, then look at what these two girls are."
+      ],
+      [
+       1378.511,
+       1381.031,
+       "Children of a half-brother and a half-sister."
+      ],
+      [
+       1381.571,
+       1384.337,
+       "Grandchildren of a brother and a sister."
+      ]
+     ]
+    },
+    {
+     "t0": 1384.987,
+     "dur": 1.238,
+     "s": [
+      [
+       1384.987,
+       1386.225,
+       "The next loop in the tree."
+      ]
+     ]
+    },
+    {
+     "t0": 1386.875,
+     "dur": 7.517,
+     "s": [
+      [
+       1386.875,
+       1387.845,
+       "Neither of them lived."
+      ],
+      [
+       1388.425,
+       1391.725,
+       "They were mummified like royalty and buried with their father."
+      ],
+      [
+       1392.485,
+       1394.392,
+       "They were the last of his line."
+      ]
+     ]
+    }
+   ],
+   "t1": 1394.392
+  },
+  {
+   "id": "10_how_did_he_die",
+   "title": "HOW DID HE DIE?",
+   "t0": 1397.392,
+   "paras": [
+    {
+     "t0": 1397.392,
+     "dur": 1.674,
+     "s": [
+      [
+       1397.392,
+       1399.066,
+       "So what killed Tutankhamun?"
+      ]
+     ]
+    },
+    {
+     "t0": 1399.716,
+     "dur": 13.611,
+     "s": [
+      [
+       1399.716,
+       1402.446,
+       "For decades the favourite answer was murder."
+      ],
+      [
+       1403.126,
+       1405.746,
+       "Do you remember the bone fragments inside the skull?"
+      ],
+      [
+       1406.446,
+       1409.606,
+       "A boy king, surrounded by ambitious old men."
+      ],
+      [
+       1410.206,
+       1411.246,
+       "A blow to the head."
+      ],
+      [
+       1411.746,
+       1413.327,
+       "It was a perfect story."
+      ]
+     ]
+    },
+    {
+     "t0": 1413.978,
+     "dur": 16.411,
+     "s": [
+      [
+       1413.978,
+       1418.128,
+       "In 2005, the mummy was put into a CT scanner."
+      ],
+      [
+       1419.808,
+       1420.428,
+       "Seventeen hundred images."
+      ],
+      [
+       1420.328,
+       1427.948,
+       "And the verdict: the fragments came from the embalming, or from the rough work of 1925."
+      ],
+      [
+       1428.828,
+       1430.389,
+       "There was no blow to the head."
+      ]
+     ]
+    },
+    {
+     "t0": 1431.039,
+     "dur": 18.017,
+     "s": [
+      [
+       1431.039,
+       1432.849,
+       "But the scanner found something else."
+      ],
+      [
+       1433.469,
+       1436.749,
+       "A break in the left thigh bone, just above the knee."
+      ],
+      [
+       1437.389,
+       1443.949,
+       "Some of the team thought it happened shortly before he died, perhaps as an open wound that became infected."
+      ],
+      [
+       1444.749,
+       1449.056,
+       "Others think that this, too, was done in 1925."
+      ]
+     ]
+    },
+    {
+     "t0": 1449.706,
+     "dur": 7.443,
+     "s": [
+      [
+       1449.706,
+       1451.316,
+       "There were six chariots in the tomb."
+      ],
+      [
+       1452.056,
+       1454.776,
+       "Some researchers have imagined a crash at speed."
+      ],
+      [
+       1455.396,
+       1457.149,
+       "There's no proof of that either."
+      ]
+     ]
+    },
+    {
+     "t0": 1457.798,
+     "dur": 15.813,
+     "s": [
+      [
+       1457.798,
+       1460.888,
+       "The 2010 team gave their own answer."
+      ],
+      [
+       1461.588,
+       1463.928,
+       "Not one cause, but several together."
+      ],
+      [
+       1464.588,
+       1467.968,
+       "A body weakened by a crippled foot and dying bone."
+      ],
+      [
+       1468.648,
+       1470.388,
+       "A severe attack of malaria."
+      ],
+      [
+       1471.428,
+       1473.611,
+       "And perhaps that broken leg."
+      ]
+     ]
+    },
+    {
+     "t0": 1474.261,
+     "dur": 4.442,
+     "s": [
+      [
+       1474.261,
+       1476.391,
+       "Others have suggested sickle-cell disease."
+      ],
+      [
+       1476.911,
+       1478.703,
+       "That's never been proven either."
+      ]
+     ]
+    },
+    {
+     "t0": 1479.354,
+     "dur": 10.11,
+     "s": [
+      [
+       1479.354,
+       1481.204,
+       "What we can say is this."
+      ],
+      [
+       1481.744,
+       1486.684,
+       "Tutankhamun died at about nineteen, around 1323 BC."
+      ],
+      [
+       1487.204,
+       1489.464,
+       "And he left no living child."
+      ]
+     ]
+    },
+    {
+     "t0": 1490.113,
+     "dur": 2.252,
+     "s": [
+      [
+       1490.113,
+       1492.365,
+       "For one person, that was a catastrophe."
+      ]
+     ]
+    }
+   ],
+   "t1": 1492.365
+  },
+  {
+   "id": "11_a_funeral_in_a_hurry",
+   "title": "A FUNERAL IN A HURRY",
+   "t0": 1495.365,
+   "paras": [
+    {
+     "t0": 1495.365,
+     "dur": 3.158,
+     "s": [
+      [
+       1495.365,
+       1497.035,
+       "Now look at the tomb itself again."
+      ],
+      [
+       1497.415,
+       1498.523,
+       "With fresh eyes."
+      ]
+     ]
+    },
+    {
+     "t0": 1499.173,
+     "dur": 24.137,
+     "s": [
+      [
+       1499.173,
+       1501.923,
+       "For the most famous king of Egypt, it's tiny."
+      ],
+      [
+       1502.643,
+       1504.003,
+       "Four small rooms."
+      ],
+      [
+       1504.703,
+       1512.483,
+       "Compare it with the great tombs further down the valley, with their long corridors, dozens of metres deep into the rock."
+      ],
+      [
+       1513.243,
+       1517.283,
+       "Many Egyptologists believe this tomb wasn't made for a king at all."
+      ],
+      [
+       1517.903,
+       1523.31,
+       "It was probably meant for a nobleman, and pressed into service when the king died young."
+      ]
+     ]
+    },
+    {
+     "t0": 1523.96,
+     "dur": 5.433,
+     "s": [
+      [
+       1523.96,
+       1525.85,
+       "And look at the walls of the burial chamber."
+      ],
+      [
+       1526.43,
+       1529.393,
+       "They are covered in small dark brown spots."
+      ]
+     ]
+    },
+    {
+     "t0": 1530.043,
+     "dur": 22.419,
+     "s": [
+      [
+       1530.043,
+       1532.953,
+       "For decades, conservators feared they were spreading."
+      ],
+      [
+       1533.793,
+       1540.753,
+       "Then, in a study finished in 2019, the Getty Conservation Institute examined them."
+      ],
+      [
+       1541.313,
+       1543.653,
+       "The spots are the remains of microbes."
+      ],
+      [
+       1544.413,
+       1548.313,
+       "They grew because the paint was still wet when the tomb was sealed."
+      ],
+      [
+       1549.013,
+       1552.462,
+       "Today they are dead, and they've stopped spreading."
+      ]
+     ]
+    },
+    {
+     "t0": 1553.112,
+     "dur": 3.33,
+     "s": [
+      [
+       1553.112,
+       1554.202,
+       "The paint was still wet."
+      ],
+      [
+       1554.782,
+       1556.442,
+       "The tomb was closed in a hurry."
+      ]
+     ]
+    },
+    {
+     "t0": 1557.093,
+     "dur": 24.21,
+     "s": [
+      [
+       1557.093,
+       1557.803,
+       "And there's more."
+      ],
+      [
+       1558.323,
+       1575.883,
+       "The tiny golden coffins that held the king's internal organs bear traces of an older name underneath his: the name of a ruler called Neferneferuaten, probably one of the short-lived rulers who came between Akhenaten and Tutankhamun."
+      ],
+      [
+       1576.723,
+       1581.303,
+       "Some of the other treasures were reworked from that ruler's burial goods as well."
+      ]
+     ]
+    },
+    {
+     "t0": 1581.952,
+     "dur": 10.824,
+     "s": [
+      [
+       1581.952,
+       1590.642,
+       "Some Egyptologists even believe the gold mask itself was first made for someone else, and that the face was changed for Tutankhamun."
+      ],
+      [
+       1591.222,
+       1592.776,
+       "That is debated."
+      ]
+     ]
+    },
+    {
+     "t0": 1593.426,
+     "dur": 6.741,
+     "s": [
+      [
+       1593.426,
+       1595.696,
+       "A tomb borrowed from someone else."
+      ],
+      [
+       1596.276,
+       1597.876,
+       "Treasures taken from someone else."
+      ],
+      [
+       1598.436,
+       1600.167,
+       "Paint not yet dry."
+      ]
+     ]
+    },
+    {
+     "t0": 1600.817,
+     "dur": 2.571,
+     "s": [
+      [
+       1600.817,
+       1603.388,
+       "Somebody wanted this king in the ground quickly."
+      ]
+     ]
+    }
+   ],
+   "t1": 1603.388
+  },
+  {
+   "id": "12_the_widow_s_letter",
+   "title": "THE WIDOW'S LETTER",
+   "t0": 1606.388,
+   "paras": [
+    {
+     "t0": 1606.388,
+     "dur": 16.297,
+     "s": [
+      [
+       1606.388,
+       1613.198,
+       "Far to the north, in what is now Turkey, lies the empire of the Hittites, Egypt's great rival."
+      ],
+      [
+       1614.098,
+       1618.238,
+       "Its king, Suppiluliuma, receives a letter from Egypt."
+      ],
+      [
+       1618.878,
+       1622.685,
+       "We know the story from Hittite records written by his son."
+      ]
+     ]
+    },
+    {
+     "t0": 1623.335,
+     "dur": 3.221,
+     "s": [
+      [
+       1623.335,
+       1625.285,
+       "The letter comes from the queen of Egypt."
+      ],
+      [
+       1625.805,
+       1626.556,
+       "And it says:"
+      ]
+     ]
+    },
+    {
+     "t0": 1627.205,
+     "dur": 15.936,
+     "s": [
+      [
+       1627.205,
+       1628.735,
+       "\"My husband has died."
+      ],
+      [
+       1629.315,
+       1630.795,
+       "A son I have not."
+      ],
+      [
+       1631.495,
+       1634.235,
+       "But to you, they say, the sons are many."
+      ],
+      [
+       1634.935,
+       1638.635,
+       "If you would give me one son of yours, he would become my husband."
+      ],
+      [
+       1639.395,
+       1643.141,
+       "Never shall I pick out a servant of mine and make him my husband.\""
+      ]
+     ]
+    },
+    {
+     "t0": 1643.792,
+     "dur": 3.881,
+     "s": [
+      [
+       1643.792,
+       1647.673,
+       "The queen of Egypt is asking her country's greatest enemy for a husband."
+      ]
+     ]
+    },
+    {
+     "t0": 1648.323,
+     "dur": 15.093,
+     "s": [
+      [
+       1648.323,
+       1650.273,
+       "The Hittite king can't believe it."
+      ],
+      [
+       1650.693,
+       1653.193,
+       "Nothing like this has ever happened, he says."
+      ],
+      [
+       1653.753,
+       1656.113,
+       "He sends an envoy to Egypt to check."
+      ],
+      [
+       1657.013,
+       1663.416,
+       "The queen writes again, offended: if she had a son, would she humiliate herself like this?"
+      ]
+     ]
+    },
+    {
+     "t0": 1664.066,
+     "dur": 2.658,
+     "s": [
+      [
+       1664.066,
+       1665.096,
+       "So he sends a son."
+      ],
+      [
+       1665.836,
+       1666.724,
+       "Prince Zannanza."
+      ]
+     ]
+    },
+    {
+     "t0": 1667.375,
+     "dur": 7.991,
+     "s": [
+      [
+       1667.375,
+       1668.885,
+       "The prince never arrives."
+      ],
+      [
+       1669.365,
+       1670.965,
+       "He dies on the way."
+      ],
+      [
+       1671.645,
+       1675.366,
+       "The Hittites accuse the Egyptians of murder, and war follows."
+      ]
+     ]
+    },
+    {
+     "t0": 1676.016,
+     "dur": 12.144,
+     "s": [
+      [
+       1676.016,
+       1676.766,
+       "Who was the queen?"
+      ],
+      [
+       1677.446,
+       1681.806,
+       "Many historians think it was Ankhesenamun, Tutankhamun's widow."
+      ],
+      [
+       1682.606,
+       1685.726,
+       "Others think it was Nefertiti, or one of her daughters."
+      ],
+      [
+       1686.286,
+       1688.16,
+       "The letter never names her."
+      ]
+     ]
+    },
+    {
+     "t0": 1688.809,
+     "dur": 13.614,
+     "s": [
+      [
+       1688.809,
+       1694.039,
+       "What we do know is who took the throne: Ay, an old official of the court."
+      ],
+      [
+       1694.759,
+       1702.423,
+       "A ring, seen once in Cairo in the 1930s and since lost, carried his name beside Ankhesenamun's."
+      ]
+     ]
+    },
+    {
+     "t0": 1703.073,
+     "dur": 6.018,
+     "s": [
+      [
+       1703.073,
+       1704.543,
+       "After that, she disappears."
+      ],
+      [
+       1705.183,
+       1706.583,
+       "No tomb that we know of."
+      ],
+      [
+       1706.943,
+       1707.923,
+       "No later mention."
+      ],
+      [
+       1708.543,
+       1709.091,
+       "Nothing."
+      ]
+     ]
+    }
+   ],
+   "t1": 1709.091
+  },
+  {
+   "id": "13_erased",
+   "title": "ERASED",
+   "t0": 1712.091,
+   "paras": [
+    {
+     "t0": 1712.091,
+     "dur": 12.379,
+     "s": [
+      [
+       1712.091,
+       1719.081,
+       "A few decades later, in the temple of Seti the First at Abydos, a list of kings is carved in stone."
+      ],
+      [
+       1720.061,
+       1724.47,
+       "Seventy-six names, from the first king of Egypt down to Seti himself."
+      ]
+     ]
+    },
+    {
+     "t0": 1725.121,
+     "dur": 3.904,
+     "s": [
+      [
+       1725.121,
+       1725.891,
+       "Look at the end."
+      ],
+      [
+       1726.231,
+       1729.025,
+       "After Amenhotep the Third comes Horemheb."
+      ]
+     ]
+    },
+    {
+     "t0": 1729.675,
+     "dur": 10.816,
+     "s": [
+      [
+       1729.675,
+       1731.405,
+       "Akhenaten is missing."
+      ],
+      [
+       1732.045,
+       1733.705,
+       "Tutankhamun is missing."
+      ],
+      [
+       1734.465,
+       1735.625,
+       "Ay is missing."
+      ],
+      [
+       1736.225,
+       1740.491,
+       "A whole generation of the family has been cut out of history."
+      ]
+     ]
+    },
+    {
+     "t0": 1741.14,
+     "dur": 7.487,
+     "s": [
+      [
+       1741.14,
+       1743.87,
+       "Do you remember Hatshepsut's smashed statues?"
+      ],
+      [
+       1744.65,
+       1746.21,
+       "This family had done it before."
+      ],
+      [
+       1746.85,
+       1748.627,
+       "Now it was done to them."
+      ]
+     ]
+    },
+    {
+     "t0": 1749.277,
+     "dur": 12.0,
+     "s": [
+      [
+       1749.277,
+       1753.327,
+       "That's why the coffin in tomb fifty-five had its face torn off."
+      ],
+      [
+       1753.727,
+       1761.277,
+       "That's why Tutankhamun's little tomb was forgotten, buried under the rubble of later builders, until 1922."
+      ]
+     ]
+    },
+    {
+     "t0": 1761.927,
+     "dur": 6.354,
+     "s": [
+      [
+       1761.927,
+       1768.281,
+       "The family that married itself to keep its blood pure was wiped from the record by the men who came after it."
+      ]
+     ]
+    }
+   ],
+   "t1": 1768.281
+  },
+  {
+   "id": "14_what_if_the_dna_is_wro",
+   "title": "WHAT IF THE DNA IS WRONG?",
+   "t0": 1771.281,
+   "paras": [
+    {
+     "t0": 1771.281,
+     "dur": 7.773,
+     "s": [
+      [
+       1771.281,
+       1774.051,
+       "Before we finish, there's something you should know."
+      ],
+      [
+       1774.551,
+       1779.054,
+       "Not every scientist accepts the 2010 results."
+      ]
+     ]
+    },
+    {
+     "t0": 1779.704,
+     "dur": 11.991,
+     "s": [
+      [
+       1779.704,
+       1791.695,
+       "Some argue that DNA from bodies more than three thousand years old, soaked in resin and handled for a century, is too damaged and too contaminated for answers this precise."
+      ]
+     ]
+    },
+    {
+     "t0": 1792.345,
+     "dur": 14.628,
+     "s": [
+      [
+       1792.345,
+       1796.315,
+       "And the French Egyptologist Marc Gabolde has another idea."
+      ],
+      [
+       1797.255,
+       1806.973,
+       "If a family marries cousins for several generations in a row, two cousins can end up with DNA that looks almost like a brother's and a sister's."
+      ]
+     ]
+    },
+    {
+     "t0": 1807.622,
+     "dur": 7.343,
+     "s": [
+      [
+       1807.622,
+       1812.512,
+       "In that case, the Younger Lady wouldn't be Akhenaten's sister at all, but his cousin."
+      ],
+      [
+       1813.132,
+       1814.965,
+       "She might even be Nefertiti."
+      ]
+     ]
+    },
+    {
+     "t0": 1815.615,
+     "dur": 12.497,
+     "s": [
+      [
+       1815.615,
+       1817.465,
+       "But look at what that alternative means."
+      ],
+      [
+       1817.985,
+       1824.385,
+       "Not one brother-and-sister marriage, but generation after generation of cousins marrying cousins."
+      ],
+      [
+       1825.365,
+       1828.112,
+       "Either way, the circle was closing."
+      ]
+     ]
+    }
+   ],
+   "t1": 1828.112
+  },
+  {
+   "id": "15_why_didn_t_they_stop",
+   "title": "WHY DIDN'T THEY STOP?",
+   "t0": 1831.112,
+   "paras": [
+    {
+     "t0": 1831.112,
+     "dur": 9.227,
+     "s": [
+      [
+       1831.112,
+       1833.182,
+       "That leaves the second question from the beginning."
+      ],
+      [
+       1833.942,
+       1836.062,
+       "The family could see the dead children."
+      ],
+      [
+       1836.662,
+       1838.282,
+       "The sons who didn't survive."
+      ],
+      [
+       1839.002,
+       1840.339,
+       "Why did nobody stop?"
+      ]
+     ]
+    },
+    {
+     "t0": 1840.989,
+     "dur": 1.103,
+     "s": [
+      [
+       1840.989,
+       1841.619,
+       "Were they stupid?"
+      ],
+      [
+       1841.719,
+       1842.092,
+       "No."
+      ]
+     ]
+    },
+    {
+     "t0": 1842.742,
+     "dur": 17.901,
+     "s": [
+      [
+       1842.742,
+       1846.352,
+       "No one in the ancient world knew how inheritance works."
+      ],
+      [
+       1846.812,
+       1850.352,
+       "When a royal baby died, it was the will of the gods."
+      ],
+      [
+       1850.682,
+       1855.472,
+       "And babies died everywhere: in palaces and in villages alike."
+      ],
+      [
+       1856.372,
+       1858.652,
+       "A dead prince didn't look like a pattern."
+      ],
+      [
+       1859.192,
+       1860.643,
+       "He looked like bad luck."
+      ]
+     ]
+    },
+    {
+     "t0": 1861.293,
+     "dur": 8.441,
+     "s": [
+      [
+       1861.293,
+       1864.943,
+       "And a king who was a god could not simply marry anyone."
+      ],
+      [
+       1865.803,
+       1869.734,
+       "Marrying his sister was what the gods themselves had done."
+      ]
+     ]
+    },
+    {
+     "t0": 1870.384,
+     "dur": 19.327,
+     "s": [
+      [
+       1870.384,
+       1872.014,
+       "And it didn't stop with them."
+      ],
+      [
+       1872.774,
+       1877.834,
+       "A thousand years later, Egypt was ruled by a Greek family, the Ptolemies."
+      ],
+      [
+       1878.494,
+       1879.994,
+       "And they copied the custom."
+      ],
+      [
+       1881.074,
+       1884.314,
+       "Ptolemy the Second married his full sister Arsinoe."
+      ],
+      [
+       1885.034,
+       1889.711,
+       "The couple took the title Philadelphoi, \"the sibling-lovers\"."
+      ]
+     ]
+    },
+    {
+     "t0": 1890.361,
+     "dur": 5.068,
+     "s": [
+      [
+       1890.361,
+       1895.429,
+       "The last of that family, Cleopatra, was married in turn to two of her younger brothers."
+      ]
+     ]
+    },
+    {
+     "t0": 1896.079,
+     "dur": 15.252,
+     "s": [
+      [
+       1896.079,
+       1900.409,
+       "And under Roman rule, the custom spread to ordinary families."
+      ],
+      [
+       1901.849,
+       1911.331,
+       "In census returns from Roman Egypt, by some counts, around one marriage in six recorded in certain towns was between a brother and a sister."
+      ]
+     ]
+    },
+    {
+     "t0": 1911.981,
+     "dur": 5.053,
+     "s": [
+      [
+       1911.981,
+       1917.034,
+       "What started as a privilege of the gods became normal life for some families."
+      ]
+     ]
+    }
+   ],
+   "t1": 1917.034
+  },
+  {
+   "id": "16_close",
+   "title": "CLOSE",
+   "t0": 1920.034,
+   "paras": [
+    {
+     "t0": 1920.034,
+     "dur": 1.754,
+     "s": [
+      [
+       1920.034,
+       1921.788,
+       "Look at this face one last time."
+      ]
+     ]
+    },
+    {
+     "t0": 1922.438,
+     "dur": 4.948,
+     "s": [
+      [
+       1922.438,
+       1924.388,
+       "It was made to show a perfect god."
+      ],
+      [
+       1924.948,
+       1925.228,
+       "Young."
+      ],
+      [
+       1925.648,
+       1926.168,
+       "Strong."
+      ],
+      [
+       1926.588,
+       1927.386,
+       "Eternal."
+      ]
+     ]
+    },
+    {
+     "t0": 1928.036,
+     "dur": 11.026,
+     "s": [
+      [
+       1928.036,
+       1929.886,
+       "The truth lies under it."
+      ],
+      [
+       1930.306,
+       1932.186,
+       "A boy who leaned on a stick."
+      ],
+      [
+       1932.866,
+       1935.706,
+       "A family that married itself to keep its power."
+      ],
+      [
+       1936.546,
+       1939.062,
+       "Two daughters who never took a breath."
+      ]
+     ]
+    },
+    {
+     "t0": 1939.712,
+     "dur": 8.833,
+     "s": [
+      [
+       1939.712,
+       1944.142,
+       "The dynasty that worked hardest to keep its blood pure ended with him."
+      ],
+      [
+       1945.022,
+       1948.545,
+       "The men who came after cut his name out of history."
+      ]
+     ]
+    },
+    {
+     "t0": 1949.195,
+     "dur": 5.582,
+     "s": [
+      [
+       1949.195,
+       1954.777,
+       "And three thousand years later, he became the most famous pharaoh who ever lived."
+      ]
+     ]
+    },
+    {
+     "t0": 1955.427,
+     "dur": 8.944,
+     "s": [
+      [
+       1955.427,
+       1961.997,
+       "Another king of the ancient world died young, at the height of his power, and his death is still a mystery."
+      ],
+      [
+       1962.737,
+       1964.371,
+       "You'll find his story here."
+      ]
+     ]
+    }
+   ],
+   "t1": 1964.372
+  }
+ ]
+}

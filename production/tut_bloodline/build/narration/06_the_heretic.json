@@ -1,0 +1,289 @@
+{
+ "id": "06_the_heretic",
+ "title": "THE HERETIC",
+ "paras": [
+  {
+   "wav": "build/narration/06_the_heretic/00.wav",
+   "dur": 7.963,
+   "sentences": [
+    {
+     "text": "Tiye's son becomes king as Amenhotep the Fourth.",
+     "start": 0,
+     "end": 2.81
+    },
+    {
+     "text": "A few years later he changes his name to Akhenaten.",
+     "start": 4.09,
+     "end": 7.963
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/01.wav",
+   "dur": 1.607,
+   "sentences": [
+    {
+     "text": "And he tears his country apart.",
+     "start": 0,
+     "end": 1.607
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/02.wav",
+   "dur": 16.191,
+   "sentences": [
+    {
+     "text": "For two thousand years, Egypt has worshipped hundreds of gods.",
+     "start": 0,
+     "end": 4.13
+    },
+    {
+     "text": "Akhenaten pushes them aside for one: the Aten, the disc of the sun.",
+     "start": 5.01,
+     "end": 9.83
+    },
+    {
+     "text": "The temples of Amun are closed.",
+     "start": 10.65,
+     "end": 12.35
+    },
+    {
+     "text": "The god's name is chiselled off monuments up and down the country.",
+     "start": 12.91,
+     "end": 16.191
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/03.wav",
+   "dur": 17.737,
+   "sentences": [
+    {
+     "text": "And then he leaves.",
+     "start": 0,
+     "end": 0.91
+    },
+    {
+     "text": "Around two hundred and eighty kilometres north, as the crow flies, he builds a brand-new capital in the empty desert.",
+     "start": 1.83,
+     "end": 9.79
+    },
+    {
+     "text": "Akhetaten, \"Horizon of the Aten\".",
+     "start": 11.97,
+     "end": 13.67
+    },
+    {
+     "text": "Today we call the place Amarna.",
+     "start": 14.89,
+     "end": 17.737
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/04.wav",
+   "dur": 5.357,
+   "sentences": [
+    {
+     "text": "Palaces, temples open to the sky, whole districts.",
+     "start": 0,
+     "end": 3.49
+    },
+    {
+     "text": "Built in just a few years.",
+     "start": 3.91,
+     "end": 5.357
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/05.wav",
+   "dur": 13.042,
+   "sentences": [
+    {
+     "text": "And he has himself shown like no pharaoh before him.",
+     "start": 0,
+     "end": 3.35
+    },
+    {
+     "text": "Look at these statues.",
+     "start": 3.97,
+     "end": 4.99
+    },
+    {
+     "text": "A long, drooping face.",
+     "start": 5.59,
+     "end": 7.03
+    },
+    {
+     "text": "A narrow chest.",
+     "start": 7.49,
+     "end": 8.47
+    },
+    {
+     "text": "A swollen belly.",
+     "start": 9.01,
+     "end": 10.05
+    },
+    {
+     "text": "Wide hips, almost like a woman's.",
+     "start": 10.51,
+     "end": 13.042
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/06.wav",
+   "dur": 15.945,
+   "sentences": [
+    {
+     "text": "For a hundred years, doctors looked at these statues and made diagnoses.",
+     "start": 0,
+     "end": 4.75
+    },
+    {
+     "text": "Marfan syndrome.",
+     "start": 5.67,
+     "end": 6.49
+    },
+    {
+     "text": "A hormone disorder.",
+     "start": 7.07,
+     "end": 8.29
+    },
+    {
+     "text": "Some inherited deformity.",
+     "start": 8.99,
+     "end": 10.79
+    },
+    {
+     "text": "Proof, they said, of what generations of inbreeding had done to the family.",
+     "start": 11.41,
+     "end": 15.945
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/07.wav",
+   "dur": 11.635,
+   "sentences": [
+    {
+     "text": "In 2010, scientists checked.",
+     "start": 0,
+     "end": 2.73
+    },
+    {
+     "text": "They found no sign of any of those diseases.",
+     "start": 3.35,
+     "end": 6.17
+    },
+    {
+     "text": "Not in the body they believe is Akhenaten's.",
+     "start": 6.83,
+     "end": 9.87
+    },
+    {
+     "text": "And not in his son's.",
+     "start": 10.19,
+     "end": 11.635
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/08.wav",
+   "dur": 8.725,
+   "sentences": [
+    {
+     "text": "The strange body was a style.",
+     "start": 0,
+     "end": 1.73
+    },
+    {
+     "text": "A message: a king who was neither man nor woman, but something closer to his god.",
+     "start": 2.29,
+     "end": 8.725
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/09.wav",
+   "dur": 10.653,
+   "sentences": [
+    {
+     "text": "Akhenaten wanted a whole country to worship one sun.",
+     "start": 0,
+     "end": 2.11
+    },
+    {
+     "text": "I'm asking for a lot less.",
+     "start": 3.49,
+     "end": 4.95
+    },
+    {
+     "text": "If you're enjoying this, one like is enough.",
+     "start": 5.61,
+     "end": 8.15
+    },
+    {
+     "text": "No temples need to be closed.",
+     "start": 8.69,
+     "end": 10.653
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/10.wav",
+   "dur": 8.106,
+   "sentences": [
+    {
+     "text": "His Great Royal Wife is Nefertiti.",
+     "start": 0,
+     "end": 2.17
+    },
+    {
+     "text": "Probably the most famous queen of the ancient world.",
+     "start": 2.77,
+     "end": 5.39
+    },
+    {
+     "text": "Together they have six daughters.",
+     "start": 6.03,
+     "end": 8.106
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/11.wav",
+   "dur": 1.91,
+   "sentences": [
+    {
+     "text": "Six daughters.",
+     "start": 0,
+     "end": 0.69
+    },
+    {
+     "text": "And no son.",
+     "start": 0.59,
+     "end": 1.91
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/06_the_heretic/12.wav",
+   "dur": 3.535,
+   "sentences": [
+    {
+     "text": "None of those six girls is Tutankhamun's mother.",
+     "start": 0,
+     "end": 2.23
+    },
+    {
+     "text": "So who was?",
+     "start": 2.67,
+     "end": 3.535
+    }
+   ]
+  }
+ ]
+}

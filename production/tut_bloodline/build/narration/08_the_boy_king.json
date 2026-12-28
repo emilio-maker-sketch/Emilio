@@ -1,0 +1,359 @@
+{
+ "id": "08_the_boy_king",
+ "title": "THE BOY KING",
+ "paras": [
+  {
+   "wav": "build/narration/08_the_boy_king/00.wav",
+   "dur": 9.14,
+   "sentences": [
+    {
+     "text": "The boy is born around 1342 BC, probably at Amarna.",
+     "start": 0,
+     "end": 4.17
+    },
+    {
+     "text": "His name is Tutankhaten, \"the living image of the Aten\".",
+     "start": 5.07,
+     "end": 9.14
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/01.wav",
+   "dur": 21.246,
+   "sentences": [
+    {
+     "text": "When he is about eight or nine, he becomes king.",
+     "start": 0,
+     "end": 2.57
+    },
+    {
+     "text": "And the men around him undo everything his father did.",
+     "start": 3.31,
+     "end": 6.21
+    },
+    {
+     "text": "The old gods come back.",
+     "start": 6.93,
+     "end": 8.77
+    },
+    {
+     "text": "The city in the desert is abandoned.",
+     "start": 9.47,
+     "end": 11.69
+    },
+    {
+     "text": "The boy changes his name.",
+     "start": 12.59,
+     "end": 14.59
+    },
+    {
+     "text": "Tutankhaten becomes Tutankhamun, \"the living image of Amun\".",
+     "start": 15.59,
+     "end": 21.246
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/02.wav",
+   "dur": 9.157,
+   "sentences": [
+    {
+     "text": "He also gets a wife.",
+     "start": 0,
+     "end": 1.21
+    },
+    {
+     "text": "Ankhesenpaaten, soon renamed Ankhesenamun.",
+     "start": 3.31,
+     "end": 4.17
+    },
+    {
+     "text": "The third daughter of Akhenaten and Nefertiti.",
+     "start": 6.03,
+     "end": 9.157
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/03.wav",
+   "dur": 7.845,
+   "sentences": [
+    {
+     "text": "So the new queen is his half-sister.",
+     "start": 0,
+     "end": 2.37
+    },
+    {
+     "text": "Same father, different mother.",
+     "start": 2.91,
+     "end": 5.01
+    },
+    {
+     "text": "Another loop in the family tree.",
+     "start": 5.87,
+     "end": 7.845
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/04.wav",
+   "dur": 10.165,
+   "sentences": [
+    {
+     "text": "On the back of his golden throne they're shown together.",
+     "start": 0,
+     "end": 2.95
+    },
+    {
+     "text": "She is rubbing ointment onto his shoulder.",
+     "start": 3.57,
+     "end": 6.01
+    },
+    {
+     "text": "It's one of the tenderest pictures in all of Egyptian art.",
+     "start": 6.67,
+     "end": 10.165
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/05.wav",
+   "dur": 2.226,
+   "sentences": [
+    {
+     "text": "Now forget the art.",
+     "start": 0,
+     "end": 0.95
+    },
+    {
+     "text": "Look at the body.",
+     "start": 1.45,
+     "end": 2.226
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/06.wav",
+   "dur": 2.418,
+   "sentences": [
+    {
+     "text": "His left foot is a clubfoot, turned inward.",
+     "start": 0,
+     "end": 2.418
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/07.wav",
+   "dur": 16.071,
+   "sentences": [
+    {
+     "text": "In the same foot, two of the long bones are dying.",
+     "start": 0,
+     "end": 3.29
+    },
+    {
+     "text": "Their blood supply has failed and the bone is breaking down.",
+     "start": 3.83,
+     "end": 7.95
+    },
+    {
+     "text": "Doctors call it K\u00f6hler disease.",
+     "start": 8.99,
+     "end": 10.87
+    },
+    {
+     "text": "It is painful.",
+     "start": 11.55,
+     "end": 12.41
+    },
+    {
+     "text": "Every step on that foot would have hurt.",
+     "start": 13.17,
+     "end": 16.071
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/08.wav",
+   "dur": 20.942,
+   "sentences": [
+    {
+     "text": "And now the walking sticks make sense.",
+     "start": 0,
+     "end": 2.77
+    },
+    {
+     "text": "About a hundred and thirty were buried with him.",
+     "start": 3.39,
+     "end": 6.07
+    },
+    {
+     "text": "Plain ones.",
+     "start": 6.43,
+     "end": 7.31
+    },
+    {
+     "text": "Gilded ones.",
+     "start": 7.93,
+     "end": 8.95
+    },
+    {
+     "text": "One with bound enemies carved into the curved handle, so that every time the king leaned on it, he pressed his enemies into the ground.",
+     "start": 9.11,
+     "end": 18.25
+    },
+    {
+     "text": "And some of them show wear.",
+     "start": 18.71,
+     "end": 20.942
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/09.wav",
+   "dur": 2.952,
+   "sentences": [
+    {
+     "text": "These weren't just symbols of power.",
+     "start": 0,
+     "end": 1.57
+    },
+    {
+     "text": "He used them.",
+     "start": 2.03,
+     "end": 2.952
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/10.wav",
+   "dur": 4.32,
+   "sentences": [
+    {
+     "text": "In some scenes, Tutankhamun hunts with his bow.",
+     "start": 0,
+     "end": 2.93
+    },
+    {
+     "text": "Sitting down.",
+     "start": 3.41,
+     "end": 4.32
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/11.wav",
+   "dur": 11.443,
+   "sentences": [
+    {
+     "text": "And there's more.",
+     "start": 0,
+     "end": 0.71
+    },
+    {
+     "text": "In his body, the scientists found the DNA of Plasmodium falciparum.",
+     "start": 1.27,
+     "end": 6.13
+    },
+    {
+     "text": "The parasite of malaria tropica, the most dangerous form of malaria.",
+     "start": 6.59,
+     "end": 11.443
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/12.wav",
+   "dur": 2.247,
+   "sentences": [
+    {
+     "text": "Do you remember Lord Carnarvon's mosquito?",
+     "start": 0,
+     "end": 2.247
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/13.wav",
+   "dur": 8.691,
+   "sentences": [
+    {
+     "text": "Mosquitoes.",
+     "start": 0,
+     "end": 0.87
+    },
+    {
+     "text": "The insect that brought down the man who opened the tomb had, three thousand years earlier, already got to the king.",
+     "start": 1.39,
+     "end": 8.691
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/14.wav",
+   "dur": 13.073,
+   "sentences": [
+    {
+     "text": "He wasn't the only one.",
+     "start": 0,
+     "end": 1.27
+    },
+    {
+     "text": "The same parasite was found in three other mummies of the family, including Tiye's parents.",
+     "start": 1.75,
+     "end": 7.79
+    },
+    {
+     "text": "Malaria was a disease of the Nile, not of the bloodline.",
+     "start": 8.77,
+     "end": 13.073
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/15.wav",
+   "dur": 4.363,
+   "sentences": [
+    {
+     "text": "But in a body already struggling, it was one more weight to carry.",
+     "start": 0,
+     "end": 4.363
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/16.wav",
+   "dur": 2.446,
+   "sentences": [
+    {
+     "text": "So how much of this came from the family tree?",
+     "start": 0,
+     "end": 2.446
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_the_boy_king/17.wav",
+   "dur": 13.969,
+   "sentences": [
+    {
+     "text": "The honest answer: no one can say for certain.",
+     "start": 0,
+     "end": 3.35
+    },
+    {
+     "text": "A clubfoot can have many causes.",
+     "start": 4.03,
+     "end": 5.79
+    },
+    {
+     "text": "But a body that cannot heal, from a family that had closed itself off, is exactly what a geneticist would expect.",
+     "start": 6.43,
+     "end": 13.969
+    }
+   ]
+  }
+ ]
+}

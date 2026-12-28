@@ -1,0 +1,614 @@
+{
+ "hat_seated": {
+  "oid": 544450,
+  "title": "Seated Statue of Hatshepsut",
+  "date": "ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1929",
+  "page": "https://www.metmuseum.org/art/collection/search/544450",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hat_sphinx": {
+  "oid": 544442,
+  "title": "Sphinx of Hatshepsut",
+  "date": "ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1931",
+  "page": "https://www.metmuseum.org/art/collection/search/544442",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hat_sphinx2": {
+  "oid": 547751,
+  "title": "Sphinx of Hatshepsut",
+  "date": "ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1931",
+  "page": "https://www.metmuseum.org/art/collection/search/547751",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hat_sphinx_head": {
+  "oid": 549029,
+  "title": "Head and Shoulders of a Sphinx of Hatshepsut",
+  "date": "ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1931",
+  "page": "https://www.metmuseum.org/art/collection/search/549029",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hat_kneel": {
+  "oid": 544447,
+  "title": "Large Kneeling Statue of Hatshepsut",
+  "date": "ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1930",
+  "page": "https://www.metmuseum.org/art/collection/search/544447",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hat_large_seated": {
+  "oid": 548519,
+  "title": "Large Seated Statue of Hatshepsut",
+  "date": "ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1927",
+  "page": "https://www.metmuseum.org/art/collection/search/548519",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hat_osiride": {
+  "oid": 549032,
+  "title": "Head of an Osiride Statue of Hatshepsut",
+  "date": "ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1931",
+  "page": "https://www.metmuseum.org/art/collection/search/549032",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hat_osiride_red": {
+  "oid": 549030,
+  "title": "Head of an Osiride Statue of Hatshepsut",
+  "date": "ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1931",
+  "page": "https://www.metmuseum.org/art/collection/search/549030",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hat_osiride2": {
+  "oid": 547678,
+  "title": "Head from an Osiride Statue",
+  "date": "ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1931",
+  "page": "https://www.metmuseum.org/art/collection/search/547678",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hat_devotional": {
+  "oid": 544446,
+  "title": "Hatshepsut in a Devotional Attitude",
+  "date": "ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1928",
+  "page": "https://www.metmuseum.org/art/collection/search/544446",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "thut1_mother": {
+  "oid": 544561,
+  "title": "Thutmose I and His Mother Seniseneb",
+  "date": "1925; original ca. 1473\u20131458 BCE",
+  "credit": "Rogers Fund, 1930",
+  "page": "https://www.metmuseum.org/art/collection/search/544561",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "thut3_sphinx": {
+  "oid": 544475,
+  "title": "Sphinx of Thutmose III",
+  "date": "ca. 1479\u20131425 BCE",
+  "credit": "Rogers Fund, 1908",
+  "page": "https://www.metmuseum.org/art/collection/search/544475",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "thut3_relief": {
+  "oid": 544455,
+  "title": "Relief of Thutmose III",
+  "date": "ca. 1479\u20131425 BCE",
+  "credit": "Purchase, Edward S. Harkness Gift, 1926",
+  "page": "https://www.metmuseum.org/art/collection/search/544455",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "thut1_scarab": {
+  "oid": 553942,
+  "title": "Scarab Inscribed for Thutmose I",
+  "date": "ca. 1504\u20131491 BCE",
+  "credit": "Gift of J. Pierpont Morgan, 1905",
+  "page": "https://www.metmuseum.org/art/collection/search/553942",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "ahmose_nef_jar": {
+  "oid": 554479,
+  "title": "Jar of Ahmose-Nefertari",
+  "date": "ca. 1525\u20131504 BCE",
+  "credit": "Gift of the Earl of Carnarvon, 1921",
+  "page": "https://www.metmuseum.org/art/collection/search/554479",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "ahmose_nef_cowroid": {
+  "oid": 544819,
+  "title": "Cowroid Naming Queen Ahmose Nefertari",
+  "date": "ca. 1550\u20131525 BCE",
+  "credit": "Gift of Helen Miller Gould, 1910",
+  "page": "https://www.metmuseum.org/art/collection/search/544819",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "amen1_relief": {
+  "oid": 587532,
+  "title": "Relief with the Head of Amenhotep I",
+  "date": "ca. 1525\u20131504 BCE",
+  "credit": "Rogers Fund, 1945",
+  "page": "https://www.metmuseum.org/art/collection/search/587532",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "amen1_deified": {
+  "oid": 557814,
+  "title": "Statue of Deified Amenhotep I",
+  "date": "1922; original ca. 1290\u20131224 BCE",
+  "credit": "Rogers Fund, 1930",
+  "page": "https://www.metmuseum.org/art/collection/search/557814",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "amen3_shabti": {
+  "oid": 544492,
+  "title": "Shabti of Amenhotep III",
+  "date": "ca. 1386\u20131347 BCE",
+  "credit": "Rogers Fund, 1915",
+  "page": "https://www.metmuseum.org/art/collection/search/544492",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "tiye_face": {
+  "oid": 544693,
+  "title": "Face from a Composite Statue, probably Queen Tiye",
+  "date": "ca. 1386\u20131330 BCE",
+  "credit": "Rogers Fund, 1911",
+  "page": "https://www.metmuseum.org/art/collection/search/544693",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "tiye_marriage_scarab": {
+  "oid": 548625,
+  "title": "Scarab Commemorating the King's Marriage to Queen Tiye",
+  "date": "ca. 1386\u20131347 BCE",
+  "credit": "Gift of Helen Miller Gould, 1910",
+  "page": "https://www.metmuseum.org/art/collection/search/548625",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "tiye_scarab": {
+  "oid": 553974,
+  "title": "Scarab, Queen Tiye",
+  "date": "ca. 1386\u20131347 BCE",
+  "credit": "Theodore M. Davis Collection, Bequest of Theodore M. Davis, 1915",
+  "page": "https://www.metmuseum.org/art/collection/search/553974",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "tiye_ring": {
+  "oid": 544679,
+  "title": "Finger ring, likely belonging to Queen Tiye",
+  "date": "ca. 1386\u20131330 BCE",
+  "credit": "Purchase, Edward S. Harkness Gift, 1926",
+  "page": "https://www.metmuseum.org/art/collection/search/544679",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "yuya_shabti": {
+  "oid": 544515,
+  "title": "Shabti of Yuya",
+  "date": "ca. 1386\u20131347 BCE",
+  "credit": "Theodore M. Davis Collection, Bequest of Theodore M. Davis, 1915",
+  "page": "https://www.metmuseum.org/art/collection/search/544515",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "yuya_sandals": {
+  "oid": 550184,
+  "title": "Pair of Sandals from the Tomb of Yuya and Tjuyu",
+  "date": "ca. 1386\u20131347 BCE",
+  "credit": "Gift of Theodore M. Davis, 1910",
+  "page": "https://www.metmuseum.org/art/collection/search/550184",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "yuya_jar": {
+  "oid": 549545,
+  "title": "Sealed Jar from the Tomb of Yuya and Tjuyu",
+  "date": "ca. 1386\u20131347 BCE",
+  "credit": "Gift of Theodore M. Davis, 1911",
+  "page": "https://www.metmuseum.org/art/collection/search/549545",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "akh_head": {
+  "oid": 544528,
+  "title": "Head of Akhenaten",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Gift of Edward S. Harkness, 1921",
+  "page": "https://www.metmuseum.org/art/collection/search/544528",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "akh_shabti": {
+  "oid": 549501,
+  "title": "Shabti of Akhenaten",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Purchase, Fletcher Fund and The Guide Foundation Inc. Gift, 1966",
+  "page": "https://www.metmuseum.org/art/collection/search/549501",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "akh_duck": {
+  "oid": 544056,
+  "title": "Akhenaten Sacrificing a Duck",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Gift of Norbert Schimmel, 1985",
+  "page": "https://www.metmuseum.org/art/collection/search/544056",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "akh_figure": {
+  "oid": 544686,
+  "title": "Funerary Figure of Akhenaten",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Gift of Mr. and Mrs. Jack A. Josephson, 1982",
+  "page": "https://www.metmuseum.org/art/collection/search/544686",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "aten_talatat": {
+  "oid": 572218,
+  "title": "Talatat with Offerings in the Temple",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Gift of Edward S. Harkness, 1921",
+  "page": "https://www.metmuseum.org/art/collection/search/572218",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "aten_cartouche": {
+  "oid": 550051,
+  "title": "Fragment, Aten cartouche",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Gift of Edward S. Harkness, 1921",
+  "page": "https://www.metmuseum.org/art/collection/search/550051",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "aten_table": {
+  "oid": 549661,
+  "title": "Offering table, Aten cartouche",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Harris Brisbane Dick Fund, 1957",
+  "page": "https://www.metmuseum.org/art/collection/search/549661",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "nef_relief": {
+  "oid": 545803,
+  "title": "Relief of Queen Nefertiti",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Rogers Fund, 1961",
+  "page": "https://www.metmuseum.org/art/collection/search/545803",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "nef_relief2": {
+  "oid": 545992,
+  "title": "Relief of Queen Nefertiti",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Rogers Fund, 1947",
+  "page": "https://www.metmuseum.org/art/collection/search/545992",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "nef_wig": {
+  "oid": 549781,
+  "title": "Wig of Nefertiti, inscribed",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Gift of Edward S. Harkness, 1921",
+  "page": "https://www.metmuseum.org/art/collection/search/549781",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "princess_head": {
+  "oid": 547692,
+  "title": "Head of a princess from a group statue",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Purchase, Lila Acheson Wallace Gift, 2005",
+  "page": "https://www.metmuseum.org/art/collection/search/547692",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "daughters_relief": {
+  "oid": 572219,
+  "title": "Relief fragment with large scale vine and inscription referring to daughters of Akhenaten",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Gift of Edward S. Harkness, 1921",
+  "page": "https://www.metmuseum.org/art/collection/search/572219",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "amarna_lips": {
+  "oid": 545904,
+  "title": "Lower part of a royal head",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Purchase, Fletcher Fund and The Guide Foundation Inc. Gift, 1966",
+  "page": "https://www.metmuseum.org/art/collection/search/545904",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "amarna_letter1": {
+  "oid": 544695,
+  "title": "Amarna letter: Royal Letter from Ashur-uballit, the king of Assyria, to the king of Egypt",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Rogers Fund, 1924",
+  "page": "https://www.metmuseum.org/art/collection/search/544695",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "amarna_letter2": {
+  "oid": 544696,
+  "title": "Amarna letter: Royal Letter from Abi-milku of Tyre to the king of Egypt",
+  "date": "ca. 1347\u20131330 BCE",
+  "credit": "Rogers Fund, 1924",
+  "page": "https://www.metmuseum.org/art/collection/search/544696",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "tut_head": {
+  "oid": 544690,
+  "title": "Head of Tutankhamun",
+  "date": "ca. 1328\u20131318 BCE",
+  "credit": "Rogers Fund, 1950",
+  "page": "https://www.metmuseum.org/art/collection/search/544690",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "amun_tut": {
+  "oid": 544691,
+  "title": "Head of the god Amun",
+  "date": "ca. 1328\u20131318 BCE",
+  "credit": "Rogers Fund, 1907",
+  "page": "https://www.metmuseum.org/art/collection/search/544691",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "tut_ring_mold": {
+  "oid": 558352,
+  "title": "Ring Bezel Mold with the Cartouche of Tutankhamun",
+  "date": "ca. 1550\u20131300 BCE",
+  "credit": "Purchase, Fletcher Fund and The Guide Foundation Inc. Gift, 1966",
+  "page": "https://www.metmuseum.org/art/collection/search/558352",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "tut_necklace": {
+  "oid": 549980,
+  "title": "Necklace restrung with amulets and a faience cartouche bead of Tutankhamun",
+  "date": "ca. 1328\u20131318 BCE",
+  "credit": "Purchase, Fletcher Fund and The Guide Foundation Inc. Gift, 1966",
+  "page": "https://www.metmuseum.org/art/collection/search/549980",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "emb_kerchief": {
+  "oid": 548834,
+  "title": "Kerchief from Tutankhamun's Embalming Cache",
+  "date": "ca. 1328\u20131318 BCE",
+  "credit": "Gift of Theodore M. Davis, 1909",
+  "page": "https://www.metmuseum.org/art/collection/search/548834",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "emb_kerchief2": {
+  "oid": 548835,
+  "title": "Kerchief from Tutankhamun's Embalming Cache",
+  "date": "ca. 1328\u20131318 BCE",
+  "credit": "Gift of Theodore M. Davis, 1909",
+  "page": "https://www.metmuseum.org/art/collection/search/548835",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "emb_kerchief_blue": {
+  "oid": 548833,
+  "title": "Blue Kerchief from Tutankhamun's Embalming Cache",
+  "date": "ca. 1328\u20131318 BCE",
+  "credit": "Gift of Theodore M. Davis, 1909",
+  "page": "https://www.metmuseum.org/art/collection/search/548833",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "emb_linen": {
+  "oid": 548836,
+  "title": "Linen from Tutankhamun's Embalming Cache",
+  "date": "ca. 1328\u20131318 BCE",
+  "credit": "Gift of Theodore M. Davis, 1909",
+  "page": "https://www.metmuseum.org/art/collection/search/548836",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "emb_lid": {
+  "oid": 558594,
+  "title": "Papyrus Lid from the Embalming Cache of Tutankhamun",
+  "date": "ca. 1328\u20131318 BCE",
+  "credit": "Gift of Theodore M. Davis, 1909",
+  "page": "https://www.metmuseum.org/art/collection/search/558594",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "emb_sealing": {
+  "oid": 549602,
+  "title": "Mud Sealing Attached to a Fiber Tie from Tutankhamun's Embalming Cache",
+  "date": "ca. 1328\u20131318 BCE",
+  "credit": "Gift of Theodore M. Davis, 1909",
+  "page": "https://www.metmuseum.org/art/collection/search/549602",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "emb_seal": {
+  "oid": 560680,
+  "title": "Fragmentary Impression of the Necropolis Seal from Tutankhamun's Embalming Cache",
+  "date": "ca. 1328\u20131318 BCE",
+  "credit": "Gift of Theodore M. Davis, 1909",
+  "page": "https://www.metmuseum.org/art/collection/search/560680",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "valley_1857": {
+  "oid": 260975,
+  "title": "[Valley of the Kings, Thebes]",
+  "date": "ca. 1857, printed 1870s",
+  "credit": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1973",
+  "page": "https://www.metmuseum.org/art/collection/search/260975",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "valley_1857b": {
+  "oid": 271093,
+  "title": "Valley of the Tombs of the Kings, Thebes",
+  "date": "1857",
+  "credit": "David Hunter McAlpin Fund, 1966",
+  "page": "https://www.metmuseum.org/art/collection/search/271093",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "deir_sargent": {
+  "oid": 12061,
+  "title": "Cliffs at Deir el Bahri, Egypt",
+  "date": "1890\u201391",
+  "credit": "Gift of Mrs. Francis Ormond, 1950",
+  "page": "https://www.metmuseum.org/art/collection/search/12061",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "ptolemy2_coin": {
+  "oid": 551805,
+  "title": "Coin of Ptolemy II from a Ptolemaic hoard",
+  "date": "284\u2013246 BCE",
+  "credit": "Rogers Fund and Edward S. Harkness Gift, 1922",
+  "page": "https://www.metmuseum.org/art/collection/search/551805",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "ptol_queen_head": {
+  "oid": 257603,
+  "title": "Marble head of a Ptolemaic queen",
+  "date": "ca. 270\u2013250 BCE",
+  "credit": "Purchase, Lila Acheson Wallace Gift, The Bothmer Purchase Fund, Malcolm Hewitt Wiener, The Concordia Foundation and Christos G. Bastis Gifts and Marguerite and Frank A. Cosgrove Jr. Fund, 2002",
+  "page": "https://www.metmuseum.org/art/collection/search/257603",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "ptol_queen_statue": {
+  "oid": 547702,
+  "title": "Statue of a Ptolemaic Queen, perhaps Cleopatra VII",
+  "date": "ca. 200\u201330 BCE",
+  "credit": "Gift of Joseph W. Drexel, 1889",
+  "page": "https://www.metmuseum.org/art/collection/search/547702",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "census_letter": {
+  "oid": 251788,
+  "title": "Papyrus letter in Greek",
+  "date": "early 3rd century CE",
+  "credit": "Gift of M. Nahman, 1925",
+  "page": "https://www.metmuseum.org/art/collection/search/251788",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "horemheb_sarc": {
+  "oid": 566542,
+  "title": "Facsimile of the south side of the sarcophagus of King Haremhab",
+  "date": "1910\u20131911; original ca. 1314\u20131300 BCE",
+  "credit": "Rogers Fund, 1923",
+  "page": "https://www.metmuseum.org/art/collection/search/566542",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "isis_horus": {
+  "oid": 546179,
+  "title": "Isis nursing Horus",
+  "date": "ca. 1080\u2013525 BCE",
+  "credit": "Gift of Ellen Barker, 1942",
+  "page": "https://www.metmuseum.org/art/collection/search/546179",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "osiris": {
+  "oid": 925594,
+  "title": "Statue of Osiris, Ruler of Eternity",
+  "date": "945\u2013721 BCE",
+  "credit": "Purchase, Liana Weindling Bequest, Lila Acheson Wallace Gift and Mary Trumbull Adams Fund, 2025",
+  "page": "https://www.metmuseum.org/art/collection/search/925594",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hittite_ingot": {
+  "oid": 327405,
+  "title": "Ingot with Hittite hieroglyphs",
+  "date": "ca. 14th\u201313th century BCE",
+  "credit": "Gift of Norbert Schimmel Trust, 1989",
+  "page": "https://www.metmuseum.org/art/collection/search/327405",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "hittite_goddess": {
+  "oid": 327401,
+  "title": "Seated goddess with a child",
+  "date": "ca. 14th\u201313th century BCE",
+  "credit": "Gift of Norbert Schimmel Trust, 1989",
+  "page": "https://www.metmuseum.org/art/collection/search/327401",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "chariot_tablet": {
+  "oid": 548483,
+  "title": "Tablet with Chariot Scene",
+  "date": "ca. 1396\u20131386 BCE",
+  "credit": "Gift of J. Pierpont Morgan, 1917",
+  "page": "https://www.metmuseum.org/art/collection/search/548483",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "chariot_hunt": {
+  "oid": 548561,
+  "title": "Hunting from a Chariot, Tomb of Userhat",
+  "date": "1922; original ca. 1427\u20131396 BCE",
+  "credit": "Rogers Fund, 1930",
+  "page": "https://www.metmuseum.org/art/collection/search/548561",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "walking_stick": {
+  "oid": 550419,
+  "title": "Walking stick",
+  "date": "ca. 2124\u20131504 B.C.",
+  "credit": "Rogers Fund, 1927",
+  "page": "https://www.metmuseum.org/art/collection/search/550419",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ },
+ "huy_nubia": {
+  "oid": 557784,
+  "title": "Boat Carrying Captives from Nubia, Tomb of Huy",
+  "date": "1922\u20131923; original ca. 1347\u20131318 BCE",
+  "credit": "Rogers Fund, 1930",
+  "page": "https://www.metmuseum.org/art/collection/search/557784",
+  "source": "The Metropolitan Museum of Art",
+  "license": "CC0 (Met Open Access)"
+ }
+}

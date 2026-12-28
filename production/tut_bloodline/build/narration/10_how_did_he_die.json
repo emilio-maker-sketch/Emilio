@@ -1,0 +1,200 @@
+{
+ "id": "10_how_did_he_die",
+ "title": "HOW DID HE DIE?",
+ "paras": [
+  {
+   "wav": "build/narration/10_how_did_he_die/00.wav",
+   "dur": 1.674,
+   "sentences": [
+    {
+     "text": "So what killed Tutankhamun?",
+     "start": 0,
+     "end": 1.674
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_how_did_he_die/01.wav",
+   "dur": 13.611,
+   "sentences": [
+    {
+     "text": "For decades the favourite answer was murder.",
+     "start": 0,
+     "end": 2.73
+    },
+    {
+     "text": "Do you remember the bone fragments inside the skull?",
+     "start": 3.41,
+     "end": 6.03
+    },
+    {
+     "text": "A boy king, surrounded by ambitious old men.",
+     "start": 6.73,
+     "end": 9.89
+    },
+    {
+     "text": "A blow to the head.",
+     "start": 10.49,
+     "end": 11.53
+    },
+    {
+     "text": "It was a perfect story.",
+     "start": 12.03,
+     "end": 13.611
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_how_did_he_die/02.wav",
+   "dur": 16.411,
+   "sentences": [
+    {
+     "text": "In 2005, the mummy was put into a CT scanner.",
+     "start": 0,
+     "end": 4.15
+    },
+    {
+     "text": "Seventeen hundred images.",
+     "start": 5.83,
+     "end": 6.45
+    },
+    {
+     "text": "And the verdict: the fragments came from the embalming, or from the rough work of 1925.",
+     "start": 6.35,
+     "end": 13.97
+    },
+    {
+     "text": "There was no blow to the head.",
+     "start": 14.85,
+     "end": 16.411
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_how_did_he_die/03.wav",
+   "dur": 18.017,
+   "sentences": [
+    {
+     "text": "But the scanner found something else.",
+     "start": 0,
+     "end": 1.81
+    },
+    {
+     "text": "A break in the left thigh bone, just above the knee.",
+     "start": 2.43,
+     "end": 5.71
+    },
+    {
+     "text": "Some of the team thought it happened shortly before he died, perhaps as an open wound that became infected.",
+     "start": 6.35,
+     "end": 12.91
+    },
+    {
+     "text": "Others think that this, too, was done in 1925.",
+     "start": 13.71,
+     "end": 18.017
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_how_did_he_die/04.wav",
+   "dur": 7.443,
+   "sentences": [
+    {
+     "text": "There were six chariots in the tomb.",
+     "start": 0,
+     "end": 1.61
+    },
+    {
+     "text": "Some researchers have imagined a crash at speed.",
+     "start": 2.35,
+     "end": 5.07
+    },
+    {
+     "text": "There's no proof of that either.",
+     "start": 5.69,
+     "end": 7.443
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_how_did_he_die/05.wav",
+   "dur": 15.813,
+   "sentences": [
+    {
+     "text": "The 2010 team gave their own answer.",
+     "start": 0,
+     "end": 3.09
+    },
+    {
+     "text": "Not one cause, but several together.",
+     "start": 3.79,
+     "end": 6.13
+    },
+    {
+     "text": "A body weakened by a crippled foot and dying bone.",
+     "start": 6.79,
+     "end": 10.17
+    },
+    {
+     "text": "A severe attack of malaria.",
+     "start": 10.85,
+     "end": 12.59
+    },
+    {
+     "text": "And perhaps that broken leg.",
+     "start": 13.63,
+     "end": 15.813
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_how_did_he_die/06.wav",
+   "dur": 4.442,
+   "sentences": [
+    {
+     "text": "Others have suggested sickle-cell disease.",
+     "start": 0,
+     "end": 2.13
+    },
+    {
+     "text": "That's never been proven either.",
+     "start": 2.65,
+     "end": 4.442
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_how_did_he_die/07.wav",
+   "dur": 10.11,
+   "sentences": [
+    {
+     "text": "What we can say is this.",
+     "start": 0,
+     "end": 1.85
+    },
+    {
+     "text": "Tutankhamun died at about nineteen, around 1323 BC.",
+     "start": 2.39,
+     "end": 7.33
+    },
+    {
+     "text": "And he left no living child.",
+     "start": 7.85,
+     "end": 10.11
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_how_did_he_die/08.wav",
+   "dur": 2.252,
+   "sentences": [
+    {
+     "text": "For one person, that was a catastrophe.",
+     "start": 0,
+     "end": 2.252
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "14_what_if_the_dna_is_wro",
+ "title": "WHAT IF THE DNA IS WRONG?",
+ "paras": [
+  {
+   "wav": "build/narration/14_what_if_the_dna_is_wro/00.wav",
+   "dur": 7.773,
+   "sentences": [
+    {
+     "text": "Before we finish, there's something you should know.",
+     "start": 0,
+     "end": 2.77
+    },
+    {
+     "text": "Not every scientist accepts the 2010 results.",
+     "start": 3.27,
+     "end": 7.773
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/14_what_if_the_dna_is_wro/01.wav",
+   "dur": 11.991,
+   "sentences": [
+    {
+     "text": "Some argue that DNA from bodies more than three thousand years old, soaked in resin and handled for a century, is too damaged and too contaminated for answers this precise.",
+     "start": 0,
+     "end": 11.991
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/14_what_if_the_dna_is_wro/02.wav",
+   "dur": 14.628,
+   "sentences": [
+    {
+     "text": "And the French Egyptologist Marc Gabolde has another idea.",
+     "start": 0,
+     "end": 3.97
+    },
+    {
+     "text": "If a family marries cousins for several generations in a row, two cousins can end up with DNA that looks almost like a brother's and a sister's.",
+     "start": 4.91,
+     "end": 14.628
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/14_what_if_the_dna_is_wro/03.wav",
+   "dur": 7.343,
+   "sentences": [
+    {
+     "text": "In that case, the Younger Lady wouldn't be Akhenaten's sister at all, but his cousin.",
+     "start": 0,
+     "end": 4.89
+    },
+    {
+     "text": "She might even be Nefertiti.",
+     "start": 5.51,
+     "end": 7.343
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/14_what_if_the_dna_is_wro/04.wav",
+   "dur": 12.497,
+   "sentences": [
+    {
+     "text": "But look at what that alternative means.",
+     "start": 0,
+     "end": 1.85
+    },
+    {
+     "text": "Not one brother-and-sister marriage, but generation after generation of cousins marrying cousins.",
+     "start": 2.37,
+     "end": 8.77
+    },
+    {
+     "text": "Either way, the circle was closing.",
+     "start": 9.75,
+     "end": 12.497
+    }
+   ]
+  }
+ ]
+}

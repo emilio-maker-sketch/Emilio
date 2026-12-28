@@ -1,0 +1,164 @@
+{
+ "id": "15_why_didn_t_they_stop",
+ "title": "WHY DIDN'T THEY STOP?",
+ "paras": [
+  {
+   "wav": "build/narration/15_why_didn_t_they_stop/00.wav",
+   "dur": 9.227,
+   "sentences": [
+    {
+     "text": "That leaves the second question from the beginning.",
+     "start": 0,
+     "end": 2.07
+    },
+    {
+     "text": "The family could see the dead children.",
+     "start": 2.83,
+     "end": 4.95
+    },
+    {
+     "text": "The sons who didn't survive.",
+     "start": 5.55,
+     "end": 7.17
+    },
+    {
+     "text": "Why did nobody stop?",
+     "start": 7.89,
+     "end": 9.227
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_why_didn_t_they_stop/01.wav",
+   "dur": 1.103,
+   "sentences": [
+    {
+     "text": "Were they stupid?",
+     "start": 0,
+     "end": 0.63
+    },
+    {
+     "text": "No.",
+     "start": 0.73,
+     "end": 1.103
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_why_didn_t_they_stop/02.wav",
+   "dur": 17.901,
+   "sentences": [
+    {
+     "text": "No one in the ancient world knew how inheritance works.",
+     "start": 0,
+     "end": 3.61
+    },
+    {
+     "text": "When a royal baby died, it was the will of the gods.",
+     "start": 4.07,
+     "end": 7.61
+    },
+    {
+     "text": "And babies died everywhere: in palaces and in villages alike.",
+     "start": 7.94,
+     "end": 12.73
+    },
+    {
+     "text": "A dead prince didn't look like a pattern.",
+     "start": 13.63,
+     "end": 15.91
+    },
+    {
+     "text": "He looked like bad luck.",
+     "start": 16.45,
+     "end": 17.901
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_why_didn_t_they_stop/03.wav",
+   "dur": 8.441,
+   "sentences": [
+    {
+     "text": "And a king who was a god could not simply marry anyone.",
+     "start": 0,
+     "end": 3.65
+    },
+    {
+     "text": "Marrying his sister was what the gods themselves had done.",
+     "start": 4.51,
+     "end": 8.441
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_why_didn_t_they_stop/04.wav",
+   "dur": 19.327,
+   "sentences": [
+    {
+     "text": "And it didn't stop with them.",
+     "start": 0,
+     "end": 1.63
+    },
+    {
+     "text": "A thousand years later, Egypt was ruled by a Greek family, the Ptolemies.",
+     "start": 2.39,
+     "end": 7.45
+    },
+    {
+     "text": "And they copied the custom.",
+     "start": 8.11,
+     "end": 9.61
+    },
+    {
+     "text": "Ptolemy the Second married his full sister Arsinoe.",
+     "start": 10.69,
+     "end": 13.93
+    },
+    {
+     "text": "The couple took the title Philadelphoi, \"the sibling-lovers\".",
+     "start": 14.65,
+     "end": 19.327
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_why_didn_t_they_stop/05.wav",
+   "dur": 5.068,
+   "sentences": [
+    {
+     "text": "The last of that family, Cleopatra, was married in turn to two of her younger brothers.",
+     "start": 0,
+     "end": 5.068
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_why_didn_t_they_stop/06.wav",
+   "dur": 15.252,
+   "sentences": [
+    {
+     "text": "And under Roman rule, the custom spread to ordinary families.",
+     "start": 0,
+     "end": 4.33
+    },
+    {
+     "text": "In census returns from Roman Egypt, by some counts, around one marriage in six recorded in certain towns was between a brother and a sister.",
+     "start": 5.77,
+     "end": 15.252
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/15_why_didn_t_they_stop/07.wav",
+   "dur": 5.053,
+   "sentences": [
+    {
+     "text": "What started as a privilege of the gods became normal life for some families.",
+     "start": 0,
+     "end": 5.053
+    }
+   ]
+  }
+ ]
+}
