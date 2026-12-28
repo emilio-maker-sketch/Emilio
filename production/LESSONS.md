@@ -154,3 +154,27 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
   - Disk filled twice (full-resolution museum downloads). Always resize on download (2400 px) and keep at least 2 GB free before a render.
   - **GitHub LFS budget exceeded on 18 Dec:** the final mp4 could not be pushed. It was sent to the owner directly and kept locally (ignored in git). The owner must raise the LFS budget, or deliveries move elsewhere.
   - A satellite zoom closer than about zoom 12 (Sentinel-2) is blurry: do not use it for a single building.
+
+
+## Tutankhamun bloodline (Dec 2026): first Composio-funded film
+- **Worked:**
+  - ElevenLabs "Daniel" at about 150 wpm via Composio; 4,400 words gave a 32.8 min film for about $2.
+  - Whisper back-transcription catches misreads.
+  - Gemini Omni 720p clips at $0.56 each were consistently clean. 41 of 43 were usable untrimmed; 2 needed trims.
+  - Library of Congress (`www.loc.gov/pictures`, no known restrictions) and the Met v1.1 API replace Wikimedia when Commons is rate-limited (429).
+  - Pexels via Composio GetAnyAPI gives modern colour photos (the mask, KV62).
+- **Needed fixes:**
+  - The Met API moved to `/v1.1/search`, and its images come from `images2.metmuseum.org`.
+  - LoC images come from `tile.loc.gov`, which also rate-limits: fall back to the 640 px previews and upgrade slowly.
+  - Archive.org serves files from rotating data nodes; allow the node it names.
+- **Editor:**
+  - AI clips need fps-aware playback and a cap at the clip's end.
+  - Low-resolution archival photos must use print mode, not Ken Burns.
+  - Stereo cards need a left-half crop.
+  - Big captions must auto-fit the frame width.
+  - Lower thirds must fade out before the cut.
+- **Git:**
+  - Never commit while a mix is writing `_mix_pre.wav` (722 MB blocked the push).
+  - Keep `build/maps` and `build/gfx` out of git; they regenerate from code.
+  - Commit narration mp3s and paid clips: they are paid assets.
+- **Script:** Momento's style transfers well: callbacks (mosquito, skull fragments, Hatshepsut's statues), one recurring number (the 25% red line), and a "why didn't they stop" chapter.
