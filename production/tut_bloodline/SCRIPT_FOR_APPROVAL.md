@@ -10,7 +10,7 @@
 - The like-request is a joke.
 - Wording and jokes are our own; nothing is copied.
 
-**Length:** about 5,000 words of narration. With an ElevenLabs documentary voice (about 150 words a minute) plus pauses, the film runs **about 33–35 minutes**.
+**Length:** about 4,400 words of narration. With an ElevenLabs documentary voice at an unhurried pace (about 140–145 words a minute) plus chapter pauses and visual breathers, the film runs **about 31–33 minutes**, never under 30.
 
 **Visuals:** real material first: the mask, coffins, Burton's 1922–25 photos, the royal mummies, museum objects and Amarna art. AI video (Gemini Omni via Composio) only for scenes no photo can show; these are marked **[AI]**. MapPro satellite maps. An animated family tree with the gold number box and the red line at 25%.
 
@@ -207,6 +207,16 @@ And Thutmose the Third becomes the greatest warrior king Egypt ever had. Sevente
 [Hatshepsut as king, sphinx and statues.]
 
 But first, Hatshepsut does something no one expects. When her husband dies, she rules for the little boy. And then she simply crowns herself. Pharaoh. A woman in the false beard of a king, for more than twenty years.
+
+[Deir el-Bahari temple of Hatshepsut, aerial. Then smashed statues of Hatshepsut (the Met).]
+
+She builds one of the most beautiful temples in Egypt, at Deir el-Bahari, in terraces against the cliffs. You can still walk through it today.
+
+And now look at these statues. They belong to the Metropolitan Museum in New York. They were found smashed to pieces in a quarry next to that temple. [T44]
+
+Some twenty years after her death, under Thutmose the Third, her statues are broken up and her name is cut out of the walls. The woman pharaoh is removed from the record of kings. [T44]
+
+Why exactly, no one knows. Perhaps it was politics: to make sure the throne passed down his own line. But remember what this family does to its own when it wants them forgotten. It erases them. It won't be the last time.
 
 [Graphic: the list of 18th-dynasty kings, each with the mother's name.]
 
@@ -488,7 +498,35 @@ What we can say is this. Tutankhamun died at about nineteen, around 1323 BC. And
 
 For one person, that was a catastrophe.
 
-## CHAPTER 11: THE WIDOW'S LETTER
+## CHAPTER 11: A FUNERAL IN A HURRY
+
+[Burton photos: the small burial chamber, the shrines filling it wall to wall.]
+
+Now look at the tomb itself again. With fresh eyes.
+
+For the most famous king of Egypt, it's tiny. Four small rooms. Compare it with the great tombs further down the valley, with their long corridors, dozens of metres deep into the rock. Many Egyptologists believe this tomb wasn't made for a king at all. It was probably meant for a nobleman, and pressed into service when the king died young. [T45]
+
+[Painted walls of the burial chamber: dark brown spots across the figures.]
+
+And look at the walls of the burial chamber. They are covered in small dark brown spots.
+
+For decades, conservators feared they were spreading. Then, in a study finished in 2019, the Getty Conservation Institute examined them. The spots are the remains of microbes. They grew because the paint was still wet when the tomb was sealed. Today they are dead, and they've stopped spreading. [T46]
+
+The paint was still wet. The tomb was closed in a hurry.
+
+[Miniature canopic coffins; close-up of the inscription.]
+
+And there's more. The tiny golden coffins that held the king's internal organs bear traces of an older name underneath his: the name of a ruler called Neferneferuaten, probably one of the short-lived rulers who came between Akhenaten and Tutankhamun. Some of the other treasures were reworked from that ruler's burial goods as well. [T47]
+
+[The gold mask, extreme close-up.]
+
+Some Egyptologists even believe the gold mask itself was first made for someone else, and that the face was changed for Tutankhamun. That is debated. [T47]
+
+A tomb borrowed from someone else. Treasures taken from someone else. Paint not yet dry.
+
+Somebody wanted this king in the ground quickly.
+
+## CHAPTER 12: THE WIDOW'S LETTER
 
 [Map: Egypt to Hattusa in Anatolia, route line.]
 
@@ -520,7 +558,7 @@ What we do know is who took the throne: Ay, an old official of the court. A ring
 
 After that, she disappears. No tomb that we know of. No later mention. Nothing.
 
-## CHAPTER 12: ERASED
+## CHAPTER 13: ERASED
 
 [Abydos King List, slow pan along the cartouches.]
 
@@ -532,13 +570,15 @@ Look at the end. After Amenhotep the Third comes Horemheb.
 
 Akhenaten is missing. Tutankhamun is missing. Ay is missing. A whole generation of the family has been cut out of history. [T23]
 
+Do you remember Hatshepsut's smashed statues? This family had done it before. Now it was done to them. [T44]
+
 [AI: a stonemason chiselling a royal name out of a wall relief, chips flying, low light.]
 
 That's why the coffin in tomb fifty-five had its face torn off. That's why Tutankhamun's little tomb was forgotten, buried under the rubble of later builders, until 1922.
 
 The family that married itself to keep its blood pure was wiped from the record by the men who came after it.
 
-## CHAPTER 13: WHAT IF THE DNA IS WRONG?
+## CHAPTER 14: WHAT IF THE DNA IS WRONG?
 
 [Graphic: the family tree; the 25% box flickers.]
 
@@ -556,7 +596,7 @@ In that case, the Younger Lady wouldn't be Akhenaten's sister at all, but his co
 
 But look at what that alternative means. Not one brother-and-sister marriage, but generation after generation of cousins marrying cousins. Either way, the circle was closing.
 
-## CHAPTER 14: WHY DIDN'T THEY STOP?
+## CHAPTER 15: WHY DIDN'T THEY STOP?
 
 [Graphic: the full family tree, the loops highlighted in gold.]
 

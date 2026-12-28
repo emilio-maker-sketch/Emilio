@@ -62,3 +62,7 @@ Status codes:
 | T41 | Ptolemy II married his full sister Arsinoe II (about 275 BC); the couple was called Philadelphoi. Cleopatra VII was married to her brothers Ptolemy XIII and XIV. | K | K |
 | T42 | Roman Egypt census returns record brother-sister marriages among commoners. By some counts, about one in six of the marriages recorded in certain towns (Hopkins 1980; Bagnall & Frier 1994). | K, D | D: keep "by some counts" |
 | T43 | The tomb held more than 5,000 objects, including six chariots. The staircase had 16 steps. Carnarvon asked "Can you see anything?" and Carter answered "Yes, wonderful things" (26 Nov 1922). | K | K |
+| T44 | Hatshepsut's statues were smashed and dumped in quarries near Deir el-Bahari. Many fragments were reassembled at the Met (excavated 1920s). The destruction began late in Thutmose III's reign, about 20 years after her death; the motive is debated. | Met; K | K |
+| T45 | KV62 is small (four rooms). Many scholars think it was a non-royal tomb adapted for Tut's early death; some suggest it was meant for Ay. | K | K, D |
+| T46 | Getty Conservation Institute and Ministry of Antiquities project (finished 2019): the brown spots are dead microbial growth that formed because the paint was still damp when the tomb was sealed. They are not spreading. | GCI 2019 | K |
+| T47 | The canopic coffinettes show traces of Neferneferuaten's cartouches beneath Tut's. Other objects were reused too. Reeves argues the mask was also adapted; this is disputed. | K; Reeves | K, D (mask) |
