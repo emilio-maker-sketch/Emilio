@@ -29,7 +29,7 @@ GOLD = (255, 198, 64)
 TL = json.load(open(os.path.join(ROOT, 'build', 'timeline.json')))
 SENTS = [(s[0], s[1], s[2], ci) for ci, c in enumerate(TL['chapters']) for p in c['paras'] for s in p['s']]
 CLOCK = json.load(open(os.path.join(ROOT, 'clock.json'))) if os.path.exists(os.path.join(ROOT, 'clock.json')) else []
-NUMW = 'ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN ELEVEN TWELVE THIRTEEN FOURTEEN'.split()
+NUMW = 'ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN ELEVEN TWELVE THIRTEEN FOURTEEN FIFTEEN SIXTEEN'.split()
 
 def ease(x): return 0.5 - 0.5 * math.cos(math.pi * min(max(x, 0.0), 1.0))
 
@@ -47,19 +47,24 @@ def segments():
     for i, g in enumerate(seq):
         g['t1'] = seq[i + 1]['t0'] if i + 1 < len(seq) else TL['total']
     if seq: seq[0]['t0'] = 0.0
+    for i, g in enumerate(seq):                      # a clip never runs past its end: the next shot starts earlier
+        if 'clip' in g and i + 1 < len(seq):
+            mx = clip_info(g['clip'])[1] - g.get('off', 0) - 0.05
+            if g['t1'] - g['t0'] > mx: g['t1'] = g['t0'] + mx; seq[i + 1]['t0'] = g['t1']
     # retention: no still image holds longer than MAXHOLD; split it into reframed halves (alternate detail crops)
     out = []
     ALT = [[0.0, 0.0, 0.62, 0.62], [0.38, 0.38, 1.0, 1.0], [0.38, 0.0, 1.0, 0.62], [0.0, 0.38, 0.62, 1.0], [0.18, 0.18, 0.82, 0.82]]
     for k, g in enumerate(seq):
         d = g['t1'] - g['t0']
-        if 'img' in g and d > MAXHOLD:
+        if 'img' in g and d > MAXHOLD and not g.get('gfx'):
             parts = int(math.ceil(d / MAXHOLD)); step = d / parts
             for j in range(parts):
                 h = dict(g, t0=g['t0'] + j * step, t1=g['t0'] + (j + 1) * step)
                 if j:
                     a = ALT[(k + j) % len(ALT)]; cx, cy = (a[0] + a[2]) / 2, (a[1] + a[3]) / 2
                     h['a'] = a; h['b'] = [cx - 0.27, cy - 0.27, cx + 0.27, cy + 0.27]
-                    for key in ('kick', 'title', 'sub', 'big', 'bigsub'): h.pop(key, None)
+                    for key in ('kick', 'title', 'sub', 'big', 'bigsub', 'quote'): h.pop(key, None)
+                    h['pz'] = 0.14 * j
                 out.append(h)
         else: out.append(g)
     return out
@@ -86,7 +91,13 @@ def rect16x9(r, iw, ih):
     cx, cy = min(max(cx, w / 2), iw - w / 2), min(max(cy, h / 2), ih - h / 2)
     return cx, cy, w
 
-_CLIP = {}
+_CLIP = {}; _CINFO = {}
+def clip_info(path):
+    if path not in _CINFO:
+        c = cv2.VideoCapture(os.path.join(ROOT, path)); fps = c.get(cv2.CAP_PROP_FPS) or 30; n = int(c.get(cv2.CAP_PROP_FRAME_COUNT)); c.release()
+        _CINFO[path] = (fps, n / fps)
+    return _CINFO[path]
+_LAST = {}
 def clip_frame(path, k):
     cap = _CLIP.get(path)
     if cap is None or cap[1] != k:
@@ -94,11 +105,21 @@ def clip_frame(path, k):
         while cap[1] < k: cap[0].grab(); cap[1] += 1
         _CLIP[path] = cap
     ok, fr = cap[0].read(); cap[1] += 1
-    return fr if ok else np.zeros((H, W, 3), np.uint8)
+    if ok:
+        if fr.shape[1] != W: fr = cv2.resize(fr, (W, H), interpolation=cv2.INTER_LANCZOS4)
+        _LAST[path] = fr; return fr
+    return _LAST.get(path, np.zeros((H, W, 3), np.uint8))
 
 def shot_frame(g, t):
     if 'clip' in g:
-        return clip_frame(g['clip'], int(round((t - g['t0']) * FPS))).astype(np.float32)
+        fps, _ = clip_info(g['clip'])
+        return clip_frame(g['clip'], int(round((t - g['t0'] + g.get('off', 0)) * fps))).astype(np.float32)
+    if g.get('gfx'):
+        src = img(g['img']); e = ease((t - g['t0']) / max(0.5, g['t1'] - g['t0'])); z = 1.0 + 0.045 * e
+        M = np.array([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]], np.float32)
+        return cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+    if g.get('pr', None) is True or g.get('crop') or (g.get('pr', None) is None and min(img(g['img']).shape[:2]) < 1100):
+        return print_frame(g, t)
     src = img(g['img']); ih, iw = src.shape[:2]
     A = rect16x9(g.get('a', [0, 0, 1, 1]), iw, ih); B = rect16x9(g.get('b', g.get('a', [0.04, 0.04, 0.96, 0.96])), iw, ih)
     # never a near-static hold: at least ~12% zoom change plus a small drift over the shot
@@ -112,6 +133,33 @@ def shot_frame(g, t):
     M = np.array([[s, 0, W / 2 - s * cx], [0, s, H / 2 - s * cy]], np.float32)
     fr = cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_CUBIC if s > 1 else cv2.INTER_AREA, borderMode=cv2.BORDER_REFLECT)
     return fr.astype(np.float32)
+
+_PR = {}
+def print_layers(path, crop=None):
+    key = (path, tuple(crop) if crop else None)
+    if key not in _PR:
+        src = img(path)
+        if crop:
+            h0, w0 = src.shape[:2]; src = src[int(crop[1] * h0):int(crop[3] * h0), int(crop[0] * w0):int(crop[2] * w0)]
+        ih, iw = src.shape[:2]
+        sc = max(W / iw, H / ih); bgi = cv2.resize(src, (int(iw * sc) + 2, int(ih * sc) + 2))
+        y0, x0 = (bgi.shape[0] - H) // 2, (bgi.shape[1] - W) // 2; bgi = bgi[y0:y0 + H, x0:x0 + W]
+        bgi = cv2.GaussianBlur(bgi, (0, 0), 28).astype(np.float32) * 0.33
+        fs = min(1460 / iw, 880 / ih); fw, fh = int(iw * fs), int(ih * fs)
+        fg = cv2.resize(src, (fw, fh), interpolation=cv2.INTER_CUBIC if fs > 1 else cv2.INTER_AREA)
+        b = 12; card = np.full((fh + 2 * b, fw + 2 * b, 3), (205, 222, 232), np.uint8); card[b:b + fh, b:b + fw] = fg
+        _PR[key] = (bgi, card)
+        if len(_PR) > 20: _PR.pop(next(iter(_PR)))
+    return _PR[key]
+def print_frame(g, t):
+    bgi, card = print_layers(g['img'], g.get('crop')); e = ease((t - g['t0']) / max(0.5, g['t1'] - g['t0']))
+    pz = g.get('pz', 0); z = 0.97 + pz + 0.07 * e; ch, cw = card.shape[:2]; dx = (e - 0.5) * 30 * (-1 if pz else 1)
+    M = np.array([[z, 0, W / 2 - z * cw / 2 + dx], [0, z, H / 2 - z * ch / 2]], np.float32)
+    fr = bgi.copy(); lay = cv2.warpAffine(card, M, (W, H), flags=cv2.INTER_CUBIC, borderValue=(0, 0, 0))
+    mask = cv2.warpAffine(np.ones((ch, cw), np.float32), M, (W, H))[..., None]
+    sh = cv2.GaussianBlur(mask, (0, 0), 22)[..., None] * 0.6
+    fr = fr * (1 - sh); fr = fr * (1 - mask) + lay.astype(np.float32) * mask
+    return fr
 
 # ---------------------------------------------------------------- look
 _VIG = None
@@ -154,12 +202,28 @@ def big_layer(text, sub):
     key = (text, sub)
     if key in _BG: return _BG[key]
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    tw = d.textlength(text, font=F_BIG); d.text(((W - tw) / 2, H / 2 - 150), text, font=F_BIG, fill=(255, 255, 255, 255))
+    fb = F_BIG; tw = d.textlength(text, font=fb)
+    if tw > W - 200:
+        fb = ImageFont.truetype(os.path.join(FONTS, 'InterDisplay-Black.otf'), int(190 * (W - 200) / tw)); tw = d.textlength(text, font=fb)
+    d.text(((W - tw) / 2, H / 2 - 150 + (190 - fb.size) * 0.6), text, font=fb, fill=(255, 255, 255, 255))
     if sub:
         cx = W / 2 - (sum(d.textlength(ch, font=F_BIGS) + 9 for ch in sub.upper()) - 9) / 2
         for ch in sub.upper(): d.text((cx, H / 2 + 70), ch, font=F_BIGS, fill=GOLD + (255,)); cx += d.textlength(ch, font=F_BIGS) + 9
     a = np.array(im).astype(np.float32); sh = cv2.GaussianBlur(a[..., 3], (0, 0), 18)[..., None] / 255 * 0.9
     out = (a[..., 2::-1].copy(), a[..., 3:4] / 255, sh); _BG[key] = out; return out
+
+_QT = {}
+F_Q = ImageFont.truetype(os.path.join(FONTS, 'Cinzel.ttf'), 64)
+def quote_layer(text):
+    if text in _QT: return _QT[text]
+    import textwrap
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    lines = textwrap.wrap(text, 34); y = H / 2 - len(lines) * 44
+    for ln in lines:
+        tw = d.textlength(ln, font=F_Q); d.text(((W - tw) / 2, y), ln, font=F_Q, fill=(250, 240, 220, 255)); y += 88
+    d.rectangle([W / 2 - 60, y + 20, W / 2 + 60, y + 23], fill=GOLD + (255,))
+    a = np.array(im).astype(np.float32); sh = cv2.GaussianBlur(a[..., 3], (0, 0), 16)[..., None] / 255 * 0.9
+    out = (a[..., 2::-1].copy(), a[..., 3:4] / 255, sh); _QT[text] = out; return out
 
 _CK = {}
 def clock_layer(text, sub):
@@ -205,13 +269,18 @@ def frame(t):
     g = SEG[i]; f = shot_frame(g, t)
     if i + 1 < len(SEG) and t > SEG[i + 1]['t0'] - XF and 'clip' not in SEG[i + 1]:   # dissolve into the next shot
         k = ease((t - (SEG[i + 1]['t0'] - XF)) / XF); f = f * (1 - k) + shot_frame(SEG[i + 1], t) * k
-    f = grade(f) if 'clip' not in g else f
+    f = grade(f) if ('clip' not in g or not g['clip'].startswith('build/maps/')) else f
     if g.get('big'):
         k = ease((t - g['t0']) / 0.5) * (1 - ease((t - (g['t1'] - 0.35)) / 0.35))
         rgb, al, sh = big_layer(g['big'], g.get('bigsub', ''))
         f = f * (1 - 0.5 * k); f = f * (1 - sh * k); f = f * (1 - al * k) + rgb * al * k
+    if g.get('quote'):
+        k = ease((t - g['t0']) / 0.4) * (1 - ease((t - (g['t1'] - 0.3)) / 0.3))
+        rgb, al, sh = quote_layer(g['quote'])
+        f = f * (1 - 0.55 * k); f = f * (1 - sh * k); f = f * (1 - al * k) + rgb * al * k
     tin = min(1.0, (t - g['t0']) / 0.45)
-    if any(g.get(k) for k in ('kick', 'title', 'sub', 'credit')): f = comp(f, lower_third(g), ease(tin))
+    tout = 1 - ease((t - (g['t1'] - 0.45)) / 0.4)
+    if any(g.get(k) for k in ('kick', 'title', 'sub', 'credit')): f = comp(f, lower_third(g), ease(tin) * tout)
     # chapter card in the gap before each chapter (and 1.6 s into it)
     for ci, c in enumerate(TL['chapters']):
         if ci == 0 or c['title'].upper() == 'CLOSE': continue

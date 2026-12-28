@@ -1,0 +1,7696 @@
+[
+{
+"s": 0,
+"img": "photos/px_mask_front.jpg",
+"a": [
+0.12,
+0.18,
+0.88,
+0.72
+],
+"b": [
+0.15799999999999997,
+0.20699999999999993,
+0.8420000000000001,
+0.693
+],
+"n": 1,
+"credit": "Photo: Ayman Mahmoud / Pexels",
+"kick": "Today",
+"title": "The gold mask of Tutankhamun",
+"sub": ""
+},
+{
+"s": 1,
+"img": "photos/px_mask_close.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Ayman Mahmoud / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 2,
+"img": "photos/px_mask_side.jpg",
+"a": [
+0.1,
+0.15,
+0.9,
+0.6
+],
+"b": [
+0.13999999999999996,
+0.17250000000000001,
+0.8600000000000001,
+0.5775
+],
+"n": 1,
+"credit": "Photo: Tito Zzzz / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 3,
+"img": "photos/loc_burton_mask_coffin.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1920s",
+"title": "The gold mask on the innermost coffin",
+"sub": "tomb of Tutankhamun"
+},
+{
+"s": 4,
+"clip": "build/clips/c25_cane_walk.mp4",
+"n": 1
+},
+{
+"s": 5,
+"img": "photos/loc_carter_incision.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "CLUBFOOT",
+"bigsub": "the left foot, turned inward"
+},
+{
+"s": 6,
+"img": "photos/loc_carter_incision.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.9
+],
+"b": [
+0.22999999999999993,
+0.3299999999999999,
+0.77,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "DYING BONE",
+"bigsub": "in the same foot"
+},
+{
+"s": 7,
+"clip": "build/clips/c27_mosquito.mp4",
+"n": 1,
+"big": "MALARIA",
+"bigsub": "the deadliest form"
+},
+{
+"s": 8,
+"img": "photos/loc_outer_coffin.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "BROKEN",
+"bigsub": "the left thigh bone"
+},
+{
+"s": 9,
+"img": "photos/loc_walking_stick.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "~130",
+"bigsub": "walking sticks in his tomb"
+},
+{
+"s": 9,
+"img": "photos/loc_gold_stick.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The king's gold stick",
+"sub": ""
+},
+{
+"s": 10,
+"img": "build/gfx/two_coffins.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 11,
+"img": "photos/loc_anubis.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "Anubis guarding the Treasury",
+"sub": ""
+},
+{
+"s": 12,
+"img": "photos/loc_anubis.jpg",
+"a": [
+0.3,
+0.1,
+0.9,
+0.6
+],
+"b": [
+0.3299999999999999,
+0.12499999999999997,
+0.8700000000000001,
+0.575
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 13,
+"img": "photos/met_tut_head.jpg",
+"a": [
+0.15,
+0.05,
+0.85,
+0.6
+],
+"b": [
+0.185,
+0.07750000000000004,
+0.815,
+0.5725
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Tutankhamun",
+"sub": "head from a statue"
+},
+{
+"s": 14,
+"img": "build/gfx/tree_tut_full.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 15,
+"clip": "build/clips/c44_dna_lab.mp4",
+"n": 1
+},
+{
+"s": 16,
+"clip": "build/clips/c45_bone_drill.mp4",
+"n": 1
+},
+{
+"s": 17,
+"img": "build/gfx/tree_tut.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 18,
+"img": "build/gfx/scale_4.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 19,
+"img": "build/gfx/scale_4.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 19,
+"img": "build/gfx/scale_charles.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 21,
+"img": "photos/px_mask_side.jpg",
+"a": [
+0.1,
+0.3,
+0.9,
+0.8
+],
+"b": [
+0.13999999999999996,
+0.32500000000000007,
+0.8600000000000001,
+0.775
+],
+"n": 1,
+"credit": "Photo: Tito Zzzz / Pexels",
+"big": "200 YEARS",
+"bigsub": "of Habsburg weddings to get there"
+},
+{
+"s": 22,
+"img": "photos/px_mask_front.jpg",
+"a": [
+0.1,
+0.3,
+0.9,
+0.9
+],
+"b": [
+0.13999999999999996,
+0.3299999999999999,
+0.8600000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Photo: Ayman Mahmoud / Pexels",
+"big": "25%",
+"bigsub": "Tutankhamun \u00b7 in a single generation"
+},
+{
+"s": 23,
+"img": "photos/px_karnak_cols.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Florin Capilnean / Pexels",
+"kick": "Today",
+"title": "Karnak",
+"sub": ""
+},
+{
+"s": 24,
+"clip": "build/clips/c13_harem_garden.mp4",
+"n": 1
+},
+{
+"s": 25,
+"img": "photos/loc_burton_mask_coffin.jpg",
+"a": [
+0.2,
+0.05,
+0.8,
+0.55
+],
+"b": [
+0.22999999999999993,
+0.07500000000000004,
+0.77,
+0.525
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 26,
+"img": "build/gfx/card_title.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 27,
+"img": "build/gfx/tree_tut_full.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 28,
+"img": "build/gfx/tree_ahmose.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 29,
+"img": "photos/loc_carter_incision.jpg",
+"a": [
+0.0,
+0.1,
+0.6,
+0.7
+],
+"b": [
+0.02999999999999997,
+0.12999999999999995,
+0.5700000000000001,
+0.6699999999999999
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1925",
+"title": "The examination of the mummy begins",
+"sub": "Howard Carter leans over the king"
+},
+{
+"s": 30,
+"clip": "build/maps/valley.mp4",
+"n": 1
+},
+{
+"s": 31,
+"img": "photos/loc_aerial_valley.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, aerial view",
+"title": "The Valley of the Kings",
+"sub": ""
+},
+{
+"s": 31,
+"clip": "build/clips/c02_workmen_1922.mp4",
+"n": 1
+},
+{
+"s": 32,
+"img": "photos/loc_carnarvon.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "Lord Carnarvon",
+"sub": ""
+},
+{
+"s": 33,
+"clip": "build/clips/c01_valley_dawn.mp4",
+"n": 1
+},
+{
+"s": 34,
+"clip": "build/clips/c03_step_reveal.mp4",
+"n": 1
+},
+{
+"s": 35,
+"img": "photos/loc_tomb_entrance.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1920s",
+"title": "Entrance to the tomb",
+"sub": "KV62"
+},
+{
+"s": 37,
+"img": "photos/loc_passage.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1920s",
+"title": "The passage to the Antechamber",
+"sub": "tomb KV62"
+},
+{
+"s": 38,
+"img": "photos/loc_carter1.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1924",
+"title": "Howard Carter",
+"sub": ""
+},
+{
+"s": 39,
+"img": "photos/loc_tut_tomb_tent.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1920s",
+"title": "Tutankhamun's tomb",
+"sub": "in the Valley of the Kings"
+},
+{
+"s": 40,
+"img": "photos/loc_passage.jpg",
+"a": [
+0.3,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.32500000000000007,
+0.22999999999999993,
+0.775,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 41,
+"clip": "build/clips/c40_dust_motes.mp4",
+"n": 1
+},
+{
+"s": 42,
+"clip": "build/clips/c04_candle_hole.mp4",
+"n": 1
+},
+{
+"s": 44,
+"img": "photos/loc_antechamber_w.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1920s",
+"title": "The Antechamber",
+"sub": "tomb KV62, looking west"
+},
+{
+"s": 45,
+"img": "photos/loc_objects_ante1.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1920s",
+"title": "Objects in the Antechamber",
+"sub": "as they were found"
+},
+{
+"s": 46,
+"img": "photos/loc_objects_ante2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 47,
+"img": "photos/loc_objects_ante3.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 48,
+"img": "photos/loc_painted_casket.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The painted chest",
+"sub": "from the Antechamber"
+},
+{
+"s": 49,
+"img": "photos/loc_guardian1.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "A guardian statue",
+"sub": "from the tomb of Tutankhamun"
+},
+{
+"s": 50,
+"clip": "build/clips/c05_antechamber_glint.mp4",
+"n": 1,
+"big": "5,000+",
+"bigsub": "objects in the tomb"
+},
+{
+"s": 51,
+"img": "photos/loc_valley_kings.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The Valley of the Kings",
+"sub": ""
+},
+{
+"s": 52,
+"img": "photos/loc_carnarvon.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 53,
+"clip": "build/clips/c27_mosquito.mp4",
+"n": 1
+},
+{
+"s": 54,
+"clip": "build/clips/c06_cairo_night.mp4",
+"n": 1
+},
+{
+"s": 57,
+"img": "photos/loc_carnarvon.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "APRIL 1923",
+"bigsub": "Lord Carnarvon dies in Cairo"
+},
+{
+"s": 58,
+"clip": "build/clips/c07_press.mp4",
+"n": 1
+},
+{
+"s": 59,
+"img": "photos/px_cairo_hall.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Abd Elhamid Zaki / Pexels",
+"big": "2002",
+"bigsub": "a study of the people who were there"
+},
+{
+"s": 59,
+"img": "photos/loc_nearing_mummy.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1920s",
+"title": "Nearing the mummy",
+"sub": "Howard Carter at the sarcophagus"
+},
+{
+"s": 60,
+"img": "photos/loc_carter_oils.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1925",
+"title": "Howard Carter at the gold coffin",
+"sub": "removing the hardened anointing oils"
+},
+{
+"s": 61,
+"img": "photos/px_mask_cairo.jpg",
+"a": [
+0.1,
+0.2,
+0.9,
+0.7
+],
+"b": [
+0.13999999999999996,
+0.22499999999999998,
+0.8600000000000001,
+0.6749999999999999
+],
+"n": 1,
+"credit": "Photo: Radwa Magdy / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 62,
+"img": "photos/loc_carnarvon.jpg",
+"a": [
+0.1,
+0.1,
+0.7,
+0.6
+],
+"b": [
+0.12999999999999995,
+0.12499999999999997,
+0.6699999999999999,
+0.575
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "A MOSQUITO",
+"bigsub": "remember it"
+},
+{
+"s": 64,
+"img": "photos/loc_valley_2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 65,
+"img": "photos/loc_nearing_mummy.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.12999999999999995,
+0.77,
+0.6699999999999999
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 66,
+"img": "photos/loc_outer_coffin.jpg",
+"a": [
+0.0,
+0.08,
+0.72,
+0.92
+],
+"b": [
+0.28,
+0.08,
+1.0,
+0.92
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The outer coffin",
+"sub": "in the stone sarcophagus"
+},
+{
+"s": 67,
+"clip": "build/clips/c09_lab1925.mp4",
+"n": 1
+},
+{
+"s": 68,
+"img": "photos/loc_second_coffin.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The second coffin",
+"sub": ""
+},
+{
+"s": 69,
+"img": "photos/loc_gold_coffin.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The innermost coffin",
+"sub": "solid gold"
+},
+{
+"s": 70,
+"img": "photos/loc_gold_coffin_head.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "Head of the gold coffin",
+"sub": ""
+},
+{
+"s": 71,
+"img": "photos/loc_gold_coffin.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "110 KG",
+"bigsub": "of solid gold \u00b7 over $10 million today"
+},
+{
+"s": 72,
+"img": "photos/loc_carter_oils.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 73,
+"clip": "build/clips/c08_resin.mp4",
+"n": 1
+},
+{
+"s": 74,
+"img": "photos/loc_carter_oils.jpg",
+"a": [
+0.0,
+0.3,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.3299999999999999,
+0.5700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 75,
+"img": "photos/loc_gold_coffin_head.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.9
+],
+"b": [
+0.22999999999999993,
+0.3299999999999999,
+0.77,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 76,
+"img": "photos/loc_burton_mask_coffin.jpg",
+"a": [
+0.25,
+0.0,
+0.75,
+0.4
+],
+"b": [
+0.275,
+0.01999999999999999,
+0.725,
+0.38
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 77,
+"img": "photos/met_emb_linen.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Linen from Tutankhamun's Embalming Cache",
+"sub": "ca. 1328\u20131318 BCE"
+},
+{
+"s": 79,
+"clip": "build/clips/c10_tools.mp4",
+"n": 1
+},
+{
+"s": 80,
+"img": "photos/loc_gold_mask.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "NOTHING",
+"bigsub": "comes loose"
+},
+{
+"s": 81,
+"img": "photos/loc_carter_incision.jpg",
+"a": [
+0.0,
+0.0,
+0.62,
+0.62
+],
+"b": [
+0.030999999999999972,
+0.030999999999999972,
+0.589,
+0.589
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 82,
+"img": "photos/loc_carter_incision.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 83,
+"img": "photos/met_emb_kerchief.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Linen from Tutankhamun's embalming",
+"sub": "found near his tomb"
+},
+{
+"s": 84,
+"img": "photos/met_emb_kerchief2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Kerchief from Tutankhamun's Embalming Cache",
+"sub": "ca. 1328\u20131318 BCE"
+},
+{
+"s": 85,
+"img": "photos/loc_outer_coffin.jpg",
+"a": [
+0.1,
+0.2,
+0.7,
+0.8
+],
+"b": [
+0.12999999999999995,
+0.22999999999999993,
+0.6699999999999999,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 86,
+"img": "photos/loc_nearing_mummy.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 87,
+"img": "photos/loc_mask_lc.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "1968",
+"bigsub": "a team from Liverpool X-rays the mummy"
+},
+{
+"s": 88,
+"img": "photos/loc_carter_incision.jpg",
+"a": [
+0.1,
+0.0,
+0.7,
+0.5
+],
+"b": [
+0.12999999999999995,
+0.024999999999999994,
+0.6699999999999999,
+0.475
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "NO BREASTBONE",
+"bigsub": ""
+},
+{
+"s": 89,
+"img": "photos/loc_gold_coffin.jpg",
+"a": [
+0.2,
+0.4,
+0.8,
+1.0
+],
+"b": [
+0.22999999999999993,
+0.42999999999999994,
+0.77,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "NO FRONT RIBS",
+"bigsub": ""
+},
+{
+"s": 90,
+"img": "photos/loc_mask_lc.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 1920s",
+"title": "The gold mask of Tutankhamun",
+"sub": ""
+},
+{
+"s": 91,
+"clip": "build/clips/c47_tomb_light.mp4",
+"n": 1
+},
+{
+"s": 91,
+"img": "photos/loc_gold_mask.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.6
+],
+"b": [
+0.22999999999999993,
+0.02999999999999997,
+0.77,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "MURDER?",
+"bigsub": "a blow to the back of the head"
+},
+{
+"s": 92,
+"img": "photos/loc_gold_mask.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "THE FRAGMENTS",
+"bigsub": "remember them"
+},
+{
+"s": 94,
+"img": "photos/loc_valley_1.jpg",
+"a": [
+0.0,
+0.3,
+0.7,
+0.9
+],
+"b": [
+0.034999999999999976,
+0.3299999999999999,
+0.665,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 19th century",
+"title": "The Valley of the Kings",
+"sub": "Thebes"
+},
+{
+"s": 95,
+"img": "photos/px_karnak_avenue.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 96,
+"img": "photos/met_ahmose_nef_cowroid.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Seal naming Queen Ahmose-Nefertari",
+"sub": ""
+},
+{
+"s": 97,
+"img": "photos/px_karnak_cols2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Ryan Guo / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 98,
+"img": "photos/met_amun_tut.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "The god Amun",
+"sub": "with the face of Tutankhamun"
+},
+{
+"s": 99,
+"img": "photos/px_cartouches.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Diego F. Parra / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 100,
+"img": "photos/px_luxor_night.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels",
+"kick": "Today",
+"title": "Luxor temple",
+"sub": ""
+},
+{
+"s": 101,
+"img": "photos/met_isis_horus.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Isis nursing Horus",
+"sub": ""
+},
+{
+"s": 102,
+"img": "photos/met_osiris.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Osiris",
+"sub": ""
+},
+{
+"s": 103,
+"img": "photos/met_isis_horus.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.55
+],
+"b": [
+0.22999999999999993,
+0.027499999999999997,
+0.77,
+0.5225000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 104,
+"img": "photos/px_karnak_cols.jpg",
+"a": [
+0.0,
+0.4,
+1.0,
+1.0
+],
+"b": [
+0.04999999999999999,
+0.42999999999999994,
+0.95,
+0.97
+],
+"n": 1,
+"credit": "Photo: Florin Capilnean / Pexels"
+},
+{
+"s": 105,
+"clip": "build/clips/c12_ahmose_army.mp4",
+"n": 1
+},
+{
+"s": 105,
+"img": "photos/loc_karnak_hall.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "Karnak, the great hall",
+"sub": "Thebes"
+},
+{
+"s": 105,
+"img": "photos/px_deir_cliffs.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Mert \u00c7elik / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 106,
+"img": "photos/loc_karnak_hall2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 107,
+"clip": "build/clips/c11_nile_dawn.mp4",
+"n": 1
+},
+{
+"s": 108,
+"img": "photos/met_ahmose_nef_cowroid.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 109,
+"img": "photos/met_ahmose_nef_jar.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Jar of Ahmose-Nefertari",
+"sub": "ca. 1525\u20131504 BCE"
+},
+{
+"s": 110,
+"img": "build/gfx/tree_ahmose.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 111,
+"img": "build/gfx/keys_1.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 113,
+"img": "photos/px_dna.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Nicola Narracci / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 115,
+"img": "build/gfx/keys_1.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 117,
+"img": "build/gfx/keys_2.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 119,
+"img": "build/gfx/keys_3.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 121,
+"img": "photos/px_dna.jpg",
+"a": [
+0.4,
+0.3,
+1.0,
+0.9
+],
+"b": [
+0.42999999999999994,
+0.3299999999999999,
+0.97,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Photo: Nicola Narracci / Pexels",
+"big": "NO BACKUP",
+"bigsub": ""
+},
+{
+"s": 122,
+"img": "build/gfx/scale_1.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 124,
+"img": "build/gfx/scale_2.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 125,
+"img": "build/gfx/scale_3.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 126,
+"img": "build/gfx/scale_4.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 127,
+"img": "build/gfx/scale_red.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 130,
+"img": "build/gfx/tree_ahmose.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 131,
+"img": "photos/met_amen1_relief.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Amenhotep I",
+"sub": "relief"
+},
+{
+"s": 132,
+"img": "photos/met_amen1_deified.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Statue of Deified Amenhotep I",
+"sub": "1922; original ca. 1290\u20131224 BCE"
+},
+{
+"s": 133,
+"img": "photos/met_amen1_relief.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.12999999999999995,
+0.77,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 134,
+"clip": "build/clips/c28_ct_scan.mp4",
+"n": 1
+},
+{
+"s": 135,
+"img": "photos/met_amen1_deified.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "~35",
+"bigsub": "his age at death"
+},
+{
+"s": 137,
+"img": "photos/met_amen1_relief.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 138,
+"img": "photos/loc_karnak_hall.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 139,
+"img": "photos/met_amen1_deified.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "NO SON",
+"bigsub": "to succeed him"
+},
+{
+"s": 140,
+"img": "photos/met_thut1_scarab.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Scarab Inscribed for Thutmose I",
+"sub": "ca. 1504\u20131491 BCE"
+},
+{
+"s": 141,
+"img": "photos/met_thut1_mother.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Facsimile painting, 1925",
+"title": "Thutmose I and his mother Seniseneb",
+"sub": "copy of a scene at Deir el-Bahari"
+},
+{
+"s": 142,
+"img": "photos/met_thut1_mother.jpg",
+"a": [
+0.4,
+0.1,
+1.0,
+0.7
+],
+"b": [
+0.42999999999999994,
+0.12999999999999995,
+0.97,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 143,
+"img": "build/gfx/tree_thut_a.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 145,
+"img": "build/gfx/tree_thut_b.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 148,
+"img": "photos/met_hat_seated.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Seated statue of Hatshepsut",
+"sub": "The Met, New York"
+},
+{
+"s": 149,
+"img": "build/gfx/tree_thut_b.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 151,
+"img": "build/gfx/tree_thut_c.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 153,
+"img": "photos/met_thut3_sphinx.jpg",
+"a": [
+0.4,
+0.0,
+1.0,
+0.6
+],
+"b": [
+0.42999999999999994,
+0.02999999999999997,
+0.97,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Thutmose III",
+"sub": "as a sphinx"
+},
+{
+"s": 154,
+"img": "photos/met_thut3_relief.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Relief of Thutmose III",
+"sub": "ca. 1479\u20131425 BCE"
+},
+{
+"s": 155,
+"img": "photos/met_thut3_sphinx.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 156,
+"clip": "build/clips/c15_thutmose_march.mp4",
+"n": 1
+},
+{
+"s": 157,
+"img": "photos/met_thut3_relief.jpg",
+"a": [
+0.3,
+0.1,
+0.9,
+0.6
+],
+"b": [
+0.3299999999999999,
+0.12499999999999997,
+0.8700000000000001,
+0.575
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "17",
+"bigsub": "campaigns into Syria"
+},
+{
+"s": 158,
+"img": "photos/met_hat_seated.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 159,
+"img": "photos/met_hat_kneel.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Large Kneeling Statue of Hatshepsut",
+"sub": "ca. 1473\u20131458 BCE"
+},
+{
+"s": 160,
+"img": "photos/met_hat_sphinx.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Sphinx of Hatshepsut",
+"sub": "reassembled from fragments"
+},
+{
+"s": 161,
+"img": "photos/met_hat_sphinx_head.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Head and Shoulders of a Sphinx of Hatshepsut",
+"sub": "ca. 1473\u20131458 BCE"
+},
+{
+"s": 162,
+"img": "photos/met_hat_large_seated.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Large Seated Statue of Hatshepsut",
+"sub": "ca. 1473\u20131458 BCE"
+},
+{
+"s": 163,
+"img": "photos/px_deir_wide.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels",
+"kick": "Today",
+"title": "The temple of Hatshepsut, Deir el-Bahari",
+"sub": ""
+},
+{
+"s": 163,
+"img": "photos/px_deir_statues.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: hayriyenur . / Pexels",
+"kick": "Today",
+"title": "Statues of Hatshepsut at her temple",
+"sub": ""
+},
+{
+"s": 164,
+"img": "photos/px_deir_sunset.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Muhammed Fatih Beki / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 165,
+"img": "photos/met_hat_osiride.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Head of an Osiride Statue of Hatshepsut",
+"sub": "ca. 1473\u20131458 BCE"
+},
+{
+"s": 166,
+"img": "photos/met_hat_devotional.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Hatshepsut in a Devotional Attitude",
+"sub": "ca. 1473\u20131458 BCE"
+},
+{
+"s": 167,
+"clip": "build/clips/c14_smash_statues.mp4",
+"n": 1
+},
+{
+"s": 168,
+"img": "photos/met_hat_sphinx2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Sphinx of Hatshepsut",
+"sub": "ca. 1473\u20131458 BCE"
+},
+{
+"s": 168,
+"clip": "build/clips/c35_chisel_cartouche.mp4",
+"n": 1
+},
+{
+"s": 169,
+"img": "photos/met_hat_osiride2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Head from an Osiride Statue",
+"sub": "ca. 1473\u20131458 BCE"
+},
+{
+"s": 170,
+"img": "photos/met_hat_seated.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 171,
+"img": "photos/px_deir_cliffs.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Photo: Mert \u00c7elik / Pexels"
+},
+{
+"s": 172,
+"img": "photos/met_hat_kneel.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 173,
+"img": "photos/met_hat_sphinx.jpg",
+"a": [
+0.1,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.12499999999999997,
+0.02999999999999997,
+0.575,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "ERASED",
+"bigsub": ""
+},
+{
+"s": 174,
+"img": "photos/met_hat_devotional.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 175,
+"img": "photos/met_thut3_sphinx.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.7
+],
+"b": [
+0.02999999999999997,
+0.034999999999999976,
+0.5700000000000001,
+0.665
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 176,
+"img": "photos/met_thut3_relief.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 177,
+"img": "photos/loc_karnak_hall2.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 178,
+"img": "photos/met_amen3_shabti.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Shabti of Amenhotep III",
+"sub": "ca. 1386\u20131347 BCE"
+},
+{
+"s": 179,
+"clip": "build/clips/c13_harem_garden.mp4",
+"n": 1
+},
+{
+"s": 180,
+"img": "photos/px_luxor_night.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels"
+},
+{
+"s": 180,
+"img": "photos/met_amen3_shabti.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 181,
+"img": "photos/px_colossi2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Rene Terp / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 182,
+"img": "photos/px_karnak_cols.jpg",
+"a": [
+0.0,
+0.0,
+1.0,
+0.5
+],
+"b": [
+0.04999999999999999,
+0.024999999999999994,
+0.95,
+0.475
+],
+"n": 1,
+"credit": "Photo: Florin Capilnean / Pexels"
+},
+{
+"s": 183,
+"img": "photos/px_colossi.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Natalya Cotenko / Pexels",
+"kick": "Today",
+"title": "The Colossi of Memnon",
+"sub": ""
+},
+{
+"s": 184,
+"img": "photos/loc_colossi.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph, 19th century",
+"title": "The Colossi of Memnon",
+"sub": "statues of Amenhotep III"
+},
+{
+"s": 185,
+"img": "photos/px_colossi.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "Photo: Natalya Cotenko / Pexels"
+},
+{
+"s": 186,
+"clip": "build/clips/c16_tribute.mp4",
+"n": 1
+},
+{
+"s": 188,
+"clip": "build/clips/c17_tablet.mp4",
+"n": 1
+},
+{
+"s": 188,
+"img": "photos/met_amarna_letter1.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "An Amarna letter",
+"sub": "from the king of Assyria to Egypt"
+},
+{
+"s": 189,
+"img": "photos/met_tiye_face.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Probably Queen Tiye",
+"sub": "face from a statue"
+},
+{
+"s": 190,
+"img": "photos/met_tiye_scarab.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Scarab, Queen Tiye",
+"sub": "ca. 1386\u20131347 BCE"
+},
+{
+"s": 191,
+"img": "photos/met_tiye_ring.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Finger ring, likely belonging to Queen Tiye",
+"sub": "ca. 1386\u20131330 BCE"
+},
+{
+"s": 192,
+"img": "photos/met_tiye_marriage_scarab.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "The king's marriage to Queen Tiye",
+"sub": "names her parents, Yuya and Thuya"
+},
+{
+"s": 193,
+"img": "photos/met_yuya_shabti.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Figure of Yuya",
+"sub": "from his tomb"
+},
+{
+"s": 194,
+"img": "photos/met_yuya_sandals.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Sandals from the tomb of Yuya and Thuya",
+"sub": ""
+},
+{
+"s": 195,
+"img": "photos/met_yuya_jar.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Sealed Jar from the Tomb of Yuya and Tjuyu",
+"sub": "ca. 1386\u20131347 BCE"
+},
+{
+"s": 196,
+"img": "photos/met_tiye_marriage_scarab.jpg",
+"a": [
+0.1,
+0.1,
+0.7,
+0.7
+],
+"b": [
+0.12999999999999995,
+0.12999999999999995,
+0.6699999999999999,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "FRESH BLOOD",
+"bigsub": ""
+},
+{
+"s": 197,
+"img": "build/gfx/tree_am3.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 199,
+"img": "photos/met_amen3_shabti.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 200,
+"img": "photos/met_tiye_ring.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 201,
+"img": "photos/met_tiye_scarab.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "GREAT ROYAL WIFE",
+"bigsub": "the title given to Sitamun"
+},
+{
+"s": 202,
+"img": "photos/met_amen3_shabti.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.9
+],
+"b": [
+0.22999999999999993,
+0.3299999999999999,
+0.77,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 203,
+"img": "photos/ia_sitamun_chair.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "T. M. Davis, The Tomb of Iouiya and Touiyou, 1907",
+"pr": true,
+"kick": "Plate, 1907",
+"title": "The chair of Princess Sitamun",
+"sub": "from the tomb of Yuya and Thuya"
+},
+{
+"s": 204,
+"img": "photos/ia_sitamun_chair_back.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "T. M. Davis, The Tomb of Iouiya and Touiyou, 1907",
+"pr": true,
+"kick": "Plate, 1907",
+"title": "The chair of Princess Sitamun",
+"sub": "from the tomb of Yuya and Thuya"
+},
+{
+"s": 205,
+"img": "photos/met_tiye_face.jpg",
+"a": [
+0.15,
+0.1,
+0.85,
+0.6
+],
+"b": [
+0.185,
+0.12499999999999997,
+0.815,
+0.575
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 206,
+"img": "photos/met_akh_head.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Akhenaten",
+"sub": ""
+},
+{
+"s": 207,
+"img": "photos/met_princess_head.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "A daughter of Akhenaten",
+"sub": "head from a statue"
+},
+{
+"s": 208,
+"img": "photos/met_tiye_face.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 209,
+"clip": "build/clips/c05_antechamber_glint.mp4",
+"n": 1
+},
+{
+"s": 210,
+"img": "photos/met_tiye_marriage_scarab.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "A LOCK OF HAIR",
+"bigsub": "inscribed with the name of Queen Tiye"
+},
+{
+"s": 211,
+"img": "photos/met_tiye_scarab.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 212,
+"img": "photos/met_tiye_face.jpg",
+"a": [
+0.25,
+0.25,
+0.75,
+0.75
+],
+"b": [
+0.275,
+0.275,
+0.725,
+0.725
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 213,
+"img": "photos/met_akh_head.jpg",
+"a": [
+0.1,
+0.1,
+0.9,
+0.7
+],
+"b": [
+0.13999999999999996,
+0.12999999999999995,
+0.8600000000000001,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 214,
+"img": "photos/met_akh_shabti.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Shabti of Akhenaten",
+"sub": "ca. 1347\u20131330 BCE"
+},
+{
+"s": 215,
+"img": "photos/met_akh_figure.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Funerary Figure of Akhenaten",
+"sub": "ca. 1347\u20131330 BCE"
+},
+{
+"s": 216,
+"img": "photos/px_karnak_cols2.jpg",
+"a": [
+0.0,
+0.3,
+1.0,
+0.9
+],
+"b": [
+0.04999999999999999,
+0.3299999999999999,
+0.95,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Photo: Ryan Guo / Pexels"
+},
+{
+"s": 217,
+"img": "photos/met_aten_talatat.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Offerings to the Aten",
+"sub": "temple relief"
+},
+{
+"s": 218,
+"img": "photos/met_aten_cartouche.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Fragment, Aten cartouche",
+"sub": "ca. 1347\u20131330 BCE"
+},
+{
+"s": 219,
+"clip": "build/clips/c19_chisel_amun.mp4",
+"n": 1
+},
+{
+"s": 220,
+"img": "photos/met_akh_duck.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Akhenaten Sacrificing a Duck",
+"sub": "ca. 1347\u20131330 BCE"
+},
+{
+"s": 221,
+"clip": "build/maps/amarna.mp4",
+"n": 1
+},
+{
+"s": 224,
+"clip": "build/clips/test_amarna.mp4",
+"n": 1
+},
+{
+"s": 226,
+"img": "photos/met_akh_figure.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 227,
+"img": "photos/met_akh_head.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 228,
+"img": "photos/met_akh_shabti.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 229,
+"img": "photos/met_akh_figure.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.32500000000000007,
+0.77,
+0.775
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "A NARROW CHEST",
+"bigsub": ""
+},
+{
+"s": 230,
+"img": "photos/met_akh_duck.jpg",
+"a": [
+0.3,
+0.1,
+0.9,
+0.7
+],
+"b": [
+0.3299999999999999,
+0.12999999999999995,
+0.8700000000000001,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "A SWOLLEN BELLY",
+"bigsub": ""
+},
+{
+"s": 231,
+"img": "photos/met_akh_figure.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "WIDE HIPS",
+"bigsub": ""
+},
+{
+"s": 232,
+"img": "photos/met_aten_table.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Offering table, Aten cartouche",
+"sub": "ca. 1347\u20131330 BCE"
+},
+{
+"s": 233,
+"img": "photos/met_aten_talatat.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.7
+],
+"b": [
+0.02999999999999997,
+0.034999999999999976,
+0.5700000000000001,
+0.665
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "MARFAN SYNDROME?",
+"bigsub": ""
+},
+{
+"s": 234,
+"img": "photos/met_aten_cartouche.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "A HORMONE DISORDER?",
+"bigsub": ""
+},
+{
+"s": 235,
+"img": "photos/met_akh_shabti.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "AN INHERITED DEFORMITY?",
+"bigsub": ""
+},
+{
+"s": 236,
+"img": "build/gfx/tree_am3_kids.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 237,
+"img": "photos/met_akh_head.jpg",
+"a": [
+0.25,
+0.15,
+0.75,
+0.65
+],
+"b": [
+0.275,
+0.17500000000000002,
+0.725,
+0.625
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "2010",
+"bigsub": "the mummies are tested"
+},
+{
+"s": 238,
+"img": "photos/met_akh_figure.jpg",
+"a": [
+0.3,
+0.0,
+0.7,
+0.4
+],
+"b": [
+0.32,
+0.01999999999999999,
+0.6799999999999999,
+0.38
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "NO SIGN",
+"bigsub": "of any of those diseases"
+},
+{
+"s": 239,
+"img": "build/gfx/tree_am3_kids.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 240,
+"img": "photos/met_tut_head.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 241,
+"img": "photos/met_akh_duck.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 242,
+"img": "photos/met_aten_talatat.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 242,
+"clip": "build/clips/c18_aten_rays.mp4",
+"n": 1
+},
+{
+"s": 243,
+"img": "photos/met_aten_table.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 244,
+"img": "photos/met_aten_cartouche.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 245,
+"img": "photos/px_karnak_cols2.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Photo: Ryan Guo / Pexels",
+"big": "ONE LIKE",
+"bigsub": "no temples need to be closed"
+},
+{
+"s": 247,
+"img": "photos/met_nef_relief.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Queen Nefertiti",
+"sub": "relief"
+},
+{
+"s": 248,
+"img": "photos/met_nef_wig.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Wig of Nefertiti, inscribed",
+"sub": "ca. 1347\u20131330 BCE"
+},
+{
+"s": 249,
+"img": "photos/met_daughters_relief.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Relief fragment with large scale vine and inscription refe",
+"sub": "ca. 1347\u20131330 BCE"
+},
+{
+"s": 250,
+"img": "photos/met_princess_head.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.12999999999999995,
+0.77,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 251,
+"img": "photos/met_nef_relief2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "NO SON",
+"bigsub": ""
+},
+{
+"s": 252,
+"img": "build/gfx/tree_am3_kids.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 253,
+"img": "photos/met_nef_relief.jpg",
+"a": [
+0.3,
+0.1,
+0.9,
+0.7
+],
+"b": [
+0.3299999999999999,
+0.12999999999999995,
+0.8700000000000001,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 254,
+"img": "photos/loc_mummies_museum.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+],
+"kick": "Real photograph, about 1900",
+"title": "Mummies on display",
+"sub": "Egyptian Museum"
+},
+{
+"s": 255,
+"img": "photos/loc_coffins_cairo.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+],
+"kick": "Real photograph",
+"title": "Coffins in the Cairo Museum",
+"sub": ""
+},
+{
+"s": 256,
+"clip": "build/maps/west_bank.mp4",
+"n": 1
+},
+{
+"s": 259,
+"clip": "build/clips/c21_shaft_rope.mp4",
+"n": 1
+},
+{
+"s": 260,
+"img": "photos/loc_mummies_museum.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+]
+},
+{
+"s": 261,
+"img": "photos/loc_coffins_cairo.jpg",
+"a": [
+0.0,
+0.1,
+0.6,
+0.7
+],
+"b": [
+0.02999999999999997,
+0.12999999999999995,
+0.5700000000000001,
+0.6699999999999999
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+],
+"big": "AHMOSE",
+"bigsub": ""
+},
+{
+"s": 262,
+"img": "photos/met_ahmose_nef_jar.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.12999999999999995,
+0.77,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 263,
+"img": "photos/met_thut3_sphinx.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 264,
+"img": "photos/loc_coffins_cairo.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+],
+"big": "RAMESSES II",
+"bigsub": ""
+},
+{
+"s": 265,
+"img": "photos/loc_valley_kings.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 266,
+"clip": "build/clips/c22_side_room.mp4",
+"n": 1
+},
+{
+"s": 269,
+"img": "build/gfx/card_elder.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 270,
+"img": "photos/loc_mummies_museum.jpg",
+"a": [
+0.5,
+0.0,
+1.0,
+0.6
+],
+"b": [
+0.525,
+0.02999999999999997,
+0.975,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+]
+},
+{
+"s": 271,
+"img": "photos/met_tiye_face.jpg",
+"a": [
+0.0,
+0.0,
+0.7,
+0.7
+],
+"b": [
+0.034999999999999976,
+0.034999999999999976,
+0.665,
+0.665
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 272,
+"img": "photos/met_tiye_marriage_scarab.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 273,
+"img": "photos/met_tiye_ring.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "IT MATCHED",
+"bigsub": ""
+},
+{
+"s": 274,
+"clip": "build/clips/c45_bone_drill.mp4",
+"n": 1
+},
+{
+"s": 275,
+"img": "build/gfx/tree_am3.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 276,
+"img": "build/gfx/card_younger.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 278,
+"img": "build/gfx/tree_am3_kids.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 280,
+"img": "photos/loc_coffins_cairo.jpg",
+"a": [
+0.5,
+0.4,
+1.0,
+1.0
+],
+"b": [
+0.525,
+0.42999999999999994,
+0.975,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+]
+},
+{
+"s": 281,
+"img": "photos/loc_valley_2.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 282,
+"img": "photos/loc_aerial_valley2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 283,
+"img": "photos/loc_valley_1.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "TOMB 55",
+"bigsub": ""
+},
+{
+"s": 284,
+"img": "build/gfx/card_kv55.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 286,
+"img": "photos/met_aten_cartouche.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 287,
+"img": "build/gfx/tree_am3_kids.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 288,
+"img": "photos/met_akh_head.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "ABOUT 20?",
+"bigsub": ""
+},
+{
+"s": 289,
+"img": "photos/met_akh_shabti.jpg",
+"a": [
+0.2,
+0.4,
+0.8,
+1.0
+],
+"b": [
+0.22999999999999993,
+0.42999999999999994,
+0.77,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "30s OR 40s?",
+"bigsub": ""
+},
+{
+"s": 290,
+"img": "photos/met_akh_figure.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "AKHENATEN",
+"bigsub": "or Smenkhkare?"
+},
+{
+"s": 291,
+"clip": "build/clips/c44_dna_lab.mp4",
+"n": 1
+},
+{
+"s": 292,
+"img": "build/gfx/tree_am3_kids.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 294,
+"img": "photos/met_akh_head.jpg",
+"a": [
+0.3,
+0.3,
+0.9,
+0.9
+],
+"b": [
+0.3299999999999999,
+0.3299999999999999,
+0.8700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 296,
+"img": "build/gfx/tree_tut.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 297,
+"img": "photos/met_tiye_face.jpg",
+"a": [
+0.5,
+0.0,
+1.0,
+0.6
+],
+"b": [
+0.525,
+0.02999999999999997,
+0.975,
+0.5700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 298,
+"img": "build/gfx/tree_tut.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 299,
+"img": "build/gfx/scale_red.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 301,
+"img": "build/gfx/tree_tut.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 303,
+"img": "photos/loc_coffins_cairo.jpg",
+"a": [
+0.3,
+0.3,
+0.9,
+0.9
+],
+"b": [
+0.3299999999999999,
+0.3299999999999999,
+0.8700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+]
+},
+{
+"s": 304,
+"img": "photos/loc_mummies_museum.jpg",
+"a": [
+0.0,
+0.3,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.3299999999999999,
+0.5700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+]
+},
+{
+"s": 305,
+"img": "build/gfx/card_younger.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 306,
+"img": "photos/px_cairo_museum.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Spencer Davis / Pexels",
+"kick": "Today",
+"title": "The Egyptian Museum, Cairo",
+"sub": ""
+},
+{
+"s": 307,
+"img": "photos/px_cairo_hall.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Photo: Abd Elhamid Zaki / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 308,
+"img": "photos/px_cairo_museum.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.9
+],
+"b": [
+0.22999999999999993,
+0.3299999999999999,
+0.77,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Photo: Spencer Davis / Pexels",
+"big": "APRIL 2021",
+"bigsub": "22 royal mummies move across Cairo"
+},
+{
+"s": 308,
+"img": "photos/loc_mummies_museum.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+]
+},
+{
+"s": 309,
+"img": "photos/px_cairo_hall.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Photo: Abd Elhamid Zaki / Pexels"
+},
+{
+"s": 310,
+"img": "photos/px_kv62_chamber.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels",
+"kick": "Today",
+"title": "The burial chamber of Tutankhamun",
+"sub": ""
+},
+{
+"s": 311,
+"img": "photos/px_valley_visitors.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Ryan Guo / Pexels",
+"kick": "Today",
+"title": "The Valley of the Kings",
+"sub": ""
+},
+{
+"s": 312,
+"img": "photos/met_princess_head.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 313,
+"img": "photos/met_aten_talatat.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "TUTANKHATEN",
+"bigsub": "\"living image of the Aten\""
+},
+{
+"s": 314,
+"clip": "build/clips/c23_boy_throne.mp4",
+"n": 1
+},
+{
+"s": 315,
+"img": "photos/loc_throne.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The golden throne",
+"sub": ""
+},
+{
+"s": 316,
+"img": "photos/met_amun_tut.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.12999999999999995,
+0.77,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 317,
+"clip": "build/clips/c24_amarna_empty.mp4",
+"n": 1
+},
+{
+"s": 318,
+"img": "photos/met_tut_ring_mold.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Mould with the name of Tutankhamun",
+"sub": ""
+},
+{
+"s": 319,
+"img": "photos/met_amun_tut.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "TUTANKHAMUN",
+"bigsub": "\"living image of Amun\""
+},
+{
+"s": 319,
+"img": "photos/met_tut_head.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 320,
+"img": "photos/loc_throne_couple.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "Tutankhamun and his queen",
+"sub": "from the treasures of his tomb"
+},
+{
+"s": 321,
+"img": "photos/loc_throne_back.jpg",
+"a": [
+0.0,
+0.1,
+0.6,
+0.8
+],
+"b": [
+0.02999999999999997,
+0.13499999999999995,
+0.5700000000000001,
+0.7650000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The back of the golden throne",
+"sub": "the queen and the king"
+},
+{
+"s": 322,
+"img": "photos/met_nef_relief2.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.12999999999999995,
+0.77,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Relief of Queen Nefertiti",
+"sub": "ca. 1347\u20131330 BCE"
+},
+{
+"s": 323,
+"img": "build/gfx/tree_tut_ank.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 326,
+"img": "photos/loc_throne_back.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 327,
+"img": "photos/loc_throne_back.jpg",
+"a": [
+0.4,
+0.1,
+1.0,
+0.8
+],
+"b": [
+0.42999999999999994,
+0.13499999999999995,
+0.97,
+0.7650000000000001
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 328,
+"img": "photos/loc_throne_couple.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.12999999999999995,
+0.77,
+0.6699999999999999
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 329,
+"img": "photos/met_tut_head.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 331,
+"clip": "build/clips/c25_cane_walk.mp4",
+"n": 1,
+"big": "CLUBFOOT",
+"bigsub": "the left foot"
+},
+{
+"s": 332,
+"img": "photos/loc_gold_stick.jpg",
+"a": [
+0.0,
+0.0,
+0.62,
+0.62
+],
+"b": [
+0.030999999999999972,
+0.030999999999999972,
+0.589,
+0.589
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "K\u00d6HLER DISEASE II",
+"bigsub": "two bones of the foot dying"
+},
+{
+"s": 333,
+"clip": "build/clips/c28_ct_scan.mp4",
+"n": 1
+},
+{
+"s": 335,
+"img": "photos/loc_gold_stick.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 336,
+"img": "photos/px_kv62_chamber.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels"
+},
+{
+"s": 337,
+"img": "photos/loc_walking_stick.jpg",
+"a": [
+0.0,
+0.0,
+0.62,
+0.62
+],
+"b": [
+0.030999999999999972,
+0.030999999999999972,
+0.589,
+0.589
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "One of the king's walking sticks",
+"sub": "bound captives form the handle"
+},
+{
+"s": 338,
+"img": "photos/loc_gold_stick.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "~130",
+"bigsub": "walking sticks and staffs"
+},
+{
+"s": 339,
+"img": "photos/loc_sceptres.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The king's sceptres",
+"sub": ""
+},
+{
+"s": 340,
+"img": "photos/loc_gold_stick.jpg",
+"a": [
+0.2,
+0.5,
+0.8,
+1.0
+],
+"b": [
+0.22999999999999993,
+0.525,
+0.77,
+0.975
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 341,
+"img": "photos/loc_walking_stick.jpg",
+"a": [
+0.4,
+0.0,
+1.0,
+0.8
+],
+"b": [
+0.42999999999999994,
+0.03999999999999998,
+0.97,
+0.76
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 341,
+"img": "photos/loc_walking_stick.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+1.0
+],
+"b": [
+0.02999999999999997,
+0.23999999999999994,
+0.5700000000000001,
+0.96
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 342,
+"img": "photos/met_walking_stick.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "An Egyptian walking stick",
+"sub": ""
+},
+{
+"s": 343,
+"img": "photos/loc_sceptres.jpg",
+"a": [
+0.3,
+0.1,
+0.9,
+0.7
+],
+"b": [
+0.3299999999999999,
+0.12999999999999995,
+0.8700000000000001,
+0.6699999999999999
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 344,
+"img": "photos/loc_fan.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The king's fan",
+"sub": ""
+},
+{
+"s": 345,
+"img": "photos/loc_harpooning.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The king harpooning",
+"sub": "gilded figure from the tomb"
+},
+{
+"s": 346,
+"clip": "build/clips/c26_archer_seated.mp4",
+"n": 1
+},
+{
+"s": 347,
+"img": "photos/met_tut_head.jpg",
+"a": [
+0.0,
+0.0,
+0.62,
+0.62
+],
+"b": [
+0.030999999999999972,
+0.030999999999999972,
+0.589,
+0.589
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 348,
+"img": "photos/px_dna.jpg",
+"a": [
+0.0,
+0.0,
+0.62,
+0.62
+],
+"b": [
+0.030999999999999972,
+0.030999999999999972,
+0.589,
+0.589
+],
+"n": 1,
+"credit": "Photo: Nicola Narracci / Pexels",
+"big": "PLASMODIUM",
+"bigsub": "falciparum"
+},
+{
+"s": 349,
+"img": "photos/px_dna.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "Photo: Nicola Narracci / Pexels",
+"big": "MALARIA TROPICA",
+"bigsub": ""
+},
+{
+"s": 350,
+"img": "photos/loc_carnarvon.jpg",
+"a": [
+0.3,
+0.0,
+0.9,
+0.6
+],
+"b": [
+0.3299999999999999,
+0.02999999999999997,
+0.8700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 351,
+"clip": "build/clips/c27_mosquito.mp4",
+"n": 1
+},
+{
+"s": 353,
+"img": "build/gfx/tree_am3.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 354,
+"img": "photos/met_yuya_shabti.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 355,
+"clip": "build/clips/c11_nile_dawn.mp4",
+"n": 1
+},
+{
+"s": 356,
+"img": "photos/met_tut_head.jpg",
+"a": [
+0.25,
+0.25,
+0.75,
+0.75
+],
+"b": [
+0.275,
+0.275,
+0.725,
+0.725
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 357,
+"img": "build/gfx/tree_tut_ank.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 358,
+"img": "photos/met_tut_ring_mold.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 359,
+"img": "photos/loc_gold_stick.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.22499999999999998,
+0.77,
+0.6749999999999999
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 360,
+"img": "build/gfx/tree_tut.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 360,
+"img": "photos/loc_mask_lc.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 361,
+"img": "photos/loc_anubis.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 362,
+"img": "photos/loc_canopic_canopy.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The canopic shrine",
+"sub": "in the Treasury"
+},
+{
+"s": 363,
+"img": "build/gfx/two_coffins.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 366,
+"img": "build/gfx/two_coffins.png",
+"gfx": true,
+"n": 1,
+"big": "5\u20136 MONTHS",
+"bigsub": ""
+},
+{
+"s": 367,
+"img": "build/gfx/two_coffins.png",
+"gfx": true,
+"n": 1,
+"big": "FULL TERM",
+"bigsub": "or near it"
+},
+{
+"s": 368,
+"img": "build/gfx/tree_tut_dt.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 371,
+"img": "photos/loc_valley_kings.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 372,
+"img": "photos/loc_throne_couple.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 373,
+"img": "photos/loc_throne_back.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 374,
+"img": "build/gfx/tree_tut_dt.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 376,
+"img": "build/gfx/tree_tut.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 378,
+"img": "photos/loc_anubis.jpg",
+"a": [
+0.0,
+0.3,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.3299999999999999,
+0.5700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 379,
+"img": "photos/loc_canopic_chest.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The canopic chest",
+"sub": "alabaster"
+},
+{
+"s": 380,
+"img": "photos/loc_gold_mask.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "The gold mask",
+"sub": ""
+},
+{
+"s": 381,
+"img": "photos/loc_mask_lc.jpg",
+"a": [
+0.15,
+0.1,
+0.85,
+0.6
+],
+"b": [
+0.185,
+0.12499999999999997,
+0.815,
+0.575
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 382,
+"img": "photos/loc_gold_coffin_head.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 383,
+"img": "photos/loc_carter_incision.jpg",
+"a": [
+0.4,
+0.0,
+1.0,
+0.6
+],
+"b": [
+0.42999999999999994,
+0.02999999999999997,
+0.97,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 384,
+"img": "photos/loc_guardian1.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 385,
+"img": "photos/loc_guardian2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "A BLOW TO THE HEAD?",
+"bigsub": ""
+},
+{
+"s": 386,
+"img": "photos/loc_gold_mask.jpg",
+"a": [
+0.1,
+0.0,
+0.9,
+0.5
+],
+"b": [
+0.13999999999999996,
+0.024999999999999994,
+0.8600000000000001,
+0.475
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 387,
+"img": "photos/px_ct.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: contact me +923323219715 / Pexels",
+"big": "2005",
+"bigsub": "the mummy is CT-scanned"
+},
+{
+"s": 388,
+"img": "photos/px_ct.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "Photo: contact me +923323219715 / Pexels",
+"big": "1,700",
+"bigsub": "images"
+},
+{
+"s": 389,
+"img": "photos/loc_mask_lc.jpg",
+"a": [
+0.0,
+0.0,
+0.62,
+0.62
+],
+"b": [
+0.030999999999999972,
+0.030999999999999972,
+0.589,
+0.589
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 389,
+"img": "photos/loc_carter_incision.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 390,
+"img": "photos/loc_gold_coffin_head.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "NO BLOW",
+"bigsub": "to the head"
+},
+{
+"s": 391,
+"img": "photos/px_ct.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Photo: contact me +923323219715 / Pexels",
+"kick": "Today",
+"title": "A CT scanner",
+"sub": ""
+},
+{
+"s": 392,
+"img": "photos/loc_outer_coffin.jpg",
+"a": [
+0.3,
+0.3,
+0.9,
+0.9
+],
+"b": [
+0.3299999999999999,
+0.3299999999999999,
+0.8700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "A BROKEN THIGH BONE",
+"bigsub": "just above the knee"
+},
+{
+"s": 393,
+"img": "photos/loc_nearing_mummy.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 393,
+"img": "photos/loc_gold_coffin.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 394,
+"img": "photos/loc_carter_oils.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 395,
+"img": "photos/loc_objects_ante3.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 396,
+"clip": "build/clips/c29_chariot.mp4",
+"n": 1
+},
+{
+"s": 397,
+"img": "photos/met_chariot_tablet.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "A king in his chariot",
+"sub": "reign of Thutmose IV"
+},
+{
+"s": 398,
+"img": "photos/met_tut_head.jpg",
+"a": [
+0.0,
+0.0,
+0.7,
+0.7
+],
+"b": [
+0.034999999999999976,
+0.034999999999999976,
+0.665,
+0.665
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 399,
+"img": "photos/met_amun_tut.jpg",
+"a": [
+0.25,
+0.25,
+0.75,
+0.75
+],
+"b": [
+0.275,
+0.275,
+0.725,
+0.725
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 400,
+"img": "photos/loc_gold_stick.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "CLUBFOOT + DYING BONE",
+"bigsub": ""
+},
+{
+"s": 401,
+"img": "photos/met_emb_kerchief_blue.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "MALARIA",
+"bigsub": ""
+},
+{
+"s": 402,
+"img": "photos/loc_outer_coffin.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "A BROKEN LEG?",
+"bigsub": ""
+},
+{
+"s": 403,
+"img": "photos/met_tut_necklace.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "SICKLE-CELL?",
+"bigsub": ""
+},
+{
+"s": 404,
+"img": "photos/met_tut_necklace.jpg",
+"a": [
+0.3,
+0.2,
+0.7,
+0.8
+],
+"b": [
+0.32,
+0.22999999999999993,
+0.6799999999999999,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Necklace restrung with amulets and a faience cartouche bea",
+"sub": "ca. 1328\u20131318 BCE"
+},
+{
+"s": 405,
+"img": "photos/loc_mask_lc.jpg",
+"a": [
+0.3,
+0.3,
+0.7,
+0.8
+],
+"b": [
+0.32,
+0.32500000000000007,
+0.6799999999999999,
+0.775
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 406,
+"img": "photos/px_mask_close2.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Lemmy / Pexels",
+"big": "~19",
+"bigsub": "his age at death \u00b7 around 1323 BC"
+},
+{
+"s": 407,
+"img": "photos/loc_valley_kings.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 408,
+"img": "photos/loc_throne_couple.jpg",
+"a": [
+0.5,
+0.0,
+1.0,
+0.7
+],
+"b": [
+0.525,
+0.034999999999999976,
+0.975,
+0.665
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 409,
+"img": "photos/loc_tomb_entrance.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 410,
+"img": "photos/loc_passage.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 411,
+"img": "photos/px_kv62_chamber.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.12999999999999995,
+0.77,
+0.6699999999999999
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels"
+},
+{
+"s": 412,
+"img": "photos/px_kv62_chamber.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels",
+"big": "FOUR",
+"bigsub": "small rooms"
+},
+{
+"s": 413,
+"img": "photos/loc_seti_tomb.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+],
+"kick": "Real photograph",
+"title": "Inside the tomb of Seti I",
+"sub": "one of the great royal tombs"
+},
+{
+"s": 413,
+"img": "photos/px_valley_road.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Muhammed Fatih Beki / Pexels",
+"kick": "Today",
+"title": "The road to the Valley of the Kings",
+"sub": ""
+},
+{
+"s": 414,
+"img": "photos/loc_valley_1.jpg",
+"a": [
+0.0,
+0.0,
+0.62,
+0.62
+],
+"b": [
+0.030999999999999972,
+0.030999999999999972,
+0.589,
+0.589
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 415,
+"img": "photos/loc_tut_tomb_tent.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 416,
+"img": "photos/px_kv62_chamber.jpg",
+"a": [
+0.5,
+0.0,
+1.0,
+0.6
+],
+"b": [
+0.525,
+0.02999999999999997,
+0.975,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels"
+},
+{
+"s": 417,
+"img": "photos/px_kv62_chamber.jpg",
+"a": [
+0.6,
+0.1,
+0.95,
+0.5
+],
+"b": [
+0.6174999999999999,
+0.11999999999999997,
+0.9324999999999999,
+0.48
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels"
+},
+{
+"s": 418,
+"clip": "build/clips/c47_tomb_light.mp4",
+"n": 1
+},
+{
+"s": 419,
+"img": "photos/loc_passage.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "2019",
+"bigsub": "Getty Conservation Institute"
+},
+{
+"s": 420,
+"img": "photos/px_kv62_chamber.jpg",
+"a": [
+0.0,
+0.0,
+0.5,
+0.5
+],
+"b": [
+0.024999999999999994,
+0.024999999999999994,
+0.475,
+0.475
+],
+"n": 1,
+"credit": "Photo: AXP Photography / Pexels",
+"big": "MICROBES",
+"bigsub": ""
+},
+{
+"s": 421,
+"clip": "build/clips/c30_painters.mp4",
+"n": 1
+},
+{
+"s": 422,
+"img": "photos/px_valley_visitors.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Photo: Ryan Guo / Pexels"
+},
+{
+"s": 423,
+"clip": "build/clips/c31_sealing.mp4",
+"n": 1
+},
+{
+"s": 425,
+"img": "photos/loc_viscera_coffin.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "A miniature gold coffin",
+"sub": "for the king's internal organs"
+},
+{
+"s": 426,
+"img": "photos/loc_viscera_coffin.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "NEFERNEFERUATEN",
+"bigsub": "an older royal name beneath his"
+},
+{
+"s": 426,
+"img": "photos/loc_canopic_chest.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 426,
+"img": "photos/loc_canopic_lids.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"kick": "Real photograph",
+"title": "Lids of the four canopic jars",
+"sub": ""
+},
+{
+"s": 427,
+"img": "photos/loc_guardian2.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 428,
+"img": "photos/px_mask_3q.jpg",
+"a": [
+0.1,
+0.15,
+0.9,
+0.6
+],
+"b": [
+0.13999999999999996,
+0.17250000000000001,
+0.8600000000000001,
+0.5775
+],
+"n": 1,
+"credit": "Photo: Tito Zzzz / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 428,
+"img": "photos/px_mask_close.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Photo: Ayman Mahmoud / Pexels"
+},
+{
+"s": 429,
+"img": "photos/px_mask_soft.jpg",
+"a": [
+0.1,
+0.2,
+0.9,
+0.7
+],
+"b": [
+0.13999999999999996,
+0.22499999999999998,
+0.8600000000000001,
+0.6749999999999999
+],
+"n": 1,
+"credit": "Photo: Tito Zzzz / Pexels",
+"big": "DEBATED",
+"bigsub": ""
+},
+{
+"s": 430,
+"img": "photos/loc_tomb_entrance.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 431,
+"img": "photos/loc_objects_ante2.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 432,
+"img": "photos/loc_painted_casket.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 433,
+"img": "photos/loc_valley_kings.jpg",
+"a": [
+0.4,
+0.4,
+1.0,
+1.0
+],
+"b": [
+0.42999999999999994,
+0.42999999999999994,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 434,
+"clip": "build/maps/hittite.mp4",
+"n": 1
+},
+{
+"s": 437,
+"clip": "build/clips/c46_queen_letter.mp4",
+"n": 1
+},
+{
+"s": 439,
+"clip": "build/clips/c17_tablet.mp4",
+"n": 1,
+"quote": "\"My husband has died.\""
+},
+{
+"s": 440,
+"clip": "build/clips/c17_tablet.mp4",
+"n": 1,
+"quote": "\"A son I have not.\""
+},
+{
+"s": 441,
+"img": "photos/met_hittite_goddess.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"b": [
+0.22999999999999993,
+0.12999999999999995,
+0.77,
+0.6699999999999999
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"quote": "\"But to you, they say, the sons are many.\""
+},
+{
+"s": 442,
+"img": "photos/px_hattusa_gate.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: \u00f6zhan Haz\u0131rlar / Pexels",
+"quote": "\"If you would give me one son of yours, he would become my husband.\""
+},
+{
+"s": 443,
+"clip": "build/clips/c33_hattusa.mp4",
+"n": 1,
+"quote": "\"Never shall I pick out a servant of mine and make him my husband.\""
+},
+{
+"s": 444,
+"img": "photos/px_hattusa_lion.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: K\u00fcr\u015fad \u00c7. / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 445,
+"img": "photos/met_hittite_ingot.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Ingot with Hittite hieroglyphs",
+"sub": "ca. 14th\u201313th century BCE"
+},
+{
+"s": 446,
+"img": "photos/met_hittite_goddess.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Hittite gold figure",
+"sub": "14th\u201313th century BC"
+},
+{
+"s": 447,
+"clip": "build/clips/c32_messenger.mp4",
+"n": 1
+},
+{
+"s": 448,
+"img": "photos/px_hattusa_gate.jpg",
+"a": [
+0.0,
+0.3,
+0.7,
+0.9
+],
+"b": [
+0.034999999999999976,
+0.3299999999999999,
+0.665,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Photo: \u00f6zhan Haz\u0131rlar / Pexels",
+"kick": "Today",
+"title": "The Lion Gate, Hattusa",
+"sub": ""
+},
+{
+"s": 448,
+"img": "photos/met_hittite_ingot.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 449,
+"clip": "build/maps/zannanza.mp4",
+"n": 1
+},
+{
+"s": 454,
+"img": "photos/loc_throne_couple.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.7
+],
+"b": [
+0.02999999999999997,
+0.034999999999999976,
+0.5700000000000001,
+0.665
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 455,
+"img": "photos/loc_throne_back.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 456,
+"img": "photos/met_nef_relief2.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 457,
+"clip": "build/clips/c34_caravan.mp4",
+"n": 1
+},
+{
+"s": 458,
+"img": "photos/loc_valley_2.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "AY",
+"bigsub": "an old official becomes king"
+},
+{
+"s": 459,
+"img": "build/gfx/card_ring.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 460,
+"img": "photos/px_valley_road.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Photo: Muhammed Fatih Beki / Pexels"
+},
+{
+"s": 461,
+"img": "photos/loc_valley_1.jpg",
+"a": [
+0.3,
+0.0,
+0.9,
+0.6
+],
+"b": [
+0.3299999999999999,
+0.02999999999999997,
+0.8700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Library of Congress",
+"big": "NO TOMB",
+"bigsub": "that we know of"
+},
+{
+"s": 463,
+"clip": "build/clips/c39_corridor_fade.mp4",
+"n": 1
+},
+{
+"s": 464,
+"clip": "build/maps/abydos.mp4",
+"n": 1
+},
+{
+"s": 466,
+"img": "build/gfx/kings_0.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 467,
+"img": "build/gfx/kings_1.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 468,
+"img": "build/gfx/kings_2.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 471,
+"img": "photos/loc_abydos_tablet.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+],
+"kick": "Real photograph",
+"title": "The Abydos King List",
+"sub": "temple of Seti I"
+},
+{
+"s": 472,
+"img": "photos/met_hat_osiride_red.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Head of an Osiride Statue of Hatshepsut",
+"sub": "ca. 1473\u20131458 BCE"
+},
+{
+"s": 473,
+"img": "photos/met_hat_sphinx.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 474,
+"clip": "build/clips/c35_chisel_cartouche.mp4",
+"n": 1
+},
+{
+"s": 475,
+"img": "build/gfx/card_kv55.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 476,
+"clip": "build/clips/c36_sand_tomb.mp4",
+"n": 1
+},
+{
+"s": 477,
+"img": "photos/loc_abydos_ancestors.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+],
+"kick": "Real photograph, 1904",
+"title": "Seti I and his son honour their ancestors",
+"sub": "Abydos, the king list"
+},
+{
+"s": 478,
+"img": "photos/px_dna.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Photo: Nicola Narracci / Pexels"
+},
+{
+"s": 479,
+"img": "photos/met_tut_head.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "2010",
+"bigsub": "not everyone accepts the results"
+},
+{
+"s": 480,
+"img": "photos/px_dna.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Photo: Nicola Narracci / Pexels"
+},
+{
+"s": 480,
+"img": "photos/loc_carter_oils.jpg",
+"a": [
+0.3,
+0.0,
+0.9,
+0.6
+],
+"b": [
+0.3299999999999999,
+0.02999999999999997,
+0.8700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 480,
+"img": "photos/met_emb_linen.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+1.0
+],
+"b": [
+0.02999999999999997,
+0.04999999999999999,
+0.5700000000000001,
+0.95
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 481,
+"img": "photos/px_cairo_hall.jpg",
+"a": [
+0.0,
+0.0,
+0.6,
+0.6
+],
+"b": [
+0.02999999999999997,
+0.02999999999999997,
+0.5700000000000001,
+0.5700000000000001
+],
+"n": 1,
+"credit": "Photo: Abd Elhamid Zaki / Pexels",
+"big": "MARC GABOLDE",
+"bigsub": "French Egyptologist"
+},
+{
+"s": 482,
+"img": "build/gfx/cousins.png",
+"gfx": true,
+"n": 2
+},
+{
+"s": 482,
+"img": "build/gfx/tree_tut_full.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 483,
+"img": "build/gfx/tree_tut.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 484,
+"img": "photos/met_nef_relief.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 485,
+"img": "build/gfx/tree_tut_full.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 486,
+"img": "build/gfx/cousins.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 487,
+"img": "build/gfx/tree_tut_full.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 488,
+"img": "build/gfx/tree_tut_dt.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 489,
+"img": "build/gfx/two_coffins.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 490,
+"img": "photos/met_princess_head.jpg",
+"a": [
+0.3,
+0.3,
+0.8,
+0.8
+],
+"b": [
+0.32500000000000007,
+0.32500000000000007,
+0.775,
+0.775
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 491,
+"img": "photos/met_isis_horus.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "WHY?",
+"bigsub": ""
+},
+{
+"s": 494,
+"img": "photos/met_osiris.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 495,
+"img": "photos/met_amun_tut.jpg",
+"a": [
+0.0,
+0.3,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.3299999999999999,
+0.5700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 496,
+"clip": "build/clips/c13_harem_garden.mp4",
+"n": 1
+},
+{
+"s": 497,
+"img": "photos/loc_anubis.jpg",
+"a": [
+0.3,
+0.3,
+0.9,
+0.9
+],
+"b": [
+0.3299999999999999,
+0.3299999999999999,
+0.8700000000000001,
+0.8700000000000001
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 498,
+"img": "photos/loc_canopic_lids.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 499,
+"img": "photos/met_amun_tut.jpg",
+"a": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.22999999999999993,
+0.024999999999999994,
+0.77,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 500,
+"img": "photos/met_isis_horus.jpg",
+"a": [
+0.2,
+0.3,
+0.8,
+0.9
+],
+"b": [
+0.22999999999999993,
+0.3299999999999999,
+0.77,
+0.8700000000000001
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 501,
+"clip": "build/clips/c37_alexandria.mp4",
+"n": 1
+},
+{
+"s": 503,
+"img": "photos/met_ptolemy2_coin.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "Coin of Ptolemy II",
+"sub": ""
+},
+{
+"s": 504,
+"img": "photos/met_ptol_queen_head.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "A Ptolemaic queen",
+"sub": "270\u2013250 BC"
+},
+{
+"s": 505,
+"img": "photos/met_ptolemy2_coin.jpg",
+"a": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"b": [
+0.22999999999999993,
+0.22999999999999993,
+0.77,
+0.77
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "PHILADELPHOI",
+"bigsub": "\"the sibling-lovers\""
+},
+{
+"s": 506,
+"img": "photos/met_ptol_queen_statue.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "A Ptolemaic queen, perhaps Cleopatra",
+"sub": ""
+},
+{
+"s": 507,
+"img": "photos/met_census_letter.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"kick": "Real object",
+"title": "A letter on papyrus, in Greek",
+"sub": "Roman Egypt, 3rd century AD"
+},
+{
+"s": 508,
+"img": "photos/met_census_letter.jpg",
+"a": [
+0.0,
+0.0,
+0.8,
+0.5
+],
+"b": [
+0.03999999999999998,
+0.024999999999999994,
+0.76,
+0.475
+],
+"n": 1,
+"credit": "The Met, Open Access",
+"big": "1 IN 6",
+"bigsub": "marriages in some towns \u00b7 by some counts"
+},
+{
+"s": 508,
+"img": "photos/met_census_letter.jpg",
+"a": [
+0.2,
+0.5,
+1.0,
+1.0
+],
+"b": [
+0.23999999999999994,
+0.525,
+0.96,
+0.975
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 509,
+"img": "photos/met_isis_horus.jpg",
+"a": [
+0.25,
+0.1,
+0.75,
+0.6
+],
+"b": [
+0.275,
+0.12499999999999997,
+0.725,
+0.575
+],
+"n": 1,
+"credit": "The Met, Open Access"
+},
+{
+"s": 510,
+"img": "photos/px_mask_front.jpg",
+"a": [
+0.04,
+0.04,
+0.96,
+0.96
+],
+"b": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"n": 1,
+"credit": "Photo: Ayman Mahmoud / Pexels"
+},
+{
+"s": 511,
+"img": "photos/px_mask_side.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Photo: Tito Zzzz / Pexels"
+},
+{
+"s": 512,
+"img": "photos/px_mask_close2.jpg",
+"a": [
+0.2,
+0.1,
+0.8,
+0.6
+],
+"b": [
+0.22999999999999993,
+0.12499999999999997,
+0.77,
+0.575
+],
+"n": 1,
+"credit": "Photo: Lemmy / Pexels",
+"kick": "Today",
+"title": "",
+"sub": ""
+},
+{
+"s": 515,
+"img": "photos/loc_carter_incision.jpg",
+"a": [
+0.0,
+0.0,
+0.62,
+0.62
+],
+"b": [
+0.030999999999999972,
+0.030999999999999972,
+0.589,
+0.589
+],
+"n": 1,
+"credit": "Library of Congress"
+},
+{
+"s": 516,
+"clip": "build/clips/c25_cane_walk.mp4",
+"n": 1
+},
+{
+"s": 517,
+"img": "build/gfx/tree_tut_full.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 518,
+"img": "build/gfx/two_coffins.png",
+"gfx": true,
+"n": 1
+},
+{
+"s": 519,
+"img": "photos/loc_abydos_tablet.jpg",
+"a": [
+0.3,
+0.2,
+0.9,
+0.8
+],
+"b": [
+0.3299999999999999,
+0.22999999999999993,
+0.8700000000000001,
+0.77
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+]
+},
+{
+"s": 520,
+"img": "photos/loc_abydos_ancestors.jpg",
+"a": [
+0.0,
+0.2,
+0.6,
+0.9
+],
+"b": [
+0.02999999999999997,
+0.23500000000000004,
+0.5700000000000001,
+0.865
+],
+"n": 1,
+"credit": "Library of Congress",
+"crop": [
+0.05,
+0.08,
+0.5,
+0.93
+]
+},
+{
+"s": 521,
+"img": "photos/px_mask_cairo.jpg",
+"a": [
+0.14,
+0.12,
+0.86,
+0.88
+],
+"b": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"n": 1,
+"credit": "Photo: Radwa Magdy / Pexels"
+},
+{
+"s": 522,
+"clip": "build/clips/c39_corridor_fade.mp4",
+"n": 1
+}
+]

@@ -206,3 +206,8 @@ production/tut_bloodline/build/voicetest/
 production/tut_bloodline/build/*.log
 production/tut_bloodline/build/parts/
 production/tut_bloodline/build/*.mp4
+production/tut_bloodline/build/maps/
+production/tut_bloodline/build/gfx/
+production/tut_bloodline/build/mix.wav
+production/tut_bloodline/build/gfx_sheet.jpg
+production/tut_bloodline/build/_*.wav
