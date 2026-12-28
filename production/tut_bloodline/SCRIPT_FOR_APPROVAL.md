@@ -1,457 +1,616 @@
-# His Parents Were Brother and Sister – And Tutankhamun's Body Paid the Price (script for approval)
+# His Parents Were Brother and Sister – And Tutankhamun's Body Paid the Price (script for approval, v2)
 
-**Format:** modelled on @ProfessorMomento's biggest video, "No King Was More Inbred – And His Body Paid the Price" (3.8M views). We use the same engine as that video:
-- a body and an autopsy up front;
-- a family tree walked wedding by wedding;
-- one number on screen as a "red line";
-- science reveals held back until the end.
+**Format:** written in the style of @ProfessorMomento's scripts (studied from his full transcripts):
+- He talks directly to the viewer ("look at this…", "remember her").
+- Details planted early and paid off later.
+- A recurring refrain, dry humour, and date-and-place headers.
+- "Natural experiments" (same king, different wife).
+- One number as a red line.
+- A "why didn't they stop?" chapter, then an epilogue showing it never stopped.
+- The like-request is a joke.
+- Wording and jokes are our own; nothing is copied.
 
-Our twist is ancient Egypt and the 2010 DNA study.
+**Length:** about 5,000 words of narration. With an ElevenLabs documentary voice (about 150 words a minute) plus pauses, the film runs **about 33–35 minutes**.
 
-**Length:** about 2,800 words of narration. At the Kokoro voice's pace (Pompeii: 2,740 words gave 20.3 min), that is about 21 minutes. It can be extended to about 26 min if wanted (more on Hatshepsut, Amarna and the 1922 discovery).
+**Visuals:** real material first: the mask, coffins, Burton's 1922–25 photos, the royal mummies, museum objects and Amarna art. AI video (Gemini Omni via Composio) only for scenes no photo can show; these are marked **[AI]**. MapPro satellite maps. An animated family tree with the gold number box and the red line at 25%.
 
-**Style (no 3D):**
-- Real photos only:
-  - the gold mask and coffins;
-  - Harry Burton's 1922–25 excavation photos (public domain);
-  - the royal mummies;
-  - objects from the Met, Cairo, Berlin and the Louvre;
-  - Amarna reliefs.
-- MapPro satellite maps.
-- An animated family tree (the recurring device), with the inbreeding number in a gold box.
-- Cuts every 3–4 s; every chapter ends on an open question.
-- Optional: a few AI clips for scenes no photo can show (1925 unwrapping, embalming), if a budget is approved.
-
-**Facts:** [T#] refers to `research.md` and is not spoken. Disputed points are flagged in the narration.
+**Facts:** [T#] refers to `research.md` and is not spoken.
 
 ---
 
 ## COLD OPEN
 
-[The gold mask, slow push-in. Hard cut to Burton's 1925 photo of the mummy's head.]
+[The gold mask, slow push-in.]
 
-This is the most famous face in the world. Gold, blue glass, and the calm eyes of a young god. [T24]
+Look at this face. Gold, blue glass, and the calm eyes of a young god. It is probably the most famous face in the world. [T24]
 
-But this is the face of a mask. Underneath it lay a nineteen-year-old boy. [T25]
+But it's a mask. And under it lay a nineteen-year-old boy. [T25]
 
-His left foot was turned inward. Bones inside that foot were slowly dying. His blood carried the deadliest form of malaria known to man. And his left thigh bone was broken. [T5, T6, T9]
+[Hard cut: Burton's 1925 photo of the mummy's head.]
 
-[Walking sticks, one after another, quick cuts.]
+His left foot was twisted inward. Inside that foot, two bones were slowly dying. In his blood there was the parasite of the deadliest malaria on Earth. And his left thigh bone was broken. [T5, T6, T9]
 
-In his tomb, the archaeologists counted about one hundred and thirty walking sticks. [T7]
+[Walking sticks, quick cuts.]
+
+In his tomb, the archaeologists counted about a hundred and thirty walking sticks. [T7]
 
 [Two tiny coffins.]
 
-And in a wooden box, two tiny coffins. Inside them were his daughters. Neither of them was ever born alive. [T13]
+And in a plain wooden box, two tiny coffins. Inside them, his two daughters. Neither of them was ever born alive. [T13]
 
-[Family-tree graphic: two silhouettes join, an arrow leads to TUTANKHAMUN.]
+[Family-tree graphic: two silhouettes join; an arrow leads to TUTANKHAMUN.]
 
-In 2010, a team of scientists took DNA from the royal mummies of Egypt. And they announced something that sounds impossible. The mother and father of Tutankhamun were brother and sister. [T1, T2]
+This boy is not bad luck. He is the end result of a plan, a plan two hundred and fifty years in the making.
+
+In 2010, scientists took DNA from the royal mummies of Egypt. And they announced something that sounds impossible. Tutankhamun's mother and father were brother and sister. [T1, T2]
 
 [Number card: CHARLES II OF SPAIN · 25.4%]
 
-Geneticists have a number for this. Charles the Second of Spain, the Habsburg king, is usually called the most inbred ruler in history. His number is twenty-five point four per cent. [T19]
+Geneticists have a number for this. The Habsburg king Charles the Second of Spain is usually called the most inbred ruler in European history. His number: twenty-five point four per cent. It took his family two hundred years of weddings to get there. [T19]
 
-[Number card: TUTANKHAMUN · 25%+]
+[Number card: TUTANKHAMUN · 25%]
 
-If the DNA is right, Tutankhamun reached the same number in a single generation. [T18, T2]
+Tutankhamun, if the DNA is right, reached the same number in a single generation. [T2, T18]
 
-How does a family get there? Why would the most powerful dynasty on Earth marry its own sisters, again and again? And did it kill the boy behind the mask?
+How does a family get there? Why would the richest dynasty in the world marry its own sisters, again and again, when it could have had any bride it wanted? And did it kill the boy behind the mask?
 
-Let's go through the family tree. Wedding by wedding. Body by body.
+This is Ancient World Files. Let's go through the family tree. Wedding by wedding. Body by body.
 
 [Title: HIS PARENTS WERE BROTHER AND SISTER]
 
-## CHAPTER 1: THE AUTOPSY
+## CHAPTER 1: WONDERFUL THINGS
 
-[Burton photos: KV15, the coffin on trestles, men in white shirts. Clock card: 11 NOVEMBER 1925 · 9:45 AM.]
+[Satellite map: Luxor, the Nile, the Valley of the Kings. Card: VALLEY OF THE KINGS · 4 NOVEMBER 1922.]
 
-The eleventh of November, 1925. Valley of the Kings, near Luxor. [T11]
+Valley of the Kings, the fourth of November, 1922. [T24]
 
-Three years after Howard Carter first broke into the tomb, the king himself is finally about to be examined. [T24]
+For five seasons, the English archaeologist Howard Carter has dug in this valley and found almost nothing. His sponsor, Lord Carnarvon, is ready to stop paying. This is the last season.
 
-The coffin has been carried into a neighbouring tomb, the empty tomb of Seti the Second, where there is room to work. Two doctors stand beside it. Douglas Derry, an anatomist from Cairo. And Saleh Bey Hamdi. [T11]
+[Burton photo: the steps of KV62.]
 
-[The solid gold coffin, close-ups of the face and hands.]
+Then a water boy, or a workman, depending on who tells the story, uncovers a step cut into the rock. Then a second. Then sixteen. At the bottom, a sealed door.
 
-The innermost coffin is not wood. It is solid gold. Around a hundred and ten kilos of it. [T24]
+[Burton photo: Carter and Carnarvon.]
 
-And there is a problem. When the king was buried, the priests poured buckets of sacred black resin over him. Over three thousand years it set like tar. The mummy is glued to the bottom of the coffin. And the gold mask is glued to his face. [T11]
+Carter covers it all up again and sends a telegram to England. Carnarvon takes the next ship.
 
-[Burton photo of the wrapped body.]
+[Card: 26 NOVEMBER 1922.]
 
-They try heat. They try knives. Nothing comes loose.
+On the twenty-sixth of November, Carter makes a small hole in the second door. Hot air rushes out. He holds up a candle. Behind him, Carnarvon asks if he can see anything.
+
+[Burton photo: the Antechamber, gilded couches, chariots, chests.]
+
+"Yes," Carter says. "Wonderful things." [T24]
+
+Gilded beds in the shape of animals. Chariots. Chests. Statues. More than five thousand objects. The only royal tomb in the valley found almost intact.
+
+[Photo: Lord Carnarvon. Card: APRIL 1923.]
+
+And now a detail that will matter later. A few months after the opening, Lord Carnarvon is bitten on the cheek by a mosquito. Shaving, he cuts the bite open. It gets infected. Blood poisoning. In April 1923 he dies in Cairo.
+
+[Newspaper headlines, 1923.]
+
+The newspapers have their story: the curse of the pharaoh. [T31]
+
+For the record: in 2002, a doctor checked what happened to the Europeans who were there when the tomb and the coffins were opened. They did not die any sooner than other people of their time. There was no curse. [T31]
+
+Just a mosquito. Remember that mosquito.
+
+## CHAPTER 2: THE AUTOPSY
+
+[Burton photos: tomb KV15, trestles, the coffin. Card: 11 NOVEMBER 1925 · 9:45 AM.]
+
+The eleventh of November, 1925, at a quarter to ten in the morning. Three years after the discovery, the king himself is finally about to be examined. [T11]
+
+The coffin has been carried into a neighbouring tomb, the tomb of Seti the Second, where there is room to work. Beside it stand an anatomist from Cairo, Douglas Derry, and an Egyptian doctor, Saleh Bey Hamdi. [T11]
+
+[The solid gold coffin, close-ups.]
+
+The innermost coffin is not wood. It is solid gold. About a hundred and ten kilos of it. Today that much gold would be worth more than ten million dollars. [T24]
+
+[AI: priests in a dim burial chamber pouring dark resin over a wrapped body in a gold coffin.]
+
+And there is a problem. At the funeral, the priests poured buckets of sacred black resin over the body. In three thousand years it set like tar. The king is glued to the bottom of his coffin. And the gold mask is glued to his face. [T11]
+
+[Burton photo: the wrapped body.]
+
+They try leaving it in the sun. They try heat. They try knives.
+
+Nothing comes loose.
 
 So the decision is made. The body comes apart.
 
-The head is separated from the neck. The arms and legs are taken off at the joints. The torso is cut free of the coffin. [T11]
+[AI: 1920s lab by lamplight, men in white shirts around a coffin, tools on a cloth; hands only, no faces.]
 
-[Black. Then Harrison's X-ray plate, 1968.]
+The head is separated from the neck. The arms and legs are detached at the joints. The torso is cut free of the coffin. And then, piece by piece, the king is laid back together on a tray of sand. [T11]
 
-Forty-three years later, in 1968, a team from Liverpool led by R.G. Harrison X-rays what is left. They find that the breastbone and the front of the ribcage are gone. [T12]
+[Black. Then Harrison's 1968 X-ray plate.]
 
-And in the skull they see loose fragments of bone. For decades this becomes the most famous clue in Egyptology: proof, some say, that the boy king was murdered with a blow to the head. [T10]
+Forty-three years later, in 1968, a team from Liverpool X-rays what is left. The breastbone is gone. The front of the ribcage is gone. [T12]
 
-Hold on to that idea. We will come back to it.
+And inside the skull they see loose fragments of bone. For decades this is Egyptology's favourite clue: the boy king, some say, was murdered with a blow to the back of the head. [T10]
 
-Because the real story of this body doesn't start in 1925. It starts two hundred and fifty years before the boy was born. With a wedding.
+Remember those fragments. We'll come back to them.
 
-## CHAPTER 2: THE GODS MARRIED THEIR SISTERS
+Because the story of this body doesn't start in 1925. It starts two hundred and fifty years before the boy was born.
 
-[Satellite map: the Nile valley, Thebes highlighted. Then a relief of Osiris and Isis.]
+With a wedding.
 
-To understand Tutankhamun's family, you have to understand who the Egyptians believed their kings were.
+## CHAPTER 3: THE GODS MARRIED THEIR SISTERS
 
-A pharaoh was not just a man. He was the living Horus. The son of the gods on earth.
+[Relief of Osiris, Isis and Horus.]
 
-And the gods kept marriage in the family. Osiris, the first king of Egypt in Egyptian myth, married his sister Isis. Their son was Horus. Every pharaoh claimed to be him.
+To understand this family, you have to understand who the Egyptians thought their kings were.
 
-[Statue and coffin of Ahmose-Nefertari. Dates on screen: c. 1550 BC.]
+A pharaoh was not just a man. He was the living Horus. The son of the gods, on earth.
 
-So when the eighteenth dynasty begins, around 1550 BC, the man who founds it, Ahmose the First, marries Ahmose-Nefertari. His sister. [T17]
+And the gods kept marriage in the family. Osiris, the first king of Egypt in Egyptian myth, married his sister Isis. Their son was Horus. And every pharaoh claimed to be that son.
 
-She becomes one of the most honoured queens Egypt ever had. Worshipped for centuries after her death.
+[Card: c. 1550 BC. Satellite map: the Nile valley, Thebes highlighted.]
 
-[Family tree: AHMOSE = AHMOSE-NEFERTARI, line drawn in gold.]
+Around 1550 BC, a prince from Thebes called Ahmose drives out the foreign kings who have ruled the north of Egypt for a century. The eighteenth dynasty begins. The richest and most powerful family ancient Egypt ever produced.
 
-A few generations later, Thutmose the Second marries Hatshepsut. His half-sister. Both are children of Thutmose the First, by different mothers. [T17]
+[Statue of Ahmose-Nefertari.]
 
-[Hatshepsut statue, the Met.]
-
-And after her husband's death, Hatshepsut does something no one expects. She takes the throne herself, as pharaoh.
-
-Why did they do it? Partly for the gods. And partly for a very practical reason. A royal daughter who marries outside the family carries a claim to the throne with her. Marry her to her brother, and the claim stays at home.
+And who does Ahmose marry? Ahmose-Nefertari. His sister. [T17]
 
 [Graphic: two copies of a gene, a red mark on one.]
 
-Now, what does this do to a body?
+Before we follow this family any further, you need to know what that does to a body. It's simpler than it sounds.
 
-Every gene you have comes in two copies. One from your mother, one from your father. If one copy is faulty, the other usually covers for it. You never notice.
+Every gene you have comes in two copies. One from your mother, one from your father. If one copy is broken, the other usually does the job. You never notice. It's like having two keys to the same door. Lose one, and you still get in.
 
-The danger begins when both parents carry the same faulty copy, because they inherited it from the same ancestor. Then there is no backup.
+The danger comes when both parents carry the same broken copy, because they got it from the same ancestor. Then both keys are broken. And the door stays shut.
 
-[Number scale on screen: COUSINS 6.25% · UNCLE + NIECE 12.5% · BROTHER + SISTER 25%]
+[Number scale builds on screen: COUSINS 6.25% · UNCLE + NIECE 12.5% · BROTHER + SISTER 25%]
 
-Geneticists measure this with the inbreeding coefficient. The chance that both copies of a gene come from the same ancestor. [T18]
+Geneticists call this the inbreeding coefficient: the chance that both copies of a gene come from the same ancestor. [T18]
 
-For most of us it is close to zero. A child of first cousins: six per cent. A child of an uncle and his niece: twelve and a half. A child of a brother and a sister: twenty-five.
+For most of us it's close to zero. A child of first cousins: about six per cent. A child of an uncle and his niece: twelve and a half. A child of a brother and a sister: twenty-five.
 
-[Red line drawn at 25%.]
+[A red line is drawn across the scale at 25%.]
 
-Twenty-five per cent. That is our red line. Remember it.
+Twenty-five per cent. That is our red line. Keep it in mind.
 
-## CHAPTER 3: THE KING WHO MARRIED A COMMONER
+## CHAPTER 4: THE HAREM THAT SAVED THE DYNASTY
 
-[Colossal head of Amenhotep III (British Museum). Satellite map: Thebes, Malqata palace.]
+[Family tree: AHMOSE = AHMOSE-NEFERTARI. Gold box: 0%.]
 
-Two hundred years after Ahmose, Egypt is the richest country on Earth. Its king is Amenhotep the Third.
+So the first royal couple of the new dynasty are brother and sister. Their son, Amenhotep the First, starts life right on the red line. [T17, T18]
 
-Gold from Nubia. Tribute from Syria. Letters from Babylon begging him for a share of it.
+[CT image: the never-unwrapped mummy of Amenhotep I, 2021.]
+
+We can actually look at him. His mummy is one of the very few royal mummies that has never been unwrapped. In 2021, scientists scanned it digitally, layer by layer, without touching the bandages. A man of about thirty-five. Curly hair. A narrow chin, like his father's. [T32]
+
+[Card: AMENHOTEP I · NO SON SUCCEEDED HIM.]
+
+And here's the thing. Amenhotep the First left no son who succeeded him. [T33]
+
+The next king, Thutmose the First, is probably a general. His mother is not a princess. She is a woman of no royal family at all. [T33]
+
+[Hatshepsut statue, the Met.]
+
+Thutmose the First has a daughter by his queen: Hatshepsut. And a son by a lesser wife: Thutmose the Second. And what does the family do? It marries them to each other. Half-brother and half-sister. [T17]
+
+Now watch what happens. Same king, two wives. An experiment no laboratory could set up more neatly.
+
+[Family tree: THUTMOSE II with two lines, one to HATSHEPSUT, one to ISET.]
+
+With Hatshepsut, his half-sister, Thutmose the Second has a daughter. Only a daughter.
+
+With a woman of the harem, a minor wife called Iset, he has a son. Thutmose the Third. [T34]
+
+[Statue of Thutmose III.]
+
+And Thutmose the Third becomes the greatest warrior king Egypt ever had. Seventeen campaigns into Syria. An empire from the Euphrates to Nubia. [T34]
+
+[Hatshepsut as king, sphinx and statues.]
+
+But first, Hatshepsut does something no one expects. When her husband dies, she rules for the little boy. And then she simply crowns herself. Pharaoh. A woman in the false beard of a king, for more than twenty years.
+
+[Graphic: the list of 18th-dynasty kings, each with the mother's name.]
+
+Now look at the mothers of the kings who came next. Thutmose the Third: son of a minor wife. Amenhotep the Second: as far as we know, his mother was not a king's daughter either. Amenhotep the Third: son of a minor wife called Mutemwiya. [T34]
+
+The sister marriages produce the queens and the titles. But again and again, the boys who actually grow up and rule are the sons of women from outside.
+
+The harem kept bringing fresh blood into the family. And that kept the dynasty alive.
+
+Until one king decided to do things differently.
+
+## CHAPTER 5: THE KING WHO MARRIED A COMMONER
+
+[Colossal head of Amenhotep III (British Museum). Card: c. 1390 BC.]
+
+Around 1390 BC, Amenhotep the Third takes the throne. And Egypt is the richest country on Earth.
+
+[Amarna letters, cuneiform tablets.]
+
+Gold from Nubia. Tribute from Syria. Kings in Babylon and in Mitanni write him letters asking for gold, because in Egypt, they say, gold is as common as dust. [T35]
 
 [Head of Queen Tiye (Berlin), slow push-in.]
 
-And this king does something surprising. His Great Royal Wife is not his sister. She is Tiye, the daughter of a courtier called Yuya and his wife Thuya. Not royal blood at all. [T27]
+And as his Great Royal Wife, the most important woman in the land, he chooses Tiye. Not his sister. Not a princess. The daughter of a courtier called Yuya and his wife Thuya. [T27]
 
-[Mummies of Yuya and Thuya, Cairo.]
+[Mummies of Yuya and Thuya.]
 
-We can look at her parents today. Their tomb was found almost untouched in 1905. Yuya and Thuya are among the best-preserved mummies ever found. [T27]
+You can look her parents in the face today. Their tomb was found almost untouched in 1905. They are among the best-preserved mummies ever found. [T27]
 
-[Family tree: AMENHOTEP III = TIYE. Number box: 0%.]
+[Family tree: AMENHOTEP III = TIYE. Gold box: ~0%.]
 
-Fresh blood. For the family tree, that is good news. Their children start with a number close to zero.
+Fresh blood. For this family tree, that's good news. The children of Amenhotep and Tiye start with a number close to zero.
 
-But then Amenhotep does something else.
+[Chair of Sitamun from the tomb of Yuya and Thuya.]
 
-[Relief or name of Sitamun; chair of Sitamun from Yuya and Thuya's tomb.]
+But late in his reign, Amenhotep does something else. He takes his own daughter Sitamun as a wife. And she receives the highest title a woman could hold: Great Royal Wife. Another daughter, Iset, may have followed. [T16]
 
-In the last decade of his reign, he takes his own daughter, Sitamun, as a wife. She receives the highest title a woman could hold: Great Royal Wife. Another daughter, Iset, may have followed. [T16]
+[Chair detail: Sitamun's name.]
 
-[Back to Tiye's head.]
+This is her chair. It was found in her grandparents' tomb.
 
-And Tiye herself? She had other children. A son who would change the world. And at least one daughter whose name we still don't know for certain.
+[Back to Tiye.]
 
-[Miniature coffin with the lock of hair.]
+Tiye herself has several children. One of them is a son who will turn the world upside down. And at least one is a daughter whose name we still can't be sure of.
 
-Remember Tiye. Because when Carter emptied Tutankhamun's tomb, he found a set of tiny coffins, one inside the other. Inside the smallest one lay a single lock of hair. And on it was written the name of Queen Tiye. [T4]
+[The miniature coffins nested inside each other; then the lock of hair.]
 
-Why would a boy king be buried with his grandmother's hair?
+Remember Tiye. When Carter emptied Tutankhamun's tomb, he found a set of miniature coffins, one inside the other, like Russian dolls. In the smallest lay a single lock of hair. And on it was written the name of Queen Tiye. [T4]
 
-## CHAPTER 4: THE HERETIC
+Why would a boy king be buried with a lock of his grandmother's hair?
 
-[Colossal statue of Akhenaten from Karnak (Cairo): long face, narrow eyes, heavy hips.]
+## CHAPTER 6: THE HERETIC
+
+[Colossal statue of Akhenaten from Karnak (Cairo): the long face, narrow eyes, heavy hips.]
 
 Tiye's son becomes king as Amenhotep the Fourth. A few years later he changes his name to Akhenaten.
 
 And he tears his country apart.
 
-[Aten disc reliefs, rays ending in hands.]
+[Aten reliefs: the sun disc with rays ending in hands.]
 
-He shuts out the old gods. He replaces them with one: the Aten, the disc of the sun. He builds a new capital in the desert, a city no one had lived in before, at a place we now call Amarna.
+For two thousand years, Egypt has worshipped hundreds of gods. Akhenaten pushes them aside for one: the Aten, the disc of the sun. The temples of Amun are closed. The god's name is chiselled off monuments up and down the country.
 
-[Satellite map: Thebes to Amarna, about 300 km north. Route line.]
+[Satellite map: Thebes to Amarna, route line, distance card ~280 KM.]
 
-And he has himself portrayed like no pharaoh before him.
+And then he leaves. Around two hundred and eighty kilometres north, as the crow flies, he builds a brand-new capital in the empty desert. Akhetaten, "Horizon of the Aten". Today we call the place Amarna.
 
-[Karnak colossus details; the family stela, Berlin.]
+[AI: aerial view of a new white-walled city rising in the desert beside the Nile, workers and scaffolding, c. 1345 BC.]
 
-Look at these statues. A long, drooping face. A narrow chest. A swollen belly. Wide hips, almost like a woman's.
+Palaces, temples open to the sky, whole districts. Built in just a few years.
 
-For a hundred years doctors looked at these images and made diagnoses from them. Marfan syndrome. A hormone disorder. Some kind of inherited deformity. Proof, they said, of what generations of inbreeding had done to this family. [T8]
+[Karnak colossus details; the Berlin family stela.]
 
-[Graphic: the KV55 skull, CT slice.]
+And he has himself shown like no pharaoh before him. Look at these statues. A long, drooping face. A narrow chest. A swollen belly. Wide hips, almost like a woman's.
 
-In 2010, the scientists tested this too. And they found no sign of any of those diseases. Not in the body they believed was Akhenaten's, and not in his son's. [T8]
+For a hundred years, doctors looked at these statues and made diagnoses. Marfan syndrome. A hormone disorder. Some inherited deformity. Proof, they said, of what generations of inbreeding had done to the family. [T8]
 
-The strange body was a style. A message about a king who was neither man nor woman, but something closer to his god.
+[Graphic: CT slice of the KV55 skull.]
+
+In 2010, scientists checked. They found no sign of any of those diseases. Not in the body they believe is Akhenaten's. And not in his son's. [T8]
+
+The strange body was a style. A message: a king who was neither man nor woman, but something closer to his god.
+
+[Akhenaten's sun-disc again.]
+
+Akhenaten wanted a whole country to worship one sun. I'm asking for a lot less. If you're enjoying this, one like is enough. No temples need to be closed.
 
 [Nefertiti bust, Berlin.]
 
-His Great Royal Wife was Nefertiti. Probably the most famous queen of the ancient world. Together they had six daughters.
+His Great Royal Wife is Nefertiti. Probably the most famous queen of the ancient world. Together they have six daughters. [T36]
 
-[Amarna relief: the royal family under the Aten.]
+[Amarna relief: the royal family under the Aten, children on their laps.]
 
-But none of them was the mother of Tutankhamun.
+Six daughters. And no son.
 
-So who was?
+None of those six girls is Tutankhamun's mother. So who was?
 
-## CHAPTER 5: THE BODY IN TOMB 55
+## CHAPTER 7: THE WOMAN WITH NO NAME
 
-[Burton/Davis-era photos, Valley of the Kings, 1907. The KV55 coffin with its face torn away.]
+[1881 photos: the royal mummies laid out in Cairo.]
 
-In January 1907, a small tomb was found in the Valley of the Kings. It was given the number fifty-five. [T29]
+To find her, we need the mummies. And the story of how Egypt's kings ended up in two hiding places.
 
-Inside lay a damaged coffin. Someone in antiquity had ripped the gold face off it. Someone had cut the names out of the inscriptions. Whoever lay inside was meant to be forgotten. [T29]
+Around 1000 BC, the Valley of the Kings had been robbed again and again. So the priests gathered up the royal mummies and hid them. [T37]
 
-The bones inside have been argued over for more than a century. Some experts say they belong to a man of about twenty. Others say a man in his thirties or forties. [T3]
+[Card: 1881 · DEIR EL-BAHARI.]
 
-In 2010, the DNA team gave their answer. The man in tomb fifty-five was a son of Amenhotep the Third and Tiye. And he was the father of Tutankhamun. Most probably, they said, he was Akhenaten himself. [T2, T3]
+One hiding place was a shaft in the cliffs at Deir el-Bahari. It came to light in 1881. Inside were dozens of kings and queens. Ahmose. Ahmose-Nefertari. Thutmose the Third. Ramesses the Great. [T37]
 
-[Map card: KV35, the tomb of Amenhotep II. Burton-era photo of the side chamber.]
+[Card: 1898 · KV35.]
 
-Then they turned to another tomb. In 1898, a French archaeologist had found a side room in the tomb of Amenhotep the Second. Three unwrapped bodies lay side by side on the floor. No coffins. No names.
+The second hiding place was found in 1898, in the tomb of Amenhotep the Second. And in a side room, the French archaeologist Victor Loret found three unwrapped bodies, lying side by side on the floor. No coffins. No names. [T38]
 
-[The Elder Lady, Cairo.]
+[The Elder Lady.]
 
-One of them, an older woman with long hair, became known as the Elder Lady. Her hair was compared with the lock in Tutankhamun's miniature coffin. It matched. And in 2010 the DNA confirmed it: she was the daughter of Yuya and Thuya. The Elder Lady is Queen Tiye. [T4]
+One is an older woman with long, wavy hair. She becomes known as the Elder Lady.
 
-[The Younger Lady, Cairo. Slow, respectful framing.]
+Do you remember the lock of hair in the miniature coffin? In the 1970s, scientists compared it with her hair. It matched. And in 2010 the DNA confirmed it: she is a daughter of Yuya and Thuya. The Elder Lady is Queen Tiye. [T4]
 
-Next to her lay a younger woman. She is known only as the Younger Lady.
+[The Younger Lady. Slow, respectful framing.]
 
-The left side of her face had been smashed. A terrible wound across the mouth and jaw. Whether it happened before her death or after is still argued. [T28]
+Next to her lies a younger woman. She's known only as the Younger Lady.
 
-[Family tree assembling: AMENHOTEP III = TIYE → KV55 and YOUNGER LADY → ?]
+The left side of her face is smashed in. A terrible wound across the mouth and jaw. Whether it happened before or after her death is still argued. [T28]
 
-And here is what the DNA said about her.
+[Card: JANUARY 1907 · KV55. Photos of the tomb and the coffin with its face torn away.]
 
-She was the mother of Tutankhamun.
+Now a third body. In January 1907, a small, messy tomb is found in the valley. It's numbered fifty-five. [T29]
 
-She was a daughter of Amenhotep the Third and Tiye.
+Inside lies a coffin. In ancient times someone ripped the gold face off it and cut the names out of the inscriptions. Whoever lay inside was meant to be forgotten. [T29]
 
-And she was the full sister of the man in tomb fifty-five. [T2]
+The bones have been argued over for more than a century. A man of about twenty, say some experts. A man in his thirties or forties, say others. Akhenaten himself, or a mysterious short-lived king called Smenkhkare. [T3]
 
-[The two lines join. The gold box ticks up: 25%. It touches the red line.]
+[DNA graphic: KV55 → AMENHOTEP III + TIYE.]
+
+In 2010, the DNA team gave their answer. The man in tomb fifty-five is a son of Amenhotep the Third and Tiye. He is Tutankhamun's father. And most probably, they say, he is Akhenaten. [T2, T3]
+
+[The family tree assembles. KV55 and the YOUNGER LADY, both under AMENHOTEP III = TIYE.]
+
+And the Younger Lady?
+
+She is Tutankhamun's mother.
+
+She is a daughter of Amenhotep the Third and Tiye.
+
+And she is the full sister of the man in tomb fifty-five. [T2]
+
+[The two lines join. The gold box ticks up… 25%. It touches the red line.]
 
 Brother and sister. Same mother, same father. Their son starts life exactly on our red line. Twenty-five per cent. [T18]
 
-We still don't know her name.
+[The Younger Lady again.]
 
-## CHAPTER 6: THE BOY KING
+Amenhotep the Third had several daughters whose names we know. One of them may be this woman. But which one, no one can say. Tutankhamun's mother lies in a museum in Cairo. And she has no name. [T39]
 
-[Gold throne back panel: the king and Ankhesenamun. Clock card: c. 1332 BC.]
+[Footage card: 3 APRIL 2021 · THE PHARAOHS' GOLDEN PARADE.]
 
-The boy is born around 1342 BC, probably at Amarna. His name is Tutankhaten, "the living image of the Aten." [T14]
+In April 2021, twenty-two royal mummies were driven through Cairo in a parade, to a new museum. Kings and queens of this same family went with them. Tutankhamun did not. He still lies in his own tomb, in the valley, in a glass case. [T40]
 
-When he is about eight or nine years old, he becomes king. [T14]
+## CHAPTER 8: THE BOY KING
 
-[Restoration Stela, Cairo.]
+[Card: c. 1342 BC. Amarna relief of the princesses.]
 
-And the court around him reverses everything his father did. The old gods come back. The capital in the desert is abandoned. The boy changes his name, to Tutankhamun. "The living image of Amun." [T14]
+The boy is born around 1342 BC, probably at Amarna. His name is Tutankhaten, "the living image of the Aten". [T14]
 
-[Painted chest or ivory panel showing the couple.]
+[Card: c. 1332 BC. The Restoration Stela.]
 
-He also gets a wife. Ankhesenpaaten, soon renamed Ankhesenamun. A daughter of Akhenaten and Nefertiti. [T15]
+When he is about eight or nine, he becomes king. And the men around him undo everything his father did. The old gods come back. The city in the desert is abandoned. The boy changes his name. Tutankhaten becomes Tutankhamun, "the living image of Amun". [T14]
 
-So the new queen is his half-sister. The same father, a different mother. Another loop in the family tree. [T15]
+[Painted chest or ivory panel: the young couple.]
 
-[Throne panel again: the queen touching the king's shoulder.]
+He also gets a wife. Ankhesenpaaten, soon renamed Ankhesenamun. The third daughter of Akhenaten and Nefertiti. [T15]
 
-On the back of his golden throne they are shown together. She reaches out to touch his shoulder. It's one of the tenderest images in Egyptian art.
+So the new queen is his half-sister. Same father, different mother. Another loop in the family tree. [T15]
 
-[Now hard cut to the CT image of the feet.]
+[The back of the golden throne: the queen touches the king's shoulder.]
 
-Now look at the king himself. Not the art. The body.
+On the back of his golden throne they're shown together. She is rubbing ointment onto his shoulder. It's one of the tenderest pictures in all of Egyptian art.
+
+[Hard cut: CT of the feet.]
+
+Now forget the art. Look at the body.
 
 [Number card: LEFT FOOT · CLUBFOOT]
 
-His left foot was a clubfoot, turned inward. [T5]
+His left foot is a clubfoot, turned inward. [T5]
 
 [Number card: KÖHLER DISEASE II]
 
-In the same foot, two of the long bones were dying, cut off from their blood supply. Doctors call it Köhler disease. It is painful. Walking on that foot would have been an ordeal. [T5]
+In the same foot, two of the long bones are dying. Their blood supply has failed and the bone is breaking down. Doctors call it Köhler disease. It is painful. Every step on that foot would have hurt. [T5]
 
-[The walking sticks, many, some with worn tips.]
+[The walking sticks: plain ones, gilded ones, one with bound enemies carved under the handle.]
 
-And this explains the sticks. About a hundred and thirty of them, buried with the king. Plain ones, gilded ones, ones carved with enemies under the handle. Some show signs of wear. These were not just symbols of power. He used them. [T7]
+And now the walking sticks make sense. About a hundred and thirty were buried with him. Plain ones. Gilded ones. One with bound enemies carved into the curved handle, so that every time the king leaned on it, he pressed his enemies into the ground. And some of them show wear. [T7]
+
+These weren't just symbols of power. He used them.
 
 [Painted scene: the king shooting arrows while seated.]
 
-In some scenes Tutankhamun is shown hunting with his bow. Sitting down.
+In some scenes, Tutankhamun hunts with his bow. Sitting down. [T7]
 
 [Number card: MALARIA TROPICA]
 
-And there was more. In his body the scientists found the DNA of *Plasmodium falciparum*, the parasite of the most dangerous form of malaria. [T6]
+And there's more. In his body, the scientists found the DNA of *Plasmodium falciparum*. The parasite of malaria tropica, the most dangerous form of malaria. [T6]
 
-[Graphic: the family tree, red marks on several mummies.]
+Do you remember Lord Carnarvon's mosquito?
 
-He was not the only one. They found it in three other royal mummies too. It was a disease of the Nile valley, not of the family. But in a body already weakened, it was one more burden. [T6]
+Mosquitoes. The insect that brought down the man who opened the tomb had, three thousand years earlier, already got to the king.
 
-So which of these problems came from the family tree?
+[Family tree: red marks on several mummies.]
 
-No one can say for certain. A clubfoot can have many causes. But a body that cannot heal, from a family that had closed itself off for generations, is exactly what geneticists would expect to see.
+He wasn't the only one. The same parasite was found in three other mummies of the family, including Tiye's parents. Malaria was a disease of the Nile, not of the bloodline. [T6]
 
-## CHAPTER 7: THE TWO DAUGHTERS
+But in a body already struggling, it was one more weight to carry.
 
-[Treasury photos by Burton: the Anubis shrine, the boxes. Then the small box with two coffins.]
+So how much of this came from the family tree?
 
-In the treasury of the tomb, behind the burial chamber, Carter found a plain wooden box.
+The honest answer: no one can say for certain. A clubfoot can have many causes. But a body that cannot heal, from a family that had closed itself off, is exactly what a geneticist would expect.
 
-Inside were two small coffins. And inside those, two mummified babies. Both girls. [T13]
+## CHAPTER 9: THE TWO DAUGHTERS
+
+[Burton photos: the Treasury, the Anubis shrine, the boxes. Then the small box with two coffins.]
+
+Behind the burial chamber lies a small room the excavators called the Treasury. And there, Carter found a plain wooden box.
+
+Inside it, two small coffins. Inside those, two mummified babies. Both girls. [T13]
 
 [Number card: ~5–6 MONTHS]
 
-One was born at about five or six months. [T13]
+One was born after about five or six months of pregnancy.
 
-[Number card: ~FULL TERM]
+[Number card: AT OR NEAR FULL TERM]
 
 The other at or near full term. [T13]
 
-[Graphic: DNA lines linking the fetuses to TUTANKHAMUN.]
+[Graphic: DNA lines from the two fetuses to TUTANKHAMUN.]
 
-In 2010 the DNA confirmed what many had guessed. Tutankhamun was their father. [T13]
+In 2010 the DNA confirmed what many had suspected. Tutankhamun was their father. [T13]
 
-Their mother is less certain. The scientists pointed to an unnamed mummy from tomb KV21 as the likely mother. And they suggested she might be Ankhesenamun, the king's half-sister and wife. But the evidence is too thin to be sure. [T13]
+The mother is less certain. The scientists pointed to an unnamed woman from tomb KV21. They suggested she might be Ankhesenamun, his half-sister and wife. But the evidence is too thin to be sure. [T13]
 
 [The two coffins side by side, slow push-in.]
 
-If that is right, these two girls are the next generation of the family tree. Children of a half-brother and half-sister. Grandchildren of a brother and sister.
+If that's right, then look at what these two girls are. Children of a half-brother and a half-sister. Grandchildren of a brother and a sister.
 
-And neither of them lived.
+The next loop in the tree.
 
-They were mummified like royalty and buried with their father. They were the last of his line.
+[Card: TWO DAUGHTERS · NO LIVING CHILD.]
 
-## CHAPTER 8: HOW DID HE DIE?
+Neither of them lived. They were mummified like royalty and buried with their father. They were the last of his line.
 
-[CT scan images from 2005. Back to the 1968 X-ray.]
+## CHAPTER 10: HOW DID HE DIE?
+
+[Card: 2005 · CT SCAN. CT images.]
 
 So what killed Tutankhamun?
 
-For decades the favourite answer was murder. The loose bone in the skull. A boy king surrounded by ambitious old men. [T10]
+For decades the favourite answer was murder. Do you remember the bone fragments inside the skull? A boy king, surrounded by ambitious old men. A blow to the head. It was a perfect story. [T10]
 
-[Number card: 2005 · CT SCAN]
-
-In 2005 the mummy was put through a CT scanner. The verdict: the loose fragments in the skull came from the embalming, or from the rough work of 1925. There was no blow to the head. [T10]
+In 2005, the mummy was put into a CT scanner. Seventeen hundred images. And the verdict: the fragments came from the embalming, or from the rough work of 1925. There was no blow to the head. [T10]
 
 [CT of the left knee.]
 
-But the scan found something else. A break in the left thigh bone, just above the knee. Some of the scientists believed it happened shortly before he died. Possibly an open wound, possibly infected. Others think it, too, happened in 1925. [T9]
+But the scanner found something else. A break in the left thigh bone, just above the knee. Some of the team thought it happened shortly before he died, perhaps as an open wound that became infected. Others think that this, too, was done in 1925. [T9]
 
-[Burton photos of the chariots in the Antechamber.]
+[Burton photo: chariots in the Antechamber.]
 
-There were six chariots in the tomb. Some researchers have imagined a fall from one of them, a crash at speed. There is no proof of it. [T26]
+There were six chariots in the tomb. Some researchers have imagined a crash at speed. There's no proof of that either. [T26]
 
-[Graphic: three cards side by side: MALARIA · BONE DISEASE · FRACTURE]
+[Graphic: three cards side by side: CLUBFOOT + BONE DISEASE · MALARIA · FRACTURE]
 
-The 2010 team gave their own answer. Not one cause, but a combination. A body weakened by a crippled foot and dying bone. A severe attack of malaria. And perhaps that broken leg. [T5, T6, T9]
+The 2010 team gave their own answer. Not one cause, but several together. A body weakened by a crippled foot and dying bone. A severe attack of malaria. And perhaps that broken leg. [T5, T6, T9]
 
-[Number card: SICKLE-CELL?]
+[Card: SICKLE-CELL DISEASE?]
 
-Other scientists suggested sickle-cell disease. That has never been proved either. [T26]
+Others have suggested sickle-cell disease. That's never been proven either. [T26]
 
-What we can say is this. Tutankhamun died at about nineteen. Around 1323 BC. And he left no living children. [T25]
+What we can say is this. Tutankhamun died at about nineteen, around 1323 BC. And he left no living child. [T25]
 
-That should have been a disaster for one person above all.
+For one person, that was a catastrophe.
 
-## CHAPTER 9: THE WIDOW'S LETTER
+## CHAPTER 11: THE WIDOW'S LETTER
 
-[Map: Egypt to the Hittite capital Hattusa in Anatolia, route line.]
+[Map: Egypt to Hattusa in Anatolia, route line.]
 
-Far to the north, in what is now Turkey, the Hittite king Suppiluliuma receives a letter from Egypt. The story is preserved in Hittite records written by his son. [T21]
+Far to the north, in what is now Turkey, lies the empire of the Hittites, Egypt's great rival. Its king, Suppiluliuma, receives a letter from Egypt. We know the story from Hittite records written by his son. [T21]
 
-[Clay tablet (Hittite archive). Text on screen, quoted.]
+[Hittite clay tablet. The quote appears on screen.]
 
-The letter is from the queen of Egypt. And it says:
+The letter comes from the queen of Egypt. And it says:
 
 "My husband has died. A son I have not. But to you, they say, the sons are many. If you would give me one son of yours, he would become my husband. Never shall I pick out a servant of mine and make him my husband." [T21]
 
-The Egyptian queen is asking her country's great rival for a husband.
+[AI: a messenger on horseback crossing a dry Anatolian landscape at dusk, sealed tablet case.]
 
-The Hittite king can't believe it. He sends an envoy to check. The queen writes again, insulted. Finally he sends one of his sons, Prince Zannanza.
+The queen of Egypt is asking her country's greatest enemy for a husband.
 
-[Map: the route, which stops halfway.]
+The Hittite king can't believe it. Nothing like this has ever happened, he says. He sends an envoy to Egypt to check. The queen writes again, offended: if she had a son, would she humiliate herself like this? [T21]
 
-The prince never reaches Egypt. He dies on the way. The Hittites accuse the Egyptians of killing him. [T21]
+So he sends a son. Prince Zannanza.
 
-Who was the queen? Many historians believe she was Ankhesenamun, Tutankhamun's widow. Others think she was Nefertiti, or one of her daughters. The letter never gives her name. [T21]
+[Map: the route line stops halfway. A red mark.]
 
-[Statue of Ay. Ring card: "RING · NOW LOST".]
+The prince never arrives. He dies on the way. The Hittites accuse the Egyptians of murder, and war follows. [T21]
 
-What we do know is who took the throne. Ay, an old official of the court. A ring seen in Cairo in the 1930s, and since lost, carried his name beside Ankhesenamun's. [T22]
+Who was the queen? Many historians think it was Ankhesenamun, Tutankhamun's widow. Others think it was Nefertiti, or one of her daughters. The letter never names her. [T21]
 
-And after that, she disappears. No tomb that we know of. No later mention. Nothing.
+[Statue of Ay. Card: "RING · NOW LOST".]
 
-## CHAPTER 10: ERASED
+What we do know is who took the throne: Ay, an old official of the court. A ring, seen once in Cairo in the 1930s and since lost, carried his name beside Ankhesenamun's. [T22]
+
+After that, she disappears. No tomb that we know of. No later mention. Nothing.
+
+## CHAPTER 12: ERASED
 
 [Abydos King List, slow pan along the cartouches.]
 
-A few decades later, in the temple of Seti the First at Abydos, a list of kings is carved in stone. Seventy-six names, from the first king of Egypt to Seti himself. [T23]
+A few decades later, in the temple of Seti the First at Abydos, a list of kings is carved in stone. Seventy-six names, from the first king of Egypt down to Seti himself. [T23]
 
-[Graphic: the list scrolls; AMENHOTEP III highlighted, then a gap, then HOREMHEB.]
+[Graphic: the list scrolls; AMENHOTEP III is highlighted, then a gap, then HOREMHEB.]
 
-Look at the end of it. After Amenhotep the Third comes Horemheb.
+Look at the end. After Amenhotep the Third comes Horemheb.
 
-Akhenaten is missing. Tutankhamun is missing. Ay is missing. Two generations of the family have been cut out of history. [T23]
+Akhenaten is missing. Tutankhamun is missing. Ay is missing. A whole generation of the family has been cut out of history. [T23]
 
-That is why the coffin in tomb fifty-five had its face torn off. That is why Tutankhamun's small tomb was forgotten, buried under the rubble of later work, until 1922.
+[AI: a stonemason chiselling a royal name out of a wall relief, chips flying, low light.]
 
-The family that married itself to stay pure was wiped from the record by the men who came after it.
+That's why the coffin in tomb fifty-five had its face torn off. That's why Tutankhamun's little tomb was forgotten, buried under the rubble of later builders, until 1922.
 
-## CHAPTER 11: WHAT IF THE DNA IS WRONG?
+The family that married itself to keep its blood pure was wiped from the record by the men who came after it.
 
-[Graphic: the family tree, the 25% box flickering.]
+## CHAPTER 13: WHAT IF THE DNA IS WRONG?
 
-Before we finish, there is something you should know. Not every scientist accepts the 2010 results.
+[Graphic: the family tree; the 25% box flickers.]
 
-Some argue that DNA from mummies more than three thousand years old, soaked in resin and handled for a century, is too damaged and too contaminated to give answers this precise. [T20]
+Before we finish, there's something you should know. Not every scientist accepts the 2010 results.
 
-[Graphic: three generations of cousin marriages, the lines tightening.]
+Some argue that DNA from bodies more than three thousand years old, soaked in resin and handled for a century, is too damaged and too contaminated for answers this precise. [T20]
 
-And the French Egyptologist Marc Gabolde has another idea. If a family marries cousins for several generations in a row, the DNA of two cousins can look almost like the DNA of a brother and sister. [T20]
+[Graphic: three generations of cousin marriages; the lines tighten.]
+
+And the French Egyptologist Marc Gabolde has another idea. If a family marries cousins for several generations in a row, two cousins can end up with DNA that looks almost like a brother's and a sister's. [T20]
 
 [Nefertiti bust.]
 
-In that case, the Younger Lady might not be Akhenaten's sister at all. She might be his cousin. She might even be Nefertiti. [T20]
+In that case, the Younger Lady wouldn't be Akhenaten's sister at all, but his cousin. She might even be Nefertiti. [T20]
 
 But look at what that alternative means. Not one brother-and-sister marriage, but generation after generation of cousins marrying cousins. Either way, the circle was closing.
 
+## CHAPTER 14: WHY DIDN'T THEY STOP?
+
+[Graphic: the full family tree, the loops highlighted in gold.]
+
+That leaves the second question from the beginning. The family could see the dead children. The sons who didn't survive. Why did nobody stop?
+
+Were they stupid? No.
+
+[Relief: the king offering to the gods.]
+
+No one in the ancient world knew how inheritance works. When a royal baby died, it was the will of the gods. And babies died everywhere: in palaces and in villages alike. A dead prince didn't look like a pattern. He looked like bad luck.
+
+And a king who was a god could not simply marry anyone. Marrying his sister was what the gods themselves had done.
+
+[Card: c. 275 BC · PTOLEMY II + ARSINOE II.]
+
+And it didn't stop with them. A thousand years later, Egypt was ruled by a Greek family, the Ptolemies. And they copied the custom. Ptolemy the Second married his full sister Arsinoe. The couple took the title Philadelphoi, "the sibling-lovers". [T41]
+
+[Coin of Cleopatra VII.]
+
+The last of that family, Cleopatra, was married in turn to two of her younger brothers. [T41]
+
+[Papyrus census returns, Roman Egypt.]
+
+And under Roman rule, the custom spread to ordinary families. In census returns from Roman Egypt, by some counts, around one marriage in six recorded in certain towns was between a brother and a sister. [T42]
+
+[Back to the mask.]
+
+What started as a privilege of the gods became normal life for some families.
+
 ## CLOSE
 
-[The gold mask again, the same push-in as the opening. Slow.]
+[The gold mask, the same slow push-in as the opening.]
 
-Tutankhamun's mask is the most famous object of the ancient world. It was made to show a perfect god. Young, strong and eternal.
+Look at this face one last time.
+
+It was made to show a perfect god. Young. Strong. Eternal.
 
 [The walking sticks. The two coffins. The mummy's face.]
 
 The truth lies under it. A boy who leaned on a stick. A family that married itself to keep its power. Two daughters who never took a breath.
 
-And a dynasty that ended with him.
+[Family tree, complete; names fade to black one by one.]
 
-[Family tree, complete, fading to black name by name.]
+The dynasty that worked hardest to keep its blood pure ended with him. The men who came after cut his name out of history.
 
-His own family was erased from history by the men who came after. And three thousand years later, that boy became the most famous pharaoh who ever lived.
+And three thousand years later, he became the most famous pharaoh who ever lived.
 
-[End card.]
+[End card: POMPEII POV / ALEXANDER'S DEATH.]
+
+Another king of the ancient world died young, at the height of his power, and his death is still a mystery. You'll find his story here.
 
 ---
 
-**Not in the narration, for the description:** sources list; reconstructions disclosed; the 2010 study's critics cited.
+**Not narrated, for the description:**
+- a list of sources;
+- a note that the [AI] scenes are reconstructions;
+- the 2010 study's critics, cited.

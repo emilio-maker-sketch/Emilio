@@ -49,3 +49,16 @@ Status codes:
 | T28 | The Younger Lady has a large wound on the left side of her face and jaw. Whether it happened before or after death is debated. | JAMA10 / later studies | D |
 | T29 | KV55 was found in 1907 by Edward Ayrton, working for Theodore Davis. The coffin's face mask was torn away and the names cut out. | K | K |
 | T30 | Image rule: no facial "reconstruction" of Tut (the 2014 BBC/Atlantis body reconstruction was widely criticised). Show the real mask, the real mummy photos (Burton 1925) and museum objects. | editorial | — |
+| T31 | Lord Carnarvon died in Cairo on 5 April 1923, after an infected mosquito bite he had cut while shaving. Nelson (*BMJ*, 2002) found no lower survival among the Westerners present at the openings. | Nelson BMJ 2002 | K |
+| T32 | The mummy of Amenhotep I, never unwrapped, was "digitally unwrapped" by CT (Saleem & Hawass, *Frontiers in Medicine*, Dec 2021). About 35 years old; curly hair; narrow chin, resembling his father. | Saleem & Hawass 2021 | K |
+| T33 | Amenhotep I had no son who succeeded him. Thutmose I's mother Senseneb was non-royal; he was probably a military man. | K | K |
+| T34 | Thutmose II's son Thutmose III was born to a minor wife, Iset; Hatshepsut bore Neferure. Thutmose III led about 17 campaigns. Amenhotep III's mother Mutemwiya was a secondary wife. Amenhotep II's mother Merytre was probably not a king's daughter. | K | K |
+| T35 | Amarna letters: Tushratta of Mitanni wrote that in Egypt gold is "as plentiful as dust". | EA 19ff | K |
+| T36 | Akhenaten and Nefertiti had six daughters. Ankhesenpaaten was the third. | K | K |
+| T37 | The Deir el-Bahari cache (DB320) was hidden by priests of the 21st dynasty (about 1000 BC) and came to light in 1881. It held Ahmose I, Ahmose-Nefertari, Thutmose III, Ramesses II and others. | K | K |
+| T38 | KV35 side chamber, 1898, Victor Loret: three unwrapped bodies (the Elder Lady, a boy, the Younger Lady). | K | K |
+| T39 | The Younger Lady's name is unknown. Candidates include daughters of Amenhotep III (e.g. Nebetah, Beketaten); not certain. | K, D | D |
+| T40 | Pharaohs' Golden Parade, 3 April 2021: 22 royal mummies (including Tiye) moved to the NMEC. Tutankhamun stays in KV62, in a climate-controlled case. | K | K |
+| T41 | Ptolemy II married his full sister Arsinoe II (about 275 BC); the couple was called Philadelphoi. Cleopatra VII was married to her brothers Ptolemy XIII and XIV. | K | K |
+| T42 | Roman Egypt census returns record brother-sister marriages among commoners. By some counts, about one in six of the marriages recorded in certain towns (Hopkins 1980; Bagnall & Frier 1994). | K, D | D: keep "by some counts" |
+| T43 | The tomb held more than 5,000 objects, including six chariots. The staircase had 16 steps. Carnarvon asked "Can you see anything?" and Carter answered "Yes, wonderful things" (26 Nov 1922). | K | K |
