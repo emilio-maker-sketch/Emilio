@@ -3224,28 +3224,11 @@
 },
 {
 "s": 210,
-"img": "photos/met_tiye_marriage_scarab.jpg",
-"a": [
-0.2,
-0.2,
-0.8,
-0.8
-],
-"b": [
-0.22999999999999993,
-0.22999999999999993,
-0.77,
-0.77
-],
-"n": 1,
-"credit": "The Met, Open Access"
-},
-{
-"s": 210,
-"clip": "build/clips/m25_lock_hair.mp4",
+"img": "build/gfx/nested_coffins.png",
+"gfx": true,
 "n": 1,
 "big": "A LOCK OF HAIR",
-"bigsub": "in the smallest miniature coffin"
+"bigsub": "in the smallest one"
 },
 {
 "s": 211,

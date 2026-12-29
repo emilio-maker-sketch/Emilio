@@ -194,6 +194,6 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
   - It shipped in the earlier delivery and was caught only on the final-render sheet.
   - Rule: check every two-line card at full size before rendering.
 - **Accuracy catch:** a big caption ("A LOCK OF HAIR") sat over a Tiye scarab and implied the scarab held the hair.
-  - The caption now goes on the lock-of-hair clip.
+  - The lock-of-hair clip (m25) showed an octagonal box, not the real nested human-shaped coffins, so it was dropped. The caption now sits on a labelled line-drawing illustration.
   - Rule: a big caption naming an object must sit on that object, or on a neutral background.
 - **Still weak:** heavy reuse of photos (the mask, the Carter photos, Tiye objects) under different crops, and long holds on animated diagrams (the keys graphic about 32 s, the coefficient scale about 28 s). More real photos or clips are needed there.

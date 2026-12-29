@@ -154,7 +154,7 @@ PLAN = [
  (196, 'M:tiye_marriage_scarab', C(0.1, 0.1, 0.7, 0.7), 1, B('FRESH BLOOD')), (197, 'G:am3'), (199, 'M:amen3_shabti', OUT), (200, 'M:tiye_ring', C(0.2, 0.2, 0.8, 0.8)), (201, 'M:tiye_scarab', C(0.2, 0.2, 0.8, 0.8), 1, B('GREAT ROYAL WIFE', 'the title given to Sitamun')),
  (202, 'M:amen3_shabti', C(0.2, 0.3, 0.8, 0.9)), (203, 'I:sitamun_chair', IN), (204, 'I:sitamun_chair_back', IN),
  (205, 'M:tiye_face', C(0.15, 0.1, 0.85, 0.6)), (206, 'M:akh_head', IN), (207, 'M:princess_head', IN),
- (208, 'M:tiye_face', OUT), (209, 'V:c05_antechamber_glint'), (210, 'M:tiye_marriage_scarab', C(0.2, 0.2, 0.8, 0.8)),
+ (208, 'M:tiye_face', OUT), (209, 'V:c05_antechamber_glint'), (210, 'G:nested_coffins', None, 1, B('A LOCK OF HAIR', 'in the smallest one')),
  (211, 'M:tiye_scarab', OUT), (212, 'M:tiye_face', C(0.25, 0.25, 0.75, 0.75)),
  # ---------------- 6 the heretic
  (213, 'M:akh_head', C(0.1, 0.1, 0.9, 0.7)), (214, 'M:akh_shabti', IN), (215, 'M:akh_figure', IN),
@@ -266,7 +266,7 @@ ADD = [
  (70, 'm04_gold_scale', A(big='110 kg', bigsub='of solid gold', count=True, pos=[0.74, 0.30])), (77, 'm17_coffin_sun', {}, True), (79, 'm16_hot_knife', {}, True),
  (95, 'm14_hourglass', {}), (102, 'm18_isis_wings', {}), (120, 'm07_key_break', {}), (130, 'm09_royal_wedding', {}),
  (153, 'm20_harem_baby', {}), (160, 'm21_woman_crowned', {}, True), (188, 'm23_gold_counting', {}), (199, 'm24_commoner_bride', {}),
- (210, 'm25_lock_hair', {'big': 'A LOCK OF HAIR', 'bigsub': 'in the smallest miniature coffin'}), (218, 'm27_temple_shut', {}, True), (232, 'm26_sculptors', {}), (249, 'm48_princesses', {}),
+ (218, 'm27_temple_shut', {}, True), (232, 'm26_sculptors', {}), (249, 'm48_princesses', {}),
  (291, 'm28_lab_mummy', {}, True), (334, 'm32_foot_xray', {}), (337, 'm05_sticks_row', {}), (349, 'm08_blood_cells', {}),
  (393, 'm36_chariot_crash', {}), (406, 'm15_candle_out', {}), (424, 'm37_rush_tomb', {}), (428, 'm38_goldsmith', {}),
  (445, 'm39_hittite_king', {}, True), (451, 'm40_stopped_caravan', {}), (455, 'm35_old_men', {}), (458, 'm41_old_king', {}),
