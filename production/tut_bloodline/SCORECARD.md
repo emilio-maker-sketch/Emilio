@@ -20,3 +20,37 @@
 - Composio: $28.71 of $50 (ElevenLabs about $2, Gemini Omni clips about $27 including $1.11 for possibly charged failed clips, data calls a few cents).
 - vidIQ: 25 credits.
 - Higgsfield: 0.
+
+---
+
+# Scorecard: Tutankhamun bloodline, Momento re-edit (29 Dec 2026)
+
+Render: `build/Tutankhamun_momento_final.mp4` (32:50; also `delivery/tut_bloodline/video_parts/`).
+
+Scores against the Momento references (`MOMENTO_SYSTEM.md`). The references were judged from vidIQ's AI viewing, not watched directly.
+
+| Category | Required | Score | Evidence from the render | Fix / gap |
+|---|---|---|---|---|
+| Cinematic editing | 9 | 8 | Hard cuts; split-tone grade, grain and dust on every frame (sheets 000–030); serif labels; chapter titles (5:57, 13:21, 15:37) | Moving footage is about 19% of runtime against about 45% in the references |
+| Visual-to-narration accuracy | 10 | 9 | Pop numbers keyed to the words (0:33 "~26", 4:25 "22 kg", 9:37 "17"); X-ray circle on the foot (0:21) | Fixed the "A LOCK OF HAIR" caption, which sat over a scarab (13:09). Some big words sit over loosely related objects (17:41 "ABOUT 20?") |
+| Historical accuracy | 10 | 10 | Removed m34 (crosses on the coffins), m30 (Byzantine-looking priest), m47 (generic museum) and m25 (the hair box was not the nested coffins); illustration labelled | none open |
+| Maps and geography | 10 | 10 | Akhetaten–Thebes "about 280 km" (13:57); Valley/Deir el-Bahari (15:49); Hattusa/Memphis (26:57); Abydos (28:33) | none |
+| Motion graphics | 9 | 9 | Animated family tree, 25% red line, gene keys, Abydos list, count-up numbers | Keys graphic held about 32 s (6:49–7:21), scale about 28 s (7:29–7:57) |
+| Camera movement | 9 | 8 | AI clips move; stills use slow drift or print mode | Archival plates are mostly static prints |
+| Transitions | 9 | 9 | Hard cuts with light leaks on chapter titles; dissolves only where marked | |
+| Sound design | 9 | 9 | Sub-bass and pops on numbers, scratch on annotations, foley per clip, silence drops at 6 turns; −14.0 LUFS / −1.2 dBTP | |
+| Pacing and storytelling | 9 | 8 | Median shot 3.1 s, mean 3.5 s (Momento about 3.2–4.2 s) | Photo reuse (the mask, Carter, Tiye objects: final_check lists 178 near-repeat pairs, all deliberate callbacks or crops) |
+| Overall production quality | 9 | 8.5 | Clean final_check apart from the end fade | Gap to Momento is mostly the share of moving footage |
+
+**QC passes:**
+1. Accuracy: 3 clips rejected; the lock-of-hair clip replaced by an illustration; caption moved.
+2. Sync: shot plan keyed to aligned sentences; captions checked on the sheets.
+3. Cinematic: all 31 final sheets reviewed. Fixed the title card (the channel kicker overlapped the two-line title and the rule crossed line 2) and three squeezed shots (pacing floor).
+4. Final render: a worker ran out of memory and truncated part 9 (71 s of 123 s), so I re-rendered it. Rechecked: 32:50, loudness on target; the only freeze or black is the closing fade.
+
+**Spend for this re-edit:**
+- Composio: about $17.1 (41 Gemini Omni clips); total $45.81 of $50.
+- vidIQ: 75 credits (reference analysis).
+- Higgsfield: 0.
+
+**Meets the standard?** Accuracy, maps and sound: yes. Cinematic editing, camera and pacing are one point below target. The only gap is the amount of moving footage, which needs about 90 more clips (about $40).
