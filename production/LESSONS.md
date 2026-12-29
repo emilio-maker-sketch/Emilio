@@ -178,3 +178,22 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
   - Keep `build/maps` and `build/gfx` out of git; they regenerate from code.
   - Commit narration mp3s and paid clips: they are paid assets.
 - **Script:** Momento's style transfers well: callbacks (mosquito, skull fragments, Hatshepsut's statues), one recurring number (the 25% red line), and a "why didn't they stop" chapter.
+
+## Tutankhamun Momento re-edit (29 Dec 2026)
+- **Worked:**
+  - `momento_fx.py` look: split-tone grade, grain, dust, serif lower thirds, pop counters, annotations, chapter titles.
+  - Hard cuts by default.
+  - A pacing floor in `segments()`: no new still under 1.3 s.
+  - 39 Gemini Omni clips via Composio, at about $0.42 each.
+- **Moving footage:** about 19% of runtime, up from 14%. 45% would need about 90 more clips (about $40) for a 33 min film. Budget clips by runtime share, not by count.
+- **Render crash:**
+  - One pool worker was killed for running out of memory (about 3.7 GB per worker).
+  - The `multiprocessing.Pool` hung forever and left a truncated part (p09 was 71 s instead of 123 s).
+  - Fix: after any render, check every part's duration against N/16 frames before concatenating, and re-render only the bad part. Use 3 workers, or watch memory, for clip-heavy films.
+- **Title graphic bug:** the old `card_title.png` had the channel kicker drawn over line 1 of a two-line title, with the gold rule through line 2.
+  - It shipped in the earlier delivery and was caught only on the final-render sheet.
+  - Rule: check every two-line card at full size before rendering.
+- **Accuracy catch:** a big caption ("A LOCK OF HAIR") sat over a Tiye scarab and implied the scarab held the hair.
+  - The caption now goes on the lock-of-hair clip.
+  - Rule: a big caption naming an object must sit on that object, or on a neutral background.
+- **Still weak:** heavy reuse of photos (the mask, the Carter photos, Tiye objects) under different crops, and long holds on animated diagrams (the keys graphic about 32 s, the coefficient scale about 28 s). More real photos or clips are needed there.

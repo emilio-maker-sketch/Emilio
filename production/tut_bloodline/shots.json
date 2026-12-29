@@ -3238,14 +3238,14 @@
 0.77
 ],
 "n": 1,
-"credit": "The Met, Open Access",
-"big": "A LOCK OF HAIR",
-"bigsub": "inscribed with the name of Queen Tiye"
+"credit": "The Met, Open Access"
 },
 {
 "s": 210,
 "clip": "build/clips/m25_lock_hair.mp4",
-"n": 1
+"n": 1,
+"big": "A LOCK OF HAIR",
+"bigsub": "in the smallest miniature coffin"
 },
 {
 "s": 211,
