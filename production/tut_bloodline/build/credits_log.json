@@ -64,6 +64,26 @@
    "provider": "composio_usd",
    "what": "Momento re-edit: 41 Gemini Omni 720p 6s clips (metaphors, modern parallels, scene motion) @0.417",
    "credits": 17.1
+  },
+  {
+   "provider": "composio_usd",
+   "what": "v3: 90 Gemini Omni clips, 4 s 720p ($0.28 each; 4 failed, may be charged)",
+   "credits": 25.2
+  },
+  {
+   "provider": "vidiq",
+   "what": "v3: 24 b-roll searches (Pexels stock)",
+   "credits": 24
+  },
+  {
+   "provider": "composio_usd",
+   "what": "v3 batch 2: 68 Gemini Omni clips, 4 s 720p ($0.28 each)",
+   "credits": 19.04
+  },
+  {
+   "provider": "composio_usd",
+   "what": "v3 retry: 10 Gemini Omni clips (15 of batch 2 failed, may not have been charged)",
+   "credits": 2.8
   }
  ],
  "note": "Two earlier submissions (c38, c46) failed on Google's side; possible charge 1.11 counted conservatively below."

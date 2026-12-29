@@ -94,7 +94,17 @@ for g in _F.segments():
     for k, ev in FOL.items():
         if k in c:
             for nm, off, gg in ev: put(nm, g['t0'] + off, gg, 0.2, 3.0)
-DROPS = [17, 127, 299, 406, 452, 518]
+    KW = [('chariot', [('hooves.wav', 0.0, 0.09)]), ('army_march', [('march.wav', 0.0, 0.08)]), ('clash', [('impact.wav', 1.0, 0.12)]),
+          ('chisel', [('stone.wav', 0.3, 0.08)]), ('erase', [('stone.wav', 0.3, 0.08)]), ('masons', [('stone.wav', 0.3, 0.07)]), ('carved', [('stone.wav', 0.3, 0.07)]),
+          ('chip_hole', [('stone.wav', 0.3, 0.08)]), ('steamship', [('wind.wav', 0.0, 0.06)]), ('telegram', [('tick.wav', 0.0, 0.05)]),
+          ('parade', [('crowd.wav', 0.0, 0.05)]), ('temple_close', [('thud.wav', 2.5, 0.12)]), ('temple_reopen', [('thud.wav', 0.6, 0.1)]),
+          ('sand', [('wind.wav', 0.0, 0.05)]), ('robbers', [('stone.wav', 0.8, 0.08)]), ('seal_door', [('thud.wav', 2.2, 0.08)])]
+    if '/a' in c or '/b' in c or '/r_' in c:
+        for kw, ev in KW:
+            if kw in c:
+                for nm, off, gg in ev: put(nm, g['t0'] + off, gg, 0.2, 3.0)
+DROPS = []   # direct study of the originals: the bed never stops; emphasis comes from hits, not silence
+for d in [17, 127, 299, 406, 452, 518]: put('boom.wav', S(d), 0.18)
 env = np.ones(N, np.float32)
 for d in DROPS:
     a = int(S(d) * SR); b = int((S(d) + 2.8) * SR); r = int(0.25 * SR); r2 = int(1.2 * SR)

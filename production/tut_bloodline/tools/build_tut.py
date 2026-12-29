@@ -274,6 +274,104 @@ ADD = [
  (508, 'm45_census', {}), (513, 'm38_goldsmith', A(spd=0.5)), (517, 'm09_royal_wedding', A(spd=0.5)),
 ]
 
+# v3 (direct study of the Momento originals): moving footage first. AI reconstructions (a*) + free Pexels stock (s*, build/stock).
+# (sentence, clip, replace-first-shot?)  inserted clips get weight n=2.
+ADD3 = [
+ (10,'a01_wooden_box',0),(13,'a02_boy_king',0),(19,'a03_habsburg',0),(21,'a04_weddings',1),(32,'a05_carnarvon_desk',0),(37,'a06_steps',0),
+ (31,'a72_seventeen_steps',0),(38,'a07_telegram',0),(39,'a08_steamship',1),(40,'a09_chip_hole',0),(43,'a10_two_men_candle',0),(46,'a11_animal_couch',0),
+ (57,'a12_sickbed_1923',0),(59,'a13_archive_files',0),(64,'a14_1925_morning',1),(66,'a15_coffin_carry',0),(69,'a73_gold_coffin_lamp',0),(74,'a16_resin_tar',1),
+ (77,'a74_heat_lamps',0),(82,'a17_autopsy_table',1),(86,'a18_sand_tray',0),(98,'a19_pharaoh_horus',1),(104,'a20_priests_offer',1),(133,'a21_mummy_garlands',1),
+ (139,'a22_empty_throne',0),(140,'a23_general',0),(142,'a24_common_woman',1),(146,'a25_royal_children',0),(155,'a26_chariot_king',1),(157,'a27_army_march',1),
+ (159,'a28_queen_regent',0),(177,'a29_royal_nursery',1),(184,'a30_am3_court',0),(187,'a31_syrian_tribute',0),(194,'a32_tomb_1905',0),(205,'a33_tiye_baby',1),
+ (206,'a34_young_akhenaten',0),(217,'a35_aten_worship',0),(220,'a36_royal_barge',1),(222,'a37_amarna_build',0),(243,'a38_bow_to_sun',1),(247,'a39_nefertiti',0),
+ (256,'a40_robbers',0),(257,'a41_priests_carry',0),(258,'a42_cliff_shaft',0),(260,'a43_cache_coffins',1),(265,'a44_loret_1898',1),(282,'a45_kv55_1907',1),
+ (285,'a46_face_ripped',0),(303,'a47_princesses',1),(308,'a48_golden_parade',1),(312,'a49_birth_amarna',1),(315,'a50_whisper_officials',0),(316,'a51_temple_reopen',1),
+ (320,'a52_young_couple',0),(336,'a53_stick_grip',1),(361,'a54_treasury',1),(408,'a55_young_widow',1),(413,'a56_great_tomb',0),(419,'a57_conservators',1),
+ (426,'a58_rename_coffin',0),(435,'a59_hittite_king',0),(436,'a60_hittite_scribe',0),(452,'a61_ambush',0),(453,'a62_chariot_clash',0),(481,'a63_scholar',1),
+ (489,'a64_mourning',0),(494,'a65_healer',1),(502,'a66_ptolemy_court',0),(506,'a67_cleopatra',0),(509,'a68_roman_family',1),(12,'a69_daughters_lamp',1),
+ (101,'a70_gods_family',1),(97,'a71_karnak_priest',1),(180,'a75_harem_mothers',0),(185,'a76_gold_nubia',1),(211,'a77_hair_box',1),(218,'a78_akh_temple_close',0),
+ (251,'a79_children_play',1),(319,'a80_tut_coronation',0),(345,'a81_boy_bow',0),(352,'a82_mosquito_marsh',0),(379,'a83_embalm_babies',0),(384,'a84_mourners',1),
+ (409,'a85_funeral_proc',1),(432,'a86_painters_rush',1),(433,'a87_seal_door',1),(458,'a88_ay_crowned',1),(471,'a89_erase_names',0),(480,'a90_dna_doubt',0),
+ (23,'s01_karnak_cols1',1),(182,'s02_karnak_cols2',1),(216,'s03_karnak_cols3',1),(245,'s04_karnak_ruins',1),(106,'s05_karnak_obelisks',1),(99,'s06_karnak_hiero',1),
+ (465,'s09_hieroglyphs_wall',0),(355,'s11_nile_aerial1',0),(185,'s13_nile_aerial3',0),(237,'s15_lab_pipette',1),(368,'s16_lab_closeup',0),(387,'s17_ct_doctor',1),
+ (391,'s19_xray_show',1),(87,'s19_xray_show',0),(88,'s20_xray_read',1),(90,'s21_xray_doctors',1),(272,'s22_microscope_glove',1),(348,'s23_microscope_lens',1),
+ (306,'s27_cairo_rooftop',1),(307,'s28_cairo_skyline',1),(92,'s32_candle',1),(380,'s33_candle_dark',1),(519,'s34_candles_out',0),(117,'s35_key_door',0),
+ (121,'s36_locked_door',1),(71,'s37_gold_bars',1),(350,'s38_mosquito_bite',1),(63,'s39_mosquito2',0),(420,'s40_bacteria',1),(417,'s41_microbes',0),
+ (60,'s42_old_photos',1),(114,'s44_family_photos',0),(113,'s45_dna_helix',1),(478,'s46_dna_dark',1),(476,'s47_sand_timelapse',0),(254,'s50_mummy_museum',1),
+ (521,'s51_tourists_landmark',0),
+]
+
+ADD4 = [
+ (426,'b01_canopic_coffinettes',1),
+ (360,'b02_king_foot',1),
+ (196,'b03_am3_tiye_walk',1),
+ (22,'b04_king_profile',1),
+ (269,'b05_three_bodies',0),
+ (341,'b06_captive_stick',1),
+ (477,'b07_sand_kinglist',1),
+ (427,'b08_rework_workshop',1),
+ (143,'b09_thut1_family',0),
+ (311,'b10_glass_case',1),
+ (323,'b11_young_rites',0),
+ (459,'b12_ring_1930s',0),
+ (111,'b13_corridor_door',0),
+ (292,'b14_dna_screen',0),
+ (363,'b15_two_tiny_coffins',0),
+ (65,'b16_lid_lift',1),
+ (178,'b17_minor_wife',1),
+ (486,'b18_many_weddings',0),
+ (163,'b19_hatshepsut_temple',1),
+ (119,'b20_newborn_hand',0),
+ (448,'b21_queen_dictates',1),
+ (354,'b22_bone_sample',1),
+ (115,'b23_two_keys',0),
+ (201,'b24_tiye_honoured',1),
+ (255,'b25_cliff_procession',1),
+ (415,'b26_noble_tomb',1),
+ (189,'b27_choose_tiye',0),
+ (313,'b28_present_sun',1),
+ (507,'b29_roman_square',1),
+ (183,'b30_king_balcony',1),
+ (506,'b31_ptolemaic_queen',1),
+ (131,'b32_prince_bath',1),
+ (135,'b33_mummy_mask',1),
+ (290,'b34_king_behind',1),
+ (505,'b35_sibling_thrones',1),
+ (414,'b36_hasty_tomb',1),
+ (282,'b37_kv55_1907',1),
+ (356,'b38_feverish_king',1),
+ (394,'b39_rough_work',1),
+ (207,'b40_princess_shadow',1),
+ (162,'b41_hatshepsut_beard',0),
+ (171,'b42_thut3_masons',1),
+ (500,'b43_isis_osiris',1),
+ (211,'b44_hair_coffin',1),
+ (444,'b45_queen_letter_night',1),
+ (214,'b46_new_name_carved',1),
+ (499,'b47_king_as_god',1),
+ (51,'b48_sealed_rubble',1),
+ (192,'b49_yuya_thuya',0),
+ (442,'b50_hittite_messenger',1),
+ (503,'b51_ptolemy_temple',1),
+ (213,'b52_coronation_a4',1),
+ (495,'b53_grieving_parents',1),
+ (253,'b54_hidden_woman',1),
+ (96,'b55_sister_wedding',1),
+ (322,'b56_nef_daughters',1),
+ (491,'b57_tiny_coffin_door',1),
+ (411,'b58_yellow_chamber',1),
+ (200,'b59_sitamun_dais',0),
+ (446,'b60_hittite_astonished',1),
+ (256,'r_robbers',0),
+ (257,'r_priests_carry',0),
+ (185,'r_gold_nubia',0),
+ (452,'r_ambush',0),
+ (352,'r_mosquito_swarm',0),
+ (205,'r_tiye_baby',1),
+ (319,'r_tut_coronation',0),
+ (78,'r_heat_lamps',0),
+]
+
 GFXN = {'am3': 'tree_am3', 'am3_kids': 'tree_am3_kids', 'tut': 'tree_tut', 'tut_ank': 'tree_tut_ank', 'tut_dt': 'tree_tut_dt', 'tut_full': 'tree_tut_full',
         'thut_a': 'tree_thut_a', 'thut_b': 'tree_thut_b', 'thut_c': 'tree_thut_c'}
 
@@ -300,10 +398,12 @@ def main():
         if key in STEREO: sh['crop'] = [0.05, 0.08, 0.5, 0.93]
         if key not in seen and not extra.get('big') and not extra.get('quote') and any(lab): sh.update(kick=lab[0], title=lab[1], sub=lab[2]); seen.add(key)
         sh.update(extra); shots.append(sh)
-    for row in ADD:
+    rows = list(ADD) + [(a, b, {'n': 3} if not r else {}, bool(r)) for a, b, r in ADD3 + ADD4]
+    for row in rows:
         sn, k, ex = row[0], row[1], row[2]; rep = len(row) > 3 and row[3]
-        if not os.path.exists(os.path.join(ROOT, 'build', 'clips', k + '.mp4')): continue
-        sh = dict({'s': sn, 'clip': f'build/clips/{k}.mp4', 'n': 1}, **ex)
+        d = 'stock' if os.path.exists(os.path.join(ROOT, 'build', 'stock', k + '.mp4')) else 'clips'
+        if not os.path.exists(os.path.join(ROOT, 'build', d, k + '.mp4')): continue
+        sh = dict({'s': sn, 'clip': f'build/{d}/{k}.mp4', 'n': 1}, **ex)
         idx = [i for i, x in enumerate(shots) if x['s'] == sn]
         if rep and idx: shots[idx[0]] = sh; continue
         if idx:

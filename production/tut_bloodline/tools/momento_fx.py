@@ -75,9 +75,13 @@ def lower_third(g, k):
     key = (g.get('kick', ''), g.get('title', ''), g.get('sub', ''), g.get('credit', ''))
     if key not in _LT:
         im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-        x, y = 104, H - 96
-        if key[2]: d.text((x, y), key[2], font=SERIF_I(31), fill=CREAM + (235,), anchor='ls'); y -= 44
-        if key[1]: d.text((x, y), key[1], font=SERIF_I(58, 560), fill=WHITE + (255,), anchor='ls'); y -= 64
+        # name card: bold italic serif (Momento), bottom-left so it clears the border of framed archival prints
+        x, y = 104, H - 92
+        if key[2]: d.text((x, y), key[2], font=SERIF_I(32), fill=CREAM + (235,), anchor='ls'); y -= 46
+        if key[1]:
+            ft = SERIF_I(66, 680)
+            while d.textlength(key[1], font=ft) > W - 420 and ft.size > 40: ft = SERIF_I(ft.size - 4, 680)
+            d.text((x, y), key[1], font=ft, fill=WHITE + (255,), anchor='ls'); y -= 70
         if key[0]:
             cx = x
             for ch in key[0].upper(): d.text((cx, y), ch, font=SANS(17), fill=GOLD + (255,), anchor='ls'); cx += d.textlength(ch, font=SANS(17)) + 5
@@ -104,7 +108,9 @@ def pop_layer(g, t):
     col = RED if g.get('red') else WHITE
     fb = SANS_B(118); im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     while d.textlength(text, font=fb) > W - 240 and fb.size > 50: fb = SANS_B(fb.size - 8)
-    cx, cy = (g.get('pos') or [0.5, 0.56])[0] * W, (g.get('pos') or [0.5, 0.56])[1] * H
+    num = bool(re.match(r'^[~≈]?\d', text))
+    pos = g.get('pos') or ([0.73, 0.27] if num else [0.5, 0.56])   # numbers sit top-right like Momento's counters
+    cx, cy = pos[0] * W, pos[1] * H
     d.text((cx, cy), text, font=fb, fill=col + (255,), anchor='ms')
     if sub: d.text((cx, cy + 58), sub, font=SERIF_I(42), fill=CREAM + (255,), anchor='ms')
     im = _shadowed(im, 14, 0.95)

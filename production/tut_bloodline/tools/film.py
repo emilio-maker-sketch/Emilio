@@ -129,6 +129,10 @@ def clip_frame(path, k):
     ok, fr = cap[0].read(); cap[1] += 1
     if ok:
         if fr.shape[1] != W: fr = cv2.resize(fr, (W, H), interpolation=cv2.INTER_LANCZOS4)
+        if '/stock/' in path:   # Pexels footage is often flat/log-like: lift contrast and saturation to sit with the AI clips
+            f = fr.astype(np.float32); f = (f - 118.0) * 1.2 + 118.0
+            g_ = f.mean(axis=2, keepdims=True); f = g_ + (f - g_) * 1.15
+            fr = np.clip(f, 0, 255).astype(np.uint8)
         _LAST[path] = fr; return fr
     return _LAST.get(path, np.zeros((H, W, 3), np.uint8))
 
