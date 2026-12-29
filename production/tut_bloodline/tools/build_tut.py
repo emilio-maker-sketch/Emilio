@@ -257,6 +257,23 @@ PLAN = [
  (519, 'L:abydos_tablet', C(0.3, 0.2, 0.9, 0.8)), (520, 'L:abydos_ancestors', C(0.0, 0.2, 0.6, 0.9)), (521, 'P:mask_cairo', OUT), (522, 'V:c39_corridor_fade'),
 ]
 
+# Momento re-edit (MOMENTO_SYSTEM.md): physical metaphors, modern parallels, more motion. (sentence, clip, extra, replace?)
+A = lambda **k: k
+ADD = [
+ (6, 'm32_foot_xray', A(ann=[{'k': 'circle', 'c': [0.40, 0.67], 'rad': 0.085, 't': 0.4}])),
+ (7, 'm08_blood_cells', {}), (9, 'm05_sticks_row', A(big='~130', bigsub='walking sticks in his tomb', count=True, pos=[0.58, 0.30])),
+ (15, 'm12_dna_helix', {}), (17, 'm11_royal_siblings', {}), (18, 'm01_gen_clinic', {}), (27, 'm03_thread_wall', {}),
+ (70, 'm04_gold_scale', A(big='110 kg', bigsub='of solid gold', count=True, pos=[0.74, 0.30])), (77, 'm17_coffin_sun', {}, True), (79, 'm16_hot_knife', {}, True),
+ (95, 'm14_hourglass', {}), (102, 'm18_isis_wings', {}), (120, 'm07_key_break', {}), (130, 'm09_royal_wedding', {}),
+ (153, 'm20_harem_baby', {}), (160, 'm21_woman_crowned', {}, True), (188, 'm23_gold_counting', {}), (199, 'm24_commoner_bride', {}),
+ (210, 'm25_lock_hair', {}), (218, 'm27_temple_shut', {}, True), (232, 'm26_sculptors', {}), (249, 'm48_princesses', {}),
+ (291, 'm28_lab_mummy', {}, True), (334, 'm32_foot_xray', {}), (337, 'm05_sticks_row', {}), (349, 'm08_blood_cells', {}),
+ (393, 'm36_chariot_crash', {}), (406, 'm15_candle_out', {}), (424, 'm37_rush_tomb', {}), (428, 'm38_goldsmith', {}),
+ (445, 'm39_hittite_king', {}, True), (451, 'm40_stopped_caravan', {}), (455, 'm35_old_men', {}), (458, 'm41_old_king', {}),
+ (464, 'm42_kinglist_carve', {}), (479, 'm43_dna_screen', {}), (482, 'm01_gen_clinic', {}), (504, 'm44_greek_wedding', {}),
+ (508, 'm45_census', {}), (513, 'm38_goldsmith', A(spd=0.5)), (517, 'm09_royal_wedding', A(spd=0.5)),
+]
+
 GFXN = {'am3': 'tree_am3', 'am3_kids': 'tree_am3_kids', 'tut': 'tree_tut', 'tut_ank': 'tree_tut_ank', 'tut_dt': 'tree_tut_dt', 'tut_full': 'tree_tut_full',
         'thut_a': 'tree_thut_a', 'thut_b': 'tree_thut_b', 'thut_c': 'tree_thut_c'}
 
@@ -283,6 +300,17 @@ def main():
         if key in STEREO: sh['crop'] = [0.05, 0.08, 0.5, 0.93]
         if key not in seen and not extra.get('big') and not extra.get('quote') and any(lab): sh.update(kick=lab[0], title=lab[1], sub=lab[2]); seen.add(key)
         sh.update(extra); shots.append(sh)
+    for row in ADD:
+        sn, k, ex = row[0], row[1], row[2]; rep = len(row) > 3 and row[3]
+        if not os.path.exists(os.path.join(ROOT, 'build', 'clips', k + '.mp4')): continue
+        sh = dict({'s': sn, 'clip': f'build/clips/{k}.mp4', 'n': 1}, **ex)
+        idx = [i for i, x in enumerate(shots) if x['s'] == sn]
+        if rep and idx: shots[idx[0]] = sh; continue
+        if idx:
+            shots.insert(idx[-1] + 1, sh)
+            for i in idx: shots[i]['n'] = shots[i].get('n', 1) or 1
+        else:
+            j = next((i for i, x in enumerate(shots) if x['s'] > sn), len(shots)); shots.insert(j, sh)
     json.dump(shots, open(os.path.join(ROOT, 'shots.json'), 'w'), indent=0)
     print(len(shots), 'shots;', len({x.get('img') or x.get('clip') for x in shots}), 'sources')
 

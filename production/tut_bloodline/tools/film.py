@@ -11,6 +11,8 @@ split its time by their "n" weights. Chapter-card gaps get the card over the pre
 """
 import os, sys, json, math, subprocess, glob
 import numpy as np, cv2
+import momento_fx as MX
+MOMENTO = os.environ.get('STYLE', 'momento') == 'momento'
 from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = 1920, 1080, 30
@@ -49,7 +51,27 @@ def segments():
     if seq: seq[0]['t0'] = 0.0
     for i, g in enumerate(seq):                      # a clip never runs past its end: the next shot starts earlier
         if 'clip' in g and i + 1 < len(seq):
-            mx = clip_info(g['clip'])[1] - g.get('off', 0) - 0.05
+            mx = (clip_info(g['clip'])[1] - g.get('off', 0) - 0.05) / g.get('spd', 1.0)
+            if g['t1'] - g['t0'] > mx: g['t1'] = g['t0'] + mx; seq[i + 1]['t0'] = g['t1']
+    # Momento pacing floor: no flash shots. A still under 1.3 s (no caption) gives its time to a neighbour;
+    # a new clip under 1.7 s takes the time of the uncaptioned still before it in the same sentence.
+    def _cap(g): return any(g.get(k) for k in ('big', 'quote', 'kick', 'title'))
+    k = 0
+    while k < len(seq):
+        g = seq[k]; d = g['t1'] - g['t0']
+        if 'clip' in g and '/m' in g['clip'] and d < 1.7 and k > 0 and 'img' in seq[k - 1] and not _cap(seq[k - 1]) and seq[k - 1]['s'] == g['s']:
+            g['t0'] = seq[k - 1]['t0']; del seq[k - 1]; k -= 1; continue
+        if 'img' in g and d < 1.3 and _cap(g):
+            if k + 1 < len(seq) and 'img' in seq[k + 1] and not _cap(seq[k + 1]):
+                g['t1'] = seq[k + 1]['t1']; del seq[k + 1]; continue
+            if k > 0 and 'img' in seq[k - 1] and not _cap(seq[k - 1]):
+                g['t0'] = seq[k - 1]['t0']; del seq[k - 1]; k -= 1; continue
+        if 'img' in g and d < 1.3 and not _cap(g) and 0 < k:
+            seq[k - 1]['t1'] = g['t1']; del seq[k]; continue
+        k += 1
+    for i, g in enumerate(seq):
+        if 'clip' in g and i + 1 < len(seq):
+            mx = (clip_info(g['clip'])[1] - g.get('off', 0) - 0.05) / g.get('spd', 1.0)
             if g['t1'] - g['t0'] > mx: g['t1'] = g['t0'] + mx; seq[i + 1]['t0'] = g['t1']
     # retention: no still image holds longer than MAXHOLD; split it into reframed halves (alternate detail crops)
     out = []
@@ -113,7 +135,7 @@ def clip_frame(path, k):
 def shot_frame(g, t):
     if 'clip' in g:
         fps, _ = clip_info(g['clip'])
-        return clip_frame(g['clip'], int(round((t - g['t0'] + g.get('off', 0)) * fps))).astype(np.float32)
+        return clip_frame(g['clip'], int(round(((t - g['t0']) * g.get('spd', 1.0) + g.get('off', 0)) * fps))).astype(np.float32)
     if g.get('gfx'):
         src = img(g['img']); e = ease((t - g['t0']) / max(0.5, g['t1'] - g['t0'])); z = 1.0 + 0.045 * e
         M = np.array([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]], np.float32)
@@ -267,28 +289,44 @@ def frame(t):
     if SEG is None: SEG = segments()
     i = next((k for k, g in enumerate(SEG) if g['t0'] <= t < g['t1']), len(SEG) - 1)
     g = SEG[i]; f = shot_frame(g, t)
-    if i + 1 < len(SEG) and t > SEG[i + 1]['t0'] - XF and 'clip' not in SEG[i + 1]:   # dissolve into the next shot
+    if i + 1 < len(SEG) and t > SEG[i + 1]['t0'] - XF and 'clip' not in SEG[i + 1] and (not MOMENTO or SEG[i + 1].get('xf')):   # dissolve only where asked (Momento: hard cuts)
         k = ease((t - (SEG[i + 1]['t0'] - XF)) / XF); f = f * (1 - k) + shot_frame(SEG[i + 1], t) * k
-    f = grade(f) if ('clip' not in g or not g['clip'].startswith('build/maps/')) else f
-    if g.get('big'):
-        k = ease((t - g['t0']) / 0.5) * (1 - ease((t - (g['t1'] - 0.35)) / 0.35))
-        rgb, al, sh = big_layer(g['big'], g.get('bigsub', ''))
-        f = f * (1 - 0.5 * k); f = f * (1 - sh * k); f = f * (1 - al * k) + rgb * al * k
+    is_map = 'clip' in g and g['clip'].startswith('build/maps/')
+    if MOMENTO:
+        f = MX.grade(f, t, 0.6 if is_map else 1.0) if not g.get('gfx') else MX.grade(f, t, 0.3)
+        al_ = MX.ann_layer(g, t)
+        if al_ is not None: f = MX.comp(f, al_)
+        if g.get('big'):
+            rgb, al, k = MX.pop_layer(g, t); f = f * (1 - 0.22 * k); f = f * (1 - al * k) + rgb * al * k
+    else:
+        f = grade(f) if not is_map else f
+        if g.get('big'):
+            k = ease((t - g['t0']) / 0.5) * (1 - ease((t - (g['t1'] - 0.35)) / 0.35))
+            rgb, al, sh = big_layer(g['big'], g.get('bigsub', ''))
+            f = f * (1 - 0.5 * k); f = f * (1 - sh * k); f = f * (1 - al * k) + rgb * al * k
     if g.get('quote'):
         k = ease((t - g['t0']) / 0.4) * (1 - ease((t - (g['t1'] - 0.3)) / 0.3))
         rgb, al, sh = quote_layer(g['quote'])
         f = f * (1 - 0.55 * k); f = f * (1 - sh * k); f = f * (1 - al * k) + rgb * al * k
     tin = min(1.0, (t - g['t0']) / 0.45)
     tout = 1 - ease((t - (g['t1'] - 0.45)) / 0.4)
-    if any(g.get(k) for k in ('kick', 'title', 'sub', 'credit')): f = comp(f, lower_third(g), ease(tin) * tout)
-    # chapter card in the gap before each chapter (and 1.6 s into it)
+    chk = 0.0
+    for ci, c in enumerate(TL['chapters']):
+        if ci and c['title'].upper() != 'CLOSE' and c['t0'] - TL['cgap'] - 0.3 <= t < c['t0'] + 2.0: chk = 1.0
+    if any(g.get(k) for k in ('kick', 'title', 'sub', 'credit')):
+        kk = ease(tin) * tout * (1 - chk)
+        f = MX.comp(f, MX.lower_third(g, ease(tin)), kk) if MOMENTO else comp(f, lower_third(g), kk)
     for ci, c in enumerate(TL['chapters']):
         if ci == 0 or c['title'].upper() == 'CLOSE': continue
         a0 = c['t0'] - TL['cgap']
         if a0 <= t < c['t0'] + 1.8:
             k = ease((t - a0) / 0.5) * (1 - ease((t - c['t0'] - 1.3) / 0.5))
-            rgb, al, sh, uw = card_layer(ci)
-            f = f * (1 - 0.45 * k) ; f = f * (1 - sh * k); f = f * (1 - al * k) + rgb * al * k
+            if MOMENTO:
+                f = f * (1 - 0.5 * k); f = MX.comp(f, MX.chapter_layer(ci, c['title']), k)
+                lk = max(0.0, 1 - abs(t - a0 - 0.25) / 0.6); f = f + MX.light_leak(0.55 * lk)
+            else:
+                rgb, al, sh, uw = card_layer(ci)
+                f = f * (1 - 0.45 * k) ; f = f * (1 - sh * k); f = f * (1 - al * k) + rgb * al * k
     ck = clock_at(t)
     if ck and not (ck.get('hide')):
         k = ease((t - ck['t']) / 0.4)

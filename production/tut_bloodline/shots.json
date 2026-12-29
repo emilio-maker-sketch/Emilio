@@ -129,11 +129,32 @@
 "bigsub": "in the same foot"
 },
 {
+"s": 6,
+"clip": "build/clips/m32_foot_xray.mp4",
+"n": 1,
+"ann": [
+{
+"k": "circle",
+"c": [
+0.4,
+0.67
+],
+"rad": 0.085,
+"t": 0.4
+}
+]
+},
+{
 "s": 7,
 "clip": "build/clips/c27_mosquito.mp4",
 "n": 1,
 "big": "MALARIA",
 "bigsub": "the deadliest form"
+},
+{
+"s": 7,
+"clip": "build/clips/m08_blood_cells.mp4",
+"n": 1
 },
 {
 "s": 8,
@@ -195,6 +216,18 @@
 "kick": "Real photograph",
 "title": "The king's gold stick",
 "sub": ""
+},
+{
+"s": 9,
+"clip": "build/clips/m05_sticks_row.mp4",
+"n": 1,
+"big": "~130",
+"bigsub": "walking sticks in his tomb",
+"count": true,
+"pos": [
+0.58,
+0.3
+]
 },
 {
 "s": 10,
@@ -274,6 +307,11 @@
 "n": 1
 },
 {
+"s": 15,
+"clip": "build/clips/m12_dna_helix.mp4",
+"n": 1
+},
+{
 "s": 16,
 "clip": "build/clips/c45_bone_drill.mp4",
 "n": 1
@@ -285,9 +323,19 @@
 "n": 1
 },
 {
+"s": 17,
+"clip": "build/clips/m11_royal_siblings.mp4",
+"n": 1
+},
+{
 "s": 18,
 "img": "build/gfx/scale_4.png",
 "gfx": true,
+"n": 1
+},
+{
+"s": 18,
+"clip": "build/clips/m01_gen_clinic.mp4",
 "n": 1
 },
 {
@@ -396,6 +444,11 @@
 "s": 27,
 "img": "build/gfx/tree_tut_full.png",
 "gfx": true,
+"n": 1
+},
+{
+"s": 27,
+"clip": "build/clips/m03_thread_wall.mp4",
 "n": 1
 },
 {
@@ -1029,6 +1082,18 @@
 "sub": ""
 },
 {
+"s": 70,
+"clip": "build/clips/m04_gold_scale.mp4",
+"n": 1,
+"big": "110 kg",
+"bigsub": "of solid gold",
+"count": true,
+"pos": [
+0.74,
+0.3
+]
+},
+{
 "s": 71,
 "img": "photos/loc_gold_coffin.jpg",
 "a": [
@@ -1127,28 +1192,12 @@
 },
 {
 "s": 77,
-"img": "photos/met_emb_linen.jpg",
-"a": [
-0.04,
-0.04,
-0.96,
-0.96
-],
-"b": [
-0.14,
-0.12,
-0.86,
-0.88
-],
-"n": 1,
-"credit": "The Met, Open Access",
-"kick": "Real object",
-"title": "Linen from Tutankhamun's Embalming Cache",
-"sub": "ca. 1328\u20131318 BCE"
+"clip": "build/clips/m17_coffin_sun.mp4",
+"n": 1
 },
 {
 "s": 79,
-"clip": "build/clips/c10_tools.mp4",
+"clip": "build/clips/m16_hot_knife.mp4",
 "n": 1
 },
 {
@@ -1454,6 +1503,11 @@
 "sub": ""
 },
 {
+"s": 95,
+"clip": "build/clips/m14_hourglass.mp4",
+"n": 1
+},
+{
 "s": 96,
 "img": "photos/met_ahmose_nef_cowroid.jpg",
 "a": [
@@ -1599,6 +1653,11 @@
 "kick": "Real object",
 "title": "Osiris",
 "sub": ""
+},
+{
+"s": 102,
+"clip": "build/clips/m18_isis_wings.mp4",
+"n": 1
 },
 {
 "s": 103,
@@ -1797,6 +1856,11 @@
 "n": 1
 },
 {
+"s": 120,
+"clip": "build/clips/m07_key_break.mp4",
+"n": 1
+},
+{
 "s": 121,
 "img": "photos/px_dna.jpg",
 "a": [
@@ -1850,6 +1914,11 @@
 "s": 130,
 "img": "build/gfx/tree_ahmose.png",
 "gfx": true,
+"n": 1
+},
+{
+"s": 130,
+"clip": "build/clips/m09_royal_wedding.mp4",
 "n": 1
 },
 {
@@ -2120,6 +2189,11 @@
 "sub": "as a sphinx"
 },
 {
+"s": 153,
+"clip": "build/clips/m20_harem_baby.mp4",
+"n": 1
+},
+{
 "s": 154,
 "img": "photos/met_thut3_relief.jpg",
 "a": [
@@ -2224,24 +2298,8 @@
 },
 {
 "s": 160,
-"img": "photos/met_hat_sphinx.jpg",
-"a": [
-0.04,
-0.04,
-0.96,
-0.96
-],
-"b": [
-0.14,
-0.12,
-0.86,
-0.88
-],
-"n": 1,
-"credit": "The Met, Open Access",
-"kick": "Real object",
-"title": "Sphinx of Hatshepsut",
-"sub": "reassembled from fragments"
+"clip": "build/clips/m21_woman_crowned.mp4",
+"n": 1
 },
 {
 "s": 161,
@@ -2781,6 +2839,11 @@
 "sub": "from the king of Assyria to Egypt"
 },
 {
+"s": 188,
+"clip": "build/clips/m23_gold_counting.mp4",
+"n": 1
+},
+{
 "s": 189,
 "img": "photos/met_tiye_face.jpg",
 "a": [
@@ -2970,6 +3033,11 @@
 ],
 "n": 1,
 "credit": "The Met, Open Access"
+},
+{
+"s": 199,
+"clip": "build/clips/m24_commoner_bride.mp4",
+"n": 1
 },
 {
 "s": 200,
@@ -3175,6 +3243,11 @@
 "bigsub": "inscribed with the name of Queen Tiye"
 },
 {
+"s": 210,
+"clip": "build/clips/m25_lock_hair.mp4",
+"n": 1
+},
+{
 "s": 211,
 "img": "photos/met_tiye_scarab.jpg",
 "a": [
@@ -3311,24 +3384,8 @@
 },
 {
 "s": 218,
-"img": "photos/met_aten_cartouche.jpg",
-"a": [
-0.04,
-0.04,
-0.96,
-0.96
-],
-"b": [
-0.14,
-0.12,
-0.86,
-0.88
-],
-"n": 1,
-"credit": "The Met, Open Access",
-"kick": "Real object",
-"title": "Fragment, Aten cartouche",
-"sub": "ca. 1347\u20131330 BCE"
+"clip": "build/clips/m27_temple_shut.mp4",
+"n": 1
 },
 {
 "s": 219,
@@ -3500,6 +3557,11 @@
 "kick": "Real object",
 "title": "Offering table, Aten cartouche",
 "sub": "ca. 1347\u20131330 BCE"
+},
+{
+"s": 232,
+"clip": "build/clips/m26_sculptors.mp4",
+"n": 1
 },
 {
 "s": 233,
@@ -3790,6 +3852,11 @@
 "kick": "Real object",
 "title": "Relief fragment with large scale vine and inscription refe",
 "sub": "ca. 1347\u20131330 BCE"
+},
+{
+"s": 249,
+"clip": "build/clips/m48_princesses.mp4",
+"n": 1
 },
 {
 "s": 250,
@@ -4333,7 +4400,7 @@
 },
 {
 "s": 291,
-"clip": "build/clips/c44_dna_lab.mp4",
+"clip": "build/clips/m28_lab_mummy.mp4",
 "n": 1
 },
 {
@@ -4922,6 +4989,11 @@
 "n": 1
 },
 {
+"s": 334,
+"clip": "build/clips/m32_foot_xray.mp4",
+"n": 1
+},
+{
 "s": 335,
 "img": "photos/loc_gold_stick.jpg",
 "a": [
@@ -4977,6 +5049,11 @@
 "kick": "Real photograph",
 "title": "One of the king's walking sticks",
 "sub": "bound captives form the handle"
+},
+{
+"s": 337,
+"clip": "build/clips/m05_sticks_row.mp4",
+"n": 1
 },
 {
 "s": 338,
@@ -5216,6 +5293,11 @@
 "credit": "Photo: Nicola Narracci / Pexels",
 "big": "MALARIA TROPICA",
 "bigsub": ""
+},
+{
+"s": 349,
+"clip": "build/clips/m08_blood_cells.mp4",
+"n": 1
 },
 {
 "s": 350,
@@ -5830,6 +5912,11 @@
 "credit": "Library of Congress"
 },
 {
+"s": 393,
+"clip": "build/clips/m36_chariot_crash.mp4",
+"n": 1
+},
+{
 "s": 394,
 "img": "photos/loc_carter_oils.jpg",
 "a": [
@@ -6065,6 +6152,11 @@
 "credit": "Photo: Lemmy / Pexels",
 "big": "~19",
 "bigsub": "his age at death \u00b7 around 1323 BC"
+},
+{
+"s": 406,
+"clip": "build/clips/m15_candle_out.mp4",
+"n": 1
 },
 {
 "s": 407,
@@ -6370,6 +6462,11 @@
 "n": 1
 },
 {
+"s": 424,
+"clip": "build/clips/m37_rush_tomb.mp4",
+"n": 1
+},
+{
 "s": 425,
 "img": "photos/loc_viscera_coffin.jpg",
 "a": [
@@ -6505,6 +6602,11 @@
 ],
 "n": 1,
 "credit": "Photo: Ayman Mahmoud / Pexels"
+},
+{
+"s": 428,
+"clip": "build/clips/m38_goldsmith.mp4",
+"n": 1
 },
 {
 "s": 429,
@@ -6687,24 +6789,8 @@
 },
 {
 "s": 445,
-"img": "photos/met_hittite_ingot.jpg",
-"a": [
-0.04,
-0.04,
-0.96,
-0.96
-],
-"b": [
-0.14,
-0.12,
-0.86,
-0.88
-],
-"n": 1,
-"credit": "The Met, Open Access",
-"kick": "Real object",
-"title": "Ingot with Hittite hieroglyphs",
-"sub": "ca. 14th\u201313th century BCE"
+"clip": "build/clips/m39_hittite_king.mp4",
+"n": 1
 },
 {
 "s": 446,
@@ -6777,6 +6863,11 @@
 "n": 1
 },
 {
+"s": 451,
+"clip": "build/clips/m40_stopped_caravan.mp4",
+"n": 1
+},
+{
 "s": 454,
 "img": "photos/loc_throne_couple.jpg",
 "a": [
@@ -6811,6 +6902,11 @@
 ],
 "n": 1,
 "credit": "Library of Congress"
+},
+{
+"s": 455,
+"clip": "build/clips/m35_old_men.mp4",
+"n": 1
 },
 {
 "s": 456,
@@ -6854,6 +6950,11 @@
 "credit": "Library of Congress",
 "big": "AY",
 "bigsub": "an old official becomes king"
+},
+{
+"s": 458,
+"clip": "build/clips/m41_old_king.mp4",
+"n": 1
 },
 {
 "s": 459,
@@ -6907,6 +7008,11 @@
 {
 "s": 464,
 "clip": "build/maps/abydos.mp4",
+"n": 1
+},
+{
+"s": 464,
+"clip": "build/clips/m42_kinglist_carve.mp4",
 "n": 1
 },
 {
@@ -7075,6 +7181,11 @@
 "bigsub": "not everyone accepts the results"
 },
 {
+"s": 479,
+"clip": "build/clips/m43_dna_screen.mp4",
+"n": 1
+},
+{
 "s": 480,
 "img": "photos/px_dna.jpg",
 "a": [
@@ -7158,6 +7269,11 @@
 "s": 482,
 "img": "build/gfx/tree_tut_full.png",
 "gfx": true,
+"n": 1
+},
+{
+"s": 482,
+"clip": "build/clips/m01_gen_clinic.mp4",
 "n": 1
 },
 {
@@ -7413,6 +7529,11 @@
 "sub": "270\u2013250 BC"
 },
 {
+"s": 504,
+"clip": "build/clips/m44_greek_wedding.mp4",
+"n": 1
+},
+{
 "s": 505,
 "img": "photos/met_ptolemy2_coin.jpg",
 "a": [
@@ -7513,6 +7634,11 @@
 "credit": "The Met, Open Access"
 },
 {
+"s": 508,
+"clip": "build/clips/m45_census.mp4",
+"n": 1
+},
+{
 "s": 509,
 "img": "photos/met_isis_horus.jpg",
 "a": [
@@ -7588,6 +7714,12 @@
 "sub": ""
 },
 {
+"s": 513,
+"clip": "build/clips/m38_goldsmith.mp4",
+"n": 1,
+"spd": 0.5
+},
+{
 "s": 515,
 "img": "photos/loc_carter_incision.jpg",
 "a": [
@@ -7615,6 +7747,12 @@
 "img": "build/gfx/tree_tut_full.png",
 "gfx": true,
 "n": 1
+},
+{
+"s": 517,
+"clip": "build/clips/m09_royal_wedding.mp4",
+"n": 1,
+"spd": 0.5
 },
 {
 "s": 518,

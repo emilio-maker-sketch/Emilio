@@ -81,6 +81,25 @@ put('sub.wav', S(452), 0.2); put('boom.wav', S(452) + 0.2, 0.2)
 put('stone.wav', S(474), 0.14); put('scratch.wav', S(474) + 1.2, 0.1); bed('wind.wav', S(476), S(477), 0.07)
 put('sting.wav', S(487), 0.12); bed('waves.wav', S(501), S(503), 0.05)
 put('heartbeat.wav', S(515), 0.12, 0.8, 6.0); put('boom.wav', S(521) + 2.0, 0.2)
+# --- Momento sound layer (MOMENTO_SYSTEM.md): sub boom on every number pop, foley on the new clips, silence drops on punchlines
+import sys as _s; _s.path.insert(0, os.path.join(R, 'tools')); import film as _F
+for g in _F.segments():
+    if g.get('big'): put('sub.wav', g['t0'] + 0.05, 0.16); put('pop.wav', g['t0'] + 0.05, 0.06)
+    if g.get('ann'): put('scratch.wav', g['t0'] + 0.4, 0.07)
+    c = g.get('clip', '')
+    FOL = {'m07_key_break': [('scratch.wav', 0.3, 0.1), ('thud.wav', 2.6, 0.12)], 'm27_temple_shut': [('thud.wav', 3.0, 0.16)],
+           'm36_chariot_crash': [('hooves.wav', 0.0, 0.1), ('impact.wav', 1.3, 0.2), ('thud.wav', 1.6, 0.14)], 'm26_sculptors': [('stone.wav', 0.5, 0.1)],
+           'm42_kinglist_carve': [('stone.wav', 0.4, 0.1)], 'm16_hot_knife': [('fire.wav', 0.0, 0.05)], 'm40_stopped_caravan': [('wind.wav', 0.0, 0.06)],
+           'm19_avaris_siege': [('march.wav', 0.0, 0.08)], 'm04_gold_scale': [('impact.wav', 1.8, 0.06)]}
+    for k, ev in FOL.items():
+        if k in c:
+            for nm, off, gg in ev: put(nm, g['t0'] + off, gg, 0.2, 3.0)
+DROPS = [17, 127, 299, 406, 452, 518]
+env = np.ones(N, np.float32)
+for d in DROPS:
+    a = int(S(d) * SR); b = int((S(d) + 2.8) * SR); r = int(0.25 * SR); r2 = int(1.2 * SR)
+    env[a - r:a] = np.minimum(env[a - r:a], np.linspace(1, 0.06, r)); env[a:b] = 0.06; env[b:b + r2] = np.minimum(env[b:b + r2], np.linspace(0.06, 1, r2))
+music *= env[:, None]
 sfx *= (1 - 0.35 * sm)[:, None]
 
 mix = music + sfx + np.repeat(voice[:, None], 2, 1)
