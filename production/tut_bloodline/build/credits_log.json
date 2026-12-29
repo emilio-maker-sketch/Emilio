@@ -49,6 +49,11 @@
    "provider": "vidiq",
    "what": "title scoring x3 (92 / 88 / 93)",
    "credits": 15
+  },
+  {
+   "provider": "vidiq",
+   "what": "video_watch analysis of Momento 'Why Medieval Knights Lost Their Minds' (post-delivery research)",
+   "credits": 25
   }
  ],
  "note": "Two earlier submissions (c38, c46) failed on Google's side; possible charge 1.11 counted conservatively below."
