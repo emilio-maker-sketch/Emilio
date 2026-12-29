@@ -1,0 +1,23 @@
+{
+ "file": "build/Tutankhamun_bloodline.mp4",
+ "duration_min": 32.51,
+ "black": [
+  [
+   1943.03,
+   1950.57
+  ]
+ ],
+ "freeze": [],
+ "lufs": -14.0,
+ "true_peak": -1.2,
+ "sheets": 6,
+ "possible_reuse": [
+  [
+   241.0,
+   313.0
+  ]
+ ],
+ "fails": [
+  "1 near-identical frame pairs >60 s apart (check by eye)"
+ ]
+}
