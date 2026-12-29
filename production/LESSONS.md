@@ -179,6 +179,18 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
   - Commit narration mp3s and paid clips: they are paid assets.
 - **Script:** Momento's style transfers well: callbacks (mosquito, skull fragments, Hatshepsut's statues), one recurring number (the 25% red line), and a "why didn't they stop" chapter.
 
+## Tutankhamun v3 footage re-edit (29 Dec 2026)
+- **Worked:**
+  - Measure the footage share by the source path of each shot, not by a motion classifier (it read 69% where the truth was 19%).
+  - 4-second Gemini Omni clips at $0.28 are the cheapest way to move from stills to motion; insert them as extra shots and don't stretch them.
+  - Free Pexels clips via `vidiq_find_broll` (1 credit per search) cover today's sites. Download them with curl, because ffmpeg can't use the proxy.
+- **Weak:**
+  - About 20% of generated clips were unusable: Tiye in Nefertiti's crown, burned-in text, wrong coffin shapes, a European crown, cavalry, coins, monk robes.
+  - Name crowns explicitly in prompts. The blue crown still comes out flat-topped, so accept that or use a real relief instead.
+- **Recurring:**
+  - Rendering with 3 workers still ran out of memory once in a 2-hour render. Check part durations after every render and re-render short parts on their own.
+  - Use 2 workers for films over 30 minutes.
+
 ## Tutankhamun Momento re-edit (29 Dec 2026)
 - **Worked:**
   - `momento_fx.py` look: split-tone grade, grain, dust, serif lower thirds, pop counters, annotations, chapter titles.

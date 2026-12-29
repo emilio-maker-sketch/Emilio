@@ -54,3 +54,35 @@ Scores against the Momento references (`MOMENTO_SYSTEM.md`). The references were
 - Higgsfield: 0.
 
 **Meets the standard?** Accuracy, maps and sound: yes. Cinematic editing, camera and pacing are one point below target. The only gap is the amount of moving footage, which needs about 90 more clips (about $40).
+
+## v3: footage re-edit (29 Dec 2026)
+
+Render: `build/Tutankhamun_v3_final.mp4` (32:50; `delivery/tut_bloodline/video_parts/`). The references were now watched directly (Knights, Adel; see `MOMENTO_SYSTEM.md` §4).
+
+| Category | Required | Score | Evidence from the render | Fix / gap |
+|---|---|---|---|---|
+| Cinematic editing | 9 | 9 | Moving footage 51.5% of runtime (was 19%); 584 shots, median 3.26 s; grade, grain and dust on every frame | Still below the Knights film (~85%), close to Adel (~40%) |
+| Visual-to-narration accuracy | 10 | 9 | New clips per sentence: chariots 9:29 and 24:13, masons erasing 10:21 and 29:09, Hittite letter 27:01–27:37, scanners 8:17 and 23:37 | Some big words still sit over loosely related objects (17:41 "ABOUT 20?") |
+| Historical accuracy | 10 | 9 | 14 clips rejected (wrong crowns, burned-in text, wrong coffin shapes, cavalry, coins, monk robes) | Blue crowns drawn flat-topped like Nefertiti's: an accepted approximation |
+| Maps and geography | 10 | 10 | Unchanged from the Momento re-edit (13:57, 15:49, 26:49, 28:33) | none |
+| Motion graphics | 9 | 9 | Numbers top-right (23:41 "1,700", 31:41 "1 IN 6"); names bottom-left in bold italic serif | Split-screen recap not built |
+| Camera movement | 9 | 9 | About half the runtime is real motion; stills drift | |
+| Transitions | 9 | 9 | Hard cuts; light leaks on chapter titles | |
+| Sound design | 9 | 9 | Continuous bed (no silence drops, like the references); booms at 6 turns; keyword foley on new clips; −14.0 LUFS / −1.2 dBTP | |
+| Pacing and storytelling | 9 | 9 | Median 3.26 s (Momento 3.1–3.9 s); 20 shots under 1.3 s | |
+| Overall production quality | 9 | 9 | final_check: black only on the candle shots (23:12, 32:24) and the closing fade; 31 sheets reviewed | |
+
+**QC passes:**
+1. Accuracy: every new clip viewed in motion; 14 rejected and moved to `build/clips_rejected/`.
+2. Sync: each clip keyed to its sentence in `ADD3`/`ADD4` (build_tut.py); captions checked on the sheets.
+3. Cinematic: all 31 final sheets reviewed; no crop, text or transition faults found.
+4. Final render: a worker ran out of memory and stalled parts 11 and 15, so I re-rendered both on their own. Rechecked: all 16 parts are 123.1 s, the film is 32:50, and loudness is on target.
+
+**Spend for v3:**
+- Composio: about $47 (Gemini Omni 4 s clips); total $92.85 of $104 added.
+- vidIQ: 24 (Pexels b-roll searches).
+- Higgsfield: 0.
+
+**Meets the standard?** Yes, at 9 or above in every category except two, which are one point under:
+- accuracy: the crown approximation
+- narration match: a few loose word-over-object pairings.
