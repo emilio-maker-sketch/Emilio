@@ -143,3 +143,80 @@ The skeleton narrator character, the QR or Telegram plates, and their footage an
 5. **Chapter style:** a bold serif place-name over establishing footage, with a sub riser (replacing the "CHAPTER N" card).
 6. **Sound:** silence drops on punchlines; sub-boom on every annotation or number pop; whoosh on map pops; ticking bed under counters.
 7. **Ending:** a half-speed recap montage of key shots before the outro.
+
+## 4. Direct viewing of the originals (29 Dec 2026; supersedes the vidIQ-based figures above where they differ)
+
+**Sources:** the owner supplied two original German uploads via Google Drive.
+- "Why Medieval Knights Lost Their Minds" (31:02, 720p30).
+- "Freiherr, Graf oder Fürst? Die Rangordnung des deutschen Adels" (14:06, 720p60).
+
+**Method:**
+- Analysed locally with ffmpeg cut detection (scene > 0.28).
+- One frame per shot on sheets: 13 for Knights, 4 for the nobility video.
+- 4 fps strips of key moments.
+- EBU R128 loudness and silence detection.
+- faster-whisper transcription with translation to English.
+- The automatic motion classifier was rejected: it scored our Tut film at 69% movement when the true figure is 19% (grain, dust and zoom count as motion). Footage type was therefore judged by eye.
+
+**Measurements**
+
+| | Knights | Nobility (Adel) | Our Tut re-edit |
+|---|---|---|---|
+| Shots | 465 | 123 | 517 |
+| Median / mean shot | 3.1 / 4.0 s | 3.9 / 6.9 s | 3.1 / 3.5 s |
+| Shots > 15 s | 6 | 17 | few (diagrams) |
+| Cuts, first 5 min | 94 | 63 | ~90 |
+| Moving footage (by eye) | **about 85–90%** | about 40% (the rest is animated graphics on a stage) | **about 19%** |
+| Loudness / LRA | −14.1 LUFS / 3.2 LU | −14.2 / 2.8 | −14.0 / 2.2 |
+| Silences ≥ 0.6 s below −38 dB | 1 | 0 | (our deliberate drops) |
+| Narration | about 5,240 words in 31 min (about 170 wpm) | | about 4,400 words in 33 min |
+
+**Corrections to sections 1–3**
+
+1. **Footage.** Knights is almost wall-to-wall *live-action moving footage*, not "AI motion plus stills". It uses:
+   - scenes from historical dramas and films (knights, battles, feasts, castles);
+   - stock footage, including drone shots;
+   - modern stock for the parallels (a therapist, a grandfather at a table, an old man in bed).
+
+   Stills are rare: manuscript pages, animated maps, the skeleton host and a few portraits. Much of that drama footage is almost certainly third-party film or TV material. **We must not copy that approach.** Our equivalents:
+   - free licensed stock video (Pexels/Pixabay: landscapes, drone shots, modern labs and hospitals, hands, candles, fire, water, textures);
+   - our own AI reconstructions;
+   - motion graphics.
+2. **The nobility video is a different mode:** a "graphics stage".
+   - A persistent, blurred, dark ornate hall is the background.
+   - Animated UI objects live on it: a rank ladder, coat-of-arms badges, portrait medallions in gold rings, wax-seal stamps.
+   - These are held 10–25 s while elements animate in.
+   - It cuts away to stock or drone shots and paintings for 2–4 s, then returns to the stage.
+
+   This is the model for our family-tree and coefficient sequences. They are not "too long" if the stage keeps animating and cuts away every few seconds.
+3. **There are no silence drops.** The music bed runs continuously, and the loudness range is tight (about 3 LU). Emphasis comes from hits and risers, not silence. **Remove our silence drops.**
+4. **Recurring diagnostic object:**
+   - In Knights it is a green glass 3D head on a desk with an exhibit tag ("25"). The wounds are drawn on it one per beat, numbered 1–8, and the fatal 8th is in red.
+   - It returns about 6 times, ending with tally marks.
+   - A second motif is the riderless white horse with a saddle (the knight's absence). It is reused about 8 times, ending with a red ✗.
+   - **For Tut:** a 3D glass mummy or skull with numbered findings (clubfoot, broken thigh bone, malaria), plus one recurring motif image.
+5. **On-screen text:**
+   - Numbers are bold geometric sans, white or **red** for deaths and totals. They fade in with a slight scale, often placed **top-right** rather than centred, while a VFX layer builds the number in the picture (7,000 crosses fill the field).
+   - Names and places are **bold italic display serif with swash capitals**, bottom-centre, with no box and no kicker (PIERRE DE BÉARN, ORTHEZ, BISCAY).
+   - Dates are bold sans ("1388", "AUG 1392"), bottom-left or top-right.
+   - Running list stamps (1 | PTSD, 2 | NO NAME) return as chapter markers.
+   - Icons: ✓, ✗ and tally marks.
+6. **Split screens:** two-up comparisons in the recap (1388 Pierre and 1980 PTSD), knight and bear with red ✗ on both, and penance counters ("1 KILLED · 365 DAYS").
+7. **Structure:**
+   - Cold open on a forensic detail: a grave 6 × 2 m, 40+ men, one skull with 8 blows.
+   - Then a modern parallel (the family table, the grandfather who kept silent) and a thesis twist (a "second wound" named only in 1994, which the church counted 1,000 years ago).
+   - Then a case study told through a named witness (the chronicler Froissart), and numbered "theories", each refuted.
+   - The ending recaps every motif in split screens, zooms out to the Earth, shows a host card with QR codes, and teases the next video (Habsburg inbreeding).
+   - The nobility video opens with famous names, then a question the viewer can't answer, then three teaser promises, then myth-busting ("von" means "from").
+8. **Grade:** not one uniform overlay; each source keeps its own grade (mostly desaturated teal and amber drama footage). Our uniform split-tone, grain and dust is acceptable as a house look, but it is not what makes theirs work.
+
+**Revised priorities for our engine** (replacing the order in section 3):
+1. Moving-footage share to ≥ 60%:
+   - free stock video first (Pexels/Pixabay, checked for period-neutral content);
+   - AI clips for anything ancient;
+   - stills only for real artefacts named in the narration, always with motion (push or slide).
+2. A graphics-stage mode for diagrams: a persistent blurred background, elements animating every 2–3 s, and cutaways.
+3. Remove the silence drops; keep the bed continuous, with hits and risers.
+4. Text: top-right red and white numbers with an in-picture VFX build; swash italic serif names with no box; list stamps; ✓, ✗ and tally icons.
+5. A recurring 3D diagnostic object and one motif image per film.
+6. A split-screen recap montage at the end, and a next-video tease.
