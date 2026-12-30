@@ -190,3 +190,76 @@ def light_leak(k):
         r = np.sqrt(((xx - W * 0.05) / (W * 0.55)) ** 2 + ((yy - H * 0.35) / (H * 0.8)) ** 2)
         _LL['l'] = np.clip(1 - r, 0, 1)[..., None] ** 1.5 * np.array([60, 150, 255], np.float32)
     return _LL['l'] * k
+
+# ------------------------------------------------------------------ big-word captions as timed stacks (29-30 Dec fix)
+# A caption is no longer tied to one shot: it holds at least POP_MIN seconds, and words that come within
+# POP_JOIN seconds of each other build up as lines of one caption (max 3) instead of flashing one after another.
+POP_MIN, POP_JOIN, POP_GAP, POP_MAXLINES = 3.0, 6.0, 1.2, 4
+_NUM = re.compile(r'^[~≈]?[\d,]+(\+| kg| IN \d+)?$')   # pure figures go top-right; '30s OR 40s?' is a phrase
+
+def schedule_pops(seq, blockers):
+    """seq: shots with t0/t1/big. blockers: sorted (t0, t1) spans where no caption may show (graphics, quotes, chapter cards).
+    Returns a list of stacks {t0, t1, lines:[{text, sub, t, red, count}], pos} and a log of what was merged or dropped."""
+    items = [g for g in seq if g.get('big')]
+    stacks, log = [], []
+    for g in items:
+        it = dict(text=g['big'], sub=g.get('bigsub', ''), t=g['t0'], red=bool(g.get('red')), count=bool(g.get('count')))
+        num = bool(_NUM.match(it['text']))
+        cur = stacks[-1] if stacks else None
+        if cur and it['text'] in [l['text'] for l in cur['lines']]:
+            cur['want'] = max(cur['want'], it['t'] + POP_MIN); log.append(('dup-extend', it['text'], round(it['t'], 1))); continue
+        if cur and not num and not cur['num'] and it['t'] - cur['lines'][-1]['t'] <= POP_JOIN and len(cur['lines']) < POP_MAXLINES:
+            cur['lines'].append(it); cur['want'] = it['t'] + POP_MIN; log.append(('stack', it['text'], round(it['t'], 1))); continue
+        stacks.append(dict(t0=it['t'], want=it['t'] + POP_MIN, lines=[it], num=num, pos=g.get('pos')))
+    out = []
+    for k, s in enumerate(stacks):
+        if out and s['t0'] < out[-1]['t1'] + POP_GAP:              # too close to the previous caption: wait for it, or drop
+            shift = out[-1]['t1'] + POP_GAP - s['t0']
+            if shift > 1.5:
+                log.append(('drop', s['lines'][0]['text'], round(s['t0'], 1))); continue
+            s['t0'] += shift
+            for l in s['lines']: l['t'] = max(l['t'], s['t0'])
+            s['want'] = max(s['want'], s['lines'][-1]['t'] + POP_MIN)
+        end = s['want']
+        nxt = stacks[k + 1]['t0'] if k + 1 < len(stacks) else 1e9
+        end = min(max(end, s['lines'][-1]['t'] + 2.4), max(nxt - POP_GAP, s['lines'][-1]['t'] + 2.4))
+        for b0, b1 in blockers:                                    # never run into a graphic / quote / chapter card
+            if s['t0'] < b0 < end: end = b0 - 0.1
+            if b0 <= s['t0'] < b1: end = s['t0']
+        if end - s['lines'][-1]['t'] < 1.8:
+            log.append(('drop-blocked', s['lines'][0]['text'], round(s['t0'], 1))); continue
+        s['t1'] = end; out.append(s)
+    return out, log
+
+def stack_layer(s, t):
+    lines = [l for l in s['lines'] if t >= l['t']]
+    if not lines: return None
+    n = len(s['lines']); multi = n > 1
+    num = s['num']
+    pos = s.get('pos') or ([0.73, 0.27] if num else [0.5, 0.56 if not multi else 0.50])
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    size = 118 if not multi else 96
+    fb = SANS_B(size)
+    while max(d.textlength(l['text'], font=fb) for l in s['lines']) > W - 240 and fb.size > 50: fb = SANS_B(fb.size - 8)
+    lh = fb.size * 1.18
+    y0 = pos[1] * H - (n - 1) * lh / 2
+    rgb = np.zeros((H, W, 3), np.float32); al = np.zeros((H, W, 1), np.float32)
+    for j, l in enumerate(s['lines']):
+        if t < l['t']: continue
+        p = t - l['t']; text = _countup(l['text'], p) if l['count'] and p < 0.85 else l['text']
+        li = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(li)
+        cx, cy = pos[0] * W, y0 + j * lh
+        ld.text((cx, cy), text, font=fb, fill=(RED if l['red'] else WHITE) + (255,), anchor='ms')
+        if l['sub'] and not multi: ld.text((cx, cy + 58), l['sub'], font=SERIF_I(42), fill=CREAM + (255,), anchor='ms')
+        li = _shadowed(li, 14, 0.95); r, a = _rgba_to_layer(li)
+        sc = 0.86 + 0.14 * ease_out_back(p / 0.28)
+        if abs(sc - 1) > 1e-3:
+            M = np.array([[sc, 0, cx * (1 - sc)], [0, sc, cy * (1 - sc)]], np.float32)
+            r = cv2.warpAffine(r, M, (W, H)); a = cv2.warpAffine(a[..., 0], M, (W, H))[..., None]
+        a = a * _ease(p / 0.25)
+        rgb = rgb * (1 - a) + r * a; al = al + a * (1 - al)
+    k = 1 - _ease((t - (s['t1'] - 0.35)) / 0.35)
+    return rgb, al, k
+
+def _ease(x):
+    x = min(max(x, 0.0), 1.0); return 0.5 - 0.5 * math.cos(math.pi * x)

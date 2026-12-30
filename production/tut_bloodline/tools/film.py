@@ -288,9 +288,18 @@ def clock_at(t):
 
 # ---------------------------------------------------------------- frame
 SEG = None
+POPS = []
+def _pops_init():
+    """Big words are scheduled on their own timeline (min hold, stacking, spacing), not per shot."""
+    global POPS
+    bl = [(g['t0'], g['t1']) for g in SEG if (g.get('gfx') or g.get('quote')) and not g.get('big')]
+    for ci, c in enumerate(TL['chapters']):
+        if ci and c['title'].upper() != 'CLOSE': bl.append((c['t0'] - TL['cgap'] - 0.3, c['t0'] + 2.0))
+    POPS, log = MX.schedule_pops(SEG, sorted(bl))
+    return log
 def frame(t):
     global SEG
-    if SEG is None: SEG = segments()
+    if SEG is None: SEG = segments(); _pops_init()
     i = next((k for k, g in enumerate(SEG) if g['t0'] <= t < g['t1']), len(SEG) - 1)
     g = SEG[i]; f = shot_frame(g, t)
     if i + 1 < len(SEG) and t > SEG[i + 1]['t0'] - XF and 'clip' not in SEG[i + 1] and (not MOMENTO or SEG[i + 1].get('xf')):   # dissolve only where asked (Momento: hard cuts)
@@ -300,8 +309,11 @@ def frame(t):
         f = MX.grade(f, t, 0.6 if is_map else 1.0) if not g.get('gfx') else MX.grade(f, t, 0.3)
         al_ = MX.ann_layer(g, t)
         if al_ is not None: f = MX.comp(f, al_)
-        if g.get('big'):
-            rgb, al, k = MX.pop_layer(g, t); f = f * (1 - 0.22 * k); f = f * (1 - al * k) + rgb * al * k
+        st = next((s_ for s_ in POPS if s_['t0'] <= t < s_['t1']), None)
+        if st is not None:
+            lay = MX.stack_layer(st, t)
+            if lay is not None:
+                rgb, al, k = lay; f = f * (1 - 0.22 * k); f = f * (1 - al * k) + rgb * al * k
     else:
         f = grade(f) if not is_map else f
         if g.get('big'):

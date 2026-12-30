@@ -106,3 +106,8 @@ Each rule exists because a mistake happened. The tools enforce the rules; the ey
 - **Protective crops go in review.json (`crop`)**, never only in the plan: edit.py ignores plan `crop=` on G/P shots.
 - A closer view (D) of a cropped still must be ≥0.85 of its parent, or it drops below 900 px.
 - Never run two renders/encodes at once on this disk; check `df` (≥3 GB free) before the mux.
+
+## Big-word captions (owner feedback, 30 Dec 2026, Tutankhamun)
+- A big word stays on screen for at least 3.0 s, and its pop-in and count-up animation must finish before the next cut takes it away. Captions run on their own timeline (`momento_fx.schedule_pops`), not on the shot underneath.
+- No rapid-fire big words. Words that come within 6 s of each other build up as one list caption: each line pops in on its word, with a maximum of 4 lines. Separate captions are at least 1.2 s apart.
+- Check: print the caption schedule (`film._pops_init()`) before rendering. No caption may hold under 2.3 s after its last line appears.

@@ -187,6 +187,9 @@ See `QC_RULES.md` (Carthage AI-image faults, Sample H viewer feedback, Legends c
 - **Weak:**
   - About 20% of generated clips were unusable: Tiye in Nefertiti's crown, burned-in text, wrong coffin shapes, a European crown, cavalry, coins, monk robes.
   - Name crowns explicitly in prompts. The blue crown still comes out flat-topped, so accept that or use a real relief instead.
+- **Owner feedback (30 Dec):**
+  - Big words came too often in a row and cut away before their animation finished: 24 of 54 were under 2.5 s, and the shortest was 1.1 s.
+  - Fixed in the engine with a minimum 3 s hold and stacked list captions; see QC_RULES.
 - **Recurring:**
   - Rendering with 3 workers still ran out of memory once in a 2-hour render. Check part durations after every render and re-render short parts on their own.
   - Use 2 workers for films over 30 minutes.
