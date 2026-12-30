@@ -382,7 +382,14 @@ if __name__ == '__main__':
         N = int(round(TL['total'] * FPS)); parts = 16; bounds = [round(N * k / parts) for k in range(parts + 1)]
         os.makedirs(os.path.join(ROOT, 'build', 'parts'), exist_ok=True)
         jobs = [(bounds[k], bounds[k + 1], os.path.join(ROOT, 'build', 'parts', f'p{k:02d}.mp4')) for k in range(parts)]
-        with Pool(wk) as pool: pool.starmap(render_part, jobs)
+        with Pool(wk, maxtasksperchild=1) as pool: pool.starmap(render_part, jobs)   # fresh process per part: clip readers and caches can't pile up
+        def _frames(pth):
+            try: return int(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', pth], capture_output=True, text=True).stdout.strip() or 0)
+            except Exception: return 0
+        for a, b, pth in jobs:                    # a worker killed for memory leaves a short part: redo it on its own
+            if _frames(pth) != b - a:
+                print('re-rendering short part', pth, _frames(pth), '/', b - a, flush=True); render_part(a, b, pth)
+            assert _frames(pth) == b - a, pth
         lst = os.path.join(ROOT, 'build', 'parts', 'list.txt'); open(lst, 'w').write(''.join(f"file '{j[2]}'\n" for j in jobs))
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', os.path.join(ROOT, 'build', 'film_video.mp4')], check=True)
         print('video', N, 'frames')
