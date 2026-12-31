@@ -121,3 +121,12 @@ if __name__ == '__main__':
     tally('tally_red', 10, set(), 'ALL TEN: ROBBED, MOVED OR REBURIED', all_red=True)
     for k in range(1, 9): roster(k)
     print('gfx done')
+
+def leopold():
+    im = G.bg(); d = ImageDraw.Draw(im)
+    G.spaced(d, (W / 2, 330), 'THE OWNER OF THE STATUETTE', INTs, GOLD, 6, 'm')
+    d.text((W / 2, 450), 'Leopold II', font=CINL, fill=CREAM, anchor='mm')
+    d.text((W / 2, 550), 'King of the Belgians, 1865–1909', font=INT, fill=GOLD, anchor='mm')
+    d.text((W / 2, 610), 'as crown prince, he travelled in Egypt in 1854–55', font=INTs, fill=DIM, anchor='mm')
+    save(im, 'leopold')
+if __name__ == '__main__': leopold()

@@ -21,7 +21,7 @@ P = {
  # ---- cold open
  0: ['a01', 'a02'], 1: ['a03'], 2: [], 3: [], 4: [], 5: [('a04', L('Amenpanefer', 'quarryman of the temple of Amun'))],
  6: ['t_tunnel', 'b01'], 7: ['a05'], 8: ['a06'], 9: [], 10: ['a07'], 11: ['a08'],
- 12: ['a09', 'a10'], 13: [], 14: [('p:abbott', L('Papyrus Abbott', 'British Museum, EA 10221', REAL))],
+ 12: ['a09', 'a10'], 13: [], 14: [('g:ledger5', {'a': [0.1, 0.0, 0.9, 0.6], 'b': [0.15, 0.03, 0.85, 0.45]})],
  15: [('b02', B('1935', 'found inside a statue in Brussels')), 'b03'],
  16: [('g:title', {})], 17: [('g:mayors', {})], 18: ['a12'], 19: ['a13'], 20: ['a14'], 21: ['a15', 'a86'],
  # ---- city of the dead
@@ -29,12 +29,12 @@ P = {
  26: [('p:deirbahari', L('The Theban mountain', 'west bank, modern Luxor', 'Today')), 'a17', 'a18'], 27: [], 28: ['b08'], 29: ['a19'],
  30: [('S:a20', {**L('The Medjay', 'police of the necropolis'), 'a': [0.2, 0.25, 0.8, 0.85], 'b': [0.3, 0.3, 0.75, 0.75]})], 31: ['a27'],
  32: [('p:deirmedina', L('Deir el-Medina', 'the village of the tomb builders', 'Today'))], 33: ['a21'], 34: [],
- 35: [('p:medinethabu', L('Medinet Habu', 'temple of Ramesses III, west bank', 'Today'))], 36: ['a22'], 37: [('m:north', {})],
+ 35: ['S:a16'], 36: ['a22'], 37: [('m:north', {})],
  38: ['a23'], 39: ['a24'],
  # ---- two mayors
  40: [('g:mayors', {})], 41: [('a25', L('Paser', 'mayor of Thebes, east bank'))],
  42: [('a26', L('Pawero', 'mayor of the west bank and chief of the Medjay')), 'b09'], 43: [], 44: ['b15'],
- 45: [('p:ramesses9', L('Ramesses IX', 'reigned about 1129–1111 BC', REAL))], 46: ['a28', 'b10'],
+ 45: [('g:years', {})], 46: ['a28', 'b10'],
  47: [('a29', L('Khaemwaset', 'the vizier')), 'a30'], 48: ['b16'], 49: [('p:amenhotep1', L('Amenhotep I', 'buried about 400 years earlier', REAL))],
  50: ['b18'], 51: ['b13'], 52: ['a31'], 53: ['b19'],
  # ---- inspection
@@ -44,14 +44,14 @@ P = {
  69: [('g:tally10', {})], 70: [('g:ledger5', {'a': [0.15, 0.55, 0.85, 0.95], 'b': [0.2, 0.62, 0.8, 0.92]})], 71: [], 72: [('g:tally4', {})], 73: ['a39'], 74: ['a41'], 75: ['b22'], 76: ['a40'],
  77: ['g:ledger5'], 78: [], 79: ['b23', 'b24'],
  # ---- coppersmith
- 80: [], 81: ['a42'], 82: [('p:vqueens', L('The Valley of the Queens', '"the Place of Beauty"', 'Today'))],
- 83: [('a43', L('Peikharu', 'coppersmith'))], 84: ['b25'], 85: [('p:qv_isis', L('Tomb of Queen Isis', 'wife of Ramesses III', 'Today'))],
+ 80: [], 81: ['a42'], 82: ['H:a42'],
+ 83: [('a43', L('Peikharu', 'coppersmith'))], 84: ['b25'], 85: ['H:b77'],
  86: ['a44'], 87: ['a45'], 88: ['a46', 'b26'], 89: ['a47', 'b28'], 90: ['b29'], 91: ['a48'],
  92: [('b30', B('BEATEN')), ('b31', B('NOSE AND EARS CUT OFF')), ('b35', B('IMPALED'))], 93: ['b27'],
  94: ['a49'], 95: [], 96: ['a50'],
  # ---- song of exultation
- 97: [('p:abbott2', {})], 98: ['a51', 'a13', 'a52', 'b36'], 99: ['b39'], 100: [], 101: ['b37'], 102: ['a53'],
- 103: ['a54'], 104: [('p:abbott2', {'a': [0.5, 0.05, 1.0, 0.95], 'b': [0.55, 0.15, 0.95, 0.85]})],
+ 97: ['H:a90'], 98: ['a51', 'a13', 'a52', 'b36'], 99: ['b39'], 100: [], 101: ['b37'], 102: ['a53'],
+ 103: ['a54'], 104: ['H:a10'],
  105: [('b40', Q('"What you were making today was no demonstration at all, but your song of exultation."'))],
  106: [('b41', Q('"You have rejoiced over me at the very door of my house."'))], 107: ['b42', 'b20'],
  108: [('a55', L('Userkhepesh', 'workman of the necropolis'))], 109: ['b43'], 110: [('b44', Q('"protected and ensured for eternity"'))],
@@ -59,14 +59,14 @@ P = {
  # ---- court
  116: ['a58'], 117: ['b47'], 118: [('p:karnak', L('Karnak', 'temple of Amun, east bank', 'Today'))], 119: ['a59', 'a60'],
  120: ['a61'], 121: [], 122: ['a62'], 123: ['b17'], 124: [], 125: ['a29'], 126: [], 127: ['a63'], 128: [],
- 129: [('a64', B('PLACED IN THE WRONG'))], 130: ['a65'], 131: ['a66'], 132: [], 133: [('p:abbott', {'a': [0.0, 0.05, 0.5, 0.95], 'b': [0.05, 0.15, 0.45, 0.85]})], 134: [],
+ 129: [('a64', B('PLACED IN THE WRONG'))], 130: ['a65'], 131: ['a66'], 132: [], 133: ['H:a66'], 134: [],
  135: [('g:peet', {})], 136: ['a67'], 137: [('b49', Q('"...whether by bribes or by some less expensive method we cannot tell"'))],
  138: ['H:b49'], 139: ['a68'], 140: [('g:paser_fade', {})], 141: [('g:paser_fade', {'a': [0.3, 0.02, 0.85, 0.8], 'b': [0.38, 0.06, 0.78, 0.6]})], 142: ['a69'],
  # ---- confession
  143: ['b51'], 144: ['b21'], 145: [('g:years', {})], 146: ['a70'], 147: [], 148: ['b52'],
  149: [('g:roster1', {})], 150: [('g:roster2', {})], 151: [('g:roster3', {})], 152: [('g:roster4', {})], 153: [('g:roster5', {})],
  154: [('g:roster6', {})], 155: [('g:roster7', {})], 156: [('a71', L('Amenpanefer', 'quarryman of the temple of Amun')), 'g:roster8'],
- 157: ['b54'], 158: [('p:amherst', {})],
+ 157: ['b54'], 158: ['H:a32'],
  159: ['a72', 'a73', 'a06', 'a74'], 160: ['b57'], 161: ['a76'], 162: ['H:a76'], 163: ['a77'],
  164: ['b59'], 165: [('a78', B('8 SHARES', 'one for each man'))], 166: ['H:a78'], 167: ['a79'], 168: ['b60'],
  169: [('b53', B('THE SAME STORY'))], 170: ['a80', 'a81'], 171: ['b63'], 172: [('g:split', {'a': [0.0, 0.12, 0.52, 0.88], 'b': [0.03, 0.18, 0.49, 0.82]}), ('g:split', {'a': [0.48, 0.12, 1.0, 0.88], 'b': [0.51, 0.18, 0.97, 0.82]})],
@@ -77,21 +77,21 @@ P = {
  189: ['a92'], 190: [('b33', B('MUTILATION')), ('b34', B('IMPALEMENT'))], 191: ['a22'], 192: ['b50'],
  # ---- papyrus in the statue
  193: ['b04'], 194: [('a93', L('Jean Capart', 'Egyptologist, Brussels')), 'b05', 'a11'],
- 195: [('p:leopold2', L('Leopold II', 'King of the Belgians', REAL))], 196: ['a94'], 197: ['b06'],
+ 195: [('g:leopold', {})], 196: ['a94'], 197: ['b06'],
  198: ['a95'], 199: [], 200: ['a96'], 201: ['b69'], 202: [('m:halves', {})], 203: ['a97'], 204: ['b71'],
  # ---- never stopped
  205: [], 206: ['b67'], 207: [], 208: ['a98', 'b72'], 209: [('a99', Q('"If I speak falsehood, may I be mutilated and sent to Ethiopia."'))],
  210: ['b73'], 211: [], 212: ['b61'], 213: [], 214: ['b62'], 215: [('a100', B('"STOP. I WILL TELL."'))], 216: [],
- 217: [('S:a101', {'a': [0.0, 0.05, 0.62, 0.95], 'b': [0.05, 0.12, 0.58, 0.88]})], 218: ['b74'], 219: ['p:vkings'], 220: [('p:kv9', L('Tomb of Ramesses VI', 'Valley of the Kings, KV9', 'Today')), 'a102'], 221: ['b75'],
+ 217: [('S:a101', {'a': [0.0, 0.05, 0.62, 0.95], 'b': [0.05, 0.12, 0.58, 0.88]})], 218: ['b74'], 219: ['p:vkings'], 220: ['a102'], 221: ['b75'],
  # ---- priests
  222: [], 223: ['a103'], 224: ['a104'], 225: ['H:a104'], 226: ['a106'], 227: ['a107'],
- 228: ['a108'], 229: [('p:deirbahari2', L('Deir el-Bahari', 'west bank', 'Today'))], 230: ['a109'],
+ 228: ['a108'], 229: [('p:deirbahari2', L('Deir el-Bahari', 'west bank', 'Photographed 1936'))], 230: ['a109'],
  # ---- 1881
- 231: ['a110'], 232: [], 233: ['a111'], 234: [('p:qurna', L('Gurna', 'village on the west bank', REAL))], 235: ['b76'],
- 236: ['a112'], 237: ['a113'], 238: [], 239: [('p:seti1', B('SETI I'))], 240: [('p:ramesses2', B('RAMESSES II'))],
- 241: [('p:thutmose3', B('THUTMOSE III'))], 242: [('p:cache1881', B('AHMOSE'))], 243: [('p:amenhotep1b', B('AMENHOTEP I'))],
- 244: [('g:ledger1', {})], 245: [('p:maspero1881', L('Maspero, Brugsch and Mohammed Abd el-Rassul', '1880s', REAL)), 'a114'],
- 246: [('p:cairo', L('The royal mummies today', 'National Museum of Egyptian Civilization, Cairo', 'Today'))], 247: [],
+ 231: ['a110'], 232: [], 233: ['a111'], 234: [('p:qurna', {})], 235: ['b76'],
+ 236: ['a112'], 237: ['a113'], 238: [], 239: [('p:seti1', B('SETI I'))], 240: [('H:a113', {**B('RAMESSES II'), 'a': [0.0, 0.1, 0.6, 0.9], 'b': [0.05, 0.15, 0.55, 0.85]})],
+ 241: [('p:thutmose3', B('THUTMOSE III'))], 242: [('H:a113', {**B('AHMOSE'), 'a': [0.4, 0.1, 1.0, 0.9], 'b': [0.45, 0.15, 0.95, 0.85]})], 243: [('p:amenhotep1b', B('AMENHOTEP I'))],
+ 244: [('g:ledger1', {})], 245: ['a114'],
+ 246: [('p:cairo', L('Royal mummies on display', 'the museum at Giza, about 1908', 'Photographed 1908'))], 247: [],
  # ---- close
  248: [('g:ledger5', {})], 249: [('g:tally10', {})], 250: [('g:tally_red', {})],
  251: [('p:tut_mask', L('Tutankhamun', 'gold mask', 'Today')), 'p:kv62'], 252: ['p:tut_mask2', 'a115'], 253: ['b77'],
