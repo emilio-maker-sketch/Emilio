@@ -27,7 +27,7 @@ P = {
  # ---- city of the dead
  22: [('m:thebes', {})], 23: [], 24: [], 25: [],
  26: [('p:deirbahari', L('The Theban mountain', 'west bank, modern Luxor', 'Today')), 'a17', 'a18'], 27: [], 28: ['b08'], 29: ['a19'],
- 30: [('S:a20', {**L('The Medjay', 'police of the necropolis'), 'a': [0.2, 0.25, 0.8, 0.85], 'b': [0.3, 0.3, 0.75, 0.75]})], 31: ['a27'],
+ 30: [('S:a20', {**L('The Medjay', 'police of the necropolis'), 'a': [0.08, 0.12, 0.575, 0.615], 'b': [0.2, 0.24, 0.575, 0.615]})], 31: ['a27'],
  32: [('p:deirmedina', L('Deir el-Medina', 'the village of the tomb builders', 'Today'))], 33: ['a21'], 34: [],
  35: ['S:a16'], 36: ['a22'], 37: [('m:north', {})],
  38: ['a23'], 39: ['a24'],
