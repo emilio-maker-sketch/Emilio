@@ -39,6 +39,31 @@
    "provider": "higgsfield",
    "what": "Seedream 5.5 2k: 10 regenerated stills (accuracy rejects)",
    "credits": 15
+  },
+  {
+   "provider": "higgsfield",
+   "what": "115 a-scene clips, grok_video_v15_lite 4 s 720p",
+   "credits": 460
+  },
+  {
+   "provider": "higgsfield",
+   "what": "72 second-set stills, seedream 2k",
+   "credits": 108
+  },
+  {
+   "provider": "higgsfield",
+   "what": "46 second-set clips, grok_video_v15_lite",
+   "credits": 184
+  },
+  {
+   "provider": "composio",
+   "what": "Surf web fetch: Polis refetch + Commons searches (about 6 calls)",
+   "usd": 0.05
   }
- ]
+ ],
+ "totals": {
+  "composio_usd": 2.424,
+  "higgsfield": 949.5,
+  "composio": 0.05
+ }
 }

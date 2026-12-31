@@ -194,7 +194,7 @@ def light_leak(k):
 # ------------------------------------------------------------------ big-word captions as timed stacks (29-30 Dec fix)
 # A caption is no longer tied to one shot: it holds at least POP_MIN seconds, and words that come within
 # POP_JOIN seconds of each other build up as lines of one caption (max 3) instead of flashing one after another.
-POP_MIN, POP_JOIN, POP_GAP, POP_MAXLINES = 3.0, 6.0, 1.2, 4
+POP_MIN, POP_JOIN, POP_GAP, POP_MAXLINES = 3.0, 6.0, 1.2, 5
 _NUM = re.compile(r'^[~≈]?[\d,]+(\+| kg| IN \d+)?$')   # pure figures go top-right; '30s OR 40s?' is a phrase
 
 def schedule_pops(seq, blockers):
