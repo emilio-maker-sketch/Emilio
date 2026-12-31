@@ -1,8 +1,44 @@
 {
- "budget": {"composio_usd": 50.0, "higgsfield": 1000, "vidiq": 0},
+ "budget": {
+  "composio_usd": 50.0,
+  "higgsfield": 1000,
+  "vidiq": 0
+ },
  "spend": [
-  {"provider": "composio_usd", "what": "Surf web fetch: Peet 1930 text, Polis 2020 essay, BM/Morgan pages (research)", "credits": 0.024},
-  {"provider": "composio_usd", "what": "ElevenLabs narration, 123 paragraphs, 14,476 chars, voice Daniel (first run lost to a sandbox reset)", "credits": 1.2},
-  {"provider": "composio_usd", "what": "ElevenLabs narration regenerated in 5 batches, 14,476 chars", "credits": 1.2}
+  {
+   "provider": "composio_usd",
+   "what": "Surf web fetch: Peet 1930 text, Polis 2020 essay, BM/Morgan pages (research)",
+   "credits": 0.024
+  },
+  {
+   "provider": "composio_usd",
+   "what": "ElevenLabs narration, 123 paragraphs, 14,476 chars, voice Daniel (first run lost to a sandbox reset)",
+   "credits": 1.2
+  },
+  {
+   "provider": "composio_usd",
+   "what": "ElevenLabs narration regenerated in 5 batches, 14,476 chars",
+   "credits": 1.2
+  },
+  {
+   "provider": "higgsfield",
+   "what": "Seedream 5.5 2k: 4 character refs + 2 look tests",
+   "credits": 6
+  },
+  {
+   "provider": "higgsfield",
+   "what": "Grok Video 1.5 Lite 4 s 720p test clip (tunnel)",
+   "credits": 4
+  },
+  {
+   "provider": "higgsfield",
+   "what": "Seedream 5.5 2k: 115 scene stills (1.5 each, balance 990 to 864 after 84; total about 173)",
+   "credits": 172.5
+  },
+  {
+   "provider": "higgsfield",
+   "what": "Seedream 5.5 2k: 10 regenerated stills (accuracy rejects)",
+   "credits": 15
+  }
  ]
 }

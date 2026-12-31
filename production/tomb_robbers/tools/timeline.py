@@ -6,7 +6,7 @@ except the cold open; TAIL at the end. Sentence times are global (seconds).
 import json, os, glob
 import numpy as np, soundfile as sf
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEAD, PGAP, CGAP, TAIL, SR = 0.6, 0.65, 3.0, 6.0, 44100
+LEAD, PGAP, CGAP, TAIL, SR = 0.6, 1.2, 3.5, 6.0, 44100
 chs = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(ROOT, 'build', 'narration', '*.json')))]
 t = LEAD; audio = [np.zeros(int(LEAD * SR), np.float32)]; out = []
 for ci, ch in enumerate(chs):

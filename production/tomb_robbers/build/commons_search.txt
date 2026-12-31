@@ -1,0 +1,59 @@
+=== Dra Abu el-Naga
+=== Deir el-Medina
+0 3838x2880 CC BY 3.0 | Temple of Deir el-Medina 04.JPG
+1 7599x5066 CC BY-SA 4.0 | Deir el-Medina, Luxor, Egipto, 2022-04-03, DD 18.jpg
+2 5906x3939 CC BY-SA 4.0 | +Tempel der Arbeitersiedlung Deir el-Medina. 11.jpg
+3 4655x5906 CC BY-SA 4.0 | +Tempel der Arbeitersiedlung Deir el-Medina. 13.jpg
+4 5906x4540 CC BY-SA 4.0 | +Tempel der Arbeitersiedlung Deir el-Medina. 14.jpg
+5 5906x3938 CC BY-SA 4.0 | +Tempel der Arbeitersiedlung Deir el-Medina. 09.jpg
+6 3601x5906 CC BY-SA 4.0 | +Tempel der Arbeitersiedlung Deir el-Medina. 03.jpg
+7 5906x3474 CC BY-SA 4.0 | +Tempel der Arbeitersiedlung Deir el-Medina. 19.jpg
+=== Valley of the Queens Luxor
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+
+During handling of the above exception, another exception occurred:
+
+    if __name__ == '__main__': main()
+    for i, c in enumerate(search(sys.argv[2])):
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+=== Deir el-Bahari cliffs
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+
+During handling of the above exception, another exception occurred:
+
+    if __name__ == '__main__': main()
+    for i, c in enumerate(search(sys.argv[2])):
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+=== TT320
+=== Royal Cache Deir el-Bahari 1881
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+
+During handling of the above exception, another exception occurred:
+
+    if __name__ == '__main__': main()
+    for i, c in enumerate(search(sys.argv[2])):
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+=== Emil Brugsch
+0 857x981 Public domain | H.E. Brugsch Pasha.png
+1 360x496 Public domain | Pharaoh Seti I - His mummy - by Emil Brugsch (1842-1930).jpg
+2 940x1007 Public domain | Ramses II mummy head view.jpg
+3 691x902 Public domain | Ramses II - The mummy.jpg
+4 710x367 Public domain | VotiveBarqueOfKamose.png
+5 1990x1488 Public domain | Professor Maspero, Emil Brugsch Bey, and Mohammed Abd-er-Rasoul. Photographed at the 
+6 220x434 Public domain | Brugsch-ThutmosisIII (photo).jpg
+7 307x614 Public domain | Brugsch-ThutmosisIII.jpg
+=== Ramesses IX
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+
+During handling of the above exception, another exception occurred:
+
+    if __name__ == '__main__': main()
+    for i, c in enumerate(search(sys.argv[2])):
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+=== KV6 Ramesses IX tomb
+=== KV9 tomb Ramesses VI
+=== Karnak temple

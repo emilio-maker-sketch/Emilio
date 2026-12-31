@@ -15,14 +15,19 @@ BAD = re.compile(r'(\bnc\b|-nc|\bnd\b|-nd|fair use|non-free)', re.I)
 def clean(s): return html.unescape(re.sub(r'<[^>]+>', '', s or '')).strip()
 
 def search(q, n=15):
-    for i in range(5):
+    for i in range(6):
         r = requests.get('https://commons.wikimedia.org/w/api.php', headers=UA, timeout=40, params={
             'action': 'query', 'format': 'json', 'generator': 'search', 'gsrnamespace': 6,
             'gsrsearch': f'{q} filetype:bitmap', 'gsrlimit': n, 'prop': 'imageinfo',
             'iiprop': 'url|extmetadata|size', 'iiurlwidth': 1920})
-        if r.status_code == 200: break
-        time.sleep(5 * (i + 1))
-    pages = sorted(r.json().get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
+        try:
+            js = r.json() if r.status_code == 200 else None
+        except ValueError:
+            js = None
+        if js is not None: break
+        time.sleep(15 * (i + 1))
+    if js is None: return []
+    pages = sorted(js.get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
     out = []
     for p in pages:
         ii = p['imageinfo'][0]; m = ii.get('extmetadata', {})
