@@ -32,7 +32,7 @@ P = {
  35: ['S:a16'], 36: ['a22'], 37: [('m:north', {})],
  38: ['a23'], 39: ['a24'],
  # ---- two mayors
- 40: [('g:mayors', {})], 41: [('a25', L('Paser', 'mayor of Thebes, east bank'))],
+ 40: ['H:b37'], 41: [('a25', L('Paser', 'mayor of Thebes, east bank'))],
  42: [('a26', L('Pawero', 'mayor of the west bank and chief of the Medjay')), 'b09'], 43: [], 44: ['b15'],
  45: [('g:years', {})], 46: ['a28', 'b10'],
  47: [('a29', L('Khaemwaset', 'the vizier')), 'a30'], 48: ['b16'], 49: [('p:amenhotep1', L('Amenhotep I', 'buried about 400 years earlier', REAL))],
@@ -69,7 +69,7 @@ P = {
  157: ['b54'], 158: ['H:a32'],
  159: ['a72', 'a73', 'a06', 'a74'], 160: ['b57'], 161: ['a76'], 162: ['H:a76'], 163: ['a77'],
  164: ['b59'], 165: [('a78', B('8 SHARES', 'one for each man'))], 166: ['H:a78'], 167: ['a79'], 168: ['b60'],
- 169: [('b53', B('THE SAME STORY'))], 170: ['a80', 'a81'], 171: ['b63'], 172: [('g:split', {'a': [0.0, 0.12, 0.52, 0.88], 'b': [0.03, 0.18, 0.49, 0.82]}), ('g:split', {'a': [0.48, 0.12, 1.0, 0.88], 'b': [0.51, 0.18, 0.97, 0.82]})],
+ 169: [('b53', B('THE SAME STORY'))], 170: ['a80', 'a81'], 171: ['b63'], 172: [('g:split', {}), 'H:b63'],
  # ---- twenty deben
  173: ['b55'], 174: ['b64'], 175: ['a82', 'a83'], 176: ['a84'], 177: ['a85'],
  178: [('a86', B('20 DEBEN', 'more than 1.8 kg of gold'))], 179: ['b65'], 180: ['a87'], 181: ['a88'],
@@ -93,7 +93,7 @@ P = {
  244: [('g:ledger1', {})], 245: ['a114'],
  246: [('p:cairo', L('Royal mummies on display', 'the museum at Giza, about 1908', 'Photographed 1908'))], 247: [],
  # ---- close
- 248: [('g:ledger5', {})], 249: [('g:tally10', {})], 250: [('g:tally_red', {})],
+ 248: [], 249: [('g:tally10', {})], 250: [('g:tally_red', {})],
  251: [('p:tut_mask', L('Tutankhamun', 'gold mask', 'Today')), 'p:kv62'], 252: ['p:tut_mask2', 'a115'], 253: ['b77'],
  254: ['b78'], 255: [], 256: ['a25'], 257: ['g:paser_fade'],
 }

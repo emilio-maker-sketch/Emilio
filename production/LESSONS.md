@@ -1,5 +1,14 @@
 # Lessons log (read before every film; newest first)
 
+## The Tomb Robbers' Trial (31 Dec 2026)
+- **Chapter titles over text graphics:** the chapter card stays up from cgap before the chapter to 1.8 s into it. Three chapters opened on a text graphic (the mayors card, the split screen, the tomb ledger) and the two texts overlapped. Before rendering, list every shot under each chapter title and swap out any graphic or captioned shot there (script in this film's session; add it to film.py check next time).
+- **Caption stacks:** a five-name list ("Seti I ... Amenhotep I") left the fifth name alone for 1.85 s because POP_MAXLINES was 4. Set it to 5; check every pop is 3 s or longer after any plan change.
+- **Wikimedia Commons rate limits:** the API and Special:FilePath both returned 429 for hours (also through Composio Surf). Do not work around it. Fetch photos at the very start of a film, slowly (tools/slowcommons.py: one request per 75 s, long back-off), and plan honest alternatives early. 13 planned photos were replaced by graphics, reconstruction holds and Met CC0 objects.
+- **Labels on reused photos:** the Tutankhamun film's 1908 Library of Congress photo was relabelled "royal mummies today, Cairo", and a 1936 photo said "Today". Re-read the source title of every reused photo before writing its kicker.
+- **Container restarts kill renders:** check every part's frame count after a restart (two parts were cut short); tools/rerender.py re-renders chosen parts and re-joins all 16.
+- **Crops that hide a problem:** a crop meant to remove a modern-breed dog still showed it on the end frame of the push-in. Check both the start and end crop boxes, not only the first.
+- **Higgsfield:** 949.5 of 1000 credits: about 200 stills at 1.5 (2k, including references and regenerations) = 301.5, and 162 four-second clips at 4 = 648. Budget stills at 1.5, not 1.
+
 ## Alexander's Tomb (Dec 2026)
 - **Pass 4 catches what QC tools miss.** `qc.py` and `placecheck.py` were clean, but the frame sheets showed:
   - closer views ("D" crops) framed on empty or black sky (02 carriage sunset, 06 Sema, 12 corniche);
