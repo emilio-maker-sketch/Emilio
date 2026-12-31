@@ -1,0 +1,139 @@
+{
+ "id": "10_it_never_stopped",
+ "title": "It Never Stopped",
+ "paras": [
+  {
+   "wav": "build/narration/10_it_never_stopped/00.wav",
+   "dur": 5.065,
+   "sentences": [
+    {
+     "text": "Paser lost his case.",
+     "start": 0,
+     "end": 1.53
+    },
+    {
+     "text": "But the robberies didn't stop.",
+     "start": 1.97,
+     "end": 3.57
+    },
+    {
+     "text": "They got worse.",
+     "start": 4.09,
+     "end": 5.065
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_it_never_stopped/01.wav",
+   "dur": 5.737,
+   "sentences": [
+    {
+     "text": "A generation later, under the last Ramesses, the courts of Thebes were full of tomb robbers again.",
+     "start": 0,
+     "end": 5.737
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_it_never_stopped/02.wav",
+   "dur": 6.678,
+   "sentences": [
+    {
+     "text": "Each suspect swore an oath: \"If I speak falsehood, may I be mutilated and sent to Ethiopia.\"",
+     "start": 0,
+     "end": 6.678
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_it_never_stopped/03.wav",
+   "dur": 9.828,
+   "sentences": [
+    {
+     "text": "One man was asked what he had taken.",
+     "start": 0,
+     "end": 2.15
+    },
+    {
+     "text": "He gave a small answer.",
+     "start": 2.71,
+     "end": 4.23
+    },
+    {
+     "text": "He was examined with the stick.",
+     "start": 4.75,
+     "end": 6.31
+    },
+    {
+     "text": "Same answer.",
+     "start": 6.99,
+     "end": 7.79
+    },
+    {
+     "text": "He was examined again.",
+     "start": 8.13,
+     "end": 9.828
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_it_never_stopped/04.wav",
+   "dur": 1.344,
+   "sentences": [
+    {
+     "text": "\"Stop.",
+     "start": 0,
+     "end": 0.39
+    },
+    {
+     "text": "I will tell.\"",
+     "start": 0.61,
+     "end": 1.344
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_it_never_stopped/05.wav",
+   "dur": 7.837,
+   "sentences": [
+    {
+     "text": "This time the wives were questioned too.",
+     "start": 0,
+     "end": 2.21
+    },
+    {
+     "text": "The silver had gone home with the men, and the court wanted to know where it went.",
+     "start": 2.81,
+     "end": 7.837
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_it_never_stopped/06.wav",
+   "dur": 9.64,
+   "sentences": [
+    {
+     "text": "And now it wasn't only forgotten old kings.",
+     "start": 0,
+     "end": 2.21
+    },
+    {
+     "text": "Another papyrus records the robbery of the tomb of Ramesses the Sixth, in the Valley of the Kings itself.",
+     "start": 3.01,
+     "end": 9.64
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/10_it_never_stopped/07.wav",
+   "dur": 2.165,
+   "sentences": [
+    {
+     "text": "The robbers had reached the great kings.",
+     "start": 0,
+     "end": 2.165
+    }
+   ]
+  }
+ ]
+}

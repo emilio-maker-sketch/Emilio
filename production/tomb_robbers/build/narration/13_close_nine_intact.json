@@ -1,0 +1,86 @@
+{
+ "id": "13_close_nine_intact",
+ "title": "Nine Intact",
+ "paras": [
+  {
+   "wav": "build/narration/13_close_nine_intact/00.wav",
+   "dur": 5.851,
+   "sentences": [
+    {
+     "text": "Let's go back to that inspection report.",
+     "start": 0,
+     "end": 1.77
+    },
+    {
+     "text": "Ten royal tombs: nine intact, one robbed.",
+     "start": 2.45,
+     "end": 5.851
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_close_nine_intact/01.wav",
+   "dur": 5.542,
+   "sentences": [
+    {
+     "text": "Every one of those \"intact\" kings was eventually robbed, moved, or reburied.",
+     "start": 0,
+     "end": 5.542
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_close_nine_intact/02.wav",
+   "dur": 17.258,
+   "sentences": [
+    {
+     "text": "In fact, only one king's tomb in the Valley of the Kings reached our time nearly intact.",
+     "start": 0,
+     "end": 5.95
+    },
+    {
+     "text": "And even that one, Tutankhamun's, was broken into twice soon after his funeral.",
+     "start": 6.57,
+     "end": 12.47
+    },
+    {
+     "text": "The officials resealed it, and then everyone forgot it was there.",
+     "start": 13.29,
+     "end": 17.258
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_close_nine_intact/03.wav",
+   "dur": 4.096,
+   "sentences": [
+    {
+     "text": "It was never the gold that protected a king.",
+     "start": 0,
+     "end": 2.33
+    },
+    {
+     "text": "It was being forgotten.",
+     "start": 2.81,
+     "end": 4.096
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/13_close_nine_intact/04.wav",
+   "dur": 10.545,
+   "sentences": [
+    {
+     "text": "As for Paser, the man who told the truth and lost, we don't know what became of him.",
+     "start": 0,
+     "end": 6.17
+    },
+    {
+     "text": "But three thousand years later, we know he was right.",
+     "start": 6.59,
+     "end": 10.545
+    }
+   ]
+  }
+ ]
+}

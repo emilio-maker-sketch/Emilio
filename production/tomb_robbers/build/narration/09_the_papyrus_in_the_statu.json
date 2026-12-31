@@ -1,0 +1,108 @@
+{
+ "id": "09_the_papyrus_in_the_statu",
+ "title": "The Papyrus In The Statue",
+ "paras": [
+  {
+   "wav": "build/narration/09_the_papyrus_in_the_statu/00.wav",
+   "dur": 2.297,
+   "sentences": [
+    {
+     "text": "Now jump forward three thousand years.",
+     "start": 0,
+     "end": 2.297
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_the_papyrus_in_the_statu/01.wav",
+   "dur": 16.026,
+   "sentences": [
+    {
+     "text": "In 1935, the Belgian Egyptologist Jean Capart was studying a wooden statuette of Osiris in the Royal Museums in Brussels.",
+     "start": 0,
+     "end": 9.13
+    },
+    {
+     "text": "The future king Leopold the Second had brought it back from a trip to Egypt eighty years earlier.",
+     "start": 10.13,
+     "end": 16.026
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_the_papyrus_in_the_statu/02.wav",
+   "dur": 10.572,
+   "sentences": [
+    {
+     "text": "Capart noticed a flap of cloth sticking out from under the feet.",
+     "start": 0,
+     "end": 3.95
+    },
+    {
+     "text": "Statuettes like this were often hollow, with a funerary papyrus hidden inside.",
+     "start": 4.87,
+     "end": 10.572
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_the_papyrus_in_the_statu/03.wav",
+   "dur": 12.994,
+   "sentences": [
+    {
+     "text": "He pulled out a roll.",
+     "start": 0,
+     "end": 0.95
+    },
+    {
+     "text": "But this was no prayer for the afterlife.",
+     "start": 1.39,
+     "end": 3.39
+    },
+    {
+     "text": "It began with a date: Year 16 of Ramesses the Ninth.",
+     "start": 4.13,
+     "end": 7.43
+    },
+    {
+     "text": "And a little further on was the name of King Sobekemsaf.",
+     "start": 8.81,
+     "end": 12.994
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_the_papyrus_in_the_statu/04.wav",
+   "dur": 6.693,
+   "sentences": [
+    {
+     "text": "Capart was holding the missing upper half of a famous papyrus whose lower half was in New York.",
+     "start": 0,
+     "end": 6.693
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_the_papyrus_in_the_statu/05.wav",
+   "dur": 7.08,
+   "sentences": [
+    {
+     "text": "Someone had cut the scroll in two, most likely in the nineteenth century, to sell it as two antiques for more money.",
+     "start": 0,
+     "end": 7.08
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/09_the_papyrus_in_the_statu/06.wav",
+   "dur": 4.862,
+   "sentences": [
+    {
+     "text": "So the record of a tomb robbery was itself looted, and sold off in pieces.",
+     "start": 0,
+     "end": 4.862
+    }
+   ]
+  }
+ ]
+}

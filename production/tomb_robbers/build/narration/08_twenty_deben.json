@@ -1,0 +1,166 @@
+{
+ "id": "08_twenty_deben",
+ "title": "Twenty Deben",
+ "paras": [
+  {
+   "wav": "build/narration/08_twenty_deben/00.wav",
+   "dur": 6.957,
+   "sentences": [
+    {
+     "text": "But the most remarkable lines in the papyrus come next.",
+     "start": 0,
+     "end": 3.01
+    },
+    {
+     "text": "Because this was not the first time Amenpanefer had been caught.",
+     "start": 3.47,
+     "end": 6.957
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_twenty_deben/01.wav",
+   "dur": 9.58,
+   "sentences": [
+    {
+     "text": "\"One day, the police of Thebes learned that we were busy plundering the necropolis, and they arrested me and imprisoned me in the building of the governor of Thebes.\"",
+     "start": 0,
+     "end": 9.58
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_twenty_deben/02.wav",
+   "dur": 9.576,
+   "sentences": [
+    {
+     "text": "\"I then took twenty gold deben, which came to me as part of the loot, and I gave them to the scribe of the wharf, Khaemopet.",
+     "start": 0,
+     "end": 7.09
+    },
+    {
+     "text": "He freed me.\"",
+     "start": 8.69,
+     "end": 9.576
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_twenty_deben/03.wav",
+   "dur": 6.921,
+   "sentences": [
+    {
+     "text": "Twenty deben is more than one point eight kilos of gold, handed to an official.",
+     "start": 0,
+     "end": 4.61
+    },
+    {
+     "text": "And the prison door opened.",
+     "start": 5.23,
+     "end": 6.921
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_twenty_deben/04.wav",
+   "dur": 3.214,
+   "sentences": [
+    {
+     "text": "\"I met with my accomplices, and they gave me a new share.\"",
+     "start": 0,
+     "end": 3.214
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_twenty_deben/05.wav",
+   "dur": 4.916,
+   "sentences": [
+    {
+     "text": "And then, almost in passing, he tells the court how big the problem was:",
+     "start": 0,
+     "end": 4.916
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_twenty_deben/06.wav",
+   "dur": 9.912,
+   "sentences": [
+    {
+     "text": "\"I stole again from the tombs of the nobles\u2026 with the other thieves who accompanied me, a very large number of people from the area, plundering there in bands.\"",
+     "start": 0,
+     "end": 9.912
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_twenty_deben/07.wav",
+   "dur": 8.093,
+   "sentences": [
+    {
+     "text": "A very large number of people.",
+     "start": 0,
+     "end": 1.63
+    },
+    {
+     "text": "In bands.",
+     "start": 1.53,
+     "end": 2.93
+    },
+    {
+     "text": "While, across the river, a court was ruling that everything was intact.",
+     "start": 3.37,
+     "end": 8.093
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_twenty_deben/08.wav",
+   "dur": 20.851,
+   "sentences": [
+    {
+     "text": "What happened to them?",
+     "start": 0,
+     "end": 0.91
+    },
+    {
+     "text": "The record says their trial and their doom were written down and sent to Pharaoh.",
+     "start": 1.45,
+     "end": 6.93
+    },
+    {
+     "text": "Some of the gang had run away, the carpenter Setekhnakht among them.",
+     "start": 7.83,
+     "end": 13.17
+    },
+    {
+     "text": "They were to be hunted down and locked up in the temple of Amun, until Pharaoh decided their punishment.",
+     "start": 13.69,
+     "end": 20.851
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/08_twenty_deben/09.wav",
+   "dur": 10.009,
+   "sentences": [
+    {
+     "text": "We know what the law threatened: mutilation, impalement.",
+     "start": 0,
+     "end": 3.83
+    },
+    {
+     "text": "We don't know what the king actually decided.",
+     "start": 4.33,
+     "end": 7.17
+    },
+    {
+     "text": "That part of the papyrus is gone.",
+     "start": 7.67,
+     "end": 10.009
+    }
+   ]
+  }
+ ]
+}

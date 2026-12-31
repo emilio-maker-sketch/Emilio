@@ -1,0 +1,8 @@
+{
+ "budget": {"composio_usd": 50.0, "higgsfield": 1000, "vidiq": 0},
+ "spend": [
+  {"provider": "composio_usd", "what": "Surf web fetch: Peet 1930 text, Polis 2020 essay, BM/Morgan pages (research)", "credits": 0.024},
+  {"provider": "composio_usd", "what": "ElevenLabs narration, 123 paragraphs, 14,476 chars, voice Daniel (first run lost to a sandbox reset)", "credits": 1.2},
+  {"provider": "composio_usd", "what": "ElevenLabs narration regenerated in 5 batches, 14,476 chars", "credits": 1.2}
+ ]
+}

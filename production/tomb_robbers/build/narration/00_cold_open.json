@@ -1,0 +1,164 @@
+{
+ "id": "00_cold_open",
+ "title": "Cold Open",
+ "paras": [
+  {
+   "wav": "build/narration/00_cold_open/00.wav",
+   "dur": 16.952,
+   "sentences": [
+    {
+     "text": "About three thousand one hundred years ago, eight men walked out into the desert west of Thebes at night.",
+     "start": 0,
+     "end": 6.89
+    },
+    {
+     "text": "Two stone-cutters.",
+     "start": 7.61,
+     "end": 8.93
+    },
+    {
+     "text": "Two carpenters.",
+     "start": 9.39,
+     "end": 10.57
+    },
+    {
+     "text": "A field-labourer.",
+     "start": 11.17,
+     "end": 11.75
+    },
+    {
+     "text": "A water-bearer.",
+     "start": 12.83,
+     "end": 13.81
+    },
+    {
+     "text": "And a quarryman named Amenpanefer.",
+     "start": 14.23,
+     "end": 16.952
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/01.wav",
+   "dur": 6.737,
+   "sentences": [
+    {
+     "text": "They dug a tunnel through the rock, into the pyramid of a king who had been dead for more than four hundred years.",
+     "start": 0,
+     "end": 6.737
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/02.wav",
+   "dur": 5.915,
+   "sentences": [
+    {
+     "text": "They opened his coffin.",
+     "start": 0,
+     "end": 1.15
+    },
+    {
+     "text": "He was wearing a gold mask.",
+     "start": 1.85,
+     "end": 3.45
+    },
+    {
+     "text": "His whole body was covered in gold.",
+     "start": 3.91,
+     "end": 5.915
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/03.wav",
+   "dur": 3.279,
+   "sentences": [
+    {
+     "text": "They took all of it.",
+     "start": 0,
+     "end": 0.81
+    },
+    {
+     "text": "And then they set his coffins on fire.",
+     "start": 1.25,
+     "end": 3.279
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/04.wav",
+   "dur": 11.505,
+   "sentences": [
+    {
+     "text": "We know this because, a few years later, Amenpanefer told the whole story to a court.",
+     "start": 0,
+     "end": 5.67
+    },
+    {
+     "text": "It was written down word for word.",
+     "start": 6.27,
+     "end": 8.75
+    },
+    {
+     "text": "And the papyrus still exists.",
+     "start": 9.11,
+     "end": 11.505
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/05.wav",
+   "dur": 5.401,
+   "sentences": [
+    {
+     "text": "Half of it was found in 1935, hidden inside a wooden statue in Brussels.",
+     "start": 0,
+     "end": 5.401
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/06.wav",
+   "dur": 14.347,
+   "sentences": [
+    {
+     "text": "This is the story of the biggest corruption scandal of ancient Egypt.",
+     "start": 0,
+     "end": 3.93
+    },
+    {
+     "text": "Two mayors who hated each other.",
+     "start": 4.51,
+     "end": 6.71
+    },
+    {
+     "text": "An inspection that found that everything was intact.",
+     "start": 7.01,
+     "end": 9.91
+    },
+    {
+     "text": "A party in the street.",
+     "start": 10.53,
+     "end": 11.67
+    },
+    {
+     "text": "A court that punished the wrong man.",
+     "start": 12.23,
+     "end": 14.347
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/00_cold_open/07.wav",
+   "dur": 6.144,
+   "sentences": [
+    {
+     "text": "And a robber who explained, very calmly, how much it costs to buy your way out of prison.",
+     "start": 0,
+     "end": 6.144
+    }
+   ]
+  }
+ ]
+}

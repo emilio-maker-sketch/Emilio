@@ -1,0 +1,167 @@
+{
+ "id": "05_the_song_of_exultation",
+ "title": "The Song Of Exultation",
+ "paras": [
+  {
+   "wav": "build/narration/05_the_song_of_exultation/00.wav",
+   "dur": 4.093,
+   "sentences": [
+    {
+     "text": "And now comes the part nobody expects from an official document.",
+     "start": 0,
+     "end": 4.093
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_the_song_of_exultation/01.wav",
+   "dur": 12.871,
+   "sentences": [
+    {
+     "text": "The officials ordered the inspectors, the police, the workmen and the labourers of the necropolis to go around the west bank \"in a great demonstration\", all the way across to Thebes.",
+     "start": 0,
+     "end": 12.871
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_the_song_of_exultation/02.wav",
+   "dur": 16.505,
+   "sentences": [
+    {
+     "text": "Think about who these people were.",
+     "start": 0,
+     "end": 1.81
+    },
+    {
+     "text": "The men whose job was to guard the tombs.",
+     "start": 2.17,
+     "end": 5.01
+    },
+    {
+     "text": "They had just been told that their mayor was cleared, and the man who accused him was a liar.",
+     "start": 5.45,
+     "end": 11.11
+    },
+    {
+     "text": "And they marched to the other side of the river, to the city of Paser.",
+     "start": 11.73,
+     "end": 16.505
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_the_song_of_exultation/03.wav",
+   "dur": 7.259,
+   "sentences": [
+    {
+     "text": "That evening, near the temple of Ptah, Paser ran into them.",
+     "start": 0,
+     "end": 3.55
+    },
+    {
+     "text": "And we have what he said, because someone wrote it down:",
+     "start": 4.01,
+     "end": 7.259
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_the_song_of_exultation/04.wav",
+   "dur": 5.549,
+   "sentences": [
+    {
+     "text": "\"What you were making today was no demonstration at all, but your song of exultation.\"",
+     "start": 0,
+     "end": 5.549
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_the_song_of_exultation/05.wav",
+   "dur": 2.806,
+   "sentences": [
+    {
+     "text": "\"You have rejoiced over me at the very door of my house.\"",
+     "start": 0,
+     "end": 2.806
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_the_song_of_exultation/06.wav",
+   "dur": 7.307,
+   "sentences": [
+    {
+     "text": "And then he said what everyone in that street knew: the pyramid of Sobekemsaf has been robbed, with his queen.",
+     "start": 0,
+     "end": 7.307
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_the_song_of_exultation/07.wav",
+   "dur": 11.628,
+   "sentences": [
+    {
+     "text": "A workman called Userkhepesh answered him.",
+     "start": 0,
+     "end": 2.85
+    },
+    {
+     "text": "All the kings, he said, with their queens and their children, are intact.",
+     "start": 3.39,
+     "end": 7.97
+    },
+    {
+     "text": "They are \"protected and ensured for eternity\".",
+     "start": 8.55,
+     "end": 11.628
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_the_song_of_exultation/08.wav",
+   "dur": 4.42,
+   "sentences": [
+    {
+     "text": "Paser's answer was five words: \"Your deeds belie your words.\"",
+     "start": 0,
+     "end": 4.42
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_the_song_of_exultation/09.wav",
+   "dur": 15.282,
+   "sentences": [
+    {
+     "text": "And then he made a threat.",
+     "start": 0,
+     "end": 0.99
+    },
+    {
+     "text": "He swore before Pharaoh's butler that two scribes of the necropolis had told him of five very grave charges, capital crimes.",
+     "start": 1.53,
+     "end": 11.65
+    },
+    {
+     "text": "And he was going to write to Pharaoh himself.",
+     "start": 12.29,
+     "end": 15.282
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/05_the_song_of_exultation/10.wav",
+   "dur": 1.025,
+   "sentences": [
+    {
+     "text": "That was a mistake.",
+     "start": 0,
+     "end": 1.025
+    }
+   ]
+  }
+ ]
+}

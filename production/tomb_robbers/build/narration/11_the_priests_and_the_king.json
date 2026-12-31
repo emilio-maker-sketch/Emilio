@@ -1,0 +1,81 @@
+{
+ "id": "11_the_priests_and_the_king",
+ "title": "The Priests And The Kings",
+ "paras": [
+  {
+   "wav": "build/narration/11_the_priests_and_the_king/00.wav",
+   "dur": 9.418,
+   "sentences": [
+    {
+     "text": "Then the priests stepped in.",
+     "start": 0,
+     "end": 1.79
+    },
+    {
+     "text": "Over the following decades, they went from tomb to tomb, collecting what was left of the kings of Egypt.",
+     "start": 2.39,
+     "end": 9.418
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_the_priests_and_the_king/01.wav",
+   "dur": 10.346,
+   "sentences": [
+    {
+     "text": "They unwrapped and rewrapped the damaged mummies.",
+     "start": 0,
+     "end": 2.53
+    },
+    {
+     "text": "They wrote a note on the linen with the king's name and the date.",
+     "start": 3.31,
+     "end": 6.83
+    },
+    {
+     "text": "Some kings were moved several times.",
+     "start": 7.53,
+     "end": 10.346
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_the_priests_and_the_king/02.wav",
+   "dur": 2.313,
+   "sentences": [
+    {
+     "text": "Almost all the gold was gone by then.",
+     "start": 0,
+     "end": 2.313
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_the_priests_and_the_king/03.wav",
+   "dur": 8.835,
+   "sentences": [
+    {
+     "text": "Finally they hid the kings in secret places.",
+     "start": 0,
+     "end": 3.45
+    },
+    {
+     "text": "The biggest was a tomb in the cliffs near Deir el-Bahari.",
+     "start": 4.29,
+     "end": 8.835
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/11_the_priests_and_the_king/04.wav",
+   "dur": 5.294,
+   "sentences": [
+    {
+     "text": "And there the kings of Egypt waited, hidden, for nearly three thousand years.",
+     "start": 0,
+     "end": 5.294
+    }
+   ]
+  }
+ ]
+}

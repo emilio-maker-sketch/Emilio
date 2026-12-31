@@ -1,0 +1,136 @@
+{
+ "id": "02_two_mayors",
+ "title": "Two Mayors",
+ "paras": [
+  {
+   "wav": "build/narration/02_two_mayors/00.wav",
+   "dur": 1.543,
+   "sentences": [
+    {
+     "text": "Thebes had two mayors.",
+     "start": 0,
+     "end": 1.543
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_two_mayors/01.wav",
+   "dur": 3.34,
+   "sentences": [
+    {
+     "text": "Paser was the mayor of the east bank, the city itself.",
+     "start": 0,
+     "end": 3.34
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_two_mayors/02.wav",
+   "dur": 11.283,
+   "sentences": [
+    {
+     "text": "Pawero was the mayor of the west bank, and also the chief of the Medjay police of the necropolis.",
+     "start": 0,
+     "end": 6.95
+    },
+    {
+     "text": "The guarding of the royal tombs was his job.",
+     "start": 7.85,
+     "end": 11.283
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_two_mayors/03.wav",
+   "dur": 3.025,
+   "sentences": [
+    {
+     "text": "So if tombs were being robbed, whose fault was that?",
+     "start": 0,
+     "end": 3.025
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_two_mayors/04.wav",
+   "dur": 13.719,
+   "sentences": [
+    {
+     "text": "In Year 16 of King Ramesses IX, Paser started receiving reports.",
+     "start": 0,
+     "end": 5.07
+    },
+    {
+     "text": "Two scribes from Deir el-Medina, Horisheri and Pabes, told him that thieves were breaking into the royal tombs.",
+     "start": 5.71,
+     "end": 13.719
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_two_mayors/05.wav",
+   "dur": 9.989,
+   "sentences": [
+    {
+     "text": "Paser took it straight to the top: the vizier Khaemwaset, the highest official in the land, and the royal butlers, who were Pharaoh's personal agents.",
+     "start": 0,
+     "end": 9.989
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_two_mayors/06.wav",
+   "dur": 6.229,
+   "sentences": [
+    {
+     "text": "He even named names.",
+     "start": 0,
+     "end": 1.27
+    },
+    {
+     "text": "The tomb of King Amenhotep the First, he said, has been broken into.",
+     "start": 1.87,
+     "end": 6.229
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_two_mayors/07.wav",
+   "dur": 4.411,
+   "sentences": [
+    {
+     "text": "The vizier ordered an inspection.",
+     "start": 0,
+     "end": 1.49
+    },
+    {
+     "text": "And who did he send to inspect the tombs?",
+     "start": 2.11,
+     "end": 4.411
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_two_mayors/08.wav",
+   "dur": 3.128,
+   "sentences": [
+    {
+     "text": "The officials of the necropolis, led by Pawero.",
+     "start": 0,
+     "end": 3.128
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/02_two_mayors/09.wav",
+   "dur": 5.368,
+   "sentences": [
+    {
+     "text": "The man whose job it was to stop the robberies was sent to find out whether there had been any.",
+     "start": 0,
+     "end": 5.368
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "04_the_coppersmith",
+ "title": "The Coppersmith",
+ "paras": [
+  {
+   "wav": "build/narration/04_the_coppersmith/00.wav",
+   "dur": 10.639,
+   "sentences": [
+    {
+     "text": "Day nineteen.",
+     "start": 0,
+     "end": 0.29
+    },
+    {
+     "text": "The vizier himself went across the river with a royal butler.",
+     "start": 1.95,
+     "end": 5.49
+    },
+    {
+     "text": "They went to the Valley of the Queens, which the Egyptians called the Place of Beauty.",
+     "start": 6.01,
+     "end": 10.639
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_the_coppersmith/01.wav",
+   "dur": 16.035,
+   "sentences": [
+    {
+     "text": "They brought a prisoner: a coppersmith called Peikharu.",
+     "start": 0,
+     "end": 2.91
+    },
+    {
+     "text": "Two years earlier he had been caught near these tombs and had confessed.",
+     "start": 4.29,
+     "end": 8.85
+    },
+    {
+     "text": "He said he had taken things from the tomb of Queen Isis, the wife of Ramesses the Third.",
+     "start": 9.83,
+     "end": 16.035
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_the_coppersmith/02.wav",
+   "dur": 7.31,
+   "sentences": [
+    {
+     "text": "They led him there blindfolded.",
+     "start": 0,
+     "end": 1.97
+    },
+    {
+     "text": "Then they took the blindfold off and said: show us the tomb you robbed.",
+     "start": 2.43,
+     "end": 7.31
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_the_coppersmith/03.wav",
+   "dur": 7.415,
+   "sentences": [
+    {
+     "text": "Peikharu pointed at a tomb that had never been used and had always stood open, and then at a workman's hut.",
+     "start": 0,
+     "end": 7.415
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_the_coppersmith/04.wav",
+   "dur": 7.513,
+   "sentences": [
+    {
+     "text": "They examined him, as the record puts it, \"in most severe examination\".",
+     "start": 0,
+     "end": 4.29
+    },
+    {
+     "text": "He still knew nothing else.",
+     "start": 5.29,
+     "end": 7.513
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_the_coppersmith/05.wav",
+   "dur": 7.375,
+   "sentences": [
+    {
+     "text": "Then he swore an oath.",
+     "start": 0,
+     "end": 1.31
+    },
+    {
+     "text": "If he was lying, he could be beaten, have his nose and ears cut off, and be impaled.",
+     "start": 1.87,
+     "end": 7.375
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_the_coppersmith/06.wav",
+   "dur": 5.106,
+   "sentences": [
+    {
+     "text": "He kept saying the same thing: I know only this open tomb, and this house.",
+     "start": 0,
+     "end": 5.106
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_the_coppersmith/07.wav",
+   "dur": 5.24,
+   "sentences": [
+    {
+     "text": "The officials checked the seals on the queens' tombs.",
+     "start": 0,
+     "end": 3.07
+    },
+    {
+     "text": "Every one was unbroken.",
+     "start": 3.85,
+     "end": 5.24
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/04_the_coppersmith/08.wav",
+   "dur": 3.902,
+   "sentences": [
+    {
+     "text": "So as far as the vizier was concerned, everything was intact.",
+     "start": 0,
+     "end": 3.902
+    }
+   ]
+  }
+ ]
+}

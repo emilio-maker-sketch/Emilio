@@ -1,0 +1,228 @@
+{
+ "id": "07_the_confession",
+ "title": "The Confession",
+ "paras": [
+  {
+   "wav": "build/narration/07_the_confession/00.wav",
+   "dur": 13.15,
+   "sentences": [
+    {
+     "text": "That same year, the same vizier and the same butlers questioned a group of men about one tomb.",
+     "start": 0,
+     "end": 6.63
+    },
+    {
+     "text": "The pyramid of King Sobekemsaf, the one tomb the commission had admitted was robbed.",
+     "start": 7.33,
+     "end": 13.15
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/01.wav",
+   "dur": 3.718,
+   "sentences": [
+    {
+     "text": "The men had done it three years earlier, in Year 13 of the king.",
+     "start": 0,
+     "end": 3.718
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/02.wav",
+   "dur": 31.369,
+   "sentences": [
+    {
+     "text": "There were eight of them.",
+     "start": 0,
+     "end": 0.91
+    },
+    {
+     "text": "They were not desperate strangers.",
+     "start": 1.33,
+     "end": 3.01
+    },
+    {
+     "text": "They worked for the temples of Thebes.",
+     "start": 3.59,
+     "end": 6.53
+    },
+    {
+     "text": "A stone-cutter called Hapiwer.",
+     "start": 7.05,
+     "end": 8.31
+    },
+    {
+     "text": "A carpenter, Setekhnakht.",
+     "start": 9.41,
+     "end": 10.15
+    },
+    {
+     "text": "Another stone-cutter, Hapiro.",
+     "start": 11.89,
+     "end": 13.77
+    },
+    {
+     "text": "A carpenter, Irenamun.",
+     "start": 14.41,
+     "end": 15.25
+    },
+    {
+     "text": "A field-labourer, Amenemhab.",
+     "start": 16.91,
+     "end": 19.13
+    },
+    {
+     "text": "A water-bearer, Kaemwese.",
+     "start": 19.65,
+     "end": 20.57
+    },
+    {
+     "text": "A man called Ahautinufer.",
+     "start": 22.43,
+     "end": 23.45
+    },
+    {
+     "text": "And the one who did the talking: Amenpanefer, a quarryman of the temple of Amun.",
+     "start": 24.99,
+     "end": 31.369
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/03.wav",
+   "dur": 4.864,
+   "sentences": [
+    {
+     "text": "This is what Amenpanefer said.",
+     "start": 0,
+     "end": 1.53
+    },
+    {
+     "text": "Every quoted line is from the papyrus.",
+     "start": 2.05,
+     "end": 4.864
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/04.wav",
+   "dur": 19.088,
+   "sentences": [
+    {
+     "text": "\"We opened their sarcophagi and coffins\u2026 we discovered the noble mummy of this king, equipped with a sword, with a large number of gold amulets and jewels around his neck, and wearing his gold funerary mask.",
+     "start": 0,
+     "end": 14.45
+    },
+    {
+     "text": "The noble mummy of this king was entirely covered in gold.\"",
+     "start": 15.17,
+     "end": 19.088
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/05.wav",
+   "dur": 10.693,
+   "sentences": [
+    {
+     "text": "\"We collected the gold we found on the venerable mummy of this god\u2026 We found the royal wife in exactly the same state.",
+     "start": 0,
+     "end": 7.19
+    },
+    {
+     "text": "We took everything we found on her as well\u2026\"",
+     "start": 7.75,
+     "end": 10.693
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/06.wav",
+   "dur": 1.648,
+   "sentences": [
+    {
+     "text": "\"\u2026and set fire to their coffins.\"",
+     "start": 0,
+     "end": 1.648
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/07.wav",
+   "dur": 10.605,
+   "sentences": [
+    {
+     "text": "And then they did the maths.",
+     "start": 0,
+     "end": 1.77
+    },
+    {
+     "text": "All the gold from the two mummies, their amulets and their coffins, they made into eight shares.",
+     "start": 2.39,
+     "end": 8.29
+    },
+    {
+     "text": "One for each man.",
+     "start": 8.75,
+     "end": 10.605
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/08.wav",
+   "dur": 9.709,
+   "sentences": [
+    {
+     "text": "How did the court get this out of them?",
+     "start": 0,
+     "end": 1.97
+    },
+    {
+     "text": "The papyrus says it plainly: they were examined by beating with the stick, and their feet and hands were twisted.",
+     "start": 2.49,
+     "end": 9.709
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/09.wav",
+   "dur": 1.972,
+   "sentences": [
+    {
+     "text": "And they all told the same story.",
+     "start": 0,
+     "end": 1.972
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/10.wav",
+   "dur": 15.786,
+   "sentences": [
+    {
+     "text": "On day nineteen of the same month, the same day the coppersmith was failing to find any tomb at all, the vizier had these eight thieves taken across the river.",
+     "start": 0,
+     "end": 10.53
+    },
+    {
+     "text": "They walked up to the pyramid of Sobekemsaf and pointed: here.",
+     "start": 11.17,
+     "end": 15.786
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/07_the_confession/11.wav",
+   "dur": 8.18,
+   "sentences": [
+    {
+     "text": "So, on the same day, on the same riverbank, the same officials were proving that Paser was wrong\u2026 and that he was right.",
+     "start": 0,
+     "end": 8.18
+    }
+   ]
+  }
+ ]
+}

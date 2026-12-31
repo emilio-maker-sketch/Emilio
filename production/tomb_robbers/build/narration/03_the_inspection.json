@@ -1,0 +1,196 @@
+{
+ "id": "03_the_inspection",
+ "title": "The Inspection",
+ "paras": [
+  {
+   "wav": "build/narration/03_the_inspection/00.wav",
+   "dur": 9.47,
+   "sentences": [
+    {
+     "text": "On the eighteenth day of the third month of the flood season, the commission set out across the west bank.",
+     "start": 0,
+     "end": 5.87
+    },
+    {
+     "text": "Every tomb they checked was written down.",
+     "start": 6.67,
+     "end": 9.47
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_the_inspection/01.wav",
+   "dur": 5.82,
+   "sentences": [
+    {
+     "text": "The tomb of Amenhotep the First, the one Paser had named: examined.",
+     "start": 0,
+     "end": 3.99
+    },
+    {
+     "text": "Found intact.",
+     "start": 4.65,
+     "end": 5.82
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_the_inspection/02.wav",
+   "dur": 8.7,
+   "sentences": [
+    {
+     "text": "The pyramid of King Nubkheperre Intef.",
+     "start": 0,
+     "end": 2.55
+    },
+    {
+     "text": "The thieves had dug a tunnel into its north side.",
+     "start": 3.07,
+     "end": 5.67
+    },
+    {
+     "text": "But they hadn't got in.",
+     "start": 6.07,
+     "end": 7.47
+    },
+    {
+     "text": "Intact.",
+     "start": 7.73,
+     "end": 8.7
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_the_inspection/03.wav",
+   "dur": 7.442,
+   "sentences": [
+    {
+     "text": "The pyramid of another Intef.",
+     "start": 0,
+     "end": 1.67
+    },
+    {
+     "text": "The thieves had started boring in where the stela meets the pyramid.",
+     "start": 2.31,
+     "end": 6.17
+    },
+    {
+     "text": "Intact.",
+     "start": 6.61,
+     "end": 7.442
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_the_inspection/04.wav",
+   "dur": 7.185,
+   "sentences": [
+    {
+     "text": "And then the pyramid of King Sobekemsaf, a king of the Seventeenth Dynasty, dead for more than four centuries.",
+     "start": 0,
+     "end": 7.185
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_the_inspection/05.wav",
+   "dur": 12.81,
+   "sentences": [
+    {
+     "text": "The thieves had tunnelled in from a neighbouring tomb, the tomb of a granary official called Nebamun.",
+     "start": 0,
+     "end": 5.49
+    },
+    {
+     "text": "The burial chamber of the king was empty.",
+     "start": 6.19,
+     "end": 8.79
+    },
+    {
+     "text": "So was the chamber of his queen, Nubkhaas.",
+     "start": 9.53,
+     "end": 12.81
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_the_inspection/06.wav",
+   "dur": 7.922,
+   "sentences": [
+    {
+     "text": "The total, as the scribe wrote it: ten royal tombs examined.",
+     "start": 0,
+     "end": 4.01
+    },
+    {
+     "text": "Nine found intact.",
+     "start": 4.77,
+     "end": 6.11
+    },
+    {
+     "text": "One violated.",
+     "start": 6.71,
+     "end": 7.922
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_the_inspection/07.wav",
+   "dur": 5.047,
+   "sentences": [
+    {
+     "text": "Then the tombs of the temple singers: four examined, two broken into.",
+     "start": 0,
+     "end": 5.047
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_the_inspection/08.wav",
+   "dur": 14.187,
+   "sentences": [
+    {
+     "text": "And then the ordinary tombs of the people of Thebes.",
+     "start": 0,
+     "end": 2.89
+    },
+    {
+     "text": "Here the scribe didn't bother counting.",
+     "start": 3.41,
+     "end": 5.25
+    },
+    {
+     "text": "The thieves, he wrote, had violated them all.",
+     "start": 5.93,
+     "end": 8.71
+    },
+    {
+     "text": "They had dragged the owners out of their coffins, and left them lying on the desert.",
+     "start": 9.33,
+     "end": 14.187
+    }
+   ]
+  },
+  {
+   "wav": "build/narration/03_the_inspection/09.wav",
+   "dur": 9.713,
+   "sentences": [
+    {
+     "text": "Remember that line.",
+     "start": 0,
+     "end": 0.83
+    },
+    {
+     "text": "Nine intact, one robbed: that was the headline.",
+     "start": 1.55,
+     "end": 4.75
+    },
+    {
+     "text": "The bodies of ordinary people left lying on the sand were a footnote.",
+     "start": 5.33,
+     "end": 9.713
+    }
+   ]
+  }
+ ]
+}
