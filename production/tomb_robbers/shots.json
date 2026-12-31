@@ -1,0 +1,2003 @@
+[
+{
+"s": 0,
+"n": 3.4450000000000003,
+"clip": "build/clips/a01.mp4",
+"spd": 1.0
+},
+{
+"s": 0,
+"n": 3.4450000000000003,
+"clip": "build/clips/a02.mp4",
+"spd": 0.989
+},
+{
+"s": 1,
+"n": 1.3199999999999985,
+"clip": "build/clips/a03.mp4",
+"spd": 0.8
+},
+{
+"s": 4,
+"img": "build/clips/a03_last.png",
+"n": 1,
+"pz": 0.12
+},
+{
+"s": 5,
+"n": 2.7219999999999995,
+"clip": "build/clips/a04.mp4",
+"title": "Amenpanefer",
+"sub": "quarryman of the temple of Amun",
+"kick": "",
+"spd": 1.0
+},
+{
+"s": 6,
+"n": 3.368500000000001,
+"clip": "build/clips/t_tunnel.mp4",
+"spd": 1.0
+},
+{
+"s": 6,
+"n": 3.368500000000001,
+"clip": "build/clips/b01.mp4",
+"spd": 0.899
+},
+{
+"s": 7,
+"n": 1.1499999999999986,
+"clip": "build/clips/a05.mp4",
+"spd": 1.0
+},
+{
+"s": 8,
+"n": 1.519468186134853,
+"clip": "build/clips/a06.mp4",
+"spd": 1.0
+},
+{
+"s": 8,
+"img": "build/clips/a06_last.png",
+"n": 0.08053181386514846,
+"pz": 0.12
+},
+{
+"s": 10,
+"n": 0.8100000000000023,
+"clip": "build/clips/a07.mp4",
+"spd": 1.0
+},
+{
+"s": 11,
+"n": 2.0290000000000035,
+"clip": "build/clips/a08.mp4",
+"spd": 1.0
+},
+{
+"s": 12,
+"n": 2.835000000000001,
+"clip": "build/clips/a09.mp4",
+"spd": 1.0
+},
+{
+"s": 12,
+"n": 2.303005686433794,
+"clip": "build/clips/a10.mp4",
+"spd": 1.0
+},
+{
+"s": 12,
+"img": "build/clips/a10_last.png",
+"n": 0.531994313566207,
+"pz": 0.12
+},
+{
+"s": 14,
+"n": 2.395000000000003,
+"img": "build/photos/abbott.jpg",
+"title": "Papyrus Abbott",
+"sub": "British Museum, EA 10221",
+"kick": "Real photograph"
+},
+{
+"s": 15,
+"n": 2.7005000000000017,
+"img": "build/stills/b02.png",
+"big": "1935",
+"bigsub": "found inside a statue in Brussels"
+},
+{
+"s": 15,
+"n": 2.7005000000000017,
+"img": "build/stills/b03.png"
+},
+{
+"s": 16,
+"n": 3.9299999999999997,
+"img": "build/gfx/title.png",
+"gfx": true
+},
+{
+"s": 17,
+"n": 2.1999999999999957,
+"img": "build/gfx/mayors.png",
+"gfx": true
+},
+{
+"s": 18,
+"n": 2.9000000000000057,
+"clip": "build/clips/a12.mp4",
+"spd": 1.0
+},
+{
+"s": 19,
+"n": 1.1400000000000006,
+"clip": "build/clips/a13.mp4",
+"spd": 1.0
+},
+{
+"s": 20,
+"n": 2.1170000000000044,
+"clip": "build/clips/a14.mp4",
+"spd": 1.0
+},
+{
+"s": 21,
+"n": 3.0720000000000027,
+"clip": "build/clips/a15.mp4",
+"spd": 1.0
+},
+{
+"s": 21,
+"n": 2.3806571605703684,
+"clip": "build/clips/a86.mp4",
+"spd": 1.0
+},
+{
+"s": 21,
+"img": "build/clips/a86_last.png",
+"n": 0.6913428394296341,
+"pz": 0.12
+},
+{
+"s": 22,
+"n": 4.861999999999995,
+"clip": "build/maps/thebes.mp4"
+},
+{
+"s": 26,
+"n": 3.2600000000000002,
+"img": "build/photos/deirbahari.jpg",
+"title": "The Theban mountain",
+"sub": "west bank, modern Luxor",
+"kick": "Today"
+},
+{
+"s": 26,
+"n": 3.2600000000000002,
+"clip": "build/clips/a17.mp4",
+"spd": 1.0
+},
+{
+"s": 26,
+"n": 1.4113776084509508,
+"clip": "build/clips/a18.mp4",
+"spd": 1.0
+},
+{
+"s": 26,
+"img": "build/clips/a18_last.png",
+"n": 1.8486223915490492,
+"pz": 0.12
+},
+{
+"s": 28,
+"n": 2.690000000000012,
+"clip": "build/clips/b08.mp4",
+"spd": 1.0
+},
+{
+"s": 29,
+"n": 1.156000000000006,
+"clip": "build/clips/a19.mp4",
+"spd": 1.0
+},
+{
+"s": 30,
+"n": 3.2099999999999937,
+"img": "build/stills/a20.png",
+"title": "The Medjay",
+"sub": "police of the necropolis",
+"kick": "",
+"a": [
+0.2,
+0.25,
+0.8,
+0.85
+],
+"b": [
+0.3,
+0.3,
+0.75,
+0.75
+]
+},
+{
+"s": 31,
+"n": 2.910000000000011,
+"clip": "build/clips/a27.mp4",
+"spd": 0.973
+},
+{
+"s": 32,
+"n": 7.090000000000003,
+"img": "build/photos/deirmedina.jpg",
+"title": "Deir el-Medina",
+"sub": "the village of the tomb builders",
+"kick": "Today"
+},
+{
+"s": 33,
+"n": 1.8799999999999955,
+"clip": "build/clips/a21.mp4",
+"spd": 0.892
+},
+{
+"s": 35,
+"n": 3.569999999999993,
+"img": "build/photos/medinethabu.jpg",
+"title": "Medinet Habu",
+"sub": "temple of Ramesses III, west bank",
+"kick": "Today"
+},
+{
+"s": 36,
+"n": 2.079999999999984,
+"clip": "build/clips/a22.mp4",
+"spd": 1.0
+},
+{
+"s": 37,
+"n": 5.616000000000014,
+"clip": "build/maps/north.mp4"
+},
+{
+"s": 38,
+"n": 4.162128194386267,
+"clip": "build/clips/a23.mp4",
+"spd": 0.934
+},
+{
+"s": 38,
+"img": "build/clips/a23_last.png",
+"n": 1.7988718056137458,
+"pz": 0.12
+},
+{
+"s": 39,
+"n": 1.8036529680365263,
+"clip": "build/clips/a24.mp4",
+"spd": 1.0
+},
+{
+"s": 39,
+"img": "build/clips/a24_last.png",
+"n": 0.17134703196346796,
+"pz": 0.12
+},
+{
+"s": 40,
+"n": 1.5430000000000064,
+"img": "build/gfx/mayors.png",
+"gfx": true
+},
+{
+"s": 41,
+"n": 3.3400000000000034,
+"clip": "build/clips/a25.mp4",
+"title": "Paser",
+"sub": "mayor of Thebes, east bank",
+"kick": "",
+"spd": 0.881
+},
+{
+"s": 42,
+"n": 3.4749999999999943,
+"clip": "build/clips/a26.mp4",
+"title": "Pawero",
+"sub": "mayor of the west bank and chief of the Medjay",
+"kick": "",
+"spd": 1.0
+},
+{
+"s": 42,
+"n": 1.9548829882988255,
+"clip": "build/clips/b09.mp4",
+"spd": 1.0
+},
+{
+"s": 42,
+"img": "build/clips/b09_last.png",
+"n": 1.5201170117011686,
+"pz": 0.12
+},
+{
+"s": 44,
+"n": 3.0249999999999773,
+"img": "build/stills/b15.png"
+},
+{
+"s": 45,
+"n": 5.069999999999993,
+"img": "build/photos/ramesses9.jpg",
+"title": "Ramesses IX",
+"sub": "reigned about 1129\u20131111 BC",
+"kick": "Real photograph"
+},
+{
+"s": 46,
+"n": 4.004500000000007,
+"clip": "build/clips/a28.mp4",
+"spd": 0.97
+},
+{
+"s": 46,
+"n": 3.937948667518944,
+"clip": "build/clips/b10.mp4",
+"spd": 1.0
+},
+{
+"s": 46,
+"img": "build/clips/b10_last.png",
+"n": 0.06655133248106335,
+"pz": 0.12
+},
+{
+"s": 47,
+"n": 4.882686479616758,
+"clip": "build/clips/a29.mp4",
+"title": "Khaemwaset",
+"sub": "the vizier",
+"kick": "",
+"spd": 0.8
+},
+{
+"s": 47,
+"img": "build/clips/a29_last.png",
+"n": 0.11181352038324419,
+"pz": 0.12
+},
+{
+"s": 47,
+"n": 4.11103794550992,
+"clip": "build/clips/a30.mp4",
+"spd": 0.973
+},
+{
+"s": 47,
+"img": "build/clips/a30_last.png",
+"n": 0.8834620544900821,
+"pz": 0.12
+},
+{
+"s": 48,
+"n": 1.2699999999999818,
+"clip": "build/clips/b16.mp4",
+"spd": 1.0
+},
+{
+"s": 49,
+"n": 4.359000000000009,
+"img": "build/photos/amenhotep1.jpg",
+"title": "Amenhotep I",
+"sub": "buried about 400 years earlier",
+"kick": "Real photograph"
+},
+{
+"s": 50,
+"n": 1.4899999999999807,
+"img": "build/stills/b18.png"
+},
+{
+"s": 51,
+"n": 2.3009999999999877,
+"clip": "build/clips/b13.mp4",
+"spd": 1.0
+},
+{
+"s": 52,
+"n": 3.127999999999986,
+"clip": "build/clips/a31.mp4",
+"spd": 0.924
+},
+{
+"s": 53,
+"n": 3.026612539467748,
+"clip": "build/clips/b19.mp4",
+"spd": 1.0
+},
+{
+"s": 53,
+"img": "build/clips/b19_last.png",
+"n": 2.3413874605322467,
+"pz": 0.12
+},
+{
+"s": 54,
+"n": 2.9350000000000023,
+"clip": "build/maps/dra.mp4"
+},
+{
+"s": 54,
+"n": 2.9350000000000023,
+"clip": "build/clips/b07.mp4",
+"spd": 1.0
+},
+{
+"s": 55,
+"n": 2.8000000000000114,
+"clip": "build/clips/a32.mp4",
+"spd": 1.0
+},
+{
+"s": 56,
+"n": 3.990000000000009,
+"img": "build/gfx/ledger1.png",
+"gfx": true
+},
+{
+"s": 58,
+"n": 2.5500000000000114,
+"img": "build/gfx/ledger2.png",
+"gfx": true
+},
+{
+"s": 59,
+"n": 2.599999999999966,
+"clip": "build/clips/a33.mp4",
+"spd": 0.858
+},
+{
+"s": 61,
+"n": 0.9700000000000273,
+"img": "build/gfx/ledger3.png",
+"gfx": true
+},
+{
+"s": 62,
+"n": 1.2632375189107508,
+"clip": "build/clips/a34.mp4",
+"spd": 1.0
+},
+{
+"s": 62,
+"img": "build/clips/a34_last.png",
+"n": 0.4067624810892652,
+"pz": 0.12
+},
+{
+"s": 64,
+"n": 0.8319999999999936,
+"img": "build/gfx/ledger4.png",
+"gfx": true
+},
+{
+"s": 65,
+"n": 4.284436493738825,
+"clip": "build/clips/a35.mp4",
+"spd": 0.908
+},
+{
+"s": 65,
+"img": "build/clips/a35_last.png",
+"n": 2.900563506261177,
+"pz": 0.12
+},
+{
+"s": 66,
+"n": 4.4345718901454045,
+"clip": "build/clips/a36.mp4",
+"spd": 0.878
+},
+{
+"s": 66,
+"img": "build/clips/a36_last.png",
+"n": 1.0554281098546041,
+"pz": 0.12
+},
+{
+"s": 67,
+"n": 2.6000000000000227,
+"clip": "build/clips/a37.mp4",
+"spd": 1.0
+},
+{
+"s": 68,
+"n": 3.2799999999999727,
+"clip": "build/clips/a38.mp4",
+"spd": 0.893
+},
+{
+"s": 69,
+"n": 4.009999999999991,
+"img": "build/gfx/tally10.png",
+"gfx": true
+},
+{
+"s": 72,
+"n": 5.0470000000000255,
+"img": "build/gfx/tally4.png",
+"gfx": true
+},
+{
+"s": 73,
+"n": 2.890000000000043,
+"clip": "build/clips/a39.mp4",
+"spd": 1.0
+},
+{
+"s": 74,
+"n": 1.839999999999975,
+"clip": "build/clips/a41.mp4",
+"spd": 1.0
+},
+{
+"s": 75,
+"n": 2.7800000000000296,
+"img": "build/stills/b22.png"
+},
+{
+"s": 76,
+"n": 4.00941059930659,
+"clip": "build/clips/a40.mp4",
+"spd": 0.969
+},
+{
+"s": 76,
+"img": "build/clips/a40_last.png",
+"n": 0.8475894006933806,
+"pz": 0.12
+},
+{
+"s": 77,
+"n": 0.8300000000000409,
+"img": "build/gfx/ledger5.png",
+"gfx": true
+},
+{
+"s": 79,
+"n": 2.1914999999999907,
+"clip": "build/clips/b23.mp4",
+"spd": 1.0
+},
+{
+"s": 79,
+"n": 1.4568237718540227,
+"clip": "build/clips/b24.mp4",
+"spd": 1.0
+},
+{
+"s": 79,
+"img": "build/clips/b24_last.png",
+"n": 0.734676228145968,
+"pz": 0.12
+},
+{
+"s": 81,
+"n": 3.5400000000000205,
+"clip": "build/clips/a42.mp4",
+"spd": 0.985
+},
+{
+"s": 82,
+"n": 4.629000000000019,
+"img": "build/photos/vqueens.jpg",
+"title": "The Valley of the Queens",
+"sub": "\"the Place of Beauty\"",
+"kick": "Today"
+},
+{
+"s": 83,
+"n": 2.909999999999968,
+"clip": "build/clips/a43.mp4",
+"title": "Peikharu",
+"sub": "coppersmith",
+"kick": "",
+"spd": 0.932
+},
+{
+"s": 84,
+"n": 4.115523465704,
+"clip": "build/clips/b25.mp4",
+"spd": 0.944
+},
+{
+"s": 84,
+"img": "build/clips/b25_last.png",
+"n": 0.4444765342960021,
+"pz": 0.12
+},
+{
+"s": 85,
+"n": 6.204999999999984,
+"img": "build/photos/qv_isis.jpg",
+"title": "Tomb of Queen Isis",
+"sub": "wife of Ramesses III",
+"kick": "Today"
+},
+{
+"s": 86,
+"n": 1.9699999999999704,
+"clip": "build/clips/a44.mp4",
+"spd": 1.0
+},
+{
+"s": 87,
+"n": 4.013818062181309,
+"clip": "build/clips/a45.mp4",
+"spd": 0.968
+},
+{
+"s": 87,
+"img": "build/clips/a45_last.png",
+"n": 0.866181937818687,
+"pz": 0.12
+},
+{
+"s": 88,
+"n": 3.7075000000000102,
+"clip": "build/clips/a46.mp4",
+"spd": 1.0
+},
+{
+"s": 88,
+"n": 3.7075000000000102,
+"img": "build/stills/b26.png"
+},
+{
+"s": 89,
+"n": 2.1450000000000102,
+"clip": "build/clips/a47.mp4",
+"spd": 1.0
+},
+{
+"s": 89,
+"n": 2.1450000000000102,
+"clip": "build/clips/b28.mp4",
+"spd": 1.0
+},
+{
+"s": 90,
+"n": 2.223000000000013,
+"clip": "build/clips/b29.mp4",
+"spd": 1.0
+},
+{
+"s": 91,
+"n": 1.3100000000000023,
+"clip": "build/clips/a48.mp4",
+"spd": 1.0
+},
+{
+"s": 92,
+"n": 1.8349999999999984,
+"clip": "build/clips/b30.mp4",
+"big": "BEATEN",
+"bigsub": "",
+"spd": 1.0
+},
+{
+"s": 92,
+"n": 1.8349999999999984,
+"img": "build/stills/b31.png",
+"big": "NOSE AND EARS CUT OFF",
+"bigsub": ""
+},
+{
+"s": 92,
+"n": 1.8349999999999984,
+"clip": "build/clips/b35.mp4",
+"big": "IMPALED",
+"bigsub": "",
+"spd": 1.0
+},
+{
+"s": 93,
+"n": 4.048525214081834,
+"clip": "build/clips/b27.mp4",
+"spd": 0.96
+},
+{
+"s": 93,
+"img": "build/clips/b27_last.png",
+"n": 1.0574747859181612,
+"pz": 0.12
+},
+{
+"s": 94,
+"n": 2.383540372670847,
+"clip": "build/clips/a49.mp4",
+"spd": 1.0
+},
+{
+"s": 94,
+"img": "build/clips/a49_last.png",
+"n": 0.6864596273292028,
+"pz": 0.12
+},
+{
+"s": 96,
+"n": 2.6357741151040397,
+"clip": "build/clips/a50.mp4",
+"spd": 1.0
+},
+{
+"s": 96,
+"img": "build/clips/a50_last.png",
+"n": 1.2662258848960035,
+"pz": 0.12
+},
+{
+"s": 97,
+"n": 4.092999999999961,
+"img": "build/photos/abbott2.jpg"
+},
+{
+"s": 98,
+"n": 3.2177499999999952,
+"clip": "build/clips/a51.mp4",
+"spd": 1.0
+},
+{
+"s": 98,
+"n": 3.2177499999999952,
+"clip": "build/clips/a13.mp4",
+"spd": 1.0
+},
+{
+"s": 98,
+"n": 3.2177499999999952,
+"clip": "build/clips/a52.mp4",
+"spd": 1.0
+},
+{
+"s": 98,
+"n": 3.2177499999999952,
+"clip": "build/clips/b36.mp4",
+"spd": 0.931
+},
+{
+"s": 99,
+"n": 1.660550458715602,
+"clip": "build/clips/b39.mp4",
+"spd": 1.0
+},
+{
+"s": 99,
+"img": "build/clips/b39_last.png",
+"n": 0.1494495412844004,
+"pz": 0.12
+},
+{
+"s": 101,
+"n": 4.506369426751591,
+"clip": "build/clips/b37.mp4",
+"spd": 0.865
+},
+{
+"s": 101,
+"img": "build/clips/b37_last.png",
+"n": 1.1536305732484338,
+"pz": 0.12
+},
+{
+"s": 102,
+"n": 3.9958158995815936,
+"clip": "build/clips/a53.mp4",
+"spd": 0.972
+},
+{
+"s": 102,
+"img": "build/clips/a53_last.png",
+"n": 0.7791841004183835,
+"pz": 0.12
+},
+{
+"s": 103,
+"n": 3.5500000000000114,
+"clip": "build/clips/a54.mp4",
+"spd": 0.998
+},
+{
+"s": 104,
+"n": 3.248999999999967,
+"img": "build/photos/abbott2.jpg",
+"a": [
+0.5,
+0.05,
+1.0,
+0.95
+],
+"b": [
+0.55,
+0.15,
+0.95,
+0.85
+]
+},
+{
+"s": 105,
+"n": 4.110370370370396,
+"clip": "build/clips/b40.mp4",
+"quote": "\"What you were making today was no demonstration at all, but your song of exultation.\"",
+"spd": 0.946
+},
+{
+"s": 105,
+"img": "build/clips/b40_last.png",
+"n": 1.4386296296296386,
+"pz": 0.12
+},
+{
+"s": 106,
+"n": 2.80600000000004,
+"clip": "build/clips/b41.mp4",
+"quote": "\"You have rejoiced over me at the very door of my house.\"",
+"spd": 0.999
+},
+{
+"s": 107,
+"n": 3.653500000000008,
+"clip": "build/clips/b42.mp4",
+"spd": 1.0
+},
+{
+"s": 107,
+"n": 3.653500000000008,
+"img": "build/stills/b20.png"
+},
+{
+"s": 108,
+"n": 2.849999999999966,
+"clip": "build/clips/a55.mp4",
+"title": "Userkhepesh",
+"sub": "workman of the necropolis",
+"kick": "",
+"spd": 1.0
+},
+{
+"s": 109,
+"n": 4.4379844961239945,
+"clip": "build/clips/b43.mp4",
+"spd": 0.878
+},
+{
+"s": 109,
+"img": "build/clips/b43_last.png",
+"n": 0.14201550387599002,
+"pz": 0.12
+},
+{
+"s": 110,
+"n": 3.0779999999999745,
+"clip": "build/clips/b44.mp4",
+"quote": "\"protected and ensured for eternity\"",
+"spd": 0.935
+},
+{
+"s": 111,
+"n": 3.932384341636971,
+"clip": "build/clips/a56.mp4",
+"quote": "\"Your deeds belie your words.\"",
+"spd": 0.987
+},
+{
+"s": 111,
+"img": "build/clips/a56_last.png",
+"n": 0.4876156583629879,
+"pz": 0.12
+},
+{
+"s": 112,
+"n": 0.9900000000000091,
+"clip": "build/clips/b45.mp4",
+"spd": 1.0
+},
+{
+"s": 113,
+"n": 4.884169884169826,
+"clip": "build/clips/b38.mp4",
+"spd": 0.8
+},
+{
+"s": 113,
+"img": "build/clips/b38_last.png",
+"n": 0.17583011583017594,
+"pz": 0.12
+},
+{
+"s": 113,
+"n": 5.060000000000002,
+"clip": "build/clips/b46.mp4",
+"spd": 0.8
+},
+{
+"s": 114,
+"img": "build/clips/b46_last.png",
+"n": 1,
+"pz": 0.12
+},
+{
+"s": 115,
+"n": 1.0249999999999773,
+"clip": "build/clips/a57.mp4",
+"spd": 0.884
+},
+{
+"s": 116,
+"n": 3.0300000000000864,
+"clip": "build/clips/a58.mp4",
+"spd": 1.0
+},
+{
+"s": 117,
+"n": 4.249656378857918,
+"clip": "build/clips/b47.mp4",
+"spd": 0.915
+},
+{
+"s": 117,
+"img": "build/clips/b47_last.png",
+"n": 2.5523436211421022,
+"pz": 0.12
+},
+{
+"s": 118,
+"n": 4.889999999999986,
+"img": "build/photos/karnak.jpg",
+"title": "Karnak",
+"sub": "temple of Amun, east bank",
+"kick": "Today"
+},
+{
+"s": 119,
+"n": 4.139999999999986,
+"clip": "build/clips/a59.mp4",
+"spd": 0.939
+},
+{
+"s": 119,
+"n": 4.139999999999986,
+"clip": "build/clips/a60.mp4",
+"spd": 0.862
+},
+{
+"s": 120,
+"n": 1.2889999999999873,
+"clip": "build/clips/a61.mp4",
+"spd": 1.0
+},
+{
+"s": 121,
+"n": 0.6189151599443627,
+"clip": "build/clips/a62.mp4",
+"spd": 1.0
+},
+{
+"s": 121,
+"img": "build/clips/a62_last.png",
+"n": 0.27108484005562355,
+"pz": 0.12
+},
+{
+"s": 123,
+"n": 1.0400000000000773,
+"clip": "build/clips/b17.mp4",
+"spd": 1.0
+},
+{
+"s": 125,
+"n": 1.0370654887650552,
+"clip": "build/clips/a29.mp4",
+"spd": 1.0
+},
+{
+"s": 125,
+"img": "build/clips/a29_last.png",
+"n": 0.042934511234871964,
+"pz": 0.12
+},
+{
+"s": 127,
+"n": 1.6442048517519736,
+"clip": "build/clips/a63.mp4",
+"spd": 1.0
+},
+{
+"s": 127,
+"img": "build/clips/a63_last.png",
+"n": 0.18579514824795357,
+"pz": 0.12
+},
+{
+"s": 129,
+"n": 3.9694263139815087,
+"clip": "build/clips/a64.mp4",
+"big": "PLACED IN THE WRONG",
+"bigsub": "",
+"spd": 0.978
+},
+{
+"s": 129,
+"img": "build/clips/a64_last.png",
+"n": 0.6525736860185621,
+"pz": 0.12
+},
+{
+"s": 130,
+"n": 3.1200000000000045,
+"clip": "build/clips/a65.mp4",
+"spd": 0.926
+},
+{
+"s": 131,
+"n": 2.6681164268986004,
+"clip": "build/clips/a66.mp4",
+"spd": 1.0
+},
+{
+"s": 131,
+"img": "build/clips/a66_last.png",
+"n": 0.5218835731013405,
+"pz": 0.12
+},
+{
+"s": 133,
+"n": 1.1900000000000546,
+"img": "build/photos/abbott.jpg",
+"a": [
+0.0,
+0.05,
+0.5,
+0.95
+],
+"b": [
+0.05,
+0.15,
+0.45,
+0.85
+]
+},
+{
+"s": 135,
+"n": 5.840000000000032,
+"img": "build/gfx/peet.png",
+"gfx": true
+},
+{
+"s": 136,
+"n": 1.6499999999999773,
+"clip": "build/clips/a67.mp4",
+"spd": 1.0
+},
+{
+"s": 137,
+"n": 4.23076923076927,
+"clip": "build/clips/b49.mp4",
+"quote": "\"...whether by bribes or by some less expensive method we cannot tell\"",
+"spd": 0.919
+},
+{
+"s": 137,
+"img": "build/clips/b49_last.png",
+"n": 2.369230769230753,
+"pz": 0.12
+},
+{
+"s": 138,
+"n": 0.9719789842381844,
+"clip": "build/clips/a68.mp4",
+"spd": 1.0
+},
+{
+"s": 138,
+"img": "build/clips/a68_last.png",
+"n": 0.13802101576182926,
+"pz": 0.12
+},
+{
+"s": 140,
+"n": 2.592999999999961,
+"img": "build/gfx/paser_fade.png",
+"gfx": true
+},
+{
+"s": 142,
+"n": 2.009569377990418,
+"clip": "build/clips/a69.mp4",
+"spd": 1.0
+},
+{
+"s": 142,
+"img": "build/clips/a69_last.png",
+"n": 0.3424306220095573,
+"pz": 0.12
+},
+{
+"s": 143,
+"n": 4.522510231923573,
+"clip": "build/clips/b51.mp4",
+"spd": 0.862
+},
+{
+"s": 143,
+"img": "build/clips/b51_last.png",
+"n": 2.107489768076422,
+"pz": 0.12
+},
+{
+"s": 144,
+"n": 5.819999999999936,
+"img": "build/stills/b21.png"
+},
+{
+"s": 145,
+"n": 3.717999999999961,
+"img": "build/gfx/years.png",
+"gfx": true
+},
+{
+"s": 146,
+"n": 0.9099999999999682,
+"clip": "build/clips/a70.mp4",
+"spd": 1.0
+},
+{
+"s": 148,
+"n": 2.939999999999941,
+"img": "build/stills/b52.png"
+},
+{
+"s": 149,
+"n": 1.259999999999991,
+"img": "build/gfx/roster1.png",
+"gfx": true
+},
+{
+"s": 150,
+"n": 0.7400000000000091,
+"img": "build/gfx/roster2.png",
+"gfx": true
+},
+{
+"s": 151,
+"n": 1.8799999999999955,
+"img": "build/gfx/roster3.png",
+"gfx": true
+},
+{
+"s": 152,
+"n": 0.8400000000000318,
+"img": "build/gfx/roster4.png",
+"gfx": true
+},
+{
+"s": 153,
+"n": 2.2200000000000273,
+"img": "build/gfx/roster5.png",
+"gfx": true
+},
+{
+"s": 154,
+"n": 0.9199999999999591,
+"img": "build/gfx/roster6.png",
+"gfx": true
+},
+{
+"s": 155,
+"n": 1.0199999999999818,
+"img": "build/gfx/roster7.png",
+"gfx": true
+},
+{
+"s": 156,
+"n": 3.1895000000000095,
+"clip": "build/clips/a71.mp4",
+"title": "Amenpanefer",
+"sub": "quarryman of the temple of Amun",
+"kick": "",
+"spd": 1.0
+},
+{
+"s": 156,
+"n": 3.1895000000000095,
+"img": "build/gfx/roster8.png",
+"gfx": true
+},
+{
+"s": 157,
+"n": 1.5299999999999727,
+"clip": "build/clips/b54.mp4",
+"spd": 1.0
+},
+{
+"s": 158,
+"n": 2.8139999999999645,
+"img": "build/photos/amherst.jpg"
+},
+{
+"s": 159,
+"n": 3.612499999999983,
+"clip": "build/clips/a72.mp4",
+"spd": 1.0
+},
+{
+"s": 159,
+"n": 3.612499999999983,
+"clip": "build/clips/a73.mp4",
+"spd": 1.0
+},
+{
+"s": 159,
+"n": 3.612499999999983,
+"clip": "build/clips/a06.mp4",
+"spd": 1.0
+},
+{
+"s": 159,
+"n": 3.612499999999983,
+"clip": "build/clips/a74.mp4",
+"spd": 0.95
+},
+{
+"s": 160,
+"n": 3.9180000000000064,
+"img": "build/stills/b57.png"
+},
+{
+"s": 161,
+"n": 4.63870967741939,
+"clip": "build/clips/a76.mp4",
+"spd": 0.841
+},
+{
+"s": 161,
+"img": "build/clips/a76_last.png",
+"n": 2.5512903225806647,
+"pz": 0.12
+},
+{
+"s": 162,
+"n": 2.9430000000000973,
+"img": "build/clips/a76_last.png"
+},
+{
+"s": 163,
+"n": 1.6480000000000246,
+"clip": "build/clips/a77.mp4",
+"spd": 1.0
+},
+{
+"s": 164,
+"n": 1.7699999999999818,
+"clip": "build/clips/b59.mp4",
+"spd": 1.0
+},
+{
+"s": 165,
+"n": 4.638364779874186,
+"clip": "build/clips/a78.mp4",
+"big": "8 SHARES",
+"bigsub": "one for each man",
+"spd": 0.841
+},
+{
+"s": 165,
+"img": "build/clips/a78_last.png",
+"n": 1.2616352201257912,
+"pz": 0.12
+},
+{
+"s": 166,
+"n": 1.8549999999999045,
+"img": "build/clips/a78_last.png"
+},
+{
+"s": 167,
+"n": 1.9700000000000273,
+"clip": "build/clips/a79.mp4",
+"spd": 1.0
+},
+{
+"s": 168,
+"n": 7.218999999999937,
+"img": "build/stills/b60.png"
+},
+{
+"s": 169,
+"n": 1.97199999999998,
+"clip": "build/clips/b53.mp4",
+"big": "THE SAME STORY",
+"bigsub": "",
+"spd": 1.0
+},
+{
+"s": 170,
+"n": 4.888579387186625,
+"clip": "build/clips/a80.mp4",
+"spd": 0.8
+},
+{
+"s": 170,
+"img": "build/clips/a80_last.png",
+"n": 0.37642061281336126,
+"pz": 0.12
+},
+{
+"s": 170,
+"n": 4.550561797752822,
+"clip": "build/clips/a81.mp4",
+"spd": 0.879
+},
+{
+"s": 170,
+"img": "build/clips/a81_last.png",
+"n": 0.714438202247164,
+"pz": 0.12
+},
+{
+"s": 171,
+"n": 3.9683631361760323,
+"clip": "build/clips/b63.mp4",
+"spd": 0.978
+},
+{
+"s": 171,
+"img": "build/clips/b63_last.png",
+"n": 0.647636863823953,
+"pz": 0.12
+},
+{
+"s": 172,
+"n": 8.17999999999995,
+"img": "build/gfx/split.png",
+"gfx": true
+},
+{
+"s": 173,
+"n": 3.009999999999991,
+"clip": "build/clips/b55.mp4",
+"spd": 1.0
+},
+{
+"s": 174,
+"n": 3.4869999999999663,
+"clip": "build/clips/b64.mp4",
+"spd": 0.853
+},
+{
+"s": 175,
+"n": 4.7900000000000205,
+"clip": "build/clips/a82.mp4",
+"spd": 0.815
+},
+{
+"s": 175,
+"n": 4.080068143100604,
+"clip": "build/clips/a83.mp4",
+"spd": 0.98
+},
+{
+"s": 175,
+"img": "build/clips/a83_last.png",
+"n": 0.7099318568994161,
+"pz": 0.12
+},
+{
+"s": 176,
+"n": 4.079401611047174,
+"clip": "build/clips/a84.mp4",
+"spd": 0.953
+},
+{
+"s": 176,
+"img": "build/clips/a84_last.png",
+"n": 3.0105983889528587,
+"pz": 0.12
+},
+{
+"s": 177,
+"n": 0.8859999999999673,
+"clip": "build/clips/a85.mp4",
+"spd": 1.0
+},
+{
+"s": 178,
+"n": 4.407265774378582,
+"clip": "build/clips/a86.mp4",
+"big": "20 DEBEN",
+"bigsub": "more than 1.8 kg of gold",
+"spd": 0.884
+},
+{
+"s": 178,
+"img": "build/clips/a86_last.png",
+"n": 0.20273422562143084,
+"pz": 0.12
+},
+{
+"s": 179,
+"n": 1.6909999999999172,
+"clip": "build/clips/b65.mp4",
+"spd": 1.0
+},
+{
+"s": 180,
+"n": 3.213999999999942,
+"clip": "build/clips/a87.mp4",
+"spd": 0.906
+},
+{
+"s": 181,
+"n": 4.018966644865886,
+"clip": "build/clips/a88.mp4",
+"spd": 0.966
+},
+{
+"s": 181,
+"img": "build/clips/a88_last.png",
+"n": 0.8970333551340539,
+"pz": 0.12
+},
+{
+"s": 182,
+"n": 4.881796690307325,
+"clip": "build/clips/a89.mp4",
+"spd": 0.8
+},
+{
+"s": 182,
+"img": "build/clips/a89_last.png",
+"n": 0.07420330969269265,
+"pz": 0.12
+},
+{
+"s": 182,
+"n": 4.956000000000017,
+"img": "build/stills/b66.png"
+},
+{
+"s": 185,
+"n": 4.72300000000007,
+"img": "build/stills/b48.png"
+},
+{
+"s": 186,
+"n": 0.9100000000000819,
+"clip": "build/clips/b68.mp4",
+"spd": 1.0
+},
+{
+"s": 187,
+"n": 4.294670846395002,
+"clip": "build/clips/a90.mp4",
+"spd": 0.906
+},
+{
+"s": 187,
+"img": "build/clips/a90_last.png",
+"n": 1.1853291536050166,
+"pz": 0.12
+},
+{
+"s": 188,
+"n": 4.556313993174078,
+"clip": "build/clips/a91.mp4",
+"spd": 0.855
+},
+{
+"s": 188,
+"img": "build/clips/a91_last.png",
+"n": 0.7836860068259539,
+"pz": 0.12
+},
+{
+"s": 189,
+"n": 4.282382490132731,
+"clip": "build/clips/a92.mp4",
+"spd": 0.909
+},
+{
+"s": 189,
+"img": "build/clips/a92_last.png",
+"n": 2.878617509867213,
+"pz": 0.12
+},
+{
+"s": 190,
+"n": 1.9150000000000205,
+"img": "build/stills/b33.png",
+"big": "MUTILATION",
+"bigsub": ""
+},
+{
+"s": 190,
+"n": 1.9150000000000205,
+"img": "build/stills/b34.png",
+"big": "IMPALEMENT",
+"bigsub": ""
+},
+{
+"s": 191,
+"n": 2.839999999999918,
+"clip": "build/clips/a22.mp4",
+"spd": 1.0
+},
+{
+"s": 192,
+"n": 2.3390000000000555,
+"img": "build/stills/b50.png"
+},
+{
+"s": 193,
+"n": 2.2970000000000255,
+"img": "build/stills/b04.png"
+},
+{
+"s": 194,
+"n": 3.0433333333333317,
+"clip": "build/clips/a93.mp4",
+"title": "Jean Capart",
+"sub": "Egyptologist, Brussels",
+"kick": "",
+"spd": 1.0
+},
+{
+"s": 194,
+"n": 3.0433333333333317,
+"clip": "build/clips/b05.mp4",
+"spd": 1.0
+},
+{
+"s": 194,
+"n": 3.0433333333333317,
+"clip": "build/clips/a11.mp4",
+"spd": 1.0
+},
+{
+"s": 195,
+"n": 5.896000000000072,
+"img": "build/photos/leopold2.jpg",
+"title": "Leopold II",
+"sub": "King of the Belgians",
+"kick": "Real photograph"
+},
+{
+"s": 196,
+"n": 3.9500000000000455,
+"clip": "build/clips/a94.mp4",
+"spd": 0.821
+},
+{
+"s": 197,
+"n": 5.701999999999998,
+"img": "build/stills/b06.png"
+},
+{
+"s": 198,
+"n": 0.9499999999999318,
+"clip": "build/clips/a95.mp4",
+"spd": 0.969
+},
+{
+"s": 200,
+"n": 3.2999999999999545,
+"clip": "build/clips/a96.mp4",
+"spd": 0.855
+},
+{
+"s": 201,
+"n": 4.184000000000083,
+"img": "build/stills/b69.png"
+},
+{
+"s": 202,
+"n": 6.692999999999984,
+"clip": "build/maps/halves.mp4"
+},
+{
+"s": 203,
+"n": 4.275362318840618,
+"clip": "build/clips/a97.mp4",
+"spd": 0.91
+},
+{
+"s": 203,
+"img": "build/clips/a97_last.png",
+"n": 2.8046376811594222,
+"pz": 0.12
+},
+{
+"s": 204,
+"n": 4.861999999999966,
+"img": "build/stills/b71.png"
+},
+{
+"s": 206,
+"n": 1.6000000000000227,
+"clip": "build/clips/b67.mp4",
+"spd": 0.931
+},
+{
+"s": 208,
+"n": 2.868499999999983,
+"clip": "build/clips/a98.mp4",
+"spd": 1.0
+},
+{
+"s": 208,
+"n": 2.868499999999983,
+"img": "build/stills/b72.png"
+},
+{
+"s": 209,
+"n": 4.2378474425688415,
+"clip": "build/clips/a99.mp4",
+"quote": "\"If I speak falsehood, may I be mutilated and sent to Ethiopia.\"",
+"spd": 0.918
+},
+{
+"s": 209,
+"img": "build/clips/a99_last.png",
+"n": 2.4401525574311553,
+"pz": 0.12
+},
+{
+"s": 210,
+"n": 2.1499999999999773,
+"clip": "build/clips/b73.mp4",
+"spd": 0.842
+},
+{
+"s": 212,
+"n": 1.5600000000000591,
+"img": "build/stills/b61.png"
+},
+{
+"s": 214,
+"n": 1.697999999999979,
+"clip": "build/clips/b62.mp4",
+"spd": 1.0
+},
+{
+"s": 215,
+"n": 0.38999999999998636,
+"clip": "build/clips/a100.mp4",
+"big": "\"STOP. I WILL TELL.\"",
+"bigsub": "",
+"spd": 1.0
+},
+{
+"s": 217,
+"n": 2.2100000000000364,
+"img": "build/stills/a101.png",
+"a": [
+0.0,
+0.05,
+0.62,
+0.95
+],
+"b": [
+0.05,
+0.12,
+0.58,
+0.88
+]
+},
+{
+"s": 218,
+"n": 5.02699999999993,
+"img": "build/stills/b74.png"
+},
+{
+"s": 219,
+"n": 2.2099999999999227,
+"img": "build/photos/vkings.jpg"
+},
+{
+"s": 220,
+"n": 3.3149999999999977,
+"img": "build/photos/kv9.jpg",
+"title": "Tomb of Ramesses VI",
+"sub": "Valley of the Kings, KV9",
+"kick": "Today"
+},
+{
+"s": 220,
+"n": 3.3149999999999977,
+"clip": "build/clips/a102.mp4",
+"spd": 0.91
+},
+{
+"s": 221,
+"n": 1.3438857852266046,
+"clip": "build/clips/b75.mp4",
+"spd": 1.0
+},
+{
+"s": 221,
+"img": "build/clips/b75_last.png",
+"n": 0.8211142147734725,
+"pz": 0.12
+},
+{
+"s": 223,
+"n": 4.270782693242564,
+"clip": "build/clips/a103.mp4",
+"spd": 0.911
+},
+{
+"s": 223,
+"img": "build/clips/a103_last.png",
+"n": 2.7572173067574552,
+"pz": 0.12
+},
+{
+"s": 224,
+"n": 2.5299999999999727,
+"clip": "build/clips/a104.mp4",
+"spd": 1.0
+},
+{
+"s": 225,
+"n": 3.519999999999982,
+"img": "build/clips/a104_last.png"
+},
+{
+"s": 226,
+"n": 2.816000000000031,
+"clip": "build/clips/a106.mp4",
+"spd": 0.996
+},
+{
+"s": 227,
+"n": 2.313000000000102,
+"clip": "build/clips/a107.mp4",
+"spd": 1.0
+},
+{
+"s": 228,
+"n": 3.4500000000000455,
+"clip": "build/clips/a108.mp4",
+"spd": 0.932
+},
+{
+"s": 229,
+"n": 4.544999999999845,
+"img": "build/photos/deirbahari2.jpg",
+"title": "Deir el-Bahari",
+"sub": "west bank",
+"kick": "Today"
+},
+{
+"s": 230,
+"n": 3.010006822833772,
+"clip": "build/clips/a109.mp4",
+"spd": 1.0
+},
+{
+"s": 230,
+"img": "build/clips/a109_last.png",
+"n": 2.283993177166324,
+"pz": 0.12
+},
+{
+"s": 231,
+"n": 1.75,
+"clip": "build/clips/a110.mp4",
+"spd": 0.868
+},
+{
+"s": 233,
+"n": 4.577278731836276,
+"clip": "build/clips/a111.mp4",
+"spd": 0.852
+},
+{
+"s": 233,
+"img": "build/clips/a111_last.png",
+"n": 2.3527212681637875,
+"pz": 0.12
+},
+{
+"s": 234,
+"n": 6.580000000000155,
+"img": "build/photos/qurna.jpg",
+"title": "Gurna",
+"sub": "village on the west bank",
+"kick": "Real photograph"
+},
+{
+"s": 235,
+"n": 3.906506287588821,
+"clip": "build/clips/b76.mp4",
+"spd": 0.993
+},
+{
+"s": 235,
+"img": "build/clips/b76_last.png",
+"n": 0.38049371241121366,
+"pz": 0.12
+},
+{
+"s": 236,
+"n": 4.209694415173824,
+"clip": "build/clips/a112.mp4",
+"spd": 0.924
+},
+{
+"s": 236,
+"img": "build/clips/a112_last.png",
+"n": 2.1823055848260013,
+"pz": 0.12
+},
+{
+"s": 237,
+"n": 2.211283012970858,
+"clip": "build/clips/a113.mp4",
+"spd": 1.0
+},
+{
+"s": 237,
+"img": "build/clips/a113_last.png",
+"n": 0.6187169870292968,
+"pz": 0.12
+},
+{
+"s": 239,
+"n": 0.9299999999998363,
+"img": "build/photos/seti1.jpg",
+"big": "SETI I",
+"bigsub": ""
+},
+{
+"s": 240,
+"n": 0.6600000000000819,
+"img": "build/photos/ramesses2.jpg",
+"big": "RAMESSES II",
+"bigsub": ""
+},
+{
+"s": 241,
+"n": 0.7599999999999909,
+"img": "build/photos/thutmose3.jpg",
+"big": "THUTMOSE III",
+"bigsub": ""
+},
+{
+"s": 242,
+"n": 1.9990000000000236,
+"img": "build/photos/cache1881.jpg",
+"big": "AHMOSE",
+"bigsub": ""
+},
+{
+"s": 243,
+"n": 1.7299999999997908,
+"img": "build/photos/amenhotep1b.jpg",
+"big": "AMENHOTEP I",
+"bigsub": ""
+},
+{
+"s": 244,
+"n": 6.548000000000002,
+"img": "build/gfx/ledger1.png",
+"gfx": true
+},
+{
+"s": 245,
+"n": 4.402499999999918,
+"img": "build/photos/maspero1881.jpg",
+"title": "Maspero, Brugsch and Mohammed Abd el-Rassul",
+"sub": "1880s",
+"kick": "Real photograph"
+},
+{
+"s": 245,
+"n": 4.015047879616835,
+"clip": "build/clips/a114.mp4",
+"spd": 0.996
+},
+{
+"s": 245,
+"img": "build/clips/a114_last.png",
+"n": 0.3874521203830831,
+"pz": 0.12
+},
+{
+"s": 246,
+"n": 3.8099999999999454,
+"img": "build/photos/cairo.jpg",
+"title": "The royal mummies today",
+"sub": "National Museum of Egyptian Civilization, Cairo",
+"kick": "Today"
+},
+{
+"s": 248,
+"n": 1.7699999999999818,
+"img": "build/gfx/ledger5.png",
+"gfx": true
+},
+{
+"s": 249,
+"n": 3.4010000000000673,
+"img": "build/gfx/tally10.png",
+"gfx": true
+},
+{
+"s": 250,
+"n": 5.541999999999916,
+"img": "build/gfx/tally_red.png",
+"gfx": true
+},
+{
+"s": 251,
+"n": 2.9750000000000227,
+"img": "build/photos/tut_mask.jpg",
+"title": "Tutankhamun",
+"sub": "gold mask",
+"kick": "Today"
+},
+{
+"s": 251,
+"n": 2.9750000000000227,
+"img": "build/photos/kv62.jpg"
+},
+{
+"s": 252,
+"n": 2.9500000000000455,
+"img": "build/photos/tut_mask2.jpg"
+},
+{
+"s": 252,
+"n": 2.9500000000000455,
+"clip": "build/clips/a115.mp4",
+"spd": 1.0
+},
+{
+"s": 253,
+"n": 3.8390092879256796,
+"clip": "build/clips/b77.mp4",
+"spd": 1.0
+},
+{
+"s": 253,
+"img": "build/clips/b77_last.png",
+"n": 0.128990712074395,
+"pz": 0.12
+},
+{
+"s": 254,
+"n": 2.3299999999999272,
+"img": "build/stills/b78.png"
+},
+{
+"s": 256,
+"n": 4.681335356600862,
+"clip": "build/clips/a25.mp4",
+"spd": 0.833
+},
+{
+"s": 256,
+"img": "build/clips/a25_last.png",
+"n": 1.4886646433992106,
+"pz": 0.12
+},
+{
+"s": 257,
+"n": 3.9549999999999272,
+"img": "build/gfx/paser_fade.png",
+"gfx": true
+}
+]
