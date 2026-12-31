@@ -230,3 +230,8 @@ production/tomb_robbers/build/stock/*.mp4
 production/tomb_robbers/build/clips_rejected/
 production/tomb_robbers/build/cand/
 delivery/tomb_robbers/*.mp4
+production/tomb_robbers/build/stills/
+production/tomb_robbers/build/stills_rejected/
+production/tomb_robbers/build/clips/
+production/tomb_robbers/build/photos/*.jpg
+production/tomb_robbers/build/narr_mp3/
